@@ -2360,3 +2360,30 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
 - Notes: NO manuscript file touched (README + scratch + this ledger only); NO status/priority/completion label
   involved; build/digest unaffected (README outside build). Uncommitted with the rest of the working tree;
   author merges.
+## 2026-11-26 ORCH - HF DATASET redgiantalpha/NAMCG-monograph-text REPUBLISHED (author-approved 'go')
+- Author request: update the previously published HuggingFace dataset with current accurate information;
+  author then set the layout: old 2026-10-07 flat layout (30 rows monograph/author/chapter_title/summary/
+  keywords/raw_latex) NOT relevant; new layout must match the latest monograph and help humans/AIs work the
+  missing steps and locate existing quantum/arXiv theory. Orchestrator drafted the layout spec; ad-hoc agent
+  staged (scratch/hf_dataset_update/); orchestrator independently re-verified before publishing.
+- New layout (6 parquet configs, 735,973 B): problems 11 rows (verbatim missing_step 11/11 re-checked against
+  appH; status/priority/completion copied verbatim, incl per-problem priority wording; evidence,
+  assumptions_involved, key_labels, nearest_published, key_references) | chain 11 (step names = printed clause
+  prefixes) | assumptions 18 (4 printed kinds) | guardrails 12 (8 forbidden-claim sentences + 3 vocabulary +
+  1 criterion, verbatim) | related_work 117 bib entries (69 arXiv eprints, 63 DOIs, cited_by_problem) | text
+  264 section chunks (byte-exact rejoin of the 30 included .tex files). No how-to-fix columns (would be
+  invention); dataset mirrors ledger labels exactly (rule 2).
+- Card: honest one-sentence description, 2026-11-26 build note (448 pp; 17 ch + epilogue + 12 app + bib, no
+  index; problem-ledger appendix final), config table, How to help, Where existing literature fits, honesty
+  constraints (all 11 OPEN, nothing DERIVED, H/I/J OPTIONAL), license: apache-2.0 (old card had none), repo
+  link; source-state wording fixed by orchestrator to drop the local-only branch citation (kept commit 65d1cf4
+  dated 2026-11-26 with public-main-may-lag note). Authority clause: monograph over dataset.
+- Security: HF credential store (~/.cache/huggingface/token, pre-existing from author's Oct login) used by
+  huggingface_hub 2.5.0 in scratch/hfvenv; token never read, printed, or passed as an argument. whoami
+  identity assert redgiantalpha before upload.
+- Publish: upload_folder commit f4c44dd25f8fe257620900d909d91305071992b5 on main; delete_patterns removed the
+  old flat data/train-00000-of-00001.parquet (old snapshot recoverable via HF revision history). Live verify:
+  6 configs + license on cardData, old file gone. datasets-server row indexing pending at record time.
+- Note: old dataset contained a summary row claiming "resolving Problems A through J" - a false claim now
+  removed from the public record. NO manuscript file touched; NO status label involved (dataset mirrors the
+  ledger); this ledger + scratch/ + reports/ only.
