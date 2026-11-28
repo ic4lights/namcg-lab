@@ -1,0 +1,64 @@
+PASS B0.S2.Rscalar=+2/r^2  2/r**2
+PASS B0.S2.Ric=g/r^2
+PASS B0.S2.RR.0101=+1/r^2  RR[0,1,0,1]=r**(-2) (all-lowered frame components of R_{acbd})
+PASS B0.S2.RR.pairsym
+PASS B0.S2.RR.antisym
+PASS B0.S2.Rlow.first-Bianchi
+PASS B0.FRW.Ric-nonzero
+REC B0.FRW.Rscalar(A(t)): 6*(A(t)*Derivative(A(t), (t, 2)) + Derivative(A(t), t)**2)/A(t)**2
+PASS B0.SCH.Ric=0
+PASS B0.KAS.Ric=0
+PASS B0.KAS.Riem-nonzero
+REC B1.S2.sR=1.swap=0: RE=+RicL: True ; RE=-RicL: False
+REC B1.S2.sR=1.swap=1: RE=+RicL: True ; RE=-RicL: False
+REC B1.S2.sR=-1.swap=0: RE=+RicL: False ; RE=-RicL: True
+REC B1.S2.sR=-1.swap=1: RE=+RicL: False ; RE=-RicL: True
+REC B1.FRW.sR=1.swap=0: RE=+RicL: False ; RE=-RicL: False
+REC B1.diag.FRW.row1: RE=[0, -Derivative(A(t), (t, 2))/A(t) + 2*Derivative(A(t), t)**2/A(t)**2, 0, 0] RicL=[0, (A(t)*Derivative(A(t), (t, 2)) + 2*Derivative(A(t), t)**2)/A(t)**2, 0, 0]
+REC B1.FRW.sR=1.swap=1: RE=+RicL: False ; RE=-RicL: False
+REC B1.diag.FRW.row1: RE=[0, -Derivative(A(t), (t, 2))/A(t) + 2*Derivative(A(t), t)**2/A(t)**2, 0, 0] RicL=[0, (A(t)*Derivative(A(t), (t, 2)) + 2*Derivative(A(t), t)**2)/A(t)**2, 0, 0]
+REC B1.FRW.sR=-1.swap=0: RE=+RicL: False ; RE=-RicL: False
+REC B1.diag.FRW.row0: RE=[3*Derivative(A(t), (t, 2))/A(t), 0, 0, 0] RicL=[-3*Derivative(A(t), (t, 2))/A(t), 0, 0, 0]
+REC B1.FRW.sR=-1.swap=1: RE=+RicL: False ; RE=-RicL: False
+REC B1.diag.FRW.row0: RE=[3*Derivative(A(t), (t, 2))/A(t), 0, 0, 0] RicL=[-3*Derivative(A(t), (t, 2))/A(t), 0, 0, 0]
+REC B1.SCH.sR=1.swap=0: Ric=0 frame: re-entry test vacuous, skip
+REC B1.SCH.sR=1.swap=1: Ric=0 frame: re-entry test vacuous, skip
+REC B1.SCH.sR=-1.swap=0: Ric=0 frame: re-entry test vacuous, skip
+REC B1.SCH.sR=-1.swap=1: Ric=0 frame: re-entry test vacuous, skip
+PASS B2.symbol-agreement-all-frames-assignments  principal symbols of the ad2 D-block and of M agree in all tested frames and assignments (plane-wave symbol test)
+REC B3.match-minus.S2: NONE
+REC B3.match-plus.S2: NONE
+REC B3.match-minus.FRW: NONE
+REC B3.match-plus.FRW: NONE
+REC B3.match-minus.SCH: NONE
+REC B3.match-plus.SCH: NONE
+REC B3.match-minus.KAS: NONE
+REC B3.match-plus.KAS: NONE
+PASS B3.sweep-complete
+REC B4.geometric-reading(-1,+1,0).S2: n_def(Q-M)=15 n_def(Q+M)=18
+REC B4.term(Q-M).S2: a=0 A-deg=(1, 0) co=cos(theta)/(r**2*sin(theta)*tan(theta))
+REC B4.term(Q-M).S2: a=0 A-deg=(0, 0) co=theta*cos(theta)/(r**2*sin(theta)*tan(theta)) - cos(theta)/(r**2*sin(theta))
+REC B4.term(Q-M).S2: a=0 A-deg=(0, 0) co=phi*cos(theta)/(r**2*sin(theta)*tan(theta))
+REC B4.term(Q-M).S2: a=0 A-deg=(0, 0) co=2*cos(theta)/(r**2*sin(theta)**2)
+REC B4.term(Q-M).S2: a=0 A-deg=(0, 0) co=theta**2*cos(theta)/(2*r**2*sin(theta)*tan(theta)) - theta*cos(theta)/(r**2*sin(theta))
+REC B4.term(Q-M).S2: a=0 A-deg=(0, 0) co=phi*theta*cos(theta)/(r**2*sin(theta)*tan(theta)) - phi*cos(theta)/(r**2*sin(theta))
+REC B4.term(Q-M).S2: a=0 A-deg=(0, 0) co=phi**2*cos(theta)/(2*r**2*sin(theta)*tan(theta))
+REC B4.term(Q-M).S2: a=0 A-deg=(0, 0) co=2*theta*cos(theta)/(r**2*sin(theta)**2)
+REC B4.geometric-reading(-1,+1,0).FRW: n_def(Q-M)=75 n_def(Q+M)=90
+REC B4.term(Q-M).FRW: a=0 A-deg=(1, 0, 0, 0) co=-6*Derivative(A(t), (t, 2))/A(t) - 3*Derivative(A(t), t)**2/A(t)**2
+REC B4.term(Q-M).FRW: a=0 A-deg=(0, 0, 0, 0) co=-6*t*Derivative(A(t), (t, 2))/A(t) - 3*t*Derivative(A(t), t)**2/A(t)**2 + 3*Derivative(A(t), t)/A(t)
+REC B4.term(Q-M).FRW: a=0 A-deg=(0, 0, 0, 0) co=-6*x*Derivative(A(t), (t, 2))/A(t) - 3*x*Derivative(A(t), t)**2/A(t)**2
+REC B4.term(Q-M).FRW: a=0 A-deg=(0, 0, 0, 0) co=-6*y*Derivative(A(t), (t, 2))/A(t) - 3*y*Derivative(A(t), t)**2/A(t)**2
+REC B4.term(Q-M).FRW: a=0 A-deg=(0, 0, 0, 0) co=-6*z*Derivative(A(t), (t, 2))/A(t) - 3*z*Derivative(A(t), t)**2/A(t)**2
+REC B4.term(Q-M).FRW: a=0 A-deg=(0, 0, 0, 0) co=-2*Derivative(A(t), t)/A(t)**2
+REC B4.term(Q-M).FRW: a=0 A-deg=(0, 0, 0, 0) co=-2*Derivative(A(t), t)/A(t)**2
+REC B4.term(Q-M).FRW: a=0 A-deg=(0, 0, 0, 0) co=-2*Derivative(A(t), t)/A(t)**2
+REC B5.tflag1.S2(sT=1,sR=1,swap=0): n_def(Q-M)=18 n_def(Q+M)=18
+REC B5.sym.tflag1.S2(sT=1): sym-defect n=0
+REC B5.tflag1.S2(sT=-1,sR=1,swap=0): n_def(Q-M)=18 n_def(Q+M)=18
+REC B5.sym.tflag1.S2(sT=-1): sym-defect n=0
+REC B5.tflag1.FRW(sT=1,sR=1,swap=0): n_def(Q-M)=90 n_def(Q+M)=90
+REC B5.sym.tflag1.FRW(sT=1): sym-defect n=0
+REC B5.tflag1.FRW(sT=-1,sR=1,swap=0): n_def(Q-M)=90 n_def(Q+M)=90
+REC B5.sym.tflag1.FRW(sT=-1): sym-defect n=0
+SUMMARY 132B: 12/12 PASS

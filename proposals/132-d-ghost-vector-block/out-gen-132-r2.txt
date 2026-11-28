@@ -1,0 +1,13 @@
+C1 payload-CRLF: OK (bytes 4251, lines 10)
+G1 anchor-unique: OK (count 1)
+G3 refs-resolve: OK refs=['eq:christoffel', 'eq:riemann', 'sec:status-D', 'sec:status-F']
+GUARD-FIRED C2-duplicate-anchor: anchor count 2 != 1 in ctrl
+GUARD-FIRED C3-fake-ref: payload refs undefined: ['eq:nope132']
+GUARD-FIRED C4-lf-payload: bare LF in payload
+GUARD-FIRED C5-wrong-size: POST size != PRE + payload
+GUARD-FIRED C6-kept-line-dropped: non-touch substring '\\mathsf R_{ab}{}^{ae}=-\\mathrm{R': live 2 != spliced 0
+G4 non-touch-kept: OK (2 kept substrings unchanged)
+PRE  appH sha1=b4be25b72ac05927b6df8bb1ae4feace2ff8d9b7 sha256=d4ef9d54dca171c54f45f48ecd406a6ed570e1c04e303f592903c456698347af bytes=886271
+POST spliced sha1=0e873a20772ebb26557995e7197096466e6d1934 sha256=41a8fd0cd11e668a07dbc55e244b269b61e351dcec2564e32cacc51d64410d63 bytes=890522 (delta=4251, payload=4251)
+G5 live-untouched: OK (re-read identical, sha1=b4be25b72ac05927b6df8bb1ae4feace2ff8d9b7)
+OK spliced -> appH-spliced-132-r2.tex

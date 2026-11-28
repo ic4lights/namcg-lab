@@ -1,0 +1,49 @@
+PASS A1.D0
+PASS A1.D1
+PASS A1.D2
+PASS A1.D3
+PASS A1s.triangular.dfcoef.01
+PASS A1s.triangular.dfcoef.02
+PASS A1s.triangular.dfcoef.03
+PASS A1s.triangular.dfcoef.12
+PASS A1s.triangular.dfcoef.13
+PASS A1s.triangular.dfcoef.23
+PASS A1s.I.nodd
+PASS A1c.freeb.0
+PASS A1c.freeb.1
+PASS A1c.freeb.2
+PASS A1c.freeb.3
+PASS A2.scalar
+PASS A2.noDS
+PASS A3.Sdiag.01
+A3.record S-loop 01: 2*R0101*p01 + 2*R0201*p02 + 2*R0301*p03 + 2*R1201*p12 + 2*R1301*p13 + 2*R2301*p23
+PASS A3.Sdiag.02
+A3.record S-loop 02: 2*R0102*p01 + 2*R0202*p02 + 2*R0302*p03 + 2*R1202*p12 + 2*R1302*p13 + 2*R2302*p23
+PASS A3.Sdiag.03
+A3.record S-loop 03: 2*R0103*p01 + 2*R0203*p02 + 2*R0303*p03 + 2*R1203*p12 + 2*R1303*p13 + 2*R2303*p23
+PASS A3.Sdiag.12
+A3.record S-loop 12: 2*R0112*p01 + 2*R0212*p02 + 2*R0312*p03 + 2*R1212*p12 + 2*R1312*p13 + 2*R2312*p23
+PASS A3.Sdiag.13
+A3.record S-loop 13: 2*R0113*p01 + 2*R0213*p02 + 2*R0313*p03 + 2*R1213*p12 + 2*R1313*p13 + 2*R2313*p23
+PASS A3.Sdiag.23
+A3.record S-loop 23: 2*R0123*p01 + 2*R0223*p02 + 2*R0323*p03 + 2*R1223*p12 + 2*R1323*p13 + 2*R2323*p23
+PASS A3.D.first-order.0
+A3.record S->D D0 = -2*T010*p01 - 2*T020*p02 - 2*T030*p03 - 2*T120*p12 - 2*T130*p13 - 2*T230*p23 - 2*dp101 - 2*dp202 - 2*dp303
+PASS A3.D.first-order.1
+A3.record S->D D1 = -2*T011*p01 - 2*T021*p02 - 2*T031*p03 - 2*T121*p12 - 2*T131*p13 - 2*T231*p23 + 2*dp001 - 2*dp212 - 2*dp313
+PASS A3.D.first-order.2
+A3.record S->D D2 = -2*T012*p01 - 2*T022*p02 - 2*T032*p03 - 2*T122*p12 - 2*T132*p13 - 2*T232*p23 + 2*dp002 + 2*dp112 - 2*dp323
+PASS A3.D.first-order.3
+A3.record S->D D3 = -2*T013*p01 - 2*T023*p02 - 2*T033*p03 - 2*T123*p12 - 2*T133*p13 - 2*T233*p23 + 2*dp003 + 2*dp113 + 2*dp223
+PASS A4.closure.fD
+PASS A4.closure.q
+PASS A4.closure.pS
+PASS A5.TF0
+PASS A5.TF1
+PASS A5.TF2
+PASS A5.TF3
+PASS A6.noF-dR-in-Dblock  []
+PASS A6.df-and-R-present-in-Dblock
+PASS C1.poscontrol.wrong-sign-fires
+PASS C2.poscontrol.drop-TT-fires
+SUMMARY 132A: 38/38 PASS

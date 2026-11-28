@@ -1,0 +1,58 @@
+PASS B0.S2.Rscalar=+2/r^2  2/r**2
+PASS B0.S2.Ric=g/r^2
+FAIL B0.S2.R4.1212=+1/r^2  -sin(theta)
+PASS B0.S2.R4.pairsym
+PASS B0.S2.R4.algbianchi-record  -sin(theta)
+PASS B0.SCH.Ric=0
+PASS B0.KAS.Ric=0
+REC B0.FRW.Rscalar(a): 0
+REC B1.S2.sR=1.swap=0: RE=+Ric: False ; RE=-Ric: False
+REC B1.S2.sR=1.swap=1: RE=+Ric: False ; RE=-Ric: False
+REC B1.S2.sR=-1.swap=0: RE=+Ric: False ; RE=-Ric: False
+REC B1.S2.sR=-1.swap=1: RE=+Ric: False ; RE=-Ric: False
+REC B1.FRW.sR=1.swap=0: RE=+Ric: True ; RE=-Ric: True
+REC B1.FRW.sR=1.swap=1: RE=+Ric: True ; RE=-Ric: True
+REC B1.FRW.sR=-1.swap=0: RE=+Ric: True ; RE=-Ric: True
+REC B1.FRW.sR=-1.swap=1: RE=+Ric: True ; RE=-Ric: True
+REC B1.SCH.sR=1.swap=0: RE=+Ric: False ; RE=-Ric: False
+REC B1.SCH.sR=1.swap=1: RE=+Ric: False ; RE=-Ric: False
+REC B1.SCH.sR=-1.swap=0: RE=+Ric: False ; RE=-Ric: False
+REC B1.SCH.sR=-1.swap=1: RE=+Ric: False ; RE=-Ric: False
+Traceback (most recent call last):
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\132-d-ghost-vector-block\ghost_frame_match_132B.py", line 335, in <module>
+    bad = defect(F, sT, sR, swap)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\132-d-ghost-vector-block\ghost_frame_match_132B.py", line 210, in defect
+    d = sp.simplify(q - m_)
+        ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\simplify\simplify.py", line 740, in simplify
+    short = shorter(short, cancel(short))
+                           ^^^^^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\polys\polytools.py", line 7410, in cancel
+    c, (P, Q) = 1, F.cancel(G)
+                   ^^^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\polys\rings.py", line 2325, in cancel
+    _, p, q = f.cofactors(g)
+              ^^^^^^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\polys\rings.py", line 2241, in cofactors
+    h, cff, cfg = f._gcd(g)
+                  ^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\polys\rings.py", line 2274, in _gcd
+    return f._gcd_ZZ(g)
+           ^^^^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\polys\rings.py", line 2279, in _gcd_ZZ
+    return heugcd(f, g)
+           ^^^^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\polys\heuristicgcd.py", line 80, in heugcd
+    h, cff, cfg = heugcd(ff, gg)
+                  ^^^^^^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\polys\heuristicgcd.py", line 80, in heugcd
+    h, cff, cfg = heugcd(ff, gg)
+                  ^^^^^^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\polys\heuristicgcd.py", line 80, in heugcd
+    h, cff, cfg = heugcd(ff, gg)
+                  ^^^^^^^^^^^^^^
+  [Previous line repeated 12 more times]
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\polys\heuristicgcd.py", line 118, in heugcd
+    raise HeuristicGCDFailed('no luck')
+sympy.polys.polyerrors.HeuristicGCDFailed: no luck

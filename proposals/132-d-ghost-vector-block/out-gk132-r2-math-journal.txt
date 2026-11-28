@@ -1,0 +1,168 @@
+
+================================================================
+GATEKEEPER SPLIT PASS: R2 MATH RE-VERIFICATION (2026-11-27)
+Scope: re-derive central equations + changed claims of proposal-r2.md;
+close r1 findings F1-F4. Constraints honored: read-only; verifier
+scripts NOT run (repro pass separate; their .py sources and .txt
+outputs READ ONLY); 123 verify_ghost_op_123.py NOT run (kill-order);
+no verdict line issued.
+Files read this pass: proposal-r2.md (in full), payload-132-r2.tex,
+review-r1.md, ghost_class_block_132A_r2.py + out-132A-r2.txt,
+ghost_frame_match_132B_r2.py + out-132B-r2.txt,
+gen_payload_132_r2.py + out-gen-132-r2.txt, cert-132-r2.txt;
+live appH L776-815, L1236-1251, L1614-1631, L1740-1746, L2600-2615,
+L3073-3118, L3228-3235; digest compact (CURRENT, HEAD 84acd03,
+chapters/ clean) + targeted live-byte reads. NOT a full scan.
+Digest status: compact mode used for navigation only; all judgment
+reads were live-byte.
+
+--- F1 CLOSEOUT: FIXED ---
+Claim: U_xa := sum_b R_bxba = Ric_xa + 2*sum_{b: eta_bb=-1} R_bxba
+(equiv U = W + 2Ng, W = eta-weighted trace = Ric in eq:riemann conv).
+Hand re-derivation (eta=diag(s_0..s_3), s_b=eta_bb): Ric_xa =
+sum_b eta^{bb} R_bxab (lowered-pair Ricci in printed convention);
+comparing U and Ric termwise, s_b=+1 terms agree, s_b=-1 terms carry
+opposite sign of the bracket term, so U - Ric = 2*sum over
+negative-norm b. Verified independently of metric realization by
+A2r2 (132A, class-level, PASS) with A2.minus2-sign-rejected-control
+GUARD-FIRED (d==4*r011), and by B1r2.diagnostic-identity-all-xa:
+low-storage reproduction, the F1 +2 identity, and W = RicL tested
+for ALL (x,a), 4 frames x all sign/swap assignments
+(out-132B-r2 line 24); B1r2.minus2-identity-rejected-control
+GUARD-FIRED (line 26). Payload display carries +2; the only
+"minus 2" string in proposal-r2.md is the F1-fix negation. FIXED.
+
+--- F2 CLOSEOUT: FIXED (crux) ---
+(a) Standard Einstein summation of the printed class relation: the
+raised pair is the eta-eta raise of the lowered components; script
+storage 'std' implements exactly that (make_ad: val *= eta[c]*eta[d];
+source read). Pin stated in both script headers (132A l.4-22,
+132B l.9-23) = F4-epsilon fix.
+(b) Weighted re-entry = s_R Ric_b{}^e in ALL signatures: hand
+computation of [D_x,S_de] = eta_xd D_e - eta_xe D_d; coefficient
+eps_f sum_x eps_x R_{xyxf} = s_R Ric_y{}^f; run for one Lorentzian
+and one positive-definite frame with generic pair-antisymmetric
+data; matches. B1r2.std-reentry-is-mixed-Ricci-all-frames-all-xa
+PASS (line 18): all frames, both s_R, both swaps, ALL (x,a);
+vanishes on Ricci-flat SCH/KAS exactly as Ric does.
+(c) Accepted L1626-1630 (R_ab{}^{ae} = -Ric_b{}^e, s_R = -1) is
+correct AS PRINTED under the class-standard reading: s_R=-1 gives
+re-entry -Ric_b{}^e, the printed identification. No contradiction.
+(d) LOUD CHECK: L1742 finite-N "12 = 4(4-1)" IS reproduced by the
+weighted/class-standard reading. Direct Einstein trace of the
+printed constant array R_ab{}^{cd} = 4(da^c db^d - db^c da^d):
+sum_a R_ab{}^{ae} = 4(4 db^e - db^e) = 12 db^e, i.e. 12 = 4(d-1),
+d=4, WITHOUT any unweighted gloss. Own Clifford check
+(gamma_a = i gamma_a^Dirac, anticommutator 2 eta): weighted
+sum_a eta^{aa}[gamma_a,[gamma_a,gamma_b]] = 12 gamma_b uniformly;
+unweighted Lorentz non-uniform [12,4,4,4]; bilinear ghost spectrum
+on End(C^4): {0,12,8,16,4}, reproducing L1742. A7 PASS x3
+(out-132A-r2). The r1 "unweighted abstract-label" parenthetical was
+a GLOSS, not a refutation: 12 needs no rescue. M3 ROUTE NOT REOPENED.
+(e) NO PRIOR-CLAIM-ERROR referral consequence SOUND: L1626-1630 and
+L1742 are both correct as printed under the single class-standard
+convention; the r1 B1 evidence was an artifact of the unweighted
+lowered diagnostic (B1r2.lorentz-contrast, line 25). No correction
+to those passages is owed.
+
+--- F3 CLOSEOUT: FIXED ---
+Counts re-pinned in std storage, matching proposal prose: S2 15/18,
+FRW 75/90 both s_R (out-132B-r2 lines 34-37; sT=-1, swap=0). FLRW
+zeroth-order A0: s_R=-1 gives 3*(-2A A'' - A'^2)/A^2 = -6A''/A -
+3A'^2/A^2 (line 38); s_R=+1 gives -3A'^2/A^2 (line 39). Independent
+hand computation of FLRW (frame D_0=d_t, D_i=A^-1 d_i;
+(nabla nabla D_0)^0 = 3A'^2/A^2; Ric_0^0 = 3A''/A; Q(D_0)_0 =
+3 s_R A''/A, pure re-entry; defect Q-M = 3(s_R-1)A''/A - 3A'^2/A^2)
+reproduces BOTH values exactly. Typed probes: curvature-only
+(sT=0, sR=+1) a0 = -3A'^2/A^2; torsion-only (sR=0, sT=+1) a0 =
+-3A''/A - 3A'^2/A^2 (lines 41-42); B4r2.FRW-typed-both-live PASS:
+the r1 blanket "torsion-square" label is correctly withdrawn. Note:
+the FLRW zero-order defect Q-side is sT-independent (hand calc); the
+torsion-only typed content lives on the M side (Ric + GammaGamma,
+C^2-type); genuine Q-side zero-order torsion-square content exists
+on S2. Payload aggregate sentence remains true. FIXED.
+
+--- F4 CLOSEOUT: FIXED (alpha-epsilon, verified IN SCRIPT SOURCES) ---
+alpha: B1r2 tests the corrected identity for ALL (x,a) (source read:
+loops over frames x sR x swap x (x,a)).
+beta/gamma: four frames in the (ii) scope (S2/FRW/SCH/KAS); B5r2
+sweep = 4 frames x 8 sign/swap assignments x tflag{0,1} = 32 count
+cells (out lines 48-79); B5r2.symbol-untouched-all-cells PASS,
+B5r2.defect-nonzero-all-cells PASS (lines 80-81).
+delta: repaired tflag model -- make_ad tflag branch adds ONLY an
+identity-component term idp = sum_g (Tv(e,c,g)/eta[g]) Tt[g] +
+D(e,Tt[c]) - D(c,Tt[e]) under key ('I',); no D-coefficient delta
+terms. Analytic re-derivation: [e_c+t_c, e_e+t_c] = [e_c,e_e] +
+(e_c(t_e) - e_e(t_c)) id; in D-basis the D-part coefficient
+-T_ec{}^g is unchanged and the identity part acquires
+sum_g T_ec{}^g t_g + e_c(t_e) - e_e(t_c). Matches make_ad exactly
+(including the 1/eta[g] from the index raise).
+A3.t-repair-no-D-delta PASS; principal symbol untouched.
+epsilon: convention pins in both script headers (see F2a).
+t-nonnegativity recorded per frame (e.g. FRW t_0 = -3A'/(2A),
+line 45). FIXED.
+
+--- PAYLOAD-NO-CONTRADICTION + (iii) CONTENT ---
+Payload quotes the L1626-1630 identification (braced form renders
+identically) consistent with it at s_R=-1 under the class-standard
+reading; the t_a sentence is scoped to the 32-cell sweep only; the
+s_R explanation is stated; no contradiction in any reading
+constructed (weighted reading = identification; the s_R=+1
+alternative is explicitly labeled and differs only in the recorded
+zero-order number, which the payload does not assert for +1).
+(iii) Q != +/-M carries content: FLRW defect nonzero for both s_R
+(A'^2 term persists; hand calc); B3r2 match NONE on all 4 frames
+x 8 assignments (lines 28-32); B5r2 defect nonzero all 32 cells x
+tflag 0/1 (line 81). Bounded negative established AS WRITTEN within
+(H1)+(H2) + four frames + quadratic defect test + both calibration
+signs.
+
+--- HYGIENE (dispatch item 6) ---
+Anchor "\section{Problem E: signature}" unique (count 1; G1);
+payload lands at end of sec:status-D region (insertion-only splice,
+delta = 4251 = payload bytes); L1626-1630 and L1742 bytes untouched
+(KEEP guards: live counts 2 and 1 for the two real byte forms, C6
+control fired, G5 live re-read identical sha1 b4be25b7...); no
+status/priority/completion labels altered; D OPEN, CRITICAL PATH,
+PROGRAMME CONDITIONAL restated; no closure claim; no new labels;
+refs eq:christoffel, eq:riemann, sec:status-D, sec:status-F resolve
+(G3); CRLF payload (C1); compile cert: ctrl and splice pass2 rc=0,
+overfull>2pt=0 both trees, pages 448->450, 're-entry' probe hits
+0/3 matching the payload's 3 occurrences, token absent from live
+chapters/.
+
+--- NUMBER TRACEABILITY (dispatch item 7) ---
+All payload numbers traceable: +2 (F1 identity; A2, B1r2); 12 and
+4(d-1) (A7 + own Clifford check; L1742); 15/18 and 75/90 (B4r2
+lines 34-37); -6A''/A - 3A'^2/A^2 and -3A'^2/A^2 (B4r2 lines 38-39
+= own hand FLRW computation); 32-cell sweep and 8 assignments
+(B5r2 lines 48-81); t_a values (B5r2 lines 44-47); 3 're-entry'
+occurrences (cert). M definition, weight -2 and unit-sphere R=+2
+calibration: LIVE at appH L3232 -- "the ghost operator is specified
+as the Laplace-type operator M xi = g^{ab} nabla_a nabla_b xi^mu +
+R^mu_nu xi^nu ... overall sign calibrated by the unit sphere at
+R=+2"; "the ghost weight is -2" (item ii); supplied-input referral
+to sec:status-D per L1243-1245; weight -2 also L2609, L280. CLOSED.
+
+--- NEW FINDINGS THIS PASS ---
+NIT-1 (proposal-r2.md, KEEP-guard prose ~l.20471): prose transcribes
+the guards in BRACED LaTeX (-\mathrm{Ric}_{b}{}^{e},
+=12\,\mathbb{D}_{b}) which have 0 live byte-occurrences; "(occurs
+twice live)/(occurs once)" is true of the live UNBRACED forms the
+generator actually guards (gen_payload KEEP = unbraced bytes; C6
+fired proves teeth). A copied braced guard would raise c1<1, not
+pass vacuously. Prose cosmetics only.
+NIT-2 (payload-132-r2.tex): identification quoted in braced form;
+renders identically to the live unbraced bytes; no contradiction;
+optionally align bytes to the live text.
+NIT-3 (payload typed-defect phrasing): see F3 note -- the FLRW
+torsion-only typed probe's content is M-side; the payload aggregate
+sentence stays true. Optional sharpening.
+INFO (out-132B-r2 line 15): swap=1 test is degenerate (lowered RR
+pair-symmetric, Levi-Civita), recorded in the script; "for both pair
+orderings" trivially satisfied.
+Severity tally: BLOCKING 0, MAJOR 0, MINOR 0, NIT 3, INFO 1.
+
+PROGRESS: improving (r1: 2 blocking + 2 major -> r2: 0/0; all four
+r1 findings FIXED, none reopened; only NITs new).
+R2-MATH-PASS: complete

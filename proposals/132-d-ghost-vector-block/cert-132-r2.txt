@@ -1,0 +1,12 @@
+ctrl pass2 rc=0
+splice pass2 rc=0
+== Output written
+ctrl/pass2.log: boxes=1 overfull>2pt=0 undef=0 mult=0 pages=['448']
+splice/pass2.log: boxes=1 overfull>2pt=0 undef=0 mult=0 pages=['450']
+== payload-in-pdf probe (pdftotext; token 're-entry', absent from
+   live chapters/ per gk132 J26; multi-word phrases line-wrap, so a
+   single hyphenated token is used; hyphen+line-break artifacts are
+   rejoined before counting -- cert-132 lesson)
+ctrl probe-hits=0 (raw) / 0 (line-wrap-normalised)
+splice probe-hits=3 (raw) / 3 (line-wrap-normalised)
+CERT-DONE

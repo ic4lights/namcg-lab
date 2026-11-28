@@ -1,0 +1,23 @@
+PASS A1.S-action-so-closure  [S_cd,D_a]=eta_ad D_c-eta_ac D_d closes so(3,1) over all 15 pairs
+REC A1.mismatch: ((0, 1), (0, 2))
+REC A1.mismatch: ((0, 1), (0, 3))
+REC A1.mismatch: ((0, 1), (1, 2))
+REC A1.mismatch: ((0, 1), (1, 3))
+REC A1.mismatch: ((0, 2), (0, 1))
+REC A1.mismatch: ((0, 2), (1, 2))
+REC A1.mismatch: ((0, 3), (0, 1))
+REC A1.mismatch: ((0, 3), (1, 3))
+REC A1.mismatch: ((1, 2), (0, 1))
+REC A1.mismatch: ((1, 2), (0, 2))
+REC A1.mismatch: ((1, 3), (0, 1))
+REC A1.mismatch: ((1, 3), (0, 3))
+GUARD-FIRED A1.perturbed-generator-detected-control
+PASS A2.unweighted=weighted+2Neg-framefree  U_xa = W_xa + 2*sum_{eta^bb=-1} r_bxba for all (x,a), generic r (F1 corrected sign, frame-free)
+GUARD-FIRED A2.minus2-sign-rejected-control
+PASS A3.t-repair-no-D-delta  [e_c+t_c,e_e+t_e]f = [e_c,e_e]f + (e_c(t_e)-e_e(t_c)) f exactly: t enters only the identity component (F4-delta)
+GUARD-FIRED A3.zero-order-contamination-detected-control
+PASS A7.clifford-relations  {gamma_a,gamma_b} = 2 eta_ab
+PASS A7.weighted-double-bracket-uniform-12  sum_a eta^aa [gamma_a,[gamma_a,gamma_b]] = 12 gamma_b for all b (appH L1742: R_ab{}^{ae}D_e = 12 D_b; Ric_b{}^e = -12 d_b^e under the L1630 identification sR = -1)
+PASS A7.unweighted-bracket-nonuniform  sum_a [gamma_a,[gamma_a,gamma_b]] = [12, 4, 4, 4] gamma_b: non-uniform, so the uniform 12 of L1742 pins the eta-weighted reading (F2 control)
+PASS A7.ghost-eigenvalues-12-8-16-4-kernel-scalars  sum_a eta^aa[gamma_a,[gamma_a,.]] on End(C^4): vector 12, bivector 8, pseudoscalar 16, axial 4, scalar kernel (appH L1742 record 'kernel the scalars and eigenvalues 12,8,16,4')
+SUMMARY 132A-r2: 7/7 PASS

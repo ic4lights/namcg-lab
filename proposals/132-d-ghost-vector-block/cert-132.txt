@@ -1,0 +1,24 @@
+ctrl pass2 rc=0
+splice pass2 rc=0
+== Output written
+ctrl/pass2.log:1
+splice/pass2.log:1
+== overfull>2pt
+ctrl: 0
+splice: 0
+== overfull lines
+ctrl/pass2.log:1
+splice/pass2.log:1
+== overfull boxes
+Overfull \hbox (1.215pt too wide) in paragraph at lines 3437--3438
+Overfull \hbox (1.215pt too wide) in paragraph at lines 3447--3448
+== undefined/multiply
+ctrl/pass2.log:0
+splice/pass2.log:0
+== payload-in-pdf ctrl splice
+0
+0
+CERT-DONE
+== payload-in-pdf rerun (probe phrase line-wrapped in first pass; rerun on "re-entry")
+ctrl re-entry=0
+splice re-entry=3 (title + body x2)

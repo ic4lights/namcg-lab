@@ -1,0 +1,83 @@
+PASS B0.S2.Rscalar=+2/r^2  2/r**2
+PASS B0.S2.Ric=g/r^2
+PASS B0.S2.RR.0101=+1/r^2  RR[0,1,0,1]=r**(-2) (all-lowered frame components of R_{acbd})
+PASS B0.S2.RR.pairsym
+PASS B0.S2.RR.antisym
+PASS B0.FRW.Ric-nonzero
+REC B0.FRW.Rscalar(A(t)): 6*(A(t)*Derivative(A(t), (t, 2)) + Derivative(A(t), t)**2)/A(t)**2
+PASS B0.SCH.Ric=0
+PASS B0.KAS.Ric=0
+PASS B0.KAS.Riem-nonzero
+REC B0.anholonomy.S2: Can nonzero components=2 (frame is anholonomic)
+REC B0.anholonomy.FRW: Can nonzero components=6 (frame is anholonomic)
+REC B0.anholonomy.SCH: Can nonzero components=8 (frame is anholonomic)
+REC B0.anholonomy.KAS: Can nonzero components=6 (frame is anholonomic)
+PASS B0.pair-sym-RR-all-frames  lowered frame Riemann pair-symmetric on all four frames (Levi-Civita): swap=1 storage degenerate at the re-entry level
+PASS B1r2.std-rule-is-structural-on-FRW  matching candidates: ['sR*eta^aa*RicL', 'sR*eta^xx*RicL']; all four package frames have diagonal Ricci, so the eta^aa and eta^xx placements coincide numerically here; the identification structure R_ab{}^{ae} = Ric_b{}^e (upper output slot e) fixes the eta^aa placement (appH L1626-1630)
+REC B1r2.std-rule: sR*eta^aa*RicL
+PASS B1r2.std-reentry-is-mixed-Ricci-all-frames-all-xa  class-standard (std-storage) S re-entry = sR * (mixed Ricci) for all frames, signs, swaps and ALL (x,a): consistent with appH L1626-1630 identification (at sR=-1, -Ric_b{}^e) and non-vacuous on Ricci-flat SCH/KAS where it vanishes exactly as Ric does
+PASS B1r2.W-rule-on-FRW  ['RicL']
+REC B1r2.nonvacuity.S2: U differs from W somewhere: False ; U nonzero somewhere: True
+REC B1r2.nonvacuity.FRW: U differs from W somewhere: True ; U nonzero somewhere: True
+REC B1r2.nonvacuity.SCH: U differs from W somewhere: True ; U nonzero somewhere: True
+REC B1r2.nonvacuity.KAS: U differs from W somewhere: True ; U nonzero somewhere: True
+PASS B1r2.diagnostic-identity-all-xa  low storage = U (operator reproduction), F1 +2 identity and weighted trace = mixed Ricci, tested for ALL (x,a) on all four frames
+REC B1r2.lorentz-contrast: on SCH/KAS (Ric=0) the diagnostic U is nonzero while the class-standard re-entry vanishes exactly like Ric: the r1 'neither +Ric nor -Ric' evidence was an artifact of the unweighted lowered diagnostic, not of the printed class relation
+GUARD-FIRED B1r2.minus2-identity-rejected-control
+PASS B2r2.symbol-agreement-all-frames-std  principal symbol of the class-standard ghost agrees with the supplied M on all 4 frames x 8 sign/swap assignments (std storage)
+REC B3r2.match-S2: NONE
+REC B3r2.match-FRW: NONE
+REC B3r2.match-SCH: NONE
+REC B3r2.match-KAS: NONE
+PASS B3r2.no-match-all-frames-std  Q -/+ M never realised (A/K defect nonempty) on any of the four frames, all 8 assignments, std storage (bounded negative (iii))
+REC B3r2.scope: same 4x8 grid as r1's B3, re-run under storage='std'; structure of the negative is convention-independent (review F5)
+REC B4r2.counts.S2.sR-1-L1630-id: sT=-1 swap=0 std: n_def(Q-M)=15 n_def(Q+M)=18 (r1 lowered-storage pair: 15/18 on S2, 75/90 on FRW)
+REC B4r2.counts.S2.sR+1-r1-sign: sT=-1 swap=0 std: n_def(Q-M)=15 n_def(Q+M)=18 (r1 lowered-storage pair: 15/18 on S2, 75/90 on FRW)
+REC B4r2.counts.FRW.sR-1-L1630-id: sT=-1 swap=0 std: n_def(Q-M)=75 n_def(Q+M)=90 (r1 lowered-storage pair: 15/18 on S2, 75/90 on FRW)
+REC B4r2.counts.FRW.sR+1-r1-sign: sT=-1 swap=0 std: n_def(Q-M)=75 n_def(Q+M)=90 (r1 lowered-storage pair: 15/18 on S2, 75/90 on FRW)
+REC B4r2.FRW-zeroth-A0.sR-1: [3*(-2*A(t)*Derivative(A(t), (t, 2)) - Derivative(A(t), t)**2)/A(t)**2]
+REC B4r2.FRW-zeroth-A0.sR+1: [-3*Derivative(A(t), t)**2/A(t)**2]
+PASS B4r2.FRW-zeroth-repin  re-pinned L1630-sign zeroth-order A0 coefficient equals the r1 recorded -6A''/A - 3(A')^2/A^2 (J19) while the sR=+1 std reading differs: the recorded number is a convention output, now pinned
+REC B4r2.FRW-typed.curvature-only: sT=0 (torsion off, anholonomic curvature kept), sR=+1: n_def(Q-M)=90 ; a0 = [-3*Derivative(A(t), t)**2/A(t)**2]
+REC B4r2.FRW-typed.torsion-only: sR=0 (curvature array off), sT=+1: n_def(Q-M)=90 ; a0 = [3*(-A(t)*Derivative(A(t), (t, 2)) - Derivative(A(t), t)**2)/A(t)**2]
+PASS B4r2.FRW-typed-both-live  both typed sub-defects nonempty: the zero-order defect content is mixed curvature/anholonomy AND torsion-square type; the r1 blanket 'torsion-square' label is withdrawn (F3)
+REC B5r2.tnonvacuity.S2: t_a(sT=1) = [-1/(2*r*tan(theta)), 0]
+REC B5r2.tnonvacuity.FRW: t_a(sT=1) = [-3*Derivative(A(t), t)/(2*A(t)), 0, 0, 0]
+REC B5r2.tnonvacuity.SCH: t_a(sT=1) = [0, (3*m/2 - r)/(r**(3/2)*sqrt(-2*m + r)), -1/(2*r*tan(theta)), 0]
+REC B5r2.tnonvacuity.KAS: t_a(sT=1) = [-1/(2*t), 0, 0, 0]
+REC B5r2.counts.S2.+1+10: tflag=0: n(Q-M)=18 n(Q+M)=15 ; tflag=1: n(Q-M)=18 n(Q+M)=15
+REC B5r2.counts.S2.+1+11: tflag=0: n(Q-M)=18 n(Q+M)=15 ; tflag=1: n(Q-M)=18 n(Q+M)=15
+REC B5r2.counts.S2.+1-10: tflag=0: n(Q-M)=18 n(Q+M)=15 ; tflag=1: n(Q-M)=18 n(Q+M)=15
+REC B5r2.counts.S2.+1-11: tflag=0: n(Q-M)=18 n(Q+M)=15 ; tflag=1: n(Q-M)=18 n(Q+M)=15
+REC B5r2.counts.S2.-1+10: tflag=0: n(Q-M)=15 n(Q+M)=18 ; tflag=1: n(Q-M)=15 n(Q+M)=18
+REC B5r2.counts.S2.-1+11: tflag=0: n(Q-M)=15 n(Q+M)=18 ; tflag=1: n(Q-M)=15 n(Q+M)=18
+REC B5r2.counts.S2.-1-10: tflag=0: n(Q-M)=15 n(Q+M)=18 ; tflag=1: n(Q-M)=15 n(Q+M)=18
+REC B5r2.counts.S2.-1-11: tflag=0: n(Q-M)=15 n(Q+M)=18 ; tflag=1: n(Q-M)=15 n(Q+M)=18
+REC B5r2.counts.FRW.+1+10: tflag=0: n(Q-M)=90 n(Q+M)=75 ; tflag=1: n(Q-M)=90 n(Q+M)=75
+REC B5r2.counts.FRW.+1+11: tflag=0: n(Q-M)=90 n(Q+M)=75 ; tflag=1: n(Q-M)=90 n(Q+M)=75
+REC B5r2.counts.FRW.+1-10: tflag=0: n(Q-M)=90 n(Q+M)=75 ; tflag=1: n(Q-M)=90 n(Q+M)=75
+REC B5r2.counts.FRW.+1-11: tflag=0: n(Q-M)=90 n(Q+M)=75 ; tflag=1: n(Q-M)=90 n(Q+M)=75
+REC B5r2.counts.FRW.-1+10: tflag=0: n(Q-M)=75 n(Q+M)=90 ; tflag=1: n(Q-M)=75 n(Q+M)=90
+REC B5r2.counts.FRW.-1+11: tflag=0: n(Q-M)=75 n(Q+M)=90 ; tflag=1: n(Q-M)=75 n(Q+M)=90
+REC B5r2.counts.FRW.-1-10: tflag=0: n(Q-M)=75 n(Q+M)=90 ; tflag=1: n(Q-M)=75 n(Q+M)=90
+REC B5r2.counts.FRW.-1-11: tflag=0: n(Q-M)=75 n(Q+M)=90 ; tflag=1: n(Q-M)=75 n(Q+M)=90
+REC B5r2.counts.SCH.+1+10: tflag=0: n(Q-M)=105 n(Q+M)=95 ; tflag=1: n(Q-M)=105 n(Q+M)=95
+REC B5r2.counts.SCH.+1+11: tflag=0: n(Q-M)=105 n(Q+M)=95 ; tflag=1: n(Q-M)=105 n(Q+M)=95
+REC B5r2.counts.SCH.+1-10: tflag=0: n(Q-M)=105 n(Q+M)=95 ; tflag=1: n(Q-M)=105 n(Q+M)=95
+REC B5r2.counts.SCH.+1-11: tflag=0: n(Q-M)=105 n(Q+M)=95 ; tflag=1: n(Q-M)=105 n(Q+M)=95
+REC B5r2.counts.SCH.-1+10: tflag=0: n(Q-M)=95 n(Q+M)=105 ; tflag=1: n(Q-M)=95 n(Q+M)=105
+REC B5r2.counts.SCH.-1+11: tflag=0: n(Q-M)=95 n(Q+M)=105 ; tflag=1: n(Q-M)=95 n(Q+M)=105
+REC B5r2.counts.SCH.-1-10: tflag=0: n(Q-M)=95 n(Q+M)=105 ; tflag=1: n(Q-M)=95 n(Q+M)=105
+REC B5r2.counts.SCH.-1-11: tflag=0: n(Q-M)=95 n(Q+M)=105 ; tflag=1: n(Q-M)=95 n(Q+M)=105
+REC B5r2.counts.KAS.+1+10: tflag=0: n(Q-M)=86 n(Q+M)=71 ; tflag=1: n(Q-M)=86 n(Q+M)=71
+REC B5r2.counts.KAS.+1+11: tflag=0: n(Q-M)=86 n(Q+M)=71 ; tflag=1: n(Q-M)=86 n(Q+M)=71
+REC B5r2.counts.KAS.+1-10: tflag=0: n(Q-M)=86 n(Q+M)=71 ; tflag=1: n(Q-M)=86 n(Q+M)=71
+REC B5r2.counts.KAS.+1-11: tflag=0: n(Q-M)=86 n(Q+M)=71 ; tflag=1: n(Q-M)=86 n(Q+M)=71
+REC B5r2.counts.KAS.-1+10: tflag=0: n(Q-M)=71 n(Q+M)=86 ; tflag=1: n(Q-M)=71 n(Q+M)=86
+REC B5r2.counts.KAS.-1+11: tflag=0: n(Q-M)=71 n(Q+M)=86 ; tflag=1: n(Q-M)=71 n(Q+M)=86
+REC B5r2.counts.KAS.-1-10: tflag=0: n(Q-M)=71 n(Q+M)=86 ; tflag=1: n(Q-M)=71 n(Q+M)=86
+REC B5r2.counts.KAS.-1-11: tflag=0: n(Q-M)=71 n(Q+M)=86 ; tflag=1: n(Q-M)=71 n(Q+M)=86
+PASS B5r2.symbol-untouched-all-cells  t_a-adjoined bracket keeps the principal symbol on all 32 cells (4 frames x 8 assignments; F4-gamma sweep widened to the full frame list, repaired model)
+PASS B5r2.defect-nonzero-all-cells  Q-M and Q+M defects are nonzero on all 32 cells for tflag=0 and tflag=1: the bounded negative (iii) is stable under the repaired t_a adjacency on the full four-frame list, and the adjoining t_a sentence is scoped to this sweep (r1: 4 cells, two of eight, contaminated model)
+SUMMARY 132B-r2: 20/20 PASS
+RC=0
