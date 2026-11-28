@@ -1,0 +1,21 @@
+=== case Kasner
+PASS Kasner:A0 [S,D]=eta D (exact, all u)
+PASS Kasner:A0 [D_a,D_b] vertical (T=0, F=0)
+PASS Kasner:A0 vertical = 1/2 Rh S with Rh = -Riem (sR=-1 derived)  ratios={-1}
+PASS Kasner:A1 [S_cd, Lam] = 0 (u=1)
+PASS Kasner:A2 Q Lam in span{D,S} at u=1
+PASS Kasner:A2 Q = Nt^a Nt_a formula (D and S components, sR=-1)
+PASS Kasner:A3 tooth sR=+1 rejected
+PASS Kasner:A3 M-reading (D: Lap+Ric, S: 0) rejected  Ric=0 (rejection via S-output / L)
+REC Kasner D-out=[1/48, -9179/288, 29/720, 43/3072] S-out={(0, 1): 9319/6912, (0, 2): 1/240, (0, 3): 85/9216, (1, 2): 1/36, (2, 3): 71/1152}
+=== case Kasner[L=0]
+PASS Kasner[L=0]:A0 [S,D]=eta D (exact, all u)
+PASS Kasner[L=0]:A0 [D_a,D_b] vertical (T=0, F=0)
+PASS Kasner[L=0]:A0 vertical = 1/2 Rh S with Rh = -Riem (sR=-1 derived)  ratios={-1}
+PASS Kasner[L=0]:A1 [S_cd, Lam] = 0 (u=1)
+PASS Kasner[L=0]:A2 Q Lam in span{D,S} at u=1
+PASS Kasner[L=0]:A2 Q = Nt^a Nt_a formula (D and S components, sR=-1)
+PASS Kasner[L=0]:A3 tooth sR=+1 rejected
+PASS Kasner[L=0]:A3 M-reading (D: Lap+Ric, S: 0) rejected  Ric=0 (rejection via S-output / L)
+REC Kasner[L=0] D-out=[1/48, 7/288, 1/80, 43/3072] S-out={(0, 1): -1/216, (0, 2): -1/960, (0, 3): 85/9216, (1, 2): 1/36, (2, 3): 17/1152}
+SUMMARY 133A: 16/16 PASS

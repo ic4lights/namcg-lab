@@ -1,0 +1,18 @@
+G0 PRE pinned: OK sha1=0e873a20772ebb26557995e7197096466e6d1934 bytes=890522
+G0b D ledger label present verbatim (status sentence matches it)
+C1 payload CRLF/no-BOM/ends CRLF CRLF: OK bytes=6324 lines=29 sha1=0a102925ddb42ade6bafc8e576586a55e1ac6648
+G2 one scoped status sentence, no closure/process tokens: OK
+G1 anchor unique: OK
+G3 refs resolve: OK ['ass:frame-lock', 'ass:local-lorentz', 'ass:nondeg', 'eq:appA-a0', 'eq:appA-a2', 'eq:christoffel', 'eq:riemann']
+GUARD-FIRED C2-duplicate-anchor: anchor count 2 != 1
+GUARD-FIRED C3-fake-ref: undefined refs ['eq:nope133']
+GUARD-FIRED C4-lf: bare LF
+GUARD-FIRED C5-status-twice: status sentence count != 1
+GUARD-FIRED C6-forbidden: forbidden token 'DERIVED'
+GUARD-FIRED C7-kept-dropped: kept substring changed: '\\mathsf R_{ab}{}^{ae}=-\\mathrm'
+GUARD-FIRED C8-size: POST size != PRE + payload
+G4 kept substrings unchanged: OK (3)
+JOIN bytes before anchor: b'L.\r\n\r\n'
+PRE  sha1=0e873a20772ebb26557995e7197096466e6d1934 sha256=41a8fd0cd11e668a07dbc55e244b269b61e351dcec2564e32cacc51d64410d63 bytes=890522
+POST sha1=9f171930e3ef7a8cdbce335fffd83eb493334bf3 sha256=b888a64e3b87eea7fa9e2c656c9df40fc0da9193044e23be568c73ffb1afaf7f bytes=896846 delta=6324 payload=6324
+G5 live appH untouched: OK

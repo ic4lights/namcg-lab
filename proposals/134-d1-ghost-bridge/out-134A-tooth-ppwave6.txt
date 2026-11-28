@@ -1,0 +1,2 @@
+ppwave  bivector-map rank=2  hol' dims by derivative order [2, 2, 2]  so(g)-valued=True  expected=6  FAIL
+SOME-FAIL

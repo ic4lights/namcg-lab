@@ -1,0 +1,8 @@
+trees built under C:\Users\redgi\AppData\Local\Temp\build133; appH bytes ctrl=890522 splice=896846 delta=6324
+ctrl pass1 rc=0 pass2 rc=0
+splice pass1 rc=0 pass2 rc=0
+ctrl/pass2.log: boxes=1 overfull>2pt=0 max=1.22pt undef=0 mult=0 pages=['450']
+splice/pass2.log: boxes=1 overfull>2pt=0 max=1.22pt undef=0 mult=0 pages=['452']
+ctrl probe 'connection laplacian' hits=0 (line-wrap-normalised)
+splice probe 'connection laplacian' hits=1 (line-wrap-normalised)
+CERT-DONE

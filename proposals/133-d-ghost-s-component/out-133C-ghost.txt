@@ -1,0 +1,16 @@
+=== S2xR2
+PASS S2xR2: ghost principal symbol g^{mu nu} 1
+PASS S2xR2: ghost+phi tr E_G = 0  trE=0 R=2
+PASS S2xR2: a1(Q) + a1(phi) = 5R/3 + R/6
+PASS S2xR2: tooth tr E_G(M) = R differs (R != 0)
+=== FLRW
+PASS FLRW: ghost principal symbol g^{mu nu} 1
+PASS FLRW: ghost+phi tr E_G = 0  trE=0 R=336/25
+PASS FLRW: a1(Q) + a1(phi) = 5R/3 + R/6
+PASS FLRW: tooth tr E_G(M) = R differs (R != 0)
+=== S2xR2-euclid
+PASS S2xR2-euclid: ghost principal symbol g^{mu nu} 1
+PASS S2xR2-euclid: ghost+phi tr E_G = 0  trE=0 R=2
+PASS S2xR2-euclid: a1(Q) + a1(phi) = 5R/3 + R/6
+PASS S2xR2-euclid: tooth tr E_G(M) = R differs (R != 0)
+SUMMARY 133C[ghost]: 12/12 PASS

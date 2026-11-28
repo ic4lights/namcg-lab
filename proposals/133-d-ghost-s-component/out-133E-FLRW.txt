@@ -1,0 +1,15 @@
+=== FLRW
+PASS FLRW:E1 h_ac = Nabla_a xi_c + lam_ac
+PASS FLRW:E2 G2 = 1/2 M xi (harmonic row is the supplied ghost)  G2=[-112/25, 14/25, 396/125, 43/100]  M/2=[-112/25, 14/25, 396/125, 43/100]
+PASS FLRW:E3 tooth: background-gauge row (Lap-Ric)/2 != M/2 (Ric != 0)
+=== FLRW[xi=0]
+PASS FLRW[xi=0]:E1 h_ac = Nabla_a xi_c + lam_ac
+PASS FLRW[xi=0]:E2 G2 = 1/2 M xi (harmonic row is the supplied ghost)  G2=[0, 0, 0, 0]  M/2=[0, 0, 0, 0]
+PASS FLRW:E2 G2 independent of lam (xi = 0 gives G2 = 0)
+PASS FLRW:E2 G1 at xi = 0 equals lam_ac (identity block)
+=== FLRW[lam=0]
+PASS FLRW[lam=0]:E1 h_ac = Nabla_a xi_c + lam_ac
+PASS FLRW[lam=0]:E2 G2 = 1/2 M xi (harmonic row is the supplied ghost)  G2=[-112/25, 14/25, 396/125, 43/100]  M/2=[-112/25, 14/25, 396/125, 43/100]
+PASS FLRW[lam=0]:E3 tooth: background-gauge row (Lap-Ric)/2 != M/2 (Ric != 0)
+PASS FLRW:E3 tooth: lam = 0 leaves G1 = Nabla_[a xi_c] != 0
+SUMMARY 133E[FLRW]: 11/11 PASS

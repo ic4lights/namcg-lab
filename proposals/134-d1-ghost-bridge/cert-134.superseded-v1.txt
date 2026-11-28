@@ -1,0 +1,14 @@
+trees built under C:\Users\redgi\AppData\Local\Temp\build134; appH bytes ctrl=897124 splice=905756 delta=8632; splice appH sha1=aef97dde3590cc95272aec9e068b6348cc8be056 (pinned POST)
+ctrl rc pdflatex/bibtex/pdflatex/pdflatex = [0, 0, 0, 0]
+ctrl bibtex warnings=0 errors=[]
+splice rc pdflatex/bibtex/pdflatex/pdflatex = [0, 0, 0, 0]
+splice bibtex warnings=0 errors=[]
+ctrl/final log: boxes=1 overfull>2pt=0 max=1.22pt undef=0 mult=0 pages=['452']
+splice/final log: boxes=1 overfull>2pt=0 max=1.22pt undef=0 mult=0 pages=['454']
+ctrl bbl has AmbroseSinger1953/KobayashiNomizu1963/InonuWigner1953: [False, False, False]
+ctrl probe 'holonomy sheet' hits=0 (line-wrap-normalised)
+ctrl probe 'multiplicity space that commutes' hits=0 (line-wrap-normalised)
+splice bbl has AmbroseSinger1953/KobayashiNomizu1963/InonuWigner1953: [True, True, True]
+splice probe 'holonomy sheet' hits=1 (line-wrap-normalised)
+splice probe 'multiplicity space that commutes' hits=1 (line-wrap-normalised)
+CERT-DONE

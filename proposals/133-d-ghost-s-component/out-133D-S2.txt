@@ -1,0 +1,19 @@
+=== S2xR2
+PASS S2xR2:D1 K linear algebraic in A at the point
+PASS S2xR2:D2 tr K = 11 R  trK=22 R=2
+PASS S2xR2:D4 tooth: undressed label gives tr K != 11 R  trK=0
+PASS S2xR2:D1 control: K independent of derivatives of A (order zero)
+PASS S2xR2:D3 al-sector principal symbol g^{mu nu} 1
+Traceback (most recent call last):
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\133-d-ghost-s-component\verify_133D_fluct_trace.py", line 158, in <module>
+    run("S2xR2", tet_S2, LOR, pt_S2)
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\133-d-ghost-s-component\verify_133D_fluct_trace.py", line 142, in run
+    trE = sp.simplify(gilkey_trE(aa, bb, G, pt))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\133-d-ghost-s-component\verify_133C_gilkey_extract.py", line 176, in gilkey_trE
+    w = [sum((g[m, nu] * (a[nu] + Gcon[nu] * sp.eye(n)) for nu in range(4)), sp.zeros(n, n)) / 2 for m in range(4)]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\133-d-ghost-s-component\verify_133C_gilkey_extract.py", line 176, in <listcomp>
+    w = [sum((g[m, nu] * (a[nu] + Gcon[nu] * sp.eye(n)) for nu in range(4)), sp.zeros(n, n)) / 2 for m in range(4)]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'MutableDenseMatrix'

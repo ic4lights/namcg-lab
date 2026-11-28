@@ -1,0 +1,11 @@
+=== case FLRW
+PASS FLRW:A0 [S,D]=eta D (exact, all u)
+PASS FLRW:A0 [D_a,D_b] vertical (T=0, F=0)
+PASS FLRW:A0 vertical = 1/2 Rh S with Rh = -Riem (sR=-1 derived)  ratios={-1}
+PASS FLRW:A1 [S_cd, Lam] = 0 (u=1)
+PASS FLRW:A2 Q Lam in span{D,S} at u=1
+PASS FLRW:A2 Q = Nt^a Nt_a formula (D and S components, sR=-1)
+PASS FLRW:A3 tooth sR=+1 rejected
+PASS FLRW:A3 M-reading (D: Lap+Ric, S: 0) rejected  Ric!=0
+REC FLRW D-out=[-96/25, 18/5, -1112/375, -119/50] S-out={(0, 1): 84/125, (0, 2): 2768/625, (0, 3): 598/125, (1, 2): 64/125, (1, 3): -12/25, (2, 3): -492/125}
+SUMMARY 133A: 8/8 PASS

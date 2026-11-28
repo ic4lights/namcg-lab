@@ -1,0 +1,24 @@
+[Saved by orchestrator verbatim from gatekeeper pass-2 reply; gatekeeper is read-only.]
+GK134 REPRO PASS 2/2 (round 1, ordinal 60). All runs in scratch (copies of scripts).
+Script sha1 (match proposal table): A 6eebd2c8948e32f6bf96e464463c98f89588c137, B 41252def6b95b0fb7633da21767d3756e90bf7c0,
+  C ce8fdee786457100bb165bea5721879186bcfffe, D 3576f4dea1fa5ade5eee13bdb6ee9b86efb96421. Scripts print to stdout only.
+Re-runs vs recorded (CR-stripped diff):
+  A all 2 == out-134A.txt (ALL-PASS; schw/kasner/ds/flrw/flrw2 [6,6,6], s2r2/s2r2e [1,1,1], ppwave [2,2,2], flat [0,0,0])
+  A teeth: ppwave 2 6 == out-134A-tooth-ppwave6 (SOME-FAIL); schw 1 2 == out-134A-tooth-schw2 (SOME-FAIL)
+  B == out-134B.txt (ALL-PASS, 8 PASS lines)
+  C default == out-134C.txt; C seed 7 == out-134C-seed7.txt; C seed 2026 (own off-default) ALL-PASS, same lines
+  D l=1 == out-134D.txt; D l=7/3 == out-134D-l73.txt; D l=11/5 (own off-default) ALL-PASS, dim Lie = 10, s = [-1]
+Own mutations (must fail):
+  A: s2r2 2 6 -> FAIL / SOME-FAIL (correct)
+  C: Xso = ei*A replaced by Xso = A -> so(3,1) row FAIL, SOME-FAIL (correct; proves seed-driven z,A live)
+Pins:
+  live appH sha1 a665da404d156f078c1f494c7ef5d0edcedce0d1 = PRE (897124 B); anchor count 1; join b'NAL.\r\n\r\n'
+  payload-134.tex sha1 643fdae60334b5d4fad56d9284079c9507aa0f91, 8696 B; hygiene clean; ends CRLF CRLF
+  canonical splice POST 7cfdb9b5bbe4819bef95d63e77cfe51b2d7ac731, 905820 B, delta 8696; equals appH-spliced-134.tex
+  new cite keys absent from appH and bib/namcg.bib (117 keys, 0 duplicates)
+  bib/namcg.bib PRE 9c4077c07a897fdc3a61e374dcdfd1b6c35d02f3, 37463 B, CRLF, unmodified vs HEAD, last entry Frenkel2023EdgeModes
+  bib-134-new.bib 1e3f0f995c04c0f8aa280f852d706d7eb2da8d6a, 841 B, CRLF, ASCII
+  reference bib POST (PRE + CRLF + bib-134-new): 144d0d9b36aa1737a0dd84af5510c4c3ce602294, 38306 B (informational; r2 pins its own)
+Cert: r1 cert-134.txt covers superseded bytes; no bib pins (R1). Gatekeeper compile cert DEFERRED to r2.
+Repro findings: R1 minor (bib pins missing), R2 minor (C seed not visible in output). No mismatches. No repo writes.
+REPRO-PASS: complete

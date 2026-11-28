@@ -1,0 +1,23 @@
+G0 PRE pinned: OK sha1=a665da404d156f078c1f494c7ef5d0edcedce0d1 bytes=897124
+G0b D ledger label present verbatim (status sentence matches it)
+C1 payload CRLF/no-BOM/ASCII/no trailing ws/ends CRLF CRLF: OK bytes=8696 lines=26 sha1=643fdae60334b5d4fad56d9284079c9507aa0f91
+G2 one scoped status sentence closing the block, no closure/process tokens: OK
+G1 anchor unique: OK
+G3 refs resolve: OK ['ass:aux-metric', 'ass:frame-lock', 'ass:local-lorentz', 'ass:lorentzian', 'ass:nondeg', 'ch:vierbein-emergence', 'eq:Smatrix']
+G3b cites resolve: OK ['AmbroseSinger1953', 'InonuWigner1953', 'KobayashiNomizu1963'] ; new keys ['AmbroseSinger1953', 'KobayashiNomizu1963', 'InonuWigner1953'] ; bib-134-new.bib sha1=1e3f0f995c04c0f8aa280f852d706d7eb2da8d6a
+GUARD-FIRED C2-duplicate-anchor: anchor count 2 != 1
+GUARD-FIRED C3-fake-ref: undefined refs ['eq:nope134']
+GUARD-FIRED C3b-fake-cite: unresolved cite keys ['Nope134']
+GUARD-FIRED C3c-dup-key: new bib keys already present ['HanadaKawaiKimura2006']
+GUARD-FIRED C4-lf: bare LF
+GUARD-FIRED C4b-nonascii: non-ASCII byte
+GUARD-FIRED C5-status-twice: status sentence count != 1
+GUARD-FIRED C6-forbidden: forbidden token 'DERIVED'
+GUARD-FIRED C7-kept-dropped: kept substring changed: 'the background-gauge ghost, th'
+GUARD-FIRED C8-size: POST size != PRE + payload
+G4 kept substrings unchanged: OK (3)
+JOIN bytes before anchor: b'NAL.\r\n\r\n'
+PRE  sha1=a665da404d156f078c1f494c7ef5d0edcedce0d1 sha256=f782299f6c3347d321f577a1ed0c31fb2c70843950d026801f7d5bd0da5912fa bytes=897124
+POST sha1=7cfdb9b5bbe4819bef95d63e77cfe51b2d7ac731 sha256=8dd70a4ae67fcff29c72ca7cd16d2dbe89c46c3dfd244f250537876d3433e879 bytes=905820 delta=8696 payload=8696
+PAYLOAD sha1=643fdae60334b5d4fad56d9284079c9507aa0f91 sha256=b67d5d7898007f67e3c95d89ede1a4b4522745ebf42350690321156e1efa73ec
+G5 live appH untouched: OK

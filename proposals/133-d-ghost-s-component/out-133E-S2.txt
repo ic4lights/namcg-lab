@@ -1,0 +1,15 @@
+=== S2
+PASS S2:E1 h_ac = Nabla_a xi_c + lam_ac
+PASS S2:E2 G2 = 1/2 M xi (harmonic row is the supplied ghost)  G2=[0, sqrt(3)/18, 3/5, pi**2/27 + 4/9 + sqrt(3)*pi/9]  M/2=[0, sqrt(3)/18, 3/5, pi**2/27 + 4/9 + sqrt(3)*pi/9]
+PASS S2:E3 tooth: background-gauge row (Lap-Ric)/2 != M/2 (Ric != 0)
+=== S2[xi=0]
+PASS S2[xi=0]:E1 h_ac = Nabla_a xi_c + lam_ac
+PASS S2[xi=0]:E2 G2 = 1/2 M xi (harmonic row is the supplied ghost)  G2=[0, 0, 0, 0]  M/2=[0, 0, 0, 0]
+PASS S2:E2 G2 independent of lam (xi = 0 gives G2 = 0)
+PASS S2:E2 G1 at xi = 0 equals lam_ac (identity block)
+=== S2[lam=0]
+PASS S2[lam=0]:E1 h_ac = Nabla_a xi_c + lam_ac
+PASS S2[lam=0]:E2 G2 = 1/2 M xi (harmonic row is the supplied ghost)  G2=[0, sqrt(3)/18, 3/5, pi**2/27 + 4/9 + sqrt(3)*pi/9]  M/2=[0, sqrt(3)/18, 3/5, pi**2/27 + 4/9 + sqrt(3)*pi/9]
+PASS S2[lam=0]:E3 tooth: background-gauge row (Lap-Ric)/2 != M/2 (Ric != 0)
+PASS S2:E3 tooth: lam = 0 leaves G1 = Nabla_[a xi_c] != 0
+SUMMARY 133E[S2]: 11/11 PASS

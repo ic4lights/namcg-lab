@@ -1,0 +1,96 @@
+GATEKEEPER 133 (D.ghost-S-component) r1 -- SPLIT PASS 1/3 (MATH) journal
+date 2026-11-28; live appH sha1 0e873a20772ebb26557995e7197096466e6d1934 (= PRE, verified)
+source reading: digest + targeted reads (no def/assumption/scope/status change in payload -> no full scan; re-checked below)
+
+[J1] proposal-r1.md read in full; payload-133.tex identical to the LaTeX block (to be byte-checked in pass 2).
+[J2] Live context read in full: appH L766-806 (D ledger label + Missing step), L1616-1636 (first-order class, matrix
+     equation, L1630 identification R_ab^{ae}=-Ric_b^e), L1742 (finite-N obstruction), L1744 (item 132 para), L3242
+     (F Alternate-scope M spec, "curvature-squared coefficients of the vector ghost ... are not evaluated"), appA L60-100
+     (a0=tr1, a1=tr(R/6-E), a2 with 1/180(Riem2-Ric2+5/2R2)+E2/2-RE/6+F2/12).
+     D label verbatim: "Status: OPEN. Priority: CRITICAL PATH. Completion: PROGRAMME CONDITIONAL. Reduced-scope result:
+     D2, imposed local Lorentz symmetry, supports only a scope-limited Presentation-B model; D remains OPEN and the
+     matrix-derived criterion is unmet."
+[J3] Hand re-derivations (independent of 133 scripts):
+  (i) s_R: SO(3) frame bundle of unit S^2, B1=L1, B2=+/-L2, S_12=sigma*L3 fixed by relation 1; in every orientation /
+      bracket-sign choice [D1,D2] = -S_12 => R_12^{12} = -1 vs eq:riemann R^{12}_{12}=+1 => s_R=-1. CONFIRMED.
+      Consistent with L1630 and with item 132's statement that the identification sign is s_R=-1.
+  (ii) [D_a, xi^b D_b] = (D_a xi^b) D_b + xi^b (1/2) R_ab^{cd} S_cd ; [D_a,(1/2)lam^{cd}S_cd] = (1/2)(D_a lam)S - lam^c_a D_c
+      (also matches L1624 printed identity). Hence L_{D_a} = nabla_a + C_a on invariant first-order operators, outer
+      index handled by equivariance lemma; Q = g^{ab} Nt_a Nt_b, Bochner form, E=0. Expansion
+      Q = nabla^2 + 2C^a nabla_a + (nabla^a C_a) + C^a C_a reproduces every term of the payload display:
+      2C^a nabla_a lam -> +2 nabla_a lam^{ae}; 2C^a nabla_a xi -> 2(nabla^a xi^b)R_ab^{cd}; (nabla C)xi -> xi^b nabla^a R_ab^{cd};
+      C^aC_a|TM = R_ab^{ae} xi^b = -Ric xi ; C^aC_a|L2 = lam^{ab} R_ab^{cd}. CONFIRMED.
+      Note: ghost op of L1624 is [X^a,[X_a,.]] = -Q (X=iD); overall sign immaterial for det/weights. NIT only.
+  (iv) [B_a - iA_a, X] = [B_a,X] + i X(A_a) (function), [D_a,f]=B_a f: vector->function only; heat semigroup of a
+      block-triangular operator is block-triangular => heat trace / zeta det factorises exactly. CONFIRMED.
+  (v) delta D_a = -[D_a,Lambda]; D-component -(nabla_a xi^c - lam^c_a) D_c => h_ac = nabla_a xi_c + lam_ac (lam antisym).
+      h_(ac) lam-free. G2 = 1/2(nabla^2 xi_c + nabla^a nabla_c xi_a) - 1/2 nabla_c div xi = 1/2(nabla^2 xi_c + Ric_cb xi^b)
+      using [nabla_a,nabla_c]xi^a = Ric_bc xi^b (eq:riemann conv, sphere Ric>0). FP = [[M/2,0],[nabla_[a xi_c],1_6]].
+      det = det(M/2)det(1). CONFIRMED (this is the standard symmetric-vierbein + de Donder result; new content is only
+      that the class's matrix gauge transformations realise it).
+[J4] Independent pointwise check (gatekeeper script, scratchpad only, NOT in repo: gk133_hk.py; exact rationals, random
+     algebraic curvature = sums of Kulkarni-Nomizu products, 6 samples x 3 unknowns, eta = Euclid and (-,+,+,+)):
+     - Curv of Nt = Om_LC + [C_a,C_b] (+nabla C, TM->L2 only): TM rows (TM->TM and L2->TM) vanish identically: TRUE both sigs.
+     - C^aC_a: TM block = -Ric, no TM<->L2 order-zero mixing: TRUE.
+     - L2 block of Q alone: a1 = 0: TRUE.
+     - 180 a2 fits (residual 0, both signatures): Q (-35,20,25); M (-11,86,40); L2 block (66,-6,-15). ALL MATCH payload.
+       Hence diff (-90,-60,0) and (E4,C2,R2)=(120,-210,-50) (hand). a0 10/4/6, a1 5R/3 = 10R/6 = 4R/6+R: hand CONFIRMED.
+       Vector Hodge block (-11,86,-20) consistent with standard vector-ghost value (recalled; not in payload).
+[J5] Class honesty (focus 1): payload sentence 1 states the finite-N class (anti-Hermitian S, S-bracket retained) admits
+     only S=D=0 (L1742) so the ghost realises nothing there, and moves explicitly to "the unitary realisation at N=infinity".
+     L1742 itself records that a unitary realisation requires N=infinity, and L1616 is that class on L2(Z) with Z, A as
+     data of the class and the frame read off the operators. Supplied background = class data, as already in L1616-1636.
+     No metric made fundamental; emergence unchanged. Relaxation is STATED, not silent. OK.
+     No definition/assumption/scope/status passage changed -> no protocol-3(c) full scan required. Confirmed.
+[J6] Overclaim (focus 3): strongest sentence "(v)... within the class the supplied operator M is the Faddeev--Popov
+     operator of the matrix gauge transformations; in the matrix background gauge it is not" is scoped by "In this gauge"
+     and by the Scope sentence (N=inf, supplied background, LC data, S-invariant first-order ghosts, tree level, no
+     gauge-fixed fluctuation operator, class not selected, not shown to reproduce Presentation B, supplied ghost of the
+     locked block NOT thereby derived, ass:frame-lock/nondeg/local-lorentz not discharged). Status sentence
+     "Problem~D remains OPEN, CRITICAL PATH and PROGRAMME CONDITIONAL" matches the D label (OPEN / CRITICAL PATH /
+     PROGRAMME CONDITIONAL). No a1-equality => det equality inference (payload explicitly says a0,a2 differ). OK.
+[J7] Collisions (focus 4): L1630 sign agrees (R_ab^{ae} = -R^{ae}_{ab} = -Ric_b^e). L1636 "not shown to reproduce
+     Presentation B" repeated, not contradicted. L1742 cited correctly. Item 132 (L1744) consistent: it already names
+     s_R=-1 as the identification sign; payload decides it in-class, not a correction. L3242: see m2.
+[J8] Number provenance (rule 7): 10, 4, 6, 5/3, the three a2 triples, 90/60, 1/2, 1_6 all follow from eq:appA-a0..a2 and the
+     displayed operators; independently re-derived (J4). No unsourced number.
+[J9] Generic-frame runs: out-133A-generic empty, out-133E-generic 1 PASS (E1) so far. Payload background list = S2xR2 (both
+     sigs), flat Friedmann, Kasner, + Schwarzschild for (v) only; generic frame not named. Claim of non-dependence HOLDS.
+     out-133C-ghost now 12/12 incl. S2xR2-euclid (proposal text stale "running" - record only).
+
+FINDINGS
+ m1 MINOR  payload (iii)-(v), first use of M. M is never defined in the payload; the same section's FP-determinants
+           paragraph (appH L1214-1226) uses M / det M(Phi) for the pointwise Lorentz ghost map, and (v) invokes that
+           paragraph in the very sentence that names "the supplied operator M". Notational collision. Fix (no new
+           physics): at first use write "the ghost operator \(M\) specified in Section~\ref{sec:status-F}"
+           (sec:status-F label exists; item 132 points there the same way). Needs regenerated hashes + recert.
+ m2 MINOR  cross-section staleness, appH L3242 (F Alternate-scope): "the curvature-squared coefficients of the vector
+           ghost (...eq:appA-a2 on the tangent bundle) are not evaluated, so W_C and delta_W are not fixed". After
+           insertion the D section prints 180 a2(M) = (-11,86,40) as a pointwise identity. Not a logical contradiction
+           (L3242 records its own truncation; continuation still unfixed; W_C also needs other blocks) but a reader-facing
+           inconsistency. Required: orchestrator records F.ghost-a2-curvature as partly supplied by the D-section value
+           and the L3242 clause as a pending F-package wording update (disjoint-chain rule makes deferral legitimate);
+           optionally a payload clause stating the values are not used in the Section F sector data. Pass 3 decides.
+ m3 MINOR  payload sentence before (i): "The following hold exactly and were checked in exact arithmetic on S2xR2 in
+           both signatures, on the flat-sliced Friedmann background and on Kasner." Coverage is not uniform: (iii) is a
+           pointwise random-tensor identity (qualified later), (iv) has no script (structural two-line argument,
+           correct - J3), (v) has no Euclidean run but adds Schwarzschild. Fix: "(i) and (ii) hold exactly and were
+           checked ...", leaving (iii)/(v) with their own coverage clauses and (iv) as an argument.
+ m4 MINOR  (ii) "the vector block of the preceding paragraph is not an invariant subspace": item 132's block is A.D with
+           bare frame derivations on the base, not xi^H on Z. Smallest fix: "its bundle counterpart xi^a D_a of the
+           vector block of the preceding paragraph". (Borderline NIT.)
+ n1 NIT    payload Q = sum eta^aa[D_a,[D_a,.]] vs L1624 "background-gauge ghost operator ... [X^a,[X_a,.]]" = -Q with
+           X=iD. Sign immaterial; optional "(up to the sign of \(\hat X_a=\mathrm i\mathbb D_a\))" as L1742 does.
+ n2 NIT    consecutive D-section paragraphs (item 132, item 133) close with near-identical status clauses; precedent in
+           the section (L1636, L1742) and each paragraph needs its own scoped closer per CLAUDE.md. Acceptable.
+ n3 NIT    proposal reproduction-status text says out-133C euclid "running"; it is now 12/12 PASS. Bookkeeping only.
+ Not a finding: (v) is the standard symmetric-vierbein + de Donder FP structure; its novelty is only that the class's
+           matrix gauge transformations (L1624) realise it. Payload does not claim novelty. Significance: bounded,
+           consequential sub-lemma for the D1 ghost specification (ch17 order item 1) plus decisions of child edges
+           D.ghost-derived-sR (s_R=-1, in-class) and D.ghost-order0-completion (inert, in-class). No BREAKTHROUGH
+           (premises: class not selected, supplied background, no Presentation-B bridge). No label change. Milestone: none.
+
+TALLY: BLOCKING 0 | MAJOR 0 | MINOR 4 | NIT 3
+PROVISIONAL PROGRESS: first (round 1). Provisional direction: ACCEPT WITH REQUIRED REVISIONS (m1, m3 text fixes needing
+recert; m2 bookkeeping), core mathematics sound. Pass 2 (repro + cert) should PROCEED.
+MATH-PASS: complete

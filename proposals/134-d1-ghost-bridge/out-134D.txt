@@ -1,0 +1,6 @@
+(1) [S_cd, D_a] = eta_ad D_c - eta_ac D_d : PASS
+(2) [D_a, D_b] = s l^-2 S_ab with one sign s = [-1] : PASS
+(3) dim Lie(D_0..D_3) = 10 (so(4,1) has 10) at l = 1 : PASS
+(4) flat point: dim Lie(P_0..P_3) = 4 (no Lorentz generator generated) : PASS
+(5) [D_a,D_b] -> 0 as l -> infinity, (1) l-independent : PASS
+ALL-PASS

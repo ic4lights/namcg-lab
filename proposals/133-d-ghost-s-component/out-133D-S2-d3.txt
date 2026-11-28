@@ -1,0 +1,4 @@
+=== S2xR2
+PASS S2xR2:D3 al-sector principal symbol g^{mu nu} 1
+PASS S2xR2:D3 al-sector tr E_G = -2R  trE=-4
+SUMMARY 133D[S2]: 2/2 PASS

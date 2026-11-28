@@ -1,0 +1,54 @@
+GATEKEEPER 133 (D.ghost-S-component) r1 -- SPLIT PASS 2/3 (REPRO) journal
+date 2026-11-28; scratch dir %TEMP%\gk133repro (outside repo); PYTHONDONTWRITEBYTECODE=1
+[R0] scripts inspected: no file writes (only reads of sibling verify_133A/133C sources). Generic-frame runs skipped per instruction; researcher background python (pid 42158) left alone.
+[R1] HYGIENE/SPLICE (independent python, read-only):
+     live appH sha1 0e873a20772ebb26557995e7197096466e6d1934 (890522 B) = PRE: MATCH.
+     anchor '\section{Problem E: signature}' count = 1: MATCH; bytes before anchor b'NAL.\r\n\r\n' (end of D section).
+     payload-133.tex sha1 0a102925ddb42ade6bafc8e576586a55e1ac6648, 6324 B: MATCH; == payload-133-src.tex; no BOM;
+       bare LF 0, bare CR 0, ends CRLF CRLF; ASCII only; no tabs; no trailing whitespace; text identical to proposal block.
+     canonical splice replace(anchor, payload+anchor, 1): POST sha1 9f171930e3ef7a8cdbce335fffd83eb493334bf3,
+       896846 B, delta 6324 = payload: MATCH; == appH-spliced-133.tex.
+     labels: ass:frame-lock, ass:local-lorentz, ass:nondeg, eq:appA-a0, eq:appA-a2, eq:christoffel, eq:riemann
+       (generator G3); sec:status-F exists once (appH L2008) for the m1 fix.
+     COMPILE CERT: DEFERRED to r2 (m1/m3 change payload bytes; existing cert-133.txt certifies the superseded r1 bytes
+       only: ctrl/splice rc 0, overfull>2pt 0, undef 0, mult 0, pages 450->452). Not rebuilt now.
+[R2] RE-RUNS (outputs in %TEMP%\gk133repro, compared CR-stripped against out-133*.txt):
+     133A S2      16/16 PASS  IDENTICAL to out-133A-S2.txt (ratios {-1})
+     133A euclid   8/8  PASS  IDENTICAL to out-133A-euclid.txt
+     133B         24/24 PASS  IDENTICAL to out-133B.txt (Q [-35,20,25]; M [-11,86,40]; L2 [66,-6,-15]; diff [-90,-60,0];
+                              E4/C2/R2 120/-210/-50; kappa {-1})
+     133E S2      11/11 PASS  IDENTICAL to out-133E-S2.txt
+     133E Kasner  11/11 PASS  IDENTICAL to out-133E-Kasner.txt
+[R3] OFF-DEFAULT:
+     133B rng seed 1331 -> 2027 (new random algebraic curvatures): 24/24 PASS, every 180*a2 triple and REC line identical
+       -> coefficients are seed-invariant (as pointwise identities must be).
+     133A S2 at moved point (t,z,th,ph)=(-2/7,3/4,pi/4,5/3): 16/16 PASS, ratios {-1}.
+[R4] MUTATION / TEETH:
+     133B with M endomorphism sign flipped (EM=-Ric -> +Ric, i.e. Lap-Ric read as M): B3 FAILS in both signatures
+       (a1(M)=a1(Q) no longer holds), M triple becomes [-11,86,-20] (Hodge 1-form value), 22/24 -> teeth confirmed;
+       the payload's (+40) R^2 entry and a1 equality are sign-sensitive and correctly asserted.
+     (first attempt of this mutant raised TypeError from my own edit 'unary + Matrix'; fixed, re-run; not a script issue)
+     133A FLRW     8/8  PASS  IDENTICAL to out-133A-FLRW.txt
+     133A Kasner  16/16 PASS  IDENTICAL to out-133A-Kasner.txt (Ricci-flat; M-rejection via S-output)
+     133D S2       6/6  PASS  (D1, D2 trK=22=11R, D4 tooth trK=0, D1 control, D3 symbol, D3 trE=-4=-2R). Stored
+                              out-133D-S2.txt ends in the pre-fix traceback; current script now runs D3 cleanly in one
+                              pass, consistent with out-133D-S2-d3.txt. In-folder only (not in payload).
+     MUTATION 133E de Donder trace coefficient 1/2 -> 1 on FLRW: E2 FAILS (G2=[-32/5,-2/5,...] vs M/2=[-112/25,14/25,...])
+       -> the harmonic-row identification G2 = M xi/2 is sensitive to the gauge-condition coefficient: teeth confirmed.
+     133E FLRW    11/11 PASS  IDENTICAL to out-133E-FLRW.txt
+     MUTATION 133A Q-formula vector row '+2 div lam' -> '-2 div lam' on FLRW: A2 Q-formula FAILS (7/8) -> the payload's
+       +2 nabla_a lam^{ae} coefficient is pinned by the bundle computation: teeth confirmed.
+     OFF-DEFAULT 133E FLRW with scale factor A(t)=2+t^3/3 (default 1+t^2) at point (3/7,-2/5,5/9,7/4): 11/11 PASS,
+       G2 = M xi/2 exactly with new non-trivial rationals -> (v) not an artefact of the default background/point.
+     133E Schw    11/11 PASS  IDENTICAL to out-133E-Schw.txt (m=1, r=9/2)
+     133C ghost   12/12 PASS  IDENTICAL to out-133C-ghost.txt (S2xR2 trE=0 R=2; FLRW trE=0 R=336/25; S2xR2-euclid trE=0 R=2)
+       -> the proposal's "Euclidean case still running" note is stale (n3): it is complete and reproduced.
+[R5] SUMMARY: every named-background run reproduced byte-identically (CR-stripped) except 133D-S2, which now passes 6/6
+     in one run where the stored file ends in the documented pre-fix traceback (D is in-folder only). 4 mutations all
+     bite (B M-sign, E de Donder coefficient, A +2 div lam; plus the scripts' own sR=+1 and M-reading teeth reproduce).
+     2 off-default parameter runs (B seed, E FLRW A(t)/point) and 1 off-default point (A S2) pass with unchanged
+     invariants. Generic-frame runs not re-run (not named by payload). No repo file written except this journal;
+     no __pycache__ created (PYTHONDONTWRITEBYTECODE=1). Compile cert DEFERRED to r2.
+     REPRO findings: none blocking/major. Bookkeeping: n3 (stale 'running' note for 133C-euclid; also 133A/133E generic
+     still not complete, correctly not relied on); out-133D-S2.txt should be regenerated to the clean 6/6 run (nit).
+REPRO-PASS: complete

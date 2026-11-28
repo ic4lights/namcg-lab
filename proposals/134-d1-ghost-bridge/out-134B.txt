@@ -1,0 +1,9 @@
+rotation th(y0,y3): E_1 = (box th) D_2 - (dth.dth) D_1, E_2 = -(box th) D_1 - (dth.dth) D_2, E_0 = E_3 = 0; div D = 0; [D_0,D_1] != 0 : PASS
+boost chi(y2,y3): E_0 = (lap chi) D_1 + |grad chi|^2 D_0, E_1 = (lap chi) D_0 + |grad chi|^2 D_1, E_2 = E_3 = 0; div D = 0; [D_3,D_0] != 0 : PASS
+instance th = y3^2/2 + y3          : box th = 1, dth.dth = y3**2 + 2*y3 + 1 -> E = 0 is False (expected False) : PASS
+instance th = (y0 - y3)^2 (null)   : box th = 0, dth.dth = 0 -> E = 0 is True (expected True) : PASS
+instance chi = y3^3/3 + y2*y3/2  : lap = 2*y3, |grad|^2 = y2**2/4 + y2*y3**2 + y3**4 + y3**2/4 -> E != 0 : PASS
+bundle rotation generic profile: sign +1 -> ([D,D]=0, E=0) = (False, False) ; sign -1 -> (True, True) : PASS
+bundle boost    generic profile: sign +1 -> ([D,D]=0, E=0) = (False, False) ; sign -1 -> (True, True) : PASS
+constant k control: [D,D] = 0 and E = 0 : PASS
+ALL-PASS

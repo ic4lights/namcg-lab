@@ -2387,3 +2387,66 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
 - Note: old dataset contained a summary row claiming "resolving Problems A through J" - a false claim now
   removed from the public record. NO manuscript file touched; NO status label involved (dataset mirrors the
   ledger); this ledger + scratch/ + reports/ only.
+## 2026-11-28 ORCH - item 132 D.ghost-matrix-match: INTEGRATED ORDINAL 58 (bounded negative + conditional)
+- Problem: D (OPEN, CRITICAL PATH, PROGRAMME CONDITIONAL - unchanged). Folder proposals/132-d-ghost-vector-block/.
+- Claim: on S2/flat FLRW/Schwarzschild/Kasner frames with D_a=e_a (opt. t_a), F=0, Levi-Civita, the ghost
+  double bracket matches the supplied M at principal-symbol level, the Ricci re-entry is s_R*Ric under the
+  pinned eta-weighted summation convention, and the bare A*D vector block is NOT M as a full operator for any
+  tested sign/frame (defect localised to the S-valued ghost component and the order-zero completion A_a, F!=0).
+- Rounds: 2 (r1 ACCEPT WITH REQUIRED REVISIONS, 2 blocking + 2 major; r2 ACCEPT | none | none, split review
+  math/repro+cert/verdict; 3 optional NITs not applied). Protocol 3(a) full scan for ordinal 58:
+  reports/full-scan-2026-11-27.md (zero drift, no collisions); next mandatory full scan at ordinal 63.
+- Proved: symbol agreement (computational, 4 frames); trace identity Sum_b R_bxba = Ric_xa + 2 Sum_{eta_bb=-1}
+  R_bxba; Clifford weighted uniformity 12 gamma_b. Bounded no-go (M2-class record, exact class above):
+  non-realisation of M by the bare ghost block. Open avenues (2a): (1) adjoin S-valued ghost component;
+  (2) order-zero completion A_a, F!=0; (3) derived s_R.
+- Integration: uncommitted (author to commit); appH PRE b4be25b7 -> POST 0e873a20 (890522 B); backup
+  scratch/backup-appH-pre-132.tex; build_check PASS 450 pp, 0 undef/mult, max overfull 1.22pt.
+- Milestone: none. Earlier PRIOR-CLAIM-ERROR candidate vs L1630 NOT upheld (convention pin).
+## 2026-11-28 ORCH - item 133 D.ghost-S-component r1: ACCEPT WITH REQUIRED REVISIONS (split review)
+- Folder proposals/133-d-ghost-s-component/. Problem D (labels unchanged). Class: first-order equivariant,
+  N=infinity unitary fibres on supplied background frame bundle (finite-N item-126 class vacuous).
+- r1 review-r1.md: 0 blocking, 0 major, 4 minor (m1 define M via sec:status-F; m2 F L3242 a2 "not
+  evaluated" bookkeeping; m3 narrow coverage sentence; m4 bundle counterpart wording), 4 nits; recert in r2.
+- m2 bookkeeping (orchestrator): frontier edge F.ghost-a2-curvature partly supplied by D-section a2(M) once
+  133 integrates; L3242 clause queued as pending wording update for the next F package.
+- Within class: D.ghost-derived-sR decided (s_R=-1); D.ghost-order0-completion decided negative (inert).
+- r2 dispatched to researcher.
+## 2026-11-28 ORCH - item 133 D.ghost-S-component: INTEGRATED ORDINAL 59 (conditional sub-lemma + bounded no-gos)
+- Problem D (OPEN, CRITICAL PATH, PROGRAMME CONDITIONAL - unchanged). Rounds 2: r1 AWRR (4 minor), r2 ACCEPT|none|none.
+- Class: first-order equivariant ghosts, N=infinity unitary fibres, frame bundle of a SUPPLIED background,
+  Levi-Civita data, T=F=0 (finite-N item-126 class vacuous: S=D=0).
+- Established in class: (i) s_R=-1 forced (D.ghost-derived-sR decided); (ii) background-gauge ghost Q is a
+  Bochner Laplacian of nabla+C with E=0, S-valued component required for closure; (iii) Q != M (a0 10 vs 4,
+  a1 = 5R/3 equal, a2 differ); (iv) order-zero completion A_a, F!=0 inert (bounded no-go, D.ghost-order0-
+  completion decided negative). Conditional: (v) symmetric-frame + harmonic gauge: det FP = det(M/2)*const,
+  S-component a pointwise Lorentz ghost. NOT established: class selection by matrix integral, bridge to
+  Presentation B (L1636), derivation of the supplied ghost, discharge of ass:frame-lock/nondeg/local-lorentz.
+- Integration: uncommitted (author to commit); appH 0e873a20 -> a665da40 (897124 B); backup
+  scratch/backup-appH-pre-133.tex; build_check PASS 452 pp, 0 undef/mult, max overfull 1.22pt.
+- Pending F wording (m2): appH L3242 "curvature-squared coefficients ... not evaluated" now coexists with the
+  D-section a2(M) table (payload says a2 entries unused by F) - queue for the next F package.
+- Milestone: none. Next ranked (review): class gauge-fixed fluctuation operator + one-loop sector sum.
+## 2026-11-28 ORCH - item 134 D1.lorentz + D.ghost-bridge-presB r1: ACCEPT WITH REQUIRED REVISIONS
+- Folder proposals/134-d1-ghost-bridge/. Problem D (labels unchanged). Split review (math journal + repro
+  journal saved by orchestrator; gatekeeper read-only). 0 blocking, 2 major (M1 K "constant along P(z)";
+  M2 "fibre generated / irreducible on all of Z / no added multiplicity" overstatements), 5 minor + 2 repro
+  minors (R1 bib pins; R2 seed fingerprint). Compile cert (incl. bibtex + 3 new bib entries) deferred to r2.
+- Classification (do NOT use the proposal headline wording, m5): conditional sub-lemma within the class,
+  A and background supplied; bounded flat-point obstruction (fibre multiplicity not generated); IW
+  contraction Lie-algebra only. r2 dispatched.
+- Process note: researcher ran taskkill on one python.exe (PID 28788) without checking the process list;
+  item 133's generic 133E run stopped at 7 PASS (13:54) - possibly that process. 133 payload did not depend on it.
+## 2026-11-28 ORCH - item 134 D1.lorentz + D.ghost-bridge-presB: INTEGRATED ORDINAL 60
+- Problem D (OPEN, CRITICAL PATH, PROGRAMME CONDITIONAL - unchanged). Rounds 2 (r1 AWRR 2 major wording; r2 ACCEPT|none|none).
+- Classification: conditional sub-lemma within the class, A and background supplied (N=infinity unitary,
+  T=F=0, Levi-Civita, simply connected supplied base): commutant in A = functions constant on holonomy sheets
+  (trivial iff full holonomy, Hol closed); generated algebra contains hol' and lies in hol; K fibre-invariant
+  iff hol in so(eta) (structure group Hol in O(3,1); Weyl counterexample); on full-holonomy backgrounds the
+  six S_cd are generated by the matrices over A. Bounded obstruction (H1-H6): at the flat point the fibre
+  multiplicity is not generated and must be supplied. IW contraction: Lie-algebra level only.
+- Integration: uncommitted (author to commit); appH a665da40 -> 598ed1dc (906238 B), bib 9c4077c0 -> 144d0d9b
+  (+3 entries AmbroseSinger1953, KobayashiNomizu1963 [contents not independently verified], InonuWigner1953);
+  backups scratch/backup-appH-pre-134.tex, scratch/backup-bib-pre-134.bib; build_check PASS 454 pp, 0 undef/mult, max overfull 1.22pt.
+- Milestone: none. Next avenues (review-r1): operator-level contraction/continuity selection of flat fibre
+  (track commutant in A); matrix-integral weight of the two flat realisations; torsionful full-holonomy.

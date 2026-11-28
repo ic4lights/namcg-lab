@@ -1,0 +1,8 @@
+=== S2xR2
+PASS S2xR2:D1 K linear algebraic in A at the point
+PASS S2xR2:D2 tr K = 11 R  trK=22 R=2
+PASS S2xR2:D4 tooth: undressed label gives tr K != 11 R  trK=0
+PASS S2xR2:D1 control: K independent of derivatives of A (order zero)
+PASS S2xR2:D3 al-sector principal symbol g^{mu nu} 1
+PASS S2xR2:D3 al-sector tr E_G = -2R  trE=-4
+SUMMARY 133D[S2]: 6/6 PASS

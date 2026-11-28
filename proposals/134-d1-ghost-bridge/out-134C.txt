@@ -1,0 +1,7 @@
+generator so(3,1)   : X eta^-1 + eta^-1 X^T = 0 is True  ; dK/ds|0 = 0 is True  ; PASS
+generator dilation  : X eta^-1 + eta^-1 X^T = 0 is False ; dK/ds|0 = 0 is False ; PASS
+generator generic   : X eta^-1 + eta^-1 X^T = 0 is False ; dK/ds|0 = 0 is False ; PASS
+finite: boost leaves K, dilation by 2 gives 4K : PASS
+Levi-Civita (B=0) : curvature outside so(g) = False ; tr R(d_t,d_x) = 0 (4 dB_tx = 0) ; PASS
+Weyl B = x dt     : curvature outside so(g) = True  ; tr R(d_t,d_x) = -4 (4 dB_tx = -4) ; PASS
+ALL-PASS

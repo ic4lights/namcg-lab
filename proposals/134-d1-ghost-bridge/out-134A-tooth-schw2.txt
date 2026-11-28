@@ -1,0 +1,2 @@
+schw    bivector-map rank=6  hol' dims by derivative order [6, 6]  so(g)-valued=True  expected=2  FAIL
+SOME-FAIL

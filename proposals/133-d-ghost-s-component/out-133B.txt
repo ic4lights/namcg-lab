@@ -1,0 +1,31 @@
+=== signature euclid
+PASS euclid:B1 Om~ maps E into Lambda^2 only (Bianchi)
+PASS euclid:B2 C^a C_a = 133A order-zero diagonal terms (E(-Q)=0)
+PASS euclid:B3 a1(Q)=5R/3=a1(M), a1(L2)=0, a1(Lap-Ric)=-R/3
+PASS euclid:B4 fit exact for Q  180*a2 = [-35, 20, 25] (Riem2, Ric2, R2)
+PASS euclid:B4 fit exact for M  180*a2 = [-11, 86, 40] (Riem2, Ric2, R2)
+PASS euclid:B4 fit exact for L2  180*a2 = [66, -6, -15] (Riem2, Ric2, R2)
+PASS euclid:B4 fit exact for H1  180*a2 = [-11, 86, -20] (Riem2, Ric2, R2)
+PASS euclid:B4 fit exact for scal  180*a2 = [1, -1, 5/2] (Riem2, Ric2, R2)
+PASS euclid:B4 fit exact for Qnooff  180*a2 = [55, 80, -35] (Riem2, Ric2, R2)
+REC euclid 180*[a2(Q)-a2(M)-a2(L2)] (Riem2,Ric2,R2) = [-90, -60, 0]
+REC euclid same in (E4, Weyl2, R2) basis: 180*x=120 180*y=-210 180*w=-50
+PASS euclid:B4 a2(Q) != a2(M)+a2(L2) (no heat-kernel factorisation with L2)
+PASS euclid:B5 tooth: bare blocks without C have a1 = -R/3 != 5R/3
+=== signature lorentz
+PASS lorentz:B1 Om~ maps E into Lambda^2 only (Bianchi)
+PASS lorentz:B2 C^a C_a = 133A order-zero diagonal terms (E(-Q)=0)
+PASS lorentz:B3 a1(Q)=5R/3=a1(M), a1(L2)=0, a1(Lap-Ric)=-R/3
+PASS lorentz:B4 fit exact for Q  180*a2 = [-35, 20, 25] (Riem2, Ric2, R2)
+PASS lorentz:B4 fit exact for M  180*a2 = [-11, 86, 40] (Riem2, Ric2, R2)
+PASS lorentz:B4 fit exact for L2  180*a2 = [66, -6, -15] (Riem2, Ric2, R2)
+PASS lorentz:B4 fit exact for H1  180*a2 = [-11, 86, -20] (Riem2, Ric2, R2)
+PASS lorentz:B4 fit exact for scal  180*a2 = [1, -1, 5/2] (Riem2, Ric2, R2)
+PASS lorentz:B4 fit exact for Qnooff  180*a2 = [55, 80, -35] (Riem2, Ric2, R2)
+REC lorentz 180*[a2(Q)-a2(M)-a2(L2)] (Riem2,Ric2,R2) = [-90, -60, 0]
+REC lorentz same in (E4, Weyl2, R2) basis: 180*x=120 180*y=-210 180*w=-50
+PASS lorentz:B4 a2(Q) != a2(M)+a2(L2) (no heat-kernel factorisation with L2)
+PASS lorentz:B5 tooth: bare blocks without C have a1 = -R/3 != 5R/3
+PASS B6 Gauss-Bonnet calibration: unique kappa for all samples  kappa={-1}
+PASS B5 tooth sR=+1 breaks B1 (TM block of Om~ non-zero)
+SUMMARY 133B: 24/24 PASS

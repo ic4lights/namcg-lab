@@ -1,0 +1,10 @@
+schw    bivector-map rank=6  hol' dims by derivative order [6, 6, 6]  so(g)-valued=True  expected=6  PASS
+kasner  bivector-map rank=6  hol' dims by derivative order [6, 6, 6]  so(g)-valued=True  expected=6  PASS
+ds      bivector-map rank=6  hol' dims by derivative order [6, 6, 6]  so(g)-valued=True  expected=6  PASS
+flrw    bivector-map rank=6  hol' dims by derivative order [6, 6, 6]  so(g)-valued=True  expected=6  PASS
+flrw2   bivector-map rank=6  hol' dims by derivative order [6, 6, 6]  so(g)-valued=True  expected=6  PASS
+s2r2    bivector-map rank=1  hol' dims by derivative order [1, 1, 1]  so(g)-valued=True  expected=1  PASS
+s2r2e   bivector-map rank=1  hol' dims by derivative order [1, 1, 1]  so(g)-valued=True  expected=1  PASS
+ppwave  bivector-map rank=2  hol' dims by derivative order [2, 2, 2]  so(g)-valued=True  expected=2  PASS
+flat    bivector-map rank=0  hol' dims by derivative order [0, 0, 0]  so(g)-valued=True  expected=0  PASS
+ALL-PASS
