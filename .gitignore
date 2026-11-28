@@ -20,4 +20,5 @@ scratch/
 
 strata.ps1
 settings.local.json
-settings.local.json2
+settings.local.json.*
+
