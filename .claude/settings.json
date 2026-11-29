@@ -36,8 +36,20 @@
       "Bash(git clean:*)",
       "Bash(git merge:*)",
       "Bash(git rebase:*)",
-      "Bash(rm -rf:*)",
-      "Edit(.claude/hooks/**)"
+      "Bash(rm -rf:*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard.py\""
+          }
+        ]
+      }
     ]
   }
 }

@@ -121,6 +121,10 @@ changed files show full content. Typical digest size: ~10KB (vs ~52KB full). A f
    central equations**; do not rely on the researcher's characterization, and re-derivation stays mandatory -
    the pack accelerates verification, it never replaces it. Write your own check where it adds information
    (state what each check covers; symbolic output is not a proof).
+   Re-run the shared-tooling lines (author-approved 2026-11-29): `python scripts/payload_kit.py selftest`, the
+   proposal's generator, and `python scripts/payload_kit.py cert ...` for the spliced files. Compare SHA-1 and
+   byte counts with the pack. A DEAD control, `CERT FAIL` or hash mismatch is blocking. The kit checks mechanics
+   only and never substitutes for the re-derivation.
 4. Check algebra, calculus, signs, factors, units, dimensions, limits, boundary conditions, normalization
    conventions, regulator dependence, metric signature `(−,+,+,+)`.
 5. Verify every implication follows from the stated assumptions. Look for hidden assumptions, circularity,
@@ -135,6 +139,10 @@ changed files show full content. Typical digest size: ~10KB (vs ~52KB full). A f
 8. Literature: verify cited works exist and support the attributed claim (fetch arXiv/DOI). Do not invent
    citations or claim unchecked literature was checked; mark inaccessible evidence "not independently verified" and
    do not approve on that basis.
+   For every new or changed BibTeX entry run `python scripts/citecheck.py <file.bib> [KEY]`. `MISMATCH` and
+   `NOT-FOUND` are blocking until resolved; `NO-IDENTIFIER` or `NETWORK-ERROR` means "not independently verified"
+   unless you checked the record by hand. `VERIFIED` covers existence and metadata only: whether the work supports
+   the attributed claim is still yours to read.
 9. If evidence is insufficient, abstain (`NEEDS EVIDENCE`) rather than guess.
 
 ## Claim-type distinctions (mandatory)

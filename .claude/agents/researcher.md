@@ -150,6 +150,19 @@ so the gatekeeper can re-run it. For every central equation include a **reproduc
 command (interpreter, script path) and the expected invariant output (identity, sign, coefficient, limit value)
 so the gatekeeper can reproduce mechanically before re-deriving. Tool output is not a proof; give the reasoning.
 
+**Shared tooling (author-approved 2026-11-29).** Build manuscript payloads with `scripts/payload_kit.py`:
+`check_payload` (hygiene guards, each with an injected positive control that must fire), `splice_before` /
+`replace_once` / `append_bib` (exactly-once anchors, byte accounting, POST recomputed by slicing) and
+`python scripts/payload_kit.py cert <scratch-outside-repo> <repo-path>=<spliced-file> ...` (out-of-repo compile
+certificate). Your generator then only pins PRE, loads the payload source and calls the kit. If a package needs a
+guard the kit lacks, add it in the proposal's own script with its own positive control. Paste the kit's
+`payload guards` / `CTRL-*` / `PRE` / `INS` / `POST` / `CERT` lines into the reproduction pack. Before relying on
+a definition, assumption or equation, run `python scripts/label_index.py <label>` to list every use site, and read
+the ones bearing on your claim in full (an index entry is a place to read, not evidence). For a new or changed
+BibTeX entry run `python scripts/citecheck.py <file.bib> [KEY]` and paste its line; `VERIFIED` means the record
+exists and matches, not that the work supports the claim. The kit checks mechanics only: parameter coverage,
+off-default values and counterexample teeth for the mathematics stay your job.
+
 Classify each important statement: established identity/derivation; conditional result; phenomenological input or
 fit; conjecture/mechanism; unresolved microscopic/dynamical/continuum step.
 

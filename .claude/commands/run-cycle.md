@@ -224,6 +224,14 @@ file reads; only full scan when protocol requires (5th item, milestone, definiti
 Save its full reply verbatim to `proposals/NNN-slug/review-rK.md`. Parse the first line
 (`VERDICT | MILESTONE | FLAGS`).
 
+**c'. Blind second gatekeeper on high-stakes ACCEPTs (author-approved 2026-11-29).** If the verdict is `ACCEPT`
+and `FLAGS` contain `BREAKTHROUGH` or `LABEL-CHANGE-PROPOSED`, or the milestone code is M1, task a second, fresh
+`gatekeeper` with the proposal path, round and digest status only. Do not pass the first review or name its
+verdict. Save its reply verbatim as `proposals/NNN-slug/review-rK-blind.md`. It is advisory and never replaces
+`review-rK.md`. If it is not `ACCEPT`, or it raises a blocking finding the first review lacks, do not integrate:
+record both reviews in the ledger and stop for the author. If it agrees, continue with (d) on the first verdict.
+It counts toward neither `--items` nor `--rounds`.
+
 **d. Branch on the verdict.**
 - **Research Decision Branch**: Any verdict whose `FLAGS` contain `RESEARCHER-DECISION` (and no `AUTHOR-DECISION`, `LABEL-CHANGE-PROPOSED`, or `PRIOR-CLAIM-ERROR`): treat as `ACCEPT WITH REQUIRED REVISIONS`; increment `K += 1`; task the researcher with the proposal and review paths; counts toward `--rounds`.
 - `ACCEPT WITH REQUIRED REVISIONS`, `REJECT` (with a stated smallest correction) or `NEEDS EVIDENCE` that the

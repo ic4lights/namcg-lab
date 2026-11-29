@@ -90,6 +90,10 @@ party who can approve a merge.
   `git restore -- namcg-book7.pdf`, and runs `git diff --check`. `latexmk` is known to fail here.
 - Keep sympy/Python verification scripts under `scratch/` (git-ignored) or inside the proposal folder so the
   gatekeeper can re-run them. Symbolic output is a check, not a proof.
+- Shared tooling (author-approved 2026-11-29): `scripts/payload_kit.py` (payload guards with positive controls,
+  canonical splice, out-of-repo compile certificate; `selftest`), `scripts/label_index.py` (label definition and
+  use sites -> `scratch/label-index.md`), `scripts/citecheck.py` (BibTeX record vs Crossref/arXiv; sends
+  identifiers only). They check mechanics and records, never mathematics or support for a claim.
 
 ## Source reading (token-efficient protocol)
 
