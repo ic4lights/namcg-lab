@@ -1,0 +1,98 @@
+# Full-scan pass S3 of 3 (protocol 3(a), ordinal 63): appH L2841-4259, manifest, book-level checks, item-137 collision sweep
+(Gatekeeper journal; saved by the orchestrator, the gatekeeper being read-only.)
+
+appH L2841-4259 read IN FULL, gap-free, zero drift. No status/priority/completion-label change, no closure-by-scope, no MAJOR in range. S2 flag on L3337 CONFIRMED independently. Item 137 makes no live sentence false. 29/29 non-appH manifest files byte-identical to 84acd03.
+Structural fact: appH L2841-4259 is byte-identical to 84acd03 L2736-4154 (+105); only appH hunks since 84acd03 are L519, L527-566, L1784ff. Items 132-136 affect this range only via staleness.
+
+## Hashes
+Start appH 2ec9de7d8bfc50958bd0c263f109155c411f77a8, 917,766 B, 4,259 lines, HEAD b9811c0; end identical. insert-r1.tex 9dddff46c7a41610cafeb50d9a26653557850c00.
+
+## Chunk tiling (gap-free, each <24 KB, awk line prefixes)
+2841-2904 | 2905-2941 | 2942-2999 | 3000-3058 | 3059-3115 | 3116-3156 | 3157-3198 | 3199-3255 | 3256-3314 | 3315-3391 | 3392-3489 | 3490-3499 | 3500-3511 | 3512-3521 | 3522-3533 | 3534-3576 | 3577-3800 | 3801-4005 | 4005-4259.
+Context also read: L300-336, L548-568, L1806-1822. Landmarks: G L3339, H L3550, I L3676, J L3821, N L3985, "What this appendix does not do" L4252.
+
+## New findings (all pre-existing text unchanged since 84acd03, except 1)
+1. FLAG CONFIRMED - L3337 (sec:status-F Alternate-scope paragraph) stale: "the curvature-squared coefficients of the vector ghost (the connection-curvature terms of Equation~\eqref{eq:appA-a2} on the tangent bundle) are not evaluated". Independent check with -M=-(nabla^2+E), E=Ric: 180a_2 = tr[Riem^2 - Ric^2 + 5/2 R^2 + 30RE + 90E^2 + 15 Omega Omega], tr1=4, trE=R, trE^2=Ric^2, tr Omega^2=-Riem^2: Riem^2 4-15=-11; Ric^2 -4+90=86; R^2 10+30=40, reproducing item 133 L1813 "M on vectors". L1808 says this is "the ghost operator M specified in Section~\ref{sec:status-F}"; L1817 only says "not used". Consequence clause "so W_C and delta_W are not fixed for the truncation" stays true. Smallest fix: replace "are not evaluated, so" with "are not used here (they are recorded as pointwise identities, with the continuation not fixed, in Section~\ref{sec:status-D}), so". Via pipeline.
+2. MINOR - L3506 uncited attribution "the real-graph presentation calculus of Kuriki and Numata specialised to this rank-one law"; no \cite, no bib entry (rules 6, 7). Add verified citation or drop attribution.
+3. MINOR - L3542 process language + uncited named results: "this is the type-A$_{2}$ case of the Duistermaat--Heckman--Kostant density formula, whose proof in the literature we have not independently verified"; HC/IZ and DHK named without citation. Suggest "... density formula (not independently verified here)" with a verified citation, or drop.
+4. MINOR - L3532 (repeated L3534) normalisation slip: with d_i=G_ii/tau, constraint Sum d_i=1, text says "Sum_i d_i = tau"; displayed P_2 = Sum lambda_j^2 - 2(lambda_i-lambda_j)^2 sin^2 cos^2 correct in unnormalised lambda, needs 1/tau^2 for d. No conclusion depends on it.
+5. NIT - bare-text math: "n>0" L3496; "U(q)", "q coincident copies", "factor f" L3492; "N=3200", "finite-N" L3498; title "D=3" L3542.
+6. NIT - L3348 "The boundary functional of Chapter~12" hard-coded (mapping correct; \ref{ch:hbev} used at L3446); not in 11-27 register.
+7. NIT - double blanks L3455-3456, L4171-4172; no blank line between L4141 and \paragraph at L4142.
+8. NIT - L3530 endpoint order: configurations listed in reverse order to the endpoints; values correct (5/8, 1/2, width re-checked).
+Sweeps: labels sec:status-G,-H,-I,-J,-N,-not; duplicates book-wide 0; 59 ref keys each with one label; 26 cite keys present (existence not verified). Spot recomputes: MI=2-ln6=0.2082405; rho2=5/8, 1/2; (-11,86,40).
+(b) No closure-by-scope/overstatement: G "CLOSED CONDITIONALLY under the stated boundary entropy; derivation ... is OPEN" matches ch17 L475; L3335 and L3514 explicitly scoped.
+
+## Carried register (current lines)
+- N closers present: L4138, L4141, L4187, L4247, L4249-4250 ("Remains Assumption~\ref{ass:EFT-a2}."); also L3258, L3331, L3333, L3335, L3337.
+- Author-queue phrase "not of finite-N matrix measures at large;" persists L4138.
+- Dollar-math: only L3542 uses $...$, persists. 11-27 L3439 partner now L3544 uses \(...\); residue spacing NIT "i.e. normalized" (should be "i.e.\ ").
+- "Chapter~17" hard-code persists L3667 (mapping correct).
+- 1D-power hedge persists L3786-3787 ("\cite{Cardy2013MI}; its leading power for NAMCG cores is an assumption."), identical to 84acd03 L3681-3682.
+- Edge-entropy emph-block closer uniformity (now L3458-3486, pattern to L3544) persists: blocks at L3476 and L3486 have no closer; cluster closer L3548 "Problem~G remains open and PROGRAMME CONDITIONAL".
+- "What this appendix does not do" L4252-4259 unchanged; negative statements only; refs resolve.
+- (c) 132-136 vs range: no contradiction; L3150, L3203 consistent with L303-329, L563; L4189ff consistent with L3337(v); only interaction is L3337 staleness.
+
+## Status sentences (verbatim)
+- G L3343-3346: "Status: OPEN. Priority: CRITICAL PATH. Completion: PROGRAMME CONDITIONAL. Reduced-scope results: G-model and G-external support at most a scope-limited model; G remains OPEN and neither satisfies the matrix-derived criterion."
+- G Status L3354-3358: "The mechanism is CLOSED CONDITIONALLY under the stated boundary entropy; derivation of the infrared entropy density and stationarity from the matrix theory is OPEN. A boundary-model or externally justified result is programme-conditional and supports only a scope-limited model."
+- H L3554-3556: "Status: OPEN. Priority: OPTIONAL within the phenomenological scope. Completion: PROGRAMME CONDITIONAL. The modular derivation of the interpolating function is not established."
+- I L3680-3682: "Status: OPEN. Priority: OPTIONAL falsifiable phenomenological extension; prerequisite only if drag is claimed as derived or predicted. Completion: PROGRAMME CONDITIONAL."
+- I Status L3816-3819: "Optional, not part of the matrix-derived completion criterion unless drag is claimed to be derived or predicted. Its absence does not kill the framework within a scope that treats the drag law as phenomenological."
+- J L3825-3827: "Status: OPEN. Priority: OPTIONAL within the stated ECG model. Completion: PROGRAMME CONDITIONAL. The reduced results do not derive singularity resolution from the matrix theory."
+- J Status L3978-3981: "Problem~J remains open because the reduction's relation to the full field equations and the cubic truncation and its matching to the matrix theory are not established."
+- N L3989-3990: "Status: OPEN. Priority: CRITICAL PATH for the matrix-derived label. Completion: PROGRAMME CONDITIONAL."
+- N Status L4249-4250: "Remains Assumption~\ref{ass:EFT-a2}."
+All match 11-27 at +105 (G 3238->3343, H 3449->3554, I 3575->3680, J 3720->3825, N 3884->3989).
+
+## Manifest (30 files; non-appH via git diff --quiet 84acd03 --)
+PASS appA-seeley-dewitt.tex 7d1dcd669169e172ed469b2fe88487d348f4f157
+PASS appB-modular.tex fcf75e5aa65e7f9661f4ab9b480fd8485a2eaf57
+PASS appC-integrator.tex 223e0c4694449e2dd152143c4c284d8e8e3b3e22
+PASS appD-empirical.tex 56f36208934f5ec06816b43c4ce7a7a250e4cf2b
+PASS appE-rar-bridge.tex 610044a67f19d5c1f5c40121b7b21698ed9137e6
+PASS appF-field-equation.tex 1628b18ac23b1059d0539daef8734c987ef462aa
+PASS appG-sector-entropy.tex 07a9bae1eb30d1f83eb8db3922d1c7d090e55d6c
+(appH-microscopic-proofs.tex 2ec9de7d8bfc50958bd0c263f109155c411f77a8: modified, read in full S1-S3)
+PASS appI-gaia-wide.tex 2034f9113aef1718421423912944efda576ae771
+PASS appJ-summary.tex 97d712d72c0ffeebd16a357b4421065ce8b4be4e
+PASS appK-endomorphism.tex cdb76d7187063a0348c3aecc020997c28649c4d7
+PASS appL-coupling.tex c50faba9167ea7901ad6dd3828a38614ff1aa584
+PASS ch01-geometrogenesis.tex d7c1ca4e4652856dada16d7fa89738763f14ab77
+PASS ch02-preliminaries.tex a3526d1fc2b9b617d2560d5c7ff68221b5c7e895
+PASS ch03-matrix-action.tex 97f4fd9c3ea626606767870ccb8d7a672147d0ac
+PASS ch04-vierbein-emergence.tex d97143034e45f34740cbec47217ac2615bf4f35a
+PASS ch05-lorentz-decomposition.tex eec2510729985aae7fc48614a434c466c6b485a9
+PASS ch06-entanglement-equilibrium.tex fa2221221e0c3ba7c8c1e1c22e38d11ac87af029
+PASS ch07-massless-tensor.tex 70e4b582fa14882cfe4321b7791684ac94a2b48d
+PASS ch08-heat-kernel.tex fe313f3480ca550f8d82fa8d2f1f38f002bdb2be
+PASS ch09-ultraviolet.tex 52edd2741aa7deaf610976b215966197660c94c0
+PASS ch10-lorentz-locking.tex cc39a5baa3d692fd97b01bb8ba81b061c57cc2c4
+PASS ch11-conservation.tex eaba42f96af5dfef63604da73c0d8622d8d46708
+PASS ch12-hbev.tex bcca5fda01b6a0d505aaf92413422e2247b89119
+PASS ch13-cores-galaxies.tex 5518b57e5f55e07325d8eb82c8a5a2b5b9863f98
+PASS ch14-dissipation.tex b01bd8322474cda0ccc6297fa4ce1b00ea1bce81
+PASS ch15-numerics.tex 724e3b4293db42d816125c8a3f8f10652b4c6a57
+PASS ch16-falsifiers.tex 81b2f23ed40d57bb478c0c021065f8afd3c8e0cb
+PASS ch17-agenda.tex 1a5fb39b47ff9e8eec0f7da349b1e048b1f764db
+PASS ch18-epilogue.tex f529a3690c924011463c8966791580a3f5c2b2f2
+29/29 PASS. git status: only appH modified under chapters/, bib/, namcg-book7.tex.
+
+## Book-level
+- Include order (namcg-book7.tex L118-153): ch01-ch17 L118-134; \appendix L136; appA-G, appI-L L137-147; appH L148 last; \backmatter L150; ch18 L153. Consistent with ordinal-57 decision.
+- Duplicate labels: 598 \label across chapters, 0 duplicates.
+- Status sweep: ledger sentences A L16-17, B L159, C L573, D L809, E L1853-1854, F L2106, G L3343, H L3554-3555, I L3680-3682, J L3825-3826, N L3989-3990; "CLOSED CONDITIONALLY" only L3354; ch17 status-word definitions L56-70, L475, L488, L675, L697-698; appJ L123. All match 11-27 after shifts. Zero label changes.
+- ch17 sec:ch17-done (L694-757) byte-identical to 84acd03; eight items A, B, C, D1, E, F, G-derived, N; D2 passage "Problem~D stays OPEN and CRITICAL PATH and the criterion of this section is not met."; H, I, J optional; consistent.
+- ch17 B passage L121-136 verbatim: "\paragraph{Problem B: entanglement equilibrium from the path integral.} \emph{CRITICAL PATH; OPEN.} The fixed-algebra first-law identity is established, but not the required stationarity. Assumption~\ref{ass:EE} is the physical engine of Theorem~\ref{thm:mT}. Derive \(\delta S_D=0\) at fixed volume as a Ward identity of the microscopic action~\eqref{eq:Smicro}, or of~\eqref{eq:Smatrix} after Problem~A, without importing Jacobson's hypothesis from a theory that already has a metric. A replica computation on small diamonds, with the polar vacuum as background, is the obvious route. A result that holds only for conformal fluctuations must be flagged as such, because the tensor block is not conformal. Closure requires fixed-volume variations of the tensor (non-conformal) block from the microscopic action, a specified map \(g^{(0)}\mapsto g\), and no use of an already-existing metric. A conformal-only derivation is a sub-case and leaves B OPEN."
+  Criterion item 2 (L707-710): "Problem~B is a lemma: Assumption~\ref{ass:EE} is no longer an assumption, fixed-volume variations include the non-conformal tensor block, and the derivation does not invoke Assumption~\ref{ass:dictionary}." Consistent with appH B ledger.
+
+## Item-137 collision: no live sentence becomes false
+- Anchor occurs once, L567.
+- Fermion gluing/extension: L312 "the choice of self-adjoint extension" (quasi-free-state / rotational-flow class); L305, L318 "do not derive ... the gluing"; L368, L385 fixed-state antiperiodic gluing "an imported prescription". Each scoped to its own class; 137's "Since Psi is a matrix, l is an integer and this gluing is not a choice" scoped to the 136 matrix-algebra replica; 137 keeps Friedrichs for l != 0 as a choice and states "They do not show that Tr rho_D^n of the matrix state is this replica". None false.
+- N_s+4n_D=14: only L329 and L563; 137 reproduces L329 in its replica and extends L563; both stay true. L436 (different table) untouched.
+- Spinor antiperiodicity: 137's "antiperiodic polar frame, of monodromy -e^{2 pi i n sigma}" quotes L308; graded-trace remark matches L310; Dirac +1/3 matches L303, L308, L314, L316. L3150, L3203 unaffected. No other file mentions antiperiodic gluing / fermion replicas / spin structure.
+- Mild reading note (no edit required): L565 (item 136) "they do not treat ... the Dirac sector" stays true of that paragraph's n_D=0 results; 137 placed immediately after supplies that sector.
+- Arithmetic spot checks vs live text: -d_n R_f|_1 = -1/12; 2R_f=(n^2-1)/(12n) (L308); n^2 nu^2=(l +- (n-1)/2)^2, orders |j/n +- 1/2|; c_A=-(N_s+2)/12+n_D/3=-N_tot/12; 4kappa_X - N_tot/4 = (14-N_s-4n_D)/4; (4-n_D)-(N_s+2)/4 same.
+
+## Process notes
+No background processes; no repository files written. A failed pipe redirect may have created an empty /tmp/_r outside the repository.

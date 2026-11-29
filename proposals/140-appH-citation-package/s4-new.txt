@@ -1,0 +1,1 @@
+\emph{Exact conditional diagonal law at \(D=3\).}

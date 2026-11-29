@@ -1,0 +1,1 @@
+the sum \(\nu_++\nu_-\) has no term of first order in \(n-1\) for any scale of the coupling

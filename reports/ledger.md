@@ -2450,3 +2450,80 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   backups scratch/backup-appH-pre-134.tex, scratch/backup-bib-pre-134.bib; build_check PASS 454 pp, 0 undef/mult, max overfull 1.22pt.
 - Milestone: none. Next avenues (review-r1): operator-level contraction/continuity selection of flat fibre
   (track commutant in A); matrix-integral weight of the two flat realisations; torsionful full-holonomy.
+## 2026-11-28 ORCH - adversary mode P pre-mortem (reports/adversary/adversary-P-20261128-1705.md): chains re-targeted
+- Findings 6: F1 PLAN-HAZARD (operator limit cannot select/generate fibre; J_l, scaling supplied), F2 ASSUMPTION-
+  COLLISION (dS members need bilinear term Ric=-mu^2 eta vs Ricci-flat flat point: different equations), F3 hazard
+  (Schw M->0 domain), F4 NO-GO-APPLIES bounded (finite-N Hermitian Lie-type condensates in D=4: bivector rank <=2),
+  F5 ASSUMPTION-COLLISION (theta2-pullback consumes incompatible central-Theta and state-induced classes),
+  F6 hazard (Theta^2 target may be star-product gauge).
+- Verdicts: no plausible derivation-grade positive on D1.flat-fibre-operator-limit or A.map.theta2-pullback-select.
+- Orchestrator decision (derivation-first, 2a qualification): both edges recorded and SKIPPED; chain 7 (D) PARKED
+  pending author direction after three conditional+bounded D integrations (58-60); A theta2 edge skipped pending
+  a defined input class (F4/F5). Next dispatch: B.jacobian (chain 3, disjoint), researcher to weigh.
+  F2/F5 collisions to be routed as follow-up proposals only if a later package consumes those classes.
+## 2026-11-28 ORCH - item 135 B.jacobian: INTEGRATED ORDINAL 61 (conditional sub-lemma + bounded no-go)
+- Problem B (OPEN, CRITICAL PATH, PROGRAMME CONDITIONAL - unchanged). Rounds 2 (r1 AWRR: 1 major stale 065
+  sentence, 5 minor; r2 ACCEPT|none|none). Folder proposals/135-b-jacobian/.
+- Established: d_eps S_D = c_1 - d_n c_n|_1 (deformation enters only via c_n, split insertion/Jacobian
+  irrelevant); at finite N every change of variables gives c_n=0 (dilation Jacobian M_n cancels by virial).
+  Conditional: Poincare converse (not established for eq:Smatrix); fibre-antisymmetric regulated Jacobians
+  vanish (self-adjoint real operators with cover domains); Weyl factor (1+2 sigma) at LUV^2 -> gap
+  (1+2 sigma_v) 2 Lambda_v^2/pi, zero only at degenerate sigma_v=-1/2. Bounded no-go: measure-Jacobian route
+  cannot supply -4 kappa_X in the two stated classes. 065 sentence L519 narrowed (S1 edit, gatekeeper-required).
+- Integration: uncommitted (author to commit); appH 598ed1dc -> d73c83ee (911946 B); backup
+  scratch/backup-appH-pre-135.tex; build_check PASS 456 pp, 0 undef/mult, max overfull 1.22pt.
+- Milestone: none. Next avenues: B.ncone-replica (top, positive-aimed); B.jacobian-derivative-anomaly;
+  large-N factorisation + saddle measure; edge sector selection.
+## 2026-11-28 ORCH - item 136 B.ncone-replica: INTEGRATED ORDINAL 62 (conditional sub-lemma + bounded negative)
+- Problem B (OPEN, CRITICAL PATH, PROGRAMME CONDITIONAL - unchanged). Rounds 2 (r1 AWRR split review: math
+  journal out-gk136-math-journal.txt, 2 major wording M1/M2, 4 minor, 2 nits; r2 ACCEPT|none|none). Folder
+  proposals/136-b-ncone-replica/.
+- Established (any lambda_m, N=inf weighted shift replica of the transverse algebra): sector Jacobi form; l=0
+  graph Laplacian with no link below m=0; connection coupling zero at l=0; Tr(Box phi)=0, constant exact zero
+  mode. Poisson limit: zero tip flux selects the signed Bessel branch mu=(1-n)/(2n), tip term (n-1)/(4n)
+  (analytic in n; removes the unregularised-cone branch ambiguity). Conditional: c_A=-N_tot/12 with no branch
+  dependence, shift -(N_s+2)/4 vs fixed-state, kappa_X enters only at O((n-1)^2); valid for s >> tip cell
+  (the LUV ~ Theta^{-1/2} cell-scale regime is stated untreated). Bounded negative: algebra-regulated tip does
+  not supply -4 kappa_X in this class; G_A=G_T only for N_s=14 (n_D=0 case of N_s+4n_D=14).
+- Repro: default ALL PASS byte-identical; gatekeeper off-default ALL PASS; gatekeeper mutation (phantom tip
+  link) FAILs C1/C2/C4 as expected.
+- Integration: uncommitted (author to commit); appH d73c83ee -> 2ec9de7d (917766 B); backup
+  scratch/backup-appH-pre-136.tex; build_check PASS 458 pp, 0 undef/mult, max overfull 1.22pt; digest refreshed.
+- Milestone: none. 5th integration of the run -> SME scout dispatched; next gatekeeper review (ordinal 63) is a
+  mandatory full scan. Next avenues: Tr rho_D^n = this replica (gating); cell-scale tip regime (Moyal/finite
+  cell); Dirac sector n_D>0; B.jacobian-derivative-anomaly; edge modes/measure.
+## 2026-11-29 ORCH - item 137 B.ncone-dirac-nD: INTEGRATED ORDINAL 63 (conditional sub-lemma + bounded negative)
+- Problem B (OPEN, CRITICAL PATH, PROGRAMME CONDITIONAL - unchanged). Rounds 2 (r1 AWRR: F1 blocking trailing
+  space in payload line 2 (would fail git diff --check), F2/F3 minor numerical wording, F5 proposal-text
+  overstatement on route (a); r2 ACCEPT|none|none). Folder proposals/137-b-ncone-dirac/.
+- Established (any lambda_m): D^2 = Box + spin term kappa=-+1/2, zero at l=0. Poisson limit within the 136
+  replica: perfect-square indices, integer l forces the antiperiodic gluing and the l=0 less singular
+  extension (both previously choices). Conditional: 2R_f=(n^2-1)/(12n) (0<n<3), Dirac area +1/3, gap
+  (14-N_s-4n_D)/4. Bounded negative: the Dirac sector supplies no tip term; -4 kappa_X not supplied in this
+  class; G_A=G_T iff N_s+4n_D=14 (content condition).
+- F5 note for the frontier: Z1/Z2 are NOT evidence against B.ncone-trrho-replica (the Z_n-invariant subalgebra
+  contains Y h(N) for all h>0; which coordinate matrix identifies Tr rho_D^n is open).
+- Mandatory 3(a) full scan at ordinal 63: COMPLETE (reports/full-scan-2026-11-28.md; journals
+  proposals/137-b-ncone-dirac/out-gk137-scan-S1..S3.txt). Zero label changes book-wide. Carried MAJOR#4
+  ("for all ten") WITHDRAWN as false positive (for the author; no edit). New/confirmed defects on integrated
+  text -> follow-up packages: (i) corrections, no new physics: MAJOR#5 SU(4) "4"->"1" (L2175-2177), stale
+  L3337 F ghost a_2 sentence (since item 133), item-134 holonomy qualifier L1843/L1845, item-136 nu_+ + nu_-
+  wording L561, L3532/L3534 normalisation; (ii) citations with SME-CONSULT: L3506 Kuriki-Numata, L3542 DHK/HC-IZ
+  and process language. Next mandatory full scan at ordinal 68.
+- Integration: uncommitted (author to commit); appH 2ec9de7d -> 2fcc0e50 (922635 B); backup
+  scratch/backup-appH-pre-137.tex; build 458 pp, 0 undef/mult, max overfull 1.22pt, chapters/bib diff-check
+  clean (one ledger EOL artifact from the 136 block fixed by LF-normalising that block); digest refreshed.
+- Milestone: none. Next: correction package (i) first (serialised: touches B L561), then B.ncone-trrho-replica.
+## 2026-11-29 ORCH - item 138 appH full-scan corrections: INTEGRATED ORDINAL 64 (corrections of integrated text)
+- No-new-physics correction package from the 2026-11-28 full scan; 1 round (r1 ACCEPT|none|none). Folder
+  proposals/138-appH-scan-corrections/. Nine in-line replacements on six lines, no lines added; no status,
+  priority, completion label or closer changed.
+- Corrected: (1) SU(4) orbit count "4" -> "1" (L2200; carried MAJOR#5 discharged); (2) F ghost a_2 "not
+  evaluated" -> "not used here (recorded ... in Section~ef{sec:status-D})" (L3360; stale since item 133);
+  (3) item-134 "full holonomy" -> "infinitesimal holonomy algebra so(3,1) at every point" (L1866, L1868;
+  Kobayashi-Nomizu real-analytic example dropped, unverified); (4) item-136 nu_+ + nu_- wording (L561);
+  (5) four normalisation slips in the d_i = G_ii/tau paragraph (L3555; scan reported two).
+- Integration: uncommitted (author to commit); appH 2fcc0e50 -> 90412cc2 (922920 B); backup
+  scratch/backup-appH-pre-138.tex; build_check PASS 458 pp, 0 undef/mult, max overfull 1.22pt; digest refreshed.
+- Remaining scan follow-up: citation package (L3506 Kuriki-Numata, L3542 DHK/HC-IZ + process language) with
+  SME-CONSULT; may restore the Kobayashi-Nomizu example if verified. Next: B.ncone-trrho-replica (chain 3).

@@ -1,0 +1,1 @@
+On a supplied background whose infinitesimal holonomy algebra is \(\mathfrak{so}(3,1)\) at every point the configuration

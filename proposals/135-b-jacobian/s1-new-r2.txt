@@ -1,0 +1,1 @@
+it must be retained; for field redefinitions at finite \(N\) it is evaluated in the paragraph on measure Jacobians in the replica insertion identity below, and for Moyal corrections and the measure of the matrix integral it is not computed anywhere in this book.

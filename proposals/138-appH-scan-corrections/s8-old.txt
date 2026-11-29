@@ -1,0 +1,1 @@
+is \((\lambda_{2}-\lambda_{1})(\lambda_{3}-(\lambda_{1}+\lambda_{2})/2)\) at both angles

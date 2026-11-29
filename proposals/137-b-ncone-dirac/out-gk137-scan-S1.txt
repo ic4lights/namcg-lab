@@ -1,0 +1,44 @@
+# Full-scan pass S1 of 3 (protocol 3(a), ordinal 63): appH lines 1-1420
+(Gatekeeper journal; saved by the orchestrator, the gatekeeper being read-only.)
+
+Read L1-1420 of chapters/appH-microscopic-proofs.tex IN FULL, gap-free. No drift. No closure claim, no status/label change in range, no contradiction between items 135/136 and older B text. Carried MAJOR#4 ("for all ten") re-derived: recommended WITHDRAWN as false positive (author/verdict to review).
+
+## Hash
+Start: sha1 2ec9de7d8bfc50958bd0c263f109155c411f77a8, 917,766 B, 4,259 lines. End: identical. HEAD b9811c0.
+git diff 84acd03 -- appH: three hunks; in range: L519 modified (one-clause re-scope to the measure-Jacobian paragraph), L527-566 inserted (40 lines, items 135+136). Third hunk +65 lines at L1784ff (items 132-134, D section) -> S2.
+
+## Chunk tiling (no gaps)
+L1-110, 111-170, 170-279, 280-309, 310-339, 340-364, 365-388, 389-413, 414-435, 436-455, 456-464, 465-488, 489-513, 514-528, 529-547, 548-568, 569-647, 648-716, 717-804, 805-874, 875-944, 945-1033, 1034-1122, 1123-1202, 1203-1276, 1277-1320, 1321-1374, 1375-1420. (One-line overlaps at L170, L389, L489, L548.) Sections: A L12, B L155, C L569, D L805 (D runs to L1848; \section{Problem E: signature} at L1849).
+
+## Verbatim Status sentences
+- A (L16-20): "Status: OPEN. Priority: CRITICAL PATH for the matrix-derived label. Completion: PROGRAMME CONDITIONAL. The general matrix-to-modular map remains unproved. A scope-limited Presentation-B model may retain Assumption~\ref{ass:dictionary} and claims no derivation from the matrix model."
+- B (L159-161): "Status: OPEN. Priority: CRITICAL PATH. Completion: PROGRAMME CONDITIONAL. The first-law identity is established, but the stationarity condition for the tensor block is not derived."
+- C (L573-576): "Status: OPEN. Priority: CRITICAL PATH. Completion: PROGRAMME CONDITIONAL. A scalar-tensor result is a reduced-scope outcome only when its operator, coupling and phenomenological test are supplied; it does not by itself meet the matrix-derived criterion."
+- D (L809-812): "Status: OPEN. Priority: CRITICAL PATH. Completion: PROGRAMME CONDITIONAL. Reduced-scope result: D2, imposed local Lorentz symmetry, supports only a scope-limited Presentation-B model; D remains OPEN and the matrix-derived criterion is unmet."
+All unchanged in wording from 11-27; C, D shifted +40.
+B closers: "Problem~B remains open and PROGRAMME CONDITIONAL" L359, L546, L565; "stays open and PROGRAMME CONDITIONAL" L368, L387, L394, L407, L418, L444; "Problems~B and~D remain open and PROGRAMME CONDITIONAL" L455, L480, L499, L512, L568; "Problems~B, C, D, F and~G remain open" L254, L293, L305, L312, L318, L333, L350.
+
+## (a)/(b)
+No label altered in L1-1420. No closure-by-scope: every conditional block carries "(conditional; not closure)" and a scope disclaimer. 136 N_s=14 (L563) framed as content information, not closure. 135 fibre-linear factor (L540-544) confined to the Poisson-limit class; finite-N -> Poisson passage "not made here".
+
+## (c) 135/136 vs older text (re-derived)
+135: d_eps S_D = c_1 - d_n c_n|_1 from S_D=(1-n d_n)(ln Z_n - n ln Z_1); Gaussian class c_n=-1/2 Tr(G_n B) recovers L523; dilation virial <I_n>=M_n; L542 (1+2 sigma_v) consistent with 1/2 int ds/s^2 of L264-266, undressed gap 2 Lambda_v^2/pi matches L291; L519 re-scope consistent with L538/L546 (fluctuation-sector measure is a different class from "the measure of the matrix integral").
+136: lambda_m^2 gives [X,X^dag]=2r^{1-n}, Theta^12=1/f, f=r^{n-1}, matches L286; zero modes -> u^{+-mu}, mu=(1-n)/(2n), matches nu_0 and L323; -d_n R|_1=-1/12; shift -(N_s+2)/4 matches L316; N_s=14 from L329 and L436 table; L318, L357, L565 keep replica selection underived.
+Older numbers spot-re-derived, no discrepancy: L264-268, L270, L303/L310/L329 (meet only at (6,2)), L308, L377 (28-N_s-11n_D)/30, L423, L453, L468-476, L1053, L1100, L1257-1270, L1326.
+
+## New findings
+1. MINOR - L561 (item 136): "the sum \(\nu_++\nu_-\) has no term of first order in \(n-1\) for any scale of the coupling" is literally false: nu_+ + nu_- = 2l/n + O((n-1)^2) has the first-order term from 1/n. True: n(nu_+ + nu_-), equivalently nu_+ + nu_- - 2 nu_l, has none. L563 conclusion unaffected. Smallest fix: "the sum \(\nu_++\nu_-\) differs from \(2\nu_\ell\) only at second order in \(n-1\) for any scale of the coupling".
+2. NIT - hard-coded chapter numbers (existing class, all map correctly): L152-153, L186, L664, L679, L815.
+3. NIT - L525 Schwinger-Dyson paragraph ends "...and do not select the edge term." without a scoped status sentence.
+4. NIT - dollar-math in bilocal-frame paragraph L735-796 (existing class).
+Sweeps L1-1420: 8 labels, 0 duplicates (global 0); 63 ref keys, 0 undefined; 34 cite keys, 0 missing (existence not re-verified); 0 process language.
+
+## Carried register
+- MINOR t-Hooft open double quote: persists L102.
+- MAJOR#4 "for all ten": present; (7,3) sentence L1215-1216; split L1222-1223; "for all ten" L1224-1226; related L1399, L1417-1418. RE-EXAMINATION: L1224 states kinetic and potential forms coincide on this block; with K-sign s (s=-1 on 0i), L = s[-v^2(d phi)^2 - lambda v^4 phi^2] gives Box phi = lambda v^2 phi for both signs, so m^2=+lambda v^2 on all ten; the 0i modes are ghost-like and the potential a saddle (L1211-1213), not tachyonic. Suggested "+-lambda v^2" fix would be wrong. Recommend withdrawal, for verdict-pass and author review before any edit.
+- MAJOR#5 outside range -> S2.
+
+## Items 132-134
+At L1784ff (S2). Supplied-ghost statements they rely on intact at L1276-1285 (shifted +40 from L1236-1245).
+
+No background processes; no files written.

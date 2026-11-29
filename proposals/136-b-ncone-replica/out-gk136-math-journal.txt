@@ -1,0 +1,39 @@
+# Gatekeeper journal: item 136 (B.ncone-replica), round 1, pass 1 of 3 (math)
+(Saved verbatim in substance by the orchestrator; the gatekeeper is read-only.)
+
+Provisional: ACCEPT WITH REQUIRED REVISIONS. 0 blocking, 2 major (wording only), 4 minor, 2 nits.
+
+## Source reading and pins
+- Digest navigation + targeted reads; not a full scan (ordinal 62; next full scan at 63).
+- Live appH raw sha1 d73c83ee... 911946 B = PRE (git hash-object eb4b8d0... is the blob-header form, not a mismatch). bib 144d0d9b... unchanged.
+- Read in full: proposal, payload; appH L155-194, L255-299 (incl. L286 "Which geometry carries the cone"), L300-331 (L316, L318, L320, L329-331), L482-548 (L501/L510 -4kappa_X requirement, 065 paragraph L514-525 incl. L519, 135 paragraph L527-546, anchor), L357; ch03 eq:LUV-def (L117-122); adversary F4.
+- Anchor occurs once in chapters/*.tex at appH L548 (other hit only .aux). Payload uses only \ref{ass:EE} (ch06 L71); adds no labels; \LUV is a preamble macro (L55).
+
+## Re-derivations (scripts in session scratchpad: gk136a.py, gk136b.py)
+(a) VERIFIED. XX^dag=diag lambda_m^2, X^dag X=diag lambda_{m-1}^2, [X,X^dag]=diag delta_m = 2 Theta^12. Poisson limit d(r^2)/dm=2r^{1-n} gives lambda^2=((n+1)(m+c))^{2/(n+1)} (sympy residual 0). G_perp=r^{2(n-1)}(dr^2+r^2 dtheta^2)=du^2+n^2u^2dtheta^2, u=r^n/n: cone of angle 2 pi n, rho=f ~ r^{n-1}, matches L286. n=1,c=1: X=sqrt2 a.
+(b) VERIFIED numerically to 4e-16 (random weighted shift, l=0,1,2). Box Jacobi per sector; l=0 graph Laplacian (tip diag lambda_0^2, link -lambda_0^2); [x1,x2] diagonal so ad_F12 vanishes at l=0; coupling +(delta_m - delta_{m+l}) on a+, none on a-; Tr(Box phi)=0 for finitely supported phi.
+(c) VERIFIED. Conductance m^p, p=2/(n+1); zero modes 1 and m^{1-p} (fluxes 0, 1-p). t-map gives -(d_t^2+(q/t)d_t), q=1/n (residual 2e-17); index ((n-1)/(2n))^2/t^2 = L320 nu_0; measure = symplectic u^{1/n}du. phi=const -> mu=(1-n)/(2n): Friedrichs for n<1, less singular branch for n>1. phi=const is an EXACT zero mode for every lambda_m (no link below m=0); generic boundary data flow to Friedrichs in the IR, so the n>1 branch is fine-tuned but exactly protected; a non-commutator potential breaks it (potential 5 shifts Db by -0.15). Own chain K=6000: b=0.3076 at n=1.3 (pred 0.3077, Friedrichs 0.192); 0.2497 at n=1; 0.1856 at n=0.8; tip-data change moves Db by 7e-4.
+(d) VERIFIED as -mu/2, analytic for mu>-1. Flat-cone term (1/12)(1/n-n) from zeta-sum over nu_l=|l|/n; l!=0 corrections ((n-1)/2)^2 second order. Qualification: (n-1)/(4n) is not the ONLY nonlinear part (flat-cone term also nonlinear); it is the additional tip contribution (M1).
+(e) VERIFIED. -R'(1)=1/6-1/4=-1/12; weighted count N_s+4-2=N_tot; c_A=-N_tot/12; shift vs fixed-state N_tot/6 is -(N_s+2)/4 = L316 contacts, f=1 in L331. c_A-c_T=(14-N_s)/4 with c_T=N_tot/6-4 (L291, kappa_X=1).
+(f) VERIFIED at first order. n^2 nu_pm^2 = l^2 pm 2gl(n-1) + ((n-1)/2)^2; d/deps(nu_+ + nu_- - 2nu_s)|_0=0 for all g; vanishes at l=0. Assumes Friedrichs for limit-circle doublet l=1 (numerical).
+(g) VERIFIED. appH L329 (Dynamical metric block, L320 paragraph): "c_A^{sm}-c_T=(14-N_s-4n_D)/4, which vanishes only for N_s+4n_D=14".
+
+## Findings
+M1 (major) "Consequence for the area term", first sentence: c_n defined for a deformation eps; payload never says which eps links c_n-nc_1 to R(n); and reads as if (n-1)/(4n) were the unique nonlinear term. FIX: "For a deformation \(\varepsilon\) that changes \(A_G(\Sigma)\) at fixed tip data, \(c_n-nc_1\) is proportional to \(R(n)\), and the tip adds to the flat-cone term the term \((n-1)/(4n)\), which is not linear in \(n\) and is not a change of variables."
+M2 (major) "now with neither a branch nor a tip-data dependence" + scope sentence: tip-data independence only for s >> tip cell; by eq:LUV-def s_min=LUV^{-2} is comparable with one Fock cell. FIX: "with no branch dependence and, at proper times large compared with the tip cell, no tip-data dependence"; add to scope: "for \(\LUV\sim\Theta^{-1/2}\) of Equation~\eqref{eq:LUV-def} the proper-time limit is comparable with the tip cell, and that regime is not treated."
+m1 (minor) "the matrix coordinates generate the algebra of the cover, so": defining choice, not derived. FIX: "In this replica the matrix coordinates generate the algebra of the cover, so ...". (Proposal's "only replica of that kind" unsupported; not in payload; no action.)
+m2 (minor) "c_A^{sm}=-N_tot/12": sm names the smooth replica. FIX: "has the area coefficient \(-N_{\mathrm{tot}}/12\), the value of \(c_A^{\mathrm{sm}}\) of the paragraph on the smooth first-order cone".
+m3 (minor) scope: l-sum by zeta-regularisation inherited (L259-262). FIX: add "with the sum over \(\ell\) taken as for the commutative cone".
+m4 (minor) "A commutator is traceless, so Tr(Box phi)=0": FIX "For finitely supported \(\phi\), \(\operatorname{Tr}(\Box\phi)=0\) ...".
+n1 (nit) state "at \(N=\infty\)" in the first paragraph (F4 inapplicability visible).
+n2 (nit) give tolerance for l=1,2 Friedrichs values: "to \(1.2\times10^{-3}\)".
+No finding: stale sentences (L316, L318, L357, L320, L519, L546) all fine; closer correct; title "(conditional; not closure)"; no label change; no process language; right margin breaks OK (cert in pass 2).
+
+## Draft classification
+Established (any lambda_m): sector Jacobi form; l=0 graph Laplacian; coupling zero at l=0; Tr(Box phi)=0, constant exact zero mode.
+Derived in the Poisson limit: zero flux -> index |n-1|/(2n) -> signed mu -> constant (n-1)/(4n), analytic in n.
+Conditional: R(n), c_A=-N_tot/12, shift -(N_s+2)/4, gap (14-N_s)/4, kappa_X-independence at first order (block class, n_D=0, one loop, alpha=1, LUV^2 term, s >> tip cell, inherited l-sum, Friedrichs in limit-circle l=1 (numerical)).
+Numerical: tip-data independence, Friedrichs at |l|=1,2, doublet constants.
+Bounded negative: within h1-h7 plus s >> tip cell, the algebra-regulated tip does not supply -4kappa_X; G_A=G_T only for N_s=14 (condition on content, not prediction).
+Status: B "Status: OPEN. Priority: CRITICAL PATH. Completion: PROGRAMME CONDITIONAL." (L159). No label change, no breakthrough, no milestone apparent. Emergence preserved.
+Tally: blocking 0, major 2.

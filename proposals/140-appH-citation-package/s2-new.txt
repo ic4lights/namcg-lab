@@ -1,0 +1,1 @@
+equals the Harish--Chandra/Itzykson--Zuber integral~\cite{HarishChandra1957,ItzyksonZuber1980} $2\det

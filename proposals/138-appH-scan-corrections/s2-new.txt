@@ -1,0 +1,1 @@
+are not used here (they are recorded as pointwise identities, with the continuation not fixed, in Section~\ref{sec:status-D}), so \(\mathcal W_C\)

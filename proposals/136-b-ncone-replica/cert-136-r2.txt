@@ -1,0 +1,25 @@
+Item 136 r2 out-of-repo compile certificate
+dir: session scratchpad cert136r2 (copy of namcg-book7.tex, chapters/*.tex, bib/, figs/, frontmatter/, graphic-*.png, namcg-book.jpg, namcg-cover2.pdf)
+appH replaced by proposals/136-b-ncone-replica/appH-spliced-136-r2.tex
+2ec9de7d8bfc50958bd0c263f109155c411f77a8 *chapters/appH-microscopic-proofs.tex
+144d0d9b36aa1737a0dd84af5510c4c3ce602294 *bib/namcg.bib
+sequence: pdflatex -interaction=nonstopmode -halt-on-error; bibtex; pdflatex; pdflatex
+rc1=0
+rcb=0
+rc2=0
+rc3=0
+undefined refs/cites (log grep -i undefined): 0
+multiply defined: 0
+bibtex Warning--: 0
+Overfull \hbox (1.215pt too wide) in paragraph at lines 3542--3543   [only box; baseline, not in the payload]
+Output written on namcg-book7.pdf (458 pages, 3354029 bytes).
+pdftotext probes (hyphen-joined, whitespace-collapsed text):
+'the proper-time limit is comparable with the tip cell, and that regime is not treated' 1   [M2 scope sentence]
+'is proportional to R(n), and the tip adds to the flat-cone term' 1   [M1 sentence]
+'no branch dependence and, at proper times large compared with the tip cell, no tip-data dependence' 1   [M2, first place]
+'In this replica the matrix coordinates generate the algebra of the cover' 1   [m1]
+'neither a branch nor a tip-data dependence' 0   [removed phrase]
+'Replica built from the matrix algebra' 1
+'confirm this for the scales tested' 1
+\eqref{eq:LUV-def} renders as "Equation (3.3)"; the M2 sentence sets with no Overfull box.
+(pdftotext drops the Greek/script glyphs l, Sigma, Lambda_UV, Theta; probes avoid them.)

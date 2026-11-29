@@ -1,0 +1,29 @@
+== pre: appH 90412cc2ab5863e3d59267b835f9e3d24930c237  bib 144d0d9b36aa1737a0dd84af5510c4c3ce602294
+pre rc (pdflatex,bibtex,pdflatex,pdflatex) = [0, 0, 0, 0]; undefined 0; multiply defined 0; bibtex Warning-- 0; pages 458
+pre Overfull 1.215pt in paragraph at lines 3565--3566
+== post: appH 357fa7bbc1c0fbccd7039fd01b97c7eabf83514a  bib 582365b39da8582d9480969859e684e2c419fc35
+post rc (pdflatex,bibtex,pdflatex,pdflatex) = [0, 0, 0, 0]; undefined 0; multiply defined 0; bibtex Warning-- 0; pages 458
+PDF probes (pdftotext, hyphen-joined, whitespace-collapsed): POST | PRE
+NEW s1   POST 1  PRE 0  'presentation calculus of Kuriki and Numata ['
+NEW s1b  POST 1  PRE 0  'times a noncentral chi-square variable with two degrees of freedom'
+OLD s1   POST 0  PRE 1  'Kuriki and Numata specialised'
+NEW s2   POST 1  PRE 0  'Zuber integral ['
+OLD s2   POST 0  PRE 1  'Zuber integral 2 det'
+NEW s3   POST 1  PRE 0  'uniqueness of the Laplace transform yields the density formula from the integral'
+NEW s3b  POST 1  PRE 0  'Heckman density formula ['
+OLD s3   POST 0  PRE 1  'not independently verified. For D > 3'
+OLD s3b  POST 0  PRE 1  'Kostant density formula'
+NEW s4   POST 1  PRE 0  'Exact conditional diagonal law at D = 3.'
+OLD s4   POST 0  PRE 1  'Exact conditional diagonal law at D=3.'
+NEW s5   POST 1  PRE 0  'these exact D = 3 numbers'
+OLD s5   POST 0  PRE 1  'these exact D=3 numbers'
+bbl \bibitem key KurikiNumata2010: POST 1  PRE 0
+bbl \bibitem key HarishChandra1957: POST 1  PRE 0
+bbl \bibitem key ItzyksonZuber1980: POST 1  PRE 0
+bbl \bibitem key DuistermaatHeckman1982: POST 1  PRE 0
+bbl \bibitem key Heckman1982: POST 1  PRE 0
+POST Overfull > 2pt: 0; POST boxes 0; PRE boxes 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines; diffstat:  2 files changed, 59 insertions(+), 2 deletions(-)
+positive control (POST bib + appended "x \r\n"): rc=2, namcg.bib:1327: trailing whitespace.
+restore POST: rc=0
+CERT PASS

@@ -1,0 +1,1 @@
+: this is the type-A$_{2}$ case of the Duistermaat--Heckman--Kostant density formula, whose proof in the literature we have not independently verified.

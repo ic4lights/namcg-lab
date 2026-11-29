@@ -1,0 +1,34 @@
+Item 139 r2 out-of-repo compile certificate
+dir: session scratchpad c139 (copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphic-*.png, namcg-book.jpg, namcg-cover2.pdf)
+9b974031c7d3c5eae3b5de06e8d1b8fffe78990e chapters/appH-microscopic-proofs.tex (931603 B)
+f2d38e2a90c7eab9fccb140d9673e8abedf923e5 bib/namcg.bib (38655 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull 1.215pt lines 3592--3593
+Overfull > 2pt: 0 ; boxes total 1
+Output written: 462 pages, 3380703 bytes
+probe 'trace of the constant': 1
+probe 'Selected coordinate matrix': 1
+probe 'the flat-cone term without the tip term': 1
+probe 'no bound state and no zero-energy resonance': 1
+probe 'Bisognano': 10
+probe 'no unitary S-matrix': 0
+probe 'Problem B remains open and PROGRAMME CONDITIONAL': 5
+probe 'Nearest published statements and the reduced-action charge mechanism': 1
+probe 'Gomis': 1
+probe '??': 0
+probe 'in each of its n columns': 1
+probe 'realises (Tr': 1
+probe 'is absent from this value': 1
+probe 'decrease at rates consistent with': 1
+probe 'Within these checks each twisted sector': 1
+probe 'the conditions of the paragraph on fermion replica gluing': 1
+probe 'without sources': 1
+probe 'at most on the first n states': 1
+probe 'perturbatively unitary': 1
+probe 'differs from it by': 0
+probe 'with multiplicity n. This requires': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2, first line 'appH.tex:593: trailing whitespace.'
+scratch trees removed: True

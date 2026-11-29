@@ -1,0 +1,1 @@
+the real-graph presentation calculus of Kuriki and Numata~\cite{KurikiNumata2010} specialised to this rank-one law, in which each slot term is \(s^{2}g_i/2\) times a noncentral chi-square variable with two degrees of freedom and noncentrality \(2c_i\);

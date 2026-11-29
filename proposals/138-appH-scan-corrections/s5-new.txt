@@ -1,0 +1,1 @@
+the sum \(\nu_++\nu_-\) differs from \(2\nu_\ell\) only at second order in \(n-1\) for any scale of the coupling

@@ -1,0 +1,1 @@
+the real-graph presentation calculus of Kuriki and Numata specialised to this rank-one law;

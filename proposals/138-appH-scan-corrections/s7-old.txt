@@ -1,0 +1,1 @@
+trace hyperplane \(\sum_{i}d_{i}=\tau\)

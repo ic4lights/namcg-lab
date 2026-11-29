@@ -1,0 +1,1 @@
+\(P_{2}=\tau^{-2}\bigl(\sum_{k}\lambda_{k}^{2}-2(\lambda_{i}-\lambda_{j})^{2}\sin^{2}\theta\cos^{2}\theta\bigr)\)

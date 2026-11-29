@@ -1,0 +1,30 @@
+Item 137 r2 out-of-repo compile certificate
+dir: session scratchpad c137b (copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphic-*.png, namcg-book.jpg, namcg-cover2.pdf)
+appH replaced by proposals/137-b-ncone-dirac/appH-spliced-137-r2.tex
+2fcc0e50d4847178702b05d6a21c4bfc21089a9b chapters/appH-microscopic-proofs.tex (922635 B)
+144d0d9b36aa1737a0dd84af5510c4c3ce602294 bib/namcg.bib (unchanged)
+sequence: pdflatex -interaction=nonstopmode -halt-on-error; bibtex; pdflatex; pdflatex
+rc1=0 rcb=0 rc2=0 rc3=0
+undefined (log grep -ci undefined): 0
+multiply defined: 0
+bibtex Warning--: 0
+Overfull \hbox (1.215pt too wide) in paragraph at lines 3565--3566   [only box; the 1.215pt baseline box, outside the payload POST L567-589]
+Output written on namcg-book7.pdf (458 pages, 3363630 bytes).
+pdftotext probes (hyphen-joined, whitespace-collapsed):
+'Dirac fields on the replica built from the matrix algebra' 1
+'this gluing is not a choice in this replica' 1                      [F4]
+'the largest deviations, at n = 1.5, are a fit-window systematic' 1  [F2]
+'are a fit-window systematic that falls below' 1                     [F2]
+'constants change by less than' 1                                     [F3]
+'and the change decreases at longer proper times, and' 1             [F3]
+'gives the Laguerre values' 1                                         [F3 kept clause]
+'They change by less than' 0                                          [F3 removed r1 wording]
+'the tip supplies' 1
+'now with no gluing prescription' 1
+'which carries no information on' 1
+'Problem B remains open and PROGRAMME CONDITIONAL' 4 (tex count PRE 3 -> POST 4)
+'Nearest published statements and the reduced-action charge mechanism' 1 (anchor once)
+Whitespace (build_check form), out-of-repo throwaway git repo (scratchpad dc137, core.autocrlf=input as in this repo):
+  commit PRE, overwrite with POST r2: git diff --check rc=0, 0 lines
+  control, POST r1: git diff --check rc=2, 'appH.tex:568: trailing whitespace.'
+In-repo git diff --no-index --check PRE POST-r2 (repo config): no whitespace lines; rc=1 = no-index 'files differ' bit only (r1: rc=3 = differ + whitespace, line 568).

@@ -1,0 +1,16 @@
+Item 136 r1 out-of-repo compile certificate
+dir: session scratchpad cert136b (copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, images)
+appH replaced by proposals/136-b-ncone-replica/appH-spliced-136-r1.tex
+d1b4e0fc14a06af5cedba751f10b4083e0640cab *chapters/appH-microscopic-proofs.tex
+144d0d9b36aa1737a0dd84af5510c4c3ce602294 *bib/namcg.bib
+rc1=0
+rcb=0
+rc2=0
+rc3=0
+undefined refs/cites: 0
+multiply defined: 0
+bibtex Warning--: 0
+Overfull \hbox (1.215pt too wide) in paragraph at lines 3542--3543
+Output written on namcg-book7.pdf (458 pages, 3353299 bytes).
+pdftotext probe 'Replica built from the matrix algebra': 1
+pdftotext probe 'confirm this for the scales tested': 1

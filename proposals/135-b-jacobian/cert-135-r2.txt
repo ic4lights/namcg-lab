@@ -1,0 +1,40 @@
+# compile cert item 135 r2 (out-of-repo copy at <session scratchpad>/b135r2; sequence pdflatex, bibtex, pdflatex, pdflatex; rc=0,0,0,0)
+# copied: namcg-book7.tex chapters/ bib/ figs/ frontmatter/ *.png *.jpg namcg-cover2.pdf; chapters/appH replaced by appH-spliced-135-r2.tex
+spliced appH sha1: d73c83ee4dda3dbb8fb7cb91eb48cd06ec4502f8  bytes: 911946
+bib sha1 (unchanged): 144d0d9b36aa1737a0dd84af5510c4c3ce602294
+blg: 0 'Warning--' lines; stats line: warning$ -- 0
+rerun/label-changed warnings: 0
+undefined refs/cites: 0
+multiply defined: 0
+overfull hbox count: 1 max: 1.22pt
+overfull > 2pt: []
+  box 1.22pt at line 3523
+pages: 456
+# baseline (repo namcg-book7.log, pre-splice)
+undefined refs/cites: 0
+multiply defined: 0
+overfull hbox count: 1 max: 1.22pt
+overfull > 2pt: []
+  box 1.22pt at line 3502
+pages: 454
+# baseline box 3502 + 21 payload lines = 3523 (S1 is an in-line edit, adds no line)
+# PDF text probes (pdftotext -layout, whitespace flattened, line-end hyphens joined)
+1 | it must be retained; for field redefinitions at finite N it is evaluated in the paragraph on measure Jacobians in the replica insertion identity below, and for Moyal corrections and the measure of the matrix integral it is not computed anywhere in this book.
+1 | Measure Jacobians in the replica insertion identity: changes of variables
+1 | departure of c
+1 | with the domain used on each cover, is self-adjoint and real
+1 | contributions of the connection sector
+31 | (Assumption
+2 | Problem B remains open and PROGRAMME CONDITIONAL.
+0 | it must be retained, and it is not computed anywhere
+0 | formally self-adjoint and real
+0 | not the pullback of a fixed one
+1 | not computed anywhere in this book
+# note: 'not computed anywhere in this book' count 1 = the edited S1 sentence; old S1 form count 0
+# independent PRE baseline rebuilt out-of-repo (<session scratchpad>/b135pre, live appH 598ed1dc..., same 4-pass sequence, rc=0,0,0,0; all other chapters byte-equal to the live tree)
+undefined refs/cites: 0
+multiply defined: 0
+overfull hbox count: 1 max: 1.22pt
+overfull > 2pt: []
+  box 1.22pt at line 3502
+pages: 454
