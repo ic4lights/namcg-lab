@@ -150,8 +150,8 @@ terms = moyal_terms(fpol, gpol, 3)
 ints = [sp.simplify(sp.integrate(tm, (z1, -sp.oo, sp.oo), (z2, -sp.oo, sp.oo), (p1, -sp.oo, sp.oo), (p2, -sp.oo, sp.oo))) for tm in terms]
 rep('C6 int (Moyal order-n bidifferential term) d^4y = 0 for n=1,2,3 (so int f*g = int fg)', all(v == 0 for v in ints), str(ints))
 # teeth: a symmetric (non-Moyal) order-1 term does not integrate to zero
-symterm = sum(sp.diff(fpol, Y[i])*sp.diff(gpol, Y[i]) for i in range(4))
-ctrl('C6 teeth: symmetric first-order term sum_i d_i f d_i g has nonzero integral', sp.simplify(sp.integrate(sp.expand(symterm), (z1, -sp.oo, sp.oo), (z2, -sp.oo, sp.oo), (p1, -sp.oo, sp.oo), (p2, -sp.oo, sp.oo))) != 0)
+symterm = sum(sp.diff(gauss, Y[i])*sp.diff(gauss, Y[i]) for i in range(4))
+ctrl('C6 teeth: symmetric first-order term sum_i d_i g d_i g (g Gaussian) has nonzero integral', sp.simplify(sp.integrate(sp.expand(symterm), (z1, -sp.oo, sp.oo), (z2, -sp.oo, sp.oo), (p1, -sp.oo, sp.oo), (p2, -sp.oo, sp.oo))) != 0)
 
 # ---------------------------------------------------------------- invariant density, unimodularity
 rho = 1/(l**2*(X2**2 + X3**2))
@@ -278,9 +278,13 @@ rep('C12 anti-Wick: kernel has unit mass (same trace) and g*g = (2pi)^-1 e^{-|y|
 
 # ---------------------------------------------------------------- local constant-Theta form
 ys = sp.symbols('ys1:5', real=True); vv = sp.symbols('v1:5', real=True)
+xq = [sum(cf*sp.prod([Y[i]**m[i] for i in range(4)]) for m, cf in sp.Poly(xk, *Y).terms() if sum(m) == 2) for xk in x]
+rep('C13 x0,x1 homogeneous quadratic; x2,x3 linear (quadratic part xq_2 = xq_3 = 0)', [sp.Poly(xk, *Y).total_degree() for xk in x] == [2, 2, 1, 1] and xq[2] == 0 and xq[3] == 0 and sp.expand(xq[0] - x[0]) == 0 and sp.expand(xq[1] - x[1]) == 0)
 sub_s = dict(zip(Y, ys)); sub_v = dict(zip(Y, [ys[i] + vv[i] for i in range(4)]))
-ok = all(sp.expand(x[k].subs(sub_v, simultaneous=True) - (x[k].subs(sub_s, simultaneous=True) + sum(Jac[k, i].subs(sub_s, simultaneous=True)*vv[i] for i in range(4)) + x[k].subs(dict(zip(Y, vv)), simultaneous=True))) == 0 for k in range(4))
-rep('C13 x(y*+v) = x(y*) + Dx(y*) v + x(v) exactly (homogeneous quadratic)', ok)
+ok = all(sp.expand(x[k].subs(sub_v, simultaneous=True) - (x[k].subs(sub_s, simultaneous=True) + sum(Jac[k, i].subs(sub_s, simultaneous=True)*vv[i] for i in range(4)) + sp.sympify(xq[k]).subs(dict(zip(Y, vv)), simultaneous=True))) == 0 for k in range(4))
+rep('C13 x(y*+v) = x(y*) + Dx(y*) v + xq(v) exactly (degree <= 2)', ok)
+okt = all(sp.expand(x[k].subs(sub_v, simultaneous=True) - (x[k].subs(sub_s, simultaneous=True) + sum(Jac[k, i].subs(sub_s, simultaneous=True)*vv[i] for i in range(4)) + x[k].subs(dict(zip(Y, vv)), simultaneous=True))) == 0 for k in range(4))
+ctrl('C13 teeth: the wrong form x(y*+v) = x* + Dx v + x(v) (full x, not its quadratic part) fails', not okt)
 Js = Jac.subs(sub_s, simultaneous=True); xstar = [xi.subs(sub_s, simultaneous=True) for xi in x]
 rep('C13 [Y_k,Y_l] = i (Dx(y*) Pi Dx(y*)^T) = i Theta(x*) constant', sp.simplify(Js*Pi*Js.T - Theta(xstar)) == sp.zeros(4))
 # u-chart: X_k = W(u_k + theta_k(u)), commutator symbol exact
@@ -288,7 +292,8 @@ ystar_num = {ys[0]: sp.Rational(3, 2), ys[1]: -sp.Rational(1, 2), ys[2]: sp.Rati
 Jn = Js.subs(ystar_num); xsn = [e.subs(ystar_num) for e in xstar]
 U = sp.symbols('u0:4', real=True)
 vsol = Jn.inv()*sp.Matrix([U[i] - xsn[i] for i in range(4)])
-theta_u = [sp.expand(x[k].subs(dict(zip(Y, list(vsol))), simultaneous=True)) for k in range(4)]
+theta_u = [sp.expand(sp.sympify(xq[k]).subs(dict(zip(Y, list(vsol))), simultaneous=True)) for k in range(4)]
+rep('C13 u-chart identity x_k(y) = u_k + theta_k(u) as polynomials in y', all(sp.expand(x[k] - (xsn[k] + sum(Jn[k, i]*(Y[i] - [sp.Rational(3, 2), -sp.Rational(1, 2), sp.Rational(2, 3), 1][i]) for i in range(4)) + sp.sympify(xq[k]).subs(dict(zip(Y, [Y[i] - [sp.Rational(3, 2), -sp.Rational(1, 2), sp.Rational(2, 3), 1][i] for i in range(4)])), simultaneous=True))) == 0 for k in range(4)))
 Thstar = Theta(xsn)
 phi = sp.expand(sum(random.randint(-2, 2)*U[i]*U[j]*U[(i + j) % 4] for i in range(4) for j in range(4)) + U[0]**4 - 3*U[1]*U[2])
 u_of_y = [sp.expand(xsn[k] + sum(Jn[k, i]*(Y[i] - list(ystar_num.values())[i]) for i in range(4))) for k in range(4)]
@@ -300,7 +305,7 @@ for k in range(4):
     rhs = sp.expand(rhs_u.subs(dict(zip(U, u_of_y)), simultaneous=True))
     ok &= sp.simplify(lhs - rhs) == 0
 rep('C13 exact: symbol of [X_k,W(phi)] = i Theta*_kb d_b phi + i Theta*^ab (d_a theta_k)(d_b phi) (no Theta^3 term), quartic phi', ok)
-rep('C13 theta_k(u) is a homogeneous quadratic polynomial in (u - x*)', all(sp.Poly(sp.expand(theta_u[k].subs(dict(zip(U, [U[i] + xsn[i] for i in range(4)])), simultaneous=True)), *U).is_homogeneous and sp.Poly(sp.expand(theta_u[k].subs(dict(zip(U, [U[i] + xsn[i] for i in range(4)])), simultaneous=True)), *U).total_degree() == 2 for k in range(4)))
+rep('C13 theta_k(u) homogeneous quadratic in (u - x*) for k=0,1 and zero for k=2,3', theta_u[2] == 0 and theta_u[3] == 0 and all(sp.Poly(sp.expand(theta_u[k].subs(dict(zip(U, [U[i] + xsn[i] for i in range(4)])), simultaneous=True)), *U).is_homogeneous and sp.Poly(sp.expand(theta_u[k].subs(dict(zip(U, [U[i] + xsn[i] for i in range(4)])), simultaneous=True)), *U).total_degree() == 2 for k in (0, 1)))
 
 # Theta(v)^T Theta(v) = ell^2 (v2^2 + v3^2) I ; Theta independent of v0,v1
 v4s = sp.symbols('w0:4', real=True)

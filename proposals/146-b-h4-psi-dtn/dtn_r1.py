@@ -29,7 +29,7 @@ Checks:
      both c.
  D4  structure of D_v: odd part of the connection one-form A_a = (c/2) Gbar_{ab} N^b and its first-order curvature.
      Simplest direction: joint-P odd part constant (pure gauge, M linear), D_OS equals the predicted slice-gauge form
-     of D1 for M|slice (M nonzero on Sigma); its chart-only odd part vanishes.  Degree-3 directions: the curvature of
+     of D1 for M|slice (M nonzero on Sigma); its chart-only odd part is pure gauge with M = x2 A_2, zero on the slice.  Degree-3 directions: the curvature of
      both odd parts is nonzero, so no local fibre rotation relates the two half-spaces.
  D5  reflection identity: Q_+[dO](f,g) = Q_-[P dO P](Pf,Pg) (direct H+ computation vs reflected H- computation).
 """
@@ -393,8 +393,12 @@ for (t1, t2) in [(1, 3), (sp.Rational(5, 2), sp.Rational(1, 7))]:
 for (t1, t2) in [(1, 3), (sp.Rational(5, 2), sp.Rational(1, 7))]:
     vp = simplest(t1, t2)
     Aoddc, Fc = oddA(t1, t2, vp, -2, joint=False)
-    report('D4 (t1,t2)=(%s,%s) simplest: chart-only odd part of the connection vanishes (consistent with D_plain = 0)'
-           % (t1, t2), all(e == 0 for A_ in Aoddc for e in A_))
+    const = all(sp.diff(e, v) == 0 for A_ in Aoddc for e in A_ for v in X)
+    normal_only = all(e == 0 for a in (0, 2, 3) for e in Aoddc[a]) and any(e != 0 for e in Aoddc[1])
+    Mc = (Aoddc[1] * x2)
+    report('D4 (t1,t2)=(%s,%s) simplest: chart-only odd part is constant and normal (A_2 only), pure gauge with '
+           'M = x2 A_2, M|slice = 0: a slice-fixing fibre rotation (consistent with D_plain = 0)'
+           % (t1, t2), const and normal_only and all(e == 0 for e in Mc.subs(x2, 0)))
 
 for (t1, t2) in [(1, 3), (1, 1)]:
     for seed in (1, 2):
