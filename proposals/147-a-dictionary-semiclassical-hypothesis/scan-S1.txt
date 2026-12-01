@@ -1,0 +1,60 @@
+### chapters\appA-seeley-dewitt.tex  sha1=7d1dcd669169e172ed469b2fe88487d348f4f157  10303 B  266 lines
+### chapters\appB-modular.tex  sha1=fcf75e5aa65e7f9661f4ab9b480fd8485a2eaf57  8789 B  214 lines
+  condensate-phase 152
+### chapters\appC-integrator.tex  sha1=223e0c4694449e2dd152143c4c284d8e8e3b3e22  7889 B  220 lines
+### chapters\appD-empirical.tex  sha1=56f36208934f5ec06816b43c4ce7a7a250e4cf2b  4630 B  122 lines
+### chapters\appE-rar-bridge.tex  sha1=610044a67f19d5c1f5c40121b7b21698ed9137e6  13921 B  316 lines
+### chapters\appF-field-equation.tex  sha1=1628b18ac23b1059d0539daef8734c987ef462aa  3211 B  94 lines
+### chapters\appG-sector-entropy.tex  sha1=07a9bae1eb30d1f83eb8db3922d1c7d090e55d6c  3353 B  68 lines
+### chapters\appH-microscopic-proofs.tex  sha1=d442e4e23f46f55d5ce8159de52dca8545a2fe61  971672 B  4438 lines
+  dict             19,120,136,162,174,208,217,708,743,1037,1293,1938,1941,1951,3548,3555,3563,3654,3969,4316,4318,4319
+  commutative      144,162,174,208,629,638,652,667,679,702,1835,1842,1852,2206,2208,3358,3969
+  condensate-phase 132,174,208
+  weyl-map         28,45,142,162,168,170,174,655,673,679,1951,3164
+  poisson-limit    67,140,142,144,154,182,321,355,360,367,378,400,485,511,522,544,547,563,566,568,576,604,610,613,621,629,638,652,682,708,711,730,733,743,1818,1832,1902,1916,1957,2203,2204,2206,2208,2210,2220,2222,2828,2832,2849,2993,2994,3002,3004,3005,3013,3016,3024,3036,3042,3047,3050,3065,3083,3086,3097,3100,3104,3106,3109,3111,3113,3116,3118,3124,3130,3133,3157,3160,3162,3164,3178,3181,3219,3222,3230,3245,3248,3278,3281,3291,3294,3304,3307,3309,3312,3330,3332,3335,3343,3346,3636,3648,3658,3661,3664,3670,3672,3674,3676,3678,3680,3726
+  spectral         1857,2253,2261,3551
+### chapters\appI-gaia-wide.tex  sha1=2034f9113aef1718421423912944efda576ae771  4154 B  88 lines
+### chapters\appJ-summary.tex  sha1=97d712d72c0ffeebd16a357b4421065ce8b4be4e  5721 B  124 lines
+### chapters\appK-endomorphism.tex  sha1=cdb76d7187063a0348c3aecc020997c28649c4d7  4133 B  92 lines
+### chapters\appL-coupling.tex  sha1=c50faba9167ea7901ad6dd3828a38614ff1aa584  2549 B  62 lines
+  condensate-phase 43
+### chapters\ch01-geometrogenesis.tex  sha1=d7c1ca4e4652856dada16d7fa89738763f14ab77  16547 B  389 lines
+  condensate-phase 384
+### chapters\ch02-preliminaries.tex  sha1=a3526d1fc2b9b617d2560d5c7ff68221b5c7e895  23615 B  583 lines
+  condensate-phase 506
+### chapters\ch03-matrix-action.tex  sha1=97f4fd9c3ea626606767870ccb8d7a672147d0ac  38011 B  919 lines
+  dict             237,346,352,366,401,851,883
+  commutative      70,338,348
+  condensate-phase 347
+  weyl-map         167,339
+  poisson-limit    183,194
+  spectral         70
+### chapters\ch04-vierbein-emergence.tex  sha1=d97143034e45f34740cbec47217ac2615bf4f35a  19141 B  442 lines
+  commutative      229
+  condensate-phase 268
+### chapters\ch05-lorentz-decomposition.tex  sha1=eec2510729985aae7fc48614a434c466c6b485a9  16243 B  419 lines
+  condensate-phase 417
+### chapters\ch06-entanglement-equilibrium.tex  sha1=fa2221221e0c3ba7c8c1e1c22e38d11ac87af029  20170 B  458 lines
+  dict             130,198,205,384
+  condensate-phase 9,72
+  poisson-limit    39
+  spectral         128
+### chapters\ch07-massless-tensor.tex  sha1=70e4b582fa14882cfe4321b7791684ac94a2b48d  20136 B  476 lines
+  dict             280
+### chapters\ch08-heat-kernel.tex  sha1=fe313f3480ca550f8d82fa8d2f1f38f002bdb2be  17190 B  411 lines
+### chapters\ch09-ultraviolet.tex  sha1=52edd2741aa7deaf610976b215966197660c94c0  16556 B  398 lines
+### chapters\ch10-lorentz-locking.tex  sha1=cc39a5baa3d692fd97b01bb8ba81b061c57cc2c4  18486 B  415 lines
+### chapters\ch11-conservation.tex  sha1=eaba42f96af5dfef63604da73c0d8622d8d46708  18360 B  432 lines
+### chapters\ch12-hbev.tex  sha1=bcca5fda01b6a0d505aaf92413422e2247b89119  16679 B  400 lines
+### chapters\ch13-cores-galaxies.tex  sha1=5518b57e5f55e07325d8eb82c8a5a2b5b9863f98  17259 B  410 lines
+### chapters\ch14-dissipation.tex  sha1=b01bd8322474cda0ccc6297fa4ce1b00ea1bce81  17372 B  412 lines
+### chapters\ch15-numerics.tex  sha1=724e3b4293db42d816125c8a3f8f10652b4c6a57  11881 B  331 lines
+### chapters\ch16-falsifiers.tex  sha1=81b2f23ed40d57bb478c0c021065f8afd3c8e0cb  16832 B  363 lines
+  dict             32,86,121,122,131,309,357
+### chapters\ch17-agenda.tex  sha1=1a5fb39b47ff9e8eec0f7da349b1e048b1f764db  39763 B  794 lines
+  dict             100,377,380,383,385,672,675,699,704,710
+  condensate-phase 755
+  weyl-map         391
+### chapters\ch18-epilogue.tex  sha1=f529a3690c924011463c8966791580a3f5c2b2f2  4319 B  93 lines
+  dict             64
+TOTALS {'dict': 52, 'commutative': 21, 'condensate-phase': 13, 'weyl-map': 15, 'poisson-limit': 115, 'spectral': 6}

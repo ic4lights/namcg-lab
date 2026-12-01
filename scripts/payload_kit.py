@@ -82,6 +82,16 @@ def bib_keys(bib_bytes):
 # ---------------------------------------------------------------- guards
 
 PROCESS_WORDS = rb'(?i)\b(researcher|gatekeeper|integrator|orchestrator|proposal|as proposed|this package|round)\b'
+# Escape-eating guards (item 144 r1, 2026-11-29): a shell heredoc or a non-raw Python string turns the
+# backslash of \rho, \right, \nabla, ... into CR/LF (or \t, \b, \f, \a, \v into control bytes, already
+# caught by 'control-byte'). The result is valid TeX, so the compile certificate passes; these guards
+# work on the payload alone, so they also catch corruption already present in the source file.
+ESCAPE_TAIL = (rb'(?m)^(?:ho|ight|angle|abla|ewline|oindent|onumber|eq|eqq|abla|ightarrow|aisebox)'
+               rb'(?![A-Za-z])')
+DOUBLE_BACKSLASH_CMD = rb'(?<!\\)\\\\[A-Za-z]'
+ORPHAN_NAMES = (rb'(?<![\\A-Za-z])(?:rho|theta|Theta|alpha|beta|gamma|delta|Delta|epsilon|varepsilon|'
+                rb'tau|nabla|varpi|partial|frac|sigma|Sigma|omega|Omega|ell|kappa|lambda|mu|nu|zeta|'
+                rb'operatorname|mathrm|mathbb|mathcal|sqrt)(?![A-Za-z])')
 # Ported from the (currently unwired) .claude/hooks/guard.py closure check.
 CLOSURE_CLAIM = rb'(?i)Problems?~?\s*[A-Z][0-9A-Za-z-]*\b[^.]{0,40}\b(is|are)\s+(now\s+)?(closed|solved|derived|complete)\b'
 
@@ -98,6 +108,10 @@ class GuardConfig:
     max_inline: int = 90                # longest inline math body, bytes (right-margin discipline)
     process_words: bytes = PROCESS_WORDS
     closure_check: bool = True          # off only for text quoting the Chapter 17 criterion; say why in the pack
+    escape_checks: bool = True          # escape-tail / inline-split / double-backslash-cmd / orphan-name
+    allow_inline_split: bool = False    # True only for payloads that wrap \( ... \) across lines on purpose
+                                        # (older appH style); say why in the pack
+    token_counts: dict = None           # optional pins {b'\\rho': n, ...}: exact counts in the payload
     extra_forbidden: list = field(default_factory=list)  # list of (name, regex bytes)
 
 
@@ -130,9 +144,32 @@ def guards(p, cfg):
     for mth in re.findall(rb'\\\((.*?)\\\)', p, re.S):
         if len(mth) > cfg.max_inline:
             bad.append('long-inline'); break
+    if cfg.escape_checks:
+        if re.search(ESCAPE_TAIL, p): bad.append('escape-tail')
+        if not cfg.allow_inline_split and any(ln.count(b'\\(') != ln.count(b'\\)') for ln in p.split(CRLF)):
+            bad.append('inline-split')
+        if re.search(DOUBLE_BACKSLASH_CMD, p): bad.append('double-backslash-cmd')
+        for mth in re.findall(rb'\\\((.*?)\\\)', p, re.S) + re.findall(rb'\\\[(.*?)\\\]', p, re.S):
+            body = re.sub(rb'\\(?:text|mbox|textrm|emph)\{[^}]*\}', b'', mth)
+            if re.search(ORPHAN_NAMES, body):
+                bad.append('orphan-name'); break
+    if cfg.token_counts:
+        for tok, n in cfg.token_counts.items():
+            got = len(re.findall(re.escape(tok) + rb'(?![A-Za-z])', p))
+            if got != n: bad.append('token-count:' + tok.decode('latin-1'))
     for name, rx in cfg.extra_forbidden:
         if re.search(rx, p): bad.append(name)
     return bad
+
+
+def escape_survival(src, payload):
+    """Backslash-command multiset of src (LF or CRLF) must equal that of payload; return the differences.
+    Catches corruption introduced between source and payload (e.g. a non-raw generator string); corruption
+    already in src is the job of the escape guards above."""
+    from collections import Counter
+    rx = rb'\\[A-Za-z]+'
+    a, b = Counter(re.findall(rx, src)), Counter(re.findall(rx, payload))
+    return {k.decode('latin-1'): (a[k], b[k]) for k in set(a) | set(b) if a[k] != b[k]}
 
 
 def _inject(p, s):
@@ -166,6 +203,15 @@ def positive_controls(p, cfg):
     if cfg.process_words: c['process-language'] = _inject(p, b' as proposed ')
     if cfg.cite_keys is not None: c['cite:NoSuchKeyKit1999'] = _inject(p, b' \\cite{NoSuchKeyKit1999} ')
     if not cfg.allow_new_labels: c['new-label'] = _inject(p, b'\\label{kit-x}')
+    if cfg.escape_checks:
+        c['escape-tail'] = _inject(p, b' \\(\\delta\r\nho=0\\) ')        # the item-144 corruption
+        if not cfg.allow_inline_split:
+            c['inline-split'] = _inject(p, b' \\(a+\r\nb\\) ')
+        c['double-backslash-cmd'] = _inject(p, b' \\\\rho ')
+        c['orphan-name'] = _inject(p, b' \\(x+rho\\) ')
+    if cfg.token_counts:
+        tok = next(iter(cfg.token_counts))
+        c['token-count:' + tok.decode('latin-1')] = _inject(p, b' \\(' + tok + b'\\) ')
     return c
 
 
@@ -396,6 +442,21 @@ def selftest():
     assert 'closure-claim' in guards(b'Problem~D1 is now derived.', GuardConfig(start=None))
     assert 'closure-claim' not in guards(b'Problem~B remains open.', GuardConfig(start=None))
     assert 'brace-balance' not in guards(b'\\{a\\} {b}', GuardConfig(start=None))
+    # escape-eating teeth (item 144 r1): the literal corrupted bytes, and clean look-alikes that must pass
+    g0 = GuardConfig(start=None)
+    assert 'escape-tail' in guards(b'with \\(\\delta\r\nho=0\\) here', g0)
+    assert 'inline-split' in guards(b'with \\(\\delta\r\nho=0\\) here', g0)
+    assert 'orphan-name' in guards(b'\\(\\delta rho\\)', g0)
+    assert 'double-backslash-cmd' in guards(b'a \\\\theta b', g0)
+    clean = b'\\(\\delta\\rho=0\\) and \\(\\operatorname{tr}\\nabla\\) hold.\r\nhold the line \\(x\\).'
+    assert not [b_ for b_ in guards(clean, g0) if b_ in
+                ('escape-tail', 'inline-split', 'double-backslash-cmd', 'orphan-name')], guards(clean, g0)
+    assert escape_survival(b'\\rho \\delta', b'\\delta\r\nho') == {'\\rho': (1, 0)}
+    assert escape_survival(b'\\rho\n\\delta', b'\\rho\r\n\\delta') == {}
+    gp = GuardConfig(start=None, token_counts={b'\\rho': 1})
+    assert 'token-count:\\rho' not in guards(b'\\(\\rho\\)', gp)
+    assert 'token-count:\\rho' in guards(b'\\(\\rho\\rho\\)', gp)
+    assert 'token-count:\\rho' not in guards(b'\\(\\rho\\rhohat\\)', gp)
     try:
         check_payload(p.replace(b'sec:a', b'sec:zz'), cfg, verbose=False)
         raise RuntimeError('unknown label not caught')
