@@ -1,0 +1,50 @@
+ESCAPE-SURVIVAL-OK src/payload backslash-command multisets equal
+TOKEN-PINS-OK {'\\bar': 4, '\\sigma': 15, '\\alpha': 5, '\\neq': 2, '\\varphi': 3, '\\tau': 2, '\\theta': 4, '\\nu': 1, '\\hat': 4}
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\bar
+CTRL-FIRED ban-hash-form-injected
+CTRL-FIRED ban-CWC-injected
+CTRL-FIRED ban-even-in-injected
+CTRL-FIRED ban-WWW-injected
+CTRL-FIRED ban-status-tokens-injected
+CTRL-FIRED ban-ref-cite-injected
+CTRL-FIRED ban-assumption-injected
+CTRL-FIRED ban-sheets-index-injected
+CTRL-FIRED ban-puncture-injected
+CTRL-FIRED token-count-bar-corrupted
+CTRL-FIRED token-count-varphi-revert-to-r1
+CTRL-FIRED closer-token-duplicated
+PRE-OK appH sha1 687abc1b2d2fea7151441f2f98599b46958d4f4c 1002844 B
+CLOSER-DATA-OK 7 -> 8 (delta +1)
+PRE   sha1 687abc1b2d2fea7151441f2f98599b46958d4f4c  1002844 B
+INS   sha1 f86343f7514e7c1f8307e40da0aaccd63ef9eaac  3405 B  CRLF=17
+POST  sha1 3b8a0847add90974400a864fbdb4a8dc6bd87e8c  1006249 B
+anchor PRE line 401, POST line 418
+payload POST lines 401-417
+ANCHOR-OK unique at PRE byte 60516, line 401; bare paragraph line 9x
+WROTE C:\Users\redgi\Projects\namcg-lab@gpu\proposals\156-a-full-reality-class-selection\insert-r2.tex sha1 f86343f7514e7c1f8307e40da0aaccd63ef9eaac 3405 B
+WROTE C:\Users\redgi\Projects\namcg-lab@gpu\proposals\156-a-full-reality-class-selection\appH-spliced-r2.tex sha1 3b8a0847add90974400a864fbdb4a8dc6bd87e8c 1006249 B
+CTRL-CUSTOM = 12 / 12 (standard controls counted by check_payload)
+DONE

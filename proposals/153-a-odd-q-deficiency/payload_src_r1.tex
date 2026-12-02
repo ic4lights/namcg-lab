@@ -1,0 +1,22 @@
+\paragraph{Odd powers of \(r\partial_r\).} Keep the same background, the chart \(x\), the set \(\Omega\), the density \(\rho=\ell^{-2}r^{-2}\) and the core \(C_c^\infty(\Omega)\), and extend the family by \(G_{n,j,\lambda}=(\varepsilon+\lambda)(\partial_0^2-\partial_1^2)^n(r\partial_r)^{2j+1}\), where \(m=2j+1\) and \(n,j\ge0\). In the chart, with \(B=4\partial_u\partial_v\), \(D=\partial_\tau\) and \(E=u\partial_u+v\partial_v+\partial_\tau\), the formal transpose with respect to the constant measure \(\rho\,\mathrm d^4x\) is \(G_{n,j,\lambda}^{t}=(-1)^mD^mB^n(\lambda-2-E)\), and on the core
+\[
+G_{n,j,\lambda}^{t}+G_{n,j,\lambda}=
+\begin{cases}
+2\,(\lambda-n-1)\,B^nD^m, & m\ \text{even},\\
+2\,B^nD^m\bigl(E+1-n\bigr), & m\ \text{odd},
+\end{cases}
+\]
+while for odd \(m\) one also has \(G_{n,j,\lambda}^{t}-G_{n,j,\lambda}=2\,(n+1-\lambda)B^nD^m\). For even \(m\) the first row again forces \(\lambda=n+1\) for skew-symmetry. For odd \(m\) the skew defect is independent of \(\lambda\) and nonzero: no odd dressing is \(\rho\)-skew-symmetric for any \(\lambda\), and at \(\lambda=n+1\) the dressing is symmetric. Fibrewise, in the variables \(t=\tfrac12\ln|\xi\eta|\), \(y=\tfrac12\ln|\xi/\eta|\) and \(s=\operatorname{sgn}(\xi\eta)\) again, the defect equation \(G_{n,j,\lambda}^*\psi=\mu\psi\) with \(\mu=\pm\mathrm i\) reads
+\[
+\bar q\,\bigl(\partial_t+\lambda-\mathrm i\sigma\bigr)\widehat\psi=\mu\,\widehat\psi,
+\qquad
+\bar q=4^n(-1)^n s^n(-\mathrm i\sigma)^m\mathrm e^{2nt}.
+\]
+For \(n\ge1\) its distributional solutions are the functions
+\[
+\widehat\psi=\exp\Bigl((-\lambda+\mathrm i\sigma)t-\tfrac{\nu}{2n}\,\mathrm e^{-2nt}\Bigr)G(y,\sigma),
+\qquad
+\nu=\frac{\mu}{4^n(-1)^n s^n(-\mathrm i\sigma)^m},
+\]
+with arbitrary \(G\); the number \(\nu\) is real for odd \(m\) and purely imaginary for even \(m\). The fibre \(\sigma=0\) forces \(\widehat\psi=0\) when \(m\ge1\), and the case \(n=0\) has a constant drift whose solutions never lie in \(L^2(\mathbb R)\). With \(x=\mathrm e^{-2t}\) the squared fibre norm becomes \(\int_0^\infty x^{\lambda-2}e^{-cx}\,\mathrm dx\) with \(c=\nu/n\), which converges if and only if \(\nu>0\) and \(\lambda>1\), with closed form \(\Gamma(\lambda-1)(n/\nu)^{\lambda-1}\): a fibre dies at \(t\to-\infty\) when \(\nu\le0\) and at \(t\to+\infty\) when \(\lambda\le1\), and no condition arises at \(\tau=-\infty\). Since \(\nu\) changes sign with \(\mu\), the fibres surviving for \(\mu=+\mathrm i\) and \(\mu=-\mathrm i\) are complementary sets of positive measure in \((s,\sigma)\), and \(G(y,\sigma)\) is arbitrary square-integrable data. The deficiency indices of \(G_{n,j,\lambda}\) are therefore \((\infty,\infty)\) for odd \(m\) when \(n\ge1\) and \(\lambda>1\), and \((0,0)\) for odd \(m\) when \(\lambda\le1\) or \(n=0\), and for even \(m\) at every \(\lambda\): at \(\lambda=n+1\) the even family is essentially skew-adjoint as before, while the odd member \(G_{n,j,n+1}\) with \(n\ge1\) is a densely defined symmetric operator of deficiency \((\infty,\infty)\), whose self-adjoint extensions form a von Neumann unitary family. The modulus-one mechanism thus provably fails for odd dressings and a boundary-type parameter space genuinely appears, but it consists of \(L^2\)-data on the fibres \((s,\sigma,y)\), oscillatory in \(\tau\) and carrying no trace at \(r=0\): the extension parameter is additional input rather than selection data, no selection at \(r=0\) arises in this class either, and the odd dressing generates no unitary gauge at all. These are exact operator identities and exact symbolic checks on this background and this density only; they decide no gauge as matrix-derived, they leave the choice of \(\kappa\) open, and they do not close Problem~A.
+

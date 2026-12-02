@@ -1,0 +1,55 @@
+\paragraph{Windowed responses of the dictionary-free cut family.}
+Keep the background, the trace formula and the cut family
+\(P_\psi\) of the preceding paragraphs. For a nonnegative window
+\(\chi\) of compact support in \(\Omega\), the operator \(Q(\chi)\)
+is trace class, so the response of the cut to the window,
+\(N(\psi;\chi):=\operatorname{Tr}\bigl(Q(\chi)P_\psi\bigr)\), is
+defined for every \(\psi\), and the trace formula extends from
+smooth symbols to the half-plane symbol by dominated convergence
+along a smoothing of \(\mathbf 1_{H_\psi}\), the boundary line being
+\(\rho\)-null; with \(\rho=\ell^{-2}r^{-2}\),
+\[
+N(\psi;\chi)=\frac{1}{(2\pi)^2}\int_\Omega\rho\,\chi\,\mathbf 1_{H_\psi}\,\mathrm d^4x .
+\]
+Put \(w_\chi(r,\varphi)=\iint\chi\,\mathrm dx_0\,\mathrm dx_1\),
+integrated over the fibre above
+\((x_2,x_3)=(r\cos\varphi,r\sin\varphi)\); then
+\[
+N(\psi)=\int_\psi^{\psi+\pi}g_\chi(\varphi)\,\mathrm d\varphi,\qquad
+g_\chi(\varphi)=\frac{1}{(2\pi)^2\ell^2}\int_0^\infty w_\chi(r,\varphi)\,\frac{\mathrm dr}{r},
+\]
+so the response depends on \(\chi\) only through \(w_\chi\), is the
+spectral measure of the angular coordinate \(\varphi\) on the arc
+\((\psi,\psi+\pi)\), obeys the complementarity
+\(N(\psi)+N(\psi+\pi)=\operatorname{Tr}Q(\chi)\), has derivative
+\(\mathrm dN/\mathrm d\psi=g_\chi(\psi+\pi)-g_\chi(\psi)\), the trace
+density on the two half-lines of the boundary line of angle \(\psi\)
+taken with opposite signs, and transforms covariantly,
+\(N(\psi;\chi\circ R_\theta)=N(\psi+\theta;\chi)\), where
+\(R_\theta\) is the rotation of \(V\) through \(\theta\), matching
+\(\alpha_\theta(P_\psi)=P_{\psi-\theta}\); a product of cuts
+contributes \(\int_A g_\chi\) over the arc intersection \(A\).
+For the Gaussian window
+\(\chi=\exp\bigl(-((x_2-r_*)^2+x_3^2)/(2s^2)\bigr)\)
+\(\exp\bigl(-(x_0^2+x_1^2)/(2t^2)\bigr)\), centred at the circle point
+of radius \(r_*\) and rotated by covariance, with the boundary line at
+signed distance \(d=q s\) from the centre,
+\[
+N=N_0\left[\Phi(q)+\frac{s^2}{r_*^2}\left(2\Phi(q)-\frac{q\,\mathrm e^{-q^2/2}}{\sqrt{2\pi}}\right)\right]+O\!\left(N_0\,\frac{s^3}{r_*^3}\right),
+\]
+where \(N_0=s^2t^2/(\ell^2r_*^2)\) and \(\Phi\) is the standard
+normal distribution function, as \(s/r_*\to0\) at fixed \(q\). The
+order \(s/r_*\) correction vanishes because the gradient of \(\rho\)
+along the boundary normal is proportional to \(d\); the coefficient
+of \(s^2/r_*^2\) tends to \(2\) as \(q\to+\infty\), matching the
+curvature coefficient of the full-window trace, and the term linear
+in \(q\,\mathrm e^{-q^2/2}\) is the boundary-line gradient term.
+These are exact operator and integral identities for nonnegative
+windows of compact support in \(\Omega\), together with an
+asymptotic law for the stated Gaussian profile, verified
+symbolically and numerically; they compute responses of smeared
+windows only, since \(P_\psi\) is not trace class, they do not
+identify \(P_\psi\) with a region of the emergent spacetime, which
+would use Assumption~\ref{ass:emergent-op}, they do not release
+Problem~B from its dependence on Assumption~\ref{ass:dictionary},
+and they do not close Problem~A.

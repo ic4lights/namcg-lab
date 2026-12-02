@@ -21,4 +21,5 @@ scratch/
 strata.ps1
 settings.local.json
 settings.local.json.*
+*.stackdump
 

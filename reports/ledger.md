@@ -2584,3 +2584,358 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
 - Integration: uncommitted (author to commit); appH 134a5aaa -> d442e4e2 (971672 B); backup scratch/backup-appH-pre-145.tex; build_check PASS 473 pp, 0 undef/mult, max overfull 0.00pt, diff-check clean.
 - Milestone: none. Eight integrations this run (ordinals 65-72). Next mandatory full scan at ordinal 73.
 - RUN STOP: external limit (three 5-hour usage-limit hits this run); stopping at a clean point before the ordinal-73 full-scan item. End-of-run pathfinder update + pre-merge SME review dispatched; digest to follow.
+
+## 2026-11-30 ORCH - item 147 A.dictionary semiclassical hypothesis (fundamentality): ACCEPT | M5 | none - PARKED FOR AUTHOR (not integrated)
+- STRUCTURAL - author only package (Mode F hypothesis-class extension of ass:dictionary with bounded negative N1).
+  Proposal r2 answered review-r1-pass1 (provisional ACCEPT WITH REQUIRED REVISIONS | M5). Final review-r1.md (pass 2,
+  rule 3(c) inheritance scan): ACCEPT | M5 | none | improving | 0/0; all seven pass-1 findings closed; N1, the
+  reading audit and the moment-map chart re-derived; payload_kit selftest + generator + cert re-run, byte-exact.
+  Folder proposals/147-a-dictionary-semiclassical-hypothesis/.
+- What is established: N1 under strict reading (S)+(a)+(b) forces Theta = 0 (theorem about one reading, not about
+  the printed clause); three readings of the clause, under R1 (c-number semiclassical) appH L162/L174/L208 are
+  correct as written; the moment-map chart on the 142/143 background is ell-independent, Poisson, commutator error
+  zero. Conditional on the author adopting O1 (R2, noncentral Theta): rank-4 A_{4,12} membership in the
+  hypothesis class, coordinate part only, quadratic-symbol requirement as input, on Omega.
+- NOT integrated: fundamentality packages stop for the author (run-cycle step a). Author decision = adopt exact O1
+  (apply E1-E6 as a package) or keep O-R1 (E3-E6 drop; appH not stale). Problem A stays OPEN / CRITICAL PATH /
+  PROGRAMME CONDITIONAL; no label touched.
+- Cert pinned to appH d442e4e2 (971672 B) + ch03 97f4fd9c (38011 B): if integrated after further integrations,
+  re-run mk_payload_147_r2.py + cert_147_r2 before splicing (anchors are string-based in sec:status-A).
+- Milestone: M5 recorded; loop continues per the autonomy directive. Next: item 148 gatekeeper r1 (ordinal-73
+  full-scan slot).
+
+## 2026-12-01 ORCH - item 148 B.h8-relational-edge-sector (researcher): INTEGRATED as ordinal 73
+- Claim: conditional - Gauss-law edge sector at Gaussian order (delta a^mu = {x^mu, lambda}); one
+  edge charge for all N_s, n_D; exact Maxwell form at constant Theta-bar; Delta c = -1 conditional on
+  the electric centre and the Donnelly-Wall normalisation as declared inputs; comparators
+  c_A = N_tot/6 + n_D - 1, c_A - c_T = 3 - n_D, c_A - c_T^ext = 1. Bounded: heat-kernel locality gives a
+  first-order flat-cone no-go for regular backgrounds (connection/endomorphism enter only at log order,
+  Sigma-supported); resolves adversary B-1 tension between the integrated 141 and 146 passages.
+- Rounds: r1 ACCEPT WITH REQUIRED REVISIONS + FLAGS SME-CONSULT (Finding 1: DonnellyWall2016 cone-smoothing
+  attribution CONTRADICTED by SME primary-source read of 1506.05792; provisional review preserved as
+  review-r1-provisional.md, consult at sme-consult-r1.md); r2 ACCEPT | MILESTONE none | FLAGS none | 0/0.
+- Ordinal-73 mandatory full scan: inheritance route (gatekeeper r1; 29 non-appH files hash-confirmed vs
+  reports/full-scan-2026-11-28.md baseline, changed appH hunks read in full).
+- Integrated uncommitted (author to commit). PRE d442e4e2/971672 -> POST d342a745/979674 (27 insertions,
+  pure insertion). Backup scratch/backup-appH-pre-148.tex.
+- Build: BUILD_CHECK PASS, 475 pages, 0 undefined refs/citations, 0 multiply-defined, max overfull 0.00 pt,
+  git diff --check clean. Digest refreshed after integration: DIGEST CURRENT.
+- Labels: none touched. Problem B remains OPEN, CRITICAL PATH, PROGRAMME CONDITIONAL; -4 kappa_X still
+  not supplied; no milestone. Next mandatory full scan: ordinal 78.
+
+## 2026-12-01 ORCH - item 149 A.rank4-statelevel-egorov-bridge (researcher): INTEGRATED as ordinal 74
+- Claim: derived (conditional on the integrated A4.12 representation data) - on the Weyl symbol algebra of
+  the rank-4 point the dictionary-commutator remainder vanishes identically at every order in Theta: exact
+  Moyal truncation for linear coordinates (deg-6/7 probe), pair identity for all smooth polynomial-growth
+  symbols on Omega (compact-support drop), all-order iteration, exact finite-time Egorov via Schwartz-core
+  ODE and the pair lift, frozen-Theta nonzero remainder identified as what the integrated s/r_* bound
+  measures (bound not superseded). Addresses the ch17 Problem A "error at each order" clause; coordinate/
+  Weyl-symbol class only. Does NOT derive ass:dictionary, does not select (alpha,n), no continuum limit.
+- Rounds: r1 ACCEPT WITH REQUIRED REVISIONS (process-jargon clause in payload + two proposal-text fixes);
+  r2 ACCEPT | MILESTONE none | FLAGS none | 0/0. No SME-CONSULT. Gatekeeper re-derived truncation,
+  pushforward, shear sign, Egorov integration independently; off-default parameter probes green.
+- Chain 4 head edge A.map.rank4-statelevel-egorov-bridge attempted-open; follow-ons it opens:
+  (alpha,n)/ordering selection fed by the exact Egorov identity; invariant-window / relax-(h3) child edges.
+- Integrated uncommitted (author to commit). PRE d342a745/979674 -> POST 5d7f55f9/982654 (10-line pure
+  insertion at appH L210, sec:status-A; eq:dict-again single use). Backup scratch/backup-appH-pre-149.tex.
+- Build: BUILD_CHECK PASS, 477 pages, 0 undefined refs/citations, 0 multiply-defined, max overfull 0.00 pt,
+  git diff --check clean. Digest refreshed after integration.
+- Labels: none touched. Problem A remains OPEN, CRITICAL PATH for the matrix-derived label, PROGRAMME
+  CONDITIONAL; no milestone. Next mandatory full scan: ordinal 78.
+
+## 2026-12-01 ORCH - item 150 A.rank4-dictionary-free-cut (researcher): INTEGRATED as ordinal 75
+- Claim: derived (exact operator identities + exact linear algebra) WITHOUT ass:dictionary at the rank-4
+  A4.12 background: the cut P_psi = 1_{H_psi}(X2,X3) is a well-defined nonzero projection ([X2,X3] = 0 on
+  the nose), covariant alpha_theta(P_psi) = P_{psi-theta} for alpha = Ad exp(i theta X1/ell), 2pi-periodic
+  (spec X1 = ell Z); rigidity: V = <X2,X3> characteristic, exactly two invariant planes, stabilizer of
+  (X0,X1) complex-linear det > 0, orientation-reversing automorphisms force X1 -> -X1 mod V,
+  anti-automorphisms force X0 -> -X0 mod V, all-psi mirror obstruction; P_psi not trace class, no finite
+  number without a window. Cut defined inside the operator algebra (emergence intact); no region
+  identification (would use ass:emergent-op). Problem B NOT released from ass:dictionary; Problem A not
+  closed; no response computed on P_psi.
+- Rounds: r1 ACCEPT | MILESTONE none | FLAGS none | 0/0 first round; no SME-CONSULT. Gatekeeper
+  independently proved the two-invariant-plane claim (eigenvalue pairing), re-derived the full Aut/AntiAut
+  classification, and probed covariance off-default. Three minor notes, no action: appH L160 "all inner" is
+  correct as the infinitesimal/derivation statement (group-level qualifier optional in a future pass only);
+  rigidity-scan case-split partial as proof device (claim true nonetheless); "must be built from the pair
+  (X2,X3)" correctly bounded to the stated covariant half-plane class.
+- Follow-ons opened: windowed response on P_psi via item-145 technology with no dictionary premise at the
+  input; relational wedge candidates narrowed to functions of (X2,X3) in the half-plane class; inner
+  generator exp(t ad e1) = cut rotation as a candidate link to D1-frame questions.
+- Integrated uncommitted (author to commit). PRE 5d7f55f9/982654 -> POST c92e8ebe/985546 (50-line pure
+  insertion at appH L220, under sec:status-A, after the item-149 paragraph). Backup
+  scratch/backup-appH-pre-150.tex.
+- Build: BUILD_CHECK PASS, 477 pages, 0 undefined refs/citations, 0 multiply-defined, max overfull 0.00 pt,
+  git diff --check clean. Digest refreshed after integration: DIGEST CURRENT.
+- Labels: none touched. Problem B remains OPEN, CRITICAL PATH, PROGRAMME CONDITIONAL; Problem A remains
+  OPEN, CRITICAL PATH for the matrix-derived label, PROGRAMME CONDITIONAL; no milestone.
+  Next mandatory full scan: ordinal 78.
+
+## 2026-12-01 ORCH - item 151 A.rank4-windowed-response-cut (researcher): INTEGRATED as ordinal 76
+- Claim: derived WITHOUT ass:dictionary at input, on the integrated rank-4 A4.12 background + item-145
+  window technology: the windowed response N(psi;chi) = Tr(Q(chi) P_psi) = (2pi)^-2 int rho chi 1_Hpsi of
+  the dictionary-free cut family, with arc representation N = int_psi^{psi+pi} g_chi, complementarity,
+  dN/dpsi = g(psi+pi) - g(psi), covariance N(psi; chi o R_theta) = N(psi+theta; chi), product-arc rule
+  (all exact identities); plus the conditional two-term small-window law
+  N/N0 = Phi(q) + (s/r_*)^2 (2 Phi(q) - q phi(q)) + O(eps^3) for the PINNED isotropic-planar Gaussian
+  profile, regime s/r_* -> 0 at fixed q, N0 = s^2 t^2/(ell^2 r_*^2). c2(infinity) = 2 computed in-package
+  (Delta(R^2/r^2) = 4/R^2), NOT inherited. First finite numbers readable from P_psi; feeds the Problem A
+  Missing-step target (error-controlled identification with cut modular data) without a dictionary
+  premise; B Lemmas 1-2 second consumer.
+- Rounds: r1 ACCEPT WITH REQUIRED REVISIONS (0/2 majors: payload underspecified the Gaussian window - the
+  natural alternative reading is false at O(eps^2); proposal's "already recorded" sourcing of c2 = 2 was
+  false), 3 minors (0.02%, 8e-5 x3, R_theta naming); r2 ACCEPT | MILESTONE none | FLAGS none | 0/0.
+  Gatekeeper re-derived the asymptotic independently (high-precision quadrature discriminated the two
+  window readings), probed the closer-token and new profile-pin guards for teeth.
+- Integrated uncommitted (author to commit). PRE c92e8ebe/985546 -> POST 605595d8/988744 (56-line pure
+  insertion at appH L270, before the Problem A Missing-step paragraph, after the item-150 paragraph).
+  Backups scratch/backup-appH-pre-151.tex + scratch/integrator-backup/151-windowed-response-cut/.
+- Build: BUILD_CHECK PASS, 479 pages (477 pre-insertion; cert-confirmed pagination), 0 undefined
+  refs/citations, 0 multiply-defined, max overfull 0.00 pt, git diff --check clean. Digest refreshed.
+- Labels: none touched. Problem A remains OPEN, CRITICAL PATH for the matrix-derived label, PROGRAMME
+  CONDITIONAL; Problem B remains OPEN, CRITICAL PATH, PROGRAMME CONDITIONAL; P_psi NOT identified with an
+  emergent region (ass:emergent-op); no release of B from ass:dictionary; no milestone.
+  Next mandatory full scan: ordinal 78.
+
+## 2026-12-01 ORCH - item 152 A.map.rank4-exact-closedness (researcher): INTEGRATED as ordinal 77
+- Claim: on the integrated rank-4 A4.12 background (chart x, Omega, rho = l^-2 r^-2), derived: A =
+  (eps+2)(d0^2 - d1^2) with core C_c^infty(Omega) is antisymmetric and essentially skew-adjoint on
+  L^2(Omega,rho d^4x) (chart (u,v,tau=ln r,phi) makes rho d^4x constant Lebesgue on R^3 x S^1;
+  A = BE with [B,E] = 2B; fibrewise ker(A* -/+ i) = 0 by the fibre-ODE norm density 2 e^{-2t}|F|^2
+  diverging at t -> -infinity, deficiency indices (0,0)); hence exp(kappa l^2 A_bar) is unitary for
+  every real kappa and Q o U_kappa is an exact HS-isometry for every kappa. Settles the item-145
+  appH L208 unitarity-open sentence. Companion family (eps+n+1)(d0^2 - d1^2)^n essentially
+  skew-adjoint for all n >= 1; skew constant lambda = n+1 forced (gatekeeper verified general n).
+- Bounded selection-NEGATIVE (within the stated class only, rule 6): for gauges generated by this A
+  (and the n-family) on this background/density, closedness / HS-isometry / trace / pairing criteria
+  select neither kappa nor S; r = 0 sits at infinite measure distance (tau = -infinity) and supplies
+  no boundary data. Confirms the (h1)-relaxation alone does not make S matrix-derived; does NOT close
+  the edge's "any rho-antisymmetric invariant S-shifting gauge" half, is not a general (h2) no-go.
+- Rounds: r1 ACCEPT | MILESTONE none | FLAGS none | PROGRESS first | 0/0, single round, no
+  SME-CONSULT. Gatekeeper independently re-derived Jacobian, [B,E] = 2B factorization, adjoint sign
+  crux (mu -> -mu flip immaterial for the two-sided defect test), both defect signs, axis
+  distributions, general-n skew constant, and the all-kappa selection logic; 2 minor notes recorded
+  and accepted (adjoint mu-flip wording; operator-vs-symbol-level compression), no action.
+- Integrated uncommitted (author to commit). PRE 605595d8/988744 -> POST 4784a654/991682 (13-line pure
+  insertion at appH L326-338 before the unique two-line Missing-step anchor, anchor now L339; closer
+  token "infinite measure distance" 0->1). Backups scratch/backup-appH-pre-152.tex +
+  scratch/integrator-backup/152-exact-closedness/.
+- Build: BUILD_CHECK PASS, 479 pages (net +0 vs baseline), 0 undefined refs/citations, 0
+  multiply-defined, max overfull 0.00 pt, git diff --check clean. Digest refreshed: DIGEST CURRENT.
+- Labels: none touched. Problem A remains OPEN, CRITICAL PATH for the matrix-derived label,
+  PROGRAMME CONDITIONAL; Problem B remains OPEN, CRITICAL PATH, PROGRAMME CONDITIONAL; ass:dictionary
+  not assumed, B not released; kappa remains open; no milestone. Next mandatory full scan: ordinal 78
+  - the gatekeeper dispatch reviewing the ordinal-78 package MUST carry the protocol-3(a) full
+  chapters/**/*.tex scan.
+- Review-152-r1 ranked avenues (pathfinder post-77 consumes): (1) odd-(r d_r)-dressed gauges
+  G = (eps+lambda)(d0^2 - d1^2)^n (r d_r)^{2j+1}: fibre coefficient becomes complex, modulus-1
+  killing provably fails, compute deficiency indices explicitly (edge residue; nonzero = boundary
+  parameter space at r=0, zero = stronger no-go); (2) relax-h3-criteria UPGRADED: exact unitary group
+  U_kappa makes state/modular-compatibility and regulated-trace criteria concrete; any future
+  S-selection must be blind-proof to post-composition by U_kappa (all-kappa isometry fact belongs in
+  the Missing-step/gating record); (3) (h2) classification of invariant rho-antisymmetric
+  S-shifting generators beyond kappa-multiples (lambda = n+1 first sample); (4) local-weyl-products
+  against the now-existing U_kappa unitaries; (5) finite-measure-distance backgrounds: note-only for
+  now.
+
+## 2026-12-01 ORCH - item 153 (proposals/153-a-odd-q-deficiency) INTEGRATED as ordinal 78
+- Target: frontier edge A.map.rank4-odd-q-deficiency (chain-4 head, rank 2), named by review-152-r1
+  avenue 1: deficiency indices of the odd-dressed family G_{n,j,lambda} =
+  (eps+lambda)(d0^2-d1^2)^n (r d_r)^{2j+1} on the rank-4 A_{4,12} background.
+- Result: exact classification. STAGE 0: formal transpose computed; odd powers never rho-skew for any
+  lambda (lambda-free skew defect 2 B^n D^m (E+1-n)); odd members symmetric exactly at lambda=n+1; even
+  members skew exactly at lambda=n+1. STAGE 1: deficiency indices (inf,inf) for odd m with n>=1 and
+  lambda>1 (including the unique symmetric lambda=n+1), (0,0) otherwise (even m all lambda, reproducing
+  the item-152 mechanism inside the same machinery). No odd dressing generates a unitary kappa-gauge of
+  the flow type; the (inf,inf) extension data are fibre L2 data with no trace at r=0 (r=0 is tau=-inf at
+  infinite measure distance). The edge's "zero = much stronger no-go" branch is refuted; the positive horn
+  lands as boundary-type fibre data: no selection data, kappa open. Tier: bounded exact computation on the
+  integrated background/chart/density/core; extension parameters are additional input, not selection.
+  Problem A stays OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL; B not
+  released; ass:dictionary not assumed; spacetime emergent. No status/label change (rules 1-2).
+- Pipeline: researcher r1 -> gatekeeper r1 NEEDS EVIDENCE (major: fibre-norm Gamma closed form stated for
+  general n is the n=1 case only - caught by gatekeeper re-derivation; deficiency table unaffected; the
+  mandatory full scan did not fit the r1 session) -> researcher r2 (single authorized sentence swap,
+  byte-diff-proved; stage-1 extended to the x^n integrand with an n=2 table row, OLD-FORMULA-REJECTED
+  counterexample 0.5 vs 1.0, three divergence witnesses) -> dedicated full-scan pass FULLSCAN-ORDINAL78
+  COMPLETE (30/30 chapters files read in full, gapless; no staleness vs the candidate text; protocol-3(a)
+  discharged; saved at proposals/153-a-odd-q-deficiency/fullscan-ordinal78.md) -> gatekeeper r2 ACCEPT
+  (norm formula re-derived independently for general n; diff proof non-vacuous under three injected
+  mutations; cert PASS 481 pp). Rounds: 2. No SME-CONSULT. No milestone trigger; no BREAKTHROUGH or
+  label-change flags; no blind second gatekeeper required.
+- Integration: pure 22-line insertion in appH before the unique two-line Missing-step anchor (anchor PRE
+  L339 -> POST L361), 3768 B; PRE 4784a654933237b123c49a1b3b25c42e6f875fe2/991682 -> POST
+  37d26e1cc9ed9d98843416183675c86d4b362874/995450. BUILD_CHECK PASS; page baseline moves 479 -> 481
+  (payload pagination flow, cert-reconciled); Overfull 0; git diff --check clean. Next mandatory full
+  scan: ordinal 83.
+- Open avenues from review-r2 (ranked, for the pathfinder): (1) selection/exclusion test for the von
+  Neumann extensions of the symmetric odd member G_{n,j,n+1} (lambda=n+1, n>=1, deficiency (inf,inf))
+  against matrix-model structure via the review-152-r1 blind-proof criterion - an exclusion converts the
+  boundary-type parameter space into structural evidence for Problem A, a selection is a new gap with
+  content; (2) mixed/lower-order dressings beyond monomials - the lambda-independent skew-defect mechanism
+  looks structural and would harden "no unitary gauge" beyond the monomial class; (3) background-specificity
+  of the no-trace-at-r=0 conclusion (finite-measure-distance centres are a distinct question and must not
+  inherit the result).
+
+## 2026-12-02 ORCH - item 154 (proposals/154-a-odd-q-extension-selection) INTEGRATED as ordinal 79
+- Target: frontier edge A.map.rank4-odd-q-extension-selection (chain-4 head, rank 2), named by
+  review-153-r2 avenue 1 + SME scout route 1: selection/exclusion test for the von Neumann extensions
+  of the symmetric odd member S = G_{n,j,n+1} (lambda=n+1, n>=1, m=2j+1, deficiency (inf,inf)) against
+  matrix-model structure on the rank-4 A_{4,12} background.
+- Result: BOUNDED NON-SELECTION. On this background (rho=l^-2 r^-2, core C_c^infty): (i) no semibounded
+  self-adjoint extension exists - top symbol p_S=(-1)^(n+j+1) 4^n (u xi_u + v xi_v + sigma) sigma^m
+  (xi_u xi_v)^n is two-signed at every point off {u=v=0} via Q=u+v or Q=u-v witnesses (sigma in
+  {2Q,-Q/2}; the bracket stays in {3Q,Q/2} while sigma^m flips since m odd), both signs on {u=v=0} iff
+  n odd (single sign for even n, stated as the exception); the core form is unbounded above and below on
+  every open set, so Friedrichs and Krein are absent. (ii) The tau-covariant extension class is EMPTY
+  (group covariance puts U in the MASA commutant -> decomposable -> zero by complementary supports);
+  single-translation intertwiners exist - honest counterexample showing the group hypothesis is
+  essential. (iii) Reality class R={W U0 : W unitary, W Wbar=id} (bar = entrywise conjugation in the
+  flip basis; equivalently C_- U an antilinear involution of K_+); every phase multiplier e^{i theta}
+  of ANY theta is compatible (phase cancels across the flip); the mid-research W#=CWC / "theta even in
+  sigma" form is strictly stronger and WITHDRAWN. phi-covariant class = direct integral of sheet-local
+  unitaries; R and Phi neither contains the other; both strictly contain the phase circle. No criterion
+  from reality, tau-covariance or phi-covariance selects a point. Tier: exact symbolic/numeric
+  computation bounded to this background, density and core; a bounded negative, not closure. Problem A
+  stays OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL; B not released;
+  ass:dictionary not assumed; spacetime emergent. No status/label change (rules 1-2).
+- Pipeline: researcher r1 -> gatekeeper r1 ACCEPT WITH REQUIRED REVISIONS (blocking: the two-signedness
+  mechanism clause false as written - off-line sigma->-sigma does not reverse and the on-line case fails
+  for even n; authorized witness-snippet replacement; class-coincidence claim rescoped to correct
+  containments; script teeth added for the even-n on-line case) -> researcher r2 (regenerated payload,
+  fresh cert) -> gatekeeper r2 ACCEPT WITH REQUIRED REVISIONS (record-only: false WW^#=id
+  characterization at five record locations; authorized WWbar=id replacement) -> r3 ACCEPT WITH REQUIRED
+  REVISIONS (two WWW-bar tail typos from a template expansion invisible to substring guards; template
+  fix + G6 run-length guard + M4 positive control) -> r4 ACCEPT, OPEN 0/0. Rounds: 4. No SME-CONSULT.
+  No milestone trigger; no BREAKTHROUGH or label-change flags; no blind second gatekeeper. Accepted r4
+  residual: proposal-r3.md L626 "expected FIRED = 3 / 3" stale vs live 4/4 - harmless bookkeeping; if
+  the record is materially touched again, update L626 to 4/4 and add M4 and G6 in the same touch.
+- Integration: pure 15-line insertion in appH immediately before the unique two-line Missing-step anchor
+  (PRE byte 53122, line 361), 5091 B; PRE 37d26e1cc9ed9d98843416183675c86d4b362874/995450 -> POST
+  e24431f60c4c7d703be16c04d2d94c33fe1b0afa/1000541. Certificate waiver (r2 CERT PASS on byte-identical
+  frozen payload/splice pins; payload carries zero macron and zero WW tokens). BUILD_CHECK PASS; pages
+  stay 481; max Overfull 0.00 pt; closer tokens 3 -> 4; git diff --check clean; orchestrator re-hashed
+  POST live after build. Left uncommitted for the author.
+- Open avenues from review-r4 (re-ranked, for the pathfinder): (1) a matrix-side measure or inner
+  product supplying a weight on the fibre-data space - the operator-level analysis is blind to it by
+  construction (item 153 additional-input line); most promising; (2) selection criteria INSIDE the full
+  reality class {W U0 : W Wbar=id} (sigma-regularity, B-flow behaviour, locality) - strictly larger than
+  the tested phase circle, not exhausted; (3) relaxations of tau-covariance (tau+ semigroup covariance;
+  explicit tau-symmetry breaking by the state) - the no-go needs the full group; (4) mixed dressings
+  (frontier rank-14 edge), record-only. FRONTIER NOTE carried to pathfinder: reality-compatible
+  extensions = {W U0 : W unitary, W Wbar = I}; every phase multiplier compatible for any theta;
+  W# = CWC and "theta even in sigma" WITHDRAWN - never to be written into frontier.yaml.
+
+## 2026-12-02 ORCH - item 155 (proposals/155-a-matrix-side-measure) INTEGRATED as ordinal 80
+- Target: frontier edge A.map.rank4-matrix-side-measure (chain-4 head post-79, rank 2), review-154-r4
+  avenue 1: does the matrix side supply a measure/inner product inducing a weight on the fibre L2
+  deficiency-data space of S = G_{n,j,n+1} (lambda=n+1, n>=1, m=2j+1, deficiency (inf,inf)) that
+  selects or excludes extensions, on the rank-4 A_{4,12} background (rho=l^-2 r^-2, core C_c^infty).
+- Result: EXCLUSION, not selection - the edge's prescribed named non-existence input. (i) The matrix
+  side carries exactly one measure triple (rho, star, Tr): the trace measure IS the Liouville/Weyl
+  phase measure (rho*|det dx/d(zeta,p)|=1, det=-l^4|zeta|^2=-PfTheta; (2 l^2)^-1 du dv dtau dphi in
+  the chart; unique Hamilton-invariant density up to a constant on connected Omega; the one-point
+  coordinate Lebesgue measure is not invariant, div V0 = 2l exact). (ii) (rho,star,Tr) is
+  Poisson-natural; its descent to defect data reproduces exactly the known fibre weight 1/|nu| at
+  lambda=n+1 and nothing more; every functional of the triple is U-blind (invariant under the item-154
+  arbitrary-theta phase freedom), so no matrix-side measure built from the triple can depend on the
+  extension parameter. (iii) Positivity excludes the whole von Neumann family UNIFORMLY - read
+  exactly: exclusion from the SEMIBOUNDED/positive class via the core form shared by all extensions
+  plus the two-signed principal symbol (mechanism = re-derivation of the integrated item-154 theorem);
+  the extensions themselves remain (inf,inf)-parametrized and exist (item 153 not contradicted).
+  Tier: established exact identities/derivations bounded to this background/chart/density/core and
+  monomial dressings G_{n,j,lambda}; non-existence is of matrix-side selecting measures natural to
+  the triple, not of selection by criteria of other kinds. Problem A stays OPEN / CRITICAL PATH for
+  the matrix-derived label / PROGRAMME CONDITIONAL; B not released; ass:dictionary not assumed;
+  spacetime emergent. No status/label change (rules 1-2).
+- Pipeline: researcher r1 -> gatekeeper r1 ACCEPT, OPEN 0/0, PROGRESS: first, no flags (one round;
+  decisive scrutiny requested and delivered: the exclusion sentence is class-uniform positive-class
+  exclusion, NOT non-existence of extensions; all central identities re-derived independently by the
+  gatekeeper incl. fibre-norm integral matching item-153's corrected r2 form; independent cert PASS
+  483 pp with a control compile pinning the 481 baseline; withdrawn W#/CWC/even-in-sigma forms grep-
+  verified absent). Two minor findings adjudicated NOT REQUIRED (do not cite the non-Poisson-change
+  clause as a stabilizer equivalence; keep the scope qualifier on the non-existence sentence in all
+  records). Rounds: 1. No SME-CONSULT. No milestone trigger; no BREAKTHROUGH or label-change flags;
+  no blind second gatekeeper.
+- Integration: 25-CRLF-line insertion (INS generated from payload via payload_kit.to_crlf_payload,
+  2,303 B pin-matched incl. +2-byte blank-line join) immediately before the unique two-line
+  Missing-step anchor (PRE byte 58213, line 376); PRE e24431f60c4c7d703be16c04d2d94c33fe1b0afa/
+  1000541 -> POST 687abc1b2d2fea7151441f2f98599b46958d4f4c/1002844. BUILD_CHECK PASS; page baseline
+  MOVES 481 -> 483 (certified splice-flow cascade, precedents item 152 +2; gatekeeper control compile
+  of the live tree reproduced 481/3504735 B pre-splice); max Overfull 0.00 pt; closer tokens 6 -> 7;
+  git diff --check clean; orchestrator re-hashed POST live after build (also 4,655 lines).
+- Open avenues from review-r1 (re-ranked, for the pathfinder): (1) NON-positivity selection criteria
+  inside the full reality class {W U0 : W Wbar=I} (locality, sigma-regularity, B-flow behaviour) -
+  untouched and NOT weakened by the positivity exclusion (edge A.map.rank4-full-reality-class-selection
+  now dispatch head); (2) modular/state-compatibility criteria (A.map.rank4-relax-h3-criteria) - not
+  measures, outside the non-existence; (3) finite-measure-distance backgrounds where the item-153
+  no-trace-at-r=0 fact fails and trace-based selection could live (distinct question; must not
+  inherit the no-trace result); (4) mixed/lower-order dressings (H1 of 154) where the two-signed core
+  form driving the exclusion may fail; (5) densities invariant under a proper Hamiltonian subfamily -
+  exist but not fixed by the background; explicit new inputs only, never derived measure data.
+  Gatekeeper binding wording for records: integrate without inflating the exclusion sentence; the
+  extensions remain (inf,inf)-parametrized and exist.
+## 2026-12-02 ORCH - item 156 A.map.rank4-full-reality-class-selection - INTEGRATED as ordinal 81
+- Package: non-positivity criteria (label-locality, sigma-regularity, B-flow) on the full reality class
+  R = {W U0 : W unitary, W Wbar = id} for S = G_{n,j,n+1}, rank-4 A4,12, rho=l^-2 r^-2, core C_c^infty.
+- Result (accepted): diagonal-unitary reality criterion = phase even under k->-k (J acts G(k)->conj(G(-k)));
+  joint commutant of the four label algebras (circle, s, y, sigma) = labelwise multipliers; locality in all
+  labels cuts R to exactly the parity-restricted phase orbit {M_e^{i theta} U0} (if-then tiered; theta(y,sigma)
+  record phases all compatible); three real involutive relabelling witnesses (k-reflection, even-n s-sheet swap,
+  band reflection sigma^{m+1}->c^{m+1}+d^{m+1}-sigma^{m+1} on [c,d] + identity outside, 0<c<d) each in R, each
+  failing exactly one locality condition, pairwise distinct one-sided classes; sigma-regularity adds nothing
+  beyond locality/smoothness of theta; B-flow defect identity exact, RHS not L2 at the large-t fibre end
+  (exponent -n-3), so e^{i alpha B} Dom(S_U) not subset Dom(S_U) for EVERY U: B-flow is a uniform non-selector.
+  Residual phase orbit undistinguished within these criteria. Bounded to this background/density/core;
+  Problem A stays OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL (labels untouched).
+- Pipeline: 2 rounds. r1 ACCEPT-WITH-REVISIONS (F1-F7: circle label missing from commutant list; L2 divergence
+  end = large-t not puncture; sigma-symbol clause false for band witness; band involution not global; k->-k
+  parity missing; epsilon=E; locality stated on W not U). r2 fixed all within authorization; delta guard
+  confined changes to lines {2,3,4,5,6,8,14,15}; r1 artifacts byte-preserved. r2 ACCEPT (proving: improving).
+- Bytes: PRE 687abc1b/1,002,844; INS insert-r2 f86343f7/3,405 (researcher shipped it this round); anchor byte
+  60,516 line 401; POST 3b8a0847/1,006,249 = PRE+INS; closer 7->8; 483 pp, 0 Overfull >2pt, build_check PASS.
+  Note anchor count: bare paragraph line 9x substring / 8x CRLF-line-start.
+- Avenues from review-r2 (ranked; for pathfinder): (1) state/modular-data compatibility criteria on ext(S)
+  (edge A.map.rank4-relax-h3-criteria; selection needs input OUTSIDE label-locality/flow); (2) matrix-side
+  label refinement (finer labels shrink the commutant - upstream gating); (3) single-translation (non-group)
+  tau-covariance (nonzero intertwiners exist per record); (4) even-n two-sheet coexistence and finite-measure-
+  distance backgrounds that could separate phase points; (5) no further gain expected from circle-parity /
+  reality axes within this criterion set.
+## 2026-12-02 ORCH - item 157 A.map.rank4-relax-h3-criteria - INTEGRATED as ordinal 82
+- Package: state/modular-data compatibility criteria on ext(S) for S = G_{n,j,n+1}, rank-4 A4,12,
+  rho=l^-2 r^-2, core C_c^infty, deficiency (inf,inf); the relax-h3 edge from review-156-r2 avenue 1.
+- Result (accepted): (D1) the residual phase orbit {M_e^{i theta} U0} of item 156 is exactly the
+  C-compatible defect-multiplier orbit of U0 (C = chart conjugation with law
+  a_-(k,sigma)=conj(a_+(-k,-sigma))); theta even under k->-k iff the multiplier commutes with C;
+  surjective onto even phases. (D2) W*(S_U) abelian: automorphism-level modular data of a single
+  extension is trivial. (D3) exact von Neumann state-domain selection law: psi in
+  Dom(S_{M_e^{i eta} U0}) iff g_-=e^{i eta} U0 g_+ on Sigma with parity-compatible ratio;
+  single-sided vectors in no domain; a supplied consistent covering family selects a unique orbit
+  member (conditional on the supplied family); equivariant with the orbit action;
+  U->Dom(S_U) injective. (D4) commutators. (D5) bounded negative with named obstruction: the
+  criterion is kappa-blind (ext(S) kappa-free; post77-compliant) and consumes supplied-state
+  defect-component data that the (rho,star,Tr) measure triple does not carry (post80-compliant) -
+  a gap, not non-existence of selectors. Defect-level claims exact; whole-space implementability
+  of side-dependent multiplier pairs explicitly NOT proven. Problem A stays OPEN / CRITICAL PATH /
+  PROGRAMME CONDITIONAL (labels untouched).
+- Pipeline: 2 rounds. r1 ACCEPT-WITH-REVISIONS (F1 minor, record only: patched D1 rho-evenness
+  chain in proposal-r1.md carried two false intermediate equalities; payload unaffected and
+  integrable as-is; F2 informational: patch_r1.py edited the hash-pinned record without preserving
+  pre-patch bytes). r2 record-only fix: superseded bytes preserved as proposal-r1-submitted.md
+  (1872c917/28,535); fix_d1_r2.py with wrong-pre-pin refusal (G1 verified live) and selftest
+  FIRED=11/11; corrected chain byte-identical to the gatekeeper-authorized snippet. r2 ACCEPT
+  (PROGRESS: improving). Gatekeeper numeric re-derivation with counterexample teeth: the removed
+  equality violates the endpoint by 12.0; dropping the C-condition breaks parity (17.3).
+- Bytes: PRE 3b8a0847/1,006,249; INS insert-r1 938a26f2/2,095 (25 CRLF, 0 bare LF); anchor byte
+  63,921 line 418 (PRE); POST b0758af7/1,008,344 = PRE+INS; closer 8->9; payload POST lines
+  418-442 (anchor now byte 66,016 line 443); 483 pp, 0 Overfull >2pt, build_check PASS, tracked
+  PDF restored, left uncommitted. Anchor count: bare paragraph token 9x substring / 9x
+  CRLF-line-start / 8x own-line - the Problem C occurrence (pre-integration byte 268,097) is
+  inline within its line; the two-line anchor (token CRLF + 'An error-controlled identification')
+  is unique.
+- Avenues from review-r1/r2 (ranked; for pathfinder): (1) compute defect components (g_+,g_-) of
+  a matrix-natural state - turns the conditional selection law into an actual selector (proposal
+  positive aim 1; highest value, derivation-first); (2) matrix-side label refinement via Problem N
+  (upstream gating); (3) finite-measure-distance backgrounds where boundary/trace data revive;
+  (4) mixed/lower-order dressings (154 H1) where the two-signed core exclusion fails; (5)
+  cross-kappa linking for a kappa selector (D5 fork iv); (6) even-n two-sheet backgrounds.
