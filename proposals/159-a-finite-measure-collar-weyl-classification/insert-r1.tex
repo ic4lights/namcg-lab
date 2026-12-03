@@ -1,0 +1,72 @@
+\paragraph{Fibre Weyl thresholds under exponential deformations of the chart density.}
+As a comparison datum for the recorded deficiency computation, deform the chart
+measure by a positive exponential in \(\tau\),
+\[
+d\mu_c=e^{c\tau}\,d\mu_0 ,
+\]
+with real parameter \(c\). The trace measure is a constant multiple of the flat chart
+measure and, up to a constant, the only Hamilton-invariant density on \(\Omega\): the
+deformation is a chart-level comparison datum, not a matrix trace density candidate,
+and the recorded rigidity pins \(c=0\) within the matrix-derived class. The half-collar
+\(\{\tau<-T\}\) has finite \(\tau\)-measure if and only if \(c>0\), the transverse
+factor is unchanged, and the chart distances are untouched. The map
+\(W_c\psi=e^{c\tau/2}\psi\) is unitary from \(L^2(\mu_c)\) onto \(L^2(\mu_0)\), and the
+family conjugates as
+\[
+W_c\,G_{n,j,\lambda}\,W_c^{-1}
+=(E+\lambda-\tfrac c2)\,B^{n}\,(D-\tfrac c2)^{m};
+\]
+the \(\mu_c\)-adjoint anti-involution is \(E^{\dagger_c}=-E-2-c\), \(B^{\dagger_c}=B\),
+\(D^{\dagger_c}=-D-c\). Consequently, for \(c\neq0\) no value of \(\lambda\) makes the
+original family symmetric for odd \(m\) or skew-symmetric for even \(m\), and the
+recorded symmetric value \(\lambda=n+1\) is rigid to \(c=0\). A symmetric replacement
+exists at every \(c\): the shifted member
+\[
+\widetilde G_{n,j}=(E+n+1+\tfrac c2)\,B^{n}\,(D+\tfrac c2)^{m}
+\]
+is symmetric for odd \(m\), skew-symmetric for even \(m\), and obeys
+\(W_c\widetilde G_{n,j}W_c^{-1}=G_{n,j,n+1}\), so its defect spaces are the unitary
+images of the recorded ones. Fibrewise, the defect equation
+\(G_{n,j,\lambda}^{\dagger_c}\psi=\mu\psi\) with \(\mu=\pm\mathrm i\) reduces under
+\(W_c\) to the recorded fibre ODE with the label shift
+\(-\mathrm i\sigma\mapsto\tfrac c2-\mathrm i\sigma\):
+\[
+\bar q_c=4^{n}(-1)^{n}s^{n}\,(\tfrac c2-\mathrm i\sigma)^{m}\,\mathrm e^{2nt},
+\qquad
+\nu_c=\frac{\mu}{4^{n}(-1)^{n}s^{n}(\tfrac c2-\mathrm i\sigma)^{m}} .
+\]
+The number \(\nu_c\) is non-real when \(c\neq0\) and \(\sigma\neq0\); its modulus is
+invariant under \(\sigma\mapsto-\sigma\) and its real part changes sign, so the
+surviving labels for \(\mu=+\mathrm i\) and \(\mu=-\mathrm i\) remain complementary
+sets of positive measure in \((s,\sigma)\). By the isometry, the squared fibre norm is
+the recorded \(x=\mathrm e^{-2t}\) integral with \(\lambda\mapsto\lambda-\tfrac c2\)
+and \(\nu\mapsto\operatorname{Re}\nu_c\),
+\[
+\int_0^\infty x^{\lambda-c/2-2}\,
+e^{-(\operatorname{Re}\nu_c/n)\,x^{n}}\,\mathrm dx ,
+\]
+which converges if and only if \(\operatorname{Re}\nu_c>0\) and \(\lambda>1+c/2\), with
+closed form
+\[
+w_c=\frac1n\Bigl(\frac{n}{\operatorname{Re}\nu_c}\Bigr)^{p_c/n}
+\Gamma\bigl(p_c/n\bigr),
+\qquad
+p_c=\lambda-1-\tfrac c2 .
+\]
+The weight has a simple \(\Gamma\)-pole at the borderline \(\lambda=1+c/2\), where the
+integral diverges logarithmically, and for \(p_c=n\), i.e. \(\lambda=n+1+c/2\), it
+equals \(1/\operatorname{Re}\nu_c\) for every \(c\); at \(c=0\) the threshold and the
+weight reduce to the recorded ones. For \(n\ge1\) and \(c\neq0\) the defect equation
+has \(L^2(\mu_c)\) solutions exactly at \(\lambda>1+c/2\), for both parities of \(m\),
+so at \(\lambda=n+1\) the defect spaces are infinite-dimensional for \(c<2n\) and
+trivial for \(c\ge2n\); at \(c=0\) the statement reduces to the recorded dichotomy,
+\((\infty,\infty)\) for odd \(m\) when \(\lambda>1\) and \((0,0)\) otherwise. At even
+\(m\) the deformation changes that dichotomy: the defect spaces are trivial for every
+\(\lambda\) at \(c=0\) and infinite-dimensional exactly at \(\lambda>1+c/2\) for
+\(c\neq0\). The line \(\lambda=1+c/2\) and the half-collar finiteness line \(c=0\) are
+independent: finite \(\tau\)-measure at \(c>0\) coexists with trivial defect spaces at
+\(\lambda\le1+c/2\), and for \(c<0\) the criterion is unchanged in form. These are
+exact operator identities and exact fibre integrability checks on this chart family
+only, with \(c\neq0\) a comparison datum; they decide no gauge as matrix-derived, they
+leave the choice of \(\kappa\) open, and they do not close Problem~A.
+

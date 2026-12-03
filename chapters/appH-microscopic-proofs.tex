@@ -440,6 +440,201 @@ route imports state data that the measure triple does not carry, and it selects 
 on this background by itself. These statements are exact for this background and this density
 only, and do not close Problem~A.
 
+\paragraph{Defect components as critical-tail data.}
+On the fibre reduction of the symmetric odd member, the defect components of
+a state in the domain of an extension are read off the critical tail of \(\widehat\psi\): for almost
+every fibre label the expression \(e^{(\lambda-\mathrm i\sigma)t}\widehat\psi\) tends to a
+limit \(B_\psi\) as \(t\to+\infty\) and to zero as \(t\to-\infty\), the first limit vanishes
+exactly on \(\mathrm{Dom}(\bar S)\), and the defect components are \(B_\psi\) carried by the
+square-integrable fibre solutions on the sets \(C_{+}=\{\sigma:\nu_{+}>0\}\) and
+\(C_{-}=\{\sigma:\nu_{-}>0\}\). Modulo \(\mathrm{Dom}(\bar S)\) the boundary amplitude
+\(B_\psi\) is the whole of the data: every \(L^{2}\) amplitude \(B\) of \((s,y,\sigma,k)\)
+with the fibre weight \(1/|\nu|\) is realised as \(B_\psi\) by an element of
+\(\mathrm{Dom}(S^{*})\) built from those solutions. Hence \(\Sigma=\{U_{0}g_{+}\ne0\}\) is
+carried by \(C_{-}\) for every state, a family of states whose defect supports cover label
+space is not realisable on this background, state data fix the orbit member of
+\(\{M_{e^{\mathrm i\theta}}U_{0}\}\) only through a phase on \(\Sigma\), the selection output
+is a coset moving equivariantly with the defect multipliers, and its residual subgroup is
+the phases trivial on \(C_{-}\). Chart-Schwartz states, including the Gaussian states of the
+background, decay faster than every exponential in \(t\) and carry \(B_\psi=0\), so they
+select nothing, real amplitudes supported on a reflection-symmetric label set give the ratio
+\(B(\sigma)/B(-\sigma)=\pm1\) on \(\Sigma\), and a nonzero \(B\) localises in the fibre label
+\(y\), which the fibre equation and the recorded matrix-side data leave translation-invariant;
+the measure triple fixes no such localisation. These statements are exact for this background
+and this density only, they add no state datum beyond those the recorded background carries,
+and do not close Problem~A.
+
+\paragraph{Fibre Weyl thresholds under exponential deformations of the chart density.}
+As a comparison datum for the recorded deficiency computation, deform the chart
+measure by a positive exponential in \(\tau\),
+\[
+d\mu_c=e^{c\tau}\,d\mu_0 ,
+\]
+with real parameter \(c\). The trace measure is a constant multiple of the flat chart
+measure and, up to a constant, the only Hamilton-invariant density on \(\Omega\): the
+deformation is a chart-level comparison datum, not a matrix trace density candidate,
+and the recorded rigidity pins \(c=0\) within the matrix-derived class. The half-collar
+\(\{\tau<-T\}\) has finite \(\tau\)-measure if and only if \(c>0\), the transverse
+factor is unchanged, and the chart distances are untouched. The map
+\(W_c\psi=e^{c\tau/2}\psi\) is unitary from \(L^2(\mu_c)\) onto \(L^2(\mu_0)\), and the
+family conjugates as
+\[
+W_c\,G_{n,j,\lambda}\,W_c^{-1}
+=(E+\lambda-\tfrac c2)\,B^{n}\,(D-\tfrac c2)^{m};
+\]
+the \(\mu_c\)-adjoint anti-involution is \(E^{\dagger_c}=-E-2-c\), \(B^{\dagger_c}=B\),
+\(D^{\dagger_c}=-D-c\). Consequently, for \(c\neq0\) no value of \(\lambda\) makes the
+original family symmetric for odd \(m\) or skew-symmetric for even \(m\ge2\), and the
+recorded symmetric value \(\lambda=n+1\) is rigid to \(c=0\). A symmetric replacement
+exists at every \(c\): the shifted member
+\[
+\widetilde G_{n,j}=(E+n+1+\tfrac c2)\,B^{n}\,(D+\tfrac c2)^{m}
+\]
+is symmetric for odd \(m\), skew-symmetric for even \(m\), and obeys
+\(W_c\widetilde G_{n,j}W_c^{-1}=G_{n,j,n+1}\), so its defect spaces are the unitary
+images of the recorded ones. Fibrewise, the defect equation
+\(G_{n,j,\lambda}^{\dagger_c}\psi=\mu\psi\) with \(\mu=\pm\mathrm i\) reduces under
+\(W_c\) to the recorded fibre ODE, with the defect label entering through two
+slots. The flat-reduced convention reduces the \(\mu_c\)-adjoint by \(W_c\):
+the reduced adjoint \(W_cG_{n,j,\lambda}^{\dagger_c}W_c^{-1}\) applies
+\((-\partial_\tau-\tfrac c2)^m\), \(B^n\), \(\lambda-2-\tfrac c2-E\), so its symbol
+slot obeys \(-\mathrm i\sigma\mapsto-\tfrac c2-\mathrm i\sigma\) (weighted
+\(-\mathrm i\sigma-c\)) and its tail slot \(\lambda\mapsto\lambda-\tfrac c2\), the two
+shifting together with drift minus slot \(\lambda\). The recorded convention
+\(-\mathrm i\sigma\mapsto\tfrac c2-\mathrm i\sigma\) keeps the tail of the reduced
+equation, so there drift minus slot is \(\lambda-c\); its symbol slot is the
+flat-reduced one at deformation parameter \(-c\), equivalently
+\(\sigma\mapsto-\sigma\) up to \((-1)^m\). Write \(\nu_{\mathrm h}\) for the value
+of \(\nu\) at the flat-reduced slot; the recorded convention carries the pair:
+\[
+\bar q_c=4^{n}(-1)^{n}s^{n}\,(\tfrac c2-\mathrm i\sigma)^{m}\,\mathrm e^{2nt},
+\qquad
+\nu_c=\frac{\mu}{4^{n}(-1)^{n}s^{n}(\tfrac c2-\mathrm i\sigma)^{m}} .
+\]
+The number \(\nu_c\) is in general non-real when \(c\neq0\) and \(\sigma\neq0\), possibly
+real at finitely many \(\sigma\); its modulus is invariant under \(\sigma\mapsto-\sigma\)
+and its real part changes sign, so the surviving labels for \(\mu=+\mathrm i\) and
+\(\mu=-\mathrm i\) remain complementary sets of positive measure in \((s,\sigma)\) when
+\(m\ge1\). By the isometry, the squared fibre norm of a defect
+solution is the recorded \(x=\mathrm e^{-2t}\) integral with
+\(\lambda\mapsto\lambda-\tfrac c2\) and \(\nu\mapsto\operatorname{Re}\nu\), where
+\(\nu\) is \(\nu_c\) or \(\nu_{\mathrm h}\) according to the symbol-slot
+convention; the recorded convention gives
+\[
+\int_0^\infty x^{\lambda-c/2-2}\,
+e^{-(\operatorname{Re}\nu_c/n)\,x^{n}}\,\mathrm dx ,
+\]
+which converges if and only if \(\operatorname{Re}\nu_c>0\) and \(\lambda>1+c/2\), with
+closed form
+\[
+w_c=\frac1n\Bigl(\frac{n}{\operatorname{Re}\nu_c}\Bigr)^{p_c/n}
+\Gamma\bigl(p_c/n\bigr),
+\qquad
+p_c=\lambda-1-\tfrac c2 .
+\]
+The weight has a simple \(\Gamma\)-pole at the borderline \(\lambda=1+c/2\), where the
+integral diverges logarithmically, and for \(p_c=n\), i.e. \(\lambda=n+1+c/2\), the displayed weight
+equals \(1/\operatorname{Re}\nu_c\) for every \(c\), the flat-reduced weight being
+\(1/\operatorname{Re}\nu_{\mathrm h}\), equal to this at odd \(m\) and to its
+negative at even \(m\ge2\); at \(c=0\) the threshold and the
+weight reduce to the recorded ones. For \(n\ge1\) and \(c\neq0\) the defect equation
+has \(L^2(\mu_c)\) solutions exactly at \(\lambda>1+c/2\), for both parities of nonzero
+\(m\), so at \(\lambda=n+1\) the defect spaces are infinite-dimensional for \(c<2n\) and
+trivial for \(c\ge2n\); at \(c=0\) the statement reduces to the recorded dichotomy,
+\((\infty,\infty)\) for odd \(m\) when \(\lambda>1\) and \((0,0)\) otherwise. At even
+\(m\ge2\) the deformation changes that dichotomy: the defect spaces are trivial for every
+\(\lambda\) at \(c=0\) and infinite-dimensional exactly at \(\lambda>1+c/2\) for
+\(c\neq0\). At \(m=0\) the original family is skew-symmetric at \(\lambda=n+1+\tfrac c2\),
+and \(\operatorname{Re}\nu_c\equiv0\), so its defect spaces are \((0,0)\) for every
+\(\lambda\) and \(c\). The line \(\lambda=1+c/2\) and the half-collar finiteness line
+\(c=0\) are independent: finite \(\tau\)-measure at \(c>0\) coexists with trivial defect
+spaces at \(\lambda\le1+c/2\), and for \(c<0\) the criterion is unchanged in form. These
+are exact operator identities and exact fibre integrability checks on this chart family
+only, with \(c\neq0\) a comparison datum; they decide no gauge as matrix-derived, they
+leave the choice of \(\kappa\) open, and they do not close Problem~A.
+
+\paragraph{Complexified label structure and matrix-side label actions.}
+On this chart family the fibre reduction uses the defect label through two
+independent slots: the symbol slot \(z=-\mathrm i\sigma\), entering
+\(\bar q=4^n(-1)^n s^n z^m\mathrm e^{2nt}\) and
+\(\nu_\mu=\mu/(4^n(-1)^n s^n z^m)\), and the tail slot
+\(\lambda-\mathrm i\sigma\), entering the fibre norm. Both slots are
+generated by recorded multipliers of one positive operator: the radius
+\(\hat r=|(X_2,X_3)|=\ell|\zeta|\) obeys \(\mathrm e^{\hat\tau}=\hat r\) in
+the coordinates \(\tau=\ln r\), so the deformation of the preceding paragraph
+has \(W_c=\hat r^{c/2}\), while
+\[
+\mathrm e^{\mathrm i\alpha\hat\tau}=\ell^{\mathrm i\alpha}U_{\alpha,0},
+\]
+and the multiplier \(\mathrm e^{a\hat\tau}\) acts by
+\(\partial_\tau\mapsto\partial_\tau-a\): the real and imaginary powers of
+\(\hat r\), affiliated to \(\mathrm W^*(X_2,X_3)\), carry the two slots.
+For \(c\ne0\) two symbol-slot conventions must be told apart. The
+flat-reduced convention reduces the \(\mu_c\)-adjoint
+\(G_{n,j,\lambda}^{\dagger_c}\) by \(W_c\); that adjoint applies
+\((-\partial_\tau-c)^m\), \(B^n\), \(\lambda-2-c-E\), and the
+\(W_c\)-reduced adjoint applies \((-\partial_\tau-\tfrac c2)^m\), \(B^n\),
+\(\lambda-2-\tfrac c2-E\), so that the symbol slot moves by
+\(z\mapsto z-\tfrac c2\) (weighted \(-\mathrm i\sigma-c\)) and the tail by
+\(\lambda\mapsto\lambda-\tfrac c2\): the two slots shift together, and drift
+minus slot equals \(\lambda\). The recorded convention of the preceding
+paragraph shifts instead \(z\mapsto z+\tfrac c2\) with the same tail, so
+there drift minus slot is \(\lambda-c\); its \((\bar q_c,\nu_c)\) pair is
+self-consistent for its own fibre ODE, its label shift is the same datum at
+deformation parameter \(-c\), equivalently \(\sigma\mapsto-\sigma\) up to
+\((-1)^m\), and the two conventions are tied by
+\(\nu_{\mathrm h}=\bar\nu_{\mathrm r}\) at odd \(m\) and
+\(\nu_{\mathrm h}=-\bar\nu_{\mathrm r}\) at even \(m\):
+\(\operatorname{Re}\nu\) and \(|\nu|\) coincide at odd \(m\), while at even
+\(m\) the positive sets are complementary. At \(m=0\) the conventions
+coincide: \(\nu\equiv\mu/(4^n(-1)^n s^n)\), purely imaginary at
+\(\mu=\pm\mathrm i\), with no pole and no label transitions. In either
+convention the deformed defect equation is solved by
+\[
+\widehat\psi_{\mu,c}=\exp\Bigl((-\lambda+\tfrac c2+\mathrm i\sigma)t-\tfrac{\nu}{2n}\,\mathrm e^{-2nt}\Bigr)G(y,\sigma),
+\]
+with \(\nu\) read from the convention used for the symbol slot. Viewed as a
+function of \(z\), the multiplier \(\nu_\mu\) extends meromorphically with a
+pole of order \(m\) at \(z=0\), i.e.\ at \(r=0\), for every nonzero \(m\);
+for \(\mu=\pm\mathrm i\) it obeys \(\nu(\bar z)=-\bar\nu(z)\), which forces
+the \(\sigma\)-parities recorded for \(\nu_c\), even modulus and odd real
+part, at every \(c\) in both conventions, and
+\(\operatorname{Re}\nu_{\pm\mathrm i}\) equals
+\(\mp\sin(m\theta)/(4^n(-1)^n s^n\rho^m)\), where
+\(\theta=\arg(\tfrac c2+\mathrm i\sigma)\) and
+\(\rho=|\tfrac c2-\mathrm i\sigma|\) in the recorded convention and with
+\(c\mapsto-c\) in the flat-reduced one. Hence for \(m\ge1\) and \(c\ne0\)
+the recorded label line \(\operatorname{Re}z=c/2\) meets the real-\(\nu\)
+rays \(z^m\in\mathrm i\mathbb R\) in exactly \(2\lfloor m/2\rfloor\) labels,
+at \(\sigma=(c/2)\tan((2j+1)\pi/2m)\), none at \(\sigma=0\), and the
+flat-reduced line \(\operatorname{Re}z=-c/2\) yields the same label set;
+the defect support \(\{\operatorname{Re}\nu>0\}\) is unbounded for every
+\(c\ne0\) and fragments across \(m\) (odd \(m\)) or \(m-1\) (even \(m\ge2\))
+label transitions at \(\sigma=-(c/2)\tan(k\pi/m)\), the same transition set
+in both conventions, against the single half-line transition recorded at
+\(c=0\). The matrix-side label actions split as well:
+\(U_{0,n}\) commutes with \(G_{n,j,\lambda}\) exactly, its coefficients
+being \(\varphi\)-free, and relabels the \(\varphi\)-label of the defect
+data by the exact \(\mathbb Z\)-action \(k\mapsto k+n\); the recorded flip
+is \(\varphi\)-covariant, and in the \(\varphi\)-mode truncation a phase
+dressing of the flip stays \(\varphi\)-covariant only for constant phase,
+because the commutant of the shift among diagonal multipliers is scalar.
+The \(\sigma\)-label itself admits no exact matrix-side relabelling by
+translation: the commutator
+\([G_{n,j,\lambda},\mathrm e^{\mathrm i\alpha\hat\tau}]\) is nonzero,
+\(\tau\)-translations act on defect data only through the character
+\(\mathrm e^{\mathrm i\sigma t_0}\), and the recorded \(U_{\alpha,n}\)
+shifts \((x_0,x_1)\) by \((-\ell\alpha,\ell n)\) with the cubic Weyl-map
+anomaly (nonzero on cubics, \(-\ell^3\alpha/2\) on \(x_0^3\),
+\(+\ell^3 n/2\) on \(x_0^2x_1\), zero in degree \(\le2\)); no recorded
+unitary acts on \(\sigma\) by a nonzero translation, the recorded flip
+\((U_0G)(y,\sigma)=G(y,-\sigma)\) reversing it. The conjugation, adjoint,
+action, commutator and anomaly statements and the slot extractions above
+are exact operator identities on this chart family, the recorded-convention
+sentences fix that convention's slot, the meromorphic claims are exact
+continuation statements, and the phase-dressing claim is a
+finite-dimensional mode computation; they do not close Problem~A.
+
 \paragraph{Missing step.}
 An error-controlled identification of the algebraic inclusion generated
 by \(K_0\) (or of \([\hat X,\Phi]\)) with the modular Hamiltonian \(H_D\)
@@ -1001,6 +1196,15 @@ At \(n_D=0\) this is the value \(c_W(-1)\) of the paragraph on the matrix gauge 
 \emph{Pairing.} About constant \(\bar\Theta\) the reflection \(P\) and the reflection of the chart alone give the same first-order result, by the preceding paragraph, and the number of edge charges does not depend on the pairing. On the radial block class with the reflection \(P\) the reduced density matrix is the integral over the background and the statements above apply; with the reflection of the chart alone the doubled coefficients of the connection operator on that class jump across the slice, and the flat-cone statement is not established for them here.
 
 These statements are for the Poisson limit, the Gaussian order, \(\alpha=1\), one loop, the \(\LUV^2\) term with one proper-time limit per operator, regular pulled-back backgrounds, the fixed-state replica and the electric centre. They do not derive the electric centre, the normalisation of the edge integral or the measure of the matrix integral, and do not treat Moyal corrections, the regime \(\LUV\sim\Theta^{-1/2}\), second order in \(\varepsilon\), or the logarithmic and finite terms. The wedge is a region of the chart of the Poisson limit, which uses Assumption~\ref{ass:dictionary}, and its identification with a region of the emergent spacetime uses Assumption~\ref{ass:emergent-op}. These statements do not establish fixed-volume stationarity of the tensor block or derive Assumption~\ref{ass:EE}, and give no value or sign of \(G_{\mathrm{eff}}\). Problem~B remains open and PROGRAMME CONDITIONAL.
+
+\paragraph{Order \(\LUV^2\): the edge integral and the logarithmic-order connection-sector coefficient (conditional; not closure).}
+Keep the setting of the paragraph on locality of the coupling on the replica cover and the Gauss-law edge sector: \(N_\Sigma\) edge coordinates with edge kernel \(K\), the edge integral \(Z_{\mathrm{edge}}(n)\) of the replica cover, and the logarithmic contact recorded there, with index weight \(\kappa_X=1-\tfrac12n_D\).
+With the charge fixed on all sheets and spread over the angle \(2\pi n\), the ratio \(Z_{\mathrm{edge}}(n)/Z_{\mathrm{edge}}(1)\) equals \(n^{N_\Sigma/2}\) (checked for diagonal kernels at \(N_\Sigma=1,\dots,3\) by explicit integration), and \(-\partial_n\) of \(\ln Z_{\mathrm{edge}}(n)-n\ln Z_{\mathrm{edge}}(1)\) at \(n=1\) equals \(\ln Z_{\mathrm{edge}}(1)-N_\Sigma/2\), the recorded edge entropy; fixing the charge per sheet instead gives no shift and fixing the flux per sheet gives the opposite sign, so the recorded exponent selects this spread rule.
+A Laplace-type deformation \(\varepsilon K_1\) of the kernel, not itself spread with \(n\), enters that combination only at order \(\varepsilon^2\), as \(\varepsilon^2(n^2-n)/4\) times \(\operatorname{tr}(K^{-1}K_1)^2\): the exponent \(N_\Sigma/2\) is rigid at first order, the induced entropy shift is \(-\varepsilon^2\operatorname{tr}(K^{-1}K_1)^2/4\), and a rescaling \(K\to e^tK\) shifts the entropy by \(-(N_\Sigma/2)t\), the recorded multiple of \(N_\Sigma\); a deformation that is itself spread with \(n\) does contribute at order \(\varepsilon\), so the rigidity is a property of the combination stated.
+The logarithmic contact of the cited paragraph, the coefficient \(-\frac1{12}(\frac1n-n)\operatorname{tr}E\) of \(A_G(\Sigma)/4\pi\), reads in the entropy as \(-\operatorname{tr}E\,A_G(\Sigma)/24\pi\) per Laplace sector, and coincides with the \(a=0\) specialization of the cone contact constant of the paragraph on the order \(\Lambda^2\), \(C(n,0)=(1/12)(1/n-n)\), which vanishes at \(n=1\).
+For the connection sector, the first-order \(\Sigma\)-supported Laplace-type insertions vanish about a constant \(\bar\Theta\), consistently with the recorded endomorphism data, and the second-order \(X\)-type contact carries the vector weight and is independent of \(n_D\).
+No \(\Sigma\)-supported term of this family therefore carries an index weight: no fixed weight equals \(2\kappa_X\) for all \(n_D\) (checked at \(n_D=0,1,2\)), and no constants \(\alpha,\beta\) satisfy \(\alpha+2\beta=\kappa_X/3\) for all \(n_D\); the \(\kappa_X\)-weighted supply required above belongs to the completion selection recorded in the paragraph on content dependence of the logarithmic comparison, not to the Gaussian edge integral nor to these contacts, and the completion is not computed here.
+These statements are for the Gaussian edge model of the cited paragraph in the Poisson limit at one loop and for Laplace-type \(\Sigma\)-supported insertions at the stated orders; they do not derive the completion of the replica, do not treat axion-type couplings, Moyal corrections or second order in \(\varepsilon\) beyond the stated \(X\)-type contact, change no status label, and close nothing in Problem~B.
 
 \paragraph{Nearest published statements and the reduced-action charge mechanism (conditional; not closure).}
 The nearest published analogues compute entanglement of matrix degrees of freedom rather than the response of a block to fixed-volume deformations: target-space entanglement of eigenvalue subregions with qualitative area agreement in the bubbling-geometry matrix model~\cite{TsuchiyaYamashiro2022}; momentum-space entanglement on fuzzy spheres~\cite{KawamotoKuroki2021}; perturbative interaction corrections to entanglement on fuzzy spaces, which are bulk-extensive and do not obey a pure area law~\cite{AlloucheDou2026}; the entanglement of the black 0-brane with its Hawking radiation in the BFSS model~\cite{ChoudhuryLaurenzano2024}; and the \(c=1\) string, where a dilaton-dependent area-like term is expected in the generalised entropy of bulk subregions but no singlet-sector mechanism accounts for it~\cite{Craps2026}. None of these treats fixed-volume variations of a non-conformal block, and none supplies the missing step of Problem~B. On the continuum side, the first law and equilibrium statements for causal diamonds~\cite{JacobsonVisser2019,Svesko2019} and the type-II-algebra realisation of a variant of the entanglement equilibrium hypothesis~\cite{JensenSorceSperanza2023} presuppose an existing metric or a geometric modular flow, an input that a derivation of Assumption~\ref{ass:EE} from Equation~\eqref{eq:Smatrix} must not use. For the edge-term bookkeeping, the published mechanism nearest to the \(r\)-family argument is the charge mechanism of Einstein--aether thermodynamics: the first law of stationary black holes carries an irreducible entropic aether contribution~\cite{ArataLiberatiNeri2026}, and the additional first-law term of misaligned universal horizons is the Noether charge of a genuine local symmetry \(\delta u^a=f\,a^a\) of the reduced, elliptic gauge-fixed action~\cite{ArataIsmailLiberati2026}. The NAMCG situation is the mirror obstruction, not an application of this mechanism: the compensating rotation is an isotropy of the background and not a local rotation of the matrix index, the densities \(L_r\) agree with \(L_0\) only on the stated background class, the term \(Y(\phi,\mathcal L_\xi X)\) does not drop out of the charge, and no local symmetry of the matrix data carries the coefficient \(-4\kappa_X\); the existence of such a symmetry belongs to Problem~D. These identifications record what the published mechanisms do and do not supply for Problem~B; no result is imported into the matrix theory. Problems~B and~D remain open and PROGRAMME CONDITIONAL.
@@ -4445,6 +4649,75 @@ below, \(c_W=-\alpha/2\) in~\eqref{eq:W4}; it is not any other coupling
 denoted \(\alpha\) in this book), with the region of those values in which it holds stated.
 This is the requirement of item~6 of Chapter~\ref{ch:geometrogenesis}
 and no stronger.
+
+\paragraph{Chart-family labels and the Ostrogradsky check (bounded
+non-consumption; not closure).}
+The rank-4 chart family of Section~\ref{sec:status-A} carries the fibre
+label \(\sigma\), the two slot conventions, the defect data carried by
+functions of \((y,\sigma)\) for its symmetric member
+\(S=G_{n,j,n+1}\) (\(n\ge1\), \(m=2j+1\)), and the recorded label
+actions \(W_c\), the flip \(U_0\), the \(\tau\)-translations,
+\(U_{0,n}\) and \(U_{\alpha,n}\). The missing step above consumes no
+datum of this structure, and we record four reasons. First, the two
+couplings denoted \(\alpha\) are distinct and unlinked: that of the
+missing step is the Weyl-squared coupling of \eqref{eq:stelle} with
+coefficient \(-\alpha/2\), while the chart-side \(\alpha\) is the
+label of the Weyl-pair classification, carried by the
+quantization maps \(Q_{\alpha,n}\). We re-derive, by an exact finite
+conjugation expansion (a check, not a proof), that the anomaly
+\(Q_{\alpha,n}-Q\) vanishes identically on every polynomial of degree
+\(\le2\) in \((x_0,x_1)\) with smooth coefficients in \((x_2,x_3)\),
+takes the recorded values \(-\ell^3\alpha/2\) on \(x_0^3\) and
+\(+\ell^3n/2\) on \(x_0^2x_1\), and on the two remaining cubic
+monomials gives \(+\ell^3\alpha/2\) on \(x_0x_1^2\) and
+\(-\ell^3n/2\) on \(x_1^3\), all four constant in the phase-space
+variables; the values agree with the explicit cubic formula recorded for
+the anomaly. No Weyl-pair choice therefore moves the quadratic sector
+of the chart coordinates, where any two-point kinematics of the chart
+would live, and no recorded formula identifies either coupling with
+the other. Second, every recorded action on the defect data is a
+unitary map or a relabelling: \(W_c\) is unitary
+\(L^2(\mu_c)\to L^2(\mu_0)\); the flip sends \(\sigma\) to
+\(-\sigma\), and at \(c=0\) the weight argument \(\nu\) is real and
+odd in \(\sigma\), so the flip exchanges the two defect spaces of
+\(S\); \(\tau\)-translation acts through the unimodular character
+\(e^{i\sigma t_0}\); \(U_{0,n}\) commutes with \(G_{n,j,\lambda}\) and
+relabels the \(\varphi\)-label by \(k\mapsto k+n\); and no recorded
+unitary acts on \(\sigma\) by a nonzero translation. The fibre weight
+\(w_c\) is strictly positive on its support
+\(\operatorname{Re}\nu_c>0\), \(p_c>0\); the two slot conventions have
+equal \(\operatorname{Re}\nu\) at odd \(m\) and opposite
+\(\operatorname{Re}\nu\) at even \(m\), so at even \(m\) their
+supports are complementary, and at \(m=0\) the two conventions
+coincide. A unitary map or a relabelling of defect data creates no
+negative residue and moves no pole. Third, the question of the missing
+step is not posed in this sector: it concerns residue signs in the
+graviton two-point function, a datum of the composite fluctuation
+\(T_{\mu\nu}\) whose derivation belongs to Problem~D and
+which the chart family does not supply; and the semiboundedness
+assumed by the spectral-positivity sublemma below is invariant under
+unitary maps and relabellings but fails on the chart side, since it
+is recorded that \(S\) admits no semibounded self-adjoint extension
+(no Friedrichs, no Krein; every \(S_U\) has spectrum unbounded in
+both directions), so no refinement of the \(\sigma\)-structure turns
+the defect sector into a semibounded positive realization for any
+extension parameter. Fourth, the region datum lies outside the label
+structure: the missing step asks for the region of the values
+\((\alpha,G_{\mathrm{eff}})\) computed in Problem~F in which no ghost
+propagates; no quantity of the rank-4 chart family is recorded as a
+function of \(G_{\mathrm{eff}}\) or \(\LUV\), and the density rigidity
+pins \(c=0\), so the deformed densities add no free scale that could
+carry a region. Within the recorded hypothesis class (the chart
+family, its defect family, and its recorded label actions) the
+\(\sigma\)-structure supplies this problem no input; its content
+belongs to the label-identification question recorded as the missing
+step of Section~\ref{sec:status-A}, and the missing steps of
+Problem~D and Problem~F remain the only recorded entries through
+which a chart-family contribution to this problem could arrive. These
+are exact operator identities and exact symbolic checks on the
+recorded chart family only; they do not discharge
+Assumption~\ref{ass:EFT-a2}, they change no status label, and they
+close nothing in Problem~N.
 
 \paragraph{Induced Weyl term and the extra spin-two pole (conditional; not closure).}
 Work in the truncated identity of Theorem~\ref{thm:Geff}, expanded about

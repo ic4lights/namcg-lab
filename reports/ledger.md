@@ -2939,3 +2939,264 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   (upstream gating); (3) finite-measure-distance backgrounds where boundary/trace data revive;
   (4) mixed/lower-order dressings (154 H1) where the two-signed core exclusion fails; (5)
   cross-kappa linking for a kappa selector (D5 fork iv); (6) even-n two-sheet backgrounds.
+## 2026-12-02 ORCH - item 158 A.map.rank4-defect-components-matrix-natural-state - INTEGRATED as ordinal 83
+- Package: defect components of a matrix-natural state for S = G_{n,j,n+1}, rank-4 A4,12,
+  rho=l^-2 r^-2, core C_c^infty, deficiency (inf,inf), lambda=n+1; the review-157 avenue-1 edge
+  (make the conditional selection law an actual selector).
+- Result (accepted): (D1) critical-tail boundary amplitude B_psi for psi in Dom(S_U):
+  e^{(lambda-i sigma)t} psi-hat -> B_psi (t->+inf) and -> 0 (t->-inf); B_psi=0 iff psi in Dom(Sbar);
+  defect components = B_psi restricted to C_+ and C_-; the map psi->B_psi is surjective onto
+  admissible pairs with fibre weight 1/|nu|, exact mod Dom(Sbar). Corrected theorem (gatekeeper
+  math pass): C(-inf)=0 holds on ALL of Dom(S*) by conjugate-weight Cauchy-Schwarz; the
+  proposal's claimed log counterexample is not L2. (D2, load-bearing) flip(C_+)=C_- forces
+  Sigma subset C_-: item 157's supplied-covering hypothesis is UNREALIZABLE by states on this
+  background; the selection law is capped at the coset {M_e^{i theta} U0: theta fixed on C_-}.
+  (D3) J-symmetric ratios are automatically even under k->-k (real => sign +-1). (D4, bounded
+  negative) nonzero B_psi needs y-localisation that no recorded matrix-side datum supplies;
+  chart-Schwartz (Gaussian) states give B_psi=0. Problem A NOT closed; labels untouched
+  (OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL).
+- Pipeline: 2 rounds. r1 ACCEPT WITH REQUIRED REVISIONS (B1 record falsity: the D1 scope note
+  rested on a false "established counterexample" -> corrected theorem; M1/M2 sourcing: the
+  shipped scripts do not test "C(-inf)=0 forced" nor full-grid surjectivity -> gatekeeper
+  scripts gk158_math_a cited as the evidence; MAJOR finding 4: payload coinage "Chart-regular
+  states" -> "Chart-Schwartz states"). r2: fix_record_r2.py (4 authorized replacements,
+  byte-exact, selftest FIRED=18/18, one-shot guard, supersession bytes proposal-r1-submitted.md
+  97a6e5b2/13,547) + one-word payload delta with fresh out-of-repo certificate (r1 cert on
+  74b6f1a3 superseded by cert on 825d838a; both recorded). r2 ACCEPT (PROGRESS: improving).
+  Protocol-3(a) full scan executed for this item (next full scan due ~ordinal 88).
+- Bytes: PRE b0758af7/1,008,344; INS insert-r2 a774ebda/1,993 (24 CRLF, 0 bare LF); unique
+  two-line anchor byte 66,016 line 443 (PRE); POST 825d838a/1,010,337 = PRE+INS; closer 9->10;
+  payload POST lines 443-466 (anchor now byte 68,009 line 467); 485 pp, 0 Overfull >2pt,
+  0 undefined, build_check PASS, tracked PDF restored, left uncommitted.
+- Avenues after consumption (ranked; for pathfinder): (1) matrix-side label refinement via
+  Problem N (upstream gating; next chain-4 head); (2) finite-measure-distance backgrounds where
+  boundary/trace data revive; (3) mixed/lower-order dressings (154 H1) where the two-signed core
+  exclusion fails; (4) cross-kappa linking for a kappa selector (157 D5 fork iv; D2's ceiling
+  applies to the phase orbit); (5) even-n two-sheet backgrounds; (6) the named D4 stopping point:
+  a matrix-side observable whose symbol localises the fibre label y (any candidate must beat
+  translation-invariance in L2(R,dy)).
+## 2026-12-02 ORCH - item 159 A.map.rank4-finite-measure-distance-backgrounds - INTEGRATED as ordinal 84
+- Package: finite-measure-collar Weyl classification on the recorded rank-4 chart family under
+  the comparison density dmu_c = e^{c tau} dmu_0 (review-158 avenue-2 edge: backgrounds where
+  boundary/trace data revive).
+- Result (accepted): ESTABLISHED comparison-datum result. W_c = e^{c tau/2} unitarily carries
+  (L2(mu_0), G_{n,j,n+1}) to the c-deformed data; the fibre defect threshold is
+  iff Re(nu_c)>0 and lambda>1+c/2 (nonzero m), weight w_c and Gamma-pole at threshold; rigidity
+  of lambda=n+1 at c!=0 for all m>=1; shifted member symmetric (odd m)/skew (even m) at every c,
+  unitarily equal to G_{n,j,n+1}; half-collar tau-finite iff c>0, total trace measure infinite
+  for every c; m=0 recorded (skew at lambda=n+1+c/2; defect (0,0) for all lambda,c since
+  Re(nu_c)=0). Headline: defect data are c-independent up to unitary equivalence, so NO trace-
+  data revival occurs in this hypothesis class; c!=0 is a comparison datum only. Problem A NOT
+  closed; labels untouched (OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL).
+- Pipeline: 2 rounds. r1 ACCEPT WITH REQUIRED REVISIONS: gatekeeper math pass caught the
+  researcher-silent BLOCKING m=0 scope error (even-m statements false at m=0: skew IS solvable
+  at lambda=n+1+c/2 and defect is (0,0) for all lambda,c), MINOR nu_c-reality overclaim (real at
+  finitely many sigma), and verify-pack docstring sign slip; verdict pass added the interaction
+  finding (positive-measure complementarity needs m>=1). r2: five-region scope-qualifier diff,
+  m=0 clause recorded, grid extended to cover m=0 explicitly (268/268 checks, FIRED=21/21,
+  mutation-attacked), fresh out-of-repo certificate. r2 ACCEPT, no milestone, no flags
+  (comparison-datum edge; no PRIOR-CLAIM-ERROR - manuscript m=0 record re-confirmed correct).
+  Non-gating record note: proposal-r2 reproduction-pack folder-digest value stale (R2-F1).
+- Bytes: PRE 825d838a/1,010,337; INS insert-r2 99ea2c64/4,437 (75 CRLF, 0 bare LF); unique
+  two-line anchor byte 68,009 line 467 (PRE) -> POST line 542; POST aa23b6e2/1,014,774 = PRE+INS
+  byte-exact = appH-spliced-r2.tex; closer 10->11; payload POST lines 467-540 (+ join 541);
+  485 pp, 0 Overfull >2pt, 0 undefined, build_check PASS, tracked PDF restored, left uncommitted.
+- Avenues after consumption (ranked; for pathfinder): (b1) Problem N consumption of the
+  sigma-translation structure (upstream gating; chain-4 head); (a1) transverse confining
+  deformations relaxing (H1) - deprioritized (density rigidity makes c!=0 comparison-only by
+  construction); (a3) other backgrounds. Chain-4 queue continues: noncentral-left-action-locus,
+  local-weyl-products, tau-cov.
+## 2026-12-02 ORCH - item 160 A.map.rank4-matrix-label-refinement - INTEGRATED as ordinal 85
+- Package: complexified label structure of the deformed fibre and matrix-side label actions on
+  the recorded rank-4 chart family (chain-4 head edge A.map.rank4-matrix-label-refinement).
+- Result (accepted): additive comparison-datum paragraph. Two-slot structure (real/imaginary
+  powers of rhat carry symbol slot and tail). For c != 0 BOTH symbol-slot conventions recorded and
+  told apart: the honest flat-reduced convention reduces the mu_c-adjoint by W_c so the symbol
+  slot moves z -> z - c/2 (weighted -i sigma - c) in tandem with the tail lambda -> lambda - c/2,
+  and drift-minus-slot = lambda; the recorded convention shifts z -> z + c/2 with the same tail,
+  drift-minus-slot = lambda - c. Convention ties (exact): recorded = honest at deformation
+  parameter -c, equivalently sigma -> -sigma up to (-1)^m; nu_h = conj(nu_r) (odd m) and
+  -conj(nu_r) (even m), so Re/|nu| agree at odd m and the positive-Re sets are complementary at
+  even m >= 2. Meromorphic label geometry of nu(z) = mu/(K z^m), K = 4^n (-1)^n s^n, for nonzero
+  m: pole of order m; reflection law nu(conj(z)) = -conj(nu(z)) forces the recorded sigma-parities at every
+  c; 2*floor(m/2) real-nu labels on Re z = c/2 at sigma = (c/2) tan(o pi/2m), o odd |o| < m,
+  none at sigma = 0 (c != 0); support {Re nu > 0} unbounded, fragmented across m (odd) / m-1
+  (even m >= 2) with zeros sigma = -(c/2) tan(k pi/m); m = 0: nu = mu/K slot-independent, purely
+  imaginary, Re nu = 0, zero transitions. Matrix side: anomaly coefficients -l^3 alpha/2
+  (recorded-consistent) and +l^3 n/2 (newly derived from the recorded L172 formula);
+  [G, U_{0,n}] = 0 exact with k -> k + n; [G, e^{i alpha tau}] != 0 (m >= 1); no recorded unitary
+  acts on sigma by a nonzero translation (the recorded flip reverses sigma). Problem A NOT
+  closed; Missing step stays OPEN; labels untouched (OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL).
+- PRIOR-CLAIM-ERROR (upheld r1, re-ruled r2; M3 route, no author contact): the integrated
+  ordinal-84 "Fibrewise" sentence (appH L495-503: G^{dagger c} "reduces under W_c ... with the
+  label shift -i sigma -> c/2 - i sigma") is FALSE AS AN OPERATOR ATTRIBUTION for G_{n,j,lambda}
+  ^{dagger c}; honest slot (c=0-parallel) is (-i sigma - c/2)^m flat / (-i sigma - c)^m weighted,
+  tied to drift by drift-minus-slot = lambda. Established by three independent re-derivations
+  with positive controls (weighted hand IBP; unitary equivalence W_c G^{dagger c} W_c^-1;
+  adjoint-of-conjugated via the recorded involution L485). Why it survived 159: both slots solve
+  their OWN fibre ODE identically, so pair self-consistency cannot bind attribution; recorded
+  pair is self-consistent and equals the honest datum at parameter -c. Invariant content of the
+  159 paragraph (conjugation, G-tilde, rigidity, parities, threshold form, dichotomy, m=0,
+  status wording) unaffected; NO label change implicated. Correction routed as separate
+  researcher package item 161 (folder + TARGET.md staged; scope: Fibrewise sentence and
+  qbar_c/nu_c displays, norm clause L508-513, w_c clause L518-525 sign at even m >= 2). Ordinal 85
+  is a pure insertion: it does not correct ordinal 84; the sentence stays live until 161 lands.
+- Pipeline: 2 rounds. r1 ACCEPT WITH REQUIRED REVISIONS: BLOCKING m=0 scope error in the
+  meromorphic sentences (recurrence of the exact 159 r1 failure mode), MAJOR false negative "no
+  recorded unitary relabels sigma" (contradicted by the recorded flip the payload itself
+  invoked), MINOR missing c != 0 on the count sentence, MINOR verify-pack gap (no operator-level
+  check tied qbar_c/nu_c to the adjoint), plus the PRIOR-CLAIM-ERROR. Verdict set pack gate R5
+  (operator-level slot extraction with order-of-vanishing + controls, honest-slot "wrong"
+  control, m=0 sweeps); researcher chose both-conventions disposition (b). r2: PASS 214 FAIL 0,
+  FIRED(32), generator IDEMPOTENT PASS with 22 CTRL-FIRED, fresh out-of-repo CERT PASS; r2
+  ACCEPT, no milestone; verdict pass re-compiled independently (487 pp, 0 Overfull > 2pt) and
+  re-derived with slot_v5.py (182 passes, 5 controls incl. tie-polarity control).
+- Bytes: PRE aa23b6e2/1,014,774; INS insert-r2 d458334b/5,335 (83 CRLF, 0 bare LF, backslash
+  survival 393/393); unique two-line anchor at byte 72,457 line 542 (PRE) -> POST line 624;
+  POST 1e40050c/1,020,109 = PRE+INS byte-exact = appH-spliced-r2.tex (independent orchestrator
+  and gatekeeper recomputations agree); closer 11 -> 12 (r2 closer on one line); build_check
+  PASS: 487 pp, 0 Overfull > 2pt (max 0.00pt), 0 undefined/multiply-defined, tracked PDF
+  restored; baseline was 485 pp at ordinal 84 - page bump 485 -> 487 first observed on the r1
+  certificate, stable at r2 (float/paragraph flow; non-gating, recorded). Left uncommitted.
+- Avenues after consumption: (1) item 161 L495-503 attribution correction (next in chain; text
+  consistency with the new conventions paragraph); (2) Problem N consumption of the
+  sigma-translation structure (upstream gating; chain-4 head); (3) chain-4 queue from item 159:
+  noncentral-left-action-locus, local-weyl-products, tau-cov. Full scan due ~ordinal 88.
+## 2026-12-03 ORCH - item 161 collar-slot attribution correction (M3 fix of ordinal 84) - INTEGRATED as ordinal 86
+- Package: correction of the false operator attribution in the ordinal-84 "Fibrewise" sentence
+  (paragraph "Fibre Weyl thresholds under exponential deformations of the chart density").
+  Routed as the M3 / PRIOR-CLAIM-ERROR correction of item 160 (finding upheld r1, re-ruled r2).
+  No status label touched; no author contact triggered by this routing.
+- Result (accepted): three replace blocks confined to appH PRE bytes 69,766-71,104 (old 1,338 B
+  -> new 2,471 B, net +1,133). "reduces under W_c to the recorded fibre ODE with the label shift
+  -i sigma -> c/2 - i sigma" corrected: the reduction is now stated to the recorded ODE FORM with
+  the defect label entering through two slots; the honest reduced adjoint W_c G^{dagger c} W_c^-1
+  carries the slot -c/2 - i sigma (flat) / -c - i sigma (weighted) with tandem tail
+  lambda -> lambda - c/2 and drift-minus-slot = lambda; the +c/2 slot survives only as the
+  explicitly named "recorded convention", identified as the flat-reduced datum at parameter -c
+  (sigma -> -sigma up to (-1)^m). Attribution-dependent clauses repaired: fibre norm via the
+  convention-parameterized integral; the weight at p_c = n is 1/Re nu_c for every c, whose
+  flat-reduced counterpart 1/Re nu_h equals this at odd m and its negative at even m >= 2
+  (support complementarity {Re nu_h > 0} = {Re nu_c < 0}; the pre-edit clause is sign-flipped
+  there); m = 0 correctly excluded (nu = mu/K slot-independent, purely imaginary).
+- Gatekeeper r1 (composite; ACCEPT, no flags, PROGRESS first): re-derived with new suites
+  (ident161.py, slot_v6/v6b.py) plus reuse of 160's slot_v4/v5; job-1 adjudication: "the recorded
+  fibre ODE" reads as ODE form, no residual +c/2 attribution to the W_c-reduced adjoint;
+  verify-pack bite confirmed - norm/w_c claims bound to operator-level slot extraction with the
+  "recorded root NOT honest root" negative control (the teeth missing when the original error
+  shipped); own out-of-repo CERT PASS. Minor correction recorded here per the gatekeeper: the
+  generator fires 20 CTRL controls, not the self-reported 19 (extra: token-count nu_c guard).
+- Pipeline: 1 round, no revision. Build PASS: 487 pp, 0 Overfull > 2pt (max 0.00), 0 undefined/
+  multiply-defined, tracked PDF restored, git diff --check clean. POST
+  6165a5eb9061e270c28425339c99031da39d9b51 / 1,021,242 = certified appH-spliced-r1 byte-exact
+  (independently recomputed by orchestrator and integrator); PRE 1e40050c/1,020,109 backed up
+  under scratch/integrator-backup/161-*/. Invariants: "with the label shift" 1 -> 0, closer 12,
+  Status: OPEN 11, CRITICAL PATH 11, PROGRAMME CONDITIONAL 59; paragraph-85 region byte-identical;
+  zero bare LF. Integrator contract note: the dispatch's literal one-block splice expression was
+  self-inconsistent (insert-r1.tex is the three-block payload, not a contiguous region); the
+  integrator applied three replace-once splices of the proposal's old literals instead, verified
+  POST equals the certified spliced bytes, and recorded the deviation in integration-r1.md.
+- Closes frontier edge CORR.appH-collar-slot-attribution (frontier bookkeeping only; not a
+  problem status). Problem A remains OPEN / CRITICAL PATH for the matrix-derived label /
+  PROGRAMME CONDITIONAL; this package advances and closes nothing; the general matrix-to-modular
+  map is unproved. Next chain-4 edge: Problem N consumption of the sigma-translation structure
+  (derivation-first head). Full scan due ~ordinal 88. Left uncommitted.
+## 2026-12-03 ORCH - item 162 Problem N consumption of the sigma-translation structure: bounded non-consumption obstruction (chain-4 head edge) - INTEGRATED as ordinal 87
+- Package: chain-4 derivation-first head edge (frontier edge A.map.rank4-matrix-label-refinement
+  route "Problem N consumption of the sigma-translation structure"). Dispatch permit exercised:
+  the consumption step is NOT derivable at chart level; the package delivers the precise
+  obstruction instead - a rule-8 honest negation. Closes nothing; no status label touched;
+  Problem N remains OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL.
+- Result (accepted): one paragraph in the Problem N section (sec:status-N), inserted between the
+  Missing-step paragraph ("...and no stronger.") and the unique anchor "\paragraph{Induced Weyl
+  term" (live byte 998,058, line 4644; +4,438 B payload, one insertion). Establishes as
+  recorded-data facts that the N missing step (no-Ostrogradsky-ghost control of the graviton
+  two-point function for p < L_UV at Problem-F values of (alpha, G_eff)) consumes no datum of the
+  rank-4 chart family's sigma-structure within the recorded hypothesis class: P1 exact finite
+  conjugation expansion - anomaly Q_{alpha,n} - Q vanishes identically on degree <= 2 with
+  (x2,x3)-smooth coefficients; four constant cubic values, two recorded and two NEW-IN-MANUSCRIPT
+  (+l^3 alpha/2 on x0 x1^2, -l^3 n/2 on x1^3), all re-derived independently three ways by the
+  gatekeeper; chart-side alpha unlinked from the eq:stelle Weyl-squared alpha; P2 no recorded
+  defect-data action translates sigma (all are unitary maps or relabellings); P3 semiboundedness
+  is label-invariant and fails on the chart side (recorded S admits no Friedrichs/Krein
+  extension; T_{mu nu} routed to Problem D); P4 census - no chart-family quantity is recorded
+  through G_eff/L_UV (all macro variants checked); rigidity pins c=0. Not closure by any reading:
+  discharges no part of Assumption ass:EFT-a2.
+- Rounds: r1 ACCEPT WITH REQUIRED REVISIONS (two wording fixes: F1 delete unsupported "cocycle";
+  F2 T_{mu nu} "is the missing step of Problem D" -> "belongs to Problem D" - D's Missing-step
+  paragraph names frame/SO(3,1)/connection items, not T_{mu nu}); r2 ACCEPT (findings F1/F2
+  resolved by verbatim the required text; P1-P4 upheld under attack; no BLOCKING/MAJOR).
+  Pipeline: 2 rounds, 1 revision. Gatekeeper: digest + targeted reads both rounds; own re-derivation
+  suites (anom162b.py FINAL PASS=71 FIRED=8; bytes_census_162/162r2.py), own mirror repro tree, own
+  out-of-repo certs (spliced 489 pp, baseline 487 pp, 0 Overfull > 2pt).
+- Build PASS: 489 pp (487 -> 489 flow, same delta as the certified spliced build), 0 Overfull
+  > 2pt, 0 undefined/multiply-defined, tracked PDF restored, git diff --check clean. POST
+  f41cc84b2bb41ebe5c2c2197f125f63cc0f31fb4 / 1,025,680 = certified appH-spliced-r2 byte-exact
+  (independently recomputed by orchestrator and gatekeeper); PRE 6165a5eb/1,021,242 (ordinal-86
+  state). Invariants: closer "do not close Problem~A." 12, Status: OPEN 11, CRITICAL PATH 11,
+  PROGRAMME CONDITIONAL 59, "close nothing in Problem~N." 1 -> 2, anchor unique; zero bare LF.
+- Frontier: the chain-4 head edge "Problem N consumption of the sigma-translation structure" is
+  VOIDED by this package (its conclusion: no such consumption exists at chart level); pathfinder
+  duty issued at the r2 verdict - retire the edge from reports/graph/frontier.yaml and re-point
+  chain 4 at the recorded upstream entries (Problem D T_{mu nu} missing step; Problem F region).
+  Landing serialized with chain 6 (idle) as flagged. Full scan due at ordinal 88 (protocol 3(a))
+  with the SME mode-1 scout due at the same cadence. Left uncommitted.
+## 2026-12-03 ORCH - item 163 Problem B edge/log-order coefficient (chain-3 head edge B.edge-log-order-coefficient) - INTEGRATED as ordinal 88
+- Package: chain-3 head edge, derivation-first. Gaussian edge computation in the item-148
+  recorded model (Poisson limit, one loop, fixed-state replica): Z_edge(n)/Z_edge(1) =
+  n^(N_Sigma/2) with edge entropy ln Z_edge(1) - N_Sigma/2; first-order rigidity of the
+  replica combination ln Z(n) - n ln Z(1) under K(n) = K/n + eps*K_1 (deformation enters at
+  eps^2 (n^2-n) tr((K^-1 K_1)^2)/4; entropy shift -eps^2 Q/4; kernel rescaling is a recorded
+  N_Sigma multiple); the contact reading -trE*A_G/24pi identified as the a=0 case of
+  C(n,a) = B_2(a)/(2n) - n/12; proof that no Sigma-supported Laplace-type term of the recorded
+  family carries the index weight (2 kappa_X at n_D = 0,1,2 gives 2,1,0; alpha + 2 beta =
+  kappa_X/3 overdetermined); the completion selection named as the exact recorded missing
+  datum. Established derivations within the stated Gaussian model; the contact identification
+  is conditional; the completion is an unresolved recorded input. No status label touched;
+  Problem B remains OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL. Closes nothing.
+- Rounds: r1 ACCEPT WITH REQUIRED REVISIONS (payload mathematics fully verified by the
+  gatekeeper's own re-derivations; three package-record fixes): R1 withdraw the escalated
+  L858 "Contacts." sigma-sign flag - the gatekeeper's conjugation re-derivation resolved it
+  IN FAVOUR OF THE LIVE TEXT (under the manuscript's operator -nabla^2+E convention with
+  a_1 = tr(R/6-E), the conjugation gives E = +1/2 Laplacian(sigma) + 1/4 |grad sigma|^2 and
+  the printed density is correct for all w; the proposal script had paired E = -V with the
+  R/6-E slot and double-counted the sign); R2 relabel the S5 mispair checks and add the
+  positive E=+V equality checks (edge_log2_r2.py, supersession pair kept, PASS 25/0/6/0);
+  R3 correct the closer-string record (live closer is "Problem~B remains open and PROGRAMME
+  CONDITIONAL."; the claimed "close nothing for Problem~B." occurs 0 times). Advisory:
+  spread-rule normalization stated; entropy form given as c_0 - m/2 - eps^2 Q/4. r2 ACCEPT
+  with the payload BYTE-FROZEN across the revision (block f242680642/3,222 unchanged; no
+  re-cert needed, gatekeeper-ruled). Pipeline: 2 rounds, 1 revision.
+- Gatekeeper: three passes, one agent (split-review rule): pass A = ordinal-88 protocol 3(a)
+  mandatory FULL SCAN, SCAN MANIFEST 30/30 COMPLETE (journal scratch/gk163-scan/scan-A.md;
+  discharged at 88, next due 93); pass B = r1 verdict (re-derivation suites mine_rederive.py
+  23 checks, mine_conj.py C1-C6; repro re-runs EDGELOG1 54/0/7/0, EDGELOG2 21/0/4/0,
+  VERIFY 36/0/10/0, payload_kit selftest 23 controls; own out-of-repo CERT PASS 489 pp,
+  0 Overfull > 2pt, 0 undefined); pass C = r2 revision verdict (13/13 pins, F1-F3 closed,
+  advisory re-derived both spread rules). Journals scratch/gk163-verdict/.
+- Landing: one paragraph in the Problem B section inserted immediately before the unique
+  anchor "\paragraph{Nearest published statements" (live byte 266,925, line 1200;
+  +3,226 B, 9 CRLF lines; anchor now line 1209). Build PASS: 489 pp (unchanged baseline),
+  0 Overfull > 2pt (total 0), 0 undefined/multiply-defined, bibtex 0 warnings, tracked PDF
+  restored, git diff --check clean. POST 610b8f2531e33742ccd661f98bb4c741e0fc44a5 /
+  1,028,906 = certified appH-spliced-r1 byte-exact (independently recomputed by orchestrator
+  and gatekeeper); PRE f41cc84b2bb41ebe5c2c2197f125f63cc0f31fb4 / 1,025,680 (ordinal-87
+  state). Invariants: closer "close nothing in Problem~B." 0 -> 1, "do not close Problem~A."
+  12, Status: OPEN 11, CRITICAL PATH 11, PROGRAMME CONDITIONAL 59, zero bare LF, no BOM.
+- Full-scan pass-A findings ROUTED OUT OF PACKAGE: MAJOR ch13:51 eq:G-sss sign error - the
+  mixed component is displayed as -(r f'' + 2 f')/(2r), correct sign plus; verified by the
+  gatekeeper's sympy Christoffel/Ricci/Einstein computation and de Sitter consistency with
+  eq:SdS; isolated (string occurs once, no downstream consumer). Routed as a separate
+  correction proposal (researcher -> gatekeeper -> integrator; M3/PRIOR-CLAIM-ERROR route, no
+  author contact). Queued lower: MINOR ch02:438-440 def:SD parenthetical identity false as
+  written; MINOR ch04 eq:SW-flat "symmetric" imprecision (O(Theta) term is antisymmetric);
+  MINOR ch01:324-326 falsifier-list mis-attribution to Ch 17 (it is Ch 16); MINOR ch05
+  cosmetics (stray periods after equations, curly quotes). None touch appH.
+- Frontier: pathfinder tasked at the r2 verdict - mark chain-3 head edge
+  B.edge-log-order-coefficient DONE-as-conditional-computation and re-point chain 3 at the
+  recorded relaxation avenues ranked by the gatekeeper (non-constant Theta-bar backgrounds;
+  non-uniform/state-dependent Omega_delta completions; Sigma-supported non-Laplace-type
+  insertions; axion/Wess-Zumino-type completion content; alternative replica gluing), keeping
+  derivation-first ranking. SME mode-1 scout discharged this window
+  (reports/sme-scout-20261203-0405.md); next scout due with the 5-integration cadence
+  (ordinal 93 region). Left uncommitted.
