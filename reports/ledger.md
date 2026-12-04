@@ -3200,3 +3200,44 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   derivation-first ranking. SME mode-1 scout discharged this window
   (reports/sme-scout-20261203-0405.md); next scout due with the 5-integration cadence
   (ordinal 93 region). Left uncommitted.
+## 2026-12-03 ORCH - item 164 Problem A noncentral rank-4 left-action locus (chain-4 head A.map.rank4-noncentral-left-action-locus) - INTEGRATED as ordinal 89
+- Package: chain-4 head, gating-first (ch17 L671-676: B/F completion is dictionary-gated behind A, so the A-side
+  edge outranks further B edges per the derivation-first directive). Conditional-realization obstruction theorem on
+  the noncentral rank-4 background of sec:status-A, stated reading-agnostically (neither O1 reading adopted): with
+  eq:dict-again as printed, the recorded exact commutator identity (symbol Theta_kl partial_l, all corrections
+  vanishing at every order in ell), and unitality + product preservation of any realization on matrix-valued fields,
+  the A-linear map is a derivation iff C_k = Theta_kl A^l = 0 (cocycle defect -Phi1 C_k Phi2, iff via L(I)=C);
+  PfTheta = ell^2 r^2 != 0 on Omega forces A(x)=0, so the compatibility locus with A != 0 is EMPTY; the Hilbert-
+  Schmidt defect is exact, unsuppressed, ell- and r-independent (no semiclassical suppression); the u(1) sector is
+  the sharpest case; a rank-2 fuzzy-sphere (KKS) contrast shows the failure is nondegeneracy-driven, and the kernel
+  directions are the only within-hypotheses room for compatible A != 0. Tier: established conditional-realization
+  theorem. Frontier-recorded disposition (endorsed by the gatekeeper): a locus diagnostic constraining the
+  missing-step candidate space, NOT a derivation-grade input; closes nothing. Problem A stays OPEN / CRITICAL PATH
+  for the matrix-derived label / PROGRAMME CONDITIONAL; no status label touched; O1 remains author-pending.
+- Rounds: r1 ACCEPT (single round; no revision). Verdict: VERDICT: ACCEPT | MILESTONE: none | FLAGS: none |
+  PROGRESS: first | OPEN: 0/0. No BREAKTHROUGH/LABEL-CHANGE flags - no author contact, no blind second gatekeeper.
+- Gatekeeper: fresh opus instance; two independent re-derivation suites (gk164_math.py 29 checks incl. PfTheta with
+  sign-corruption teeth, entrywise noncommutative cocycle, collapse identity sum_k Ck^dag Ck = ell^2 r^2 sum_l
+  A^l-dag A^l, rho*ell^2 r^2 = 1 exactly, u(1) bijectivity, rank-2 contrast; gk164_bytes.py 18 checks); repro pack
+  re-run (LOCUS 30/0/8/0, VERIFY 35/0/15/0, GEN PASS all controls fired, PINS PASS, payload_kit selftest 23); own
+  out-of-repo CERT PASS 491 pp, 0 Overfull > 2pt, 0 undefined/multiply; payload hygiene (0 cites, VOIDED-162 sigma
+  class absent, NEGATIVE SPACE cite-ban honored, 8 refs all resolve); generator/verifier audits real. Two gatekeeper
+  G8d test failures were the gatekeeper's own slot errors (recorded, resolved). Journal scratch/gk164/journal.md.
+  Minor advisory kept in record: proposal's paraphrase of Problem A's missing step is NOT the ledger wording (live
+  Missing-step text names H_D and U_ent[I(A:B)]); payload does not carry the paraphrase.
+- Landing: one paragraph in the Problem A section (sec:status-A) inserted immediately BEFORE the Missing-step paragraph anchor (unique only with its content line; bare header alone occurs 9x)
+  "\paragraph{Missing step.}" (live byte 78,914, line 638; +4,422 B, 6 CRLF lines; anchor now line 644; the
+  Missing-step paragraph stays as section closer). Build PASS: 491 pp (baseline 489 -> 491), 0 Overfull > 2pt
+  (total 0), 0 undefined/multiply-defined, tracked PDF restored, git diff --check clean. POST
+  c43583c5243602236c80800b0b2267ba0fcdbd4f / 1,033,328 = certified appH-spliced-r1 byte-exact (independently
+  recomputed by orchestrator and gatekeeper); PRE 610b8f2531e33742ccd661f98bb4c741e0fc44a5 / 1,028,906 (ordinal-88
+  state). Invariants: closer "close nothing in Problem~A." 0 -> 1, "do not close Problem~A." 12, Status: OPEN 11,
+  CRITICAL PATH 11, PROGRAMME CONDITIONAL 59, zero bare LF, no BOM. Payload block 484596dd0c/4,418; rendering
+  a98cf00540/4,422 (established insert-r1.tex[13:-2]+CRLFCRLF convention).
+- Open avenues this constrains (frontier routing; NOT queued as derivation-grade): (1) non-unital or non-product-
+  preserving realizations forfeit the ass:dictionary product-level matching (stated cost); (2) degenerate/kernel
+  directions of Theta (rank-2 contrast) are where compatible A != 0 can live within the stated hypotheses - the only
+  room for the dictionary on a noncentral background; fluctuated-background locus unexamined.
+- Standing: queued out-of-chain correction ch13:51 eq:G-sss sign (M3 route) and four MINORs unchanged. Next chain-3
+  target after this: B.nonblock-h2-nonconstant-bg (rank 10). Full scan next due 93 (with SME scout). Left
+  uncommitted.
