@@ -1,0 +1,236 @@
+# fiber_165_r2.py -- item 165 round 2, finding 1 (gatekeeper review-r1).
+# Reproduces the retraction: under the pairing of the recorded Presentation A
+# identity (tr(B_sigma B^sigma) with the coordinate index contracted by G^{-1},
+# the pairing that r1's trEv and the manuscript's E = nabla omega + omega omega
+# use), the fibre identity  X = -tr(B_sigma B^sigma)  HOLDS exactly on the radial
+# nonconstant block class. Checks:
+#   W0  the DELTA-contraction (r1 V2's object) is NOT -X (category error located);
+#   W1  G-pairing tr(B B) + X = 0 EXACTLY, general F(r^2), b(x3,x4) (simplify);
+#   W1n numeric point evaluation of the same on explicit profiles at asymmetric
+#       off-Sigma points (protects against a simplify artifact in either direction);
+#   W2  tr E_v = 4 E_s + trBB(G) exactly (r1 split check, re-run);
+#   W3  scalar-sector Presentation A identity sqrt|G|(1/6 R_G - E_s) = (1/6) rho R[g_rho]
+#       exactly (own Christoffel/Ricci);
+#   W4  full recorded identity sqrt|G| tr(1/6 R_G - E_v) = (4/6) rho R[g_rho] + rho^2 X
+#       NUMERICALLY at 4 asymmetric points (own Christoffel/Ricci), plus
+#       the algebra that W1+W2+W3 imply it (no giant factored residual is built).
+# Run from repo root: python -I proposals/165-b-nonblock-h2-nonconstant-bg/fiber_165_r2.py
+import sympy as sp
+
+PASS = 0
+FAIL = 0
+FIRED = 0
+DEAD = 0
+XS = sp.symbols("x1 x2 x3 x4", real=True)
+x1, x2, x3, x4 = XS
+r2 = x1 ** 2 + x2 ** 2
+u = sp.symbols("u", real=True)
+
+
+def chk(name, cond):
+    global PASS, FAIL
+    if cond:
+        PASS += 1
+        print("  ok: " + name)
+    else:
+        FAIL += 1
+        print("FAIL: " + name)
+
+
+def ctrl(name, fired):
+    global FIRED, DEAD
+    if fired:
+        FIRED += 1
+        print("  control FIRED: " + name)
+    else:
+        DEAD += 1
+        print("DEAD CONTROL: " + name)
+
+
+def blocks(f, bb):
+    w = sp.zeros(4, 4)
+    w[0, 1], w[1, 0] = -f, f
+    w[2, 3], w[3, 2] = -bb, bb
+    return w, w.inv()
+
+
+def metric(f, bb):
+    G = sp.zeros(4, 4)
+    G[0, 0] = G[1, 1] = f ** 2
+    G[2, 2] = G[3, 3] = bb ** 2
+    return G
+
+
+def chris(g):
+    gi = g.inv()
+    c = [[[sp.Integer(0)] * 4 for _ in range(4)] for _ in range(4)]
+    for k in range(4):
+        for i in range(4):
+            for j in range(4):
+                s = sp.Integer(0)
+                for l in range(4):
+                    s += gi[i, l] * sp.Rational(1, 2) * (
+                        sp.diff(g[l, j], XS[k]) + sp.diff(g[l, k], XS[j]) - sp.diff(g[j, k], XS[l]))
+                c[k][i][j] = sp.simplify(s)
+    return c
+
+
+def ricci(g, c=None):
+    if c is None:
+        c = chris(g)
+    Ric = sp.zeros(4, 4)
+    for k in range(4):
+        for j in range(4):
+            s = sp.Integer(0)
+            for i in range(4):
+                s += sp.diff(c[i][k][j], XS[i]) - sp.diff(c[i][i][j], XS[k])
+                for l in range(4):
+                    s += c[i][k][j] * c[l][i][l] - c[l][k][j] * c[i][i][l]
+            Ric[k, j] = sp.simplify(s)
+    return Ric, c
+
+
+def ric_scalar(g):
+    Ric, c = ricci(g)
+    gi = g.inv()
+    return sp.simplify(sum(gi[k, j] * Ric[k, j] for k in range(4) for j in range(4)))
+
+
+def Bmat(f, bb):
+    w, th = blocks(f, bb)
+    out = []
+    for sig in range(4):
+        M = sp.zeros(4, 4)
+        for mu in range(4):
+            for nu in range(4):
+                e = sp.Integer(0)
+                for rr in range(4):
+                    e += th[rr, sig] * sp.diff(w[mu, nu], XS[rr])
+                M[mu, nu] = sp.simplify(e)
+        out.append(M)
+    return out
+
+
+def boxG(g, phi, sqG):
+    gi = g.inv()
+    s = sp.Integer(0)
+    for mu in range(4):
+        for nu in range(4):
+            s += sp.diff(sqG * gi[mu, nu] * sp.diff(phi, XS[nu]), XS[mu])
+    return sp.simplify(s / sqG)
+
+
+def normsq(g, phi):
+    gi = g.inv()
+    return sp.simplify(sum(gi[mu, nu] * sp.diff(phi, XS[mu]) * sp.diff(phi, XS[nu])
+                            for mu in range(4) for nu in range(4)))
+
+
+def trBB_G(f, bb):
+    """tr(B_sigma B^sigma): fibre trace, coordinate index paired by G^{-1}."""
+    G = metric(f, bb)
+    Bs = Bmat(f, bb)
+    gi = G.inv()
+    return sp.simplify(sum(gi[s, q] * (Bs[s] * Bs[q]).trace() for s in range(4) for q in range(4)))
+
+
+def trBB_D(f, bb):
+    """The DELTA-contraction: r1 V2's object (not the identity's pairing)."""
+    Bs = Bmat(f, bb)
+    return sp.simplify(sum((Bs[q] * Bs[q]).trace() for q in range(4)))
+
+
+def Xform(f, bb):
+    w, th = blocks(f, bb)
+    return sp.simplify(sum(sp.diff(th[i, j], c) ** 2 for c in XS for i in range(4) for j in range(4)))
+
+
+def Esform(f, bb):
+    """E_s = -1/2 box_G ln rho + 1/4 |d ln rho|^2_G, L3324-3325."""
+    G = metric(f, bb)
+    ln = sp.log(f) + sp.log(bb)
+    return sp.simplify(-sp.Rational(1, 2) * boxG(G, ln, (f * bb) ** 2)
+                       + sp.Rational(1, 4) * normsq(G, ln))
+
+
+F = sp.Function("F")(r2)
+B = sp.Function("B")(x3, x4)
+G = metric(F, B)
+Xf = Xform(F, B)
+
+# ---------------------------------------------------------------- W0 category error located
+dG = sp.simplify(trBB_G(F, B) + Xf)          # the true object
+dD = sp.simplify(trBB_D(F, B) + Xf)          # r1 V2's delta-contraction object
+chk("W0 delta-contraction + X is NOT zero (r1 V2 object differs from the identity's)", dD != 0)
+ctrl("W0 delta-vs-G pairing differ (delta - G nonzero)", sp.simplify(trBB_D(F, B) - trBB_G(F, B)) != 0)
+
+# ---------------------------------------------------------------- W1 fibre identity, exact
+chk("W1 G-pairing: simplify(X + tr(B_sigma B^sigma)) == 0 exactly, general F, b", dG == 0)
+ctrl("W1 tooth: shift X by 1 breaks the zero (detector alive)",
+     sp.simplify((Xf + 1) + trBB_G(F, B)) != 0)
+
+# ---------------------------------------------------------------- W1n numeric, asymmetric points
+Bex = 1 + sp.Rational(1, 3) * sp.cos(x3) + sp.Rational(1, 5) * sp.cos(2 * x4)
+Fex = sp.exp(r2 / 7) + r2 ** 3 / 50 + sp.sin(r2) / 9   # transcendental, nonconstant jets
+tG = sp.lambdify(list(XS), sp.simplify(trBB_G(Fex, Bex) + Xform(Fex, Bex)), "mpmath")
+PTS = [(0.71, 1.13, 0.37, 1.91), (-1.21, 0.53, 2.37, 0.13),
+       (0.31, -0.87, 1.13, 4.21), (1.97, 0.79, 3.31, 2.13)]
+vals = [abs(tG(*p)) for p in PTS]
+chk("W1n numeric |X + tr(BB)| < 1e-12 at 4 asymmetric off-Sigma points (min|max = %.2e|%.2e)"
+    % (min(vals), max(vals)), max(vals) < 1e-12)
+tD = sp.lambdify(list(XS), sp.simplify(trBB_D(Fex, Bex) + Xform(Fex, Bex)), "mpmath")
+chk("W1n control: same numeric test on the DELTA object gives nonzero residuals (test bites)",
+    max(abs(tD(*p)) for p in PTS) > 1e-6)
+
+# ---------------------------------------------------------------- W2 split tr E_v = 4 E_s + trBB
+EV = sp.simplify(-2 * boxG(G, sp.log(F * B), (F * B) ** 2) + normsq(G, sp.log(F * B))
+                 + trBB_G(F, B))             # = definition trace (r1 trEv)
+s4Es = sp.simplify(4 * Esform(F, B))
+chk("W2 tr E_v = 4 E_s + tr(B_sigma B^sigma) exactly (G-pairing)",
+    sp.simplify(EV - (s4Es + trBB_G(F, B))) == 0)
+ctrl("W2 tooth: 4 -> 1/2 Es breaks the split", sp.simplify(EV - (Esform(F, B) / 2 + trBB_G(F, B))) != 0)
+
+# ---------------------------------------------------------------- W3 scalar identity exact
+RGs = ric_scalar(G)
+gRm = sp.zeros(4, 4)  # g_rho = G/rho: blocks F/B, B/F (Presentation A)
+gRm[0, 0] = gRm[1, 1] = F / B
+gRm[2, 2] = gRm[3, 3] = B / F
+RgR = ric_scalar(gRm)
+Es = Esform(F, B)
+w3 = sp.simplify((F * B) ** 2 * (RGs / 6 - Es) - (F * B) * RgR / 6)
+chk("W3 scalar identity sqrt|G|(1/6 R_G - E_s) = (1/6) rho R[g_rho] exactly (own Ricci)", w3 == 0)
+ctrl("W3 tooth: 1/6 -> 1/5 breaks the scalar identity",
+     sp.simplify((F * B) ** 2 * (RGs / 5 - Es) - (F * B) * RgR / 6) != 0)
+
+# ---------------------------------------------------------------- W4 full identity numeric
+# lhs = rho^2 (2/3 R_G - tr E_v)  (tr over the 4-dim fibre of 1/6 R_G = 2/3 R_G),
+# rhs = (2/3) rho R[g_rho] + rho^2 X.  W1+W2+W3 imply lhs = rhs algebraically;
+# verified numerically with own Christoffel/Ricci (gatekeeper's method).
+lhsF = sp.lambdify(list(XS), sp.simplify((Fex * Bex) ** 2
+                   * (sp.Rational(2, 3) * ric_scalar(metric(Fex, Bex)) - sp.simplify(
+                       -2 * boxG(metric(Fex, Bex), sp.log(Fex * Bex), (Fex * Bex) ** 2)
+                       + normsq(metric(Fex, Bex), sp.log(Fex * Bex)) + trBB_G(Fex, Bex)))
+                   - (sp.Rational(2, 3) * (Fex * Bex) * ric_scalar(sp.Matrix([[Fex / Bex, 0, 0, 0],
+                                                                              [0, Fex / Bex, 0, 0],
+                                                                              [0, 0, Bex / Fex, 0],
+                                                                              [0, 0, 0, Bex / Fex]]))
+                      + (Fex * Bex) ** 2 * Xform(Fex, Bex))), "mpmath")
+r4 = [abs(lhsF(*p)) for p in PTS]
+chk("W4 full recorded identity residual < 1e-6 relative at 4 asymmetric points (max = %.2e)"
+    % max(r4), max(r4) < 1e-6)
+ctrl("W4 tooth: dropping rho^2 X from rhs leaves a nonzero residual at the points",
+     max(abs(complex(sp.lambdify(list(XS), sp.simplify((Fex * Bex) ** 2
+          * (sp.Rational(2, 3) * ric_scalar(metric(Fex, Bex)) - sp.simplify(
+              -2 * boxG(metric(Fex, Bex), sp.log(Fex * Bex), (Fex * Bex) ** 2)
+              + normsq(metric(Fex, Bex), sp.log(Fex * Bex)) + trBB_G(Fex, Bex)))
+          - sp.Rational(2, 3) * (Fex * Bex) * ric_scalar(sp.Matrix([[Fex / Bex, 0, 0, 0],
+                                                                    [0, Fex / Bex, 0, 0],
+                                                                    [0, 0, Bex / Fex, 0],
+                                                                    [0, 0, 0, Bex / Fex]]))),
+          "mpmath")(*p))) for p in PTS) > 1e-6)
+
+print("CONTROLS fired=%d dead=%d" % (FIRED, DEAD))
+if FAIL == 0 and DEAD == 0:
+    print("FIBER165 PASS (PASS=%d)" % PASS)
+else:
+    print("FIBER165 FAIL (FAIL=%d DEAD=%d)" % (FAIL, DEAD))

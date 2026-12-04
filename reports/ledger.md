@@ -3241,3 +3241,57 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
 - Standing: queued out-of-chain correction ch13:51 eq:G-sss sign (M3 route) and four MINORs unchanged. Next chain-3
   target after this: B.nonblock-h2-nonconstant-bg (rank 10). Full scan next due 93 (with SME scout). Left
   uncommitted.
+## 2026-12-04 ORCH - item 165 Problem B first-order Sigma-data on nonconstant radial block backgrounds (chain-3 head B.nonblock-h2-nonconstant-bg) - INTEGRATED as ordinal 90
+- Package: resumed interrupted chain (TARGET.md + proposal-r1 existed at run start; re-entered at the gatekeeper
+  stage). Conditional insertion datum across sectors about the nonconstant rotation-invariant background
+  Theta^12=1/F(r^2), Theta^34=1/b(x3,x4), f=F radial (the 141 profile), rho=fb, Sigma={x1=x2=0}, along the
+  block-diagonal path f_t=F(1+tQ(r^2)), b_t=b(1-tQ(r^2)) (rho_t=Fb(1-t^2Q^2) exactly, so delta rho=0 to ALL orders
+  while the area density varies, partial_t sqrt(G_Sigma)|_0=-2Qb^2). Relaxation of review-144-r2 avenue 3 /
+  review-146-r1 avenue 1 / review-163-r1 avenue (i). Established exact: connection sector
+  partial_t[sqrt(G_Sigma) trE]|_0 = 32Qb^2F'(0)F(0)^-3 = (-16F'(0)F(0)^-3) x area-density variation (r1) and NEW
+  scalar sector partial_t[sqrt(G_Sigma) E_s]|_0 = 8Qb^2F'(0)F(0)^-3, coefficient -4F'(0)F(0)^-3 (r2): the
+  first-order coefficient is SECTOR-DEPENDENT at a fixed background (the r1 payload cross-sector universality
+  sentence was falsified by the gatekeeper's own arithmetic and replaced verbatim by its Corrected snippet).
+  Structural facts: no Q'- or b-dependence of either coefficient, both vanishings (const Theta-bar; F'(0)=0),
+  constant-F non-invariance closed form, path Poisson only at t=0 unless Q'=0 (Schouten N_134 = 2x^2Q'/(bF) t +
+  O(t^2) verified). Also retracted the r1 "fibre identity fails" claim: the G-paired identity
+  tr(B_sigma B^sigma) = -X holds exactly on these backgrounds (no PRIOR-CLAIM-ERROR; appH L768 records the same
+  identity; validity domain extended to radial nonconstant block backgrounds, recorded in the proposal). Tier:
+  conditional scope-limited datum (Poisson limit, Gaussian order, n_D=0, alpha=1, one loop, first order in t);
+  closes nothing; Problem B stays OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL; no status label touched.
+- RESEARCHER-DECISION (r1 flag) exercised: record the scalar coefficient in the manuscript as its own
+  scope-covered clause (chosen) vs proposal-file only.
+- Rounds: 2 (1 revision). r1 ACCEPT WITH REQUIRED REVISIONS | FLAGS: RESEARCHER-DECISION | OPEN: 2/1 (findings:
+  fibre-identity claim false - inverted item-117 chk(Dv3!=0) plus vacuous control; universality sentence false;
+  non-terminating verifier with truncated stored record; anchor offset 274573 vs 273370 drift). r2 ACCEPT |
+  MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/0, disposition "integrate as-is". No
+  BREAKTHROUGH/LABEL-CHANGE flags - no author contact, no blind second gatekeeper.
+- Gatekeeper r2: scalar headline re-derived three ways (hand first-order; first-principles mpmath numerics ratio
+  1.000000011; exact symbolic re-run); cross-consistency via appH L768 trE_v = 4E_s + tr(B_sigmaB^sigma) forces
+  and matches vanishing first-order BB density (delta rho=0 all orders); reproduction packs re-run byte-identical
+  (VERIFY165 PASS=49 controls fired=26 dead=0; sector PASS=6 fired=8; fiber PASS=7 fired=5; RICCIPROBE OK;
+  PINS165 20 pins; GEN PASS idempotent at POST 3a3f1773); own out-of-repo CERT PASS 491 pp, 0 Overfull > 2pt,
+  0 undefined/multiply; payload line-diff = the Finding-2 line replacement only; superseded bytes preserved
+  (.pre-rework/.pre-riccifx pairs, riccifx_hashes.txt).
+- Landing: one paragraph in the Problem B section inserted immediately BEFORE the unique anchor
+  "\paragraph{Nearest published statements and the reduced-action charge mechanism (conditional; not closure).}"
+  (line 1215; byte offset 274573 informational, re-anchored on the unique text per the review's instruction;
+  anchor now line 1222; +3,668 B, 7 CRLF lines). Build PASS: 491 pp (unchanged), 0 Overfull > 2pt (total 0),
+  0 undefined/multiply-defined, tracked PDF restored, git diff --check clean (the appH CRLF->LF notice is an
+  autocrlf message, not a diff-check failure). POST 3a3f17734688035883fa2125921c15015cde1bbb / 1,036,996 =
+  certified appH-spliced-r2 byte-exact against the working tree (orchestrator-reverified); PRE
+  c43583c5243602236c80800b0b2267ba0fcdbd4f / 1,033,328 (ordinal-89 state). Invariants: closer "Problem~B remains
+  open and PROGRAMME CONDITIONAL." 9 -> 10, Status: OPEN 11, CRITICAL PATH 11, PROGRAMME CONDITIONAL 59 -> 60,
+  no BOM. Payload block 8098780a88/3,672; rendering e92fd93f91/3,679. Pre-edit backup
+  scratch/integrator-backup/165-b-nonblock-h2-nonconstant-bg/.
+- Frontier: pathfinder refreshed reports/graph/frontier.yaml after integration (backup
+  scratch/frontier-backup-20261204-90.yaml; pre-edit sha1 91de4f8d): FRONTIER: gaps 12 | closable 90 | chains 10 |
+  blocked 9. Chain 3 re-pointed: head B.nonblock-h2-kx-sector-mixture (sharpened by the -16 vs -4 spread: whether
+  any admissible kappa_X-weighted sector mixture cancels the first-order datum - cheapest next edge, derivation-
+  grade if it constrains the tensor-block stationarity condition), then B.nonblock-h2-mixed-firstvar (11: the
+  Q'/mixed-component first variation excluded here), then B.nonblock-h2-kx-family-stationarity (12). Chain-4 head
+  A.map.rank4-statelevel-egorov-bridge unchanged, gating-first (ch17 L671-676).
+- Standing: queued out-of-chain correction ch13:51 eq:G-sss sign (M3 route) and four MINORs unchanged. SME mode-1
+  scout last discharged 2026-12-03 (reports/sme-scout-20261203-0405.md); next scout due with the 5-integration
+  cadence (ordinal 93 region) together with the next mandatory gatekeeper full scan (93). Pre-merge mode-3 SME
+  review for this run saved as reports/sme-local-gpu-20261204-0336.md. Left uncommitted (author to commit).

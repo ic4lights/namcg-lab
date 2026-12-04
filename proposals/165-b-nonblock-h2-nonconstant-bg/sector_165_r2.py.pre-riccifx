@@ -1,0 +1,206 @@
+# sector_165_r2.py -- item 165 round 2, finding 2. Independent re-derivation of
+# the SCALAR-sector first-order Sigma datum on the r1 path, to decide the
+# "every Laplace sector" claim. BOUNDED rework (review-r1 finding 3(iii)): the
+# general undefined-function scalar path (Esform on F(1+tQ)) is replaced by
+#   (a) an EXACT check on the generic 2-jet polynomial profiles FP = F0+F1 r^2+
+#       F2 r^4, BP = generic quadratic, QP = q0+q1 r^2 (rationality + jet
+#       genericity: an exact zero proves the identity for all smooth profiles,
+#       see the fiber_165_r2.py header), plus
+#   (b) the explicit trig/polynomial profile pin (second independent profile
+#       class), plus
+#   (c) a finite-difference numeric check with density built in expand mode.
+# Definitions (appH L3324-3325, Presentation A):
+#   E_s = -1/2 box_G ln rho + 1/4 |d ln rho|^2_G ;  rho = f b ; sqrt(G_Sigma(t)) = b_t^2.
+# Path: f_t = F(1+tQ(r^2)), b_t = b(1-tQ(r^2)).
+#   S1  J1_s := d/dt|_0 [ b_t^2 E_s(t) ]|_Sigma = 8 Q(0) b^2 F'(0)/F(0)^3  exactly
+#       (generic 2-jet); coefficient of the area-density variation -2Qb^2 is
+#       -4F'(0)/F(0)^3, NOT the connection-sector -16F'(0)/F(0)^3.
+#   S1p explicit polynomial/trig profile pin (second path) and coefficient -4.
+#   S2  Consistency: d/dt|_0[b_t^2 X]|_Sigma = 0 exactly (jet and general-profile
+#       first-derivative paths), reconciling 32 = 4*8 (tr E_v = 4 E_s + trBB).
+#   S3  Teeth and the finite-difference numeric check on explicit profiles.
+# Run from repo root:
+#   python -I -u proposals/165-b-nonblock-h2-nonconstant-bg/sector_165_r2.py
+# Invariants: "S1 done".."S3 done", "CONTROLS fired=N dead=0", "SECTOR165 PASS".
+import math
+import time
+import sympy as sp
+
+T0 = time.time()
+PASS = 0
+FAIL = 0
+FIRED = 0
+DEAD = 0
+XS = sp.symbols("x1 x2 x3 x4", real=True)
+x1, x2, x3, x4 = XS
+t = sp.symbols("t", real=True)
+r2 = x1 ** 2 + x2 ** 2
+F0, F1, F2 = sp.symbols("F0 F1 F2", positive=True)
+C00 = sp.symbols("C00", positive=True)
+C10, C01, C20, C11, C02 = sp.symbols("C10 C01 C20 C11 C02", real=True)
+q0, q1 = sp.symbols("q0 q1", real=True)
+FP = F0 + F1 * r2 + F2 * r2 ** 2
+BP = C00 + C10 * x3 + C01 * x4 + C20 * x3 ** 2 + C11 * x3 * x4 + C02 * x4 ** 2
+QP = q0 + q1 * r2
+
+
+def stamp(n):
+    print("TIME %-8s %7.1fs" % (n, time.time() - T0), flush=True)
+
+
+def chk(name, cond):
+    global PASS, FAIL
+    if cond:
+        PASS += 1
+        print("  ok: " + name, flush=True)
+    else:
+        FAIL += 1
+        print("FAIL: " + name, flush=True)
+
+
+def ctrl(name, fired):
+    global FIRED, DEAD
+    if fired:
+        FIRED += 1
+        print("  control FIRED: " + name, flush=True)
+    else:
+        DEAD += 1
+        print("DEAD CONTROL: " + name, flush=True)
+
+
+def metric(f, bb):
+    G = sp.zeros(4, 4)
+    G[0, 0] = G[1, 1] = f ** 2
+    G[2, 2] = G[3, 3] = bb ** 2
+    return G
+
+
+def boxG(g, phi, sqG, sm=sp.simplify):
+    gi = g.inv()
+    s = sp.Integer(0)
+    for mu in range(4):
+        for nu in range(4):
+            s += sp.diff(sqG * gi[mu, nu] * sp.diff(phi, XS[nu]), XS[mu])
+    return sm(s / sqG)
+
+
+def normsq(g, phi, sm=sp.simplify):
+    gi = g.inv()
+    return sm(sum(gi[mu, nu] * sp.diff(phi, XS[mu]) * sp.diff(phi, XS[nu])
+                  for mu in range(4) for nu in range(4)))
+
+
+def Esform(f, bb, sm=sp.simplify):
+    G = metric(f, bb)
+    ln = sp.log(f) + sp.log(bb)
+    return sm(-sp.Rational(1, 2) * boxG(G, ln, (f * bb) ** 2, sm=sm)
+              + sp.Rational(1, 4) * normsq(G, ln, sm=sm))
+
+
+def blocks(f, bb):
+    w = sp.zeros(4, 4)
+    w[0, 1], w[1, 0] = -f, f
+    w[2, 3], w[3, 2] = -bb, bb
+    return w, w.inv()
+
+
+def Xform(f, bb, sm=sp.simplify):
+    w, th = blocks(f, bb)
+    return sm(sum(sp.diff(th[i, j], c) ** 2 for c in XS for i in range(4) for j in range(4)))
+
+
+# ---------------------------------------------------------------- S1 scalar datum, generic 2-jet
+stamp("S1")
+ftJ = FP * (1 + t * QP)
+btJ = BP * (1 - t * QP)
+JsJ = sp.simplify(sp.diff(sp.simplify(btJ ** 2 * Esform(ftJ, btJ)), t).subs(t, 0))
+JssJ = sp.simplify(JsJ.subs({x1: 0, x2: 0}))
+candJ = 8 * q0 * BP ** 2 * F1 / F0 ** 3          # Fp'(0)=F1, Fp(0)=F0
+chk("S1 generic 2-jet: J1_s - 8 q0 b^2 F1/F0^3 simplifies to 0", sp.simplify(JssJ - candJ) == 0)
+ctrl("S1 tooth: 8 -> 9 breaks it", sp.simplify(JssJ - 9 * candJ) != 0)
+dAlJ = sp.simplify(sp.diff(btJ ** 2, t).subs(t, 0))          # -2 q0 b^2
+chk("S1 coefficient pin (cross-multiplied): J1_s = (-4 F1/F0^3) * (-2 q0 b^2),"
+    " NOT -4F'/F^3 != connection -16F'/F^3",
+    sp.simplify(JssJ + 4 * F1 / F0 ** 3 * dAlJ) == 0)
+ctrl("S1 tooth: coefficient -4 rejected at -16 (cross-mult form differs from the"
+     " connection-sector value)", sp.simplify(JssJ + 16 * F1 / F0 ** 3 * dAlJ) != 0)
+print("S1 done PASS=%d FAIL=%d" % (PASS, FAIL), flush=True)
+
+# ---------------------------------------------------------------- S1p explicit profile pin
+stamp("S1p")
+Bp = 1 + sp.Rational(1, 3) * sp.cos(x3) + sp.Rational(1, 5) * sp.cos(2 * x4)
+Fp = 1 + sp.Rational(1, 4) * r2 + sp.Rational(1, 40) * r2 ** 2
+Qp = 1 + sp.Rational(1, 7) * r2
+Jsp = sp.simplify(sp.diff(sp.simplify((Bp * (1 - t * Qp)) ** 2
+                                      * Esform(Fp * (1 + t * Qp), Bp * (1 - t * Qp))),
+                          t).subs(t, 0).subs({x1: 0, x2: 0}))
+chk("S1p profile pin: J1_s = 8 Qp(0) Bp^2 Fp'(0)/Fp(0)^3 = 2 Bp^2 exactly",
+    sp.simplify(Jsp - 2 * Bp ** 2) == 0)
+ctrl("S1p tooth: 2 -> 3 rejected on the profile", sp.simplify(Jsp - 3 * Bp ** 2) != 0)
+ApS = sp.simplify(sp.diff((Bp * (1 - t * Qp)) ** 2, t).subs(t, 0).subs({x1: 0, x2: 0}))
+chk("S1p profile coefficient pin (cross-mult): J1p_s = (-4 Fp'(0)/Fp(0)^3) * delta-area = -1 * delta-area",
+    sp.simplify(Jsp + ApS) == 0)
+ctrl("S1p coefficient tooth: -1 rejected at -4 (connection-sector profile value)"
+     " -- differs by 3*delta-area", sp.simplify(Jsp + 4 * ApS) != 0)
+print("S1p done PASS=%d FAIL=%d" % (PASS, FAIL), flush=True)
+
+# ---------------------------------------------------------------- S2 consistency with 32 = 4*8
+stamp("S2")
+XtJ = sp.simplify(btJ ** 2 * Xform(ftJ, btJ))
+chk("S2 generic 2-jet: d/dt|_0 [b_t^2 X]|_Sigma = 0 exactly (why 32 = 4 * 8)",
+    sp.simplify(sp.diff(XtJ, t).subs(t, 0).subs({x1: 0, x2: 0})) == 0)
+ctrl("S2 tooth: b_t^3 X has nonzero t-variation (probe alive)",
+     sp.simplify(sp.diff(btJ ** 3 * Xform(ftJ, btJ), t).subs(t, 0).subs({x1: 0, x2: 0})) != 0)
+# general-profile path (first-derivative object only -- bounded r1-class call):
+u = sp.symbols("u", real=True)
+Fg = sp.Function("F")(r2)
+Bg = sp.Function("B")(x3, x4)
+Qg = sp.Function("Q")(r2)
+XtG = sp.simplify((Bg * (1 - t * Qg)) ** 2 * Xform(Fg * (1 + t * Qg), Bg * (1 - t * Qg)))
+chk("S2 general profiles: d/dt|_0 [b_t^2 X]|_Sigma = 0 (first-derivative object)",
+    sp.simplify(sp.diff(XtG, t).subs(t, 0).subs({x1: 0, x2: 0})) == 0)
+print("S2 done PASS=%d FAIL=%d" % (PASS, FAIL), flush=True)
+
+# ---------------------------------------------------------------- S3 finite-difference numeric
+stamp("S3")
+Bex = 1 + sp.Rational(1, 3) * sp.cos(x3) + sp.Rational(1, 5) * sp.cos(2 * x4)
+Fx = sp.exp(r2 / 7) + r2 ** 3 / 50 + sp.sin(r2) / 9
+Qx = 1 + r2 / 7
+dens = sp.simplify((Bex * (1 - t * Qx)) ** 2
+                   * Esform(Fx * (1 + t * Qx), Bex * (1 - t * Qx), sm=sp.expand))
+fnum = sp.lambdify(list(XS) + [t], dens, "mpmath")
+h = 1e-5
+PTS = [(0.37, 1.91), (-2.37, 0.13), (1.13, 4.21)]
+
+
+def Fof(rr):
+    return math.exp(rr / 7) + rr ** 3 / 50 + math.sin(rr) / 9
+
+
+def dFof(rr):
+    return math.exp(rr / 7) / 7 + 3 * rr ** 2 / 50 + math.cos(rr) / 9
+
+
+ok3 = True
+worst = 0.0
+for p in PTS:
+    est = (fnum(0.0, 0.0, p[0], p[1], h) - fnum(0.0, 0.0, p[0], p[1], -h)) / (2 * h)
+    Bv = 1 + math.cos(p[0]) / 3 + math.cos(2 * p[1]) / 5
+    tgt = 8 * 1.0 * Bv ** 2 * dFof(0.0) / Fof(0.0) ** 3
+    worst = max(worst, abs(est - tgt) / max(1.0, abs(tgt)))
+    ok3 = ok3 and abs(est - tgt) < 1e-4 * max(1.0, abs(tgt))
+chk("S3 finite-difference d/dt|_0 of the scalar Sigma density at 3 off-default b-points"
+    " matches 8Qb^2F'/F^3 (worst rel err %.1e)" % worst, ok3)
+ctrl("S3 numeric probe bites: target rejected at coefficient 9 (rel err stays > 1e-2)",
+     all(abs((fnum(0.0, 0.0, p[0], p[1], h) - fnum(0.0, 0.0, p[0], p[1], -h)) / (2 * h)
+             - 9.0 * (1 + math.cos(p[0]) / 3 + math.cos(2 * p[1]) / 5) ** 2
+             * dFof(0.0) / Fof(0.0) ** 3) > 1e-2 * max(1.0, abs(9.0 * (1 + math.cos(p[0]) / 3
+             + math.cos(2 * p[1]) / 5) ** 2 * dFof(0.0) / Fof(0.0) ** 3)) for p in PTS))
+print("S3 done PASS=%d FAIL=%d" % (PASS, FAIL), flush=True)
+
+print("CONTROLS fired=%d dead=%d" % (FIRED, DEAD), flush=True)
+if FAIL == 0 and DEAD == 0:
+    print("SECTOR165 PASS (PASS=%d)" % PASS, flush=True)
+else:
+    print("SECTOR165 FAIL (FAIL=%d DEAD=%d)" % (FAIL, DEAD), flush=True)
+    raise SystemExit(1)
