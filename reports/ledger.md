@@ -3295,3 +3295,128 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   scout last discharged 2026-12-03 (reports/sme-scout-20261203-0405.md); next scout due with the 5-integration
   cadence (ordinal 93 region) together with the next mandatory gatekeeper full scan (93). Pre-merge mode-3 SME
   review for this run saved as reports/sme-local-gpu-20261204-0336.md. Left uncommitted (author to commit).
+## 2026-12-04 ORCH - item 166 Problem A rank-4 local Weyl products on the chart (chain-4 queue A.map.rank4-local-weyl-products, rank 4) - INTEGRATED as ordinal 91
+- Package: chain-4, gating-first (ch17 L671-676); first consumption of the queue edge
+  A.map.rank4-local-weyl-products = review-145-r1 open avenue 2 ("A local Weyl map from the Y-pair compared with Q
+  in HS norm on products, not only commutators ... the input route (c) needs"); frontier state untried,
+  prior_attempts [], novelty confirmed by the gatekeeper. Package on the recorded A_4,12 stationary background,
+  chart and HS pairing: (1) established exactly, all orders in ell - Q_*(h)=W(h(x_*+Dx(y_*)(y-y_*))) is a
+  representation of the constant-Theta(x_*) Moyal algebra with no defect at any order (general affine-naturality
+  argument + gatekeeper n<=4 symbolic confirmation + chart-shift-transfer negative control); the chart truncation
+  x_k star x_l = x_k x_l + (i/2)Theta_kl(x) + S with S=ell^2 diag(1/2,-1/2,0,0), commutator S-blindness,
+  y_*-independence of the defect symbols; (2) exact on the linearized model window with its recorded weight
+  (leading order s/r_* for the recorded coordinate window) - closed HS defect norms
+  ||Q(x_0)Q(x_0)-Q(x_0 star_{Theta(x_*)} x_0)||^2_HS = ell^2 s^2 t^2/(16 r_*^2) for the (0,0) pair and
+  s^4 t^2/(64 r_*^2) for (0,2), relative defect ell^4/t^2, regime t >> (ell r_*)^(1/2) >> ell^2 as ell->0.
+  Tier: bounded conditional-scope product-level input (input route (c) of the 145 packaging); DERIVED for the
+  recorded hypotheses, PROGRAMME-CONDITIONAL for the ass:dictionary matching requirement. Identifies nothing with
+  H_D or U_ent, selects nothing (post-composition blindness respected), closes nothing; Problem A stays OPEN /
+  CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL; no status label touched.
+- Rounds: 2 (1 revision). r1 ACCEPT WITH REQUIRED REVISIONS | FLAGS: RESEARCHER-DECISION | OPEN: 1/1. Findings:
+  (1) BLOCKING - the HS display named Q_* where the computed quantity is the chart-side Q (display false as
+  written; the gatekeeper's independent value at p_*=0 exceeds the claim by a positive closed form for all
+  positive parameters; cure: one-token Q_* -> Q per the review's Corrected snippet); (2) MAJOR +
+  RESEARCHER-DECISION - exactness asserted on the coordinate window whose recorded weight is leading-order;
+  researcher chose option (i): state the linearized model window with its recorded weight, exact there, leading
+  order s/r_* for the coordinate window; (3) minor - regime chain now t >> (ell r_*)^(1/2) >> ell^2 as ell->0;
+  (4) minor - anchor byte note 83,363 -> 83,336 in the round files. r2 ACCEPT | MILESTONE: none | FLAGS: none |
+  PROGRESS: improving | OPEN: 0/0, disposition "integrate as-is". No BREAKTHROUGH/LABEL-CHANGE flags - no author
+  contact, no blind second gatekeeper.
+- Gatekeeper: one opus instance across rounds (protocol 5 diff round: r2 = payload byte-diff, re-derived changed
+  claims, re-verified every r1 finding). Repro pack r2 re-run: MOY166 PASS=53 FAIL=0 TEETH_FIRED=5 incl. new
+  CTRL-E tooth (Q_*-side 657/16 vs Q-side 9/16 at ell=1, r_*=2, s=2, t=3; gatekeeper hand-checked 657/16 from its
+  own closed form; label-swap positive control fires); GEN PASS (CTRL-F1-DISP/F1-KEEP/F2-WIN/F2-EXACT/F3-REG/JOIN
+  all fire, byte-identical regeneration); PINS PASS (superseded r1 payload 7292bbd479/1,972 kept for audit; both
+  generations hashed in FOLDER-DIGEST); payload_kit selftest 23 controls; own out-of-repo CERT PASS 493 pp,
+  0 Overfull > 2pt, 0 undefined/multiply (scratch/gk166/cert_gk2.out). Journal scratch/gk166/journal.md.
+- Landing: one paragraph in the Problem A section (sec:status-A) inserted immediately BEFORE the unique two-line
+  anchor "\paragraph{Missing step.}" + content line (live byte 83,336, line 644, count 1; bare header occurs 9x;
+  CRLFCRLF-preceded; payload lands POST lines 644-676, anchor -> line 677). Build PASS: 493 pp (unchanged),
+  0 Overfull > 2pt (total 0), 0 undefined/multiply-defined, bibtex 0 warnings, tracked PDF restored,
+  git diff --check clean (autocrlf CRLF->LF notice on appH is the known artifact). POST
+  db4ea3286cc37f0630ecaad74741e53521058c73 / 1,039,156 = certified appH-spliced-r2 byte-exact = PRE + 2,160
+  exactly (orchestrator-reverified); PRE 3a3f17734688035883fa2125921c15015cde1bbb / 1,036,996 (ordinal-90 state).
+  Payload insert-r2.tex 1d4208368ca3b3e985f14de83b3e2efcff8f1f40 / 2,160 B. Invariants: closer "closes nothing in
+  Problem~A." 0 -> 1, Status: OPEN 11, CRITICAL PATH 11, PROGRAMME CONDITIONAL 60 -> 60 (the dispatch figure 59 was
+  stale against the hash-pinned PRE; no text altered to chase it), 16 label definitions unchanged, 0 bare LF,
+  no BOM. Pre-edit backup scratch/integrator-backup/166-a-rank4-local-weyl-products/.
+- Open avenues from review-166-r2 (frontier routing, ranked; derivation-first qualified): (1) bound the products
+  remainder via the recorded N_0,N_1 components - the Q_*-side excess 2(x_0 circ aff)q_0 + q_0^2 is exactly that
+  content, the sharpest next product-level statement for dictionary error control; (2) exact coordinate-window vs
+  model-window norm comparison; (3) U_kappa products versus the Y-pair (review-152-r1 avenue 4, still untried);
+  (4) frozen-representation statement beyond coordinate symbols. Chain-4 queue beyond this edge:
+  A.map.rank4-tau-cov-relaxations (5), A.map.rank4-matrix-integral-selection (5).
+- Standing: queued out-of-chain correction ch13:51 eq:G-sss sign (M3 route) and four MINORs unchanged. Mandatory
+  gatekeeper full scan still due at 93, with the SME mode-1 scout (last scout 2026-12-03,
+  reports/sme-scout-20261203-0405.md). Left uncommitted (author to commit).
+## 2026-12-04 ORCH - item 167 Problem A rank-4 products remainder bound on the model window (chain-4 A.map.rank4-products-remainder-bound, rank 4) - INTEGRATED as ordinal 92
+- Package: chain-4, gating-first (ch17 L671-676); consumes review-166-r2 ranked avenue (1) "bounding the products
+  remainder via the recorded N_0,N_1 components ... the sharpest next product-level statement" (frontier edge
+  A.map.rank4-products-remainder-bound, state untried, prior_attempts [], novelty confirmed by the gatekeeper).
+  Package on the recorded A_4,12 stationary background: (1) exact chart-vs-frozen products remainder identity -
+  with T(v)=y_*+v, f_k=x_k circ T, a_k=x_{*k}+(Dx(y_*)v)_k, the gap r_kl = f_k star f_l - a_k star_{Theta(x_*)} a_l
+  equals a_k star x^(2)_l + x^(2)_k star a_l + x^(2)_k star x^(2)_l for all 16 pairs at every base point (all
+  symbols by bilinearity); exact telescoping; Poisson sector = bivector drift (Theta(x)-Theta(x_*)) circ T;
+  (2) closed model-window HS norms for r_00, r_02 with exact orthogonal splits (||a_0||^2 = s^2 t^4/(16 ell^2 r_*^2),
+  ||N_0||^2 = s^4 t^4/(32 ell^2 r_*^4); ||W(r_00)||^2 = 657/16 at the check point ell=1, r_*=2, s=2, t=3,
+  consistent with review-166 CTRL-E); (3) bound ||W(r_00)||^2 <= (4A_0^2+Q_W^2+ell^2)||N_0||^2 + (ell^4/4)||I||^2
+  with gap density s^4 t^6 (4r_*^2+s^2)/(48 ell^2 r_*^6) > 0 for all positive parameters; (4) exact relative
+  defects: ell^4/t^2 (constant part); N-part ratio s^2(4t^2+Q_W^2+ell^2)/(2r_*^2), at t=s equal to
+  2s^4/r_*^2 + ell^2 s^2/(2r_*^2) + s^6/(2r_*^4), suppressed when s << r_*. Tier: bounded conditional-scope
+  product-level input (input route (c) of the 145 packaging); DERIVED for the recorded hypotheses and the
+  linearized model window, PROGRAMME-CONDITIONAL toward the ass:dictionary matching requirement; no
+  coordinate-window claim (review-166-r2 finding-2 wording respected); identifies nothing with H_D or U_ent,
+  selects nothing (post-composition blindness respected), closes nothing; Problem A stays OPEN / CRITICAL PATH
+  for the matrix-derived label / PROGRAMME CONDITIONAL; no status label touched.
+- Rounds: 2 (1 revision). r1 ACCEPT WITH REQUIRED REVISIONS | FLAGS: none | OPEN: 1/1. Findings: (1) BLOCKING -
+  the certified r1 payload carries a spurious 1/t^2 in the relative N-ratio and is false (self-flagged erratum;
+  gatekeeper closed-form ratio ||N_0||^2 K / ||a_0||^2 = s^2 K/(2r_*^2); r1 bytes NOT integrable despite
+  CERT PASS - worked example that compile-clean != content-clean); (2) MAJOR - no text-pinning guard in the
+  generator: r2 required a ratio-text pin plus CTRL-S5 positive control injecting the 1/t^2 variant (pin passes
+  on r2 bytes, FIRES on the injected variant - non-vacuous both ways); (3) MINOR - proposal Erratum O-term
+  dimension error s^5/r_*^4 -> s^6/r_*^4 (exact residual ell^2 s^2/(2r_*^2) + s^6/(2r_*^4)). r2 ACCEPT |
+  MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/0, disposition "integrate as-is"; gatekeeper
+  confirmed all three r1 findings cured in fact; payload r1->r2 byte diff is exactly the three corrected lines;
+  r1-vs-r2 POST delta exactly 43 B in one contiguous region. No BREAKTHROUGH/LABEL-CHANGE flags - no author
+  contact, no blind second gatekeeper.
+- Timeout-policy incident (author directive 2026-12-04): during r1 the verifier persisted as background watchers
+  past the fixed <=10-min background deadline; orchestrator TaskStop'd the parent agent (all content persisted)
+  and required a single foreground re-run via scripts/run_capped.py --timeout 300; the capped rc=124 logs
+  (capped, capped2) are disclosed results, not pending steps; official capped4/capped5 runs PASS=43 FAIL=0
+  TEETH_FIRED=15 (~117 s).
+- Gatekeeper: one opus instance across rounds (protocol 5 diff round: r2 re-derived changed claims and
+  re-verified every r1 finding). Repro pack: verify167_remainder.py byte-identical
+  (96cf25cea8d02529c57a4e94a0e6cf998c69ed1a) MOY167 PASS=43 FAIL=0 TEETH_FIRED=15 both rounds; payload_kit
+  selftest PASS (23 controls); gatekeeper's own out-of-repo CERT PASS on r1 and r2 spliced bytes
+  (scratch/gk167/cert_gk.out, cert_gk_r2.out): 493 pp, 0 Overfull > 2pt, 0 undefined/multiply. Journal
+  scratch/gk167/. Audit objects kept non-integrable (falsum sentence): r1 payload
+  7279a02037b7c77dbd767e41ce3fef017d1a0510/4,061 and r1 spliced file 2912cc74c302b832391c00b084a2149e8231c041/
+  1,043,217, guarded by pins167_r2.py.
+- Landing: one paragraph in the Problem A section (sec:status-A) inserted immediately BEFORE the unique anchor
+  line "\paragraph{Products of the frozen local model at the stationary point.} Fix \(y_*=(\zeta_*,p_*)\) with"
+  (live byte 83,336, line 644, count 1, blank-line preceded; payload lands POST lines 644-713, anchor -> line
+  714). Build PASS: 493 pp, 0 Overfull > 2pt (total 0), 0 undefined/multiply-defined, bibtex 0 warnings, tracked
+  PDF restored; the overall git diff --check exit 1 is solely the known reports/ledger.md autocrlf
+  trailing-whitespace artifact (the item-166 block; memory ledger-crlf-diffcheck-artifact) - git diff --check
+  restricted to chapters bib is CLEAN. POST 75492d2df57f50283819a254824396b7111a352e / 1,043,174 = certified
+  appH-spliced-r2 byte-exact = PRE db4ea3286cc37f0630ecaad74741e53521058c73 / 1,039,156 + 4,018
+  (orchestrator-reverified); payload-r2.tex 966011194940e6bb3f8935614aaa46badf62b664 / 4,018 B. Invariants
+  measured live-PRE-relative: closer "closes nothing in Problem~A." unfolded (CRLF->space) count 1 -> 2 (the
+  payload closer is hard-wrapped across a CRLF so the contiguous byte count reads 1 -> 1; the first driver run
+  aborted-before-write on a contiguous closer assert, corrected to wrap-aware measurement before any write; no
+  text altered to chase a count), Status: OPEN 11, CRITICAL PATH 11, PROGRAMME CONDITIONAL 60 -> 60, 16 label
+  definitions unchanged, 0 bare LF, no BOM. Pre-edit backup
+  scratch/integrator-backup/167-a-rank4-products-remainder-bound/.
+- Ledger lesson (gatekeeper instruction): record the erratum-closed loop (r1 blocking false-sentence finding
+  cured in r2) as a worked example of compile-clean != content-clean and of the value of text-pinning guards -
+  compile-level certificates cannot catch false-but-well-formed text; every certified sentence needs a
+  positive-control text pin.
+- Open avenues from review-167-r2 (frontier routing, ranked; none claimed by the integrated text): (1) exact
+  coordinate-window comparison of these norms (edge A.map.rank4-window-norm-comparison); (2) widening the symbol
+  class beyond polynomials where the identity already holds algebraically (edge
+  A.map.rank4-frozen-rep-beyond-coordinates); (3) U_kappa-versus-Y-pair products (edge
+  A.map.rank4-ukappa-products-ypair, blindness binding); (4) promoting the general-y_* bound from point-swept
+  confirmation to the printed sup-norm form (follows from triangle+sup estimates; worth stating once exactly).
+- Standing: queued out-of-chain correction ch13:51 eq:G-sss sign (M3 route) and four MINORs unchanged. Mandatory
+  gatekeeper protocol-3(a) full scan now due at ordinal 93 (next_full_scan_ordinals [93]) and the SME mode-1
+  scout is due (last reports/sme-scout-20261203-0405.md). Left uncommitted (author to commit).
