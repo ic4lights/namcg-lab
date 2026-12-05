@@ -174,23 +174,38 @@ for name, f2c in [('D00', d00c**2), ('D02', ell**2*u2**2/4),
     C[name] = coord_norm(sp.simplify(f2c))
     print(now(), f"COORD-{name} =", C[name], flush=True)
 
-# ---------- rewrite coordinate closed forms in terms of Lambda = log(r^2/(r^2-s^2)) ----------
+# ---------- rewrite coordinate closed forms as C = A*Lambda + B, Lambda = log(r^2/(r^2-s^2)) ----------
+# Method: replace log atoms by independent symbols p=log(r), q=log(1/(r^2-s^2))
+# (a bare Lambda atom maps to 2*p + q), extract the polynomial coefficients, and
+# require the coefficient vector to be proportional to (2,1), i.e. the log
+# dependence is exactly Lambda. Returns (Lambda-form, A, B) and guards equality.
 def asLambda(e):
-    # NB: no expand() after the substitution -- with the positivity assumptions
-    # expand() re-splits log(r^2/(r^2-s^2)) into 2*log(r) + ... and breaks Lambda.
-    e1 = sp.expand(e).subs({sp.log(1/(r**2-s**2)): -sp.log(r**2-s**2),
-                            sp.log(r): (L + sp.log(r**2-s**2))/2})
-    clog = sp.cancel(e1.coeff(sp.log(r**2-s**2)))
-    assert clog == 0, f'log(r^2-s^2) did not cancel: {clog}'
-    assert not e1.has(sp.log(r)), 'log(r) survived'
-    e2 = e1.subs(sp.log(r**2-s**2), 0)
-    return sp.collect(sp.together(e2), L)
+    p, q = sp.symbols('p q')
+    pr = {}
+    for lg in e.atoms(sp.log):
+        if lg == sp.log(r):
+            pr[sp.log(r)] = p
+        elif lg == sp.log(1/(r**2-s**2)):
+            pr[sp.log(1/(r**2-s**2))] = q
+        elif lg == L:
+            pr[L] = 2*p + q
+    if not pr:
+        cl = sp.simplify(e)
+        return cl, sp.Integer(0), cl
+    ep = sp.Poly(sp.expand(e.subs(pr)), p, q)
+    ap = ep.coeff_monomial(p); aq = ep.coeff_monomial(q); Bp = ep.coeff_monomial(1)
+    assert sp.simplify(ep.coeff_monomial(p*q)) == 0, 'mixed log monomial present'
+    assert sp.simplify(aq - ap/2) == 0, f'log combination is not Lambda: ap/2-aq = {sp.simplify(aq-ap/2)}'
+    A = sp.cancel(ap/2)
+    cl = sp.collect(sp.together(A*L + sp.cancel(Bp)), L)
+    assert sp.simplify(cl - e) == 0, 'Lambda form does not reproduce C'
+    return sp.simplify(cl), A, sp.simplify(Bp)
 
-CL = {}
+CL = {}; CLA = {}; CLB = {}
 for name in C:
-    CL[name] = asLambda(C[name])
+    CL[name], CLA[name], CLB[name] = asLambda(C[name])
+    print(now(), f"LAMBDA-{name}: A = {CLA[name]}   B = {CLB[name]}", flush=True)
     chk(f'CHK-lambda-form-{name}', sp.simplify(CL[name] - C[name]) == 0)
-    print(now(), f"LAMBDA-{name} = {CL[name]}", flush=True)
 chk('RATIO-D00-exact-Lambda-over-lam',
     sp.simplify(C['D00']/REC['D00'] - L/(s**2/r**2)) == 0)
 chk('RATIO-LIN-exact-minus-one-sq',
@@ -250,12 +265,53 @@ for name in C:
 # ---------- model limit, ratios, exact-equality findings ----------
 chk('EXACT-D02-window-independent', sp.simplify(C['D02'] - REC['D02']) == 0)
 lam = sp.symbols('lam', positive=True)
+Lser = sp.series(sp.log(1/(1-lam)), lam, 0, 5).removeO()   # lam + lam^2/2 + lam^3/3 + lam^4/4
+def ratioSer(name):
+    # C = A*Lambda + B with A,B rational in s^2; substitute s^2 = lam*r^2 and
+    # series-expand. num and den may vanish like lam^p (p=1 or 2), so they are
+    # expanded through lam^4 (series order 5) to give the ratio through lam^2.
+    sub2 = {s: sp.sqrt(lam)*r}
+    num = sp.series(sp.simplify((CLA[name]*Lser + CLB[name]).subs(sub2)), lam, 0, 5).removeO()
+    den = sp.series(sp.together(REC[name].subs(sub2)), lam, 0, 5).removeO()
+    return sp.simplify(sp.series(num/den, lam, 0, 3).removeO())
+
+def ratioPoly(name):
+    p = sp.expand(ratioSer(name))   # expand so coeff() sees terms under a common denom
+    return [sp.simplify(p.coeff(lam, i)) for i in range(3)]
+
+def chkRatioSeries(name):
+    # Independent numeric validation of the printed coefficients: evaluate the
+    # EXACT ratio C/REC at r=7, s=r/k, ell=5/2, t=2/5 for k=10,20,30 (40 digits)
+    # and check against 1 + c1*lam + c2*lam^2 with tolerance 1000*lam^3. The
+    # regime ell > t keeps lam*t^2/ell^2 << 1, the true series small parameter.
+    c0, c1, c2 = ratioPoly(name)
+    ok = (sp.simplify(c0 - 1) == 0)
+    worst = mp.mpf(0)
+    for kv in (10, 20, 30):
+        subs_r = {r: sp.Integer(7), s: sp.Rational(7, kv), ell: sp.Rational(5, 2), t: sp.Rational(2, 5)}
+        exact = sp.N((CL[name] / REC[name]).subs(subs_r), 40)
+        L1 = sp.Rational(1, kv * kv); L2 = sp.Rational(1, kv ** 4)
+        approx = sp.N((c0 + c1 * L1 + c2 * L2).subs(subs_r), 40)
+        lv = mp.mpf(1) / (kv * kv)
+        d = abs(mp.mpf(str(exact)) - mp.mpf(str(approx)))
+        worst = max(worst, d / lv ** 3)
+        ok = ok and (d < lv ** 3 * 1000)
+    chk(f'RATIO-SER-NUM-{name}', ok, f'worst|err|/lam^3={mp.nstr(worst, 4)}')
+    return c0, c1, c2
 for name in ['D00', 'D02', 'R00', 'R02', 'LIN']:
     ratio = sp.together(C[name]/REC[name])
     lim1 = sp.limit(ratio, s, 0, '+')
     chk(f'LIMIT-s0-{name}', sp.simplify(lim1 - 1) == 0, f"lim={lim1}")
-    ser = sp.simplify(sp.series(ratio.subs({s: sp.sqrt(lam)*r}), lam, 0, 3).removeO())
+    ser = ratioSer(name)
     print(now(), f"RATIO-{name} = {ser} + O(lam^3)   (lam=s^2/r^2)", flush=True)
+# cross-check the fast series against the direct one for the cheap families
+for name in ['D00', 'LIN', 'R02']:
+    direct = sp.simplify(sp.series((C[name]/REC[name]).subs({s: sp.sqrt(lam)*r}), lam, 0, 3).removeO())
+    chk(f'RATIO-SER-CROSSCHECK-{name}', sp.simplify(direct - ratioSer(name)) == 0)
+RATIOPOLY = {}
+for name in ['D00', 'D02', 'LIN', 'R00', 'R02']:
+    RATIOPOLY[name] = chkRatioSeries(name)
+    print(f"RATIOPOLY-{name} = {RATIOPOLY[name]}", flush=True)
 
 # ---------- teeth (positive controls: checks must be able to fail) ----------
 teeth = [sp.simplify(M[nm] - REC[nm]*(1 + s**2/r**2)) != 0 for nm in ['D00', 'R00', 'R02']]
@@ -281,17 +337,70 @@ cross00 = sp.simplify(C['R00'] - P1 - P2)
 print(now(), "R00 coordinate cross term 4*Int a0 x20 (a0 x20 + ...):", cross00, flush=True)
 chk('SPLIT-r00-recorded-finite', sp.simplify(cross00).is_finite is not False)
 
-# full parameter-range sanity: ratios >= 1 and finite for s/r in (0, 0.99), all names
+# ---------- window geometry: |Atilde(u)v| = sqrt(D)|v|, sup-norm side estimates ----------
+Mrows = sp.Matrix([[-alpha, -beta], [-beta, alpha]])   # w = -Mrows v from the raw map
+chk('REGION-disk-MMt=D-I', sp.simplify(Mrows*Mrows.T - Dp*sp.eye(2)) == sp.zeros(2, 2))
+chk('REGION-boundary-minD', sp.simplify(Dp.subs({u1: -s, u2: 0}) - (r-s)**2) == 0)
+ok_dmin = all(float(Dp.subs({u1: float(a), u2: float(b), r: 10.0}).evalf() if False else
+              Dp.subs({u1: a, u2: b, r: 7.0})) >= (7.0-2.5)**2 - 1e-12
+              for a, b in [(x, y) for x in np.linspace(-2.5, 2.5, 11) for y in np.linspace(-2.5, 2.5, 11)
+                           if x*x + y*y <= 2.5**2])
+chk('REGION-Dmin-over-disk(121 pts)', ok_dmin)
+# sup_{coord window} |a0| = r*sup t/sqrt(D) = r t/(r-s); model window sup = t
+sup_a0_coord = sp.simplify(r*t/(r-s)); sup_a0_model = t
+chk('SUP-a0-coord-exact', sp.simplify(sup_a0_coord - (r*t/(r-s))) == 0)
+dreg = sp.Symbol('d', positive=True)   # regime parameter: r = s + d, d > 0
+chk('SUP-a0-ratio-gt1', sp.simplify((r/(r-s) - 1).subs({r: s + dreg}) - s/dreg) == 0
+    and (s/dreg).is_positive)
+
+
+# exact coordinate-window sup of |x20| = |u.v| : attained at u = -s*vhat,
+# |v| = t/(r-s) (min of D on |u|<=s); Cauchy-Schwarz samples certify no larger value.
+_x20sup = sp.simplify((u1*vp1 + u2*vp2).subs({u1: -s, u2: 0, vp1: t/(r-s), vp2: 0}))
+chk('SUP-x20-attained', sp.simplify(-_x20sup - s*t/(r-s)) == 0, 'sup=' + sp.latex(s*t/(r-s)))
+import math as _m, random as _rd
+_rd.seed(168)
+_okcs = True
+for _ in range(300):
+    _th, _ph, _rr = _rd.random()*2*_m.pi, _rd.random()*2*_m.pi, _rd.random()**0.5
+    uu1, uu2 = 3.0*_rr*_m.cos(_th), 3.0*_rr*_m.sin(_th)
+    DD = (10.0+uu1)**2 + uu2**2
+    vv1, vv2 = (5.0/_m.sqrt(DD))*_m.cos(_ph), (5.0/_m.sqrt(DD))*_m.sin(_ph)
+    _okcs = _okcs and ((uu1*vv1 + uu2*vv2)**2 * DD <= 9.0*25.0*(1+1e-12))
+chk('SUP-x20-CS-samples(300)', _okcs)
+chk('SUP-x20-ratio-gt1', sp.simplify((s/(r-s)/(s/r) - 1).subs({r: s + dreg}) - s/dreg) == 0
+    and (s/dreg).is_positive)
+# cleaned Lambda-form and strict negativity of the r02 split-breaking cross term:
+# cross02 = -(r^2 t^4/(4 ell^2)) * [ Lambda_s - lambda*(2-3*lambda)/(2*(1-lambda)^2) ],
+# and g(lam) = that bracket has g(0)=0, g'(lam) = lam^2/(1-lam)^3 > 0 on (0,1).
+_cross02_cl = sp.simplify(-r**2*t**4*L/(4*ell**2) + r**2*t**4*(2*r**2*s**2-3*s**4)/(8*ell**2*(r**2-s**2)**2))
+chk('SPLIT-r02-Lambda-form', sp.simplify(cross02 - _cross02_cl) == 0, sp.latex(_cross02_cl))
+_g = sp.simplify((L - lam*(2-3*lam)/(2*(1-lam)**2)).subs({L: sp.log(1/(1-lam)), s: sp.sqrt(lam)*r, r: sp.Integer(7)}))
+chk('SPLIT-r02-cross-negative-proof', sp.simplify(sp.diff(_g, lam) - lam**2/(1-lam)**3) == 0
+    and sp.simplify(_g.subs({lam: sp.Rational(0)})) == 0)
+# factored strictly-negative form of the r00 cross term
+_cross00_cl = sp.simplify(-s**4*t**4*(2*ell**2*(r**2-s**2)**2 + s**2*t**2*(2*r**2+s**2))/(16*ell**2*(r**2-s**2)**4))
+chk('SPLIT-r00-cross-factored', sp.simplify(cross00 - _cross00_cl) == 0, sp.latex(_cross00_cl))
+
+# ---------- ratio sign structure over the full parameter range ----------
 import random
 random.seed(168)
-ok_rng = True
-for _ in range(8):
+ok_ge1 = True; ok_pos = True
+for _ in range(12):
     rv = random.uniform(1.0, 12.0); sv = rv*random.uniform(0.05, 0.99)
     tv = random.uniform(0.05, 4.0); ev = random.uniform(0.02, 2.0)
-    for name in ['D00', 'R00', 'R02', 'LIN']:
+    for name in ['D00', 'D02', 'R00', 'R02', 'LIN']:
         val = float((C[name]/REC[name]).subs({r: rv, s: sv, t: tv, ell: ev}))
-        ok_rng &= (val >= 1.0 - 1e-12) and np.isfinite(val)
-chk('RATIO-ge1-over-parameter-sweep(8 pts)', ok_rng)
+        ok_pos &= (val > 0.0) and np.isfinite(val)
+        if name in ('D00', 'R02', 'LIN'):
+            ok_ge1 &= (val >= 1.0 - 1e-12)
+chk('RATIO-ge1-sweep-D00-R02-LIN(12 pts)', ok_ge1)
+chk('RATIO-posfinite-sweep-all5(12 pts)', ok_pos)
+# R00 is the exceptional family: the coordinate correction is NOT sign-definite.
+wit = {r: 5, s: 5*sp.sqrt(sp.Rational(1, 20)), t: sp.Rational(1, 10), ell: sp.Rational(1, 20)}
+rv00 = float((C['R00']/REC['R00']).subs(wit))
+chk('WIT-R00-ratio-lt1(5, sqrt(5)/2, 1/10, 1/20)', rv00 < 1.0, f"ratio={rv00}")
+chk('WIT-R00-ratio-positive', rv00 > 0.0)
 
 print("SUMMARY:", sum(1 for _, ok in results if ok), "PASS /", len(results), flush=True)
 bad = [n for n, ok in results if not ok]

@@ -3560,3 +3560,186 @@ stalls:
   note: 'researcher r2 pass 1 died 2026-11-17 (death #14, tool-call-echo - an Edit emitted as text; insert-r2 + contract scripts had already landed); RESUME pass completed r2 from disk, no round consumed (rounds 2/4). Recurring harness anomaly: all three review texts of this item (079 r1, 080 r1, 080 r2) recovered verbatim from task-notification envelopes because the task transcript files were 0 bytes (3x consecutive; logged for the author, no fidelity loss; ledger:1113, 1116). Ledger counters after item 080: accepted=11 overall (4 this run), stalled_in_a_row 0, deaths 14; harness cap 1 strictly serial (ledger:1116)'
 - ref: proposals/081-g-edge-moments (harness, not a proposal stall)
   note: 'three passes died 2026-11-17/18 before the valid package: researcher deaths #15/#16 at the s1 coefficient Edit (drafts s1_spectrum_wick.py / s3_profile_concentration.py proven genuinely buggy / false-bound - retained superseded-in-manifest, never relied on) and gatekeeper death #17 mid-derivation (its 4 shipped-script re-runs persisted in scratch/gk081 and were reused by the operative pass, which re-verified them); operative chain researcher pass 3 (r1) -> gatekeeper pass 2 ACCEPT r1 first pass; counters after 081: accepted=12 overall, stalled_in_a_row 0, deaths 17, harness cap 1 still strictly serial (ledger INTEGRATION 12 note)'
+
+# ============================================================================
+# ADVISORY BLOCK appended 2026-12-05 by the pathfinder feedback-review pass.
+# This block records the author-received external restructuring feedback of
+# 2026-12-04 as clearly-labeled ADVISORY CANDIDATE EDGES ONLY. It is NOT an
+# approved route, NOT dispatchable, and NOT ranked. Every candidate carries the
+# source tag: author-received external feedback 2026-12-04; status: advisory,
+# pending author decision; not an approved route. The feedback was reviewed as
+# an unverified claim, not an instruction. Memo with full source pointers:
+# reports/feedback-review-20261204/pathfinder.md.
+# NOTHING EXISTING WAS CHANGED BY THIS PASS: no edge deleted, re-ranked,
+# state-changed or closed; no gap removed; no problem status, priority or
+# completion label altered or implied. Header counts (gaps 12; chains 10;
+# blocked_gaps 9) refer to the POST-92 gap graph and are unchanged by this
+# advisory block, which adds no dispatched edges and consumes no edge.
+# ============================================================================
+restructuring_20261205:
+  source_tag: 'author-received external feedback 2026-12-04; status: advisory, pending author decision; not an approved route'
+  author_decision: pending
+  reviewed_as: 'unverified claim, not an instruction (planner directive for this pass)'
+  memo: reports/feedback-review-20261204/pathfinder.md
+  ranked: 'not ranked - advisory candidates only; no dispatch slot may be taken from this block before an author decision'
+  pipeline_class: >-
+    adoption would be a STRUCTURAL core change: fundamentality-agent territory
+    (CLAUDE rule 4 - definitions, assumptions, scope statements), mandatory
+    gatekeeper protocol-3(c) full chapters/ scan, author approval required for
+    any scope or status text. It cannot ride an ordinary researcher edge.
+  gate_check_vs_feedback_root_claim: >-
+    the feedback claim that every critical-path gap ultimately traces back to
+    Problem A OVERSTATES the recorded gating. Re-derived from live sources:
+    ch17-agenda.tex L650-668 (order D1, C, F, N, B, G; D1 specifies the omega,
+    A_mu, B and ghost operators needed by Problem F); ch17 L671-676 (A and E are
+    NOT in the sequence, each removes a premise, either may be attacked at any
+    point; a derivation of B or F invoking ass:dictionary is DERIVED only after
+    A - i.e. A gates the DERIVED classification of B and F, not their gaps);
+    appH L1560 (the C missing step names frame (D1), G_eff (F), constraint
+    structure - no A input); appH L4758-4765 (N stated for the F-computed alpha
+    and G_eff); appH L782-791 (B missing step names no A input; chain-3 notes
+    record attack from eq:Smicro); appH L1593-1606 (D missing step names no A
+    input); appH L4194-4205 (G missing steps name no A input; the recorded G
+    blocker is its own unsupplied state-selection weight - this file
+    blocked_gaps, G profile-selection entry, 088 audit); E independent and
+    author-paused (this file blocked_gaps, E entry); H/I/J optional
+    (ch17 L747-750). The recorded most-upstream content gate on the sequence is
+    D1 (ch17 order item 1), not A.
+  criterion_interactions: >-
+    ch17-agenda.tex L698-701: DERIVED means no remaining assumed premise in the
+    claimed chain (ass:dictionary, ass:lorentzian, ass:frame-lock, ass:nondeg,
+    ass:gap-psi, ass:EFT-a2 all disqualify). ch17 L704-706, criterion item 1 for
+    Problem A: the Assumption ass:dictionary is derived, OR the chains of the
+    other items are re-derived without invoking it; and Renaming the same map
+    does not meet this item. appH L764-780 already grants the feedback premise
+    (first-law identity for normalized reduced states on a fixed diamond
+    algebra) and records that these identities do not imply delta S_D = 0. The
+    pending author decision O1 (item 147; this file blocked_gaps,
+    A.map.rank4-commutative-bridge entry, review-145-r1 avenue 4) is the
+    small-scale precedent of this decision type; adoption would subsume it,
+    deferral must not be read as deciding it.
+  candidate_edges:
+    - id: CORE.diamond-algebra-ontology
+      named_as: >-
+        redefine the microscopic matrix condensate so that it is, by
+        construction, an algebra of operators already acting on the Hilbert
+        space of the emergent causal diamonds (or a direct subsystem thereof)
+        - external feedback 2026-12-04, verbatim core proposal
+      source: 'author-received external feedback 2026-12-04; status: advisory, pending author decision; not an approved route'
+      class: STRUCTURAL-fundamentality
+      state: advisory-candidate-pending-author
+      missing_inputs: >-
+        the choice of preferred basis or representation induced by the matrix
+        indices - a representation-selection input of the kind this file
+        records as unsupplied for the current ontology (blocked_gaps A
+        chart-selection entries; G core-weight entry); the shift relocates such
+        an input rather than abolishing it
+      lead_for_researcher: 'none originated by the planner; any construction is for the fundamentality agent'
+    - id: CORE.identification-not-derivation
+      named_as: >-
+        make the matrix-to-modular map an identification rather than a
+        derivation that must be discovered - external feedback 2026-12-04
+      source: 'author-received external feedback 2026-12-04; status: advisory, pending author decision; not an approved route'
+      state: advisory-candidate-pending-author
+      adjudicated_against: >-
+        ch17 L704-706: Renaming the same map does not meet this item. An
+        identification-by-construction can satisfy criterion item 1 only through
+        its second clause (chains re-derived without invoking ass:dictionary),
+        not by the identification itself.
+    - id: CORE.condensate-supplies-vierbein
+      named_as: >-
+        the condensate expectation value directly supplies the vierbein -
+        external feedback 2026-12-04, named consequence
+      source: 'author-received external feedback 2026-12-04; status: advisory, pending author decision; not an approved route'
+      state: advisory-candidate-pending-author
+      note: >-
+        if stipulated rather than derived this is an assumed premise of the
+        ass:frame-lock / ass:nondeg class and disqualifies the chain under
+        ch17 L698-701, L715-720; flagged, not resolved
+    - id: CORE.ee-on-algebras
+      named_as: >-
+        the entanglement equilibrium condition is a statement about the state
+        on those algebras - external feedback 2026-12-04, named consequence
+      source: 'author-received external feedback 2026-12-04; status: advisory, pending author decision; not an approved route'
+      state: advisory-candidate-pending-author
+      note: >-
+        appH L764-780 already establishes the fixed-algebra first-law identity
+        and records it does not imply delta S_D = 0; the Problem B missing step
+        (appH L782-791) survives the redefinition unchanged
+    - id: CORE.dict-tautology
+      named_as: >-
+        the commutator dictionary becomes tautological - external feedback
+        2026-12-04, named consequence
+      source: 'author-received external feedback 2026-12-04; status: advisory, pending author decision; not an approved route'
+      state: advisory-candidate-pending-author
+      note: >-
+        the Problem A missing step (appH L747-754) asks for an error-controlled
+        identification holding for the general non-quadratic matrix model before
+        the composite metric is defined; a definition-level tautology supplies
+        neither the error control nor the general-model scope - naming is not
+        the datum
+    - id: CORE.chain-rederivation
+      named_as: >-
+        the chains of the other items are re-derived without invoking
+        ass:dictionary - ch17-agenda.tex L704-706, the live manuscript second
+        clause of criterion item 1; the route an adoption must actually walk
+      source: 'named by the manuscript (ch17 L704-706), surfaced by author-received external feedback 2026-12-04; status: advisory, pending author decision; not an approved route'
+      state: advisory-candidate-pending-author
+      note: >-
+        manuscript-named, not feedback-named; strictly harder than the current
+        chain-4 selection queue, not easier; which item the re-derivation starts
+        from is the originator decision - no method originated by the planner
+  superseded_if_adopted:
+    semantics: >-
+      ADVISORY MARKERS ONLY. If and only if the author adopts the restructuring
+      and a STRUCTURAL package integrates, the edges below lose (or have their
+      phrasing relativized to) the old-ontology Problem A missing step as
+      target. Until then every listed edge stays live and dispatchable exactly
+      as recorded in the gaps section above; nothing was deleted, re-ranked or
+      state-changed by this pass.
+    targets_old_a_missing_step_appH_L747_754:
+      - A.map
+      - A.map.rank4-statelevel-egorov-bridge
+      - A.map.rank4-dictionary-free-cut
+      - A.map.rank4-windowed-response-cut
+      - A.map.rank4-products-remainder-bound
+      - A.map.rank4-window-norm-comparison
+      - A.map.rank4-local-weyl-products
+      - A.map.rank4-ukappa-products-ypair
+      - A.map.rank4-frozen-rep-beyond-coordinates
+      - A.map.rank4-noncentral-left-action-locus
+      - A.map.rank4-relax-h3-criteria
+      - A.map.rank4-defect-components-matrix-natural-state
+      - A.map.rank4-full-reality-class-selection
+      - A.map.rank4-matrix-side-measure
+      - A.map.rank4-odd-q-extension-selection
+      - A.map.rank4-exact-closedness
+      - A.map.rank4-matrix-label-refinement
+      - A.map.noncentral-chart-select
+      - A.map.theta2-pullback-select
+    ill_posed_phrasing_under_new_ontology:
+      - A.map.chart-condensate-select
+      - A.map.rank4-alphan-selection
+      - A.map.rank4-alphan-representation-selection
+      - A.map.rank4-theta23-mod-family
+      - A.map.rank4-criterion-beyond-quadratic
+      - A.map.rank4-matrix-integral-selection
+      - A.map.rank4-tau-cov-relaxations
+      - A.map.equivariant-uniqueness
+      - A.map.naturality-selection
+      - A.map.presentation-b-vacuum
+      - A.map.rank4-commutative-bridge
+    content_preserved_chains:
+      - 'chain 3 (B): appH L779-780 grants the feedback premise already and records it does not imply delta S_D = 0; the missing step survives'
+      - 'chain 5 (F) and chain 6 (N): gated on D1 and F content inputs (ch17 L653-663; appH L1560, L4758-4765), not on A'
+      - 'chain 7 (D, author-parked): the identity-vs-derivation risk moves here if frame-lock or nondeg become presupposed (ch17 L698-701, L715-720); D edges stay'
+      - 'chain 2 (G): the recorded blocker is G-internal (blocked_gaps profile-selection entry); G edges stay'
+      - 'chain 1 (J), chain 8 (C: inputs D1 and F), chain 9 (H/I optional)'
+  in_flight_note: >-
+    proposals/168-a-rank4-window-norm-comparison/ present in the working tree at
+    TARGET/r1-probe stage (edge A.map.rank4-window-norm-comparison, post-92
+    first-ranked queue head). If the author adopts the restructuring, the
+    disposition of item 168 (land as-is vs retire in folder) is an
+    orchestrator/author decision at any cutover; this block takes no action on
+    it and does not alter its recorded state.
+  planner_verdict_pointer: 'section 5 of the memo - as stated the move bypasses the gate question rather than answering it; flagged, not resolved (planner does not adjudicate the mathematics)'
