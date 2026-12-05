@@ -1,0 +1,96 @@
+\paragraph{Exact coordinate-window values of the recorded defect norms.} Fix
+the background, the chart and the frame \(p_*=0\), \(\zeta_*=(r_*/\ell,0)\),
+\(x_*=(0,0,-r_*,0)\) of the two preceding paragraphs, put \(u=\ell\,v_\zeta\) with
+\(|u|\le s\), \(v=v_p\), \(w=(\Delta x_0,\Delta x_1)\) with \(|w|\le t\), set
+\(\alpha=r_*+u_1\), \(\beta=u_2\), \(D(u)=\alpha^2+\beta^2\), \(\lambda=s^2/r_*^2\),
+and
+\[
+\Lambda_s=\log\frac{r_*^2}{r_*^2-s^2}\qquad(0<s<r_*).
+\]
+The chart map is \(w=\widetilde A(u)\,v\) with
+\(\widetilde A\widetilde A^{\mathsf T}=D(u)\,\mathbb I\) exactly, so the coordinate
+window is the union over \(|u|\le s\) of the disks \(|v|\le t/\sqrt{D(u)}\), with
+\(D(u)\ge(r_*-s)^2\); the pullback of the trace weight
+\((2\pi)^{-2}\rho\,\mathrm dx\) is
+\((2\pi)^{-2}\ell^{-2}D(u)^{-1}\,\mathrm d^2u\,\mathrm d^2w\), and the total weight
+of the window is \(\pi^2t^2\Lambda_s/((2\pi)^2\ell^2)\), the recorded model value
+\(\pi^2s^2t^2/((2\pi)^2\ell^2r_*^2)\) being the leading order in \(s/r_*\) of this
+weight. Integrating the defect symbols of the two preceding paragraphs over this
+window gives, in closed form and exactly in \(\ell\), \(s/r_*\) and the window
+sizes,
+\[
+\begin{aligned}
+\bigl\|Q(x_0)\,Q(x_0)-Q\bigl(x_0\star_{\Theta(x_*)}x_0\bigr)\bigr\|_{\mathrm{HS}}^2
+&=\frac{\ell^2t^2}{16}\,\Lambda_s,\\
+\bigl\|W(a_0)\bigr\|_{\mathrm{HS}}^2&=\frac{r_*^2s^2t^4}{16\,\ell^2\,(r_*^2-s^2)^2},\\
+\bigl\|W(r_{02})\bigr\|_{\mathrm{HS}}^2&=\frac{r_*^2t^2\bigl(2\ell^2+t^2\bigr)}{32\,\ell^2}\,\Lambda_s\\
+&\quad+\frac{s^2t^2\bigl(s^2t^2-2r_*^2t^2-\ell^2s^2-4\ell^2r_*^2\bigr)}{64\,\ell^2r_*^2},\\
+\bigl\|W(r_{00})\bigr\|_{\mathrm{HS}}^2&=\frac{2\ell^4t^2+2\ell^2t^4+t^6}{32\,\ell^2}\,\Lambda_s\\
+&\quad+\frac{s^2t^4}{192\,\ell^2(r_*^2-s^2)^4}\Bigl[-12\ell^2r_*^2(r_*^2-s^2)^2\\
+&\qquad+\,t^2\bigl(-6r_*^6+29r_*^4s^2-16r_*^2s^4+2s^6\bigr)\Bigr],
+\end{aligned}
+\]
+while the pair \((0,2)\), the drift of \(\Theta\), does not keep its recorded value
+on the coordinate window: its coordinate-window norm is
+\((t^2r_*^2/16)\bigl(\Lambda_s-\lambda-\lambda^2/4\bigr)\), exceeding the recorded
+model-window value \(s^4t^2/(64\,r_*^2)\) by exactly
+\[
+\frac{r_*^2t^2}{16}\Bigl(\Lambda_s-\lambda-\frac{\lambda^2}{2}\Bigr),
+\]
+strictly positive for \(0<s<r_*\) since \(\Lambda_s-\lambda-\lambda^2/2\) vanishes
+at \(\lambda=0\) and has derivative \(\lambda^2/(1-\lambda)>0\) there, and its
+ratio to the model value is exactly
+\(1+4\bigl(\Lambda_s-\lambda-\lambda^2/2\bigr)/\lambda^2\), which exceeds \(1\)
+there. The symbols \(r_{00}\), \(r_{02}\) and \(W(\cdot)\) are those of the
+paragraph on the products remainder; the model-window values recorded there are
+the leading order in \(s/r_*\) of these forms, each ratio tending to \(1\) as
+\(\lambda\to0\); the model value of \(W(a_0)\) is the one implied by the recorded
+relative defect \(\ell^4/t^2\). The ratios of coordinate-window to model-window
+values are exactly \(\Lambda_s/\lambda\) for the pair \((0,0)\),
+\(1+4\bigl(\Lambda_s-\lambda-\lambda^2/2\bigr)/\lambda^2\) for the drift and
+\((1-\lambda)^{-2}\) for \(W(a_0)\), and respectively for \(W(r_{00})\) and
+\(W(r_{02})\)
+\[
+1+\Bigl(\frac{1}{2}-\frac{2t^{2}}{\ell^{2}}\Bigr)\lambda+O(\lambda^{2}),
+\qquad
+1+\frac{4\ell^{2}}{3(\ell^{2}+2t^{2})}\,\lambda+O(\lambda^{2}).
+\]
+Here \(\Lambda_s/\lambda\), \((1-\lambda)^{-2}\) and the drift ratio exceed \(1\)
+for \(0<s<r_*\), and the \(W(r_{02})\) ratio exceeds \(1\) on the tested parameter
+grid. The effective small parameter of the \(W(r_{00})\) expansion is
+\(\lambda t^{2}/\ell^{2}=(st/(\ell r_*))^2\), not \(\lambda\): its coefficients
+grow in \(t^{2}/\ell^{2}\), already at first order and through \(t^{10}/\ell^{10}\)
+at third order, and in the recorded regime \(s^2\gg\ell r_*\) with \(t=s\) this
+parameter equals \((s^2/(\ell r_*))^2\gg1\), so the series is not an expansion
+there and the model-window value of \(W(r_{00})\) is not a uniform envelope for
+the coordinate-window value --- on the tested regime points it exceeds \(1\), by up
+to a factor \(3.66\) at \(s^2/(\ell r_*)=25\), while at the tested point
+\((r_*,s,t,\ell)=(5,\sqrt5/2,1/10,1/20)\), with \(r_*\gg\ell\) and \(t\ne s\), it
+equals \(0.848<1\). The \(W(r_{02})\) expansion behaves differently: its leading
+coefficient \(4\ell^2/(3(\ell^2+2t^2))\) is bounded by \(4/3\), so through the
+computed order its correction is controlled by \(\lambda\) alone. The recorded
+exact orthogonal splits do not survive the window change: over the coordinate
+window the difference of \(\bigl\|W(r_{02})\bigr\|_{\mathrm{HS}}^2\) from the sum
+of the squares of the three recorded summands equals
+\[
+\frac{r_*^2t^4\bigl(s^2(2r_*^2-3s^2)-2(r_*^2-s^2)^2\Lambda_s\bigr)}{8\,\ell^2(r_*^2-s^2)^2},
+\]
+strictly negative for \(0<s<r_*\), since the difference
+\(\Lambda_s-\lambda(2-3\lambda)/(2(1-\lambda)^2)\) vanishes at \(\lambda=0\) and
+has derivative \(\lambda^2/(1-\lambda)^3>0\) there, while the difference of the
+two sides of the recorded split of \(r_{00}\) is
+\[
+-\frac{s^4t^4\bigl(2\ell^2(r_*^2-s^2)^2+s^2t^2(2r_*^2+s^2)\bigr)}{16\,\ell^2(r_*^2-s^2)^4}<0.
+\]
+The suprema entering the recorded bound shift with the window: over the coordinate
+window \(\sup|a_0|=r_*t/(r_*-s)\) and \(\sup|x^{(2)}_0|=st/(r_*-s)\), the latter
+attained at \(u=-s\,v/|v|\) with \(|v|=t/(r_*-s)\), each larger than the recorded
+\(t\) and \(st/r_*\) by the factor \(r_*/(r_*-s)\), which diverges as \(s\to r_*\)
+where the window reaches \(r=0\) and \(\Lambda_s\) records the marginal divergence
+of the trace weight. These are exact closed window evaluations of the recorded
+defect symbols on the recorded stationary background, where the preceding
+paragraph recorded only leading order in \(s/r_*\) for the coordinate window:
+product-level error control toward the matching requirement of
+Assumption~\ref{ass:dictionary}, not an identification of the algebraically
+generated set with \(H_D\) or \(U_{\mathrm{ent}}\), without any selection of the
+ordering family, and it closes nothing in Problem~A.

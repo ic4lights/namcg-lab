@@ -5,7 +5,13 @@
 # w = (Dx0,Dx1). Exact change of variables: alpha=r+u1, beta=u2, D=alpha^2+beta^2=|Atilde|^2,
 # d^2v_p = d^2w/D, so the coordinate window C = {|u|<=s, |w|<=t} EXACTLY for s < r.
 # Symbols (frame, affine a0=-r*vp1):
-#   a0 = r*(alpha*w1+beta*w2)/D,  x20 = ((r*u1+|u|^2)*w1 - r*beta*w2)/D,  drift = -(I*ell/2)*u2
+#   a0 = r*(alpha*w1+beta*w2)/D,  x20 = ((r*u1+|u|^2)*w1 - r*beta*w2)/D,
+#   drift = -(I*ell/2)*u1   [RECORDED FORMULA PINNED: (i/2)(Theta_02(x)-Theta_02(x_*)) o T
+#     with Theta_02(x)={x_0,x_2}=-ell^2 zeta_1 gives -i*ell*u_1/2; the item-167 verifier
+#     (gatekeeper-verified, ordinal 92) proves drift02 = (i/2){q_0,a_2} = -i*ell^2*v1/2.
+#     The r1 DRAFT of this script carried -i*ell*u_2/2 -- a component slip, preserved as
+#     verify168_window_draft_u2drift.py; the pin DRIFT-recorded-formula below and its tooth
+#     CTRL-drift-u2-variant-fails-pin detect it. Only the D02/R02 symbols are affected.]
 #   r00 = 2*a0*x20 + x20^2 + ell^2/2;  r02 = -r*x20 - u1*x20 + drift
 # HS: model = (1/(4*pi^2*ell^2)) Int d^2u d^2vp |f|^2, vp in frozen ball {|Atilde(0) v|<=t};
 #     coord = (1/(4*pi^2*ell^2)) Int d^2u d^2vp |f|^2, vp in {|Atilde(u) v|<=t}
@@ -30,7 +36,7 @@ alpha = r + u1; beta = u2; Dp = alpha**2 + beta**2
 gL = r*u1 + u1**2 + u2**2
 a0c = r*(alpha*w1 + beta*w2)/Dp
 x20c = (gL*w1 - r*beta*w2)/Dp
-drift = -sp.I*ell*u2/2
+drift = -sp.I*ell*u1/2
 r00c = 2*a0c*x20c + x20c**2 + ell**2/2
 r02c = -r*x20c - u1*x20c + drift
 d00c = ell**2/2
@@ -86,11 +92,22 @@ def momW(poly):
 
 # ---------- structural identities ----------
 chk('ID-a0+x20=w1', sp.simplify(a0c + x20c - w1) == 0)
-chk('ID-drift-norm', sp.simplify(sp.re(drift)**2 + sp.im(drift)**2 - ell**2*u2**2/4) == 0)
+chk('ID-drift-norm', sp.simplify(sp.re(drift)**2 + sp.im(drift)**2 - ell**2*u1**2/4) == 0)
+# drift pinned to the recorded formula (i/2)(Theta_02(x)-Theta_02(x_*)) o T:
+# Theta_02(x) = {x_0,x_2} = -ell^2 zeta_1 (chart symbols appH L156; the item-167 verifier
+# checks the same bracket and the identity drift02 = (i/2){q_0,a_2} exactly).
+zs1, zs2, ps1, ps2 = sp.symbols('zs1 zs2 ps1 ps2')
+X0s = -ell*(zs1*ps1+zs2*ps2); X2s = -ell*zs1
+pois02 = sp.expand(sp.diff(X0s, zs1)*sp.diff(X2s, ps1) - sp.diff(X0s, ps1)*sp.diff(X2s, zs1)
+                   + sp.diff(X0s, zs2)*sp.diff(X2s, ps2) - sp.diff(X0s, ps2)*sp.diff(X2s, zs2))
+chk('ID-pois02 Theta_02=-ell^2 zeta_1', sp.simplify(pois02 + ell**2*zs1) == 0, sp.latex(pois02))
+drift_rec = sp.simplify(sp.I/2*(pois02.subs(zs1, r/ell + u1/ell) - pois02.subs(zs1, r/ell)))
+chk('DRIFT-recorded-formula', sp.simplify(drift_rec - drift) == 0, sp.latex(drift_rec))
+chk('CTRL-drift-u2-variant-fails-pin', sp.simplify(drift_rec - (-sp.I*ell*u2/2)) != 0)
 rng = np.random.default_rng(7)
 ok_raw = True
 for _ in range(20):
-    uu1, uu2v, p1, p2, rr, ee = rng.normal(size=6)*np.array([1.3, 1.3, .7, .7, 7., 0.2]) + np.array([0, 0, 0, 0, 8, 0.05])
+    uu1, uu2v, p1, p2, rr, ee = rng.normal(size=6)*np.array([1.3, 1.3, .7, .7, 7., 0.05]) + np.array([0, 0, 0, 0, 8, 0.05])
     subs = {u1: uu1, u2: uu2v, r: rr, ell: ee}
     w1v = float(-(alpha*vp1 + beta*vp2).subs(subs).subs({vp1: p1, vp2: p2}))
     w2v = float((-beta*vp1 + alpha*vp2).subs(subs).subs({vp1: p1, vp2: p2}))
@@ -101,17 +118,19 @@ chk('RAW-symbol-crosscheck(20 pts)', ok_raw)
 
 # ---------- area-engine validation ----------
 L = sp.log(r**2/(r**2-s**2))
-B0 = area_int(1, 1); C2 = area_int(1, 2); U2 = area_int(u2**2, 1); C3 = area_int(1, 3)
+B0 = area_int(1, 1); C2 = area_int(1, 2); U2 = area_int(u2**2, 1); U1 = area_int(u1**2, 1); C3 = area_int(1, 3)
 chk('AREA-B0', sp.simplify(B0 - sp.pi*L) == 0, str(B0))
 chk('AREA-C2', sp.simplify(C2 - sp.pi*s**2/(r**2-s**2)**2) == 0, str(C2))
 chk('AREA-u2sq', sp.simplify(U2 - sp.pi*s**4/(4*r**2)) == 0, str(U2))
+chk('AREA-u1sq', sp.simplify(U1 - sp.pi*(r**2*L - s**2 - s**4/(4*r**2))) == 0, str(U1))
 print(now(), "C3 =", C3)
 import mpmath as mp
 mp.mp.dps = 30
 def narea(e, ss, rr=10):
     return mp.quad(lambda a: mp.quad(lambda b: e.subs({u1: a, u2: b, r: rr}),
                     [-mp.sqrt(ss**2-a**2), mp.sqrt(ss**2-a**2)]), [-ss, ss])
-for nm, e, sym in [('B0', 1/Dp, B0), ('C2', 1/Dp**2, C2), ('u2sq', u2**2/Dp, U2), ('C3', 1/Dp**3, C3)]:
+for nm, e, sym in [('B0', 1/Dp, B0), ('C2', 1/Dp**2, C2), ('u2sq', u2**2/Dp, U2),
+                   ('u1sq', u1**2/Dp, U1), ('C3', 1/Dp**3, C3)]:
     n = narea(e, 3); g = mp.mpf(str(sp.N(sym.subs({r: 10, s: 3}), 25)))
     chk(f'AREA-num-{nm}', abs(n-g) < mp.mpf('1e-22')*max(mp.mpf(1), abs(g)), f"|d|={n-g}")
 
@@ -137,8 +156,8 @@ REC = {
 }
 chk('RELdefect-D00/LIN=ell^4/t^2', sp.simplify(REC['D00']/REC['LIN'] - ell**4/t**2) == 0)
 M = {}
-for name, f2m in [('D00', d00m**2), ('D02', ell**2*u2**2/4), ('R00', sp.expand(r00m**2)),
-                  ('R02', sp.expand((r+u1)**2*x20m**2 + ell**2*u2**2/4)), ('LIN', sp.expand(a0m**2))]:
+for name, f2m in [('D00', d00m**2), ('D02', ell**2*u1**2/4), ('R00', sp.expand(r00m**2)),
+                  ('R02', sp.expand((r+u1)**2*x20m**2 + ell**2*u1**2/4)), ('LIN', sp.expand(a0m**2))]:
     M[name] = model_norm(f2m)
     chk(f'MODEL-{name}-recorded', sp.simplify(M[name] - REC[name]) == 0, f"got {M[name]}")
 
@@ -168,9 +187,9 @@ def coord_norm(sym2):
     return sp.simplify(area_int(n2/d2, kk+1)/(4*sp.pi**2*ell**2))
 
 C = {}
-for name, f2c in [('D00', d00c**2), ('D02', ell**2*u2**2/4),
+for name, f2c in [('D00', d00c**2), ('D02', ell**2*u1**2/4),
                   ('LIN', sp.expand(a0c**2)), ('R00', sp.expand(sp.simplify(r00c)**2)),
-                  ('R02', sp.expand((r+u1)**2*x20c**2 + ell**2*u2**2/4))]:
+                  ('R02', sp.expand((r+u1)**2*x20c**2 + ell**2*u1**2/4))]:
     C[name] = coord_norm(sp.simplify(f2c))
     print(now(), f"COORD-{name} =", C[name], flush=True)
 
@@ -242,9 +261,9 @@ def region_norms(rr, ee, ss, tt, nu=160, ngu=48, nv=192, ngv=48):
                 a0 = -rr*V1
                 x2 = -(aU*V1 + bU*V2)
                 vals = {'R00': (2*a0*x2 + x2*x2 + ee*ee/2)**2,
-                        'R02': ((rr+aU)*x2)**2 + (ee*bU/2)**2 + 0*V1,
+                        'R02': ((rr+aU)*x2)**2 + (ee*aU/2)**2 + 0*V1,
                         'D00': (ee*ee/2)**2 + 0*V1,
-                        'D02': (ee*bU/2)**2 + 0*V1,
+                        'D02': (ee*aU/2)**2 + 0*V1,
                         'LIN': a0**2}
                 for k in keys:
                     tot[k] += wru[ju]*float(np.sum(wV*vals[k]))
@@ -263,50 +282,58 @@ for name in C:
     chk(f'MODEL-{name}-vs-num', abs(dm) < mp.mpf('1e-7')*max(mp.mpf(1), abs(gm)), f"|d|={dm}")
 
 # ---------- model limit, ratios, exact-equality findings ----------
-chk('EXACT-D02-window-independent', sp.simplify(C['D02'] - REC['D02']) == 0)
 lam = sp.symbols('lam', positive=True)
-Lser = sp.series(sp.log(1/(1-lam)), lam, 0, 5).removeO()   # lam + lam^2/2 + lam^3/3 + lam^4/4
+Lser = sp.series(sp.log(1/(1-lam)), lam, 0, 6).removeO()   # lam + lam^2/2 + ... + lam^5/5
+# (0,2) drift norm on the coordinate window: closed excess over the recorded model value
+d02_excess = sp.simplify(C['D02'] - REC['D02'])
+d02_cl = r**2*t**2*(L - s**2/r**2 - s**4/(2*r**4))/16
+chk('D02-excess-closed-form', sp.simplify(d02_excess - d02_cl) == 0, sp.latex(d02_cl))
+_gd = sp.simplify((L - lam - lam**2/2).subs({L: sp.log(1/(1-lam)), s: sp.sqrt(lam)*r, r: sp.Integer(7)}))
+chk('D02-excess-positive-proof', sp.simplify(sp.diff(_gd, lam) - lam**2/(1-lam)) == 0
+    and sp.simplify(_gd.subs({lam: sp.Rational(0)})) == 0)
+chk('RATIO-D02-exact', sp.simplify(C['D02']/REC['D02'] - 4*r**4*(L - s**2/r**2 - s**4/(4*r**4))/s**4) == 0)
+
 def ratioSer(name):
     # C = A*Lambda + B with A,B rational in s^2; substitute s^2 = lam*r^2 and
     # series-expand. num and den may vanish like lam^p (p=1 or 2), so they are
-    # expanded through lam^4 (series order 5) to give the ratio through lam^2.
+    # expanded through lam^5 (series order 6) to give the ratio through lam^3.
     sub2 = {s: sp.sqrt(lam)*r}
-    num = sp.series(sp.simplify((CLA[name]*Lser + CLB[name]).subs(sub2)), lam, 0, 5).removeO()
-    den = sp.series(sp.together(REC[name].subs(sub2)), lam, 0, 5).removeO()
-    return sp.simplify(sp.series(num/den, lam, 0, 3).removeO())
+    num = sp.series(sp.simplify((CLA[name]*Lser + CLB[name]).subs(sub2)), lam, 0, 6).removeO()
+    den = sp.series(sp.together(REC[name].subs(sub2)), lam, 0, 6).removeO()
+    return sp.simplify(sp.series(num/den, lam, 0, 4).removeO())
 
 def ratioPoly(name):
     p = sp.expand(ratioSer(name))   # expand so coeff() sees terms under a common denom
-    return [sp.simplify(p.coeff(lam, i)) for i in range(3)]
+    return [sp.simplify(p.coeff(lam, i)) for i in range(4)]
 
 def chkRatioSeries(name):
     # Independent numeric validation of the printed coefficients: evaluate the
     # EXACT ratio C/REC at r=7, s=r/k, ell=5/2, t=2/5 for k=10,20,30 (40 digits)
-    # and check against 1 + c1*lam + c2*lam^2 with tolerance 1000*lam^3. The
-    # regime ell > t keeps lam*t^2/ell^2 << 1, the true series small parameter.
-    c0, c1, c2 = ratioPoly(name)
+    # and check against 1 + c1*lam + c2*lam^2 + c3*lam^3 with tolerance 1000*lam^4.
+    # The regime ell > t keeps lam*t^2/ell^2 << 1, the true series small parameter.
+    c0, c1, c2, c3 = ratioPoly(name)
     ok = (sp.simplify(c0 - 1) == 0)
     worst = mp.mpf(0)
     for kv in (10, 20, 30):
         subs_r = {r: sp.Integer(7), s: sp.Rational(7, kv), ell: sp.Rational(5, 2), t: sp.Rational(2, 5)}
         exact = sp.N((CL[name] / REC[name]).subs(subs_r), 40)
-        L1 = sp.Rational(1, kv * kv); L2 = sp.Rational(1, kv ** 4)
-        approx = sp.N((c0 + c1 * L1 + c2 * L2).subs(subs_r), 40)
+        L1 = sp.Rational(1, kv * kv); L2 = sp.Rational(1, kv ** 4); L3 = sp.Rational(1, kv ** 6)
+        approx = sp.N((c0 + c1 * L1 + c2 * L2 + c3 * L3).subs(subs_r), 40)
         lv = mp.mpf(1) / (kv * kv)
         d = abs(mp.mpf(str(exact)) - mp.mpf(str(approx)))
-        worst = max(worst, d / lv ** 3)
-        ok = ok and (d < lv ** 3 * 1000)
-    chk(f'RATIO-SER-NUM-{name}', ok, f'worst|err|/lam^3={mp.nstr(worst, 4)}')
-    return c0, c1, c2
+        worst = max(worst, d / lv ** 4)
+        ok = ok and (d < lv ** 4 * 1000)
+    chk(f'RATIO-SER-NUM-{name}', ok, f'worst|err|/lam^4={mp.nstr(worst, 4)}')
+    return c0, c1, c2, c3
 for name in ['D00', 'D02', 'R00', 'R02', 'LIN']:
     ratio = sp.together(C[name]/REC[name])
     lim1 = sp.limit(ratio, s, 0, '+')
     chk(f'LIMIT-s0-{name}', sp.simplify(lim1 - 1) == 0, f"lim={lim1}")
     ser = ratioSer(name)
-    print(now(), f"RATIO-{name} = {ser} + O(lam^3)   (lam=s^2/r^2)", flush=True)
+    print(now(), f"RATIO-{name} = {ser} + O(lam^4)   (lam=s^2/r^2)", flush=True)
 # cross-check the fast series against the direct one for the cheap families
 for name in ['D00', 'LIN', 'R02']:
-    direct = sp.simplify(sp.series((C[name]/REC[name]).subs({s: sp.sqrt(lam)*r}), lam, 0, 3).removeO())
+    direct = sp.simplify(sp.series((C[name]/REC[name]).subs({s: sp.sqrt(lam)*r}), lam, 0, 4).removeO())
     chk(f'RATIO-SER-CROSSCHECK-{name}', sp.simplify(direct - ratioSer(name)) == 0)
 RATIOPOLY = {}
 for name in ['D00', 'D02', 'LIN', 'R00', 'R02']:
@@ -341,8 +368,7 @@ chk('SPLIT-r00-recorded-finite', sp.simplify(cross00).is_finite is not False)
 Mrows = sp.Matrix([[-alpha, -beta], [-beta, alpha]])   # w = -Mrows v from the raw map
 chk('REGION-disk-MMt=D-I', sp.simplify(Mrows*Mrows.T - Dp*sp.eye(2)) == sp.zeros(2, 2))
 chk('REGION-boundary-minD', sp.simplify(Dp.subs({u1: -s, u2: 0}) - (r-s)**2) == 0)
-ok_dmin = all(float(Dp.subs({u1: float(a), u2: float(b), r: 10.0}).evalf() if False else
-              Dp.subs({u1: a, u2: b, r: 7.0})) >= (7.0-2.5)**2 - 1e-12
+ok_dmin = all(float(Dp.subs({u1: float(a), u2: float(b), r: 7.0})) >= (7.0-2.5)**2 - 1e-12
               for a, b in [(x, y) for x in np.linspace(-2.5, 2.5, 11) for y in np.linspace(-2.5, 2.5, 11)
                            if x*x + y*y <= 2.5**2])
 chk('REGION-Dmin-over-disk(121 pts)', ok_dmin)
@@ -373,6 +399,7 @@ chk('SUP-x20-ratio-gt1', sp.simplify((s/(r-s)/(s/r) - 1).subs({r: s + dreg}) - s
 # cleaned Lambda-form and strict negativity of the r02 split-breaking cross term:
 # cross02 = -(r^2 t^4/(4 ell^2)) * [ Lambda_s - lambda*(2-3*lambda)/(2*(1-lambda)^2) ],
 # and g(lam) = that bracket has g(0)=0, g'(lam) = lam^2/(1-lam)^3 > 0 on (0,1).
+# (drift-independent: the drift part of C['R02'] and of C['D02'] cancels in cross02.)
 _cross02_cl = sp.simplify(-r**2*t**4*L/(4*ell**2) + r**2*t**4*(2*r**2*s**2-3*s**4)/(8*ell**2*(r**2-s**2)**2))
 chk('SPLIT-r02-Lambda-form', sp.simplify(cross02 - _cross02_cl) == 0, sp.latex(_cross02_cl))
 _g = sp.simplify((L - lam*(2-3*lam)/(2*(1-lam)**2)).subs({L: sp.log(1/(1-lam)), s: sp.sqrt(lam)*r, r: sp.Integer(7)}))
@@ -392,9 +419,9 @@ for _ in range(12):
     for name in ['D00', 'D02', 'R00', 'R02', 'LIN']:
         val = float((C[name]/REC[name]).subs({r: rv, s: sv, t: tv, ell: ev}))
         ok_pos &= (val > 0.0) and np.isfinite(val)
-        if name in ('D00', 'R02', 'LIN'):
+        if name in ('D00', 'D02', 'R02', 'LIN'):
             ok_ge1 &= (val >= 1.0 - 1e-12)
-chk('RATIO-ge1-sweep-D00-R02-LIN(12 pts)', ok_ge1)
+chk('RATIO-ge1-sweep-D00-D02-R02-LIN(12 pts)', ok_ge1)
 chk('RATIO-posfinite-sweep-all5(12 pts)', ok_pos)
 # R00 is the exceptional family: the coordinate correction is NOT sign-definite.
 wit = {r: 5, s: 5*sp.sqrt(sp.Rational(1, 20)), t: sp.Rational(1, 10), ell: sp.Rational(1, 20)}

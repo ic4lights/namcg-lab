@@ -3420,3 +3420,177 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
 - Standing: queued out-of-chain correction ch13:51 eq:G-sss sign (M3 route) and four MINORs unchanged. Mandatory
   gatekeeper protocol-3(a) full scan now due at ordinal 93 (next_full_scan_ordinals [93]) and the SME mode-1
   scout is due (last reports/sme-scout-20261203-0405.md). Left uncommitted (author to commit).
+## 2026-12-05 ORCH - item 168 Problem A rank-4 coordinate-window norm comparison (chain-4 A.map.rank4-window-norm-comparison, rank 4) - INTEGRATED as ordinal 93
+- Package: chain-4, derivation-first; consumes review-167-r2 ranked avenue (1) "exact coordinate-window
+  comparison of these norms" (frontier edge A.map.rank4-window-norm-comparison, state untried, novelty confirmed
+  by the gatekeeper). The chain-4 head edge A.map.rank4-statelevel-egorov-bridge was reassessed first and found
+  to have no new in-edge route (TARGET.md: the matrix-model dynamics premise is absent for the A_4,12 stationary
+  background; post-composition blindness binds), so the dispatch fell to this queue edge per instruction. Package
+  on the recorded A_4,12 stationary background, chart and HS pairing: (1) five exact coordinate-window closed-form
+  HS norms over {|u|<=s} x {|w|<=t} of the recorded defect symbols at frame p_*=0, zeta_*=(r_*/ell,0),
+  x_*=(0,0,-r_*,0) - frozen pair (0,0): ell^2 t^2 Lambda_s/16; W(a_0): r_*^2 s^2 t^4/(16 ell^2 (r_*^2-s^2)^2);
+  W(r_02), W(r_00) Lambda_s-plus-rational forms; plus the drift of Theta, pair (0,2): (t^2 r_*^2/16)(Lambda_s -
+  lambda - lambda^2/4); (2) exact ratios to the recorded model-window values, each -> 1 as lambda = s^2/r_*^2 -> 0;
+  (3) drift symbol -i ell u_1/2 (the draft's u_2 and the window-independence claim for pair (0,2) REFUTED; the
+  recorded model value is u_1/u_2-symmetric on the disk, which is why the slip survived) with strictly-positive
+  drift excess r_*^2 t^2 (Lambda_s - lambda - lambda^2/2)/16 for 0 < s < r_*; (4) both recorded exact orthogonal
+  splits break on the coordinate window (r_02 residual and r_00 difference both strictly negative); (5) suprema
+  shift sup|a_0| = r_* t/(r_*-s) and sup|x^(2)_0| = s t/(r_*-s), each larger than the recorded model-window
+  estimate (t, s t/r_*) by r_*/(r_*-s), diverging as s -> r_*; (6) regime content - the W(r_00) ratio is not
+  sign-definite (0.848 < 1 at the witness point; up to 3.66 > 1 on the tested regime grid, grid max, probe-sourced
+  not a theorem), effective expansion parameter (s t/(ell r_*))^2. Tier: bounded conditional-scope product-level
+  input (input route (c) of the 145 packaging); DERIVED for the recorded hypotheses, PROGRAMME-CONDITIONAL for
+  the ass:dictionary matching requirement. Identifies nothing with H_D or U_ent, selects nothing (post-composition
+  blindness respected), closes nothing; Problem A stays OPEN / CRITICAL PATH for the matrix-derived label /
+  PROGRAMME CONDITIONAL; no status label touched.
+- Rounds: 2 (1 revision). r1 ACCEPT WITH REQUIRED REVISIONS | FLAGS: RESEARCHER-DECISION | PROGRESS: first |
+  OPEN: 0/0. Finding: (1) minor (required) - the payload regime factor "3.7" is unsourced (rule 7): the probe log
+  and the proposal's own sourcing decision D8 give 3.664962 at s^2/(ell r_*)=25; cure is the single-token fix
+  3.7 -> 3.66 in the payload source, no mathematics changes; option A (3.66) the only defensible one under rule 7
+  and D8. r2 ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/0, disposition "integrate
+  as-is"; the gatekeeper confirmed the r1->r2 payload byte diff is exactly that single fix (+1 B, 6087 -> 6088)
+  and nothing else, all r1-verified mathematics byte-undisturbed, and the sourced 3.664962 re-confirmed by an own
+  probe re-run. No BREAKTHROUGH/LABEL-CHANGE flags - no author contact, no blind second gatekeeper.
+- Researcher tool-echo death + grounded recovery (worked example for the ledger): the first r2 researcher died
+  mid-work leaving a raw Edit tool_call fragment as its result (never applied to disk); its byte-surgery script
+  carried a false-leak assertion with wrong offsets (compared src2[i+9:] to src1[i+6:]; correct is i+11 / i+10
+  because the old string is 10 B and the new 11 B), the surgery log showed rc=1 and no r2 outputs existed.
+  Recovery: a fresh researcher dispatched with the grounded disk state and the exact fix spelled out; completed
+  cleanly with the corrected leak-check plus a positive control on the replacement-string lengths.
+- Gatekeeper: r1 discharged the mandatory protocol-3(a) full scan for integration ordinal 93 - all 30 manifest
+  chapters/**/*.tex read in full, per-file journal scratch/gk168-scan/scan-A.md (30/30); the next mandatory scan
+  is due five integrations later (ordinal 98). r1 ran the split-review structure (pass A full scan, pass B r1
+  verdict; journal scratch/gk168-verdict/verdict-journal.md) on a large-context instance, so r2 ran as a fresh
+  protocol-5 diff-round instance (journal scratch/gk168-verdict/journal-r2.md). r1's independent numerical
+  cross-check (scratch/gk168-verdict/indep_check168.py, a different pipeline from the verifier) matched all five
+  closed forms at 7 off-default parameter points, worst rel dev 6.96e-14, and confirmed the u_1 drift correction
+  by three routes. Repro pack re-run in both rounds: verify168_window.py 78/78 PASS (4 TEETH controls + the
+  drift-u2 pin control fire); make_payload_r2.py guards CLEAN with all 22 kit CTRL and CTRL-S1..S6 firing incl.
+  the new P6 regime pin and its injected-stale control; make_payload_src_r2.py OK; probe_src_hygiene_r2.py OK;
+  payload_kit selftest PASS (23 controls). Both rounds' own out-of-repo CERT PASS 495 pp (0 Overfull > 2pt, 0
+  undefined/multiply), identical to cert168_r2.log. r1 audit artifacts superseded, kept BYTE-FROZEN (payload-r1.tex
+  05c93cc48d.../6,087, payload_src_r1.tex 1b20ffe49e.../5,988, appH-spliced-r1.tex bc895ed276.../1,049,261);
+  pins168_r2.py records both r1 and r2 hashes.
+- Landing: one paragraph in the Problem A section (sec:status-A) inserted immediately BEFORE the unique two-line
+  Missing-step anchor (the Missing-step paragraph header followed by the content line "An error-controlled
+  identification of the algebraic inclusion generated"; PRE line 747 / byte 89,514, two-line key count 1, bare
+  header occurs 9x; payload lands POST lines 747-843, anchor -> line 844 / byte 95,602). Build PASS: 495 pp, 0
+  Overfull > 2pt (total 0), 0 undefined/multiply-defined, bibtex 0 warnings, tracked PDF restored, git diff
+  --check clean (the autocrlf CRLF->LF notice on appH is the known artifact; no ledger artifact this run). POST
+  8aae9bd8a8320d2906c250e60242f121a6db621a / 1,049,262 = certified appH-spliced-r2 byte-exact = PRE
+  75492d2df57f50283819a254824396b7111a352e / 1,043,174 + payload-r2.tex 9fab75d4976bdb996bcd00f9ad4ec9ebd7536bac
+  / 6,088 exactly (orchestrator-reverified byte-identical by cmp; git diff --stat: appH only, 97 insertions, 0
+  deletions). Invariants: closer "closes nothing in Problem~A." 2 -> 3; Status counts unchanged (the integrator's
+  OPEN-pattern reading 0 -> 0 is a measurement-pattern discrepancy vs the historical "Status: OPEN 11" records -
+  counts unchanged PRE -> POST either way and the insertion-only diff confirms no status label touched; noted
+  honestly), CRITICAL PATH 11 -> 11, PROGRAMME CONDITIONAL 60 -> 60, 16 label definitions unchanged, cite-command
+  count 230 -> 230, 0 bare LF, no BOM. Pre-edit backup
+  scratch/integrator-backup/168-a-rank4-window-norm-comparison/.
+- Open avenues from review-168-r2 (frontier routing, ranked; derivation-first qualified): (1)
+  A.map.rank4-statelevel-egorov-bridge - review-r2 calls it the standing live route directly fed by these exact
+  values, BUT the item-168 TARGET.md head-edge reassessment (grounded in the live text) concluded "no new in-edge
+  route for the head edge within the current hypothesis class" (the matrix-model dynamics premise is absent for
+  the A_4,12 background; blindness binds) - a gatekeeper-vs-researcher tension the pathfinder must reconcile at
+  the frontier diff-update; (2) A.map.rank4-tau-cov-relaxations / A.map.rank4-matrix-integral-selection (held
+  queue edges that could supply a chart/map-selection datum); (3) A.map.rank4-ukappa-products-ypair (products-level
+  extension under the blindness constraint); (4) A.map.rank4-frozen-rep-beyond-coordinates (rule-1 deprioritized).
+- Standing: queued out-of-chain correction ch13:51 eq:G-sss sign (M3 route; re-confirmed MAJOR by the item-168 r1
+  full scan via the de Sitter Einstein-tensor check, pre-existing and out of 168 scope) and four MINORs
+  (ch02:438-440 def:SD, ch04 eq:SW-flat, ch01:324-326, ch05 cosmetics) unchanged. Mandatory protocol-3(a) full
+  scan DISCHARGED at ordinal 93 (next due 98). SME mode-1 cadence scout: satisfied by
+  reports/sme-scout-20261204-1932.md (weighed into item 168's TARGET.md, routes 1-2 as leads); no new scout
+  dispatched for the ordinal-93 integration; next due at the five-integration cadence. Left uncommitted (author
+  to commit).
+## 2026-12-05 ORCH - item 169 Problem A rank-4 product-defect bound: exact degree<=2 chart-Moyal termination (chain-4 A.map.rank4-statelevel-egorov-bridge, rank 1) - DERIVED derivation-only record (ACCEPT round 3; not integrated; no ordinal consumed)
+- Package: chain-4, derivation-first; the r1 artifact diagnosis re-opened the route and the gatekeeper disposition
+  named avenue (1) - products of two general symbols via the chart-side vs frozen machinery of items 166-168
+  (frontier edge A.map.rank4-statelevel-egorov-bridge, missing_inputs; post93_note lead (ii)). Pure derivation, NO
+  payload, nothing integration-ready (proposal-r3.md, sha1 98deff44a622266df48e862203891d131836e1c9, 26,625 B).
+  Established (gatekeeper-verified independently in r2 on a deliberately different code path, INDEP169R2 29/29
+  with 5 teeth, at two values of ell and random points of Omega; carried into r3 via 17/17 frozen-file hashes):
+  for polynomial symbols of total degree <= 2 in the leaf coordinates x (pullbacks of degree <= 4 in (zeta,p)) on
+  the A_4,12 background the chart Moyal series terminates at order 4 - orders 5 and 6 vanish on all 196 ordered
+  pairs, tested not assumed - and the product is the exact finite identity f*g = fg + (i/2){f,g}_Theta + B_2 + B_3
+  + B_4 on Omega (r^2 > 0); parity gives the exact commutator [Q(f),Q(g)] = iQ({f,g}_Theta + C_3) with C_3 = -2iB_3;
+  B_2 is symmetric and reduces on linear symbols to the integrated record S = ell^2 diag(1/2,-1/2,0,0) (appH L162,
+  reproduced from scratch); C_3 vanishes whenever one slot is a coordinate symbol (4x14 pairs) - the package
+  statement is implied by, and strictly weaker than, appH L210-218's all-smooth-symbol identity - and is nonzero on
+  exactly 12 unordered / 24 ordered degree-2 pairs, all O(ell^3), linear in (x_2,x_3) with |coefficients|/ell^3 in
+  {1/2, 1, 3/2}; the corrected machinery reproduces appH L150/L156/L158/L162/L176 on both chart and leaf sides
+  with the structure function (never a matrix inverse) as the Poisson tensor.
+- Operator vs symbol level (new in r3, GK169R3 16/16 with 4 teeth): on this class the quantization OPERATORS agree
+  across the Weyl-pair family (Q_{alpha,n}(f) = Q(f) exactly for every f of degree <= 2 in (x_0,x_1) with smooth
+  (x_2,x_3) coefficients, appH L170), so the operator product Q(f)Q(g) is Weyl-pair independent; the SYMBOL of
+  that product is NOT shown to be pair independent (degree exactly 3 in (x_0,x_1) for all 12 nonzero-C_3 pairs,
+  outside the L170 class; appH L174 records the order-Theta^3 part as fixed only up to the two-parameter family),
+  so C8 - Weyl-pair invariance of C_3 - is recorded OPEN, not established. Nobody has computed whether the family
+  actually shifts C_3; recorded as open, not as a no-go. C9 (B_2 = the appH L140 matrix-selected correction) stays
+  CONDITIONAL, unverified by anyone. Classification: DERIVED bounded sub-step within a PROGRAMME CONDITIONAL
+  problem - exact identities for a stated class, NOT the Missing step; standing scope qualifier: exact on the
+  stated polynomial degree<=2 class only, no convergence or remainder statement for general smooth symbols.
+  Identifies nothing with H_D or U_ent, selects no (alpha,n)/ordering/kappa, closes nothing; Problem A stays OPEN /
+  CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL; no status label touched; no M2; spacetime
+  remains emergent.
+- Rounds: 3 (of max 4; 2 revisions). r1 REJECT | PROGRESS: first | OPEN: 1/1 - the "precise obstruction" was an
+  artifact; see the diagnosis bullet below. r2 ACCEPT WITH REQUIRED REVISIONS | FLAGS: none | PROGRESS: improving |
+  OPEN: 0/1 (review-r2.md): finding 1 MAJOR - "C_3 is Weyl-pair-invariant / not an ordering artifact" was an
+  invalid inference from appH L170 (an input-symbol statement) to the degree<=4 product symbol, contradicted by
+  appH L174; finding 2 MINOR - Result item 2 inverted the special-case relation to appH L210-218; finding 3
+  informational - the frozen review-r1.md L9 carries a sha1 typo ("0d4906" where the true appH pin is
+  8aae9bd8a8320d2906...); correctly not edited and NOT propagated into r3, the ledger or the frontier. r3 ACCEPT |
+  MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/0 (review-r3.md), disposition: derivation-only
+  record; the ACCEPT closes the item. No BREAKTHROUGH/LABEL-CHANGE flags - no author contact, no blind second
+  gatekeeper. proposal-r3.md applies the two review-r2 corrected snippets verbatim (notation-translated; sole
+  translation "f star g" -> "f * g") plus three listed consistency-sweep alignments (section-3 bullet tail;
+  claim-row C6 gloss reorder; "Remaining open step" sentence); the C6 reorder adjudicated in scope, minimal,
+  correct.
+- r1 artifact diagnosis (MANDATORY READING for any future dispatch on this edge; gatekeeper finding 2, r1): the r1
+  "precise obstruction" was an artifact of an invalid comparison - the researcher contrasted the exact
+  operator-commutator state value ([X_0,X_2] = i ell X_2, value 3i at the test point) against the (0,2) entry of
+  the MATRIX-INVERSE bivector ((Theta^-1)_02 = -3/25, denominator PfTheta = 25), where the Poisson-tensor
+  component in the coordinate basis is the STRUCTURE FUNCTION Theta_02 = ell c_02^m x_m = ell x_2 = 3; with the
+  correct object the first-order product approximation holds exactly for coordinate symbols (appH
+  L156/L162/L210-218). The inverse bivector appears in the integrated text only in the trace density rho =
+  1/PfTheta (appH L176) and in K_0 (appH L26). Gatekeeper independent oracle 17/17 (scratch/gk169/
+  indep_check169.py). Obstruction withdrawn; no M2 claimed; route not blocked.
+- Researcher tool-echo death + grounded recovery (second worked example; see also the item-168 entry): the first
+  r2 researcher died mid-Edit leaving a raw tool_call fragment as its result (claimed an unapplied moyal() fix
+  whose replacement referenced nonexistent sp.itertools). Disk state assessed: r2/moy169.py present and
+  import-clean in its pre-fix state; no proposal-r2.md. Recovery: a fresh researcher dispatched with the full
+  grounded state, an instruction to settle moyal() empirically against integrated identities (the gatekeeper
+  oracle as cross-check, not authority), and death-resistance discipline (r2/JOURNAL.md progress lines +
+  incremental proposal); succeeded - moy169r2.py REPLACED the broken permutation moyal(), MACH169 PASS=17
+  TEETH_FIRED=7, PROD169 PASS=7 TEETH_FIRED=3, zero non-ASCII bytes in all r2 scripts (r1 finding 3 cured),
+  proposal-r2.md + r2/ pack written.
+- Gatekeeper: r2 ran a full independent re-derivation (29/29, different code path; termination at chart order 6;
+  the appH L160 A/L display independently confirmed - the +i in A is genuine); r3 was a protocol-5 diff round -
+  own 7-hunk byte diff (432 -> 455 lines, nothing unlisted), 17/17 frozen files byte-identical on sha1+size+mtime,
+  generator determinism verified WITHOUT mutating the artifact (reproduces sha1 98deff44... byte-exact),
+  independent re-derivation of every changed claim (scratch/gk169/gk169_r3_indep.py, 16/16 with 4 teeth: L170
+  class membership of the input class; degree-exactly-3 escape of the product symbols for all 12 nonzero-C_3
+  pairs; the L172 mechanism reproducing L174's own example; the L210-218 generalisation direction), r1 findings
+  1-4 remain cured. Full scan NOT due (discharged at ordinal 93, journal scratch/gk168-scan/scan-A.md; next due
+  at ordinal 98). Three no-action observations recorded for precise phrasing: the C6 gloss looseness is
+  pre-existing wording; "outside the class" is exact for the 12 nonzero pairs but not for every pair; the
+  proposal's Source-reading section was not updated for r3 reads.
+- Record: derivation-only per the gatekeeper disposition. NO ORDINAL CONSUMED (next integration remains ordinal
+  94). A conditional paragraph next to the appH L218 closer, if ever wanted, is a SEPARATE round with its own
+  gatekeeper ACCEPT and must: state C8 as open; scope to the degree<=2 class with no convergence claim; keep C9
+  conditional; identify nothing with H_D/U_ent and select no (alpha,n)/ordering/kappa; and close with one scoped
+  status sentence leaving Problem A OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL.
+- Open avenues (review-r3 ranking, pointers from the live records, derivation-first qualified): (1)
+  general-symbol product control with explicit remainder bounds (C10) - the named upstream gating step for the
+  Missing step, top derivation-first priority; the parity/termination structure is the template it must control;
+  (2) the chart-vs-frozen gap for general degree-2 symbols (C11) - the bridge to the item-166/167/168 frozen-window
+  defect symbols and their HS norms; (3) the symbol-level match with the appH L140 matrix-selected B_2 (C9) -
+  would upgrade a conditional to established; L140 index conventions are the recorded obstacle; (4) the Weyl-pair
+  status of C_3 itself (C8) - the cheapest single question on this edge; (5) HS/window norm estimates for C_3
+  (D4, deferred); (6) the continuum limit - the one ch17-named completion component (ch17 L390-392) with no
+  routable edge (post93_note lead (i)); it would need a newly originated edge.
+- Standing: run PAUSED at author instruction after this item's terminal state - no further items dispatched.
+  Counters this run: accepted=2 (item 168 INTEGRATED as ordinal 93; item 169 derivation-only ACCEPT),
+  stalled_in_a_row=0. SME cadence satisfied by reports/sme-scout-20261204-1932.md; no SME-CONSULT flag arose.
+  Pathfinder end-of-run update dispatched after this entry (its FRONTIER line is pasted in the run digest
+  reports/run-20261205-1643.md). Tree left uncommitted for the author: chapters/appH (item-168 integration),
+  reports/ledger.md, reports/graph/frontier.yaml, the proposals/168-* and proposals/169-* folders, and the
+  scratch/gk169 verification artifacts (scratch is git-ignored).

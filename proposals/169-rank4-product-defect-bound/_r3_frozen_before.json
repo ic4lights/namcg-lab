@@ -1,0 +1,87 @@
+{
+ "proposal-r1.md": {
+  "sha1": "47b60a0ab0d3d0c842724aa44da356cbfdf32f5a",
+  "size": 12959,
+  "mtime": 1796498845.346623
+ },
+ "proposal-r2.md": {
+  "sha1": "97bb26745cdca1c4a8bb5f7c30fee9bc7cd63d0d",
+  "size": 24964,
+  "mtime": 1796504197.6515496
+ },
+ "review-r1.md": {
+  "sha1": "2a152738cec83014cbc165b0c1f7c64c0a68fe78",
+  "size": 13800,
+  "mtime": 1796500192.188691
+ },
+ "review-r2.md": {
+  "sha1": "2fe4fc44a4f564b9be9fab5f982c56b3028f4266",
+  "size": 20708,
+  "mtime": 1796505744.4379737
+ },
+ "TARGET.md": {
+  "sha1": "04a916b1f62aa974de41381ed5d07d95327508c0",
+  "size": 4573,
+  "mtime": 1796498665.649
+ },
+ "derive_commutator.py": {
+  "sha1": "bd1aa9f9e14fe2100dfe018779ff24b2b59cd0b1",
+  "size": 4913,
+  "mtime": 1796498776.027364
+ },
+ "derive_commutator_v2.py": {
+  "sha1": "76c63bee0a196fd08195f8220169334a729a030f",
+  "size": 3492,
+  "mtime": 1796498793.3037326
+ },
+ "explore_product_structure.py": {
+  "sha1": "2f3d4bb12b693ae18c110662fb7c1e4b2d1f237b",
+  "size": 6040,
+  "mtime": 1796498692.4807162
+ },
+ "explore_product_structure_v2.py": {
+  "sha1": "7c1609169737baf40592b525cd98d94792d887ff",
+  "size": 2755,
+  "mtime": 1796498708.9108095
+ },
+ "explore_product_structure_v3.py": {
+  "sha1": "6fa2f1a210d9ae6dfd63f378117e5c52d4f4d120",
+  "size": 2999,
+  "mtime": 1796498724.4200392
+ },
+ "reproduce.sh": {
+  "sha1": "3d1a8ce636038d90212095467d14f36b646bbe6a",
+  "size": 434,
+  "mtime": 1796498849.799737
+ },
+ "verify_theta.py": {
+  "sha1": "8fa3197852d8911e63370537b221401270094766",
+  "size": 2244,
+  "mtime": 1796498742.4796655
+ },
+ "r2/JOURNAL.md": {
+  "sha1": "e016f845e2d74fd77f7c864b59b7a314c90095e1",
+  "size": 6300,
+  "mtime": 1796504237.447825
+ },
+ "r2/moy169.py": {
+  "sha1": "9520e22c08ed3faf4824375dd725d5541abdef5c",
+  "size": 7310,
+  "mtime": 1796501140.8411496
+ },
+ "r2/moy169r2.py": {
+  "sha1": "3aea5e22f9384e1bf78f1b07d8a340307fec3ea7",
+  "size": 12260,
+  "mtime": 1796502194.339167
+ },
+ "r2/verify169r2_machinery.py": {
+  "sha1": "ec54995af62706a6dff7bf9a3774ea9e8137915a",
+  "size": 9198,
+  "mtime": 1796502317.301833
+ },
+ "r2/derive169r2_products.py": {
+  "sha1": "36f2430da5db23f29a23f77f608331aa51365a38",
+  "size": 8557,
+  "mtime": 1796503506.3442867
+ }
+}
