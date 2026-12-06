@@ -3594,3 +3594,183 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   reports/run-20261205-1643.md). Tree left uncommitted for the author: chapters/appH (item-168 integration),
   reports/ledger.md, reports/graph/frontier.yaml, the proposals/168-* and proposals/169-* folders, and the
   scratch/gk169 verification artifacts (scratch is git-ignored).
+
+## 170 - a-rank4-general-symbol-product-control (2026-12-05, run 20261205-1701)
+- Problem: A (OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL - unchanged). Target: C10
+  (general-symbol product control with explicit remainder bounds; the upstream gating step named by item 169), C8
+  bundled (shared derivation). Frontier edge A.map.rank4-statelevel-egorov-bridge (chain 4, rank 1).
+- Claim: for f,g in C_c^infty(Omega) on the rank-4 chart and every N>=1, the HS norm of Q(f)Q(g) minus the order-<N
+  Moyal truncation is bounded by 2^{-N} sum_{|beta|=N} (1/beta!) ||d^beta f||_A ||Q(d^beta' g)||_HS, with explicit
+  constants, no smallness of ell, derivatives as combinations of the fields D_k; on model windows the bound relative
+  to ||Q(g)||_HS is K_N eps^N, eps = ell r_*/(s t) = (4 N_states)^{-1/2} (absolute bound scales as eps^{N-1});
+  commutator error third order with constant 1/4; Weyl-pair covariance via translated symbols. C8 RESOLVED
+  POSITIVELY: on the degree<=2 class the commutator symbol {f,g}+C_3 is the same for every Weyl pair; the pair
+  ambiguity is a symmetric shift of order ell^3, degree<=1 (matches appH L172/L174 on all 96 pairs).
+- Rounds: 3. r1 ACCEPT WITH REQUIRED REVISIONS (3 minor wording: Fourier convention, 'invariant fields',
+  'bound on the error'); r2 ACCEPT WITH REQUIRED REVISIONS (1 minor: decay is relative to ||Q(g)||_HS), PROGRESS flat;
+  r3 ACCEPT | MILESTONE none | FLAGS none. Gatekeeper re-derived all claims by hand plus separate code
+  (scratch/gk170/: gk_frame, gk_rem2dof genuine 2-dof test worst ratio 0.11, gk_c8 196 pairs, gk_splice).
+- Classification: DERIVED sub-lemma within a PROGRAMME CONDITIONAL problem (chart-product half of the ch17
+  'error at each order in Theta' requirement, this background and Weyl pair). Not established: C11 chart-vs-frozen
+  for general symbols; C9; higher-order D-transcription constants; continuum limit; (alpha,n)/ordering/kappa
+  selection; fluctuations; identification with H_D/U_ent.
+- Integration: ordinal 94, INTEGRATED, uncommitted (author to commit). appH +51 lines before the Problem A Missing
+  step; PRE 8aae9bd8 -> POST 352d3688 (1,056,058 B). build_check PASS 497 pp, 0 undefined, 0 overfull, diff-check
+  clean. Backup scratch/integrator-backup/170-a-rank4-general-symbol-product-control/. Next full scan due ordinal 98.
+- Milestone: none. Next avenues (review-r3 ranking): C11 via the telescoping identity appH L662-666; higher-order
+  D-transcription constants; C9; continuum limit (no routable edge); (alpha,n)/ordering/kappa selection.
+
+## 171 - a-rank4-chart-frozen-general-symbols (2026-12-05, run 20261205-1701)
+- Problem: A (OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL - unchanged). Target: C11
+  (chart-vs-frozen comparison for general symbols), ranked #1 by review-170-r3.
+- Claim: exact factorization of the rank-4 chart x = M o phi (frozen map after a momentum rotation-dilation
+  p' - p_* = (conj zeta / conj zeta_*)(p - p_*)), so Q(x_k) - Q_*(x_k) = N_k; HS map-comparison lemmas (a),(b)
+  with constants sigma gamma(sigma)^{1/2}, sigma(1+sigma) gamma(sigma)^{1/2} (sigma = s/r_*) for C^1 symbols
+  compactly supported in the slab, first power of sigma attained; G1 (chart minus frozen-model products) relative
+  sigma gamma^{1/2} L_sigma, combined with item 170: chart products = frozen Moyal series up to relative
+  sigma gamma^{1/2} L_sigma + K_N eps^N, no smallness of ell; G2 (frozen-model defect for general symbols): exact
+  order-0 cancellation, closed form and bound for calD_1, sigma-dependent part at most relative order
+  eps sigma = ell/t up to the truncation term; Weyl-pair transport by conjugation.
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS (major: false 'closer to' comparative between G1 and G2 - G2 > G1
+  at every tested point; minor: D_n -> \mathcal D_n, kappa(sigma) -> gamma(sigma) notation collisions); r2 ACCEPT
+  | MILESTONE none | FLAGS none | PROGRESS improving. Gatekeeper re-derived by hand + scratch/gk171/ (gk_sym,
+  gk_d1 closed form to 1.6e-15, gk_lemma sigma up to 0.98, gk_offdefault 24 PASS). Observation only (not a
+  claim): in 24 tested points G2/G1 >= 3.66. Closer 'it closes nothing in Problem~A' ruled conforming (section
+  precedent L712/L745/L842; avoids repeating the item-170 closer directly before it).
+- Classification: DERIVED sub-lemma within a PROGRAMME CONDITIONAL problem. C11 treated for compactly supported
+  window symbols. Not established: coordinate symbols and their recorded window norms; closed calD_n for n>=2;
+  uniformity as s -> r_*; C9; continuum limit; (alpha,n)/ordering/kappa selection; fluctuations; identification
+  with H_D/U_ent.
+- Integration: ordinal 95, INTEGRATED, uncommitted (author to commit). appH +7,405 B before the Problem A Missing
+  step; PRE 352d3688 -> POST 19931a9a (1,063,463 B). build_check PASS 499 pp, 0 undefined, 0 overfull >=2pt,
+  diff-check clean. Backup scratch/integrator-backup/171-r2/. Next full scan due ordinal 98.
+- Milestone: none. Next avenues (review-171-r2): localized coordinate symbols chi x_k recovering the recorded
+  window norms (appH L747-842) with explicit cutoff errors; closed all-order calD_n; matrix-only form of lemma (b);
+  C9 and higher-order D-transcription constants; continuum limit / selection untouched.
+
+## 172 - a-rank4-localized-coordinate-symbols (2026-12-05, run 20261205-1701)
+- Problem: A (OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL - unchanged). Target:
+  localized coordinate symbols chi x_k with explicit cutoff errors, ranked #1 by review-171-r2.
+- Claim: exact localization identities X_k Q(chi) = Q(chi x_k + (i/2) D_k chi + B_2(x_k,chi)) and
+  Y_k Q_*(chi) = Q_*(chi x_k + (i/2) Theta_kl(x_*) d_l chi) at every base point, explicit B_2(x_0,.), B_2(x_1,.),
+  half-sum and double-commutator matrix forms; for k=2,3 (N_k=0) Q(chi x_k)-Q_*(chi x_k) is a pure localizer
+  change of exact first order in sigma (so items 170/171 cannot isolate the recorded components); exact HS norm
+  identity with bracket term \Xi_P; exact layer-cake identity at the recorded frame; two-sided collar bound with
+  explicit ||W(B_n)|| terms; uniform relative bound C (eps^2/varpi)(1+eps/varpi)^{2d-2}, C not computed, bound
+  degenerates as varpi -> 0 at fixed eps. Recorded window values recovered for r_00, r_02, a_0 and the (0,0),(0,2)
+  frozen-model defects (one localizer on both sides; chart -> coordinate windows, frozen -> model windows).
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS (minor: claimed recorded window value for N_k that appH does not
+  record; 'vanishes only on a line' -> 'null set'; optional X_P -> \Xi_P rename adopted); r2 ACCEPT | MILESTONE
+  none | FLAGS none | PROGRESS improving. Gatekeeper re-derived by hand + scratch/gk172/ (gk_sym own Moyal, gk_norm
+  exact Gaussian-moment HS identity, gk_num skewed cutoff off-default incl. eps>varpi, gk_k23 at cos theta_*=0).
+  Observation only: R/eps^2 ~ 0.6-2.8 (a_0), 7-38 (r_00) in tested range - constants not small.
+- Classification: DERIVED bounded sub-lemma within a PROGRAMME CONDITIONAL problem. Not established: window
+  values off the frame (incl. closed forms for N_k and other pairs); value of C; ordering/(alpha,n) selection;
+  continuum limit; fluctuations; identification with H_D/U_ent.
+- Integration: ordinal 96, INTEGRATED, uncommitted (author to commit). appH +8,536 B before the Problem A Missing
+  step; PRE 19931a9a -> POST 6b78f57b (1,071,999 B). build_check PASS 503 pp, 0 undefined, 0 overfull, diff-check
+  clean. Backup scratch/integrator-backup/172-r2/. Next full scan due ordinal 98.
+- Milestone: none. Next avenues (review-172-r2): identification side (H_D/U_ent) or continuum limit (what gates
+  Problem A); C9 and higher-order D-transcription constants; window recovery off the frame; computing C for d<=4.
+  Gatekeeper view: further window-norm refinement on this background has diminishing returns.
+
+## 173 - a-rank4-higher-order-d-transcription (2026-12-06, run 20261205-1701)
+- Problem: A (OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL - unchanged). Target:
+  higher-order D-transcription constants (pathfinder rank-1 closable edge on chain 4); C9 bundled as the n=2 case.
+- Claim: in D_w = D_0+iD_1, D_z = D_2+iD_3 the complex chart fields satisfy P = -D_z/(2 ell),
+  Z = -(D_w-(w/z)D_z)/(2z); exact all-order closed form for Z^m P^m' (Euler falling factorial, coefficient-modulus
+  sum m!/j!), proved by hand at every order; every Moyal B_n an explicit bidifferential operator in the D_k,
+  B_1 = -(i/2)(Theta^{-1})_kl D_k f D_l g exactly, B_n minus (1/n!)(-(i/2)Theta^{-1} D(x)D)^n = explicit words with
+  fewer than n fields on at least one factor (coefficients on the left); HS window bounds via nested commutators
+  with X_0+-iX_1, X_2+-iX_3 with explicit suprema on item-172 windows W_{s',t'}; Wirtinger truncation bound
+  constant 2^N/(q!(N-q)!), window form K^C_N eps^N; frozen power form; item-172 B_2(w,chi) instance; C9: the
+  appH L140 matrix-selected B_2 equals the item-170 B_2 on this chart (chain rule, constant second jet).
+- Scope note (review-173-r1 F6): this is all-order product-level (star-product) truncation error control in
+  matrix-commutator HS norms. It does NOT supply the ch17 dictionary-map 'error at each order in Theta' (appH L218
+  records that error as exactly zero on this background).
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS (minor required: leading word of B_n called exact - reworded to
+  'up to words with fewer fields'; recommended: s',t' reuse -> W_{s',t'}, Euler-fields wording, sum index k -> q,
+  T3e positive control, proposal ch17 claim withdrawn); r2 ACCEPT | MILESTONE none | FLAGS none | PROGRESS
+  improving. Gatekeeper hand-proved the closed form at every order; scratch/gk173/ (gk_closed, gk_moyal with
+  scaled/index-swap/transpose controls, splice checks, derive re-run at ell=7/3). C9 does not change the standing
+  of appH L140 (no protocol 3(c) scan).
+- Classification: DERIVED bounded sub-lemma within a PROGRAMME CONDITIONAL problem. Not established: sizes of the
+  shorter-word terms and values of K^C_N for given profiles; ||calD_n|| for n>=2; Weyl-pair/ordering/kappa
+  selection; continuum limit; fluctuations; identification with H_D/U_ent.
+- Integration: ordinal 97, INTEGRATED, uncommitted (author to commit). appH +8,032 B before the Problem A Missing
+  step; PRE 6b78f57b -> POST c5f79e80 (1,080,031 B). build_check PASS 505 pp, 0 undefined, 0 overfull, diff-check
+  clean. Backup scratch/integrator-backup/173-r2/. FULL SCAN DUE at ordinal 98.
+- Milestone: none. Remaining chain-4 work: identification side (H_D/U_ent) and continuum limit (blocked as named;
+  no routable sub-edge in the sources); window recovery off the frame and computing C are sharpening-only.
+
+## 174 - a-rank4-duflo-moore-modular-object (2026-12-06, run 20261205-1701)
+- Problem: A (OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL - unchanged). Target:
+  identification side of the Missing step; frontier edge A.map.rank4-duflo-moore-modular-object (SME scout
+  20261205-1701 Route 2).
+- Claim: on the rank-4 A_{4,12} background the X_k generate an irreducible rep pi of G_pi = C x| C^x (left Haar
+  d^2b d^2a/|a|^4, Delta_G = |a|^-2); Duflo-Moore operator C = 2pi/|zeta| = 2 pi ell (X_2^2+X_3^2)^{-1/2} in the
+  normalization fixed by the orthogonality relation (named as in Aniello2003; C^-2 is DM's formal degree as stated
+  there); Plancherel weight phi_P = Tr(C^-1 . C^-1), density h_P = Pf Theta_hat/(4 pi^2 ell^4), phi_P(Q_{alpha,n}(f))
+  = (2 pi ell)^-4 int f d^4x (Lebesgue; trace measure is Liouville, ratio Pf Theta); modular flow sigma_t =
+  Ad U_{2t,0} (n=0 subgroup of U_{alpha,n}), cubic covariance defect -ell^3 t; [X_0, ln h_P] = 2 i ell, X_0
+  conjugate to the Plancherel modular Hamiltonian -ln h_P. Bounded negative (H1-H4: whole algebra B(H),
+  Plancherel functional, first quantization, this background): phi_P not a state, no faithful normal state has
+  sigma^P as modular group, generator not in span X_k, symbol flow has no fixed point - no H_D/U_ent from this
+  object. Positive one-particle relaxation: standard subspace L on H_- = range P_{pi/2} (X_2<0), modular group
+  e^{2 pi i t X_0/ell}, J_L complex conjugation (unique up to phase), half-sided translations e^{-iaX_2/ell}, a>=0,
+  modular Hamiltonian 2 pi W(zeta.p). Not second-quantized; no vacuum; not H_D.
+- Correction recorded: SME scout's reading "rho is the Duflo-Moore Plancherel structure" is wrong (rho d^4x is the
+  trace/Liouville measure; Plancherel weight is Lebesgue; ratio Pf Theta). Do not carry it forward.
+- Rounds: 3. r1 provisional ACCEPT WITH REQUIRED REVISIONS + SME-CONSULT (DM convention; sme-consult-r1.md); r1 final
+  AWRR (5 minor wording/scope + full-scan procedural blocker); full scan for ordinal 98 split into gatekeeper slices
+  S1-S5 (scratch/gk174/scan-S1..S5.md), all COMPLETE, one conflict (C1: ln h_P misnamed modular Hamiltonian vs book
+  convention H = -ln rho); r2 AWRR (C1) + FLAGS PRIOR-CLAIM-ERROR (ch13 eq:G-sss sign, outside proposal -> item 175);
+  r3 ACCEPT | MILESTONE none | FLAGS none.
+- Citations: DufloMoore1976 (doi verified; full text NOT read - 403) and Aniello2003 (arXiv quant-ph/0302200,
+  arXiv-only record, text read by researcher and gatekeeper). DM's own convention not independently verified.
+- Classification: DERIVED bounded sub-lemmas + bounded negative (H1-H4) + one-particle standard pair, within a
+  PROGRAMME CONDITIONAL problem. Not established: von Neumann HSMI; matrix-derived vacuum; K_0 vs X_0; region
+  geometry; H_D/U_ent link; error control; selection of (alpha,n)/ordering/L.
+- Integration: ordinal 98, INTEGRATED, uncommitted. appH +9,330 B before the Problem A Missing step, PRE c5f79e80 ->
+  POST 5ad72b56 (1,089,361 B); bib/namcg.bib +648 B (DufloMoore1976, Aniello2003), PRE b46df27c -> POST 1acf6e41
+  (41,590 B). build_check PASS 507 pp, 0 undefined, 0 overfull. Backup scratch/integrator-backup/174-r3/.
+- Next avenues (review-174-r2): second-quantize (L,T) to a von Neumann HSMI; Gaussian fluctuation positive-frequency
+  projection vs P_{pi/2} (matrix-derived vacuum); K_0 symbol vs x_0; restriction to spectral-cut subalgebras P_psi;
+  other backgrounds (lowest).
+- Full-scan outside-proposal findings (for the author / follow-up items; see review-174-r2 findings 5-8 and
+  scratch/gk174/scan-S5.md): ch13 eq:G-sss sign (item 175); Problem G label wording ch17 L475 'CLOSED CONDITIONALLY'
+  vs ch12/appJ/ch18 vs ledger 'OPEN' (AUTHOR DECISION, no autonomous change); tier overstatements ch01 L58-66,
+  ch04 L330-333; appI uncited studies; ~290 hard-coded chapter refs; Problem G off-by-one 'n-th preceding
+  paragraph' refs appH L4631-4641; process language appH L4605/L5126/L5131; and minor items listed there.
+
+## 175 - ch13-einstein-tensor-sign-correction (2026-12-06, run 20261205-1701) - M3 PRIOR-CLAIM-ERROR
+- Problem: none directly (merged text in sec:ch13-ansatz); nearest ledger problem J (OPEN / OPTIONAL within the
+  stated ECG model / PROGRAMME CONDITIONAL - unchanged). Source: ordinal-98 full scan S5 item 1, verified in
+  review-174-r2 (FLAGS PRIOR-CLAIM-ERROR).
+- Correction: ch13 eq:G-sss printed G^theta_theta = -(rf''+2f')/(2r); correct under the ch02 conventions is
+  +(rf''+2f')/(2r). With the printed sign de Sitter/SdS were not Lambda-vacua and the display violated the
+  contracted Bianchi identity against its own G^r_r. Schwarzschild is blind to the sign. One-byte deletion at L51.
+- Audit: eq:G-sss has 0 \ref uses; no equation, number, figure, code path or status statement uses the sign;
+  surrounding text (SdS as Lambda-vacuum, isotropic de Sitter core, Exercise 2 R(0)=24M/r_0^3) already presupposed +.
+- Rounds: 1. r1 ACCEPT | MILESTONE M3 | FLAGS PRIOR-CLAIM-ERROR | PROGRESS first. Gatekeeper own sympy derivation
+  with dS/SdS/RN/Bianchi/core-profile controls failing on the printed sign.
+- Classification: M3 correction of a prior (non-load-bearing) claim; DERIVED identity. No label change; not a
+  breakthrough. Author: inspect the one-byte diff (routine per MILESTONE.md).
+- Integration: ordinal 99, INTEGRATED, uncommitted. ch13 PRE 5518b57e (17,259 B) -> POST f305038a (17,258 B).
+  build_check PASS 507 pp, 0 undefined, 0 overfull. Backup scratch/integrator-backup/175-r1/.
+
+## 177 - ch01-ch04-tier-anchor-correction (2026-12-06, run 20261205-1701) - M3 PRIOR-CLAIM-ERROR
+- Problem: none directly (introductory scope/tier sentences). Source: ordinal-98 full scan S5 items 12-13.
+- Correction: ch01 L58-66 called m_T->0, "an explicit formula for G_eff" and "the entanglement backreaction stress
+  tensor remains covariantly conserved" theorems; actually thm:mT is conditional on ass:EE (and others), thm:Geff is a
+  truncated conditional identity with no physical value (Problem F OPEN), and thm:conservation covers only the total
+  stress (separate conservation "is not implied"). ch04 L330-333 said "What the book does derive ... is the dynamics";
+  reworded to "develops ... an argument for the dynamics", closed only conditionally (sec:ch17-closed), G_eff not
+  computed (Problem F), derivation decided by sec:ch17-done and app:status. No fixed problem list; nine \refs verified.
+- Rounds: 1. r1 ACCEPT | MILESTONE M3 | FLAGS PRIOR-CLAIM-ERROR. Gatekeeper judged protocol 3(c) satisfied by the
+  ordinal-98 full-scan records plus the two reviewed deltas since (items 174, 175); no new full scan claimed.
+- Classification: M3 correction of prior claims; no label change; not a breakthrough. Follow-ups noted (not done):
+  ch04 L270-274 "compute pieces of it"; ch01 L302 and appF title "conserved extra tensor"; ch01 L324-326 ch16/ch17
+  role swap; ch01 L262 Problem~\ref prints section number.
+- Integration: ordinal 100, INTEGRATED, uncommitted. ch01 d7c1ca4e -> d823e999 (16,920 B); ch04 d9714303 -> 8c812aee
+  (19,570 B). build_check PASS 507 pp, 0 undefined, 0 overfull. Backup scratch/integrator-backup/177-r1/.

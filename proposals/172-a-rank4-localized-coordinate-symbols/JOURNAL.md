@@ -1,0 +1,12 @@
+- 2026-12-06T03:02:13Z start item 172 r1; PRE sha1 19931a9a... 1063463 B confirmed
+- 2026-12-06T03:10:00Z read appH L1-220 (A entry), L638-965 (170/171), ch17 L372-393, review-171-r2, frontier post171_note; plan: localization identities + common-localizer window recovery + localizer-mismatch for G1 on chi x_k
+- 2026-12-06T03:16:01Z sym172.py ALL PASS (beta_k, matrix double-commutator form, u-forms of a_k,r_00,r_02, eps scaling, cross-term identity); op172.py (2-dof kernel check) running in background
+- 2026-12-06T03:32:44Z op172 PASS (2-dof kernels, teeth bit). num172 quick: at varpi=eps, |N/G(W)-1| is O(eps) with large constants (collar factor ~(1+varpi)^(2d+4)); REDESIGN: compare N to the exact layer-cake average Gbar of recorded values -> residual O(eps^2/varpi) for real P (X_P explicit for complex). Payload being rewritten accordingly.
+- 2026-12-06T03:36:59Z payload rewritten around exact layer-cake average Gbar; make172 guards CLEAN (INS e901476f 8214 B, POST e0f6b309 1071677 B); first cert FAILED overfull 22.9pt -> displays split; cert re-running; num172 part C running
+- 2026-12-06T03:39:45Z CERT PASS (POST e0f6b309, 0 overfull>2pt); proposal-r1.md draft written (placeholders for payload/repro); part C rerun at higher angular resolution in progress
+- 2026-12-06T03:41:08Z num172 part C PASSED (C1 2.3e-10, C2 3.9e-8, C3 5.1e-7, C4 all true); payload wording patched; SRC pinned 7662e495; INS e7ac86a7 8306 B; POST 7eb56cac 1071769 B; final cert + C5v1 running
+- 2026-12-06T03:51:41Z CERT PASS final (POST 7eb56cac, 0 overfull); C5v1 PASS (bound everywhere, R/eps^2 ratio 1.011); C5v05 PASS (ratio 1.060); C5b at varpi=eps: R/eps ~1.5-70 (r_00 large constant); part T running
+- 2026-12-06T03:57:10Z part T PASS (T1 blow-up, T3 pairing, T4 limits 1.7146/1.4253); finalizing proposal-r1.md
+- 2026-12-06T03:58:30Z proposal-r1.md complete; submitted to gatekeeper. No files outside the proposal folder written (scratch patches in session scratchpad).
+- 2026-12-06T04:13:24Z r2: review-r1 ACCEPT WITH REQUIRED REVISIONS read; PRE re-hashed 19931a9a 1063463 B; appH \Xi grep: L1785, L4253-4266 only (outside sec:status-A) -> rename adopted
+- 2026-12-06T04:13:25Z r2: derive172_r2.py H1 (snippet verbatim) H2 (null set) H3 (X_P->\Xi_P x6), stale guard+controls fire; src r2 d69c4190 8534 B; make172_r2 CLEAN, 36 CTRL-FIRED; INS 70b5adbb 8536 B; POST 6b78f57b 1071999 B; selftest PASS; CERT PASS (0 undef, 0 overfull, 503 pp); proposal-r2.md written; no math scripts changed

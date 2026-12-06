@@ -1,0 +1,48 @@
+\paragraph{Remainder bounds for products of general symbols on the rank-\(4\) chart.}
+Keep the background, the chart \(x\), the pair \((\zeta,p)\), the set \(\Omega\), the Hilbert--Schmidt identity of the paragraph on the matrix trace and the fields \(D_k=\Theta_{kl}\partial_l\) of the paragraph on per-order vanishing, write \(y=(\zeta,p)\), and for symbols \(f,g\) on \(\Omega\) let \(B_n(f,g)\) be the order-\(n\) term of the Moyal series of the pair, applied to \(f\circ x\) and \(g\circ x\) and pushed forward by \(x\).
+Thus \(B_0(f,g)=fg\), \(B_1(f,g)=\tfrac{\mathrm i}{2}\{f,g\}\) with the bracket of \(\Theta\), and \(B_n(g,f)=(-1)^nB_n(f,g)\) for every \(n\).
+Let \(\partial_{\zeta_j}\) and \(\partial_{p_j}\) also denote the pushforwards to \(\Omega\) of the chart partials, put \(\partial^\beta=\partial_\zeta^{\beta_\zeta}\partial_p^{\beta_p}\) and \(\partial^{\beta'}=\partial_\zeta^{\beta_p}\partial_p^{\beta_\zeta}\) for a multi-index \(\beta=(\beta_\zeta,\beta_p)\), and let \(\|h\|_A\) be \((2\pi)^{-4}\) times the \(L^1\) norm of the Fourier transform of \(h\circ x\), which bounds \(\sup|h|\) and the operator norm of \(Q(h)\).
+In Fourier variables the product of the pair is a twisted convolution with the phase \(\exp(-\tfrac{\mathrm i}{2}\sigma(a,b))\) of modulus one, where \(\sigma(a,b)=a_\zeta\cdot b_p-a_p\cdot b_\zeta\), and the order-\(n\) term is the order-\(n\) Taylor term of that phase.
+Since \(|\mathrm e^{\mathrm i\varphi}-\sum_{n<N}(\mathrm i\varphi)^n/n!|\le|\varphi|^N/N!\) for real \(\varphi\) and \(|\sigma(a,b)|\) is at most the sum of the products of the moduli of conjugate components, Young's inequality and the Hilbert--Schmidt identity give, for \(f,g\) smooth with compact support in \(\Omega\) and every \(N\ge1\),
+\[
+\Bigl\|Q(f)Q(g)-\sum_{n<N}Q\bigl(B_n(f,g)\bigr)\Bigr\|_{\mathrm{HS}}
+\le\frac{1}{2^N}\sum_{|\beta|=N}\frac{1}{\beta!}\,\|\partial^\beta f\|_A\,\bigl\|Q(\partial^{\beta'}g)\bigr\|_{\mathrm{HS}},
+\]
+and the same with the two factors exchanged on the right.
+The constants are explicit at every order, no smallness of \(\ell\) is assumed, and nothing depends on the base point.
+The derivatives are those of the invariant fields: \(\partial_{p_j}=-D_{j+1}/\ell\) exactly, and with \(w=(x_0,x_1)\),
+\[
+c=x_0(x_2^2-x_3^2)+2x_1x_2x_3,\qquad c'=2x_0x_2x_3-x_1(x_2^2-x_3^2),
+\]
+\[
+\partial_{\zeta_1}=-\frac{x_2D_0+x_3D_1}{r^2}+\frac{c\,D_2+c'\,D_3}{r^4},\qquad
+\partial_{\zeta_2}=-\frac{x_3D_0-x_2D_1}{r^2}+\frac{c'\,D_2-c\,D_3}{r^4},
+\]
+so the coefficients of \((D_0,D_1)\) have norm \(1/r\) and those of \((D_2,D_3)\) norm \(|w|/r^2\).
+Equivalently, \(Q(\partial_{p_j}h)=(\mathrm i/\ell)[X_{j+1},Q(h)]\) and \(Q(\partial_{\zeta_j}h)=\mathrm i[p_j,Q(h)]\), with \(p_j\) the function of the matrices given on \(\zeta\neq0\) in the paragraph on the rank-\(4\) stationary point.
+With \(\Delta_\zeta=\partial_{\zeta_1}^2+\partial_{\zeta_2}^2\) and \(\Delta_p=(D_2^2+D_3^2)/\ell^2\), the Cauchy--Schwarz inequality in Fourier variables gives, for all \(\lambda,\mu>0\),
+\[
+\|h\|_A\le\frac{1}{2\lambda\mu}\,\bigl\|Q\bigl((1-\lambda^2\Delta_\zeta)(1-\mu^2\Delta_p)h\bigr)\bigr\|_{\mathrm{HS}},
+\]
+so the bound is a statement about Hilbert--Schmidt norms of invariant-field derivatives alone.
+It takes a uniform form on windows of the shape of the model window of the paragraph on the products remainder, centred at any base point.
+For a base point \(y_*\) with \(|\zeta_*|=r_*/\ell\), widths \(0<s<r_*\) and \(t>0\), and profiles \(\Phi,\Psi\) smooth with support in the product of two closed unit disks, put \(T=\operatorname{diag}(\ell/s,\ell/s,r_*/t,r_*/t)\) and
+\[
+f\circ x=\Phi\bigl(T(y-y_*)\bigr),\qquad g\circ x=\Psi\bigl(T(y-y_*)\bigr).
+\]
+Then \(f,g\) are smooth with compact support in \(\Omega\), and
+\[
+\Bigl\|Q(f)Q(g)-\sum_{n<N}Q\bigl(B_n(f,g)\bigr)\Bigr\|_{\mathrm{HS}}\le K_N\,\varepsilon^N\,\|Q(g)\|_{\mathrm{HS}},\qquad \varepsilon=\frac{\ell r_*}{st},
+\]
+where \(K_N\) is the right-hand side of the first bound evaluated on the profiles in the Euclidean coordinates of \(\mathbb R^4\), divided by \((2\pi)^{-1}\|\Psi\|_{L^2}\).
+The constant \(K_N\) depends on the profiles and on \(N\) only, so the estimate is uniform over all base points of \(\Omega\), and \(\varepsilon=(4\mathcal N)^{-1/2}\), with \(\mathcal N=s^2t^2/(4\ell^2r_*^2)\) the trace weight of the model window: the error of the truncation at order \(N\) falls as the \(N\)-th power of the inverse square root of the number of states in the window.
+Because \(B_0\) and \(B_2\) are symmetric and \(|\sin u-u|\le|u|^3/6\), the commutator obeys
+\[
+\bigl\|[Q(f),Q(g)]-\mathrm iQ(\{f,g\})\bigr\|_{\mathrm{HS}}\le\frac14\sum_{|\beta|=3}\frac{1}{\beta!}\,\|\partial^\beta f\|_A\,\bigl\|Q(\partial^{\beta'}g)\bigr\|_{\mathrm{HS}},
+\]
+which is at most \(2K_3\varepsilon^3\|Q(g)\|_{\mathrm{HS}}\) on the model windows: the order-\(\Theta^2\) correction cancels in the commutator of any two smooth symbols, extending the per-order vanishing for the coordinate symbols to an explicit third-order error for general pairs.
+For a Weyl pair, \(Q_{\alpha,n}(h)=U_{\alpha,n}Q(h(\cdot+\delta))U_{\alpha,n}^{-1}\) gives the same bounds for \(Q_{\alpha,n}\) and its own order-\(n\) terms, with \(f\) and \(g\) replaced by their translates on the right.
+For polynomial symbols of degree at most \(2\) the pullbacks have degree at most \(4\), so the series stops: \(Q(f)Q(g)=Q(\sum_{n\le4}B_n(f,g))\) and \([Q(f),Q(g)]=\mathrm iQ(\{f,g\}+C_3)\) with \(C_3=-2\mathrm iB_3\), which is nonzero for some quadratic pairs, for example \(C_3(x_0^2,x_0x_2)=\tfrac32\ell^3x_2\).
+Here \(\{f,g\}+C_3\) has degree at most \(2\) in \((x_0,x_1)\), so by the paragraph on Weyl pairs every Weyl pair gives the same commutator symbol, while the symmetric part of the product symbol shifts by terms of order \(\ell^3\) and degree at most \(1\), for example by \(\tfrac12\alpha\ell^3\) for the pair \((x_0,x_0^2)\), as the cubic formula there requires.
+These are exact operator inequalities for smooth symbols of compact support in \(\Omega\), exact frame identities and exact symbolic computations; they control the products of the pair itself, not the frozen products of the preceding paragraphs, whose comparison with the chart products for general symbols is not treated, they do not select the Weyl pair or the ordering datum, supply a continuum limit, treat fluctuations or identify the algebraically generated set with \(H_D\) or \(U_{\mathrm{ent}}\), and Problem~A remains OPEN, CRITICAL PATH and PROGRAMME CONDITIONAL.
+

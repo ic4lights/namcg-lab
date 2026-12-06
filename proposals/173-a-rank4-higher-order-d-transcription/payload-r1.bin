@@ -1,0 +1,64 @@
+\paragraph{Transcription of the Moyal terms into the fields \(D_k\) at every order on the rank-\(4\) chart.}
+Keep the background, the chart \(x\), the pair \((\zeta,p)\), the set \(\Omega\), the fields \(D_k\), the Hilbert--Schmidt identity, the norm \(\|\cdot\|_A\), the terms \(B_n\) and \(B^*_n\), the frozen map \(M\), the base point \(y_*\), the matrix \(R\), the profiles and \(\varepsilon\) of the preceding paragraphs, and read \(\zeta\), \(p\), \(w=x_0+\mathrm ix_1\) and \(z=x_2+\mathrm ix_3\) as complex numbers, so that \(w=-\ell\zeta\bar p\) and \(z=-\ell\zeta\).
+Put
+\[
+\mathsf Z=\tfrac12\bigl(\partial_{\zeta_1}-\mathrm i\partial_{\zeta_2}\bigr),\qquad
+\mathsf P=\tfrac12\bigl(\partial_{p_1}+\mathrm i\partial_{p_2}\bigr),\qquad
+D_w=D_0+\mathrm iD_1,\qquad D_z=D_2+\mathrm iD_3,
+\]
+and let \(\bar{\mathsf Z}\), \(\bar{\mathsf P}\), \(D_{\bar w}\) and \(D_{\bar z}\) be their complex conjugates, so that \(\partial_{\zeta_1}=\mathsf Z+\bar{\mathsf Z}\), \(\partial_{\zeta_2}=\mathrm i(\mathsf Z-\bar{\mathsf Z})\), \(\partial_{p_1}=\mathsf P+\bar{\mathsf P}\) and \(\partial_{p_2}=-\mathrm i(\mathsf P-\bar{\mathsf P})\).
+In the one-point coordinates \(D_w=\ell z(\partial_2-\mathrm i\partial_3)\) and \(D_z=-\ell z(\partial_0-\mathrm i\partial_1)\); hence \([D_w,D_z]=2\ell D_z\), the fields \(D_w,D_z\) commute with \(D_{\bar w},D_{\bar z}\) and annihilate \(\bar w\) and \(\bar z\), and \(D_w(w/z)=-2\ell\,w/z\).
+The first-order transcription of the paragraph on products of general symbols reads
+\[
+\mathsf P=-\frac{D_z}{2\ell},\qquad
+\mathsf Z=-\frac{1}{2z}\Bigl(D_w-\frac wz\,D_z\Bigr).
+\]
+Thus \(\zeta\mathsf Z=D_w/(2\ell)+\bar p\,\mathsf P\) is the sum of two commuting Euler fields, \(\zeta^m\mathsf Z^m\) is the falling product \(\prod_{0\le\iota<m}(\zeta\mathsf Z-\iota)\), and \(D_w(\bar p)=-2\ell\bar p\) moves the powers of \(\bar p=w/z\) to the left, so that for all integers \(m,m'\ge0\), exactly,
+\[
+\mathsf Z^m\mathsf P^{m'}=\Bigl(-\frac{\ell}{z}\Bigr)^{m}\sum_{j=0}^{m}\binom mj\Bigl(\frac wz\Bigr)^{j}\,
+\prod_{\iota=j}^{m-1}\Bigl(\frac{D_w}{2\ell}-\iota\Bigr)\Bigl(-\frac{D_z}{2\ell}\Bigr)^{j+m'},
+\]
+with the coefficients acting by multiplication on the left and the empty product equal to \(1\).
+The conjugate formula holds for \(\bar{\mathsf Z}^m\bar{\mathsf P}^{m'}\), and since the two families commute and do not act on each other's coefficients, every monomial in the four chart fields is the product of the two formulas.
+Every chart partial of every order, in particular every \(\partial^\beta\) of the paragraph on products of general symbols, is therefore a finite combination of words in the \(D_k\) whose coefficients are monomials in \(\ell/z\), \(w/z\) and their conjugates; words shorter than \(m+m'\) come only from expanding the products, and the moduli of the coefficients of the product over \(\iota\), as a polynomial in \(D_w/(2\ell)\), sum to \(m!/j!\).
+The Moyal terms are, in these fields,
+\[
+B_n(f,g)=\mathrm i^n\!\!\sum_{m_1+m_2+m_3+m_4=n}\!\frac{(-1)^{m_3+m_4}}{m_1!\,m_2!\,m_3!\,m_4!}\,
+\bigl(\mathsf Z^{m_1}\bar{\mathsf Z}^{m_2}\mathsf P^{m_3}\bar{\mathsf P}^{m_4}f\bigr)
+\bigl(\mathsf P^{m_1}\bar{\mathsf P}^{m_2}\mathsf Z^{m_3}\bar{\mathsf Z}^{m_4}g\bigr),
+\]
+so the transcription writes each \(B_n\) as an explicit bidifferential operator in the \(D_k\).
+With \(\Theta^{-1}\) the inverse matrix of \(\Theta_{kl}\) on \(\Omega\), one has \(B_1(f,g)=-\tfrac{\mathrm i}{2}(\Theta^{-1})_{kl}\,D_kf\,D_lg\) exactly, and the part of \(B_n\) with \(n\) fields on each factor is
+\[
+\frac{1}{n!}\Bigl(-\frac{\mathrm i}{2}\,(\Theta^{-1})_{kl}\,D_k\otimes D_l\Bigr)^{n},
+\]
+all shorter words carrying the coefficients above.
+In the paragraph on matrix-side selection, read with \((\zeta,p)\) and its constant bivector as the ambient coordinates and \(x\) as the leaf coordinates, the local diffeomorphism is the inverse of the chart, the Jacobian of its inverse is \(\partial x_a/\partial y_I\), and the second-jet tensor \(\partial^2x_a/\partial y_I\partial y_K\) is constant, nonzero only for \(a=0,1\), with entries \(\pm\ell\); by the chain rule the matrix-selected correction there is \(B_2\) on this chart.
+For one coordinate factor the transcription gives, with \(\chi\) as in the preceding paragraph,
+\[
+B_2(x_0,\chi)+\mathrm iB_2(x_1,\chi)=-\ell\,\mathsf Z\mathsf P\chi=-\frac{1}{4z}\Bigl(D_w-\frac wz\,D_z\Bigr)D_z\chi .
+\]
+Under \(M\) the fields \(\mathsf Z\) and \(\mathsf P\) become the constant fields obtained by freezing the coefficients at \(x_*\) and replacing \(D_k\) by \(D^*_k=\Theta_{kl}(x_*)\,\partial_l\); these commute, so \(B^*_n\) is given by the same formulas with the product over \(\iota\) replaced by \((D^*_w/(2\ell))^{m-j}\).
+The chart and frozen terms thus differ at every order only by the drift of \(\ell/z\) and \(w/z\), by the shorter words, and by the replacement of \(D^*_k\) by \(D_k\).
+Since \(Q(D_kh)=-\mathrm i[X_k,Q(h)]\) and the Hilbert--Schmidt norm of \(Q(h)\) is an \(L^2\) norm of \(h\), for \(h\) smooth with compact support in \(\Omega\), and with suprema taken over that support,
+\[
+\bigl\|Q(\mathsf Z^m\mathsf P^{m'}h)\bigr\|_{\mathrm{HS}}\le\sum_{j=0}^{m}\binom mj\frac{m!}{j!}\,
+\frac{\sup|\ell/z|^{m}\,\sup|w/z|^{j}}{(2\ell)^{j+m'}}\,\mathcal K_j(h),
+\]
+where \(X_w=X_0+\mathrm iX_1\), \(X_z=X_2+\mathrm iX_3\) and
+\[
+\mathcal K_j(h)=\max_{0\le\iota\le m-j}\,(2\ell)^{-\iota}\,
+\bigl\|(\operatorname{ad}X_w)^{\iota}(\operatorname{ad}X_z)^{j+m'}Q(h)\bigr\|_{\mathrm{HS}};
+\]
+the same holds with conjugates, and for a mixed monomial with the two sums multiplied.
+On a coordinate window \(|z-z_*|\le s'\), \(|w-w_*|\le t'\) with \(s'<r_*\), the suprema are at most \(\ell/(r_*-s')\) and \((|w_*|+t')/(r_*-s')\).
+The truncation bound of the paragraph on products of general symbols has a form in these fields: since \(|\sigma(a,b)|\) is at most \(|a_\zeta||b_p|+|a_p||b_\zeta|\) and \(\mathsf Z\), \(\mathsf P\) have Fourier multipliers of moduli \(|a_\zeta|/2\) and \(|a_p|/2\), the same steps give, for \(f,g\) smooth with compact support in \(\Omega\) and every \(N\ge1\),
+\[
+\Bigl\|Q(f)Q(g)-\sum_{n<N}Q\bigl(B_n(f,g)\bigr)\Bigr\|_{\mathrm{HS}}
+\le2^N\sum_{k=0}^{N}\frac{\|\mathsf Z^k\mathsf P^{N-k}f\|_A\,\bigl\|Q(\mathsf P^k\mathsf Z^{N-k}g)\bigr\|_{\mathrm{HS}}}{k!\,(N-k)!},
+\]
+and the same with any factor \(\mathsf Z\) or \(\mathsf P\) replaced by its conjugate.
+On the windows of that paragraph \(\mathsf Z\) and \(\mathsf P\) scale as \(\ell/s\) and \(r_*/t\), so the right-hand side is \(K^{\mathbb C}_N\varepsilon^N\|Q(g)\|_{\mathrm{HS}}\), where \(K^{\mathbb C}_N\) is the right-hand side with \(f,g\) replaced by \(\Phi,\Psi\), the fields by their analogues in \(u\) and \(\|Q(\cdot)\|_{\mathrm{HS}}\) by \(\|\cdot\|_{L^2}/\|\Psi\|_{L^2}\).
+Since \(\Delta_\zeta=4\mathsf Z\bar{\mathsf Z}\) and \(\Delta_p=4\mathsf P\bar{\mathsf P}\), the Cauchy--Schwarz bound for \(\|\cdot\|_A\) there bounds every factor on the right by the window form above, so the error of the truncation at each order is controlled by Hilbert--Schmidt norms of nested commutators of \(Q(f)\) and \(Q(g)\) with \(X_0\pm\mathrm iX_1\) and \(X_2\pm\mathrm iX_3\), with explicit coefficients.
+These are exact identities of differential operators at every order, exact operator inequalities with explicit constants for symbols of compact support in \(\Omega\), and exact symbolic and numerical computations; they do not compute the norms of the shorter words for given profiles, give no closed form for \(\|\mathcal D_n\|_{L^2}\) with \(n\ge2\), degenerate as \(s'\to r_*\), do not select the Weyl pair or the ordering datum, supply a continuum limit, treat fluctuations or identify the algebraically generated set with \(H_D\) or \(U_{\mathrm{ent}}\), and it closes nothing in Problem~A.
+

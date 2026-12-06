@@ -1,0 +1,25 @@
+# JOURNAL item 171
+- r1 start: PRE appH sha1 352d3688db65e5bd11e5ba45e2de13c94e607286 1056058 B confirmed; read appH L12-218, L638-902, ch17 L372-393, 170 r3 + review-r3, ledger tail, scout routes 1/5.
+- plan: exact factorization x = M o phi (fibre-conformal phi), HS map-comparison lemma E(f)=Q(f)-Q_*(f) O(sigma), G1 product bound, G2 (L732-type) defect O(eps*sigma)+O(eps^N); sympy + 2-dof grid operator numerics.
+- ops171 restructured into modes ctrl/scan/AB/CD/BC; quick run: all bound ratios <=1 (C1 0.20, C3op 0.34); commutator ctrl needed fast-decaying symbol (position-grid truncation)
+- lemma (b) constant sharpened by hand to sigma(1+sigma)kappa^1/2 (b^2 int m'^-4 <= a^2 (|z|/|z*|)^2 kappa); script updated; scan to be re-run
+- ctrl run1: controls PASS (HS ident 2e-4, commutator 3e-11, grid stability 5e-4, universality 6e-11, sigma-exponents 0.985/0.989); T3 dead with 10% shift -> strengthened to 0.5 rad rotation x1.3
+- AB run1: all bounds hold (C1<=0.23, C3op<=0.32); E_f grid-vs-symbol 5% at eps=0.5 traced to zeta under-resolution (h=2.4 vs bump 2.1); grid_params now h=min(pi/(2P), s/(4 ell)); T2 redesigned (operator-level D_1 identity); pair modes split by sigma group
+- payload_src_r1.tex drafted; sharpness sentence restricted to E (map comparison), dilation-part argument
+- factor171 saved; make171 guards CLEAN, INS 540060dc 7274 B, POST 87e31b1c 1063332 B; cert running; ops runs running
+- cert r1 first FAIL (26.6pt overfull at L_sigma display) -> split display; INS 7692806c 7283 B, POST 41f0587f 1063341 B; CERT PASS 0 overfull 499 pp
+- proposal: Result, Target, Source reading written
+- proposal: Research and reasoning sections 1-11 written
+- proposal: claim table + proposed changes appended
+- parallel full-grid runs capped at 600s (no output, buffered); build_op restricted to symbol support (zeta slab, p band) -> 3.7s/13s per case; sequential rerun of ctrl+6 pair modes with python -u started; old AB run kept as ops171-AB-pre-gridfix.out
+- payload wording fixes (5 hunks); INS d0e6ff09 7349 B, POST 0932b2ae 1063407 B; CERT PASS 0 overfull; proposal latex block synced
+- ctrl run (support-restricted grid): C6 2.5e-4 traced to ceil() rounding of n between unit systems -> grid now computed from (eps,sigma) only; T3 moved to sigma=0.05 (at sigma=0.3 the bound is near trivial size); all 7 modes rerun sequentially
+- all 7 operator modes PASS (6+12x6 checks, teeth T1 x3, T2 x6, T3); worst ratios C1 .376 C2 .365 C3op .321 C3 .012 C4 .199 C5 .003 D1expl .257; grid ctrl max dev 1.8e-2 (CD, eps=.5); scan rerun with final script
+- proposal: verification + decisions/milestone/status/remaining/special sections appended (via scratchpad; heredoc blocked by guard false positive)
+- scan rerun with final script identical (0.3453/0.3406); proposal-r1.md complete; PRE re-hashed unchanged 352d3688
+- r2 start: review-r1 ACCEPT WITH REQUIRED REVISIONS (F1 major comparative, F2 D_n->\mathcal D_n, F3 kappa->gamma, F4/F5 optional); PRE re-hashed 352d3688 1056058 B unchanged
+- r2: relabel171_r2.py -> factor171_r2.py/ops171_r2.py (kappa->gamma x9/x10, D_1->calD_1 x0/x9; r1 hashes pinned, inverse-map check); 9 runs launched in parallel under run_capped
+- r2: derive171_r2.py H1-H6 from pinned payload_src_r1 (dcd86dd4); kit long-inline fired on renamed \mathcal D_n definition (98 B) -> H7 split "\mathcal D_n is (...)"; payload_src_r2 d5618c4b 7341 B
+- r2: make171_r2 guards CLEAN, 23 kit + 5 forbid + 2 escape + 2 req + no-ref controls fired; INS c2703432 7405 B CRLF=63, POST 19931a9a 1063463 B; CERT PASS 0 overfull 499 pp (157.8 s)
+- r2: decision F4 adopted (closer "and it closes nothing in Problem~A." per appH L711-712/L745/L842); F5 not applied (item-170 text untouched)
+- r2: all 9 relabelled runs PASS (scan 488 s under contention, within cap); relabel171_r2 compare PASS (all IDENTICAL mod wall time); proposal-r2.md written (latex block == payload_src_r2); PRE re-hashed unchanged 352d3688

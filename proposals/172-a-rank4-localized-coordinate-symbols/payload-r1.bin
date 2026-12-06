@@ -1,0 +1,74 @@
+\paragraph{Localized coordinate symbols and the recorded window norms on the rank-\(4\) chart.}
+Keep the background, the chart \(x\), the pair \((\zeta,p)\), the base point \(y_*\), the frozen map \(M\), the models \(Q\) and \(Q_*\), the pair \(Y_k=W(a_k)\), the components \(N_k\) and \(x^{(2)}_k\), the symbols \(r_{kl}\), the Hilbert--Schmidt identity, the chart partials \(\partial_{\zeta_j},\partial_{p_j}\), the fields \(D_k\), the matrix \(R\), \(\varepsilon\) and \(\sigma\) of the preceding paragraphs, read the terms \(B_n\) on functions of \(y\), and let \(\chi\) be real, smooth and compactly supported in \(\Omega\).
+Each \(x_k\circ x\) has degree at most \(2\) in \(y\), so the Moyal series of \(x_k\) with \(\chi\) stops at second order, and exactly
+\[
+X_kQ(\chi)=Q\bigl(\chi x_k+\tfrac{\mathrm i}{2}D_k\chi+B_2(x_k,\chi)\bigr),\qquad
+Y_kQ_*(\chi)=Q_*\bigl(\chi x_k+\tfrac{\mathrm i}{2}\Theta_{kl}(x_*)\,\partial_l\chi\bigr),
+\]
+with \(B_2(x_2,\chi)=B_2(x_3,\chi)=0\) and
+\[
+B_2(x_0,\chi)=-\tfrac{\ell}{4}\bigl(\partial_{\zeta_1}\partial_{p_1}+\partial_{\zeta_2}\partial_{p_2}\bigr)\chi,\qquad
+B_2(x_1,\chi)=-\tfrac{\ell}{4}\bigl(\partial_{\zeta_1}\partial_{p_2}-\partial_{\zeta_2}\partial_{p_1}\bigr)\chi .
+\]
+The localized coordinate symbols are therefore functions of the matrices and of \(Q(\chi)\):
+\[
+Q(\chi x_k)=\tfrac12\bigl(X_kQ(\chi)+Q(\chi)X_k\bigr)-Q\bigl(B_2(x_k,\chi)\bigr),
+\]
+where \(Q(B_2(x_0,\chi))=\tfrac14\sum_j[p_j,[X_{j+1},Q(\chi)]]\) and \(Q(B_2(x_1,\chi))=\tfrac14\bigl([p_1,[X_3,Q(\chi)]]-[p_2,[X_2,Q(\chi)]]\bigr)\) by the commutator forms of the chart partials, while \(Q_*(\chi x_k)=\tfrac12(Y_kQ_*(\chi)+Q_*(\chi)Y_k)\).
+The symbols \(\chi x_k\) are smooth with compact support in \(\Omega\), so the bounds of the two preceding paragraphs apply to them, but they do not isolate the recorded components: for \(k=2,3\) the symbol \(x_k\) is affine on the chart and \(N_k=0\), while
+\[
+Q(\chi x_k)-Q_*(\chi x_k)=\tfrac12\Bigl(X_k\bigl(Q(\chi)-Q_*(\chi)\bigr)+\bigl(Q(\chi)-Q_*(\chi)\bigr)X_k\Bigr)
+\]
+is the change of localizer alone, with the symbol \(x_k\) times \(\chi\circ x-\chi\circ M\); on the windows of the frozen model of the preceding paragraph, relative to \(\|Q_*(\chi x_k)\|_{\mathrm{HS}}\), it is of exact first order in \(\sigma\) for every nonzero profile, by the first-order attainment there, since the affine factor vanishes only on a line.
+
+The recorded window norms are recovered with one localizer on both sides.
+For a polynomial \(P\) of degree \(d\) in \(y\), \(W(P)Q(\chi)=W\bigl(\sum_{n\le d}B_n(P,\chi\circ x)\bigr)\) exactly, a Hilbert--Schmidt operator with compactly supported symbol; in particular \((X_kX_l-Y_kY_l)Q(\chi)\) has the symbol \(\sum_{n\le4}B_n(r_{kl},\chi\circ x)\), and \(N_kQ(\chi)\) the symbol \(\sum_{n\le2}B_n(x^{(2)}_k,\chi\circ x)\).
+Write \(h=\chi\circ x\), \(B_{\ge m}=\sum_{m\le n\le d}B_n(P,h)\), and \(P=P_{\mathrm r}+\mathrm iP_{\mathrm i}\) with \(P_{\mathrm r},P_{\mathrm i}\) real.
+The first-order cross term is a total derivative up to \(-\{P_{\mathrm r},P_{\mathrm i}\}h^2\), with the bracket of the pair, so that exactly
+\[
+\begin{aligned}
+\bigl\|W(P)Q(\chi)\bigr\|_{\mathrm{HS}}^2&=\bigl\|W(Ph)\bigr\|_{\mathrm{HS}}^2+X_P+\bigl\|W(B_{\ge1})\bigr\|_{\mathrm{HS}}^2\\
+&\quad+2\operatorname{Re}\bigl\langle W(Ph),W(B_{\ge2})\bigr\rangle_{\mathrm{HS}},\\
+X_P&=-\frac{1}{(2\pi)^2}\int\{P_{\mathrm r},P_{\mathrm i}\}\,h^2\,\mathrm d^4y,
+\end{aligned}
+\]
+and \(X_P=0\) for real \(P\).
+At the frame \(p_*=0\), \(\zeta_*=(r_*/\ell,0)\) of the paragraph on exact coordinate-window values, let \(\mathcal W_{s,t}\) be the coordinate window \(|z-z_*|\le s\), \(|w-w_*|\le t\) in \(\Omega\), let \(\mathcal G_P(s,t)\) be \((2\pi)^{-2}\) times the integral of \(|P|^2\) over \(x^{-1}(\mathcal W_{s,t})\) against \(\mathrm d^4y\), and let \(\mathcal G^*_P(s,t)\) be the same over the model window \(|v_\zeta|\le s/\ell\), \(|v_p|\le t/r_*\), which is the preimage of \(\mathcal W_{s,t}\) under \(M\).
+For \(P=r_{00}\), \(r_{02}\), \(a_0\), the constant defect \(\ell^2/2\) and the drift of \(\Theta\) these are the recorded closed forms of that paragraph and of the two before it.
+Let \(\Upsilon\) be smooth and nonincreasing with \(\Upsilon=1\) on \((-\infty,0]\) and \(\Upsilon=0\) on \([1,\infty)\), fix \(0<\varpi\le1\) with \((1+\varpi)s<r_*\), put \(s'=(1+\varpi)s\), \(t'=(1+\varpi)t\) and
+\[
+\chi=\Upsilon\Bigl(\frac{|z-z_*|/s-1}{\varpi}\Bigr)\,\Upsilon\Bigl(\frac{|w-w_*|/t-1}{\varpi}\Bigr).
+\]
+Then \(h\) is \(1\) on \(x^{-1}(\mathcal W_{s,t})\) and vanishes off \(x^{-1}(\mathcal W_{s',t'})\), and exactly
+\[
+\bigl\|W(Ph)\bigr\|_{\mathrm{HS}}^2=\overline{\mathcal G}_P:=\iint\mathcal G_P(S,T)\,\mathrm d\mu_s(S)\,\mathrm d\mu_t(T),
+\]
+with \(\mu_s\) the probability measure \(-\mathrm d\bigl(\Upsilon((S/s-1)/\varpi)^2\bigr)\) on \([s,s']\) and \(\mu_t\) likewise: an average of the recorded window values, between \(\mathcal G_P(s,t)\) and \(\mathcal G_P(s',t')\).
+Every \(B_n(P,h)\) with \(n\ge1\) vanishes where \(h\) is locally constant, so the Cauchy--Schwarz inequality on the collar \(x^{-1}(\mathcal W_{s',t'}\setminus\mathcal W_{s,t})\) gives, with \(c_P=(\mathcal G_P(s',t')-\mathcal G_P(s,t))^{1/2}\),
+\[
+\begin{aligned}
+\Bigl|\bigl\|W(P)Q(\chi)\bigr\|_{\mathrm{HS}}^2-\overline{\mathcal G}_P-X_P\Bigr|
+&\le2c_P\bigl\|W(B_{\ge2})\bigr\|_{\mathrm{HS}}\\
+&\quad+\bigl\|W(B_{\ge1})\bigr\|_{\mathrm{HS}}^2,
+\end{aligned}
+\]
+and the same with \(Q_*(\chi)\), \(\chi\circ M\) and \(\mathcal G^*_P\), since \(z\circ M=z\) and \(|w\circ M-w_*|=r_*|v_p|\) at the frame.
+In \(u=R(y-y_*)\), with \(\tilde P(u)=P(y)\) and \(\tilde h(u)=h(y)\), the collar terms are explicit:
+\[
+\bigl\|W(B_n(P,h))\bigr\|_{\mathrm{HS}}\le\frac{\varepsilon^{\,n-1}}{2^{n+1}\pi}\sum_{|\beta|=n}\frac{1}{\beta!}\,\sup\bigl|\partial^\beta\tilde P\bigr|\,\bigl\|\partial^{\beta'}\tilde h\bigr\|_{L^2},
+\]
+with the supremum over the collar, the \(L^2\) norm in \(\mathrm d^4u\) and
+\[
+\tilde h(u)=\Upsilon\bigl((|u_\zeta|-1)/\varpi\bigr)\,\Upsilon\bigl((|1+\sigma\bar u_\zeta|\,|u_p|-1)/\varpi\bigr),
+\]
+or the same with \(\sigma\) replaced by \(0\) for \(\chi\circ M\).
+Equivalence of norms on polynomials of degree at most \(d\) and \(\|\partial^\alpha\tilde h\|_{L^2}\le C\varpi^{1/2-|\alpha|}\) then give a constant \(C\), depending only on \(d\), \(\Upsilon\) and an upper bound \(\bar\sigma<1\) for \((1+\varpi)\sigma\), such that for every nonzero \(P\) of degree at most \(d\)
+\[
+\Bigl|\frac{\|W(P)Q(\chi)\|_{\mathrm{HS}}^2-X_P}{\overline{\mathcal G}_P}-1\Bigr|\le C\,\frac{\varepsilon^2}{\varpi}\Bigl(1+\frac{\varepsilon}{\varpi}\Bigr)^{2d-2},
+\]
+with \(|X_P|\le C\varepsilon\,\overline{\mathcal G}_P\) and \(\overline{\mathcal G}_P\le(1+C\varpi)\,\mathcal G_P(s,t)\), and the same for \(Q_*(\chi)\) and \(\mathcal G^*_P\).
+The recorded window values integrate the symbols of the unbounded operators \(X_kX_l-Y_kY_l\), \(N_k\) and \(Y_0\).
+At a fixed collar width, the squared Hilbert--Schmidt norms of these operators localized by \(Q(\chi)\) are thus the profile averages of the recorded coordinate-window values up to the explicit bracket term and a relative error of order \(\varepsilon^2=(4\mathcal N)^{-1}\), and those localized by \(Q_*(\chi)\) the averages of the model-window values; for \(\varepsilon\le\varpi\) the sharp values are reached, up to the same bracket term, to relative order \(\varpi+\varepsilon^2/\varpi\), of order \(\varepsilon\) at \(\varpi=\varepsilon\), and the bound degenerates as \(\varpi\to0\) at fixed \(\varepsilon\).
+The localizer has to match the window: the recorded ratio \(\Lambda_s/\lambda\) of the coordinate-window to the model-window value of the constant defect depends on \(\sigma\) alone and exceeds \(1\).
+These are exact operator identities at every base point, an exact layer-cake identity and two-sided bounds with explicit collar terms at the recorded frame, and uniform relative bounds whose constant is not computed; they do not treat base points off the frame for the window values, select the Weyl pair or the ordering datum, supply a continuum limit, treat fluctuations or identify the algebraically generated set with \(H_D\) or \(U_{\mathrm{ent}}\), and it closes nothing in Problem~A.
+

@@ -1,0 +1,62 @@
+\paragraph{Chart and frozen products of general symbols on the rank-\(4\) chart.}
+Keep the background, the chart \(x\), the pair \((\zeta,p)\), the base point \(y_*=(\zeta_*,p_*)\), the frozen map \(M\), the frozen model \(Q_*(h)=W(h\circ M)\) and the components \(N_k\) of the paragraphs on the products remainder and on the frozen local model, and the Hilbert--Schmidt identity, the norm \(\|\cdot\|_A\), the terms \(B_n\), the matrix \(R\), the profiles, \(K_N\) and \(\varepsilon\) of the preceding paragraph.
+Write \(\|H\|_A\) also for functions \(H\) of \(y\), so that \(\|h\|_A=\|h\circ x\|_A\), and let \(B^*_n(f,g)\) be the order-\(n\) term of the Moyal product at the constant bivector \(\Theta(x_*)\), so that \(B^*_n(f,g)\circ M\) is the order-\(n\) term of the pair applied to \(f\circ M\) and \(g\circ M\).
+Read \(\zeta\), \(p\), \(w=x_0+\mathrm ix_1\) and \(z=x_2+\mathrm ix_3\) as complex numbers.
+Then the chart is \(w=-\ell\zeta\bar p\), \(z=-\ell\zeta\), and exactly
+\[
+x=M\circ\phi,\qquad \phi(\zeta,p)=\Bigl(\zeta,\;p_*+\frac{\bar\zeta}{\bar\zeta_*}\,(p-p_*)\Bigr),
+\]
+while \(z\circ M=z\): the chart is the frozen map composed with a rotation and dilation of the momenta about \(p_*\) by the factor \(\bar\zeta/\bar\zeta_*\).
+Hence, with \(F=f\circ M\), one has \(Q(f)=W(F\circ\phi)\) and \(Q_*(f)=W(F)\), and \(Q(x_k)-Q_*(x_k)=N_k\) for the coordinate symbols.
+Fix \(0<s<r_*\), put \(\sigma=s/r_*\) and \(\kappa(\sigma)=(3-3\sigma+\sigma^2)/(3(1-\sigma)^3)\), and let \(f\) be continuously differentiable with compact support in the slab \(|z-z_*|\le s\).
+On that slab \(|\bar\zeta/\bar\zeta_*-1|\le\sigma\), and the factor \(1+\tau(\bar\zeta/\bar\zeta_*-1)\) has modulus at least \(1-\tau\sigma\) for \(0\le\tau\le1\).
+The Cauchy--Schwarz inequality along the segment joining \(F\) to \(F\circ\phi\), the change of variables in \(p\) and the Hilbert--Schmidt identity therefore give
+\[
+\bigl\|Q(f)-Q_*(f)\bigr\|_{\mathrm{HS}}\le\frac{\sigma\,\kappa(\sigma)^{1/2}}{2\pi}\,\bigl\||p-p_*|\,\nabla_pF\bigr\|_{L^2},
+\]
+with the \(L^2\) norm in \(\mathrm d^4y\), and the same with \(F\) replaced by \(f\circ x\) and \(\sigma\kappa(\sigma)^{1/2}\) by \(\sigma(1+\sigma)\kappa(\sigma)^{1/2}\); in that form \(\nabla_p(f\circ x)\) is the symbol of the commutators \(Q(\partial_{p_j}f)=(\mathrm i/\ell)[X_{j+1},Q(f)]\) of the preceding paragraph.
+The telescoping identity of the paragraph on the products remainder reads
+\[
+Q(f)Q(g)-Q_*(f)Q_*(g)=\bigl(Q(f)-Q_*(f)\bigr)Q(g)+Q_*(f)\bigl(Q(g)-Q_*(g)\bigr),
+\]
+so for \(f,g\) of this kind
+\[
+\bigl\|Q(f)Q(g)-Q_*(f)Q_*(g)\bigr\|_{\mathrm{HS}}\le\bigl\|Q(f)-Q_*(f)\bigr\|_{\mathrm{HS}}\,\|g\|_A+\|F\|_A\,\bigl\|Q(g)-Q_*(g)\bigr\|_{\mathrm{HS}}.
+\]
+For a Weyl pair the same bounds hold for \(Q_{\alpha,n}\) and the conjugated frozen model \(U_{\alpha,n}Q_*(h(\cdot+\delta))U_{\alpha,n}^{-1}\), with \(f\) and \(g\) replaced by their translates.
+On the windows of the frozen model, \(f\circ M=\Phi(R(y-y_*))\) and \(g\circ M=\Psi(R(y-y_*))\) with profiles as in the preceding paragraph, the coordinates \(u=R(y-y_*)\) turn \(\phi\) into
+\[
+\phi_\sigma(u)=\bigl(u_\zeta,\;(1+\sigma\mathrm e^{\mathrm i\vartheta_*}\bar u_\zeta)\,u_p\bigr),
+\]
+with \(\vartheta_*\) the polar angle of \(\zeta_*\), so that, for fixed profiles, the norms below depend on \(\ell\), \(r_*\), \(s\), \(t\) and \(p_*\) only through \(\varepsilon\), \(\sigma\) and \(\vartheta_*\).
+With \(n_\Phi=\||u_p|\nabla_{u_p}\Phi\|_{L^2}\) and \(n_\Psi\) likewise,
+\[
+\bigl\|Q(f)Q(g)-Q_*(f)Q_*(g)\bigr\|_{\mathrm{HS}}\le\sigma\,\kappa(\sigma)^{1/2}L_\sigma\,\|Q_*(g)\|_{\mathrm{HS}},
+\]
+where
+\[
+L_\sigma=\frac{\|\Psi\circ\phi_\sigma\|_A\,n_\Phi+\|\Phi\|_A\,n_\Psi}{\|\Psi\|_{L^2}},
+\]
+and the bound of the preceding paragraph, applied to the symbols \(f\circ M\circ x^{-1}\) and \(g\circ M\circ x^{-1}\), adds the frozen truncation:
+\[
+\Bigl\|Q(f)Q(g)-\sum_{n<N}Q_*\bigl(B^*_n(f,g)\bigr)\Bigr\|_{\mathrm{HS}}\le\bigl(\sigma\,\kappa(\sigma)^{1/2}L_\sigma+K_N\varepsilon^N\bigr)\,\|Q_*(g)\|_{\mathrm{HS}}.
+\]
+Relative to \(\|Q_*(g)\|_{\mathrm{HS}}\), the chart products of window symbols are therefore the frozen Moyal products at \(\Theta(x_*)\) up to the first power of \(s/r_*\) and the \(N\)-th power of \((4\mathcal N)^{-1/2}\), with no smallness of \(\ell\) assumed.
+The first power is attained in the comparison of \(Q(f)\) with \(Q_*(f)\): the limit \((\mathrm e^{\mathrm i\vartheta_*}\bar u_\zeta u_p)\cdot\nabla_{u_p}\Phi\) of \((\Phi\circ\phi_\sigma-\Phi)/\sigma\) as \(\sigma\to0\) vanishes only for \(\Phi=0\), since off a line of \(u_\zeta\) the field \(u_p\mapsto\mathrm e^{\mathrm i\vartheta_*}\bar u_\zeta u_p\) has a nonzero dilation part and a compactly supported function constant along its orbits vanishes.
+The chart products are closer to the chart quantization of the frozen products, whose defect for the coordinate symbols is the one recorded in the paragraph on the frozen local model.
+Since \(B_0(f,g)=fg=B^*_0(f,g)\), the symbol of \(Q(f)Q(g)-\sum_{n<N}Q(B^*_n(f,g))\) is the chart truncation remainder plus the differences \(B_n(f,g)-B^*_n(f,g)\) with \(1\le n<N\), and on the windows
+\[
+\Bigl\|Q(f)Q(g)-\sum_{n<N}Q\bigl(B^*_n(f,g)\bigr)\Bigr\|_{\mathrm{HS}}\le K^\sigma_N\varepsilon^N\|Q(g)\|_{\mathrm{HS}}+\sum_{1\le n<N}\varepsilon^n\,\frac{\|D_n\|_{L^2}}{\|\Psi\|_{L^2}}\,\|Q_*(g)\|_{\mathrm{HS}},
+\]
+where \(K^\sigma_N\) is \(K_N\) for the profiles \(\Phi\circ\phi_\sigma\) and \(\Psi\circ\phi_\sigma\), to which its scaling argument applies since \(f\circ x=(\Phi\circ\phi_\sigma)(R(y-y_*))\), and \(D_n=B^1_n(\Phi\circ\phi_\sigma,\Psi\circ\phi_\sigma)-B^1_n(\Phi,\Psi)\circ\phi_\sigma\), with \(B^1_n\) the order-\(n\) term of the Moyal product of unit bivector in \(u\).
+Each \(D_n\) vanishes at \(\sigma=0\).
+For \(n=1\), the bivector of the pair transported by \(\phi\) differs from it only in the mixed blocks, by multiplication with \(\bar\zeta/\bar\zeta_*-1\) and its transpose, so that
+\[
+D_1=\tfrac{\mathrm i}{2}\bigl(\Gamma\nabla_{u_\zeta}\Phi\cdot\nabla_{u_p}\Psi-\nabla_{u_p}\Phi\cdot\Gamma\nabla_{u_\zeta}\Psi\bigr)\circ\phi_\sigma,\qquad \Gamma=\sigma\mathrm e^{\mathrm i\vartheta_*}\bar u_\zeta,
+\]
+with \(\Gamma\) the matrix of this multiplication on \(\mathbb R^2=\mathbb C\), and
+\[
+\|D_1\|_{L^2}\le\frac{\sigma}{2(1-\sigma)}\,\bigl\||\nabla_{u_\zeta}\Phi|\,|\nabla_{u_p}\Psi|+|\nabla_{u_p}\Phi|\,|\nabla_{u_\zeta}\Psi|\bigr\|_{L^2}.
+\]
+Relative to \(\|Q_*(g)\|_{\mathrm{HS}}\), the defect of the frozen products in the chart quantization is thus of order \(\varepsilon\sigma=\ell/t\) up to the truncation term, while the gap to the frozen model itself is of order \(\sigma\).
+These are exact identities, operator inequalities with explicit constants for symbols of compact support in the slab, and exact symbolic and numerical computations; they do not cover the coordinate symbols, which are not of compact support and whose recorded window norms these bounds do not reproduce, give no closed form for \(\|D_n\|_{L^2}\) with \(n\ge2\), degenerate as \(s\to r_*\), do not select the Weyl pair or the ordering datum, supply a continuum limit, treat fluctuations or identify the algebraically generated set with \(H_D\) or \(U_{\mathrm{ent}}\), and Problem~A remains OPEN, CRITICAL PATH and PROGRAMME CONDITIONAL.

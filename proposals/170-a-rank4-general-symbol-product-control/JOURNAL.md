@@ -1,0 +1,21 @@
+- 2026-12-05T17:06:12-05:00 START item 170 r1: reading inputs
+- read: CLAUDE.md, digest (CURRENT), appH L140-330, L644-760, L836-851, ch17 L372-393, ledger item 169, 169 r3, scout 20261205-1701
+- plan: (1) Fourier/twisted-convolution HS remainder lemma for chart Moyal truncation, all N, explicit constants;
+  (2) exact leaf Darboux frame Z_i,P_i vs D_k (P_i=-D_{i+1}/ell); (3) model-window corollary eps=ell r*/(s t)=1/(2 sqrt(trace weight)), uniform in centre;
+  (4) commutator: order-2 cancels for all smooth symbols -> O(eps^3); (5) C8 bundled: commutator symbol {f,g}+C_3 in L170 class -> pair invariant
+- 2026-12-05T17:13:42-05:00 frame170.py PASS=9 TEETH=3 (P_i=-D_{i+1}/ell; Z_i rational in D_k)
+- 2026-12-05T17:15:12-05:00 c8pair170.py PASS=5 TEETH=2 (C_3 pair invariant; symmetric shift O(ell^3), matches appH cubic formula on 96 pairs)
+- 2026-12-05T17:16:50-05:00 remainder170.py PASS=35 TEETH=2 worst ratio 0.3975; slopes 1,2,3. Next: payload decision + proposal
+- 2026-12-05T17:18:41-05:00 payload_src_r1.tex drafted (anchor: Missing step para of sec:status-A, unique)
+- 2026-12-05T17:21:05-05:00 scripts final: FRAME 15/0/3, C8 5/0/2, REM 39/0/2; outputs saved *.out
+- 2026-12-05T17:21:51-05:00 make170 OK: INS 8a3f2521 6518B, POST 55c33bc2 1055780B; running cert
+- 2026-12-05T17:22:58-05:00 CERT PASS (0 overfull, 497 pages, probes 1/1). Writing proposal-r1.md
+- 2026-12-05T17:25:29-05:00 proposal-r1.md written; INS 3b337a6b 6568B POST 38a63345; CERT PASS. DONE r1
+- 2026-12-05T17:39:25-05:00 START item 170 r2: reading review-r1
+- 2026-12-05T17:40:53-05:00 derive170_r2: 9 hunks applied once; payload_src_r2 037edd91 6703B
+- 2026-12-05T17:41:07-05:00 make170_r2 OK: INS 36c444d6 6755B POST a7e7a5a1 1056017B; running cert
+- 2026-12-05T17:42:43-05:00 CERT PASS r2 (0 overfull, 497 pp, probes 3/3); proposal-r2.md written. DONE r2
+- 2026-12-05T17:46:09-05:00 START item 170 r3: review-r2 one required minor (relative-to-HS insertion)
+- 2026-12-05T17:46:45-05:00 derive170_r3: G1 applied once; payload_src_r3 4f7d826c 6744B; make170_r3 OK INS cae9a588 6796B POST 352d3688 1056058B; running cert
+- 2026-12-05T17:47:04-05:00 CERT PASS r3 (0 overfull, 497 pp, probes 4/4)
+- 2026-12-05T17:47:56-05:00 proposal-r3.md written; INS cae9a588 6796B POST 352d3688 1056058B; CERT PASS. DONE r3

@@ -841,6 +841,334 @@ Assumption~\ref{ass:dictionary}, not an identification of the algebraically
 generated set with \(H_D\) or \(U_{\mathrm{ent}}\), without any selection of the
 ordering family, and it closes nothing in Problem~A.
 
+\paragraph{Remainder bounds for products of general symbols on the rank-\(4\) chart.}
+Keep the background, the chart \(x\), the pair \((\zeta,p)\), the set \(\Omega\), the Hilbert--Schmidt identity of the paragraph on the matrix trace and the fields \(D_k=\Theta_{kl}\partial_l\) of the paragraph on per-order vanishing, write \(y=(\zeta,p)\), and for symbols \(f,g\) on \(\Omega\) let \(B_n(f,g)\) be the order-\(n\) term of the Moyal series of the pair, applied to \(f\circ x\) and \(g\circ x\) and pushed forward by \(x\).
+Thus \(B_0(f,g)=fg\), \(B_1(f,g)=\tfrac{\mathrm i}{2}\{f,g\}\) with the bracket of \(\Theta\), and \(B_n(g,f)=(-1)^nB_n(f,g)\) for every \(n\).
+Let \(\partial_{\zeta_j}\) and \(\partial_{p_j}\) also denote the pushforwards to \(\Omega\) of the chart partials, put \(\partial^\beta=\partial_\zeta^{\beta_\zeta}\partial_p^{\beta_p}\) and \(\partial^{\beta'}=\partial_\zeta^{\beta_p}\partial_p^{\beta_\zeta}\) for a multi-index \(\beta=(\beta_\zeta,\beta_p)\), and let \(\|h\|_A\) be \((2\pi)^{-4}\) times the \(L^1\) norm of the Fourier transform \(a\mapsto\int h(x(y))\,\mathrm e^{-\mathrm ia\cdot y}\,\mathrm d^4y\) of \(h\circ x\), which bounds \(\sup|h|\) and the operator norm of \(Q(h)\).
+In Fourier variables the product of the pair is a twisted convolution with the phase \(\exp(-\tfrac{\mathrm i}{2}\sigma(a,b))\) of modulus one, where \(\sigma(a,b)=a_\zeta\cdot b_p-a_p\cdot b_\zeta\), and the order-\(n\) term is the order-\(n\) Taylor term of that phase.
+Since \(|\mathrm e^{\mathrm i\varphi}-\sum_{n<N}(\mathrm i\varphi)^n/n!|\le|\varphi|^N/N!\) for real \(\varphi\) and \(|\sigma(a,b)|\) is at most the sum of the products of the moduli of conjugate components, Young's inequality and the Hilbert--Schmidt identity give, for \(f,g\) smooth with compact support in \(\Omega\) and every \(N\ge1\),
+\[
+\Bigl\|Q(f)Q(g)-\sum_{n<N}Q\bigl(B_n(f,g)\bigr)\Bigr\|_{\mathrm{HS}}
+\le\frac{1}{2^N}\sum_{|\beta|=N}\frac{1}{\beta!}\,\|\partial^\beta f\|_A\,\bigl\|Q(\partial^{\beta'}g)\bigr\|_{\mathrm{HS}},
+\]
+and the same with the two factors exchanged on the right.
+The constants are explicit at every order, no smallness of \(\ell\) is assumed, and nothing depends on the base point.
+The derivatives are combinations of the fields \(D_k\): \(\partial_{p_j}=-D_{j+1}/\ell\) exactly, and with \(w=(x_0,x_1)\),
+\[
+c=x_0(x_2^2-x_3^2)+2x_1x_2x_3,\qquad c'=2x_0x_2x_3-x_1(x_2^2-x_3^2),
+\]
+\[
+\partial_{\zeta_1}=-\frac{x_2D_0+x_3D_1}{r^2}+\frac{c\,D_2+c'\,D_3}{r^4},\qquad
+\partial_{\zeta_2}=-\frac{x_3D_0-x_2D_1}{r^2}+\frac{c'\,D_2-c\,D_3}{r^4},
+\]
+so the coefficients of \((D_0,D_1)\) have norm \(1/r\) and those of \((D_2,D_3)\) norm \(|w|/r^2\).
+Equivalently, \(Q(\partial_{p_j}h)=(\mathrm i/\ell)[X_{j+1},Q(h)]\) and \(Q(\partial_{\zeta_j}h)=\mathrm i[p_j,Q(h)]\), with \(p_j\) the function of the matrices given on \(\zeta\neq0\) in the paragraph on the rank-\(4\) stationary point.
+With \(\Delta_\zeta=\partial_{\zeta_1}^2+\partial_{\zeta_2}^2\) and \(\Delta_p=(D_2^2+D_3^2)/\ell^2\), the Cauchy--Schwarz inequality in Fourier variables gives, for all \(\lambda,\mu>0\),
+\[
+\|h\|_A\le\frac{1}{2\lambda\mu}\,\bigl\|Q\bigl((1-\lambda^2\Delta_\zeta)(1-\mu^2\Delta_p)h\bigr)\bigr\|_{\mathrm{HS}},
+\]
+so the bound is a statement about Hilbert--Schmidt norms of derivatives along the fields \(D_k\) alone.
+It takes a uniform form on windows of the shape of the model window of the paragraph on the products remainder, centred at any base point.
+For a base point \(y_*\) with \(|\zeta_*|=r_*/\ell\), widths \(0<s<r_*\) and \(t>0\), and profiles \(\Phi,\Psi\) smooth with support in the product of two closed unit disks, put \(R=\operatorname{diag}(\ell/s,\ell/s,r_*/t,r_*/t)\) and
+\[
+f\circ x=\Phi\bigl(R(y-y_*)\bigr),\qquad g\circ x=\Psi\bigl(R(y-y_*)\bigr).
+\]
+Then \(f,g\) are smooth with compact support in \(\Omega\), and
+\[
+\Bigl\|Q(f)Q(g)-\sum_{n<N}Q\bigl(B_n(f,g)\bigr)\Bigr\|_{\mathrm{HS}}\le K_N\,\varepsilon^N\,\|Q(g)\|_{\mathrm{HS}},\qquad \varepsilon=\frac{\ell r_*}{st},
+\]
+where, with the norms of the profiles taken in the Euclidean coordinates of \(\mathbb R^4\),
+\[
+K_N=\frac{1}{2^N}\sum_{|\beta|=N}\frac{1}{\beta!}\,\frac{\|\partial^\beta\Phi\|_A\,\|\partial^{\beta'}\Psi\|_{L^2}}{\|\Psi\|_{L^2}}.
+\]
+The constant \(K_N\) depends on the profiles and on \(N\) only, so the estimate is uniform over all base points of \(\Omega\), and \(\varepsilon=(4\mathcal N)^{-1/2}\), with \(\mathcal N=s^2t^2/(4\ell^2r_*^2)\) the trace weight of the model window: the bound on the error of the truncation at order \(N\), relative to \(\|Q(g)\|_{\mathrm{HS}}\), falls as the \(N\)-th power of the inverse square root of the number of states in the window.
+Because \(B_0\) and \(B_2\) are symmetric and \(|\sin u-u|\le|u|^3/6\), the commutator obeys
+\[
+\bigl\|[Q(f),Q(g)]-\mathrm iQ(\{f,g\})\bigr\|_{\mathrm{HS}}\le\frac14\sum_{|\beta|=3}\frac{1}{\beta!}\,\|\partial^\beta f\|_A\,\bigl\|Q(\partial^{\beta'}g)\bigr\|_{\mathrm{HS}},
+\]
+which is at most \(2K_3\varepsilon^3\|Q(g)\|_{\mathrm{HS}}\) on the model windows: the order-\(\Theta^2\) correction cancels in the commutator of any two smooth symbols, extending the per-order vanishing for the coordinate symbols to an explicit third-order error for general pairs.
+For a Weyl pair, \(Q_{\alpha,n}(h)=U_{\alpha,n}Q(h(\cdot+\delta))U_{\alpha,n}^{-1}\) gives the same bounds for \(Q_{\alpha,n}\) and its own order-\(n\) terms, with \(f\) and \(g\) replaced by their translates on the right.
+For polynomial symbols of degree at most \(2\) the pullbacks have degree at most \(4\), so the series stops and, on the Schwartz space, \(Q(f)Q(g)=Q(\sum_{n\le4}B_n(f,g))\) and \([Q(f),Q(g)]=\mathrm iQ(\{f,g\}+C_3)\) with \(C_3=-2\mathrm iB_3\), which is nonzero for some quadratic pairs, for example \(C_3(x_0^2,x_0x_2)=\tfrac32\ell^3x_2\).
+Here \(\{f,g\}+C_3\) has degree at most \(2\) in \((x_0,x_1)\), so by the paragraph on Weyl pairs every Weyl pair gives the same commutator symbol, while the symmetric part of the product symbol shifts by terms of order \(\ell^3\) and degree at most \(1\), for example by \(\tfrac12\alpha\ell^3\) for the pair \((x_0,x_0^2)\), as the cubic formula there requires.
+These are exact operator inequalities for smooth symbols of compact support in \(\Omega\), exact frame identities and exact symbolic computations; they control the products of the pair itself, not the frozen products of the preceding paragraphs, whose comparison with the chart products for general symbols is not treated, they do not select the Weyl pair or the ordering datum, supply a continuum limit, treat fluctuations or identify the algebraically generated set with \(H_D\) or \(U_{\mathrm{ent}}\), and Problem~A remains OPEN, CRITICAL PATH and PROGRAMME CONDITIONAL.
+
+\paragraph{Chart and frozen products of general symbols on the rank-\(4\) chart.}
+Keep the background, the chart \(x\), the pair \((\zeta,p)\), the base point \(y_*=(\zeta_*,p_*)\), the frozen map \(M\), the frozen model \(Q_*(h)=W(h\circ M)\) and the components \(N_k\) of the paragraphs on the products remainder and on the frozen local model, and the Hilbert--Schmidt identity, the norm \(\|\cdot\|_A\), the terms \(B_n\), the matrix \(R\), the profiles, \(K_N\) and \(\varepsilon\) of the preceding paragraph.
+Write \(\|H\|_A\) also for functions \(H\) of \(y\), so that \(\|h\|_A=\|h\circ x\|_A\), and let \(B^*_n(f,g)\) be the order-\(n\) term of the Moyal product at the constant bivector \(\Theta(x_*)\), so that \(B^*_n(f,g)\circ M\) is the order-\(n\) term of the pair applied to \(f\circ M\) and \(g\circ M\).
+Read \(\zeta\), \(p\), \(w=x_0+\mathrm ix_1\) and \(z=x_2+\mathrm ix_3\) as complex numbers.
+Then the chart is \(w=-\ell\zeta\bar p\), \(z=-\ell\zeta\), and exactly
+\[
+x=M\circ\phi,\qquad \phi(\zeta,p)=\Bigl(\zeta,\;p_*+\frac{\bar\zeta}{\bar\zeta_*}\,(p-p_*)\Bigr),
+\]
+while \(z\circ M=z\): the chart is the frozen map composed with a rotation and dilation of the momenta about \(p_*\) by the factor \(\bar\zeta/\bar\zeta_*\).
+Hence, with \(F=f\circ M\), one has \(Q(f)=W(F\circ\phi)\) and \(Q_*(f)=W(F)\), and \(Q(x_k)-Q_*(x_k)=N_k\) for the coordinate symbols.
+Fix \(0<s<r_*\), put \(\sigma=s/r_*\) and \(\gamma(\sigma)=(3-3\sigma+\sigma^2)/(3(1-\sigma)^3)\), and let \(f\) be continuously differentiable with compact support in the slab \(|z-z_*|\le s\).
+On that slab \(|\bar\zeta/\bar\zeta_*-1|\le\sigma\), and the factor \(1+\tau(\bar\zeta/\bar\zeta_*-1)\) has modulus at least \(1-\tau\sigma\) for \(0\le\tau\le1\).
+The Cauchy--Schwarz inequality along the segment joining \(F\) to \(F\circ\phi\), the change of variables in \(p\) and the Hilbert--Schmidt identity therefore give
+\[
+\bigl\|Q(f)-Q_*(f)\bigr\|_{\mathrm{HS}}\le\frac{\sigma\,\gamma(\sigma)^{1/2}}{2\pi}\,\bigl\||p-p_*|\,\nabla_pF\bigr\|_{L^2},
+\]
+with the \(L^2\) norm in \(\mathrm d^4y\), and the same with \(F\) replaced by \(f\circ x\) and \(\sigma\gamma(\sigma)^{1/2}\) by \(\sigma(1+\sigma)\gamma(\sigma)^{1/2}\); in that form \(\nabla_p(f\circ x)\) is the symbol of the commutators \(Q(\partial_{p_j}f)=(\mathrm i/\ell)[X_{j+1},Q(f)]\) of the preceding paragraph.
+The telescoping identity of the paragraph on the products remainder reads
+\[
+Q(f)Q(g)-Q_*(f)Q_*(g)=\bigl(Q(f)-Q_*(f)\bigr)Q(g)+Q_*(f)\bigl(Q(g)-Q_*(g)\bigr),
+\]
+so for \(f,g\) of this kind
+\[
+\bigl\|Q(f)Q(g)-Q_*(f)Q_*(g)\bigr\|_{\mathrm{HS}}\le\bigl\|Q(f)-Q_*(f)\bigr\|_{\mathrm{HS}}\,\|g\|_A+\|F\|_A\,\bigl\|Q(g)-Q_*(g)\bigr\|_{\mathrm{HS}}.
+\]
+For a Weyl pair the same bounds hold for \(Q_{\alpha,n}\) and the conjugated frozen model \(U_{\alpha,n}Q_*(h(\cdot+\delta))U_{\alpha,n}^{-1}\), with \(f\) and \(g\) replaced by their translates.
+On the windows of the frozen model, \(f\circ M=\Phi(R(y-y_*))\) and \(g\circ M=\Psi(R(y-y_*))\) with profiles as in the preceding paragraph, the coordinates \(u=R(y-y_*)\) turn \(\phi\) into
+\[
+\phi_\sigma(u)=\bigl(u_\zeta,\;(1+\sigma\mathrm e^{\mathrm i\vartheta_*}\bar u_\zeta)\,u_p\bigr),
+\]
+with \(\vartheta_*\) the polar angle of \(\zeta_*\), so that, for fixed profiles, the norms below depend on \(\ell\), \(r_*\), \(s\), \(t\) and \(p_*\) only through \(\varepsilon\), \(\sigma\) and \(\vartheta_*\).
+With \(n_\Phi=\||u_p|\nabla_{u_p}\Phi\|_{L^2}\) and \(n_\Psi\) likewise,
+\[
+\bigl\|Q(f)Q(g)-Q_*(f)Q_*(g)\bigr\|_{\mathrm{HS}}\le\sigma\,\gamma(\sigma)^{1/2}L_\sigma\,\|Q_*(g)\|_{\mathrm{HS}},
+\]
+where
+\[
+L_\sigma=\frac{\|\Psi\circ\phi_\sigma\|_A\,n_\Phi+\|\Phi\|_A\,n_\Psi}{\|\Psi\|_{L^2}},
+\]
+and the bound of the preceding paragraph, applied to the symbols \(f\circ M\circ x^{-1}\) and \(g\circ M\circ x^{-1}\), adds the frozen truncation:
+\[
+\Bigl\|Q(f)Q(g)-\sum_{n<N}Q_*\bigl(B^*_n(f,g)\bigr)\Bigr\|_{\mathrm{HS}}\le\bigl(\sigma\,\gamma(\sigma)^{1/2}L_\sigma+K_N\varepsilon^N\bigr)\,\|Q_*(g)\|_{\mathrm{HS}}.
+\]
+Relative to \(\|Q_*(g)\|_{\mathrm{HS}}\), the chart products of window symbols are therefore the frozen Moyal products at \(\Theta(x_*)\) up to the first power of \(s/r_*\) and the \(N\)-th power of \((4\mathcal N)^{-1/2}\), with no smallness of \(\ell\) assumed.
+The first power is attained in the comparison of \(Q(f)\) with \(Q_*(f)\): the limit \((\mathrm e^{\mathrm i\vartheta_*}\bar u_\zeta u_p)\cdot\nabla_{u_p}\Phi\) of \((\Phi\circ\phi_\sigma-\Phi)/\sigma\) as \(\sigma\to0\) vanishes only for \(\Phi=0\), since off a line of \(u_\zeta\) the field \(u_p\mapsto\mathrm e^{\mathrm i\vartheta_*}\bar u_\zeta u_p\) has a nonzero dilation part and a compactly supported function constant along its orbits vanishes.
+The chart products can also be compared with the chart quantization of the frozen products, whose defect for the coordinate symbols is the one recorded in the paragraph on the frozen local model.
+Since \(B_0(f,g)=fg=B^*_0(f,g)\), the symbol of \(Q(f)Q(g)-\sum_{n<N}Q(B^*_n(f,g))\) is the chart truncation remainder plus the differences \(B_n(f,g)-B^*_n(f,g)\) with \(1\le n<N\), and on the windows
+\[
+\Bigl\|Q(f)Q(g)-\sum_{n<N}Q\bigl(B^*_n(f,g)\bigr)\Bigr\|_{\mathrm{HS}}\le K^\sigma_N\varepsilon^N\|Q(g)\|_{\mathrm{HS}}+\sum_{1\le n<N}\varepsilon^n\,\frac{\|\mathcal D_n\|_{L^2}}{\|\Psi\|_{L^2}}\,\|Q_*(g)\|_{\mathrm{HS}},
+\]
+where \(K^\sigma_N\) is \(K_N\) for the profiles \(\Phi\circ\phi_\sigma\) and \(\Psi\circ\phi_\sigma\), to which its scaling argument applies since \(f\circ x=(\Phi\circ\phi_\sigma)(R(y-y_*))\), and \(\mathcal D_n\) is \(B^1_n(\Phi\circ\phi_\sigma,\Psi\circ\phi_\sigma)-B^1_n(\Phi,\Psi)\circ\phi_\sigma\), with \(B^1_n\) the order-\(n\) term of the Moyal product of unit bivector in \(u\).
+Each \(\mathcal D_n\) vanishes at \(\sigma=0\).
+For \(n=1\), the bivector of the pair transported by \(\phi\) differs from it only in the mixed blocks, by multiplication with \(\bar\zeta/\bar\zeta_*-1\) and its transpose, so that
+\[
+\mathcal D_1=\tfrac{\mathrm i}{2}\bigl(\Gamma\nabla_{u_\zeta}\Phi\cdot\nabla_{u_p}\Psi-\nabla_{u_p}\Phi\cdot\Gamma\nabla_{u_\zeta}\Psi\bigr)\circ\phi_\sigma,\qquad \Gamma=\sigma\mathrm e^{\mathrm i\vartheta_*}\bar u_\zeta,
+\]
+with \(\Gamma\) the matrix of this multiplication on \(\mathbb R^2=\mathbb C\), and
+\[
+\|\mathcal D_1\|_{L^2}\le\frac{\sigma}{2(1-\sigma)}\,\bigl\||\nabla_{u_\zeta}\Phi|\,|\nabla_{u_p}\Psi|+|\nabla_{u_p}\Phi|\,|\nabla_{u_\zeta}\Psi|\bigr\|_{L^2}.
+\]
+Relative to \(\|Q_*(g)\|_{\mathrm{HS}}\), the defect of the frozen products in the chart quantization is thus at most of order \(\varepsilon\sigma=\ell/t\) up to the truncation term, while the gap to the frozen model itself is at most of order \(\sigma\).
+These are exact identities, operator inequalities with explicit constants for symbols of compact support in the slab, and exact symbolic and numerical computations; they do not cover the coordinate symbols, which are not of compact support and whose recorded window norms these bounds do not reproduce, give no closed form for \(\|\mathcal D_n\|_{L^2}\) with \(n\ge2\), degenerate as \(s\to r_*\), do not select the Weyl pair or the ordering datum, supply a continuum limit, treat fluctuations or identify the algebraically generated set with \(H_D\) or \(U_{\mathrm{ent}}\), and it closes nothing in Problem~A.
+
+\paragraph{Localized coordinate symbols and the recorded window norms on the rank-\(4\) chart.}
+Keep the background, the chart \(x\), the pair \((\zeta,p)\), the base point \(y_*\), the frozen map \(M\), the models \(Q\) and \(Q_*\), the pair \(Y_k=W(a_k)\), the components \(N_k\) and \(x^{(2)}_k\), the symbols \(r_{kl}\), the Hilbert--Schmidt identity, the chart partials \(\partial_{\zeta_j},\partial_{p_j}\), the fields \(D_k\), the matrix \(R\), \(\varepsilon\) and \(\sigma\) of the preceding paragraphs, read the terms \(B_n\) on functions of \(y\), and let \(\chi\) be real, smooth and compactly supported in \(\Omega\).
+Each \(x_k\circ x\) has degree at most \(2\) in \(y\), so the Moyal series of \(x_k\) with \(\chi\) stops at second order, and exactly
+\[
+X_kQ(\chi)=Q\bigl(\chi x_k+\tfrac{\mathrm i}{2}D_k\chi+B_2(x_k,\chi)\bigr),\qquad
+Y_kQ_*(\chi)=Q_*\bigl(\chi x_k+\tfrac{\mathrm i}{2}\Theta_{kl}(x_*)\,\partial_l\chi\bigr),
+\]
+with \(B_2(x_2,\chi)=B_2(x_3,\chi)=0\) and
+\[
+B_2(x_0,\chi)=-\tfrac{\ell}{4}\bigl(\partial_{\zeta_1}\partial_{p_1}+\partial_{\zeta_2}\partial_{p_2}\bigr)\chi,\qquad
+B_2(x_1,\chi)=-\tfrac{\ell}{4}\bigl(\partial_{\zeta_1}\partial_{p_2}-\partial_{\zeta_2}\partial_{p_1}\bigr)\chi .
+\]
+The localized coordinate symbols are therefore functions of the matrices and of \(Q(\chi)\):
+\[
+Q(\chi x_k)=\tfrac12\bigl(X_kQ(\chi)+Q(\chi)X_k\bigr)-Q\bigl(B_2(x_k,\chi)\bigr),
+\]
+where \(Q(B_2(x_0,\chi))=\tfrac14\sum_j[p_j,[X_{j+1},Q(\chi)]]\) and \(Q(B_2(x_1,\chi))=\tfrac14\bigl([p_1,[X_3,Q(\chi)]]-[p_2,[X_2,Q(\chi)]]\bigr)\) by the commutator forms of the chart partials, while \(Q_*(\chi x_k)=\tfrac12(Y_kQ_*(\chi)+Q_*(\chi)Y_k)\).
+The symbols \(\chi x_k\) are smooth with compact support in \(\Omega\), so the bounds of the two preceding paragraphs apply to them, but they do not isolate the recorded components: for \(k=2,3\) the symbol \(x_k\) is affine on the chart and \(N_k=0\), while
+\[
+Q(\chi x_k)-Q_*(\chi x_k)=\tfrac12\Bigl(X_k\bigl(Q(\chi)-Q_*(\chi)\bigr)+\bigl(Q(\chi)-Q_*(\chi)\bigr)X_k\Bigr)
+\]
+is the change of localizer alone, with the symbol \(x_k\) times \(\chi\circ x-\chi\circ M\); on the windows of the frozen model of the preceding paragraph, relative to \(\|Q_*(\chi x_k)\|_{\mathrm{HS}}\), it is of exact first order in \(\sigma\) for every nonzero profile, by the first-order attainment there, since the affine factor vanishes only on a null set.
+
+The recorded window norms are recovered with one localizer on both sides.
+For a polynomial \(P\) of degree \(d\) in \(y\), \(W(P)Q(\chi)=W\bigl(\sum_{n\le d}B_n(P,\chi\circ x)\bigr)\) exactly, a Hilbert--Schmidt operator with compactly supported symbol; in particular \((X_kX_l-Y_kY_l)Q(\chi)\) has the symbol \(\sum_{n\le4}B_n(r_{kl},\chi\circ x)\), and \(N_kQ(\chi)\) the symbol \(\sum_{n\le2}B_n(x^{(2)}_k,\chi\circ x)\).
+Write \(h=\chi\circ x\), \(B_{\ge m}=\sum_{m\le n\le d}B_n(P,h)\), and \(P=P_{\mathrm r}+\mathrm iP_{\mathrm i}\) with \(P_{\mathrm r},P_{\mathrm i}\) real.
+The first-order cross term is a total derivative up to \(-\{P_{\mathrm r},P_{\mathrm i}\}h^2\), with the bracket of the pair, so that exactly
+\[
+\begin{aligned}
+\bigl\|W(P)Q(\chi)\bigr\|_{\mathrm{HS}}^2&=\bigl\|W(Ph)\bigr\|_{\mathrm{HS}}^2+\Xi_P+\bigl\|W(B_{\ge1})\bigr\|_{\mathrm{HS}}^2\\
+&\quad+2\operatorname{Re}\bigl\langle W(Ph),W(B_{\ge2})\bigr\rangle_{\mathrm{HS}},\\
+\Xi_P&=-\frac{1}{(2\pi)^2}\int\{P_{\mathrm r},P_{\mathrm i}\}\,h^2\,\mathrm d^4y,
+\end{aligned}
+\]
+and \(\Xi_P=0\) for real \(P\).
+At the frame \(p_*=0\), \(\zeta_*=(r_*/\ell,0)\) of the paragraph on exact coordinate-window values, let \(\mathcal W_{s,t}\) be the coordinate window \(|z-z_*|\le s\), \(|w-w_*|\le t\) in \(\Omega\), let \(\mathcal G_P(s,t)\) be \((2\pi)^{-2}\) times the integral of \(|P|^2\) over \(x^{-1}(\mathcal W_{s,t})\) against \(\mathrm d^4y\), and let \(\mathcal G^*_P(s,t)\) be the same over the model window \(|v_\zeta|\le s/\ell\), \(|v_p|\le t/r_*\), which is the preimage of \(\mathcal W_{s,t}\) under \(M\).
+For \(P=r_{00}\), \(r_{02}\), \(a_0\), the constant defect \(\ell^2/2\) and the drift of \(\Theta\) these are the recorded closed forms of that paragraph and of the two before it.
+Let \(\Upsilon\) be smooth and nonincreasing with \(\Upsilon=1\) on \((-\infty,0]\) and \(\Upsilon=0\) on \([1,\infty)\), fix \(0<\varpi\le1\) with \((1+\varpi)s<r_*\), put \(s'=(1+\varpi)s\), \(t'=(1+\varpi)t\) and
+\[
+\chi=\Upsilon\Bigl(\frac{|z-z_*|/s-1}{\varpi}\Bigr)\,\Upsilon\Bigl(\frac{|w-w_*|/t-1}{\varpi}\Bigr).
+\]
+Then \(h\) is \(1\) on \(x^{-1}(\mathcal W_{s,t})\) and vanishes off \(x^{-1}(\mathcal W_{s',t'})\), and exactly
+\[
+\bigl\|W(Ph)\bigr\|_{\mathrm{HS}}^2=\overline{\mathcal G}_P:=\iint\mathcal G_P(S,T)\,\mathrm d\mu_s(S)\,\mathrm d\mu_t(T),
+\]
+with \(\mu_s\) the probability measure \(-\mathrm d\bigl(\Upsilon((S/s-1)/\varpi)^2\bigr)\) on \([s,s']\) and \(\mu_t\) likewise: an average of the recorded window values, between \(\mathcal G_P(s,t)\) and \(\mathcal G_P(s',t')\).
+Every \(B_n(P,h)\) with \(n\ge1\) vanishes where \(h\) is locally constant, so the Cauchy--Schwarz inequality on the collar \(x^{-1}(\mathcal W_{s',t'}\setminus\mathcal W_{s,t})\) gives, with \(c_P=(\mathcal G_P(s',t')-\mathcal G_P(s,t))^{1/2}\),
+\[
+\begin{aligned}
+\Bigl|\bigl\|W(P)Q(\chi)\bigr\|_{\mathrm{HS}}^2-\overline{\mathcal G}_P-\Xi_P\Bigr|
+&\le2c_P\bigl\|W(B_{\ge2})\bigr\|_{\mathrm{HS}}\\
+&\quad+\bigl\|W(B_{\ge1})\bigr\|_{\mathrm{HS}}^2,
+\end{aligned}
+\]
+and the same with \(Q_*(\chi)\), \(\chi\circ M\) and \(\mathcal G^*_P\), since \(z\circ M=z\) and \(|w\circ M-w_*|=r_*|v_p|\) at the frame.
+In \(u=R(y-y_*)\), with \(\tilde P(u)=P(y)\) and \(\tilde h(u)=h(y)\), the collar terms are explicit:
+\[
+\bigl\|W(B_n(P,h))\bigr\|_{\mathrm{HS}}\le\frac{\varepsilon^{\,n-1}}{2^{n+1}\pi}\sum_{|\beta|=n}\frac{1}{\beta!}\,\sup\bigl|\partial^\beta\tilde P\bigr|\,\bigl\|\partial^{\beta'}\tilde h\bigr\|_{L^2},
+\]
+with the supremum over the collar, the \(L^2\) norm in \(\mathrm d^4u\) and
+\[
+\tilde h(u)=\Upsilon\bigl((|u_\zeta|-1)/\varpi\bigr)\,\Upsilon\bigl((|1+\sigma\bar u_\zeta|\,|u_p|-1)/\varpi\bigr),
+\]
+or the same with \(\sigma\) replaced by \(0\) for \(\chi\circ M\).
+Equivalence of norms on polynomials of degree at most \(d\) and \(\|\partial^\alpha\tilde h\|_{L^2}\le C\varpi^{1/2-|\alpha|}\) then give a constant \(C\), depending only on \(d\), \(\Upsilon\) and an upper bound \(\bar\sigma<1\) for \((1+\varpi)\sigma\), such that for every nonzero \(P\) of degree at most \(d\)
+\[
+\Bigl|\frac{\|W(P)Q(\chi)\|_{\mathrm{HS}}^2-\Xi_P}{\overline{\mathcal G}_P}-1\Bigr|\le C\,\frac{\varepsilon^2}{\varpi}\Bigl(1+\frac{\varepsilon}{\varpi}\Bigr)^{2d-2},
+\]
+with \(|\Xi_P|\le C\varepsilon\,\overline{\mathcal G}_P\) and \(\overline{\mathcal G}_P\le(1+C\varpi)\,\mathcal G_P(s,t)\), and the same for \(Q_*(\chi)\) and \(\mathcal G^*_P\).
+The recorded window values integrate the symbols of the unbounded operators \(X_0X_0-Y_0Y_0\), \(X_0X_2-Y_0Y_2\) and \(Y_0\) and of the frozen-model defects of the pairs \((0,0)\) and \((0,2)\); for \(N_k\) and the other pairs the values \(\mathcal G_P\) and \(\mathcal G^*_P\) are defined in the same way but not recorded in closed form.
+At a fixed collar width, the squared Hilbert--Schmidt norms of these operators localized by \(Q(\chi)\) are thus the profile averages of the coordinate-window values up to the explicit bracket term and a relative error of order \(\varepsilon^2=(4\mathcal N)^{-1}\), and those localized by \(Q_*(\chi)\) the averages of the model-window values; for \(\varepsilon\le\varpi\) the sharp values are reached, up to the same bracket term, to relative order \(\varpi+\varepsilon^2/\varpi\), of order \(\varepsilon\) at \(\varpi=\varepsilon\), and the bound degenerates as \(\varpi\to0\) at fixed \(\varepsilon\).
+The localizer has to match the window: the recorded ratio \(\Lambda_s/\lambda\) of the coordinate-window to the model-window value of the constant defect depends on \(\sigma\) alone and exceeds \(1\).
+These are exact operator identities at every base point, an exact layer-cake identity and two-sided bounds with explicit collar terms at the recorded frame, and uniform relative bounds whose constant is not computed; they do not treat base points off the frame for the window values, select the Weyl pair or the ordering datum, supply a continuum limit, treat fluctuations or identify the algebraically generated set with \(H_D\) or \(U_{\mathrm{ent}}\), and it closes nothing in Problem~A.
+
+\paragraph{Transcription of the Moyal terms into the fields \(D_k\) at every order on the rank-\(4\) chart.}
+Keep the background, the chart \(x\), the pair \((\zeta,p)\), the set \(\Omega\), the fields \(D_k\), the Hilbert--Schmidt identity, the norm \(\|\cdot\|_A\), the terms \(B_n\) and \(B^*_n\), the frozen map \(M\), the base point \(y_*\), the matrix \(R\), the profiles and \(\varepsilon\) of the preceding paragraphs, and read \(\zeta\), \(p\), \(w=x_0+\mathrm ix_1\) and \(z=x_2+\mathrm ix_3\) as complex numbers, so that \(w=-\ell\zeta\bar p\) and \(z=-\ell\zeta\).
+Put
+\[
+\mathsf Z=\tfrac12\bigl(\partial_{\zeta_1}-\mathrm i\partial_{\zeta_2}\bigr),\qquad
+\mathsf P=\tfrac12\bigl(\partial_{p_1}+\mathrm i\partial_{p_2}\bigr),\qquad
+D_w=D_0+\mathrm iD_1,\qquad D_z=D_2+\mathrm iD_3,
+\]
+and let \(\bar{\mathsf Z}\), \(\bar{\mathsf P}\), \(D_{\bar w}\) and \(D_{\bar z}\) be their complex conjugates, so that \(\partial_{\zeta_1}=\mathsf Z+\bar{\mathsf Z}\), \(\partial_{\zeta_2}=\mathrm i(\mathsf Z-\bar{\mathsf Z})\), \(\partial_{p_1}=\mathsf P+\bar{\mathsf P}\) and \(\partial_{p_2}=-\mathrm i(\mathsf P-\bar{\mathsf P})\).
+In the one-point coordinates \(D_w=\ell z(\partial_2-\mathrm i\partial_3)\) and \(D_z=-\ell z(\partial_0-\mathrm i\partial_1)\); hence \([D_w,D_z]=2\ell D_z\), the fields \(D_w,D_z\) commute with \(D_{\bar w},D_{\bar z}\) and annihilate \(\bar w\) and \(\bar z\), and \(D_w(w/z)=-2\ell\,w/z\).
+The first-order transcription of the paragraph on products of general symbols reads
+\[
+\mathsf P=-\frac{D_z}{2\ell},\qquad
+\mathsf Z=-\frac{1}{2z}\Bigl(D_w-\frac wz\,D_z\Bigr).
+\]
+Thus \(\zeta\mathsf Z=D_w/(2\ell)+\bar p\,\mathsf P\), where \(\zeta\mathsf Z\) and \(\bar p\,\mathsf P\) are commuting Euler fields, \(\zeta^m\mathsf Z^m\) is the falling product \(\prod_{0\le\iota<m}(\zeta\mathsf Z-\iota)\), and \(D_w(\bar p)=-2\ell\bar p\) moves the powers of \(\bar p=w/z\) to the left, so that for all integers \(m,m'\ge0\), exactly,
+\[
+\mathsf Z^m\mathsf P^{m'}=\Bigl(-\frac{\ell}{z}\Bigr)^{m}\sum_{j=0}^{m}\binom mj\Bigl(\frac wz\Bigr)^{j}\,
+\prod_{\iota=j}^{m-1}\Bigl(\frac{D_w}{2\ell}-\iota\Bigr)\Bigl(-\frac{D_z}{2\ell}\Bigr)^{j+m'},
+\]
+with the coefficients acting by multiplication on the left and the empty product equal to \(1\).
+The conjugate formula holds for \(\bar{\mathsf Z}^m\bar{\mathsf P}^{m'}\), and since the two families commute and do not act on each other's coefficients, every monomial in the four chart fields is the product of the two formulas.
+Every chart partial of every order, in particular every \(\partial^\beta\) of the paragraph on products of general symbols, is therefore a finite combination of words in the \(D_k\) whose coefficients are monomials in \(\ell/z\), \(w/z\) and their conjugates; words shorter than \(m+m'\) come only from expanding the products, and the moduli of the coefficients of the product over \(\iota\), as a polynomial in \(D_w/(2\ell)\), sum to \(m!/j!\).
+The Moyal terms are, in these fields,
+\[
+B_n(f,g)=\mathrm i^n\!\!\sum_{m_1+m_2+m_3+m_4=n}\!\frac{(-1)^{m_3+m_4}}{m_1!\,m_2!\,m_3!\,m_4!}\,
+\bigl(\mathsf Z^{m_1}\bar{\mathsf Z}^{m_2}\mathsf P^{m_3}\bar{\mathsf P}^{m_4}f\bigr)
+\bigl(\mathsf P^{m_1}\bar{\mathsf P}^{m_2}\mathsf Z^{m_3}\bar{\mathsf Z}^{m_4}g\bigr),
+\]
+so the transcription writes each \(B_n\) as an explicit bidifferential operator in the \(D_k\).
+With \(\Theta^{-1}\) the inverse matrix of \(\Theta_{kl}\) on \(\Omega\), one has \(B_1(f,g)=-\tfrac{\mathrm i}{2}(\Theta^{-1})_{kl}\,D_kf\,D_lg\) exactly, and, with the coefficients on the left, \(B_n\) differs from
+\[
+\frac{1}{n!}\Bigl(-\frac{\mathrm i}{2}\,(\Theta^{-1})_{kl}\,D_k\otimes D_l\Bigr)^{n}
+\]
+by words with fewer than \(n\) fields on at least one factor, all given explicitly by the formulas above.
+In the paragraph on matrix-side selection, read with \((\zeta,p)\) and its constant bivector as the ambient coordinates and \(x\) as the leaf coordinates, the local diffeomorphism is the inverse of the chart, the Jacobian of its inverse is \(\partial x_a/\partial y_I\), and the second-jet tensor \(\partial^2x_a/\partial y_I\partial y_K\) is constant, nonzero only for \(a=0,1\), with entries \(\pm\ell\); by the chain rule the matrix-selected correction there is \(B_2\) on this chart.
+For one coordinate factor the transcription gives, with \(\chi\) as in the preceding paragraph,
+\[
+B_2(x_0,\chi)+\mathrm iB_2(x_1,\chi)=-\ell\,\mathsf Z\mathsf P\chi=-\frac{1}{4z}\Bigl(D_w-\frac wz\,D_z\Bigr)D_z\chi .
+\]
+Under \(M\) the fields \(\mathsf Z\) and \(\mathsf P\) become the constant fields obtained by freezing the coefficients at \(x_*\) and replacing \(D_k\) by \(D^*_k=\Theta_{kl}(x_*)\,\partial_l\); these commute, so \(B^*_n\) is given by the same formulas with the product over \(\iota\) replaced by \((D^*_w/(2\ell))^{m-j}\).
+The chart and frozen terms thus differ at every order only by the drift of \(\ell/z\) and \(w/z\), by the shorter words, and by the replacement of \(D^*_k\) by \(D_k\).
+Since \(Q(D_kh)=-\mathrm i[X_k,Q(h)]\) and the Hilbert--Schmidt norm of \(Q(h)\) is an \(L^2\) norm of \(h\), for \(h\) smooth with compact support in \(\Omega\), and with suprema taken over that support,
+\[
+\bigl\|Q(\mathsf Z^m\mathsf P^{m'}h)\bigr\|_{\mathrm{HS}}\le\sum_{j=0}^{m}\binom mj\frac{m!}{j!}\,
+\frac{\sup|\ell/z|^{m}\,\sup|w/z|^{j}}{(2\ell)^{j+m'}}\,\mathcal K_j(h),
+\]
+where \(X_w=X_0+\mathrm iX_1\), \(X_z=X_2+\mathrm iX_3\) and
+\[
+\mathcal K_j(h)=\max_{0\le\iota\le m-j}\,(2\ell)^{-\iota}\,
+\bigl\|(\operatorname{ad}X_w)^{\iota}(\operatorname{ad}X_z)^{j+m'}Q(h)\bigr\|_{\mathrm{HS}};
+\]
+the same holds with conjugates, and for a mixed monomial with the two sums multiplied.
+On a coordinate window \(\mathcal W_{s',t'}\) of the preceding paragraph, or any coordinate window \(|z-z_*|\le s'\), \(|w-w_*|\le t'\) with widths \(s'<r_*\) and \(t'\), the suprema are at most \(\ell/(r_*-s')\) and \((|w_*|+t')/(r_*-s')\).
+The truncation bound of the paragraph on products of general symbols has a form in these fields: since \(|\sigma(a,b)|\) is at most \(|a_\zeta||b_p|+|a_p||b_\zeta|\) and \(\mathsf Z\), \(\mathsf P\) have Fourier multipliers of moduli \(|a_\zeta|/2\) and \(|a_p|/2\), the same steps give, for \(f,g\) smooth with compact support in \(\Omega\) and every \(N\ge1\),
+\[
+\Bigl\|Q(f)Q(g)-\sum_{n<N}Q\bigl(B_n(f,g)\bigr)\Bigr\|_{\mathrm{HS}}
+\le2^N\sum_{q=0}^{N}\frac{\|\mathsf Z^q\mathsf P^{N-q}f\|_A\,\bigl\|Q(\mathsf P^q\mathsf Z^{N-q}g)\bigr\|_{\mathrm{HS}}}{q!\,(N-q)!},
+\]
+and the same with any factor \(\mathsf Z\) or \(\mathsf P\) replaced by its conjugate.
+On the windows of that paragraph \(\mathsf Z\) and \(\mathsf P\) scale as \(\ell/s\) and \(r_*/t\), so the right-hand side is \(K^{\mathbb C}_N\varepsilon^N\|Q(g)\|_{\mathrm{HS}}\), where \(K^{\mathbb C}_N\) is the right-hand side with \(f,g\) replaced by \(\Phi,\Psi\), the fields by their analogues in \(u\) and \(\|Q(\cdot)\|_{\mathrm{HS}}\) by \(\|\cdot\|_{L^2}/\|\Psi\|_{L^2}\).
+Since \(\Delta_\zeta=4\mathsf Z\bar{\mathsf Z}\) and \(\Delta_p=4\mathsf P\bar{\mathsf P}\), the Cauchy--Schwarz bound for \(\|\cdot\|_A\) there bounds every factor on the right by the window form above, so the error of the truncation at each order is controlled by Hilbert--Schmidt norms of nested commutators of \(Q(f)\) and \(Q(g)\) with \(X_0\pm\mathrm iX_1\) and \(X_2\pm\mathrm iX_3\), with explicit coefficients.
+These are exact identities of differential operators at every order, exact operator inequalities with explicit constants for symbols of compact support in \(\Omega\), and exact symbolic and numerical computations; they do not compute the norms of the shorter words for given profiles, give no closed form for \(\|\mathcal D_n\|_{L^2}\) with \(n\ge2\), degenerate as \(s'\to r_*\), do not select the Weyl pair or the ordering datum, supply a continuum limit, treat fluctuations or identify the algebraically generated set with \(H_D\) or \(U_{\mathrm{ent}}\), and it closes nothing in Problem~A.
+
+\paragraph{Duflo--Moore operator and modular flows of the rank-\(4\) representation.}
+Keep the background, the realization on \(\mathcal H=L^2(\mathbb R^2)\), the Weyl pairs, the unitaries \(U_{\alpha,n}\), the maps \(Q_{\alpha,n}\), the trace, the density \(\rho\) and the set \(\Omega\) of the preceding paragraphs, and read \(\zeta=\zeta_1+\mathrm i\zeta_2\) as a complex number.
+Since \(e^{2\pi\mathrm iX_1/\ell}=1\), the unitary groups generated by the \(X_k\) form a representation \(\pi\) of the group \(G_\pi\) of pairs \((b,a)\in\mathbb C\times\mathbb C^{\times}\) with product \((b,a)(b',a')=(b+\bar ab',aa')\), given by
+\[
+\bigl(\pi(b,a)\psi\bigr)(\zeta)=|a|\,e^{\mathrm i\operatorname{Re}(\bar b\zeta)}\,\psi(a\zeta),
+\]
+which is irreducible by the paragraph on Weyl pairs; \(e^{sE_0}=\pi(0,e^s)\).
+The measure \(\mathrm d^2b\,\mathrm d^2a/|a|^4\) is a left Haar measure, and the modular function is \(\Delta_G(b,a)=|a|^{-2}\), so that \(\Delta_G(e^{sE_0})=e^{-s\operatorname{tr}\operatorname{ad}E_0}\).
+For \(\psi_1,\psi_2\in\mathcal H\), the Plancherel theorem in \(b\) and the substitution \(u=a\zeta\) give
+\[
+\int_{G_\pi}\bigl|\langle\pi(g)\psi_1,\psi_2\rangle\bigr|^2\,\mathrm dg=\|\psi_2\|^2\,\|\mathcal C\psi_1\|^2,
+\qquad
+\mathcal C=\frac{2\pi}{|\zeta|}=2\pi\ell\,\bigl(X_2^2+X_3^2\bigr)^{-1/2},
+\]
+both sides being finite, for \(\psi_2\neq0\), exactly when \(\psi_1\) lies in the domain of \(\mathcal C\).
+A positive self-adjoint operator is fixed by its quadratic form, so, in the normalization fixed by this orthogonality relation and this Haar measure, \(\mathcal C\) is the operator called the Duflo--Moore operator of \(\pi\) in~\cite{Aniello2003}, and \(\mathcal C^{-2}\) is what~\cite{DufloMoore1976} call the formal degree of \(\pi\), as stated in~\cite{Aniello2003}.
+It is unbounded, commutes with \(X_2\) and \(X_3\), and obeys \(\pi(g)\,\mathcal C\,\pi(g)^*=\Delta_G(g)^{1/2}\,\mathcal C\).
+The same substitution gives \(\|\mathfrak f\|_{L^2(G_\pi)}=\|\pi(\mathfrak f)\,\mathcal C^{-1}\|_{\mathrm{HS}}\) for \(\mathfrak f\) continuous with compact support on \(G_\pi\), where \(\pi(\mathfrak f)=\int\mathfrak f(g)\,\pi(g)\,\mathrm dg\), so the weight \(\varphi_{\mathrm P}(T)=\operatorname{Tr}(\mathcal C^{-1}T\,\mathcal C^{-1})\) on positive operators is the Plancherel weight carried by \(\pi\); for other \(T\) it denotes the same trace whenever \(\mathcal C^{-1}T\,\mathcal C^{-1}\) is trace class, as it is for \(T=Q_{\alpha,n}(f)\) below.
+Its density relative to the trace is \(h_{\mathrm P}=\mathcal C^{-2}\).
+The entries \(\ell c_{kl}{}^mX_m\) of the operator bivector that enter its Pfaffian commute, and that Pfaffian is \(\operatorname{Pf}\hat\Theta=\ell^2(X_2^2+X_3^2)\).
+For \(f\) smooth with compact support in \(\Omega\), the diagonal of the Weyl kernel and the Jacobian of the chart give, for every Weyl pair,
+\[
+h_{\mathrm P}=\frac{\operatorname{Pf}\hat\Theta}{4\pi^2\ell^4},
+\qquad
+\varphi_{\mathrm P}\bigl(Q_{\alpha,n}(f)\bigr)=\frac{1}{(2\pi\ell)^4}\int_\Omega f\,\mathrm d^4x .
+\]
+The Plancherel weight is therefore the Lebesgue measure of the one-point coordinates, which the paragraph on the matrix trace shows is not closed, and the trace density \(\rho\) is that measure divided by \(\operatorname{Pf}\Theta\).
+The modular group of \(\varphi_{\mathrm P}\) is \(\sigma^{\mathrm P}_t=\operatorname{Ad}h_{\mathrm P}^{\mathrm it}\), and \(h_{\mathrm P}^{\mathrm it}=(2\pi)^{-2\mathrm it}\,U_{2t,0}\).
+Hence the flow lies in the family \(U_{\alpha,n}\), on its one-parameter subgroup \(n=0\), and, with \(e_0\) the unit vector of \(x_0\),
+\[
+\sigma^{\mathrm P}_t(X_0)=X_0+2\ell t,\qquad
+\sigma^{\mathrm P}_t(X_k)=X_k\ \ (k=1,2,3),\qquad
+\sigma^{\mathrm P}_t\bigl(\pi(g)\bigr)=\Delta_G(g)^{\mathrm it}\,\pi(g),
+\]
+\[
+\sigma^{\mathrm P}_t\bigl(Q_{\alpha,n}(f)\bigr)=Q_{\alpha+2t,n}\bigl(f(\cdot+2\ell t\,e_0)\bigr).
+\]
+For each \(n\), the line of maps \(Q_{\alpha,n}\) is thus a single orbit of the flow composed with translations of \(x_0\).
+On symbols of degree at most \(2\) in \((x_0,x_1)\) the flow is exactly that translation, which is the Hamiltonian flow of \(\ln\operatorname{Pf}\Theta\), since \(\{x_k,\ln\operatorname{Pf}\Theta\}=2\ell\,\delta_{k0}\).
+Because \(\partial_l\Theta_{kl}=\ell\operatorname{tr}\operatorname{ad}E_k\), one has \(\int_\Omega\{f,g\}\,\mathrm d^4x=-2\ell\int_\Omega g\,\partial_0f\,\mathrm d^4x\) for \(f,g\) of compact support, which is the first-order form of the KMS condition of \(\varphi_{\mathrm P}\).
+No Weyl-pair map is covariant under the flow beyond quadratic order: by the cubic formula of the paragraph on Weyl pairs,
+\[
+\sigma^{\mathrm P}_t\bigl(Q_{\alpha,n}(x_0^3)\bigr)-Q_{\alpha,n}\bigl((x_0+2\ell t)^3\bigr)=-\ell^3t .
+\]
+As a modular object of the whole irreducible algebra, \(\varphi_{\mathrm P}\) supplies no modular Hamiltonian of a region.
+The weight \(\varphi_{\mathrm P}\) is not a state, since \(\varphi_{\mathrm P}(1)=\infty\).
+No faithful normal state of the irreducible algebra has \(\sigma^{\mathrm P}\) as its modular group: \(\operatorname{Ad}\varrho^{\mathrm it}=\operatorname{Ad}h_{\mathrm P}^{\mathrm it}\) forces \(\varrho\) to be a positive multiple of \(h_{\mathrm P}\), which is not trace class.
+Its generator \(\ln h_{\mathrm P}\) is not in the span of the \(X_k\), acts on \(\pi(G_\pi)\) by the character \(\Delta_G^{\mathrm it}\) rather than by group elements, and on \(\Omega\) its flow is a translation with no fixed point.
+A half-sided structure is obtained instead from the matrix data without the weight.
+One has \([X_0,\ln h_{\mathrm P}]=2\mathrm i\ell\), so the dilation \(X_0\) is canonically conjugate to the Plancherel modular Hamiltonian \(-\ln h_{\mathrm P}\).
+Let \(\mathcal H_-\) be the spectral subspace of \(X_2\) for \((-\infty,0)\), that is \(\zeta_1>0\), which is the range of the projection \(P_{\pi/2}\) of the paragraph on rotation-covariant cuts; it is invariant under \(e^{sE_0}\), \(e^{bE_2}\) and \(e^{bE_3}\), but not under the rotation generated by \(X_1\).
+On \(\mathcal H_-\) the generator \(-X_2/\ell\) of \(e^{-\mathrm iaX_2/\ell}\) is positive, and
+\[
+e^{2\pi\mathrm itX_0/\ell}\,e^{-\mathrm iaX_2/\ell}\,e^{-2\pi\mathrm itX_0/\ell}=e^{-\mathrm i\,e^{-2\pi t}aX_2/\ell}.
+\]
+Let \(J_{\mathcal L}\) be complex conjugation of functions of \(\zeta\); by irreducibility it is, up to a phase, the only antiunitary with \(J_{\mathcal L}X_kJ_{\mathcal L}=-X_k\) for \(k=0,1\) and \(J_{\mathcal L}X_kJ_{\mathcal L}=X_k\) for \(k=2,3\).
+Let \(\mathcal L\subset\mathcal H_-\) be the closed real span of the functions
+\[
+\mathrm i\int_0^\infty f(\varsigma,\zeta_2/\zeta_1)\,e^{\mathrm i\varsigma\zeta_1}\,\mathrm d\varsigma\qquad(\zeta_1>0),
+\]
+with \(f\) real, smooth and compactly supported in \((0,\infty)\times\mathbb R\).
+Then \(\mathcal L\) is a standard subspace of \(\mathcal H_-\), with modular group \(\Delta_{\mathcal L}^{\mathrm it}=e^{2\pi\mathrm itX_0/\ell}\) and modular conjugation \(J_{\mathcal L}\), and \(e^{-\mathrm iaX_2/\ell}\mathcal L\subset\mathcal L\) for \(a\ge0\).
+Indeed, continuing \(e^{s}\psi(e^{s}\zeta)\) from \(s=0\) to \(s=\mathrm i\pi\) through the upper half-plane in \(\zeta_1\), where these functions are bounded and decay, gives \(J_{\mathcal L}\Delta_{\mathcal L}^{1/2}\psi=\psi\), because \(f\) is real.
+The operator \(J_{\mathcal L}\Delta_{\mathcal L}^{1/2}\) is a closed antilinear involution, since \(J_{\mathcal L}X_0J_{\mathcal L}=-X_0\), so \(\mathcal L\cap\mathrm i\mathcal L=\{0\}\).
+By the Paley--Wiener theorem \(\mathcal L+\mathrm i\mathcal L\) is dense in \(\mathcal H_-\).
+It is invariant under the dilations \(e^{2\pi\mathrm itX_0/\ell}\), hence a core for \(\Delta_{\mathcal L}^{1/2}\), so \(\mathcal L\) is the whole fixed space of that involution.
+Finally, \(e^{-\mathrm iaX_2/\ell}\) shifts the support of \(f\) by \(a\).
+The pair formed by \(\mathcal L\) and the translations with positive generator \(e^{-\mathrm iaX_2/\ell}\) is therefore a standard pair built from the matrices alone; the phase of \(J_{\mathcal L}\) replaces \(\mathcal L\) by a unimodular multiple of itself.
+Its modular Hamiltonian \(-\ln\Delta_{\mathcal L}=-2\pi X_0/\ell\) is \(2\pi\) times the Weyl quantization of the hyperbolic quadratic symbol \(\zeta\cdot p\).
+The same holds on the spectral subspace \(X_2>0\) with \(a\le0\), and for every direction in the \((X_2,X_3)\)-plane, by conjugation with \(e^{\mathrm i\theta X_1/\ell}\).
+These are exact operator identities on \(\mathcal H\), an exact construction of a standard subspace, and exact symbolic and numerical computations.
+They are one-particle statements: they do not second-quantize the standard pair to a half-sided modular inclusion of von Neumann algebras, and they do not derive its vacuum from the matrix integral.
+The half-line is that of the parameter \(a\), whose unitaries act on \(\Omega\) by the flow of \(D_2\), not a region of \(\Omega\).
+They do not relate \(\mathcal L\), \(\varphi_{\mathrm P}\) or their modular groups to the diamond Hamiltonian \(H_D\), to \(U_{\mathrm{ent}}\) or to the emergent geometry, and they give no error control.
+They select neither \((\alpha,n)\) nor the ordering datum, do not supply a continuum limit or treat fluctuations, and it closes nothing in Problem~A.
+
 \paragraph{Missing step.}
 An error-controlled identification of the algebraic inclusion generated
 by \(K_0\) (or of \([\hat X,\Phi]\)) with the modular Hamiltonian \(H_D\)
