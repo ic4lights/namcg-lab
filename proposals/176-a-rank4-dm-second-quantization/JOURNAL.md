@@ -27,3 +27,18 @@
   1098764 B; POST bib 4dedf199ac2cd2cc2a27206992862d8af826d25c 42375 B. citecheck both VERIFIED.
 - proposal-r1.md written. Scratch cert dir cert176k (kept log) left in the session scratchpad (outside repo;
   rm was not permitted).
+
+## 2026-12-06 r2
+
+- Read review-r1.md in full (ACCEPT WITH REQUIRED REVISIONS; F1 required, F2 recommended, F3 optional, F4 note).
+- PRE re-hash: appH 5ad72b56adba3b04662ad1bac6bd46b6280db95f 1,089,361 B (match); bib
+  1acf6e41562218d5eaf3053f09689bea3a2ccc37 41,590 B (match).
+- edit176_r2.py (raw strings): payload_src_r1.tex (pinned, untouched) -> payload_src_r2.tex; lines 43 (F3), 59 and 67
+  (F1, gatekeeper snippets verbatim), 72 (F2) replaced once each; stale-text controls fired; display L68-71 kept.
+  "L67-68" read as L67 only (L68 is the display opener). payload_src_r2.tex sha1 f08fa03b...1247, 9770 B.
+- make176_r2.py (r1 generator, renamed outputs, SRC pin, bib-POST reuse assertion, REQ2/STALE block with controls):
+  INS 5c3527b5a3e920705410c06d82335727278511d7 9854 B CRLF=83; POST 90965513e28a9f7c50292fdbce09c8c4dffe3717
+  1099215 B; bib POST = bib-spliced-r1.bib (4dedf199...d25c) byte-identical, reused.
+- payload_kit selftest: SELFTEST PASS. Cert (current tree, out of repo, probes 3/3): CERT PASS, 0 undefined,
+  0 overfull (max 0.000pt), 509 pages. No split needed.
+- fix176_r1.py not re-run; no r1 file modified. proposal-r2.md written.

@@ -3774,3 +3774,91 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   role swap; ch01 L262 Problem~\ref prints section number.
 - Integration: ordinal 100, INTEGRATED, uncommitted. ch01 d7c1ca4e -> d823e999 (16,920 B); ch04 d9714303 -> 8c812aee
   (19,570 B). build_check PASS 507 pp, 0 undefined, 0 overfull. Backup scratch/integrator-backup/177-r1/.
+
+## 178 - ch01-ch04-appF-housekeeping (2026-12-06, run 20261205-1701) - M3 PRIOR-CLAIM-ERROR + housekeeping
+- Problem: none directly. Source: item-177 review-r1 follow-up findings.
+- Corrections: (1) ch04 L269-274 "Chapters 8 and 11 compute pieces of [G_mu nu]" re-tiered: thm:Geff is a truncated
+  identity with no physical value of G_eff (Problem F); ch:conservation defines the entropic stress by metric
+  variation (eq:Tent-var) without evaluating it; thm:conservation gives, under its hypotheses, only joint conservation;
+  hard-coded chapter numbers -> \ref. (2) "conserved extra tensor" (ch01 L308) / appF title (now "Einstein Gravity
+  Plus Extra Stress Tensors", label app:field-eq kept) / appF L93 "divergenceless entanglement stress": separate
+  conservation is not implied by thm:conservation - M3. (3) ch01 L330-332: falsifier list belongs to ch16, completion
+  agenda to ch17 (half of reported swap was real). (4) ch01 L268, L279: Problem~\ref printed "L.2"/"L.9" -> "Problem~B
+  (Section~\ref{sec:status-B})", "Problem~I (Section~\ref{sec:status-I})".
+- Rounds: 2. r1 AWRR (major: ch04 sentence implied ch11 says nothing on the entropic stress form; corrected snippet
+  "defines ... without evaluating it"); r2 ACCEPT | MILESTONE M3 | FLAGS PRIOR-CLAIM-ERROR. Protocol 3(c) judged
+  satisfied by ordinal-98 scan records + reviewed deltas; appF title change has no dependents (no \nameref).
+- Classification: M3 correction (items 1-2) + housekeeping (3-4); no label change; not a breakthrough.
+- Remaining follow-ups (not done): "conserved extra tensor"/"divergenceless entanglement stress" in appE L16, appJ
+  L118, ch18 L6; 15 more Problem~\ref{sec:status-I} sites; other hard-coded chapter numbers.
+- Integration: ordinal 101, INTEGRATED, uncommitted. ch01 d823e999 -> 63b868f6 (17,296 B); ch04 8c812aee -> c17edefd
+  (19,956 B); appF 1628b18a -> ccbc82a1 (3,333 B). build_check PASS 507 pp, 0 undefined, 0 overfull. Backup
+  scratch/integrator-backup/178-r2/. Note: author committed 43100d5 before this integration.
+
+## 176 - a-rank4-dm-second-quantization (2026-12-06, run 20261205-1701)
+- Problem: A (OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL - unchanged). Target: frontier
+  edge A.map.rank4-dm-second-quantization (review-174-r2 avenue 1; appH Free/Poisson L46-48 half-sided clause).
+- Claim: Bose (CCR) second quantization of item 174's pair (L, U_a = e^{-iaX_2/ell}) on H_- gives a von Neumann
+  half-sided modular inclusion M_1 = M(U_1 L) subset M_0 = M(L) with Fock vacuum Psi_F (stated input, NOT
+  matrix-derived), Araki-Zsido t<=0 convention; ln Delta_0 = (2pi/ell) dGamma(X_0), ln Delta_1 = (2pi/ell)
+  dGamma(X_0-X_2), P = dGamma(-X_2/ell) >= 0 with kernel C Psi_F, J_1 J_0 = Gamma(U_2); coherent-state relative
+  entropies local integrals (2 pi^2 int s f'^2; difference 2 pi^2 int f'^2); Mobius interval subspace L_(0,1) with
+  M(L_(0,1)) subset M_1' cap M_0 (containment only); on the invariant core ln Delta_(0,1) = (2pi/ell)(X_0 -
+  X_2^{-1} X_0 (X_0 - i ell)); X_2, X_0, C_(0,1) satisfy sl(2,R) on the invariant span of the g_f (C fixed by L and
+  U_a through the kernel; not in span X_k). Qualifies SME "solvable => no sl(2,R)": sl(2,R) here is conformal
+  structure of the translation-parameter line, not of Omega; no H_D without a region identification.
+- Citations: ArakiZsido2005 (arXiv math/0412061, Thm 2.1 read) and Longo2019Coherent (arXiv 1901.02366, Prop 2.1,
+  3.1 read), both citecheck VERIFIED; texts read by researcher and gatekeeper.
+- Rounds: 2. r1 AWRR (minor: domain qualifiers for two unbounded-operator identities); r2 ACCEPT | MILESTONE none |
+  FLAGS none.
+- Classification: PROGRAMME-CONDITIONAL sharpening with derivation-grade input; discharges the "second-quantize"
+  half of the item-174 closer for the Fock sector only. Not established: matrix-derived vacuum; region identification
+  of the a-line / (0,1); relative-commutant equality; H_D/U_ent; mutual information; Fermi case; error control.
+- Integration: ordinal 102, INTEGRATED, uncommitted. appH +9,854 B before the Missing step, 5ad72b56 -> 90965513
+  (1,099,215 B); bib +785 B, 1acf6e41 -> 4dedf199 (42,375 B). build_check PASS 509 pp, 0 undefined, 0 overfull.
+  Backup scratch/integrator-backup/176-r2/.
+- Next avenues (review-176-r1): matrix-derived vacuum from Gaussian fluctuations (one-particle space End(H));
+  region identification of the a-line/(0,1); relative-commutant equality via a read duality theorem; K_0 vs x_0
+  (needs H_quad); mutual information with multiplicity cutoff; Fermi functor (lowest).
+
+## 180 - conserved-stress-and-problem-ref-housekeeping (2026-12-06, run 20261205-1701) - M3 PRIOR-CLAIM-ERROR + housekeeping
+- Problem: none directly. Sources: item-178 review-r2 finding 3; frontier edges CORR.appE-appJ-ch18-conserved-extra-stress,
+  CORR.status-I-ref-sites.
+- Corrections: separate-conservation wording at appE L16, appJ L118, ch18 L6 and (r2 S4) ch13 L338-339 reworded to joint
+  conservation under thm:conservation; ch13 L344-345 "a non-conserved extra density" -> "an extra density outside a
+  conserved total stress". All 15 Problem~\ref{sec:status-I} sites (appC, ch02, ch06, ch10, ch11 x4, ch13, ch14 x5, ch17)
+  printed "Problem L.9" -> "Problem~I (Section~\ref{sec:status-I})" (13), "Problem~I" (ch11 L332), "Section~\ref" (ch17
+  L593, pointer only, not a status passage).
+- Rounds: 2. r1 AWRR (major: missed ch13 sibling instance; procedural: ordinal-103 full scan). r2 ACCEPT | M3 |
+  PRIOR-CLAIM-ERROR after the full scan.
+- FULL SCAN at ordinal 103 (protocol 3(a)), split into gatekeeper slices scratch/gk180/scan-T1..T5.md covering all 30
+  chapter files (appH in T1-T4; 29 others in T5 in POST state): 0 conflicts with item 180. T5: of the 35 ordinal-98 S5
+  defects, 4 fixed, 31 persist; 9 new minor findings (N1-N9).
+- Follow-ups recorded (review-180-r2): N1 appF L37-43 T^ent sign/time-integral mismatch vs ch11 eq:Tent-var (possible
+  math error, NOT yet verified; rank 1); C1 ch06 L349-351 and C2 ch16 L157 heading (snippets in review-180-r2); N5
+  "ultraviolet note" uncited (ch02 L489-491, ch04 L61); N9 appD L14 McGaugh 2016 uncited; N3 appC garbled; N4 ch08
+  L409-411; N7 stale gradient-vierbein definitions; Problem G n-th-preceding-paragraph off-by-one (appH L4790-4800);
+  hard-coded chapter numbers. AUTHOR items: Problem G label wording ch17 L475 vs appH L4609 (S5 #11); Problem H priority
+  qualifier drift appH L4820 vs ch17 L521; appI uncited studies (S5 #29).
+- Integration: ordinal 103, INTEGRATED, uncommitted. 11 files replaced wholesale (pins in review-180-r2). build_check PASS
+  509 pp. Backup scratch/integrator-backup/180-r2/.
+
+## 179 - a-rank4-k0-charge-structural (2026-12-06, run 20261205-1701)
+- Problem: A (OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL - unchanged). Target: structural
+  half of A.map.rank4-dm-k0-symbol-vs-x0 (appH L45-46 "which charge").
+- Claim: Euler elements of A_{4,12} are exactly +-E_0 + [g,g] (two Ad-orbits, no automorphism relates them; tau inner =
+  Ad e^{pi E_1}); hypothesis (b) (intersection form, Morinelli-Neeb Remark 3.2) holds for item-174 L and L_H; (Reg) holds
+  for M_0 (O_M = O cap G_-). Conditional on Morinelli-Neeb Thm 3.1/3.7: a regular modular generator in span{X_k} is
+  -(2pi/ell)(+-X_0 + g2 X_2 + g3 X_3). Requirement: with eq:appB-BW at kappa=1, an identification of K_0 with a modular
+  Hamiltonian needs 2pi K_0 = -ln Delta_M; for regular M and K_0 in dGamma_F(span{X_0,X_2,X_3}) equivalent to
+  K_0 = dGamma_F(k), k = -(1/ell)(+-X_0 + g2 X_2 + g3 X_3). Non-regular standard subspaces with other modular groups exist.
+  SME scout misstated (b) as a union; the paper has the intersection.
+- Open: H_quad; K_0 at noncentral Theta; G_- intertwiner into a fluctuation one-particle space; charges outside span X_k;
+  vacuum; H_D/U_ent.
+- Citation: MorinelliNeeb2023Euler (arXiv 2312.12182, read by researcher and gatekeeper; citecheck VERIFIED).
+- Rounds: 2. r1 AWRR (minor: regularity not a necessary condition; kappa=1; cone wording); r2 ACCEPT | none | none.
+- Classification: PROGRAMME-CONDITIONAL structural sub-lemma. Not a milestone.
+- Integration: ordinal 104, INTEGRATED, uncommitted. appH 90965513 -> 933c6dcb (1,110,647 B); bib 4dedf199 -> 998b517f
+  (42,597 B). build_check PASS 513 pp. Backup scratch/integrator-backup/179-r2/.
+- Next avenues (review-179-r1): fluctuation one-particle space with G_- intertwiner from H_- (classification transfers once
+  (b) checked); generators outside span X_k (sl(2,R) via C_(0,1)); K_0 at noncentral Theta; non-regular modular data.
