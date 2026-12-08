@@ -1,0 +1,58 @@
+\paragraph{The charge \(K_0\) at the operator bivector of the rank-\(4\) point.}
+Keep the background, the Weyl pairs with the map \(Q\), the datum \(S\), the field \(\varepsilon=x_k\partial_k\), the set \(\Omega\), the operator \(\mathcal C\), the density \(h_{\mathrm P}\), the subspace \(\mathcal H_-\), the unitary \(\mathcal Y\), the space \(\mathfrak h_{\mathrm{fl}}\), the vector \(\mathsf e\) and the operator \(k\) of the preceding paragraphs.
+The formula for \(K_0\) in the free/Poisson lemma contracts \(\Theta^{-1}\) with two matrices, so the form \(\eta\) drops out of it.
+Here \([X_k,X_l]=\mathrm i\hat\Theta_{kl}\) with \(\hat\Theta_{kl}=\ell c_{kl}{}^mX_m\), whose nonzero entries are \(\pm\ell X_2\) and \(\pm\ell X_3\); they commute, and \(\hat\Theta^2=-\operatorname{Pf}\hat\Theta\,\mathbb 1\).
+The joint functional calculus of \(X_2\) and \(X_3\) therefore gives
+\[
+\hat\Theta^{-1}=-\hat\Theta\,(\operatorname{Pf}\hat\Theta)^{-1}=-\frac{\mathcal C^2\,\hat\Theta}{4\pi^2\ell^4},
+\]
+the multiplication by the pointwise inverse of the bivector, whose nonzero entries are \(\mathcal C/(2\pi\ell^2)\) times \(\pm\zeta_1/|\zeta|\) or \(\pm\zeta_2/|\zeta|\).
+The zero set \(\zeta=0\) of the Pfaffian carries no weight in the joint spectral measure \(|\psi|^2\,\mathrm d^2\zeta\) of \(X_2\) and \(X_3\), so \(\hat\Theta^{-1}\) is densely defined, and the common domain of its entries is the domain of \(\mathcal C\); a continuous vector with \(\psi(0)\neq0\) is not in it, since \(\int|\psi|^2|\zeta|^{-2}\,\mathrm d^2\zeta\) then diverges logarithmically at \(\zeta=0\).
+The smooth functions of compact support in \(\zeta\neq0\) form a domain left invariant by every \(X_k\), every entry of \(\hat\Theta^{-1}\) and every \(Q(f)\) below.
+Since the entries are functions of \(x_2\) and \(x_3\) alone, every Weyl pair quantizes the pointwise inverse to the same operator, \(Q_{\alpha,n}(\Theta^{-1})=\hat\Theta^{-1}\), by the paragraph on Weyl pairs; the inverse itself needs no ordering, and what remains open is the order of the three factors.
+
+For an operator \(H\) on that domain, each of the six orders of the factors \((\hat\Theta^{-1})_{kl}\), \(X_k\) and \([X_l,H]\), summed over \(k,l\) with the factor \(\tfrac12\), defines an operator; the printed order is \((\hat\Theta^{-1})_{kl}X_k[X_l,H]\).
+Taking adjoints reverses the order and, for symmetric \(H\), changes the sign of \([X_l,H]\), so \(-\mathrm iK_0[H]\) is formally symmetric for every combination of the six orders with equal weights on each order and on its reverse; call these reversal-symmetric, and let \(\mathsf o\) be the weight of the printed order together with its reverse.
+The divergence of the inverse does not vanish,
+\[
+\sum_k[X_k,(\hat\Theta^{-1})_{kl}]=-2\mathrm i\ell\,(\hat\Theta^{-1})_{0l},
+\]
+because \(\operatorname{tr}\operatorname{ad}E_0=2\), the non-unimodularity of the paragraph on the matrix trace.
+At constant \(\Theta\) the inverse is a scalar and \(\Theta^{-1}_{kl}[X_k,[X_l,H]]=\tfrac12\Theta^{-1}_{kl}[[X_k,X_l],H]=0\), so all six orders give the same \(K_0\).
+Let \(\mathcal Q\) be the class of symbols \(f=\sum_{a+b\le2}u_{ab}\,x_0^ax_1^b\) with \(u_{ab}\) smooth functions of \((x_2,x_3)\neq0\), for which \(Q(f)\) does not depend on the Weyl pair.
+For \(H=Q(f)\) with \(f\in\mathcal Q\), every reversal-symmetric order gives
+\[
+K_0[H]=\frac{\mathrm i}{2}\,Q(\varepsilon f)+(1-2\mathsf o)\,\frac{\mathrm i}{2}\,Q\bigl(S_{kl}\partial_k\partial_lf\bigr),
+\qquad
+S_{kl}\partial_k\partial_lf=\ell^2(u_{20}-u_{02}),
+\]
+and on \(H=\mathsf c_kX_k\) the printed order alone gives \(\tfrac{\mathrm i}{2}H-\ell\mathsf c_0\), its reverse \(\tfrac{\mathrm i}{2}H+\ell\mathsf c_0\), and each of the other four orders \(\tfrac{\mathrm i}{2}H\).
+Since \(\varepsilon\) maps \(\mathcal Q\) into itself, the member \(K_0^{\mathrm W}[H]=\tfrac{\mathrm i}{2}Q(\varepsilon f)\), at \(\mathsf o=\tfrac12\), does not depend on the Weyl pair: the paragraph on Weyl pairs removes the pair dependence of this symbol-level definition, not the order of the product.
+Within the reversal-symmetric orders the order is thus a labelled input, the weight \(\mathsf o\), and it acts only through the datum \(S\) and only on symbols with \(u_{20}\neq u_{02}\).
+In the pair \((\zeta,p)\) the field \(\varepsilon\) is \(\zeta\cdot\partial_\zeta\) at fixed \(p\), so \(-\mathrm iK_0^{\mathrm W}[H]\) is half the derivative at \(s=0\) of \(Q\bigl(f(e^sx)\bigr)\), the response of the symbol of \(H\) to the rescaling \(x\mapsto e^sx\), and no inverse of \(\Theta\) enters it.
+For instance \(\varepsilon\ln\operatorname{Pf}\Theta=2\), so \(K_0[\ln h_{\mathrm P}]=\mathrm i\) for every order.
+At constant \(\Theta\) the same computation gives \(K_0=\tfrac{\mathrm i}{2}W_\Theta(x^\mu\partial_\mu h)\) for every order when \(H_{\mathrm{quad}}=W_\Theta(h)\) is an operator on \(\mathcal H\).
+With the factor and the inverse as printed, \(K_0\) is therefore \(\mathrm i\) times a symmetric operator, at constant \(\Theta\) for every order and here for every reversal-symmetric order, and the real charge is \(-\mathrm iK_0\).
+At constant \(\Theta\), \(-\mathrm iK_0=H_{\mathrm{quad}}\) for homogeneous quadratic \(h\), so the question left open in the free/Poisson lemma, which charge \(K_0\) equals, is the question of which \(H_{\mathrm{quad}}\) is used.
+
+On the fluctuations the matrices act by the derivations \([X_k,\cdot\,]\), which \(\mathcal Y\) carries to \(X_k\otimes1\).
+Their commutators are \(\mathrm i[\hat\Theta_{kl},\cdot\,]\), which \(\mathcal Y\) carries to \(\mathrm i\hat\Theta_{kl}\otimes1\) because \(\hat\Theta\) is linear in the \(X_m\); the inverse of this commutator matrix is \(\hat\Theta^{-1}\otimes1\).
+The commutator with \(\hat\Theta^{-1}\) is not of this form, so reading \(\Theta\) on the fluctuations as the commutator matrix of the derivations is an input, as is the one-particle reading of the trace: for \(H_{\mathrm{quad}}=\mathrm d\Gamma_{\mathrm F}(\mathsf h)\), second quantized over \(\mathfrak h_{\mathrm{fl}}\), take \(K_0=\mathrm d\Gamma_{\mathrm F}(K_0[\mathsf h])\).
+Then
+\[
+K_0\bigl[\mathcal Y(H\otimes1)\mathcal Y^*\bigr]=\mathcal Y\bigl(K_0[H]\otimes1\bigr)\mathcal Y^*,
+\]
+which leaves \(\mathfrak h_{\mathrm{fl}}\) invariant, and the isometry \(\psi\mapsto\mathcal Y(\psi\otimes\mathsf e)\) carries \(K_0[H]\) on \(\mathcal H_-\) to it whenever \(K_0[H]\) leaves \(\mathcal H_-\) invariant.
+An operator \(\mathcal Y(1\otimes\mathsf v)\mathcal Y^*\) that acts on the multiplicity alone, such as the generator of the flow \(\operatorname{Ad}h_{\mathrm P}^{\mathrm it}\), commutes with the derivations and has \(K_0=0\).
+The comparison of the paragraph on Euler elements, read with this normalization, is \(-\mathrm iK_0=\mathrm d\Gamma_{\mathrm F}(k)\).
+For \(H=Q(f)\) with \(f\) a real polynomial of degree at most \(2\) in the \(x_k\), with parts \(f_2,f_1,f_0\) of degree \(2,1,0\), one has \(\tfrac12\varepsilon f=f_2+\tfrac12f_1\), and the \(S\)-term is a constant.
+Hence, for every reversal-symmetric order, \(-\mathrm iK_0[H]=k\) holds exactly if \(H=2k+c\,\mathbb 1\) with \(c\) real; for \(K_0^{\mathrm W}\) and \(f\in\mathcal Q\), exactly if every coefficient of \(f+\tfrac2\ell(\pm x_0+\gamma_2x_2+\gamma_3x_3)\) at \(x_0^ax_1^b\) is homogeneous of degree \(-a-b\) in \((x_2,x_3)\).
+The printed order alone gives \(-\mathrm iK_0[2k]=k\mp2\mathrm i\), which is not symmetric.
+Up to its factor, the second variation of a single Hermitian fluctuation field is the quadratic form of \(\mathcal Y(\mathsf L_w\otimes1)\mathcal Y^*\), with \(\mathsf L_w=\sum_lw_lX_l^2\).
+Since \(w_0=w_1\), its \(S\)-term vanishes, and \(-\mathrm iK_0[\mathsf L_w]=\mathsf L_w\) for every reversal-symmetric order: a second-order operator outside the span of the \(X_k\), so \(-\mathrm iK_0=\mathrm d\Gamma_{\mathrm F}(k)\) fails for both signs and all \(\gamma_2,\gamma_3\) if \(S_2\) is used as \(H_{\mathrm{quad}}\).
+At the one-particle level, then, the identity required in the paragraph on Euler elements holds exactly when the one-particle operator of \(H_{\mathrm{quad}}\) is twice the charge \(k\), up to a constant, and \(K_0\) selects no charge of its own.
+These are exact operator identities on smooth functions of compact support in \(\zeta\neq0\), exact symbolic computations for symbols in \(\mathcal Q\), and numerical checks.
+The order weight \(\mathsf o\), the normalization \(-\mathrm iK_0\), the one-particle reading of the trace, the commutator matrix of the derivations as the bivector on the fluctuations, and the class of \(H_{\mathrm{quad}}\) are inputs.
+They do not derive \(H_{\mathrm{quad}}\), select \(\mathsf o\) or the vacuum, treat symbols of higher degree in \((x_0,x_1)\), interactions or a regulated trace, or give error control.
+They do not identify \(-\mathrm iK_0\) or \(\mathrm d\Gamma_{\mathrm F}(k)\) with \(H_D\) of Definition~\ref{def:rhoD} or with \(U_{\mathrm{ent}}\) of Definition~\ref{def:Uent}, do not derive the dictionary assumption, and close nothing in Problem~A.
+

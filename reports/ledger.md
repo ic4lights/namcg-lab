@@ -3862,3 +3862,63 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   (42,597 B). build_check PASS 513 pp. Backup scratch/integrator-backup/179-r2/.
 - Next avenues (review-179-r1): fluctuation one-particle space with G_- intertwiner from H_- (classification transfers once
   (b) checked); generators outside span X_k (sl(2,R) via C_(0,1)); K_0 at noncentral Theta; non-regular modular data.
+
+## 181 - appF-Tent-sign-and-followups (2026-12-07, run 20261205-1701) - M3 PRIOR-CLAIM-ERROR + housekeeping
+- Problem: none on the critical path (Problem I context; label unchanged).
+- N1 (M3): appF eq:appF-Tent defined T^ent = -(2/sqrt(-g)) dU_ent/dg^{mu nu}, exactly minus ch11 eq:Tent-var (which varies
+  S_ent = -int dt U_ent; U_ent is a potential energy, def:Uent, L_ent = -U_ent). Control U = int d^3x sqrt(-g) V: ch11
+  gives T_00 = +V, old appF gave -V; old appF field equation disagreed in sign with eq:EFE-total. Fixed to vary S_ent.
+  Nothing downstream inherited the sign (eq:appF-Tent used only negatively at appF L86/L89; rho_ent sign from ass:track).
+  Gatekeeper re-derived at a generic non-flat Lorentzian metric; rejected the routine non-load-bearing exception (false
+  displayed field equation). No other delta-U variation site anywhere in chapters/ (appH none).
+- Also: C1 ch06 L349-355 (joint-conservation pointer, with clause "applied to S_ent = -int dt U_ent as in eq:Tent-var"
+  removing the textual root of N1); C2 ch16 L158 heading "Extra stress outside a conserved total."; N9 appD L14
+  \cite{McGaugh2016} (record verified by hand, PRL 117 201101; entry lacks DOI - optional bib-hygiene follow-up);
+  N5 ch02/ch04 unidentifiable "ultraviolet note" reworded away (ch02 now states only joint conservation); N3 appC
+  garbled toy-potential sentence repaired.
+- Rounds: 1. r1 ACCEPT | M3 | PRIOR-CLAIM-ERROR. Protocol 3(c) judged met by ordinal-103 scan + traced deltas.
+- Optional follow-ups: ch11 L9-10 and ch10 L409-410 informal "varying U_ent" (append "through S_ent"); McGaugh2016 DOI.
+- Integration: ordinal 105, INTEGRATED, uncommitted. 7 files replaced (pins in review-181-r1). build_check PASS 513 pp.
+  Backup scratch/integrator-backup/181-r1/.
+
+## 182 - a-rank4-fluct-onepart-intertwiner (2026-12-07, run 20261205-1701)
+- Problem: A (OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL - unchanged). Target: frontier
+  edge A.map.rank4-dm-fluct-onepart-intertwiner (review-179-r1 relaxation 1; appH requirement ~L1317).
+- Claim (DERIVED within the stated class, given stated inputs): second variation of eq:Smatrix at the A_{4,12} point,
+  S_2 = (1/2g^2) sum w_k Tr(a_k (D a)_k) with explicit D; gauge directions exact zero modes because the point is
+  stationary (w_0=w_1); background Feynman gauge, ghost sum w_l ad_l^2; gauge map injective on HS. Unitary Y:
+  H (x) L^2(C) -> HS operators intertwining Ad pi(g) <-> pi(g)(x)1 and ad X_k <-> X_k(x)1, so D = Y(D_H (x) 1)Y*
+  (refines the "operators on H rather than H" remarks up to multiplicity K). Within the class X -> R U X U* + c fixing
+  the background (U forced unitary, c_2=c_3=0), the identity component acting on fluctuations is the item-174
+  Plancherel flow; no element of g_- is a symmetry of S_2 even with label compensation. Unique ground-state complex
+  structure j_P gives h_fl = Y(H (x) K_>) (kernels |zeta|>|zeta'|); G_- intertwiners H_- -> h_fl classified
+  (psi -> Y(psi e_upsilon)); for real e they carry L into standard regular L_fl = Y(L_H (x) K_R), so item-179
+  classification transfers (cond. on Morinelli-Neeb Thm 3.1); item-176 Fock vacuum is the restriction. Bounded negative:
+  translation generator on h_fl has spectrum R; no complex structure makes both flow and translations positive. Vector
+  fluctuations: neither natural G_- action is both unitary and gauge-compatible (scalar-field reading).
+- Stated inputs (r1 major finding): j_P selected only by requiring a symmetry of the action fixing the background (S_2
+  has other symmetries, e.g. multiplication by e^{is Im q}, giving other equally good one-particle spaces); symplectic
+  form from trace form and j_P, not S_2; S_2 is not H_quad; e, e_upsilon, K_R unselected; positivity relative to a
+  spatial x_0 translation.
+- Rounds: 2. r1 AWRR (major: selection input unstated; minor: renames K->D, h_P space->h_fl, h->e; wording); r2 ACCEPT
+  | none | none. Adversary-P tautology warning answered: factorization (Moyal/su(2) controls fail), stabilizer and
+  spectrum negative could each have failed.
+- Classification: PROGRAMME-CONDITIONAL sub-lemma; not a milestone.
+- Integration: ordinal 106, INTEGRATED, uncommitted. appH 933c6dcb -> d2f8e11c (1,124,738 B); bib unchanged.
+  build_check PASS 515 pp. Backup scratch/integrator-backup/182-r2/.
+- Next avenues (review-182-r1): K_0's one-particle operator on Y(H_- (x) e) (needs K_0 at operator-valued Theta);
+  matrix-integral weight selecting a complex structure; gauge-invariant vector sector with unitary G_- action; matrix
+  data selecting e_upsilon, K_R.
+
+## 184 - varying-Uent-and-ecg-overstatement (2026-12-07, run 20261205-1701) - housekeeping
+- Problem: none on critical path (Problem J context; label unchanged).
+- ch11 L9-10, ch10 L409-410: "variation of U_ent" -> "variation of S_ent = -int dt U_ent" (ch10 + \eqref{eq:Tent-var});
+  wording only, no formula carried the sign (cf. item 181).
+- ch08 L409-411 (scan-103 N4): "Einsteinian cubic completion used later to regularize curvature singularities without
+  reopening the ghost problem" -> "Einsteinian cubic model (Assumption~\ref{ass:ECG}), whose cubic term contributes
+  nothing at quadratic order around flat space. Later chapters use it alongside a phenomenological regular-core profile
+  that is not derived from it." Ghost clause narrowed to what ch09 supports; consistent with ch09/ch13/ch17/Problem J.
+- Rounds: 1. r1 ACCEPT | none | none (housekeeping, not M3).
+- Follow-ups: ch13 L184, L357-358 informal "varying U_ent"; hard-coded chapter numbers ch08 L407, ch10 L406.
+- Integration: ordinal 107, INTEGRATED, uncommitted. ch08 fe313f34 -> 0bfbb4c6; ch10 13aa049f -> a13d4797; ch11 ccb796f5
+  -> 77c88539. build_check PASS 515 pp. Backup scratch/integrator-backup/184-r1/.

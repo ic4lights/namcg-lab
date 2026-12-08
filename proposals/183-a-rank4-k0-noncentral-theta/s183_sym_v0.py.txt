@@ -1,0 +1,288 @@
+r"""Item 183 symbolic checks: K_0 at the operator-valued bivector of the rank-4 point.
+
+Realization (appH, paragraph on the rank-4 stationary point): on L^2(R^2),
+X_0 = i l (zeta.grad + 1), X_1 = i l (zeta_2 d_1 - zeta_1 d_2), X_2 = -l zeta_1, X_3 = -l zeta_2,
+[X_k, X_l] = i Theta^{kl}, Theta^{kl} = l c^{kl}_m x_m (a multiplication operator).
+K_0[H] = (1/2) sum_{mu,nu} word(T_{mu nu}, X^mu, C^nu), T = Theta^{-1}, C^nu = [X^nu, H].
+Weyl symbols in (zeta,p) are computed independently from the left symbol:
+sigma_L = e^{-i p.z} A e^{i p.z}, sigma_W = exp((i/2) sum_j d_{z_j} d_{p_j}) sigma_L.
+Run: python proposals/183-a-rank4-k0-noncentral-theta/s183_sym.py
+"""
+import itertools, sys
+import sympy as sp
+
+z1, z2, p1, p2 = sp.symbols('z1 z2 p1 p2', real=True)
+l = sp.symbols('ell', positive=True)
+I = sp.I
+psi = sp.Function('psi')(z1, z2)
+g = sp.Function('g')(z1, z2)
+NFAIL = [0]
+NPASS = [0]
+
+
+def check(name, cond):
+    if cond:
+        NPASS[0] += 1
+        print('PASS', name)
+    else:
+        NFAIL[0] += 1
+        print('FAIL', name)
+
+
+def X(k, lam=l):
+    if k == 0:
+        return lambda f: I*lam*(z1*sp.diff(f, z1) + z2*sp.diff(f, z2) + f)
+    if k == 1:
+        return lambda f: I*lam*(z2*sp.diff(f, z1) - z1*sp.diff(f, z2))
+    if k == 2:
+        return lambda f: -lam*z1*f
+    if k == 3:
+        return lambda f: -lam*z2*f
+
+
+def mul(fn):
+    return lambda f: fn*f
+
+
+def comp(*ops):
+    def A(f):
+        for op in reversed(ops):
+            f = op(f)
+        return f
+    return A
+
+
+def add(*ops, coeffs=None):
+    coeffs = coeffs or [1]*len(ops)
+    return lambda f: sum(c*op(f) for c, op in zip(coeffs, ops))
+
+
+def comm(A, B):
+    return lambda f: A(B(f)) - B(A(f))
+
+
+def acomm_half(A, B):
+    return lambda f: sp.Rational(1, 2)*(A(B(f)) + B(A(f)))
+
+
+def zero(expr):
+    return sp.simplify(sp.expand(expr)) == 0
+
+
+# structure constants c^{kl}_m of A_{4,12}: [E0,E2]=E2, [E0,E3]=E3, [E1,E2]=E3, [E1,E3]=-E2
+c = {}
+for (a, b, m, v) in [(0, 2, 2, 1), (0, 3, 3, 1), (1, 2, 3, 1), (1, 3, 2, -1)]:
+    c[(a, b, m)] = v
+    c[(b, a, m)] = -v
+
+
+def theta_matrix(lam=l):
+    xf = {2: -lam*z1, 3: -lam*z2}
+    Th = sp.zeros(4, 4)
+    for a in range(4):
+        for b in range(4):
+            Th[a, b] = lam*sum(c.get((a, b, m), 0)*xf[m] for m in (2, 3))
+    return Th
+
+
+Th = theta_matrix()
+T = sp.simplify(Th.inv())
+
+# ---- 1. brackets and Pfaffian (positive control of the realization)
+ok = True
+for a in range(4):
+    for b in range(4):
+        lhs = comm(X(a), X(b))(psi)
+        ok &= zero(lhs - I*Th[a, b]*psi)
+check('brackets [X_k,X_l]=i Theta^{kl} on generic psi', ok)
+pf = sp.simplify(Th[0, 1]*Th[2, 3] - Th[0, 2]*Th[1, 3] + Th[0, 3]*Th[1, 2])
+check('Pf Theta = l^4 |zeta|^2 = l^2 (x_2^2+x_3^2)', zero(pf - l**4*(z1**2 + z2**2)))
+check('T Theta = 1', sp.simplify(T*Th - sp.eye(4)) == sp.zeros(4, 4))
+print('T entries (nonzero):', {(a, b): sp.simplify(T[a, b]) for a in range(4) for b in range(4) if T[a, b] != 0})
+# Duflo-Moore relation: |T_{02}| = |z1|/(l^2|z|^2) <= C/(2 pi l^2), C = 2 pi/|zeta|
+r = sp.sqrt(z1**2 + z2**2)
+check('T entries = (C/(2 pi l^2)) * (unit-vector entry), C=2pi/|zeta|',
+      all(zero(sp.simplify(T[a, b]*l**2*r) - sp.simplify(T[a, b]*l**2*r)) and
+          sp.simplify((T[a, b]*l**2*r)**2 - (z1**2 if abs(sp.Poly(sp.numer(sp.together(T[a, b])), z1, z2).degree(z1)) else z2**2)/r**2) == 0
+          for a in range(4) for b in range(4) if T[a, b] != 0))
+
+# divergence identity: sum_mu [X^mu, T_{mu nu}] = -2 i l T_{0 nu}  (non-unimodularity, tr ad E_0 = 2)
+ok = True
+for nu in range(4):
+    lhs = sum(comm(X(mu), mul(T[mu, nu]))(psi) for mu in range(4))
+    ok &= zero(lhs - (-2*I*l*T[0, nu])*psi)
+check('sum_mu [X^mu,T_{mu nu}] = -2 i l T_{0 nu} (tr ad E_0 = 2)', ok)
+
+
+# ---- 2. Weyl symbol machinery and its positive controls
+def weyl_symbol(A, order=8):
+    e = sp.exp(I*(p1*z1 + p2*z2))
+    sL = sp.simplify(sp.expand(A(e)/e))
+    out = 0
+    term = sL
+    for n in range(order + 1):
+        out += term
+        term = sp.expand(sum(sp.diff(term, zz, pp) for zz, pp in ((z1, p1), (z2, p2)))*I/2/(n + 1))
+        if term == 0:
+            break
+    return sp.simplify(sp.expand(out))
+
+
+ctrl = weyl_symbol(lambda f: z1*(-I*sp.diff(f, z1)))
+check('CTRL Weyl converter: zeta_1 p_1-hat -> zeta_1 p_1 + i/2', zero(ctrl - (z1*p1 + I/2)))
+xs = [-l*(z1*p1 + z2*p2), l*(z1*p2 - z2*p1), -l*z1, -l*z2]
+check('Weyl symbols of X_k are the quadratic/linear symbols x_k',
+      all(zero(weyl_symbol(X(k)) - xs[k]) for k in range(4)))
+
+
+def eps(sym):
+    return sp.expand(z1*sp.diff(sym, z1) + z2*sp.diff(sym, z2))
+
+
+WORDS = list(itertools.permutations('TXC'))
+
+
+def K0_word(H, word, Tm=T, Xf=X):
+    def A(f):
+        tot = 0
+        for mu in range(4):
+            for nu in range(4):
+                if Tm[mu, nu] == 0:
+                    continue
+                ops = {'T': mul(Tm[mu, nu]), 'X': Xf(mu), 'C': comm(Xf(nu), H)}
+                tot += comp(*[ops[s] for s in word])(f)
+        return sp.Rational(1, 2)*tot
+    return A
+
+
+def wname(w):
+    return ''.join(w)
+
+
+REV = {wname(w): wname(tuple(reversed(w))) for w in WORDS}
+
+# ---- 3. positive control: constant-Theta Heisenberg class, all six orderings equal (i/2) W(eps h)
+q1, q2 = sp.symbols('q1 q2', real=True)
+
+
+def Xc(k):
+    # constant Theta: X_0 = q1, X_1 = q2, X_2 = -i d_q1, X_3 = -i d_q2 (Theta^{02}=Theta^{13}=1)
+    return [lambda f: q1*f, lambda f: q2*f, lambda f: -I*sp.diff(f, q1), lambda f: -I*sp.diff(f, q2)][k]
+
+
+phi = sp.Function('phi')(q1, q2)
+Thc = sp.zeros(4, 4)
+Thc[0, 2] = 1; Thc[2, 0] = -1; Thc[1, 3] = 1; Thc[3, 1] = -1
+Tc = Thc.inv()
+Hc = add(comp(Xc(0), Xc(0)), comp(Xc(2), Xc(2)), acomm_half(Xc(0), Xc(3)), Xc(1))
+vals = []
+for w in WORDS:
+    def Ac(f, w=w):
+        tot = 0
+        for mu in range(4):
+            for nu in range(4):
+                if Tc[mu, nu] == 0:
+                    continue
+                ops = {'T': mul(Tc[mu, nu]), 'X': Xc(mu), 'C': comm(Xc(nu), Hc)}
+                tot += comp(*[ops[s] for s in w])(f)
+        return sp.Rational(1, 2)*tot
+    vals.append(sp.expand(Ac(phi)))
+target_c = sp.expand(I*(comp(Xc(0), Xc(0))(phi) + comp(Xc(2), Xc(2))(phi) + acomm_half(Xc(0), Xc(3))(phi)) + I/2*Xc(1)(phi))
+check('CTRL constant Theta: six orderings coincide and equal (i/2)W(eps h) for h=x0^2+x2^2+x0x3+x1',
+      all(zero(v - target_c) for v in vals))
+
+# ---- 4. linear h on the rank-4 point
+a = sp.symbols('a0:4', real=True)
+Hlin = add(*[X(k) for k in range(4)], coeffs=list(a))
+res = {}
+for w in WORDS:
+    res[wname(w)] = sp.expand(K0_word(Hlin, w)(psi) - I/2*Hlin(psi))
+print('linear h: K_0^{word} - (i/2) h  ->', {k: sp.simplify(v/psi) if v != 0 else 0 for k, v in res.items()})
+check('linear h: TCX, CTX, XTC, XCT give exactly (i/2)h',
+      all(zero(res[k]) for k in ('TCX', 'CTX', 'XTC', 'XCT')))
+check('linear h: TXC = (i/2)h - l a0, CXT = (i/2)h + l a0',
+      zero(res['TXC'] + l*a[0]*psi) and zero(res['CXT'] - l*a[0]*psi))
+check('CTRL linear h with a0=0: all six orderings coincide',
+      all(zero(v.subs(a[0], 0)) for v in res.values()))
+
+# ---- 5. quadratic h (the class Q_2) and the L170 class with a generic coefficient g(zeta)
+tests = {}
+for i in range(4):
+    for j in range(i, 4):
+        tests['{%d,%d}/2' % (i, j)] = acomm_half(X(i), X(j))
+tests['g'] = mul(g)
+tests['{g,X0}/2'] = acomm_half(mul(g), X(0))
+tests['{g,X1}/2'] = acomm_half(mul(g), X(1))
+tests['{g,X0^2}/2'] = acomm_half(mul(g), comp(X(0), X(0)))
+wsym = {}
+pair_spread = {}
+for name, H in tests.items():
+    hW = weyl_symbol(H)
+    target = sp.expand(I/2*eps(hW))
+    devs = {}
+    for w in WORDS:
+        devs[wname(w)] = sp.simplify(weyl_symbol(K0_word(H, w)) - target)
+    # reversal-symmetric pair averages
+    pairs = {}
+    for k in ('TXC', 'TCX', 'XTC'):
+        pairs[k + '+' + REV[k]] = sp.simplify((devs[k] + devs[REV[k]])/2)
+    wsym[name] = (hW, devs, pairs)
+    print('\nh =', name, ' Weyl symbol:', hW)
+    for k, v in pairs.items():
+        print('   pair', k, ' (K0 - (i/2)Q(eps h)) symbol:', v)
+    # degree check: every deviation has zeta-degree strictly below that of h (principal symbol is (i/2) eps h)
+# principal-symbol statement: deviations vanish under the scaling zeta -> s zeta faster than h
+lam_ = sp.symbols('s', positive=True)
+ok = True
+for name, (hW, devs, pairs) in wsym.items():
+    if name.startswith('{') and 'g' not in name:
+        dh = sp.Poly(sp.expand(hW.subs({z1: lam_*z1, z2: lam_*z2})), lam_).degree()
+        for v in devs.values():
+            if v != 0:
+                dv = sp.Poly(sp.expand(v.subs({z1: lam_*z1, z2: lam_*z2})), lam_).degree()
+                ok &= dv < dh
+check('principal symbol: every word deviates from (i/2)Q(eps h) only in lower zeta-degree (Q_2)', ok)
+
+# reversal-symmetric orderings: do they agree on Q_2 ?
+agree_Q2 = all(all(zero(v) for v in pairs.values()) for name, (hW, devs, pairs) in wsym.items()
+               if 'g' not in name)
+print('\nreversal-symmetric pair averages all equal K0^W on Q_2:', agree_Q2)
+agree_all = all(all(zero(v) for v in pairs.values()) for name, (hW, devs, pairs) in wsym.items())
+print('reversal-symmetric pair averages all equal K0^W on the g-class too:', agree_all)
+spread = {name: [pairs[k] for k in pairs] for name, (hW, devs, pairs) in wsym.items()}
+nonzero_pairs = {name: [str(v) for v in vs if v != 0] for name, vs in spread.items() if any(v != 0 for v in vs)}
+print('nonzero reversal-symmetric deviations:', nonzero_pairs)
+
+# ---- 6. test (d): -i K_0 = k
+gam2, gam3 = sp.symbols('gamma2 gamma3', real=True)
+for sgn in (1, -1):
+    kop = add(X(0), X(2), X(3), coeffs=[-sgn/l, -gam2/l, -gam3/l])
+    H2k = add(X(0), X(2), X(3), coeffs=[-2*sgn/l, -2*gam2/l, -2*gam3/l])
+    for w in ('TCX', 'XTC'):
+        d = sp.expand(-I*K0_word(H2k, w)(psi) - kop(psi))
+        check('test(d) sign %+d word %s+rev: -iK_0[2k] = k exactly' % (sgn, w), zero(d))
+    dA = sp.expand(-I*(K0_word(H2k, ('T', 'X', 'C'))(psi) + K0_word(H2k, ('C', 'X', 'T'))(psi))/2 - kop(psi))
+    check('test(d) sign %+d pair TXC+CXT: -iK_0[2k] = k exactly' % sgn, zero(dA))
+# S_2 operator box_w = sum_l w_l X_l^2, time index on E_2: w = (1,1,-1,1)
+for wv, lab in (((1, 1, -1, 1), 'time on E2'), ((1, 1, 1, -1), 'time on E3'), ((1, 1, 1, 1), 'all equal')):
+    box = add(*[comp(X(k), X(k)) for k in range(4)], coeffs=list(wv))
+    boxW = weyl_symbol(box)
+    xsq = sp.expand(sum(wv[k]*xs[k]**2 for k in range(4)))
+    check('S_2 operator (%s): Weyl symbol of box_w = sum w_l x_l^2 (S cancels, w0=w1)' % lab, zero(boxW - xsq))
+    for wd in ('TCX', 'XTC', 'TXC'):
+        K = lambda f, wd=wd: (K0_word(box, tuple(wd))(f) + K0_word(box, tuple(REV[wd]))(f))/2
+        dev = sp.simplify(weyl_symbol(lambda f: -I*K(f)) - boxW)
+        print('  -iK_0[box_w] - box_w symbol (%s, pair %s+%s):' % (lab, wd, REV[wd]), dev)
+    # nonequality with k: top zeta-degree of -iK_0[box] symbol is 2, k has degree 1
+    K = lambda f: (K0_word(box, ('T', 'C', 'X'))(f) + K0_word(box, ('X', 'C', 'T'))(f))/2
+    sym = sp.expand(weyl_symbol(lambda f: -I*K(f)))
+    deg = sp.Poly(sp.expand(sym.subs({z1: lam_*z1, z2: lam_*z2})), lam_).degree()
+    check('S_2 operator (%s): -iK_0[box_w] has zeta-degree 2, so it is not any k' % lab, deg == 2)
+
+# ---- 7. negative control: replacing T by Theta (not its inverse) breaks the linear identity
+bad = sp.expand(K0_word(Hlin, ('T', 'C', 'X'), Tm=Th)(psi) - I/2*Hlin(psi))
+check('NEG-CTRL T->Theta breaks K_0[h]=(i/2)h on linear h', not zero(bad))
+
+print('\nSUMMARY: %d PASS, %d FAIL' % (NPASS[0], NFAIL[0]))
+print('ALL PASS' if NFAIL[0] == 0 else 'SOME FAIL')
+sys.exit(1 if NFAIL[0] else 0)
