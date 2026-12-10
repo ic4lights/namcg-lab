@@ -1,0 +1,44 @@
+A0  trace mentions in appH L1150-1560 (the rank-4 region)
+     L1316  Through the trace, \(K_0\) is a functional of the matrices; for \(H_{\mathrm{quad}}\) quadratic in matrix fluctuations it is a quadratic form on a flu
+     L1327  S_2=\frac{1}{2g_{\mathrm{YM}}^2}\sum_kw_k\operatorname{Tr}\bigl(\mathsf a_k(\mathsf D\mathsf a)_k\bigr),
+     L1364  On the Hermitian Hilbert--Schmidt operators, with the real inner product \(\operatorname{Re}\operatorname{Tr}(\mathsf a\mathsf b)\), a complex structu
+     L1389  The statements on \(\mathfrak h_{\mathrm{fl}}\) therefore concern one Hermitian fluctuation field, such as a matrix \(X^I\) with \(I\ge4\) of Definiti
+     L1391  The real inner product is the trace form of the action; \(S_2\) defines no time evolution, and the flow is a translation of \(x_0\), a spatial coordin
+     L1392  The symplectic form of the Weyl operators is the imaginary part of the inner product of \(\mathfrak h_{\mathrm{fl}}\), fixed by the trace form and \(\
+     L1393  They do not derive the vacuum from the matrix integral, treat interactions, domains beyond the Schwartz space or a regulated trace, or select \(\maths
+     L1414  because \(\operatorname{tr}\operatorname{ad}E_0=2\), the non-unimodularity of the paragraph on the matrix trace.
+     L1434  The commutator with \(\hat\Theta^{-1}\) is not of this form, so reading \(\Theta\) on the fluctuations as the commutator matrix of the derivations is 
+     L1449  The order weight \(\mathsf o\), the normalization \(-\mathrm iK_0\), the one-particle reading of the trace, the commutator matrix of the derivations a
+     L1450  They do not derive \(H_{\mathrm{quad}}\), select \(\mathsf o\) or the vacuum, treat symbols of higher degree in \((x_0,x_1)\), interactions or a regul
+     L1457  By the preceding paragraph, with the one-particle reading of the trace, for \(f\) a real polynomial of degree at most \(2\) in the \(x_k\), \(H_{\math
+     L1472  They do not derive the vacuum, select the order weight \(\mathsf o\) for symbols outside the canonical class, treat symbols of higher degree in \((x_0
+     L1498  The second reading, the one-particle reading of the trace, splits the same way.
+     L1501  Two traces that the phrase could denote are excluded by divergence.
+     L1502  The Hilbert--Schmidt trace on the fluctuations factorizes,
+     L1504  \operatorname{Tr}_{\mathrm{HS}}\bigl(\mathcal Y(A\otimes1)\mathcal Y^*\bigr)=\operatorname{Tr}(A)\,\dim\mathfrak K,
+     L1506  and \(\dim\mathfrak K=\infty\), so the trace of the transferred charge diverges.
+     L1507  The Fock trace is
+     L1509  \operatorname{Tr}_{\mathrm{Sym}^n}\mathrm d\Gamma_{\mathrm F}(\mathsf h)=\tfrac{n(n+1)}2\operatorname{Tr}\mathsf h,
+     L1513  computed on a \(d\)-dimensional one-particle model with \(d=2\); its sum over the particle number diverges and its one-particle term is \(\operatornam
+     L1520  These are an exact derivation of the uniqueness of the commutator matrix from the transport relation and the faithfulness of the realization, an exact
+     L1521  They do not derive the content of the one-particle operator, do not adopt the factorwise functional calculus as a theorem, treat a regulated trace, in
+     L1543  The second reading of the input list, the one-particle reading of the trace, remains an input, as do the order weight, the normalization, the class of
+     L1546  They do not derive the content of the one-particle operator, select \(\mathsf o\) or the vacuum, treat a regulated trace, interactions or symbols of h
+     total 25 lines
+  ok   A1 comparison requirement L1307 has no trace 
+  ok   A2 reduction L1308-1312 has no trace 
+  ok   A3 comparison restatement L1456 has no trace 
+  ok   A4 modular-theory sentence L1499 has no trace 
+  ok   A5 prescription L1434 states the lifting rule 
+  ok   A6 use sites of the input phrase listed (5 sites)
+     L1434  The commutator with \(\hat\Theta^{-1}\) is not of this form, so reading \(\Theta\) on the fluctuations as the commutator matrix of the derivations is an input, 
+     L1449  The order weight \(\mathsf o\), the normalization \(-\mathrm iK_0\), the one-particle reading of the trace, the commutator matrix of the derivations as the bive
+     L1457  By the preceding paragraph, with the one-particle reading of the trace, for \(f\) a real polynomial of degree at most \(2\) in the \(x_k\), \(H_{\mathrm{quad}}=
+     L1498  The second reading, the one-particle reading of the trace, splits the same way.
+     L1543  The second reading of the input list, the one-particle reading of the trace, remains an input, as do the order weight, the normalization, the class of \(H_{\mat
+  ok   A7 control: the trace records L1504/L1509 do mention traces 
+  CTRL A7 control is not vacuous (the audit finds trace lines at all) FIRED
+  CTRL A8 control: asserting L1307 HAS a trace must fail          FIRED
+
+ALL CHECKS PASS
+CONTROLS FIRED 2  DEAD 0

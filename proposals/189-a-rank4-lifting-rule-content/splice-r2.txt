@@ -1,0 +1,16 @@
+PRE   sha1 67f191573f057d2c1afaaee581f2d1b93070e0b6  1154566 B
+INS   sha1 7e371d198f3a5801f795c91e0dc2db15f8f389a2  4427 B  CRLF=23
+POST  sha1 dedfafa15431f8f63c9b01912d898e59d8a4a84a  1158993 B
+anchor PRE line 1571, POST line 1594
+payload POST lines 1571-1593
+payload_src_r2.tex on disk is the LF source: sha1 a0d4f9f180fb511be14d76ad06e31483f09c97d5, 4402 B, 22 lines, CRLF 0
+the CRLF-normalised insertion block spliced as INS: sha1 7e371d198f3a5801f795c91e0dc2db15f8f389a2, 4427 B, CRLF 23
+byte delta POST-PRE = 4427 = len(INS) = 4427 (payload ends CRLF CRLF; the anchor blank line is consumed)
+SUPERSESSION r1 -> r2 (F1 correction, review-r1.md):
+  r1 LF source payload_src_r1.tex: sha1 2f640af3c130c065775a4cc53da782f0c7c49b4a, 4460 B, 22 lines
+  r1 CRLF INS:                     sha1 ffa03c7171c320230139ddfba58f0396731906fe, 4485 B, CRLF 23
+  r1 POST appH-spliced-r1.tex:     sha1 9834d0036634b6693e366047b16d2364fa102d08, 1159051 B
+  r2 LF source payload_src_r2.tex: sha1 a0d4f9f180fb511be14d76ad06e31483f09c97d5, 4402 B, 22 lines
+  r2 CRLF INS:                     sha1 7e371d198f3a5801f795c91e0dc2db15f8f389a2, 4427 B, CRLF 23
+  r2 POST appH-spliced-r2.tex:     sha1 dedfafa15431f8f63c9b01912d898e59d8a4a84a, 1158993 B
+  delta: INS 58 B shorter (r1 4485 B -> r2 4427 B); POST 58 B shorter (r1 1159051 B -> r2 1158993 B); line counts unchanged (the fix is within one line)

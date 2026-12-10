@@ -1,0 +1,9 @@
+proposal 185 r2 splice report (round 2: M1 + m1 wording corrections; no math changes)
+PRE   sha1 38279a92bdf076cc44f5c150f7f734c312cd4bf6  1133859 B  5792 lines
+P1 anchor: two-line Missing-step form (single-line form has 9 hits, NOT unique)
+INS   sha1 63c4de24738ea5d45674fbd5a6ed05087b4ab0bb  4979 B  CRLF=21
+POST1 sha1 6971bcfb640cdc4da3480ab721089d2103585f0e  1138838 B
+P2 old 188 B -> new 345 B (replace_once, uniqueness asserted; bytes unchanged from r1)
+POST  sha1 1dbd2a67bee8e43e82f7d1898491659d78e2a50b  1138995 B
+anchor PRE line 1453 -> POST line 1474; payload POST lines 1453-1473
+spliced file: proposals/185-a-rank4-hquad-specification\appH-spliced-r2.tex

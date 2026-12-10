@@ -1,0 +1,36 @@
+T1  dGamma_F linear, identity on Sym^1, injective there
+  ok   T1 linearity 
+  ok   T1 identity on Sym^1 + orthonormal basis 
+  ok   T1 injective on Sym^1 
+  CTRL T1 tooth: perturbing a changes dGamma_F(a)           FIRED
+  CTRL T1 tooth: dGamma_F(a) = dGamma_F(-a) would be a failure FIRED
+T2  comparison reduction: 2*pi*dGamma_F(y) = dGamma_F(z)  <=>  2*pi*y = z
+  ok   T2 equivalence both directions 
+  CTRL T2 tooth: y = z would wrongly pass (2*pi not dropped) FIRED
+  CTRL T2 tooth: y = z is not the right criterion           FIRED
+  CTRL T2 tooth: perturbed z breaks the identity            FIRED
+T3  appH constants: 2*pi*dGamma_F(k) = -ln Delta_{M_0} with k = -X_0/l
+  ok   T3 upper sign with k = -X_0/l 
+  CTRL T3 tooth: lower sign / wrong l must fail             FIRED
+T4  dGamma_F(c*1) = c*N, N = number operator; dGamma_F does not kill c
+  ok   T4 dGamma_F(c*1) = c*n on Sym^n 
+  CTRL T4 tooth: dGamma_F(c*1) = 0 for c != 0 must fail     FIRED
+     N acts as n on Sym^n, so N is nonzero for n >= 1; dGamma_F(1) = N != Id on any sector with n >= 1
+T5  affine class: K_0 kills the constant, dGamma_F does not
+  ok   T5 dGamma_F(2k + c*1) = 2 dGamma_F(k) + c*n*I 
+  CTRL T5 tooth: the constant survives dGamma_F for c != 0  FIRED
+     and K_0[2k + c*1] = K_0[2k] for every c, because [X_l, c*1] = 0;
+     so the lifted charge dGamma_F(K_0[2k + c*1]) = dGamma_F(K_0[2k])
+     while dGamma_F itself keeps the constant.  Verified in T6 below.
+T6  the kernel of the charge: K_0[c*1] = 0 in all six orders
+     scope note: [X_l, c*1] = 0 is operator-independent, so the matrix
+     model tests that identity, not the A_{4,12} bracket relations; the
+     bivector coefficients are built from the A_{4,12} constants anyway.
+  ok   T6 Theta^2 = -Pf*1 and Theta Theta^-1 = 1 (A_{4,12} constants) 
+  ok   T6 K_0[c*1] = 0 in all six orders 
+  ok   T6 the charge is linear in H 
+  CTRL T6 tooth: a non-scalar H is not killed               FIRED
+  CTRL T6 tooth: a degenerate bivector has Pf = 0 (no inverse) FIRED
+
+ALL CHECKS PASS
+CONTROLS FIRED 10  DEAD 0

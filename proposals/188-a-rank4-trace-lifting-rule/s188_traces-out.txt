@@ -1,0 +1,34 @@
+T7  Tr_{Sym^n} dGamma_F(h) = [n*C(n+d-1,d-1)/d] Tr h, general d
+  ok   T7 general-d formula, d=1..4, n=0..8 
+  CTRL T7 tooth: wrong formula 'n*Tr h' fails                   FIRED
+  CTRL T7 tooth: wrong formula 'C(n+d-1,d-1)*Tr h' fails        FIRED
+  CTRL T7 tooth: wrong formula '(n+1)*Tr h' fails               FIRED
+T8  the recorded d=2 numbers: sum through N=20 is 1540 Tr h, term n=20 is 210 Tr h
+  ok   T8 truncated sum through N=20 equals 1540 (got 1540)
+  ok   T8 the n=20 term equals 210 (got 210)
+  ok   T8 expansion = Sym-compressed Kronecker = closed formula 
+  CTRL T8 tooth: the full tensor trace differs from the Sym^n trace FIRED
+  CTRL T8 tooth: the sum through N=19 is not 1540               FIRED
+  CTRL T8 tooth: the n=19 term is not 210                       FIRED
+T9  the particle-number sum diverges
+  ok   T9 partial-sum terms strictly increasing from n=2 
+  ok   T9 terms unbounded on n<=60 (max 1830) 
+  ok   T9 partial sums strictly increasing and unbounded (sum through n=200 is 1.3534e+06 Tr h)
+  CTRL T9 tooth: a bounded alternative would have to fail monotonicity FIRED
+T11 the product rule dGamma_F(a)dGamma_F(b) - dGamma_F(ab), exact slot form
+    Expansion: (sum_r a_r)(sum_t b_t) = sum_{r!=t} a_r b_t + sum_r (ab)_r, so
+    the defect is sum_{r!=t} a_r b_t: n(n-1) ordered slot terms, vanishing
+    only at n = 1.  At n = 2 that is a x b + b x a, the right-hand side
+    recorded at appH L1516-1517; at n >= 3 it is a sum of n(n-1) slot terms.
+    SCOPE: this verifies a display the manuscript records and confirms the
+    conclusion drawn from it (the defect vanishes only at n = 1).  It is not
+    a payload claim, it proposes no replacement for the display, and the
+    ordering datum it touches is a separate lead, not bundled here.
+  ok   T11 defect = sum_{r!=t} a_r b_t for d=2,3 and n=1..4 
+  ok   T11 the defect vanishes at n=1 and is nonzero for n=2,3,4 
+  CTRL T11 tooth: the two-slot form holds at n=2 (the check is not vacuous) FIRED
+  CTRL T11 tooth: the two-slot form fails at n=3                FIRED
+  CTRL T11 tooth: the defect is not the single-slot sum a x b   FIRED
+
+ALL CHECKS PASS
+CONTROLS FIRED 10  DEAD 0

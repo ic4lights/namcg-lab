@@ -1,0 +1,27 @@
+Captured stdout of the certificate command (the file is the raw `tee` output of that
+command; re-run it to regenerate).
+
+COMMAND (run from the repository root; the scratch dir is OUTSIDE the repository):
+
+python scripts/payload_kit.py cert "C:/Users/redgi/AppData/Local/Temp/gk186cert" "chapters/appH-microscopic-proofs.tex=proposals/186-a-rank4-two-readings-from-fock/appH-spliced-r1.tex" --probe "The coefficient matrix is therefore not a choice" --probe "factorwise joint functional calculus" --probe "the finite reading is the one-particle sector alone"
+
+OUTPUT:
+
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+c779a5b6cfd56cc67a48b0c6aa6276b58ee1b134 chapters/appH-microscopic-proofs.tex (1145492 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 521 pages, 3775174 bytes
+probe 'The coefficient matrix is therefore not a choice': 1
+probe 'factorwise joint functional calculus': 1
+probe 'the finite reading is the one-particle sector alone': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+RIGHT-MARGIN SCAN RESULT (author directive 2026-11-26): the spliced candidate adds
+ZERO Overfull \hbox at any size (total 0, > 2pt 0, max 0.000pt) across the whole
+521-page build. No new right-margin breach.

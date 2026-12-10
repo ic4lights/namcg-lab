@@ -1,0 +1,48 @@
+\paragraph{The two readings of the input list, from the fluctuation Fock structure.}
+Keep the background with its signs \(w_k\), the unitary \(\mathcal Y\), the multiplicity space \(\mathfrak K=L^2(\mathbb C,\mathrm d^2\mathsf q)\), the one-particle space \(\mathfrak h_{\mathrm{fl}}\), the vector \(\mathsf e\), the isometries of the paragraph on quadratic fluctuations, the coordinates \(X_k\) and the bivector \(\hat\Theta\) of the paragraph on the charge \(K_0\), and the two readings that the paragraph on the specification of \(H_{\mathrm{quad}}\) lists as inputs.
+On the fluctuations the matrices act by the derivations \(\delta_k=[X_k,\cdot\,]\), and the transport relation \([X_k,\mathcal Y(\psi\otimes\mathsf e)]=\mathcal Y(X_k\psi\otimes\mathsf e)\) gives \(\mathcal Y^{-1}\delta_k\mathcal Y=X_k\otimes1\).
+Since the commutator is bilinear, the transport extends by linearity and by Jacobi to every constant-coefficient combination, so \(\mathcal Y^{-1}\mathrm{ad}_B\mathcal Y=B\otimes1\) for every \(B\) in the real span \(L=\mathrm{span}_{\mathbb R}\{X_0,X_1,X_2,X_3\}\).
+By Jacobi the commutator of two derivations is
+\[
+[\delta_k,\delta_l]=\mathrm i\,\mathrm{ad}_{[X_k,X_l]}=\mathrm i\,\mathrm{ad}_{\hat\Theta_{kl}},
+\]
+and \(\hat\Theta_{kl}=\ell c_{kl}{}^mX_m\) lies in \(L\), so the transported commutator map is \(\mathrm i\hat\Theta_{kl}\otimes1\).
+The coefficient matrix is therefore not a choice.
+If \(B_{kl}=\sum_mb_{kl}^mX_m\) with constant \(b_{kl}^m\) defines the same commutator map, then \(\mathrm{ad}_{B_{kl}-\mathrm i\hat\Theta_{kl}}=0\) on the fluctuations; applied to the Hilbert--Schmidt operator \(\mathcal Y(\psi\otimes\mathsf e)\), this gives \([C,\mathcal Y(\psi\otimes\mathsf e)]=0\) with \(C=B_{kl}-\mathrm i\hat\Theta_{kl}\).
+The transport relation, extended by bilinearity to \(C\), rewrites this commutator as \(\mathcal Y(C\psi\otimes\mathsf e)\); its vanishing and the injectivity of \(\mathcal Y\) with \(\mathsf e\neq0\) then force \(C\psi=0\) for every \(\psi\) in the domain of \(C\), the smooth functions of compact support in \(\zeta\neq0\).
+Writing the realization out, the coefficients of \(\partial_1f\) and of \(\partial_2f\) are \(a_0\zeta_1+a_1\zeta_2\) and \(a_0\zeta_2-a_1\zeta_1\) up to a common factor, and the first two force \(a_0=a_1=0\); the coefficient of \(f\) is then \(-\ell(a_2\zeta_1+a_3\zeta_2)\), which forces \(a_2=a_3=0\). The coordinates are linearly independent, so \(B_{kl}=\mathrm i\hat\Theta_{kl}\).
+The first reading of the input list, the commutator matrix of the derivations as the bivector on the fluctuations, is thus derived from the transport relation and the faithfulness of the realization, and it is unique.
+Its inverse is a further step, and it is the only step the Fock structure does not supply.
+The transport is a Lie-algebra homomorphism, determined on the generators and extended by linearity and Jacobi to all of \(L\), so it carries no information at an element outside \(L\); but \(\hat\Theta^{-1}\) is outside \(L\), because the multiplication part of any element of \(L\) is a polynomial of degree at most \(1\) in \((\zeta_1,\zeta_2)\), while
+\[
+\hat\Theta^{-1}_{02}=\frac{\zeta_1}{\ell^2|\zeta|^2},
+\qquad
+\hat\Theta^{-1}_{13}=-\frac{\zeta_1}{\ell^2|\zeta|^2},
+\]
+which is not a polynomial.
+The single datum that supplies the step is the factorwise joint functional calculus \(f(X_2,X_3)\mapsto f(X_2,X_3)\otimes1\), the calculus already used to define \(\hat\Theta^{-1}\) on \(\mathcal H\).
+Adopting it on \(\mathcal H\otimes\mathfrak K\) extends the transport rather than following from it, and with it the transfer identity and the vanishing of \(K_0\) on the multiplicity operators hold as stated.
+The second reading, the one-particle reading of the trace, splits the same way.
+Its form is forced: the comparison requires \(2\pi(-\mathrm iK_0)=-\ln\Delta_{\mathcal M}\), and for \(\mathcal M\) whose modular group is \(\Gamma_{\mathrm F}(\Delta_E^{\mathrm it})\) the integrated modular theory gives \(-\ln\Delta_{\mathcal M}=\mathrm d\Gamma_{\mathrm F}(-\ln\Delta_E)\), so \(-\mathrm iK_0\) must be \(\mathrm d\Gamma_{\mathrm F}\) of a one-particle operator, and with \(\ln\Delta_{\mathcal M_0}=(2\pi/\ell)\,\mathrm d\Gamma_{\mathrm F}(X_0)\) this is \(-\mathrm iK_0=\mathrm d\Gamma_{\mathrm F}(k)\) at the upper sign and \(\gamma_2=\gamma_3=0\).
+Its content is not forced: neither \(\mathfrak h_{\mathrm{fl}}\), nor \(\mathsf e\), nor the isometries singles out the one-particle operator, and the charge is independent of the measurable field \(\upsilon\mapsto\mathsf e_\upsilon\), so no isometry data supplies it.
+Two traces that the phrase could denote are excluded by divergence.
+The Hilbert--Schmidt trace on the fluctuations factorizes,
+\[
+\operatorname{Tr}_{\mathrm{HS}}\bigl(\mathcal Y(A\otimes1)\mathcal Y^*\bigr)=\operatorname{Tr}(A)\,\dim\mathfrak K,
+\]
+and \(\dim\mathfrak K=\infty\), so the trace of the transferred charge diverges.
+The Fock trace is
+\[
+\operatorname{Tr}_{\mathrm{Sym}^n}\mathrm d\Gamma_{\mathrm F}(\mathsf h)=\tfrac{n(n+1)}2\operatorname{Tr}\mathsf h,
+\qquad
+d=2,
+\]
+computed on a \(d\)-dimensional one-particle model with \(d=2\); its sum over the particle number diverges and its one-particle term is \(\operatorname{Tr}\mathsf h\), so the finite reading is the one-particle sector alone, which is also the sector the comparison uses, that comparison being the one-particle operator identity.
+Finally \(\mathrm d\Gamma_{\mathrm F}\) is not multiplicative,
+\[
+\mathrm d\Gamma_{\mathrm F}(\mathsf a)\,\mathrm d\Gamma_{\mathrm F}(\mathsf b)-\mathrm d\Gamma_{\mathrm F}(\mathsf{ab})
+=\bigl(\mathsf a\otimes\mathsf b+\mathsf b\otimes\mathsf a\bigr)\big|_{\mathrm{Sym}^n},
+\]
+which vanishes only at \(n=1\), so a charge on Fock space assembled from products of lifted operators would need an ordering datum in addition to \(\mathsf o\) and \(S\); lifting the one-particle charge directly avoids this and is what makes the one-particle reading the only finite one.
+These are an exact derivation of the uniqueness of the commutator matrix from the transport relation and the faithfulness of the realization, an exact obstruction locating the functional-calculus step outside the Lie span, an application of the integrated modular theory to the form of the charge, and exact finite-matrix computations of the two traces and of the product rule.
+They do not derive the content of the one-particle operator, do not adopt the factorwise functional calculus as a theorem, treat a regulated trace, interactions or symbols of higher degree, select \(\mathsf o\) or the vacuum, identify \(-\mathrm iK_0\) or \(\mathrm d\Gamma_{\mathrm F}(k)\) with \(H_D\) of Definition~\ref{def:rhoD} or with \(U_{\mathrm{ent}}\) of Definition~\ref{def:Uent}, derive the dictionary assumption, and close nothing in Problem~A.

@@ -1,0 +1,41 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+PRE    sha1 e2997accf1c81574725164dd6f560b23aa16e1f7  1150344 B
+PAYLOAD source 4197 B -> CRLF 4222 B
+GUARD  escape survival: identical command multiset
+CTRL   escape-survival guard fires on a removed backslash
+GUARD  content pins: headline, restated input and closer present once
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL   anchor-uniqueness control fires on a duplicated anchor
+CTRL   blank-line-join control fires when the anchor loses its blank line
+POST   sha1 67f191573f057d2c1afaaee581f2d1b93070e0b6  1154566 B  (PRE + 4222 B)
+GUARD  anchor unique after splice
+GUARD  written spliced file matches POST and contains payload + anchor once
+PRE   sha1 e2997accf1c81574725164dd6f560b23aa16e1f7  1150344 B
+INS   sha1 b0cdff94544c275efaff5786485db03a926d9e55  4222 B  CRLF=23
+POST  sha1 67f191573f057d2c1afaaee581f2d1b93070e0b6  1154566 B
+anchor PRE line 1548, POST line 1571
+payload POST lines 1548-1570
+report -> splice-r1.txt
+spliced -> appH-spliced-r1.tex

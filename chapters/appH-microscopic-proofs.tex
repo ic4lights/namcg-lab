@@ -25,7 +25,7 @@ algebraic operator
 \[
 K_0=\frac12\Theta^{-1\mu\nu}\operatorname{tr}\bigl(\hat X_\mu[\hat X_\nu,H_{\mathrm{quad}}]\bigr)
 \]
-is taken here to have Weyl symbol equal to the classical boost/diamond
+is taken here, and \(-\mathrm iK_0\) is taken to have Weyl symbol equal to the classical boost/diamond
 Noether charge
 (Moyal bracket reduces exactly to the Poisson bracket for symbols of
 degree \(\le 2\)). For a Rindler wedge, the Bisognano--Wichmann
@@ -42,7 +42,7 @@ is known to be a vacuum modular Hamiltonian only where it coincides
 with one of
 these generators: the wedge boost charge, for the free theory, or the
 diamond conformal Killing charge, for its free massless scalar part.
-Which of these charges the Weyl symbol of \(K_0\) equals, and for
+Which of these charges the Weyl symbol of \(-\mathrm iK_0\) equals, and for
 which \(H_{\mathrm{quad}}\), is not derived here. Nor is the statement
 that, in the diamond case, the positive spectral subspace generates a
 half-sided inclusion whose modular operator is \(H_D\). Given these
@@ -64,7 +64,7 @@ yield, if it generates a half-sided inclusion (a step not derived here,
 as in the free case) and given a cyclic and separating state, a
 modular operator built from matrix data. That operator would be a
 candidate modular Hamiltonian. It would be the modular Hamiltonian of
-a causal diamond if the semi-classical symbol of \(K_0\) were shown to
+a causal diamond if the semi-classical symbol of \(-\mathrm iK_0\) were shown to
 recover the geometric boost/diamond vector field of the emergent
 geometry, in a sector whose diamond modular flow is known to be
 geometric (for free fields, the massless scalar part cited above);
@@ -1304,15 +1304,15 @@ Hence, if a von Neumann algebra \(\mathcal M\) on that Fock space has \(\Psi_{\m
 for some identity neighbourhood \(\mathcal O_{\mathcal M}\) of \(G_-\), and has \(\ln\Delta_{\mathcal M}=2\pi\mathrm i\,\mathrm d\Gamma_{\mathrm F}(\mathfrak y)\) with \(\mathfrak y\in\mathfrak g_-\), then \(\mathfrak y=\pm E_0+\gamma_2E_2+\gamma_3E_3\) as above.
 The algebra \(\mathcal M_0\) realizes the upper sign and its commutant the lower one, with \(J_{\mathcal L}\mathcal L_{\mathrm c}\) in place of \(\mathcal L_{\mathrm c}\).
 
-With the normalization of Equation~\eqref{eq:appB-BW} at \(\kappa=1\), where a modular Hamiltonian is \(2\pi\) times the boost charge, an identification of \(K_0\) with a modular Hamiltonian in this sector must show that \(2\pi K_0=-\ln\Delta_{\mathcal M}\) for a von Neumann algebra \(\mathcal M\) with \(\Psi_{\mathrm F}\) cyclic and separating; the classification constrains this only when \(\mathcal M\) satisfies the regularity hypothesis.
-For such a regular \(\mathcal M\), if \(K_0\) is \(\mathrm d\Gamma_{\mathrm F}\) of an operator in the span of \(X_0,X_2,X_3\), the identification is equivalent to the one-particle identity
+With the normalization of Equation~\eqref{eq:appB-BW} at \(\kappa=1\), where a modular Hamiltonian is \(2\pi\) times the boost charge, an identification of \(-\mathrm iK_0\) with a modular Hamiltonian in this sector must show that \(2\pi(-\mathrm iK_0)=-\ln\Delta_{\mathcal M}\) for a von Neumann algebra \(\mathcal M\) with \(\Psi_{\mathrm F}\) cyclic and separating; the classification constrains this only when \(\mathcal M\) satisfies the regularity hypothesis.
+For such a regular \(\mathcal M\), if \(-\mathrm iK_0\) is \(\mathrm d\Gamma_{\mathrm F}\) of an operator in the span of \(X_0,X_2,X_3\), the identification is equivalent to the one-particle identity
 \[
-K_0=\mathrm d\Gamma_{\mathrm F}(k),\qquad k=-\frac1\ell\bigl(\pm X_0+\gamma_2X_2+\gamma_3X_3\bigr)\ \text{on }\mathcal H_-,
+-\mathrm iK_0=\mathrm d\Gamma_{\mathrm F}(k),\qquad k=-\frac1\ell\bigl(\pm X_0+\gamma_2X_2+\gamma_3X_3\bigr)\ \text{on }\mathcal H_-,
 \]
 for real \(\gamma_2,\gamma_3\); for the upper sign and \(\gamma_2=\gamma_3=0\), \(k\) is the Weyl quantization of \(\zeta\cdot p\).
 The classification says nothing about charges outside the span of the \(X_k\), such as \(C_{(0,1)}\) or \(\ln h_{\mathrm P}\).
 The comparison itself needs data the matrices do not yet supply.
-\(H_{\mathrm{quad}}\) is not specified for this background, and the formula for \(K_0\) is written for constant \(\Theta\), whereas here the bivector \(\ell c_{kl}{}^mX_m\) is an operator.
+The formula for \(K_0\) at the operator bivector \(\ell c_{kl}{}^mX_m\) is derived in the paragraph on the charge \(K_0\) at the operator bivector of the rank-\(4\) point, and a conditional specification of \(H_{\mathrm{quad}}\) for this background is given in the paragraph on the specification of \(H_{\mathrm{quad}}\) at the rank-\(4\) point.
 Through the trace, \(K_0\) is a functional of the matrices; for \(H_{\mathrm{quad}}\) quadratic in matrix fluctuations it is a quadratic form on a fluctuation space built from operators on \(\mathcal H\), not from \(\mathcal H\) itself.
 A comparison therefore needs a quadratic fluctuation Hamiltonian \(H_{\mathrm{quad}}\) about this background, an isometry from \(\mathcal H_-\) into the one-particle space of the fluctuations that intertwines the actions of \(G_-\) and carries \(\mathcal L\) to the standard subspace of that space, and the one-particle operator of \(K_0\) restricted to its image.
 Since the theorem holds for every unitary representation with discrete kernel, the classification applies on that space if \(G_-\) acts there unitarily with discrete kernel and the regularity hypothesis holds there.
@@ -1392,6 +1392,181 @@ The real inner product is the trace form of the action; \(S_2\) defines no time 
 The symplectic form of the Weyl operators is the imaginary part of the inner product of \(\mathfrak h_{\mathrm{fl}}\), fixed by the trace form and \(\mathsf j_{\mathrm P}\), not by \(S_2\), and \(S_2\) is not the Hamiltonian \(H_{\mathrm{quad}}\) of the preceding paragraph.
 They do not derive the vacuum from the matrix integral, treat interactions, domains beyond the Schwartz space or a regulated trace, or select \(\mathsf e\), \(\mathsf e_\upsilon\) or \(\mathfrak K_{\mathbb R}\).
 They do not compute \(K_0\), do not identify \(\mathcal L_{\mathrm{fl}}\) or its modular Hamiltonian with \(H_D\) of Definition~\ref{def:rhoD} or with \(U_{\mathrm{ent}}\) of Definition~\ref{def:Uent}, do not derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{The charge \(K_0\) at the operator bivector of the rank-\(4\) point.}
+Keep the background, the Weyl pairs with the map \(Q\), the ordering datum \(S\), the field \(\varepsilon=x_k\partial_k\), the set \(\Omega\), the operator \(\mathcal C\), the density \(h_{\mathrm P}\), the subspace \(\mathcal H_-\), the unitary \(\mathcal Y\), the space \(\mathfrak h_{\mathrm{fl}}\), the vector \(\mathsf e\) and the operator \(k\) of the preceding paragraphs.
+Here \([X_k,X_l]=\mathrm i\hat\Theta_{kl}\) with \(\hat\Theta_{kl}=\ell c_{kl}{}^mX_m\), whose nonzero entries are \(\pm\ell X_2\) and \(\pm\ell X_3\); they commute, and \(\hat\Theta^2=-\operatorname{Pf}\hat\Theta\,\mathbb 1\).
+The joint functional calculus of \(X_2\) and \(X_3\) therefore gives
+\[
+\hat\Theta^{-1}=-\hat\Theta\,(\operatorname{Pf}\hat\Theta)^{-1}=-\frac{\mathcal C^2\,\hat\Theta}{4\pi^2\ell^4},
+\]
+the multiplication by the pointwise inverse of the bivector, whose nonzero entries are \(\mathcal C/(2\pi\ell^2)\) times \(\pm\zeta_1/|\zeta|\) or \(\pm\zeta_2/|\zeta|\).
+The zero set \(\zeta=0\) of the Pfaffian carries no weight in the joint spectral measure \(|\psi|^2\,\mathrm d^2\zeta\) of \(X_2\) and \(X_3\), so \(\hat\Theta^{-1}\) is densely defined, and the common domain of its entries is the domain of \(\mathcal C\); a continuous vector with \(\psi(0)\neq0\) is not in it, since \(\int|\psi|^2|\zeta|^{-2}\,\mathrm d^2\zeta\) then diverges logarithmically at \(\zeta=0\).
+The smooth functions of compact support in \(\zeta\neq0\) form a domain left invariant by every \(X_k\), every entry of \(\hat\Theta^{-1}\) and every \(Q(f)\) below.
+Since the entries are functions of \(x_2\) and \(x_3\) alone, every Weyl pair quantizes the pointwise inverse to the same operator, \(Q_{\alpha,n}(\Theta^{-1})=\hat\Theta^{-1}\), by the paragraph on Weyl pairs; the inverse itself needs no ordering, and what remains open is the order of the three factors.
+
+For an operator \(H\) on that domain, each of the six orders of the factors \((\hat\Theta^{-1})_{kl}\), \(X_k\) and \([X_l,H]\), summed over \(k,l\) with the factor \(\tfrac12\), defines an operator; the printed order is \((\hat\Theta^{-1})_{kl}X_k[X_l,H]\).
+Taking adjoints reverses the order and, for symmetric \(H\), changes the sign of \([X_l,H]\), so \(-\mathrm iK_0[H]\) is formally symmetric for every combination of the six orders with equal weights on each order and on its reverse; call these reversal-symmetric, and let \(\mathsf o\) be the weight of the printed order together with its reverse.
+The divergence of the inverse does not vanish,
+\[
+\sum_k[X_k,(\hat\Theta^{-1})_{kl}]=-2\mathrm i\ell\,(\hat\Theta^{-1})_{0l},
+\]
+because \(\operatorname{tr}\operatorname{ad}E_0=2\), the non-unimodularity of the paragraph on the matrix trace.
+At constant \(\Theta\) the inverse is a scalar and \(\Theta^{-1}_{kl}[X_k,[X_l,H]]=\tfrac12\Theta^{-1}_{kl}[[X_k,X_l],H]=0\), so all six orders give the same \(K_0\).
+Let \(\mathcal Q\) be the class of symbols \(f=\sum_{a+b\le2}u_{ab}\,x_0^ax_1^b\) with \(u_{ab}\) smooth functions of \((x_2,x_3)\neq0\), for which \(Q(f)\) does not depend on the Weyl pair.
+For \(H=Q(f)\) with \(f\in\mathcal Q\), every reversal-symmetric order gives
+\[
+K_0[H]=\frac{\mathrm i}{2}\,Q(\varepsilon f)+(1-2\mathsf o)\,\frac{\mathrm i}{2}\,Q\bigl(S_{kl}\partial_k\partial_lf\bigr),
+\qquad
+S_{kl}\partial_k\partial_lf=\ell^2(u_{20}-u_{02}),
+\]
+and on \(H=\mathsf c_kX_k\) with real coefficients \(\mathsf c_k\) the printed order alone gives \(\tfrac{\mathrm i}{2}H-\ell\mathsf c_0\), its reverse \(\tfrac{\mathrm i}{2}H+\ell\mathsf c_0\), and each of the other four orders \(\tfrac{\mathrm i}{2}H\).
+Since \(\varepsilon\) maps \(\mathcal Q\) into itself, the member \(K_0^{\mathrm W}[H]=\tfrac{\mathrm i}{2}Q(\varepsilon f)\), at \(\mathsf o=\tfrac12\), does not depend on the Weyl pair: the paragraph on Weyl pairs removes the pair dependence of this symbol-level definition, not the order of the product.
+Within the reversal-symmetric orders the order is thus a labelled input, the weight \(\mathsf o\), and it acts only through the ordering datum \(S\) and only on symbols with \(u_{20}\neq u_{02}\).
+In the pair \((\zeta,p)\) the field \(\varepsilon\) is \(\zeta\cdot\partial_\zeta\) at fixed \(p\), so \(-\mathrm iK_0^{\mathrm W}[H]\) is half the derivative at \(s=0\) of \(Q\bigl(f(e^sx)\bigr)\), the response of the symbol of \(H\) to the rescaling \(x\mapsto e^sx\), and no inverse of \(\Theta\) enters it.
+For instance \(\varepsilon\ln\operatorname{Pf}\Theta=2\), so \(K_0[\ln h_{\mathrm P}]=\mathrm i\) for every order.
+At constant \(\Theta\) the same computation gives \(K_0=\tfrac{\mathrm i}{2}W_\Theta(x^\mu\partial_\mu h)\) for every order when \(H_{\mathrm{quad}}=W_\Theta(h)\) is an operator on \(\mathcal H\).
+With the factor and the inverse as printed, \(K_0\) is therefore \(\mathrm i\) times a symmetric operator, at constant \(\Theta\) for every order and here for every reversal-symmetric order, and the real charge is \(-\mathrm iK_0\).
+At constant \(\Theta\), \(-\mathrm iK_0=H_{\mathrm{quad}}\) for homogeneous quadratic \(h\), so the question left open in the free/Poisson lemma, which charge \(K_0\) equals, is the question of which \(H_{\mathrm{quad}}\) is used.
+
+On the fluctuations the matrices act by the derivations \([X_k,\cdot\,]\), which \(\mathcal Y\) carries to \(X_k\otimes1\).
+Their commutators are \(\mathrm i[\hat\Theta_{kl},\cdot\,]\), which \(\mathcal Y\) carries to \(\mathrm i\hat\Theta_{kl}\otimes1\) because \(\hat\Theta\) is linear in the \(X_m\); the inverse of the coefficient matrix of this commutator map is \(\hat\Theta^{-1}\otimes1\).
+The commutator with \(\hat\Theta^{-1}\) is not of this form, so reading \(\Theta\) on the fluctuations as the commutator matrix of the derivations is an input, as is the one-particle reading of the trace: for \(H_{\mathrm{quad}}=\mathrm d\Gamma_{\mathrm F}(\mathsf h)\), second quantized over \(\mathfrak h_{\mathrm{fl}}\), take \(K_0=\mathrm d\Gamma_{\mathrm F}(K_0[\mathsf h])\).
+Then
+\[
+K_0\bigl[\mathcal Y(H\otimes1)\mathcal Y^*\bigr]=\mathcal Y\bigl(K_0[H]\otimes1\bigr)\mathcal Y^*,
+\]
+which leaves \(\mathfrak h_{\mathrm{fl}}\) invariant, and the isometry \(\psi\mapsto\mathcal Y(\psi\otimes\mathsf e)\) carries \(K_0[H]\) on \(\mathcal H_-\) to it whenever \(K_0[H]\) leaves \(\mathcal H_-\) invariant.
+An operator \(\mathcal Y(1\otimes\mathsf v)\mathcal Y^*\) that acts on the multiplicity alone, such as the generator of the flow \(\operatorname{Ad}h_{\mathrm P}^{\mathrm it}\), commutes with the derivations and has \(K_0=0\).
+The comparison of the paragraph on Euler elements, read with this normalization, is \(-\mathrm iK_0=\mathrm d\Gamma_{\mathrm F}(k)\).
+For \(H=Q(f)\) with \(f\) a real polynomial of degree at most \(2\) in the \(x_k\), with parts \(f_2,f_1,f_0\) of degree \(2,1,0\), one has \(\tfrac12\varepsilon f=f_2+\tfrac12f_1\), and the \(S\)-term is a constant.
+Hence, for every reversal-symmetric order, \(-\mathrm iK_0[H]=k\) holds exactly if \(H=2k+c\,\mathbb 1\) with \(c\) real; for \(K_0^{\mathrm W}\) and \(f\in\mathcal Q\), exactly if every coefficient of \(f+\tfrac2\ell(\pm x_0+\gamma_2x_2+\gamma_3x_3)\) at \(x_0^ax_1^b\) is homogeneous of degree \(-a-b\) in \((x_2,x_3)\).
+The printed order alone gives \(-\mathrm iK_0[2k]=k\mp2\mathrm i\), which is not symmetric.
+Up to its factor, the second variation of a single Hermitian fluctuation field is the quadratic form of \(\mathcal Y(\mathsf L_w\otimes1)\mathcal Y^*\), with \(\mathsf L_w=\sum_lw_lX_l^2\).
+Since \(w_0=w_1\), its \(S\)-term vanishes, and \(-\mathrm iK_0[\mathsf L_w]=\mathsf L_w\) for every reversal-symmetric order: a second-order operator outside the span of the \(X_k\), so \(-\mathrm iK_0=\mathrm d\Gamma_{\mathrm F}(k)\) fails for both signs and all \(\gamma_2,\gamma_3\) if \(S_2\) is used as \(H_{\mathrm{quad}}\).
+At the one-particle level, then, the identity required in the paragraph on Euler elements holds exactly when the one-particle operator of \(H_{\mathrm{quad}}\) is twice the charge \(k\), up to a constant, and \(K_0\) selects no charge of its own.
+These are exact operator identities on smooth functions of compact support in \(\zeta\neq0\), exact symbolic computations for symbols in \(\mathcal Q\), and numerical checks.
+The order weight \(\mathsf o\), the normalization \(-\mathrm iK_0\), the one-particle reading of the trace, the commutator matrix of the derivations as the bivector on the fluctuations, and the class of \(H_{\mathrm{quad}}\) are inputs.
+They do not derive \(H_{\mathrm{quad}}\), select \(\mathsf o\) or the vacuum, treat symbols of higher degree in \((x_0,x_1)\), interactions or a regulated trace, or give error control.
+They do not identify \(-\mathrm iK_0\) or \(\mathrm d\Gamma_{\mathrm F}(k)\) with \(H_D\) of Definition~\ref{def:rhoD} or with \(U_{\mathrm{ent}}\) of Definition~\ref{def:Uent}, do not derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{Specification of \(H_{\mathrm{quad}}\) at the rank-\(4\) point.}
+Keep the background with its signs \(w_k\), the Weyl map \(Q\), the class \(\mathcal Q\), the ordering datum \(S\), the field \(\varepsilon\), the subspace \(\mathcal H_-\), the charge \(k\), the unitary \(\mathcal Y\), the space \(\mathfrak h_{\mathrm{fl}}\), the vector \(\mathsf e\) and the isometries \(\psi\mapsto\mathcal Y(\psi\otimes\mathsf e_\upsilon)\) of the preceding paragraphs.
+The matrices supply the data of the specification through the stationary point of Equation~\eqref{eq:Smatrix}: the coordinates \(X_k\), hence \(k\), and the bivector \(\hat\Theta\), hence \(K_0\); they do not supply the selection within the admissible class, which the modular comparison of the paragraph on Euler elements fixes.
+That comparison requires \(2\pi(-\mathrm iK_0)=-\ln\Delta_{\mathcal M}\) for a regular von Neumann algebra \(\mathcal M\) with \(\Psi_{\mathrm F}\) cyclic and separating, and there reduces, when \(-\mathrm iK_0\) is \(\mathrm d\Gamma_{\mathrm F}\) of an operator in the span of \(X_0,X_2,X_3\), to the one-particle identity \(-\mathrm iK_0=\mathrm d\Gamma_{\mathrm F}(k)\).
+By the preceding paragraph, with the one-particle reading of the trace, for \(f\) a real polynomial of degree at most \(2\) in the \(x_k\), \(H_{\mathrm{quad}}=\mathrm d\Gamma_{\mathrm F}(\mathsf h)\) satisfies this identity at every reversal-symmetric order exactly when the one-particle operator \(\mathsf h\) on the image of the isometry is
+\[
+\mathsf h=2k+c\,\mathbb 1=-\frac{2}{\ell}\bigl(\pm X_0+\gamma_2X_2+\gamma_3X_3\bigr)+c\,\mathbb 1,\qquad c\in\mathbb R,
+\]
+for real \(\gamma_2,\gamma_3\) and either sign; the factor \(2\) is forced rather than chosen, because \(k\) is homogeneous of degree \(1\) for \(\varepsilon\) and the spread formula carries the factor \(\tfrac12\).
+At the symbol level this is the affine class \(f=2f_k+g\) with \(f_k=-\tfrac1\ell(\pm x_0+\gamma_2x_2+\gamma_3x_3)\) and \(g=\sum_{a+b\le2}u_{ab}\,x_0^ax_1^b\).
+For \(f\) a real polynomial of degree at most \(2\) in the \(x_k\), and for every reversal-symmetric order, the admissible \(g\) is the constant \(c\); for \(K_0^{\mathrm W}\) and \(f\in\mathcal Q\), admissibility is that every \(u_{ab}\) of \(g\) is homogeneous of degree \(-a-b\) in \((x_2,x_3)\); for every reversal-symmetric order and \(f\in\mathcal Q\), admissibility is that the coefficients of \(g\) at \(x_0\) and \(x_1\) are homogeneous of degree \(-1\), those at \(x_0^2\), \(x_0x_1\) and \(x_1^2\) of degree \(-2\), and
+\[
+u_{00}=(1-2\mathsf o)\,\frac{\ell^2}{2}\,(u_{20}-u_{02})+\chi,
+\]
+with \(\chi\) homogeneous of degree \(0\); this specializes to the two conditions of the preceding paragraph: the polynomial case at every order, and the case \(\mathsf o=\tfrac12\) on \(\mathcal Q\).
+The candidate class is disjoint from the excluded one: up to its factor the second variation of a single Hermitian fluctuation field has one-particle operator \(\mathsf L_w=\sum_lw_lX_l^2\), and \(-\mathrm iK_0[\mathsf L_w]=\mathsf L_w\) for every reversal-symmetric order, a second-order operator outside the affine class, so \(S_2\) is not an admissible \(H_{\mathrm{quad}}\) at either sign, while \(\mathsf h=2k+c\,\mathbb 1\) is admissible for every order; a negative would require the additional hypothesis that \(H_{\mathrm{quad}}\) is the second variation itself.
+With this \(H_{\mathrm{quad}}\), the charge is \(-\mathrm iK_0=\mathrm d\Gamma_{\mathrm F}(k)\) for every reversal-symmetric order, independently of the measurable field \(\upsilon\mapsto\mathsf e_\upsilon\), because the transfer above carries \(K_0\) through \(\mathcal Y\) acting on the \(\mathcal H\) factor alone; the reality of \(\mathsf e\) remains the condition carrying \(\mathcal L\) into \(\mathcal L_{\mathrm{fl}}\).
+The constant \(c\) is invisible to \(K_0\), and the sign and \(\gamma_2,\gamma_3\) are the labels of the Euler element of \(\mathcal M\) whose modular charge is \(k\), with \(\mathcal M_0\) the upper sign and \(\gamma_2=\gamma_3=0\), for which \(k\) is the Weyl quantization of \(\zeta\cdot p\).
+These are exact symbolic computations on the class \(\mathcal Q\) and its polynomial subclass, an application of the Euler-element classification to the comparison requirement, and a conditional specification of the class of \(H_{\mathrm{quad}}\), which the preceding paragraph lists as an input, under the two readings of the preceding paragraph and the normalization \(-\mathrm iK_0\).
+They do not derive the vacuum, select the order weight \(\mathsf o\) for symbols outside the canonical class, treat symbols of higher degree in \((x_0,x_1)\), interactions, a regulated trace or error control, do not identify \(-\mathrm iK_0\) or \(\mathrm d\Gamma_{\mathrm F}(k)\) with \(H_D\) of Definition~\ref{def:rhoD} or with \(U_{\mathrm{ent}}\) of Definition~\ref{def:Uent}, do not derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{The two readings of the input list, from the fluctuation Fock structure.}
+Keep the background with its signs \(w_k\), the unitary \(\mathcal Y\), the multiplicity space \(\mathfrak K=L^2(\mathbb C,\mathrm d^2\mathsf q)\), the one-particle space \(\mathfrak h_{\mathrm{fl}}\), the vector \(\mathsf e\), the isometries of the paragraph on quadratic fluctuations, the coordinates \(X_k\) and the bivector \(\hat\Theta\) of the paragraph on the charge \(K_0\), and the two readings that the paragraph on the specification of \(H_{\mathrm{quad}}\) lists as inputs.
+On the fluctuations the matrices act by the derivations \(\delta_k=[X_k,\cdot\,]\), and the transport relation \([X_k,\mathcal Y(\psi\otimes\mathsf e)]=\mathcal Y(X_k\psi\otimes\mathsf e)\) gives \(\mathcal Y^{-1}\delta_k\mathcal Y=X_k\otimes1\).
+Since the commutator is bilinear, the transport extends by linearity and by Jacobi to every constant-coefficient combination, so \(\mathcal Y^{-1}\mathrm{ad}_B\mathcal Y=B\otimes1\) for every \(B\) in the real span \(L=\mathrm{span}_{\mathbb R}\{X_0,X_1,X_2,X_3\}\).
+By Jacobi the commutator of two derivations is
+\[
+[\delta_k,\delta_l]=\mathrm i\,\mathrm{ad}_{[X_k,X_l]}=\mathrm i\,\mathrm{ad}_{\hat\Theta_{kl}},
+\]
+and \(\hat\Theta_{kl}=\ell c_{kl}{}^mX_m\) lies in \(L\), so the transported commutator map is \(\mathrm i\hat\Theta_{kl}\otimes1\).
+The coefficient matrix is therefore not a choice.
+If \(B_{kl}=\sum_mb_{kl}^mX_m\) with constant \(b_{kl}^m\) defines the same commutator map, then \(\mathrm{ad}_{B_{kl}-\mathrm i\hat\Theta_{kl}}=0\) on the fluctuations; applied to the Hilbert--Schmidt operator \(\mathcal Y(\psi\otimes\mathsf e)\), this gives \([C,\mathcal Y(\psi\otimes\mathsf e)]=0\) with \(C=B_{kl}-\mathrm i\hat\Theta_{kl}\).
+The transport relation, extended by bilinearity to \(C\), rewrites this commutator as \(\mathcal Y(C\psi\otimes\mathsf e)\); its vanishing and the injectivity of \(\mathcal Y\) with \(\mathsf e\neq0\) then force \(C\psi=0\) for every \(\psi\) in the domain of \(C\), the smooth functions of compact support in \(\zeta\neq0\).
+Writing the realization out, the coefficients of \(\partial_1f\) and of \(\partial_2f\) are \(a_0\zeta_1+a_1\zeta_2\) and \(a_0\zeta_2-a_1\zeta_1\) up to a common factor, and the first two force \(a_0=a_1=0\); the coefficient of \(f\) is then \(-\ell(a_2\zeta_1+a_3\zeta_2)\), which forces \(a_2=a_3=0\). The coordinates are linearly independent, so \(B_{kl}=\mathrm i\hat\Theta_{kl}\).
+The first reading of the input list, the commutator matrix of the derivations as the bivector on the fluctuations, is thus derived from the transport relation and the faithfulness of the realization, and it is unique.
+Its inverse is a further step, and it is the only step the Fock structure does not supply.
+The transport is a Lie-algebra homomorphism, determined on the generators and extended by linearity and Jacobi to all of \(L\), so it carries no information at an element outside \(L\); but \(\hat\Theta^{-1}\) is outside \(L\), because the multiplication part of any element of \(L\) is a polynomial of degree at most \(1\) in \((\zeta_1,\zeta_2)\), while
+\[
+\hat\Theta^{-1}_{02}=\frac{\zeta_1}{\ell^2|\zeta|^2},
+\qquad
+\hat\Theta^{-1}_{13}=-\frac{\zeta_1}{\ell^2|\zeta|^2},
+\]
+which is not a polynomial.
+The single datum that supplies the step is the factorwise joint functional calculus \(f(X_2,X_3)\mapsto f(X_2,X_3)\otimes1\), the calculus already used to define \(\hat\Theta^{-1}\) on \(\mathcal H\).
+Adopting it on \(\mathcal H\otimes\mathfrak K\) extends the transport rather than following from it, and with it the transfer identity and the vanishing of \(K_0\) on the multiplicity operators hold as stated.
+The second reading, the one-particle reading of the trace, splits the same way.
+Its form is forced: the comparison requires \(2\pi(-\mathrm iK_0)=-\ln\Delta_{\mathcal M}\), and for \(\mathcal M\) whose modular group is \(\Gamma_{\mathrm F}(\Delta_E^{\mathrm it})\) the integrated modular theory gives \(-\ln\Delta_{\mathcal M}=\mathrm d\Gamma_{\mathrm F}(-\ln\Delta_E)\), so \(-\mathrm iK_0\) must be \(\mathrm d\Gamma_{\mathrm F}\) of a one-particle operator, and with \(\ln\Delta_{\mathcal M_0}=(2\pi/\ell)\,\mathrm d\Gamma_{\mathrm F}(X_0)\) this is \(-\mathrm iK_0=\mathrm d\Gamma_{\mathrm F}(k)\) at the upper sign and \(\gamma_2=\gamma_3=0\).
+Its content is not forced: neither \(\mathfrak h_{\mathrm{fl}}\), nor \(\mathsf e\), nor the isometries singles out the one-particle operator, and the charge is independent of the measurable field \(\upsilon\mapsto\mathsf e_\upsilon\), so no isometry data supplies it.
+Two traces that the phrase could denote are excluded by divergence.
+The Hilbert--Schmidt trace on the fluctuations factorizes,
+\[
+\operatorname{Tr}_{\mathrm{HS}}\bigl(\mathcal Y(A\otimes1)\mathcal Y^*\bigr)=\operatorname{Tr}(A)\,\dim\mathfrak K,
+\]
+and \(\dim\mathfrak K=\infty\), so the trace of the transferred charge diverges.
+The Fock trace is
+\[
+\operatorname{Tr}_{\mathrm{Sym}^n}\mathrm d\Gamma_{\mathrm F}(\mathsf h)=\tfrac{n(n+1)}2\operatorname{Tr}\mathsf h,
+\qquad
+d=2,
+\]
+computed on a \(d\)-dimensional one-particle model with \(d=2\); its sum over the particle number diverges and its one-particle term is \(\operatorname{Tr}\mathsf h\), so the finite reading is the one-particle sector alone, which is also the sector the comparison uses, that comparison being the one-particle operator identity.
+Finally \(\mathrm d\Gamma_{\mathrm F}\) is not multiplicative,
+\[
+\mathrm d\Gamma_{\mathrm F}(\mathsf a)\,\mathrm d\Gamma_{\mathrm F}(\mathsf b)-\mathrm d\Gamma_{\mathrm F}(\mathsf{ab})
+=\bigl(\mathsf a\otimes\mathsf b+\mathsf b\otimes\mathsf a\bigr)\big|_{\mathrm{Sym}^n},
+\]
+which vanishes only at \(n=1\), so a charge on Fock space assembled from products of lifted operators would need an ordering datum in addition to \(\mathsf o\) and \(S\); lifting the one-particle charge directly avoids this and is what makes the one-particle reading the only finite one.
+These are an exact derivation of the uniqueness of the commutator matrix from the transport relation and the faithfulness of the realization, an exact obstruction locating the functional-calculus step outside the Lie span, an application of the integrated modular theory to the form of the charge, and exact finite-matrix computations of the two traces and of the product rule.
+They do not derive the content of the one-particle operator, do not adopt the factorwise functional calculus as a theorem, treat a regulated trace, interactions or symbols of higher degree, select \(\mathsf o\) or the vacuum, identify \(-\mathrm iK_0\) or \(\mathrm d\Gamma_{\mathrm F}(k)\) with \(H_D\) of Definition~\ref{def:rhoD} or with \(U_{\mathrm{ent}}\) of Definition~\ref{def:Uent}, derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{The factorwise joint functional calculus on the product space.}
+Keep the background with its signs \(w_k\), the realization of the rank-\(4\) algebra on \(\mathcal H=L^2(\mathbb R^2,\mathrm d^2\zeta)\), the unitary \(\mathcal Y\), the multiplicity space \(\mathfrak K=L^2(\mathbb C,\mathrm d^2\mathsf q)\), the coordinates \(X_2=-\ell\zeta_1\) and \(X_3=-\ell\zeta_2\), the bivector \(\hat\Theta\) with the entries \(\hat\Theta^{-1}_{kl}\) of the paragraph on the charge \(K_0\), and the domain \(D\) of smooth functions of compact support in \(\zeta\neq0\).
+The datum that the preceding paragraph names is not an adoption.
+Both factors are \(L^2\) spaces, so the canonical unitary identifies \(\mathcal H\otimes\mathfrak K\) with \(L^2(\mathbb R^2\times\mathbb C,\mathrm d^2\zeta\,\mathrm d^2\mathsf q)\), and under it \(X_2\otimes1\) and \(X_3\otimes1\) are multiplication by \(-\ell\zeta_1\) and \(-\ell\zeta_2\), functions of \(\zeta\) alone.
+For a Borel set \(\Sigma\subset\mathbb R^2\), the projection onto the joint spectral subspace \(\{(-\ell\zeta_1,-\ell\zeta_2)\in\Sigma\}\) is multiplication by the indicator function, a function of \(\zeta\) alone; these projections form a projection-valued measure and integrate \(X_2\otimes1\) and \(X_3\otimes1\), and a joint spectral measure of a commuting pair is unique, so the joint spectral measure of the pair is \(E\otimes1\), with \(E\) the joint spectral measure of \(X_2\) and \(X_3\) on \(\mathcal H\).
+Hence, on the maximal domain,
+\[
+f(X_2\otimes1,X_3\otimes1)=f(X_2,X_3)\otimes1
+\]
+for every Borel \(f\) on \(\mathbb R^2\setminus\{0\}\), the origin being a single Lebesgue-null point of the joint measure; the entries of \(\hat\Theta^{-1}\) are rational in \((x_2,x_3)\) and smooth on \(\mathbb R^2\setminus\{0\}\), hence in this class.
+On \(D\otimes\mathfrak K\), dense in \(\mathcal H\otimes\mathfrak K\), the product rule \((A\otimes1)(B\otimes1)=(AB)\otimes1\) on product vectors carries the inverse identity of the paragraph on the charge \(K_0\) to the tensor side,
+\[
+\sum_m(\hat\Theta^{-1}_{km}\otimes1)(\hat\Theta_{ml}\otimes1)=\delta_{kl}\,\mathbb 1,
+\]
+and among multiplication-type operators the inverse is unique at every \(\zeta\neq0\), because \(\det\hat\Theta=(\operatorname{Pf}\hat\Theta)^2=\ell^8|\zeta|^4\neq0\) there; the inverse step of the charge paragraph, that the inverse of the coefficient matrix of the commutator map is \(\hat\Theta^{-1}\otimes1\), is therefore derived on \(D\otimes\mathfrak K\), not adopted.
+The transfer identity of the charge paragraph then holds as stated for every reversal-symmetric order: each factor transports, \(X_k\) to \(X_k\otimes1\) by the transport relation, \([X_l,\cdot\,]\) to \([X_l\otimes1,\cdot\,]\) by bilinearity, and \((\hat\Theta^{-1})_{kl}\) to \((\hat\Theta^{-1})_{kl}\otimes1\) by the calculus above, and products multiply through \(\mathcal Y\),
+\[
+\mathcal Y(A\otimes1)\mathcal Y^*\,\mathcal Y(B\otimes1)\mathcal Y^*=\mathcal Y(AB\otimes1)\mathcal Y^*,
+\]
+since \(\mathcal Y\) is unitary.
+The second reading of the input list, the one-particle reading of the trace, remains an input, as do the order weight, the normalization, the class of \(H_{\mathrm{quad}}\) and the vacuum.
+The calculus does not follow from the transport as a homomorphism, and the bounded negative of the preceding paragraph stands within its class: for the multiplication operator \(M_g\) with \(g(\zeta)=\zeta_1^2\), the transported commutator of \(M_g\) has kernel multiplier \(g((1+\mathsf q)u)-g(\mathsf q u)=u_1^2(1+2\mathsf q_1)\), not \(g(u)=u_1^2\), so \(\mathcal Y^{-1}\mathrm{ad}_{M_g}\mathcal Y\neq M_g\otimes1\); the map agrees with the transport relation on the span of \(X_2\) and \(X_3\) and is a construction on \(\mathcal H\otimes\mathfrak K\) independent of the transport.
+These are a construction of the factorwise joint functional calculus from the tensor-product structure of the two \(L^2\) factors, the transfer of the inverse identity by the product rule, and exact symbolic and numerical checks.
+They do not derive the content of the one-particle operator, select \(\mathsf o\) or the vacuum, treat a regulated trace, interactions or symbols of higher degree, identify \(-\mathrm iK_0\) or \(\mathrm d\Gamma_{\mathrm F}(k)\) with \(H_D\) of Definition~\ref{def:rhoD} or with \(U_{\mathrm{ent}}\) of Definition~\ref{def:Uent}, derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{The modular comparison evaluates no trace.}
+Keep the background with its signs \(w_k\), the realization on \(\mathcal H=L^2(\mathbb R^2,\mathrm d^2\zeta)\), the unitary \(\mathcal Y\), the multiplicity space \(\mathfrak K\), the one-particle space \(\mathfrak h_{\mathrm{fl}}\), the Fock data \(\Gamma_{\mathrm F}\), \(\mathrm d\Gamma_{\mathrm F}\), \(\Psi_{\mathrm F}\) and \(\mathcal M(\mathcal E)\), the charge \(K_0\) of the paragraph on the charge \(K_0\) at the operator bivector of the rank-\(4\) point, and the two readings and the two traces of the two preceding paragraphs.
+The comparison of the paragraph on the specification of \(H_{\mathrm{quad}}\) at the rank-\(4\) point is \(2\pi(-\mathrm iK_0)=-\ln\Delta_{\mathcal M}\) for a regular \(\mathcal M\) with \(\Psi_{\mathrm F}\) cyclic and separating, and no trace is evaluated in it or in its reduction.
+Its right-hand side is \(\mathrm d\Gamma_{\mathrm F}\) of a one-particle operator by the integrated modular theory of the paragraph on the two readings, and its left-hand side is, by the prescription of the paragraph on the charge \(K_0\), \(\mathrm d\Gamma_{\mathrm F}\) of the one-particle charge.
+Since \(\mathrm d\Gamma_{\mathrm F}\) is linear and is the identity on the one-particle sector,
+\[
+2\pi\,\mathrm d\Gamma_{\mathrm F}(\mathsf y)=\mathrm d\Gamma_{\mathrm F}(\mathsf z)
+\qquad\Longleftrightarrow\qquad
+2\pi\mathsf y=\mathsf z
+\]
+for one-particle operators \(\mathsf y,\mathsf z\), so the comparison is the one-particle identity, and the classification of the paragraph on Euler elements restricts the lifted operator to the charge \(k\) of that paragraph when it lies in the span of \(X_0,X_2,X_3\).
+The comparison therefore fixes the form of the charge itself: if it holds, then \(-\mathrm iK_0\) is \(\mathrm d\Gamma_{\mathrm F}\) of \((2\pi)^{-1}(-\ln\Delta_{\mathcal M})\), so a charge that is not a lift of a one-particle operator cannot satisfy it, and what the prescription supplies is the value of the one-particle operator, not the form of the lift.
+The two traces recorded above are not read in that chain and their divergence does not bear on it, for they are traces of operators on the fluctuation space and on the Fock space and the comparison takes neither; what they carry is the reason a prescription is needed at all, since the paragraph on Euler elements records that, through the trace, \(K_0\) is a functional of the matrices and a quadratic form on the fluctuations.
+The non-multiplicativity of \(\mathrm d\Gamma_{\mathrm F}\) is avoided rather than resolved, because \(\mathrm d\Gamma_{\mathrm F}(\mathsf y)\) is a single lift and not a product of lifted operators, so no ordering datum beyond \(\mathsf o\) and \(S\) enters it.
+The prescription is nevertheless an input and its content is not derived here, so the second reading of the input list is the lifting rule
+\[
+K_0\bigl[\mathrm d\Gamma_{\mathrm F}(\mathsf h)\bigr]=\mathrm d\Gamma_{\mathrm F}\bigl(K_0[\mathsf h]\bigr),
+\]
+whose form the comparison validates and whose content, which one-particle operator the charge lifts, is the surviving datum; the word \emph{trace} in its earlier name records why a prescription is needed, not what is assumed.
+The constant of the affine class is invisible to the lifted charge through the kernel of \(K_0\) and not through \(\mathrm d\Gamma_{\mathrm F}\), since \([X_l,c\,\mathbb 1]=0\) makes \(K_0[c\,\mathbb 1]=0\) in every order while \(\mathrm d\Gamma_{\mathrm F}(c\,\mathbb 1)=c\,\mathrm N\) with \(\mathrm N\) the number operator.
+These are an exact operator computation of the comparison on the Fock space over a finite-dimensional one-particle model, the linearity and one-particle injectivity of \(\mathrm d\Gamma_{\mathrm F}\), and exact finite-matrix and symbolic computations.
+They do not derive the content of the one-particle operator, select \(\mathsf o\) or the vacuum, treat a regulated trace, interactions or symbols of higher degree, identify \(-\mathrm iK_0\) or \(\mathrm d\Gamma_{\mathrm F}(k)\) with \(H_D\) of Definition~\ref{def:rhoD} or with \(U_{\mathrm{ent}}\) of Definition~\ref{def:Uent}, derive the dictionary assumption, and close nothing in Problem~A.
 
 \paragraph{Missing step.}
 An error-controlled identification of the algebraic inclusion generated

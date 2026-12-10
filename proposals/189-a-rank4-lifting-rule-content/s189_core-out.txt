@@ -1,0 +1,15 @@
+  ok    T1 K_0 linear in its argument
+  ok    tooth T1 nonlinear counterexample rejected
+  ok    T2 K_0[c*1] = 0 (commutator kills the constant)
+  ok    tooth T2 nonzero-source counterexample rejected
+  ok    T3 reversal-symmetric K_0[c_k X_k] = (i/2)c_k X_k
+  ok    tooth T3 printed-only counterexample rejected
+  ok    T4 factor 2 forced: -i K_0[2k+c] = k
+  ok    tooth T4 missing-factor-2 counterexample rejected
+  ok    T5 transfer subalgebra T is proper in Op(h_fl)
+  ok    tooth T5 equality-claim counterexample rejected
+  ok    T6 charge in T, multiplicity-only not in T
+  ok    tooth T6 scalar-multiplicity counterexample rejected
+  ok    T7 comparison constraint does not force h into T
+  ok    tooth T7 natural-pushforward-in-T / non-annihilating counterexamples
+ALL CHECKS PASS  CONTROLS FIRED 14  DEAD 0

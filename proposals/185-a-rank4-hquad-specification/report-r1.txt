@@ -1,0 +1,8 @@
+proposal 185 r1 splice report
+PRE   sha1 38279a92bdf076cc44f5c150f7f734c312cd4bf6  1133859 B
+P1 anchor: two-line Missing-step form (single-line form has 9 hits, NOT unique)
+INS   sha1 9d40bcfb96ef8dd2facb89dbe62d42488393c50a  4871 B  CRLF=21
+POST1 sha1 3adde96cde75639196ed9b6641cbd4128e61b624  1138730 B
+P2 old 188 B -> new 345 B (replace_once, uniqueness asserted)
+POST  sha1 5c1f681d0644b0f0abace05950d32d7a091786a8  1138887 B
+spliced file: proposals/185-a-rank4-hquad-specification\appH-spliced-r1.tex

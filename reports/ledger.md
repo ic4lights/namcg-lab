@@ -3922,3 +3922,227 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
 - Follow-ups: ch13 L184, L357-358 informal "varying U_ent"; hard-coded chapter numbers ch08 L407, ch10 L406.
 - Integration: ordinal 107, INTEGRATED, uncommitted. ch08 fe313f34 -> 0bfbb4c6; ch10 13aa049f -> a13d4797; ch11 ccb796f5
   -> 77c88539. build_check PASS 515 pp. Backup scratch/integrator-backup/184-r1/.
+
+## 183 - a-rank4-k0-noncentral-theta (2026-12-09, run 20261209-0809) - M3 PRIOR-CLAIM-ERROR
+- Problem: A (OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL - unchanged). Target: frontier
+  edge A.map.rank4-k0-relax3-noncentral-theta (review-179-r1 relaxation 3), bundled with
+  A.map.rank4-k0-onepart-operator-on-fluct (review-182-r1 avenue 1; shared derivation under Y).
+- Claim (DERIVED within the stated class, given stated inputs): K_0 on the rank-4 A_{4,12} background at noncentral
+  Theta: closed inverse Theta-hat^-1 = -Theta-hat/Pf Theta-hat = -C^2 Theta-hat/(4 pi^2 l^4) (Duflo-Moore C), densely
+  defined on D(C), pair-independent across Weyl pairs; all six product orders defined; reversal-symmetric orders on
+  class Q give the spread formula K_0 = (i/2)Q(eps f) + (1-2o)(i/2)Q(l^2(u20-u02)); divergence identity
+  sum_k[X_k,(Theta-hat^-1)_kl] = -2il(Theta-hat^-1)_0l from tr ad E_0 = 2; Euler form -iK_0^W = (1/2) d/ds
+  Q(f(e^s x))|_0 with K_0[ln h_P] = i; constant-Theta -iK_0 = H_quad for homogeneous quadratic h; fluctuation
+  transfer under Y with K_0 = 0 on multiplicity operators; bounded negative test (d): -iK_0 = dGamma_F(k) exactly
+  when H_quad's one-particle operator is 2k + c 1 (Q2) / ker-eps condition (Q Weyl); printed order alone gives
+  k -/+ 2i (not symmetric); S_2 = L_w fails for both signs; K_0 selects no charge of its own. Stated inputs: order
+  weight o, normalization -iK_0, one-particle trace reading, commutator-matrix reading, class of H_quad.
+- M3 (r1 finding; corrected in the same package): printed K_0 at appH L26-29 is i times a symmetric operator, but
+  L28-29 claims its Weyl symbol equals the real classical boost/diamond Noether charge - false by a factor i;
+  propagated to L1307/L1310. Fix option (ii): keep the L26 display; re-anchor prose to -iK_0 at six sites (A L28,
+  D L45, E L67, H L1307, F L1308, I L1310). Gatekeeper r2 independently re-derived the factor-i computation and
+  ruled all six anchors required for coherence (KEEP).
+- Rounds: 2. r1 AWRR | M3 | PRIOR-CLAIM-ERROR (M1 major: payload line 3 "form eta" no antecedent + notation collision
+  + inaccurate -> deleted; m1/m3/m4 folded in r2; full scan at ordinal 108 completed in the r1 cycle - all 30 files,
+  U1-U5 records in scratch/gk183/; the r1 review resumed an interrupted 2026-12-07/08 session via grounded RESUME:
+  pins re-verified, scripts re-run, central mathematics independently re-derived). r2 ACCEPT | M3 |
+  PRIOR-CLAIM-ERROR (payload diff exactly the M1 deletion + m1/m3/m4 folds, no equation changed; M3 correction
+  re-derived; both changes accepted; Change 2 ruled to ride with the integration under the 2026-10-14 directive,
+  revising the r1 author-hold framing; no blind second gatekeeper - triggers not met).
+- Classification: PROGRAMME-CONDITIONAL definitional sub-lemma + bounded negative; the M3 correction is a correction
+  to previously merged text (item-179-era). Problem A remains OPEN; no label touched. Not a breakthrough.
+- Integration: ordinal 108, INTEGRATED, uncommitted (author to commit). appH d2f8e11c -> 38279a92 (1,133,859 B;
+  +63/-6 lines: six re-anchors + 57-line payload before the unique two-line Missing-step anchor, now L1453);
+  bib unchanged (998b517f). build_check PASS 517 pp, 0 undefined, 0 multiply defined, 0 overfull, diff-check clean.
+  Backup scratch/integrator-backup/183-r2/.
+- Next avenues (review-r2, ranked): specify H_quad for this background (the named missing step, appH Problem A,
+  pre-integration L1315-1317); derive the order weight o from a variational/physical principle; derive the two
+  readings from the fluctuation Fock structure; extend beyond class Q only if the eventual H_quad is not quadratic;
+  regulated trace and interactions downstream.
+
+## 185 - a-rank4-hquad-specification (2026-12-09, run 20261209-0809)
+- Problem: A (OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL - unchanged). Target: frontier
+  edge A.map.rank4-k0-specify-hquad (chain-4 head, rank 2) - Problem A's named missing data item (appH L1314-1317)
+  and the class input of K_0 (appH L1449).
+- Claim (DERIVED, conditional under the labelled inputs): H_quad specified for the rank-4 A_{4,12} background in
+  canonical-member-plus-class form: within the polynomial subclass (real polynomials f of degree at most 2 in x_k),
+  under the one-particle reading of the trace, H_quad = dGamma_F(h) satisfies -iK_0 = dGamma_F(k) at every
+  reversal-symmetric order exactly when h = 2k + c*1 = -(2/l)(+-X_0 + gamma_2*X_2 + gamma_3*X_3) + c*1; the factor
+  2 is forced (k homogeneous of degree 1 for eps + the spread-formula factor 1/2); the general class is the affine
+  class f = 2f_k + g with three nested descriptions (polynomial at every order: g = c; Q at o = 1/2: homogeneity
+  -(a+b); NEW unified all-orders lemma on Q: grading conditions + degree-0 shift u_00 = (1-2o)(l^2/2)(u_20 - u_02)
+  + chi); the canonical member is order-weight independent (needs no o); the candidate class is disjoint from the
+  excluded S_2 = L_w at both signs (a negative would require the extra hypothesis H_quad = S_2); the M_0 chain
+  2*pi*(-iK_0) = -ln Delta_M is conditional for regular Euler-sector M. One of five labelled inputs (the class of
+  H_quad) conditionally discharged; four remain inputs. P2: one-sentence staleness correction at appH L1315 (the
+  old "H_quad is not specified" sentence now points at the item-183 and item-185 paragraphs).
+- Rounds: 2. r1 AWRR | none | none (mathematics fully verified: factor-2 forcing, all-orders lemma, S_2
+  disjointness, M_0 chain, H_- invariance; M1 major wording: payload headline biconditional unscoped, falsified
+  by the payload's own admissible class - g = x_0/r and g = (x_0^2+x_1^2)/r^2 admissible at every
+  reversal-symmetric order; corrected snippet supplied; scan posture: digest + targeted reads - 3(a) not due
+  until ordinal 113, 3(c) does not fire for P2, judged a missing-data statement, not a definition/assumption/
+  scope/status passage). r2 ACCEPT | none | none (M1 verbatim byte-for-byte at source/INS/spliced; scoped
+  biconditional re-derived TRUE, counterexamples correctly outside the polynomial subclass, (b)/(c) descriptions
+  intact and not excluded; m1 applied - both readings named; m2 resolved by new s185_lemma_r2.py, 48 PASS;
+  Observation fixed - L1444 "not symmetric" quoted exactly; scripts 37+38+48 PASS; fresh cert 0 overfull,
+  519 pp). No blind second gatekeeper - triggers not met. No milestone trigger (conditional discharge + new
+  sub-lemma = significant sub-progress, not trigger 1).
+- Classification: PROGRAMME-CONDITIONAL conditional specification + new unified all-orders sub-lemma (DERIVED);
+  Problem A remains OPEN; no status/priority/completion label touched anywhere; not a breakthrough.
+- Integration: ordinal 109, INTEGRATED, uncommitted (author to commit). appH 38279a92 -> 1dbd2a67
+  (1,138,995 B, 5,813 lines; exactly two hunks: P2 sentence at L1315, 188 -> 345 B; P1, the 21-line paragraph
+  "Specification of H_quad at the rank-(4) point.", before the unique two-line Missing-step anchor, now L1474);
+  bib unchanged (998b517f, 42,597 B). build_check PASS 519 pp, 0 overfull, 0 undefined, diff-check clean.
+  Backup scratch/integrator-backup/185-r2/.
+- Next avenues (review-r2, ranked): select the isometry data / derive the two readings from the fluctuation Fock
+  structure (rank-4 edge, upstream of the comparison half); the order-weight principle (rank 3 - needed for
+  non-canonical symbols); the error-controlled identification with H_D/U_ent (the Missing step); beyond-class-Q
+  (rank 5) stays conditional and untriggered.
+
+## 186 - a-rank4-two-readings-from-fock (2026-12-09, run 20261209-0809)
+- Problem: A (OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL - unchanged). Target:
+  frontier edge A.map.rank4-k0-two-readings-from-fock (chain-4 head, rank 2 after the post-185 refresh) -
+  derive the two labelled readings of the item-183 input list (appH L1449: the commutator-matrix reading and
+  the one-particle trace reading) from the item-182 fluctuation Fock structure, or an honest bounded negative.
+- Claim (DERIVED within the stated hypotheses; bounded negative; redirect): the transport relation
+  Y^-1 delta_k Y = X_k(x)1 (appH L1346) extends by bilinearity + Jacobi to every constant-coefficient
+  combination of the real span L, giving [delta_k, delta_l] = ad_{i Theta-hat_kl}; the coefficient matrix of
+  the commutator map IS i*Theta-hat_kl and is UNIQUE - r2 Y-side justification: ad_C = 0 on the fluctuations
+  -> [C, Y(psi x e)] = 0 -> bilinear transport rewrite Y(C psi x e) -> injectivity of Y + e != 0 -> C psi = 0
+  on the invariant domain (smooth, compact support, zeta != 0; appH L1405) -> coefficient collection
+  (2x2 determinant -|zeta|^2 != 0) -> C = 0 and B_kl = i*Theta-hat_kl coefficientwise. First half of the
+  commutator-matrix input DERIVED. BOUNDED NEGATIVE (hypothesis class: the transport for the generators;
+  faithfulness of the A_{4,12} realization on C_c^inf(zeta != 0); Theta-hat as at L1398; L the real
+  constant-coefficient span): the inverse step "the inverse of the coefficient matrix is Theta-hat^-1(x)1"
+  (appH L1433) is NOT derivable from the transport - Theta-hat^-1_{02} = zeta_1/(l^2|zeta|^2) is not a
+  polynomial while every L element has multiplication part of degree <= 1; supplies the missing reason behind
+  L1434's bare assertion (M3 check: no merged claim falsified); single missing datum named: the factorwise
+  joint functional calculus f(X_2,X_3) |-> f(X_2,X_3)(x)1 (already used at L1399; its adoption ruled inside
+  the researcher's Decisions-Taken authority - NOT adopted in this package). Reading (ii) form
+  -iK_0 = dGamma_F(k) ESTABLISHED conditional on L1191/L1205/L1456; content NOT forced - the charge is
+  independent of upsilon |-> e-upsilon (L1469): REDIRECT, the isometry data does not gate this edge.
+  Traces: HS trace = Tr(A)*dim K diverges (exact); the Fock trace n(n+1)/2 Tr h is a labelled d=2 model
+  whose particle sum diverges; dGamma_F is not multiplicative (dGamma_F(1) = N), so a product-based Fock
+  charge needs a NEW ordering datum beyond o and S. Nothing closed; one input's first half derived.
+- Rounds: 2. r1 AWRR | none | none (whole package independently verified: transport re-derived from the kernel
+  formula; degree obstruction + hypothesis class exact; M3 check passes - L1434 is a bare input assertion;
+  M1 major: the uniqueness justification was a non-sequitur as written, ad_C = 0 does not imply C*f = 0
+  (counterexample pattern C = c*1); repair routes (a) commutant / (b) Y-side supplied; scan posture: digest +
+  targeted reads - 3(a) not due until ordinal 113, 3(c) does not fire; AUTHOR-DECISION ruled: factorwise-
+  calculus adoption is researcher-resolvable (no label change, emergent, scope clarification), not queued).
+  r2 ACCEPT | none | none (M1 RESOLVED via route (b): inserted chain re-derived step by step including the
+  gatekeeper's own symbolic coefficient collection; no route-(a) theorem silently used; fix exactly two
+  sentences, no new physics or assumptions; H3 cleanup verified true with teeth; re-runs 26+22 PASS
+  byte-identical, generator idempotent, fresh CERT PASS 521 pp 0 overfull; m1 minor, proposal-internal only -
+  Decisions Taken 10 parenthetical: the truncated Fock trace SUM at N=20 is 1540 Tr h, the n=20 TERM is
+  210 Tr h; no manuscript action). No blind second gatekeeper - triggers not met. No milestone trigger.
+- Classification: DERIVED sub-result (commutator-matrix uniqueness) + bounded negative with exact hypothesis
+  class + redirect; PROGRAMME-CONDITIONAL throughout; Problem A remains OPEN; no status/priority/completion
+  label touched anywhere; not a breakthrough.
+- Integration: ordinal 110, INTEGRATED, uncommitted (author to commit). appH 1dbd2a67 -> 11513444
+  (1,145,877 B, 5,862 lines; exactly one hunk: the 49-line payload "The two readings of the input list, from
+  the fluctuation Fock structure." inserted before the unique two-line Missing-step anchor, now L1523,
+  payload POST lines 1474-1522); bib unchanged (998b517f, 42,597 B). build_check PASS 521 pp, 0 overfull,
+  0 undefined, diff-check clean. Backup scratch/integrator-backup/186-r2/.
+- Next avenues (review-r2, ranked): (1) adopt or prove the factorwise joint functional calculus - the single
+  datum that would make reading (i) fully derived and turn L1433/L1437 unconditional within the rank-4
+  construction (Decisions-Taken authority); (2) prove the transport extends to the von Neumann algebra
+  generated by {X_2, X_3} (subsumes 1; needs a domain/boundedness argument); (3) determine whether the L1456
+  comparison needs a trace at all - the trace-reading input may restate as a lifting rule only; (4) regulated
+  trace (on the record, not proposed); (5) CLOSED: selecting the isometry data (L1469).
+## 187 - a-rank4-factorwise-functional-calculus (2026-12-10, run 20261209-0809)
+- Problem: A (OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL - unchanged). Target:
+  frontier edge A.map.rank4-k0-factorwise-calculus (chain-4 head, rank 2 after the post-186 refresh) -
+  PROVE the factorwise joint functional calculus f(X_2,X_3) |-> f(X_2,X_3) x 1 for the rank-4
+  construction, or fall back to adoption/negative per the review-186-r1 Decisions-Taken ruling.
+- Claim (PROVEN / DERIVED within the rank-4 construction): the factorwise joint functional calculus is
+  DERIVED, not adopted - under the canonical unitary H(x)K ~= L^2(R^2 x C), X_2 x 1 and X_3 x 1 are
+  multiplication by -l*zeta_1 and -l*zeta_2 (zeta-only), the joint spectral measure factorizes as
+  E(x)1, and f(X_2 x 1, X_3 x 1) = f(X_2,X_3) x 1 on the maximal domain for every Borel f on
+  R^2\{0}. Corollary 1: the inverse step at appH L1433 is DERIVED on D(x)K, unique among
+  multiplication-type operators (det Theta-hat = l^8|zeta|^4 != 0). Corollary 2: the transfer identity
+  at L1437 holds for every reversal-symmetric order. HONESTY TOOTH: the calculus does NOT follow from
+  the transport as a homomorphism (g = zeta_1^2 gives u_1^2(1+2q_1) != u_1^2) - the item-186 bounded
+  negative STANDS within its class. Five-input bookkeeping: the commutator-matrix reading is now FULLY
+  derived (186 first half + 187 second half); 4 inputs remain (order weight o, normalization -iK_0,
+  one-particle trace reading, class of H_quad) plus the vacuum and the dictionary assumption still
+  un-derived. Nothing closed; the Missing step is untouched.
+- Rounds: 1. r1 ACCEPT | none | none (the calculus genuinely PROVED: central factorization, both
+  corollaries, the uniqueness scope and the counterexample tooth all re-derived; the direct pointwise
+  identification U(E(S)x1)U* = P(S) judged airtight without the uniqueness theorem; four minors m1-m4
+  proposal-internal only - m1 control count 22 not 21, m2 Stone-Weierstrass sketch not rigorous but not
+  in the payload, m3 affine vs linear g, m4 loose citation L1491-1494; M3 check: L1433 is true and now
+  proved, no merged claim falsified, input-status sentences L1434/L1449 stay as written per the item-186
+  precedent; trigger-1 considered and REJECTED per the 185/186 precedent - sub-step of reading (i),
+  Missing step untouched, no label change; not BREAKTHROUGH; scan posture: digest + targeted reads,
+  3(a) not due until ordinal 113, 3(c) does not fire - insert-only paragraph, same class as 183/185/186).
+  The researcher's candidate trigger-1 flag was superseded by the gatekeeper's independent judgment.
+  No blind second gatekeeper - triggers not met. No milestone trigger.
+- Classification: DERIVED sub-result (factorwise calculus + inverse step + transfer identity) with an
+  explicit non-transportability tooth; PROGRAMME-CONDITIONAL throughout; Problem A remains OPEN; no
+  status/priority/completion label touched anywhere; not a breakthrough; significant sub-progress.
+- Integration: ordinal 111, INTEGRATED, uncommitted (author to commit). appH 11513444 -> e2997acc
+  (1,150,344 B, 5,887 lines; exactly one hunk: the 25-line payload "The factorwise joint functional
+  calculus on the product space." inserted before the unique two-line Missing-step anchor, now L1548,
+  payload POST lines 1523-1547); bib unchanged (998b517f, 42,597 B). build_check PASS 521 pp, 0
+  overfull, 0 undefined, diff-check clean. Backup scratch/integrator-backup/187-r1/. Note:
+  payload_src_r1.tex on disk is the LF source (d874249e, 4,440 B, 24 lines); the CRLF-normalized
+  insertion block pinned in splice-r1.txt is 790ac97b, 4,467 B, 25 lines - same content, presentational
+  only; later re-hash checks must use the normalized form, not the on-disk file.
+- Next avenues (review-r1, ranked): (1) the Missing step itself - the error-controlled identification
+  with H_D/U_ent (no source names a sub-problem; blocked); (2) the trace-reading / lifting-rule question
+  (rank 4); (3) the order-weight principle for non-canonical symbols (rank 5); (4) the von Neumann-
+  algebra extension of the transport (rank 3 - NOT discharged here: the direct tensor-product route
+  legitimately sidesteps it, so this edge's motivation has changed and the pathfinder re-ranks).
+## 188 - a-rank4-trace-lifting-rule (2026-12-10, run 20261209-0809)
+- Problem: A (OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL - unchanged). Target:
+  frontier edge A.map.rank4-k0-trace-lifting-rule (chain-4 head, rank 3 after the post-187 refresh) -
+  determine whether the modular comparison at appH L1456 needs a trace at all; if not, the trace-reading
+  input may restate as a lifting rule only (review-186-r2 avenue 3).
+- Claim (ESTABLISHED determination about the text + established identities; the input is narrowed, not
+  removed): the modular comparison at appH L1456 - its requirement L1307, its reduction L1308-1312, and
+  the integrated-modular-theory sentence L1499 - evaluates NO trace; the reduction is the exact operator
+  equivalence 2pi dGamma_F(y)=dGamma_F(z) <=> 2piy=z for one-particle operators (hypotheses: dGamma_F
+  linear and the identity on the one-particle sector); therefore the labelled input at L1434 is a
+  LIFTING RULE K_0[dGamma_F(h)] = dGamma_F(K_0[h]) and the list entry at L1449 is RESTATED, NOT REMOVED;
+  its content (which one-particle operator the charge lifts) is UNDETERMINED; K_0[\mathsf h] occurs
+  exactly once in the manuscript (L1434, inside the prescription; no macro variants; the other K_0+h
+  line L1468 applies K_0 to L_w, not to h). Supporting mechanism: K_0[c*1]=0 in all six orders while
+  dGamma_F(c*1)=cN != 0 (behind L1470). Gap stated as a class, not a no-go: the lifting rule's content
+  is not determined by any object the text defines; most-promising upstream relaxation (named by the
+  gatekeeper, not originated): define K_0 on one-particle operators of h_fl, or settle whether the
+  transfer identity L1437/L1538 supplies it implicitly.
+- Rounds: 1. r1 ACCEPT | none | none (central claim re-derived with INDEPENDENT constructions - QR-
+  orthonormalized symmetric basis, off-default ranges d=1..6, n=0..5, distinct seed - all pass with
+  teeth; trace-freeness audit A1-A4 verified against the integrated text itself, A7 control non-vacuous;
+  "exactly once" verified by literal substring search across chapters/; A6 use-sites L1434/L1449/
+  L1457/L1498/L1543 grep-confirmed; generator idempotent, 25 CTRL fired/0 dead, kit selftest first;
+  CERT PASS 523 pp, 0 overfull >2pt, 0 undefined; M3 RULING on the contested product-rule display
+  L1516-1517 (researcher deviation 2): a correctly-recorded n=2 instance, NOT a PRIOR-CLAIM-ERROR, no
+  correction chain - m1 recorded for the author only (optional separate future scoping proposal, must
+  not be bundled); m2 proposal-internal count convention (literal-bracket 11 vs inclusive 14;
+  load-bearing claim holds under every convention); m3 informational: 523 vs 521 pp is a pagination
+  artifact of the insertion point, build authoritative; 3(c) does NOT fire - the restatement is
+  recorded in new text, the L1449 entry is unedited, every existing sentence untouched; 3(a) not due
+  (next ordinal 113). No blind second gatekeeper - triggers not met. No milestone trigger (researcher
+  claimed routine per MILESTONE.md L24; gatekeeper agreed independently).
+- Classification: established determination about the text + established identities (reduction
+  equivalence; K_0[c*1]=0 vs dGamma_F(c*1)=cN); the lifting rule itself remains an INPUT and its
+  content an UNRESOLVED STEP; PROGRAMME-CONDITIONAL throughout; Problem A remains OPEN; no
+  status/priority/completion label touched anywhere; not a breakthrough.
+- Integration: ordinal 112, INTEGRATED, uncommitted (author to commit). appH e2997acc -> 67f19157
+  (1,154,566 B, 5,910 lines; exactly one hunk: the 23-line payload "The modular comparison evaluates
+  no trace." inserted before the unique two-line Missing-step anchor, now L1571, payload POST lines
+  1548-1570; Missing step now L1571-1578, Problem B section at L1580); bib unchanged (998b517f,
+  42,597 B). build_check PASS exit 0: 523 pp (the +2 vs the 521-pp baseline is the recorded pagination
+  artifact m3), 0 overfull (max 0.00pt), 0 undefined, diff-check clean, PDF restored. Backup
+  scratch/integrator-backup/188-r1/. Both payload forms recorded in splice-r1.txt per the item-187
+  lesson: LF source 52ed6ecf/4,197 B (22 lines), CRLF-normalised INS b0cdff94/4,222 B/23 CRLF.
+- Next avenues (review-r1 Scope, ranked): (1) define K_0 on one-particle operators of h_fl, or settle
+  whether the transfer identity L1437/L1538 supplies it implicitly - the upstream gate, positive-aimed
+  and derivation-grade; (2) derive the lifting-rule content from the matrix theory rather than
+  prescribing it; (3) the Missing step itself (L1571-1578) - blocked, no source-named sub-problem;
+  (4) the order weight o; (5) the vacuum and the dictionary assumption; (6) the product-rule display
+  generalisation (optional, author decision, separate proposal only); (7) the general-d Fock trace
+  formula (on the record only, correctly deprioritized). Avenues 4-7 are not proposed while avenue 1
+  is open.

@@ -1,0 +1,24 @@
+\paragraph{The factorwise joint functional calculus on the product space.}
+Keep the background with its signs \(w_k\), the realization of the rank-\(4\) algebra on \(\mathcal H=L^2(\mathbb R^2,\mathrm d^2\zeta)\), the unitary \(\mathcal Y\), the multiplicity space \(\mathfrak K=L^2(\mathbb C,\mathrm d^2\mathsf q)\), the coordinates \(X_2=-\ell\zeta_1\) and \(X_3=-\ell\zeta_2\), the bivector \(\hat\Theta\) with the entries \(\hat\Theta^{-1}_{kl}\) of the paragraph on the charge \(K_0\), and the domain \(D\) of smooth functions of compact support in \(\zeta\neq0\).
+The datum that the preceding paragraph names is not an adoption.
+Both factors are \(L^2\) spaces, so the canonical unitary identifies \(\mathcal H\otimes\mathfrak K\) with \(L^2(\mathbb R^2\times\mathbb C,\mathrm d^2\zeta\,\mathrm d^2\mathsf q)\), and under it \(X_2\otimes1\) and \(X_3\otimes1\) are multiplication by \(-\ell\zeta_1\) and \(-\ell\zeta_2\), functions of \(\zeta\) alone.
+For a Borel set \(\Sigma\subset\mathbb R^2\), the projection onto the joint spectral subspace \(\{(-\ell\zeta_1,-\ell\zeta_2)\in\Sigma\}\) is multiplication by the indicator function, a function of \(\zeta\) alone; these projections form a projection-valued measure and integrate \(X_2\otimes1\) and \(X_3\otimes1\), and a joint spectral measure of a commuting pair is unique, so the joint spectral measure of the pair is \(E\otimes1\), with \(E\) the joint spectral measure of \(X_2\) and \(X_3\) on \(\mathcal H\).
+Hence, on the maximal domain,
+\[
+f(X_2\otimes1,X_3\otimes1)=f(X_2,X_3)\otimes1
+\]
+for every Borel \(f\) on \(\mathbb R^2\setminus\{0\}\), the origin being a single Lebesgue-null point of the joint measure; the entries of \(\hat\Theta^{-1}\) are rational in \((x_2,x_3)\) and smooth on \(\mathbb R^2\setminus\{0\}\), hence in this class.
+On \(D\otimes\mathfrak K\), dense in \(\mathcal H\otimes\mathfrak K\), the product rule \((A\otimes1)(B\otimes1)=(AB)\otimes1\) on product vectors carries the inverse identity of the paragraph on the charge \(K_0\) to the tensor side,
+\[
+\sum_m(\hat\Theta^{-1}_{km}\otimes1)(\hat\Theta_{ml}\otimes1)=\delta_{kl}\,\mathbb 1,
+\]
+and among multiplication-type operators the inverse is unique at every \(\zeta\neq0\), because \(\det\hat\Theta=(\operatorname{Pf}\hat\Theta)^2=\ell^8|\zeta|^4\neq0\) there; the inverse step of the charge paragraph, that the inverse of the coefficient matrix of the commutator map is \(\hat\Theta^{-1}\otimes1\), is therefore derived on \(D\otimes\mathfrak K\), not adopted.
+The transfer identity of the charge paragraph then holds as stated for every reversal-symmetric order: each factor transports, \(X_k\) to \(X_k\otimes1\) by the transport relation, \([X_l,\cdot\,]\) to \([X_l\otimes1,\cdot\,]\) by bilinearity, and \((\hat\Theta^{-1})_{kl}\) to \((\hat\Theta^{-1})_{kl}\otimes1\) by the calculus above, and products multiply through \(\mathcal Y\),
+\[
+\mathcal Y(A\otimes1)\mathcal Y^*\,\mathcal Y(B\otimes1)\mathcal Y^*=\mathcal Y(AB\otimes1)\mathcal Y^*,
+\]
+since \(\mathcal Y\) is unitary.
+The second reading of the input list, the one-particle reading of the trace, remains an input, as do the order weight, the normalization, the class of \(H_{\mathrm{quad}}\) and the vacuum.
+The calculus does not follow from the transport as a homomorphism, and the bounded negative of the preceding paragraph stands within its class: for the multiplication operator \(M_g\) with \(g(\zeta)=\zeta_1^2\), the transported commutator of \(M_g\) has kernel multiplier \(g((1+\mathsf q)u)-g(\mathsf q u)=u_1^2(1+2\mathsf q_1)\), not \(g(u)=u_1^2\), so \(\mathcal Y^{-1}\mathrm{ad}_{M_g}\mathcal Y\neq M_g\otimes1\); the map agrees with the transport relation on the span of \(X_2\) and \(X_3\) and is a construction on \(\mathcal H\otimes\mathfrak K\) independent of the transport.
+These are a construction of the factorwise joint functional calculus from the tensor-product structure of the two \(L^2\) factors, the transfer of the inverse identity by the product rule, and exact symbolic and numerical checks.
+They do not derive the content of the one-particle operator, select \(\mathsf o\) or the vacuum, treat a regulated trace, interactions or symbols of higher degree, identify \(-\mathrm iK_0\) or \(\mathrm d\Gamma_{\mathrm F}(k)\) with \(H_D\) of Definition~\ref{def:rhoD} or with \(U_{\mathrm{ent}}\) of Definition~\ref{def:Uent}, derive the dictionary assumption, and close nothing in Problem~A.

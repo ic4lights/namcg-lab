@@ -1,0 +1,9 @@
+N1 joint PVM of (X_2(x)1, X_3(x)1) = E(x)1 (20 random rectangles) PASS max|F - E(x)1| = 0
+N2 f(X_2(x)1, X_3(x)1) = f(X_2,X_3) (x) 1 for random Borel f     PASS max|fK - fK(x)1| = 0
+N3 pointwise inv(Theta(zeta)) matches rational formulas (50 random zeta!=0) PASS max|inv-Thi| = 4.44089e-16, max|inv*Th-I| = 2.22045e-16
+N4 tensor inverse identity sum_m Thi_km Th_ml = delta_kl on |zeta|>=1/2 PASS max err = 2.22045e-16
+N5a TOOTH nonlinear g=zeta_1^2: transported factor != g(u)       PASS max|g((1+q)u)-g(qu)-g(u)| = 2
+N5b linear g=zeta_1: transported factor = g(u) (max err ~ 0)     PASS max err = 0
+N6 TOOTH log-divergence grows monotonically and exceeds 10       PASS vals = ['10.11', '24.58', '39.05', '53.52']
+
+s187_tensor: 7 PASS, 0 FAIL, 2 teeth fired

@@ -1,0 +1,20 @@
+=== payload_kit selftest ===
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+POST pin verified: 67f191573f057d2c1afaaee581f2d1b93070e0b6  1154566 B
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg188cert-ek2ghd2s
+compile certificate (cert188r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+67f191573f057d2c1afaaee581f2d1b93070e0b6 chapters/appH-microscopic-proofs.tex (1154566 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 523 pages, 3789932 bytes
+probe 'The modular comparison evaluates no trace.': 1
+probe 'the second reading of the input list is the lifting rule': 1
+probe 'and close nothing in Problem A.': 8
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+RESULT: CERT PASS

@@ -1,0 +1,11 @@
+  ok    U1 A x 1 preserves the one-particle space
+  ok    tooth U1 product-form-only tooth
+  ok    U2 restriction to h_fl is A x 1_{K_>}
+  ok    tooth U2 wrong-restriction counterexample rejected
+  ok    U3 transfer-identity domain = T exactly
+  ok    tooth U3 all-in-domain false-claim rejected
+  ok    U4 lifted value unique on T
+  ok    tooth U4 second-witness nonexistence tooth
+  ok    U5 transfer identity silent off T
+  ok    tooth U5 mixed-operator no-solution tooth
+ALL CHECKS PASS  CONTROLS FIRED 10  DEAD 0

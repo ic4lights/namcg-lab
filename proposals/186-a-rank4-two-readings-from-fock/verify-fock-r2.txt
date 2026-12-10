@@ -1,0 +1,29 @@
+PASS  G1 Tr_{HS}(A (x) 1_K) = Tr_H(A) * dim K
+PASS  G2 the HS trace of the transferred charge grows like dim K when Tr_H(A) != 0
+CTRL-FIRED  G2-ctrl: a traceless A gives HS trace 0 at every dim K (so G2 has teeth)
+PASS  G3 the K-factor trace equals dim K and is unbounded as dim K grows
+PASS  H1 Tr_{Sym^n}(dGamma_F(h)) = n(n+1)/2 * Tr(h) for n=1..6 (d=2)
+PASS  H2 the Fock trace diverges as the particle number is increased
+CTRL-FIRED  H2-ctrl: h = 0 gives Fock trace 0 at every N (so H2 has teeth)
+PASS  H3 the n=1 term is Tr(h), so the Fock trace is not the one-particle trace
+PASS  H4 the truncated Fock trace is additive in h at fixed N (linear in Tr h)
+PASS  I1 dGamma_F(A)dGamma_F(B) - dGamma_F(AB) = (A(x)B + B(x)A)|_{Sym^2}
+PASS  I2 dGamma_F is NOT multiplicative on Sym^2: the difference is nonzero
+CTRL-FIRED  I2-ctrl: on Sym^1 the lift is multiplicative, so the difference is an n>=2 effect
+PASS  I3 non-multiplicativity persists on Sym^3
+PASS  I4 the contraction is present even for scalar operators: dGamma_F(1) = N on Sym^n
+PASS  J1 -i K_0 = dGamma_F(-X_0/ell) from L1205 + L1307
+PASS  J2 the upper-sign charge k of L1310 equals -X_0/ell (gamma_2=gamma_3=0)
+PASS  J3 -i K_0 = dGamma_F(k) on the modular side (upper sign, gamma=0)
+PASS  K1 eps f_k = f_k (f_k homogeneous of degree 1)
+PASS  K2 S_kl d_k d_l f = ell^2 (u_20 - u_02)  (appH L1421)
+PASS  K3 the S-term vanishes for f_k and for any f independent of (x0,x1)
+PASS  K4 eps ln Pf Theta = 2  (appH L1427)
+PASS  K5 K_0[ln h_P] = i for every order
+PASS  K6 K_0[2 f_k + c] = i f_k (so -i K_0[2k+c] = k)  (appH L1443, L1461)
+PASS  K7 K_0[constant] = 0
+PASS  K8 the reversal-symmetric K_0 on c_k X_k is (i/2)H, independent of o  (appH L1423)
+CTRL-FIRED  K8-ctrl: the printed order alone is NOT order-independent (it carries -ell c_0)
+
+==== 22 PASS, 0 FAIL ====
+controls: 4 fired, 0 dead
