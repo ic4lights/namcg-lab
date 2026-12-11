@@ -4319,3 +4319,67 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   known defect components, appH L438-441). Sub-steps C8/C9 are not avenues (C8 would upgrade C1 from
   cited to derived - planner observation: a cyclicity argument appears to reach it, D commutes with
   U_V and the trace is cyclic; C9 would settle the comparison RHS and close the F2-type gap).
+
+## 192 - a-rank4-fluct-noninvariant-regulated-trace (2026-12-11, run 20261211-0821)
+
+- Problem: A (rank-4 fluctuation space, complex-structure selection). Sub-lemma of the
+  Missing step; frontier edge A.map.rank4-fluct-noninvariant-regulated-trace (chain-4 HEAD),
+  minted from review-191-r2 ranked avenue (1).
+- Claim (one sentence): on the rank-4 background with the recorded tensor realization, a
+  regulated trace on the Hermitian Hilbert-Schmidt fluctuations is invariant under the
+  complex-structure family if and only if its kernel commutes with the family, and every
+  recorded-data regulated trace is family-invariant; a finite family-breaking regulated trace
+  exists only by importing a multiplicity regulator not determined by the recorded data.
+- Run note: this run (2026-12-11) resumed the interrupted proposal of 2026-12-10; review-r1
+  (ACCEPT) already existed. The orchestrator re-verified the full byte chain live before
+  integration: all SHA1 pins matched the disk exactly. The review's "stale digest" remark was
+  resolved as a SHA1/SHA256 mix-up (the digest entry 6a288923... IS the current appH SHA256;
+  the digest was current); no implication for the verdict.
+- Rounds: 1. r1 ACCEPT | none | none | first | 0/0. One minor non-blocking finding (L1613
+  surface-wording awareness note; required action none; integrated as-is). No revision rounds.
+- Final verdict: ACCEPT, integrate as-is. INTEGRATED, ordinal 116, uncommitted (author to
+  commit) on local/gpu on top of the author's commit 1270c4d. Backup
+  scratch/integrator-backup/192-r1/ (== PRE).
+- Proved (derived, within the exact hypothesis class "linear trace functionals a -> Tr(Lambda
+  a) with Lambda a trace class on every Hermitian HS a; the appH L1374 family; the rank-4
+  recorded tensor realization"): C1 the cyclicity criterion U_V* Lambda U_V = Lambda (exact
+  iff); C2 every recorded-data regulated trace is family-invariant, the ordinary traces being
+  the identity-kernel case (invariant by cyclicity but not trace class - the recorded
+  divergence); C3 the divergence factorization Tr(gA) dim K with dim K = infinity and the
+  K-regulator factorization; C4 the recorded K-structures supply no finite breaking regulator
+  (antiunitary conjugation, infinite-trace projection, unselected e) and the three exhibited
+  imported constructions are finite and breaking; C5 the flow is a family member (exact
+  oddness identity); C6 the flow dichotomy (commutes-with-flow leaves the selection to input
+  (a); breaks-flow makes the breaking a property of the imported regulator); C7 the stabilizer
+  is imported. Verified symbolically and in an exact finite tensor model (24 checks / 13
+  controls) and by the gatekeeper's independent off-default re-derivation (own seed and
+  dimensions, 0 fails).
+- Conditional / routing: the C1 criterion is "the object avenue (2) consumes" - a routing
+  statement about the stabilizer-derivation avenue, not a derivation of the symmetry datum.
+- Open: the selection of j_P remains the stated symmetry input (a), not a derived datum.
+  Problem A: Status: OPEN. Priority: CRITICAL PATH for the matrix-derived label. Completion:
+  PROGRAMME CONDITIONAL (unchanged; no status/priority/completion label touched anywhere).
+  Closes nothing in Problem A; the item-155 measure class is neither extended nor contracted.
+- Milestone code: none. Bounded negative plus sub-lemma; not a BREAKTHROUGH; the rule-2a
+  deprioritization clause was adjudicated NOT to fire (the edge was pre-cleared for exactly
+  this outcome, all five frontier obligations are discharged, and it is a genuinely-consumed
+  negative under the item-191 precedent; it redirects avenue (1) to avenue (2)).
+- Integration record: insert-only +17/-0, single hunk immediately before the unique two-line
+  Missing-step anchor (PRE L1619; the single-line heading occurs 9 times and was never the
+  anchor). PRE sha1 068856a9 (1,167,023 B, 5,958 CRLF) + INS sha1 71557b47 (4,458 B, 17 CRLF)
+  = POST sha1 26d74cf0 (1,171,481 B, 5,975 CRLF); POST-minus-INS == PRE byte-exact; INS once
+  at POST byte 213,363; payload at POST L1619-1635, anchor PRE 1619 -> POST 1636; pure CRLF,
+  no BOM; bib untouched (998b517f, 42,597 B). build_check PASS: 527 pages, overfull >2pt 0
+  (max 0.00pt), undefined 0, multiply-defined 0, git diff --check clean, PDF restored.
+  Closer probe "and close nothing in Problem~A." count 12 (baseline 11 + 1). Generator
+  make192_r1.py regeneration byte-identical; 8 generator CTRL controls + 22 kit positive
+  controls fired, 0 DEAD; kit SELFTEST PASS. Scan record: 3(c) does NOT fire (insert-only
+  proven byte-exact; no label/definition/assumption/scope/status change); 3(a) not due
+  (ordinal 116, next due 118); coverage "digest + targeted reads" - NOT a full scan.
+- Next avenues (review rule-2a ranking; pathfinder re-ranks post-integration): (2)
+  stabilizer-symmetry derivation (elevate input (a) to a derivation from the matrix integral)
+  - top open avenue, derivation-grade, fed by the C1 criterion; (3) transport-relation /
+  transfer-identity derivation (the Missing step is gated upstream on it) - unrouted lead;
+  (4) interacting action - positive-aimed in principle but unrecorded and major. Avenue (1)
+  (regulated trace as a recorded-data route) is closed by this package. Record-only:
+  state/defect data; item-191 C8/C9.
