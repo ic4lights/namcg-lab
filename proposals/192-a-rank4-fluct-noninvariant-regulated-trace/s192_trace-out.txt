@@ -1,0 +1,40 @@
+s192_trace.py - proposal 192 verification pack
+OK    C1 recorded-form kernel invariant under family  [diff 1.778e-15]
+OK    C1 family component condition equivalent to operator equation
+OK    C1 non-commuting K-kernel breaks (witness found)
+CTRL-FIRED  C1 scalar-phase K-kernel invariant (criterion distinguishes)
+CTRL-FIRED  C1 breaking witness passes family test
+CTRL-FIRED  C1 random unitary rejected by family test
+OK    C2 recorded kernel commutes with family (unitary V)
+CTRL-FIRED  C2 non-unitary mutation breaks commutation
+OK    C3 symbolic factorization Tr((g(x)1)(A(x)1)) = Tr(gA) dim K
+OK    C3 K-trace factor is Tr(1_K) = n (the recorded divergence)
+OK    C3 trace-class K-regulator factorization Tr((1(x)R_K)(A(x)1)) = Tr(A) Tr(R_K)
+CTRL-FIRED  C3 Tr(R_K) != Tr(1_K) for an exhibited trace-class regulator
+CTRL-FIRED  C3 recorded-form value = Tr(gA) dim K (linear growth in dim K)  [ratios [np.complex128(1-0j), np.complex128(1-0j), np.complex128(1-0j), np.complex128(0.9999999999999998-0j)]]
+OK    C4a projection regulator finite (Tr = m*r)
+OK    C4a projection regulator breaks under exhibited family member
+OK    C4a projection-breaking witness is a family member
+OK    C4b density regulator finite
+OK    C4b density invariant under phase subfamily (multiplications commute)
+OK    C4b density breaks under non-diagonal family member
+OK    C4b density-breaking witness is a family member
+OK    C4c vector regulator finite (Tr = m)
+OK    C4c vector regulator breaks under exhibited family member
+CTRL-FIRED  C4 scalar-phase regulator invariant (breaking not vacuous)
+CTRL-FIRED  C4 random unitary rejected by family test
+OK    C5 sigma is an involution pairing q with -1-q
+OK    C5 flow multiplier odd under q -> -1-q (family element)
+CTRL-FIRED  C5 non-odd mutation rejected
+OK    C6 diagonal regulator commutes with flow (selection stays the symmetry input)
+OK    C6 projection regulator breaks the flow (mechanism broken, no member singled out)
+CTRL-FIRED  C6 flow witness is a family member
+CTRL-FIRED  C6 non-commuting regulator breaks (dichotomy not vacuous)
+OK    C7 two imported vectors give different regulators
+OK    C7 both imported-vector regulators break under the same family member
+OK    C7 the two breaking patterns differ (import-determined)
+CTRL-FIRED  C7 phase subfamily entirely in stab(e0-import) (difference structural)
+OK    C8 cyclicity identity Tr(LUaU*)-Tr(La) = Tr((U*LU-L)a)
+CTRL-FIRED  C8 component criterion fails for mutated kernel
+checks run: 24   controls: 13   failures: 0
+ALL CHECKS PASS

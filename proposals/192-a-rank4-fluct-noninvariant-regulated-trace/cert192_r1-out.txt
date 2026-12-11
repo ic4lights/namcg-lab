@@ -1,0 +1,21 @@
+=== payload_kit selftest ===
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+POST pin verified: 26d74cf07a5a7fdd987a2acdf846d7d3cfe1c985  1171481 B
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg192cert-ydt20g8o
+compile certificate (cert192r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+26d74cf07a5a7fdd987a2acdf846d7d3cfe1c985 chapters/appH-microscopic-proofs.tex (1171481 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 527 pages, 3812848 bytes
+probe 'A regulated trace on the fluctuation space': 1
+probe 'trades the symmetry input for a regulator input': 1
+probe 'neither extends nor contracts that class': 1
+probe 'and close nothing in Problem A.': 12
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+RESULT: CERT PASS

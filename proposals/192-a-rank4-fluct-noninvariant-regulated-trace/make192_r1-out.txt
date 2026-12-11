@@ -1,0 +1,51 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+PRE    sha1 068856a96b40b2618e7d4c11cbcccf3605100635  1167023 B
+GUARD  two-line anchor unique at PRE line 1619; heading-only occurs 9 times (never the anchor)
+PAYLOAD source 4439 B -> CRLF INS 4458 B, CRLF=17
+GUARD  independent CRLF re-derivation matches the kit payload
+GUARD  escape survival: identical command multiset
+CTRL   escape-survival guard fires on a removed backslash
+GUARD  content pins present exactly once (10): heading, criterion, recorded-kernels, divergence, obstruction-location, imported-regulator, flow-dichotomy, conclusion, measure-class-distinction, closer
+CTRL   closer-presence pin fires when the closer is removed
+GUARD  negative pins: no closure language, no labels, no cites, no status tokens
+GUARD  kit payload guards: all pass (598 labels checked)
+CTRL   status-token guard fires on injected status language
+CTRL   label guard fires on an undefined reference
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL   anchor-uniqueness control fires on a duplicated anchor
+CTRL   wrong-anchor control fires on the 9-occurrence heading-only anchor
+CTRL   blank-line-join control fires when the anchor loses its blank line
+POST   sha1 26d74cf07a5a7fdd987a2acdf846d7d3cfe1c985  1171481 B  (PRE + 4458 B)
+GUARD  anchor unique after splice
+GUARD  POST minus payload == PRE byte-exact (insert-only)
+CTRL   idempotence control fires when the payload is spliced a second time
+GUARD  written spliced file matches POST and contains payload + anchor once
+PRE   sha1 068856a96b40b2618e7d4c11cbcccf3605100635  1167023 B
+INS   sha1 71557b47da793a614fc2a059db6d39004b229f15  4458 B  CRLF=17
+POST  sha1 26d74cf07a5a7fdd987a2acdf846d7d3cfe1c985  1171481 B
+anchor PRE line 1619, POST line 1636
+payload POST lines 1619-1635
+report -> splice-r1.txt
+spliced -> appH-spliced-r1.tex

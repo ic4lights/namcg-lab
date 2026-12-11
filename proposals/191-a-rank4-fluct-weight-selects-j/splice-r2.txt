@@ -1,0 +1,18 @@
+PRE   sha1 a003755ca56f31bee5e49fb0fc8678d1def67197  1162614 B
+INS   sha1 0846dc582f9e605db898bdb958570aacb854a5cd  4409 B  CRLF=14
+POST  sha1 068856a96b40b2618e7d4c11cbcccf3605100635  1167023 B
+anchor PRE line 1605, POST line 1619
+payload POST lines 1605-1618
+payload_src_r2.tex on disk is the LF source: sha1 209a52f7a81e6894114fda08d831d3572060d9bb, 4393 B, 13 lines, CRLF 0
+the CRLF-normalised insertion block spliced as INS: sha1 0846dc582f9e605db898bdb958570aacb854a5cd, 4409 B, CRLF 14
+byte delta POST-PRE = 4409 = len(INS) = 4409 (payload ends CRLF CRLF; the anchor blank line is consumed)
+anchor moved from PRE line 1605 to POST line 1619; payload occupies POST lines 1605-1618
+SUPERSESSION r1 -> r2 (review-r1.md findings F1 and F2; no mathematics changed):
+  r1 LF source payload_src_r1.tex: sha1 1dac1a4ba1696a5ec61f6d72fab953441b66717c, 4349 B, 13 lines
+  r1 CRLF INS:                     sha1 a3b9676692d67926f9326edbaf10429aaf0e88a5, 4365 B, CRLF 14
+  r1 POST appH-spliced-r1.tex:     sha1 fa0c7fbeb6d87a07101b950c44b67e7a41657ebb, 1166979 B
+  r2 LF source payload_src_r2.tex: sha1 209a52f7a81e6894114fda08d831d3572060d9bb, 4393 B, 13 lines
+  r2 CRLF INS:                     sha1 0846dc582f9e605db898bdb958570aacb854a5cd, 4409 B, CRLF 14
+  r2 POST appH-spliced-r2.tex:     sha1 068856a96b40b2618e7d4c11cbcccf3605100635, 1167023 B
+  delta: LF source +44 B, INS +44 B, POST +44 B; line counts unchanged (the corrections are within payload lines 8 and 9)
+  r1 artifacts re-hashed after the run and unchanged: appH-spliced-r1.tex fa0c7fbeb6d8 1166979 B, cert191_r1.py 47de949d2053 1792 B, make191_r1.py 3ce4d7e5e6c2 9254 B, payload_src_r1.tex 1dac1a4ba169 4349 B, proposal-r1.md efc46dde1745 28249 B, review-r1.md 0b3b2c930797 20570 B, s191_family.py b8699dc2f63f 7527 B, s191_trace.py 08c7356908e1 5887 B, splice-r1.txt 6a9364971e13 687 B

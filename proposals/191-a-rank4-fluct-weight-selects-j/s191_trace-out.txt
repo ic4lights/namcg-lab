@@ -1,0 +1,19 @@
+s191_trace: factorization and divergence of the transferred trace
+[T1] Tr(Y(A x 1)Y*) = Tr(A) dim K, for a range of dim K
+  ok    T1 n=1   Tr = -1.630998  ==  Tr(A)*dimK = -1.630998
+  ok    T1 n=2   Tr = -3.261996  ==  Tr(A)*dimK = -3.261996
+  ok    T1 n=3   Tr = -4.892995  ==  Tr(A)*dimK = -4.892995
+  ok    T1 n=5   Tr = -8.154991  ==  Tr(A)*dimK = -8.154991
+  ok    T1 n=8   Tr = -13.047985  ==  Tr(A)*dimK = -13.047985
+  ok    T1 n=13  Tr = -21.202976  ==  Tr(A)*dimK = -21.202976
+[T2] linear growth in dim K: no finite limit at Tr(A) != 0
+  ok    T2 ratio Tr(2n)/Tr(n) tends to 2 (linear, no finite limit)
+  ok    T2 the trace is unbounded along the sequence
+[K] controls with real teeth
+  ok    K1 mixed operator trace != Tr(A)*dimK (form is load-bearing)
+  fired control K1 control (the pure form DOES satisfy T1)
+  ok    K2 non-unitary transfer breaks T1 (unitarity of Y is load-bearing)
+  ok    K3 traceless A gives Tr = 0 at every dim K (divergence needs Tr(A) != 0)
+  fired control K3 control (a non-traceless A does satisfy T1, so K3 is not vacuous)
+checks run: 11   controls: 2   failures: 0
+ALL CHECKS PASS

@@ -1,0 +1,9 @@
+PRE   sha1 dedfafa15431f8f63c9b01912d898e59d8a4a84a  1158993 B
+INS   sha1 d9a80fc3d9995f07f101a7c0fe27a77c8a65c191  3621 B  CRLF=11
+POST  sha1 a003755ca56f31bee5e49fb0fc8678d1def67197  1162614 B
+anchor PRE line 1594, POST line 1605
+payload POST lines 1594-1604
+payload_src_r1.tex on disk is the LF source: sha1 f8b3c42d634450592b817ac32d99a64202ff5993, 3608 B, 10 lines, CRLF 0
+the CRLF-normalised insertion block spliced as INS: sha1 d9a80fc3d9995f07f101a7c0fe27a77c8a65c191, 3621 B, CRLF 11
+byte delta POST-PRE = 3621 = len(INS) = 3621 (payload ends CRLF CRLF; the anchor blank line is consumed)
+anchor moved from PRE line 1594 to POST line 1605; payload occupies POST lines 1594-1604

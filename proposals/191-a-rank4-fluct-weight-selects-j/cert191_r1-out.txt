@@ -1,0 +1,20 @@
+=== payload_kit selftest ===
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+POST pin verified: fa0c7fbeb6d87a07101b950c44b67e7a41657ebb  1166979 B
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg191cert-s2ugydf_
+compile certificate (cert191r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+fa0c7fbeb6d87a07101b950c44b67e7a41657ebb chapters/appH-microscopic-proofs.tex (1166979 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 527 pages, 3806085 bytes
+probe 'The recorded matrix data supplies no selection weight for the complex structure.': 1
+probe 'The two act on different factors of': 1
+probe 'and close nothing in Problem A.': 11
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+RESULT: CERT PASS

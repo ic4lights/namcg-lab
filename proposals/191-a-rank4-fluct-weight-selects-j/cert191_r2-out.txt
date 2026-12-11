@@ -1,0 +1,23 @@
+=== payload_kit selftest ===
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+POST pin verified: 068856a96b40b2618e7d4c11cbcccf3605100635  1167023 B
+flagged r1 fragments absent from the spliced file
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg191cert-c917mv9n
+compile certificate (cert191r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+068856a96b40b2618e7d4c11cbcccf3605100635 chapters/appH-microscopic-proofs.tex (1167023 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 527 pages, 3806146 bytes
+probe 'The recorded matrix data supplies no selection weight for the complex structure.': 1
+probe 'The two act on different factors of': 1
+probe 'so the charge on that side selects no member.': 1
+probe 'built from traces of transferred operators': 1
+probe 'and close nothing in Problem A.': 11
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+RESULT: CERT PASS

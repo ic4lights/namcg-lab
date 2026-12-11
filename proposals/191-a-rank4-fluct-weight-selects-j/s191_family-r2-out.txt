@@ -1,0 +1,51 @@
+s191_family: selection degeneracy on the recorded tensor structure
+[case A]  m=2  n=2
+  ok    A family commutes with the Hessian
+  fired control A Hessian-commutation control
+  ok    A family fixes the Hessian operator (U D U* = D)
+  fired control A Hessian-operator-fixing control
+  ok    A recorded quadratic form invariant under the family
+  fired control A quadratic-form control
+  ok    A H-factor functional invariant under the family
+  ok    A multiplicity-sector functional is NOT family-invariant (boundary)
+  fired control A multiplicity-functional control (scalar C restores invariance)
+  ok    A Gaussian weight exp(-Q) invariant under the family
+  fired control A Gaussian-weight control
+[case B]  m=3  n=2
+  ok    B family commutes with the Hessian
+  fired control B Hessian-commutation control
+  ok    B family fixes the Hessian operator (U D U* = D)
+  fired control B Hessian-operator-fixing control
+  ok    B recorded quadratic form invariant under the family
+  fired control B quadratic-form control
+  ok    B H-factor functional invariant under the family
+  ok    B multiplicity-sector functional is NOT family-invariant (boundary)
+  fired control B multiplicity-functional control (scalar C restores invariance)
+  ok    B Gaussian weight exp(-Q) invariant under the family
+  fired control B Gaussian-weight control
+[case C]  m=3  n=3
+  ok    C family commutes with the Hessian
+  fired control C Hessian-commutation control
+  ok    C family fixes the Hessian operator (U D U* = D)
+  fired control C Hessian-operator-fixing control
+  ok    C recorded quadratic form invariant under the family
+  fired control C quadratic-form control
+  ok    C H-factor functional invariant under the family
+  ok    C multiplicity-sector functional is NOT family-invariant (boundary)
+  fired control C multiplicity-functional control (scalar C restores invariance)
+  ok    C Gaussian weight exp(-Q) invariant under the family
+  fired control C Gaussian-weight control
+[case D]  m=4  n=3
+  ok    D family commutes with the Hessian
+  fired control D Hessian-commutation control
+  ok    D family fixes the Hessian operator (U D U* = D)
+  fired control D Hessian-operator-fixing control
+  ok    D recorded quadratic form invariant under the family
+  fired control D quadratic-form control
+  ok    D H-factor functional invariant under the family
+  ok    D multiplicity-sector functional is NOT family-invariant (boundary)
+  fired control D multiplicity-functional control (scalar C restores invariance)
+  ok    D Gaussian weight exp(-Q) invariant under the family
+  fired control D Gaussian-weight control
+checks run: 24   controls: 20   failures: 0
+ALL CHECKS PASS
