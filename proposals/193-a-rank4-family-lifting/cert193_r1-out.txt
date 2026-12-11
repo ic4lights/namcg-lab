@@ -1,0 +1,21 @@
+=== payload_kit selftest ===
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+POST pin verified: a2ec45688de816adb1aaa92f9cdd20f8b9a4dd0b  1175140 B
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg193cert-7vfj1e61
+compile certificate (cert193r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+a2ec45688de816adb1aaa92f9cdd20f8b9a4dd0b chapters/appH-microscopic-proofs.tex (1175140 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 529 pages, 3819439 bytes
+probe 'The candidate family members induced': 1
+probe 'Hence the lifted members are exactly': 1
+probe 'violates the homomorphism equation': 1
+probe 'and close nothing in Problem A.': 13
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+RESULT: CERT PASS

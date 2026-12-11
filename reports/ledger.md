@@ -4383,3 +4383,80 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   (4) interacting action - positive-aimed in principle but unrecorded and major. Avenue (1)
   (regulated trace as a recorded-data route) is closed by this package. Record-only:
   state/defect data; item-191 C8/C9.
+
+## 193 - a-rank4-family-lifting (2026-12-11, run 20261211-1137)
+
+- Problem: A (rank-4 candidate one-particle-space family; the symmetry input (a) at
+  appH L1374). Bounded derivation-grade sub-lemma; frontier edge
+  A.map.rank4-stabilizer-symmetry-derivation (chain-4 HEAD, rank 3), minted from
+  review-192-r1 avenue (2) at the run-1 post-integration refresh.
+- Claim (one sentence): on the rank-4 recorded tensor realization, a family member
+  Y(1 tensor-product M_phi)Y* is induced by conjugation with a Weyl-pair unitary
+  U_{alpha,n} iff the cocycle identity u(zeta) conj(u(zeta')) = phi(zeta'/(zeta -
+  zeta')) holds, which under zeta' = t zeta reduces to the homomorphism equation
+  Phi(t zeta) = Phi(t) Phi(zeta) on C*, whose continuous/measurable characters give
+  the lifted family phi(q) = (|1+q|/|q|)^{is} e^{i n arg((1+q)/q)}; the recorded
+  selecting flow is the alpha = 2t, n = 0 case, the recorded counterexample
+  e^{i s Im q} and a nonlinear (Im q)^3 member violate the equation and do not lift,
+  and the symmetry-class conjugations are exactly the lifted sub-family, so the flow
+  is the unique continuous action symmetry within it.
+- Rounds: 1. r1 ACCEPT | none | none | first | 0/0. One minor non-blocking finding
+  (the gatekeeper's own escape-survival tooling incident: heredoc/write-layer
+  backslash collapse gave spurious zeros in three first-pass checks; re-validated
+  with chr(92)-built patterns - 149 commands, 28 distinct, mutation control fires;
+  no proposal/kit/manuscript defect; required action none; recorded for
+  transparency). No revision rounds.
+- Final verdict: ACCEPT, integrate as-is. INTEGRATED, ordinal 117, uncommitted
+  (author to commit) on local/gpu on top of the author's commit 72b3d43. Backup
+  scratch/integrator-backup/193-a-rank4-family-lifting/ (== PRE, sha1 verified).
+- Proved (derived, within the exact hypothesis class "the appH L1374 candidate family
+  on the rank-4 recorded tensor realization; the lifting equation on
+  zeta zeta' (zeta - zeta') != 0; u continuous/measurable"): C1 the iff conjugation
+  condition; C2 the homomorphism-equation reduction; C3 the character classification
+  of C* (continuous and measurable characters); C4 the lifted family exactly; C5 the
+  flow as alpha = 2t, n = 0 (re-derived, matches the record); C6 the two non-lifting
+  family members (e^{i s Im q} and the nonlinear (Im q)^3 member); C7 the
+  symmetry-class conjugations = lifted family (the constant phase is invisible to
+  conjugation); C9 the family condition as necessary, not assumed sufficient. C8
+  (uniqueness of the flow as the continuous symmetry of the class) is recorded/cited
+  from appH L1359, transparently labelled, not re-derived. Pack: 29 real checks + 1
+  injected control, 0 genuine failures; gatekeeper independent off-default
+  re-derivation (own seeds 4242/31337/8080, own parameters, delicate-point checks:
+  constant-phase freedom, homomorphism domain, converse; 0 fails).
+- Open: the selection of j_P remains the stated symmetry input (a) - the lifting
+  theorem characterises the candidate symmetries within the family but does NOT
+  derive the selection principle, does not prove the symmetry class is the full
+  symmetry group of the action, and does not resolve the "fixes the background"
+  reading (the flow shifts X_0 by 2 ell t). Problem A: Status: OPEN. Priority:
+  CRITICAL PATH for the matrix-derived label. Completion: PROGRAMME CONDITIONAL
+  (unchanged; no status/priority/completion label touched anywhere). Closes nothing.
+- Milestone code: none. Bounded derivation-grade sub-lemma; not a BREAKTHROUGH; no
+  label change; insert-only. No blind second gatekeeper (not required: no
+  BREAKTHROUGH / LABEL-CHANGE-PROPOSED / M1 flag).
+- Integration record: insert-only +22/-0, single hunk immediately before the unique
+  two-line Missing-step anchor (PRE L1636; the single-line heading occurs 9 times and
+  was never the anchor). PRE sha1 26d74cf0 (1,171,481 B, 5,975 CRLF) + INS sha1
+  b47ec995 (3,659 B, 22 CRLF) = POST sha1 a2ec4568 (1,175,140 B, 5,997 CRLF);
+  POST-minus-INS == PRE byte-exact; INS occurs once at POST byte 217,821; payload at
+  POST L1636-1657, anchor PRE 1636 -> POST 1658; pure CRLF, no BOM; bib untouched
+  (no \cite; citecheck not applicable). build_check PASS: 529 pages, overfull >2pt 0
+  (max 0.00pt), undefined refs/citations 0, multiply-defined 0, git diff --check
+  clean, PDF restored. Closer probe "and close nothing in Problem~A." count 12 -> 13.
+  Generator make193_r1.py regeneration byte-identical to the live splice; 8 generator
+  CTRLs + 23 kit positive controls fired, 0 DEAD; kit SELFTEST PASS; out-of-repo
+  compile CERT PASS (0 undefined refs, 0 overfull >2pt, 529 pp). Scan record: 3(c)
+  does NOT fire (insert-only proven byte-exact; zero Status/CRITICAL PATH/PROGRAMME
+  CONDITIONAL tokens; no label/definition/assumption/scope change); 3(a) not due
+  (ordinal 117; next due 118); coverage "digest + targeted reads" - NOT a full scan.
+- Next avenues (review rule-2a ranking; pathfinder re-ranks post-integration): (2)
+  derivation of the selection principle (input (a)) - top open avenue; the lifting
+  theorem narrows the candidate set (action symmetries within the family are the
+  U_{alpha,n} subgroup; the flow is the unique continuous one for the time-index
+  case) but the principle is not determined by the recorded data; (3) derivation
+  that the symmetry class (appH L1354) is the full symmetry group, so uniqueness is
+  not class-relative; (4) resolution of the "fixes the background" reading;
+  (5) upstream, the transport-relation / transfer-identity derivation gating the
+  Missing step (item-192 review avenue (3)) - unrouted lead; this package does not
+  transfer to it. The ch17-named continuum-limit component stays unrouted
+  (researcher-originated sub-problem only; scout 20261211-1156 negative-search
+  finding: no published mechanism or obstruction found).
