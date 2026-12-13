@@ -1,0 +1,31 @@
+compile certificate (cert210r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+b866cbb4acd54416dc0033e81e6f5e2d98f4e978 chapters/appH-microscopic-proofs.tex (1267609 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 553 pages, 3964768 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+probe The constant shift                               1
+probe are exactly these maps                           1
+probe modulo constant shifts to classes                1
+probe zero directions that are not Hilbert             1
+probe is the irreducible adjoint representation        1
+probe continuity in the trace norm does not suffice    1
+probe compatible with finite-rank truncation when      1
+probe Every element of the class is compatible         1
+probe already for one such sequence and for the consta 1
+probe Without regularity, part of                      1
+probe truncation is therefore equivalent to            1
+probe the first removes                                1
+probe Modulo constant shifts, which in                 1
+probe They do not derive the continuity                1
+probe and close nothing in Problem A.                  28
+negative probes: {'the open step holds': 0, 'proves the open step': 0, 'is therefore the full symmetry group': 0, 'fullness is proved': 0, 'Problem A is closed': 0, 'is pure gauge': 0, 'remove the shift on the full configuration space': 0} | negative-probe controls fired: {'the open step holds': True, 'proves the open step': True, 'is therefore the full symmetry group': True, 'fullness is proved': True, 'Problem A is closed': True, 'is pure gauge': True, 'remove the shift on the full configuration space': True} | pdf text bytes: 1368315
+closer count (PDF): 28 | source count: 28
+kit ok -> True
+scratch removed: True
+CERT210-R2 PASS
+rc=0

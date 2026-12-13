@@ -1,0 +1,87 @@
+seed 7 n 9
+PASS V1 diag(c,1/c) = [diag(c,1),swap] trial 0
+PASS V1 diag(c,1/c) = [diag(c,1),swap] trial 1
+PASS V1 diag(c,1/c) = [diag(c,1),swap] trial 2
+PASS V1 diag(c,1/c) = [diag(c,1),swap] trial 3
+PASS V1 diag(c,1/c) = [diag(c,1),swap] trial 4
+PASS V1 omega 1_2 is a product of 1 commutators
+PASS V1 omega 1_2 != 1 (nontrivial central element in [C,C])
+PASS V1 omega 1_3 is a product of 2 commutators
+PASS V1 omega 1_3 != 1 (nontrivial central element in [C,C])
+PASS V1 omega 1_4 is a product of 3 commutators
+PASS V1 omega 1_4 != 1 (nontrivial central element in [C,C])
+PASS V1 omega 1_5 is a product of 4 commutators
+PASS V1 omega 1_5 != 1 (nontrivial central element in [C,C])
+PASS V1 omega 1_6 is a product of 5 commutators
+PASS V1 omega 1_6 != 1 (nontrivial central element in [C,C])
+PASS V1 omega 1_7 is a product of 6 commutators
+PASS V1 omega 1_7 != 1 (nontrivial central element in [C,C])
+PASS V1 k=1 commutator fixes v trial 0
+PASS V1 k=1 commutator fixes v trial 1
+PASS V1 k=1 commutator fixes v trial 2
+PASS V1 k=1 commutator fixes v trial 3
+PASS V1 k=1 commutator fixes v trial 4
+PASS V1 involution 1-2P: P projection rank 1
+PASS V1 involution 1-2P: P projection rank 2
+PASS V1 involution 1-2P: P projection rank 3
+PASS V2 [P_u,P_v] = <u,v>(|u><v| - |v><u|) (real symbolic, unnormalised)
+PASS V2 generic pair does not commute 0
+PASS V2 orthogonal pair commutes 0
+PASS V2 parallel pair commutes 0
+PASS V2 orthogonal reflections commute 0
+PASS V2 generic pair does not commute 1
+PASS V2 orthogonal pair commutes 1
+PASS V2 parallel pair commutes 1
+PASS V2 orthogonal reflections commute 1
+PASS V2 generic pair does not commute 2
+PASS V2 orthogonal pair commutes 2
+PASS V2 parallel pair commutes 2
+PASS V2 orthogonal reflections commute 2
+PASS V2 generic pair does not commute 3
+PASS V2 orthogonal pair commutes 3
+PASS V2 parallel pair commutes 3
+PASS V2 orthogonal reflections commute 3
+PASS V2 generic pair does not commute 4
+PASS V2 orthogonal pair commutes 4
+PASS V2 parallel pair commutes 4
+PASS V2 orthogonal reflections commute 4
+PASS V3 commutant of {P_u} u {P_w : w perp u} has dimension 2
+PASS V3 r P_u is in the commutant
+PASS V3 TEETH: P_u + 0.3 P_w is not in the commutant
+PASS V4 unitary: epsilon detected (1)
+PASS V4 unitary: reconstructed U is an isometry
+PASS V4 unitary: Theta = Ad U on random Hermitian a
+PASS V4 unitary: U(ix) = eps i U(x) for random x perp e
+PASS V4 unitary: Peirce: P_f M P_f = 0 and Q M Q = 0
+PASS V4 unitary: |y| = |x| and Theta(|x><x|) = |y><y|
+PASS V4 antiunitary: epsilon detected (-1)
+PASS V4 antiunitary: reconstructed U is an isometry
+PASS V4 antiunitary: Theta = Ad U on random Hermitian a
+PASS V4 antiunitary: U(ix) = eps i U(x) for random x perp e
+PASS V4 antiunitary: Peirce: P_f M P_f = 0 and Q M Q = 0
+PASS V4 antiunitary: |y| = |x| and Theta(|x><x|) = |y><y|
+PASS V4 TEETH: averaged (non-Jordan) map is detected
+PASS V4 TEETH: averaged map: Theta(P)^2 != Theta(P)
+PASS V5 aba = 2 a o (a o b) - a^2 o b (noncommutative symbolic)
+PASS V5 unitary Theta(a^2) = Theta(a)^2
+PASS V5 unitary Tr(Theta a Theta b) = Tr(ab)
+PASS V5 antiunitary Theta(a^2) = Theta(a)^2
+PASS V5 antiunitary Tr(Theta a Theta b) = Tr(ab)
+PASS V5 spectral: Theta(a)^2 = Theta(a^2) when images of orthogonal P are orthogonal
+PASS V6 scalar maps every line to itself
+PASS V6 TEETH: a non-scalar diagonal unitary moves a generic line
+PASS V7 sigma_2 is a homomorphism
+PASS V7 sigma_2 injective on a nontrivial element
+PASS V7 sigma_2(V) - 1 has even rank (no rank-one reflection in the image)
+PASS V7 L = 2^(-1/4) a (x) 1 preserves the quartic term (w = (-1,1,1,1))
+PASS V7 L is covariant under sigma_2
+PASS V7 commutant step under sigma_2 gives rank 2, not rank 1
+PASS V7 TEETH: unscaled a (x) 1 does not preserve the quartic term
+PASS V8 cross term vanishes for every Fourier mode p
+PASS V8 g, h are 2pi-periodic
+PASS V8 f(theta) = g(2 theta) + e^{i theta} h(2 theta)
+PASS V8 norm preserved: |f|^2 = |g|^2 + |h|^2
+PASS V9 Tr([A,B]^2) < 0 for non-commuting Hermitian A, B
+PASS V9 quartic of the two-label fluctuation is nonzero
+PASS V9 TEETH: scalar-valued images have vanishing quartic
+VERIFY208-R1 PASS (85/85 checks)

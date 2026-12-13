@@ -1,0 +1,27 @@
+compile certificate (cert208r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+5beb9bdcf2bf702770f1c8e5c2b6580f761b236e chapters/appH-microscopic-proofs.tex (1248591 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 547 pages, 3934683 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+probe Automorphisms of the gauge group of the rank     1
+probe by one that names no implementing operator       1
+probe a property that every automorphism preserves     1
+probe preserves orthogonality in both directions       1
+probe Not every                                        2
+probe which forces                                     5
+probe the form found in the preceding paragraph        1
+probe it is a multiple of the identity and therefore t 1
+probe no central character enters                      1
+probe that is one-to-one but not onto                  1
+probe They do not prove that every automorphism of     1
+probe and close nothing in Problem A.                  26
+negative probes: {'the open step holds': 0, 'proves the open step': 0, 'is therefore the full symmetry group': 0, 'fullness is proved': 0, 'Problem A is closed': 0} | negative-probe controls fired: {'the open step holds': True, 'proves the open step': True, 'is therefore the full symmetry group': True, 'fullness is proved': True, 'Problem A is closed': True} | pdf text bytes: 1354220
+closer count (PDF): 26 | source count: 26
+kit ok -> True
+scratch removed: True
+CERT208-R1 PASS

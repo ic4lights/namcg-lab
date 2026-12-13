@@ -5880,3 +5880,106 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   CONDITIONAL).
 - Milestone: none. Scout cadence 1/5 (ordinal 131); 3(a) full scan
   next due at ordinal 133.
+
+## 208 - A.map.rank4-affinity-implementability (Problem A) - 2026-12-13
+- Claim: in the item-206 setting, (A) affinity + (G_sigma) covariance
+  through an abstract automorphism sigma of U_0 + (S) invariance of the
+  kinetic action imply a unitary or antiunitary U with U D_0 = D_0 and
+  sigma = Ad U, so item 206's supplied input (G) is derived; then
+  T = T_c + kappa with T_c in class P.
+- Rounds: 1. Verdict: ACCEPT | none | none | first (review-r1.md,
+  extracted verbatim from the gatekeeper transcript).
+- Proved (sub-lemma): group-theoretic characterisation of rank-one
+  reflections; orthogonality-preserving line bijection; commutant form;
+  S_4 nondegeneracy; trace-preserving Jordan linear part; Peirce
+  construction of U; sigma = Ad U via trivial centre. Witness Z:
+  injective non-surjective sigma_2 with S_4-preserving rank-2 covariant
+  map (S_2, S_3 not examined).
+- Conditional: on (A), sigma bijective with sigma(V) in U_0, non-split w,
+  C = 0, no matter term. Strict weakness of (G_sigma) as a pure group
+  statement is NOT established (review finding 2); do not repeat the
+  proposal's "wild automorphisms" remark.
+- Open (ranked): injective non-surjective endomorphisms vs S_2/S_3 and
+  irreducibility; scalar sector kappa; (A) from scaling/smoothness;
+  projective covariance outside U_0; group-only implementability.
+  Problem A labels untouched (OPEN / CRITICAL PATH / PROGRAMME
+  CONDITIONAL); closes nothing in Problem A.
+- Integration ordinal 132: uncommitted (author to commit); appH PRE
+  123cd0ce -> POST 5beb9bdcf2bf702770f1c8e5c2b6580f761b236e
+  (1,248,591 B, 547 pp, build_check PASS, 0 overfull, 0 undefined);
+  backup scratch/integrator-backup/208-a-rank4-affinity-implementability/.
+- Milestone: none. Scout cadence 2/5; 3(a) full scan due at ordinal 133
+  (next item).
+
+## 209 - A.map.rank4-affinity-injective (Problem A) - 2026-12-13
+- Claim: in the item-206/208 setting, for one-to-one homomorphisms
+  sigma_I(V) = I(V (x) 1_m)I* + 1 - II* (I a linear isometry
+  H (x) C^m -> H with I(D_0 (x) C^m) in D_0) with factorized
+  coefficients B_kl = R_kl beta, (A) + sigma_I-covariance + Delta S
+  invariance force m = 1 and U = lambda U_{alpha,n} O unitary with
+  U D_0 = D_0, so sigma = Ad U and item 206 gives T = T_c + kappa.
+  S_3 alone excludes the item-208 witness L_2; a non-factorized m = 6
+  plane-splitting map preserves S_4 for every w but S_2 + S_3 exclude it
+  (trace obstruction).
+- Rounds: 1. Verdict: ACCEPT | none | none | first. Main review
+  review-r1-main.md (provisional, verbatim), copied to review-r1.md as
+  final after the protocol 3(a) full scan at ordinal 133 = UNION of
+  pass A (29 non-appH files FULL), pass B1 (appH L1-3200 FULL), pass B2
+  (appH L3201-6374 FULL): contradictions none, prior-claim candidates
+  none (scan-pass*-r1.md, scan-union-r1.md; journals
+  scratch/gk209-scan/). Orchestrator audited B1/B2 read coverage.
+- Scope: supersedes the item-208 records "S_2, S_3 not examined" and
+  "one-to-one but not onto not covered" for the sigma_I factorized class
+  only; those 208 sentences read as history.
+- Open (ranked by review): (A) from scaling/smoothness; scalar sector
+  kappa; non-factorized B_kl for m >= 2; injective homomorphisms not of
+  sigma_I form; antilinear I. Review routing note: weigh (A)/kappa
+  against a direct attack on the Problem A Missing step or a chain
+  switch rather than further multiplicity refinements.
+  Problem A labels untouched (OPEN / CRITICAL PATH / PROGRAMME
+  CONDITIONAL); closes nothing in Problem A.
+- Pre-existing minor notes from the scan (non-blocking, outside the
+  payload): hard-coded theorem/chapter numbers (ch16 L215/L276, appE
+  L227/L292, appH L5394); appI L46-48 names studies without cite keys;
+  some unconditional bridge wording re-qualified nearby (ch05, ch09,
+  ch12, appE).
+- Integration ordinal 133: uncommitted (author to commit); appH PRE
+  5beb9bdc -> POST eefe0b303ac09e34461a56d5809c018222341362
+  (1,261,155 B, 551 pp, build_check PASS, 0 overfull, 0 undefined);
+  backup scratch/integrator-backup/209-a-rank4-affinity-injective/.
+- Milestone: none. Scout cadence 3/5 (next scout after ordinal 135);
+  next 3(a) full scan at ordinal 138.
+
+## 210 - A.map.rank4-affinity-scalar-sector-kappa (Problem A) - 2026-12-13
+- Claim: in the item-206 setting the scalar remainder kappa_{mu,M} is an
+  exact free 32-parameter family under (A)+(G)+(S); T(Y+c') = T(Y) + Mc'
+  and T = T_c modulo constant shifts (HS fluctuations carry only
+  a -> R U a U* modulo shifts); finite-N commutant {r a + s Tr(a) 1}.
+  Conditional: HS/operator-norm continuity => mu = 0; compatibility with
+  finite-rank truncation (Tr) => kappa = 0, and within the setting (Tr)
+  is EQUIVALENT to kappa = 0 (restates the remaining input as a standard
+  regularity property, does not weaken it); U_{alpha,n} covariance =>
+  M = R on the X_0, X_1 shifts only.
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS (equivalence sentence;
+  norm continuity removes only mu); r2 ACCEPT | none | none | improving
+  (review-r2.md, extracted verbatim).
+- Caution (review r1 finding 4): a naive large-N limit does not give
+  (Tr); finite-N maps with s_N N -> lambda give mu = 0 but M = R + lambda;
+  a derivation needs s_N = o(1/N).
+- Open (ranked): translation quotient as working configuration space
+  (check j_P selection, flow vs H_D, one-particle space insensitive to
+  kappa); (A) from scaling/smoothness; (Tr)/norm continuity from a
+  finite-N regularization; review-209 multiplicity avenues; X_2, X_3
+  columns of M; matter-term translation behaviour.
+  Problem A labels untouched (OPEN / CRITICAL PATH / PROGRAMME
+  CONDITIONAL); closes nothing in Problem A.
+- Integration ordinal 134: uncommitted (author to commit); appH PRE
+  eefe0b30 -> POST b866cbb4acd54416dc0033e81e6f5e2d98f4e978
+  (1,267,609 B, 553 pp, build_check PASS, 0 overfull, 0 undefined);
+  backup scratch/integrator-backup/210-a-rank4-affinity-kappa/.
+- Routing: kappa ended conditional (equivalence), not a derived removal,
+  so the post-133 pre-registered chain switch to
+  B.nonblock-h2-mixed-firstvar fires. Items 202-210 all close nothing in
+  Problem A.
+- Milestone: none. Scout cadence 4/5 (scout after ordinal 135); next
+  3(a) full scan at ordinal 138.

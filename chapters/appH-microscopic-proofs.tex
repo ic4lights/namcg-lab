@@ -1926,6 +1926,158 @@ The shift is not excluded by the three conditions: the map \(Y_0\mapsto Y_0+\ope
 These are an exact reduction, under the affinity and gauge-covariance properties stated, of a transformation that fixes the background and preserves the kinetic action to the conjugation form with constant parameters and \(R^{\mathsf T}\operatorname{diag}(w)R=\operatorname{diag}(w)\), up to an explicit configuration-dependent constant shift, obtained from the commutant of the gauge conjugations and from the fourth-order term, with exact symbolic and finite-matrix computations.
 They do not treat gauge-covariant maps whose automorphism of \(\mathcal U_0\) is not implemented by a unitary or antiunitary, real-linear maps of the fluctuations that are not gauge covariant, including the maps \(\mathcal Y(1\otimes\mathsf V)\mathcal Y^*\) beyond the statements above, transformations that are not affine, or an interacting action, prove that the stated symmetry class is the full symmetry group of the action, derive the selection of \(\mathsf j_{\mathrm P}\), identify the generator of the flow with \(H_D\) of Definition~\ref{def:rhoD}, derive the dictionary assumption, and close nothing in Problem~A.
 
+\paragraph{Automorphisms of the gauge group of the rank-\(4\) point and their implementation.}
+Keep the background with its signs \(w_k\), the domain \(\mathcal D_0\), the group \(\mathcal U_0\), the configurations \(Y=X+\mathsf a+c\), the difference \(\Delta S\), the affinity property, the term \(S_4\) and the class of the preceding paragraph.
+Replace its gauge-covariance property by one that names no implementing operator: there is an automorphism \(\sigma\) of the group \(\mathcal U_0\) such that
+\[
+L(V\mathsf fV^*)=\sigma(V)\,L(\mathsf f)\,\sigma(V)^*
+\]
+for every \(V\in\mathcal U_0\) and every fluctuation \(\mathsf f\), as holds when \(T(VYV^*)=\sigma(V)\,T(Y)\,\sigma(V)^*\) for all configurations.
+The elements of the class whose \(U\) maps \(\mathcal D_0\) onto itself have this property with \(\sigma(V)=UVU^*\), and the map \(Y_0\mapsto Y_0+\operatorname{Tr}\mathsf a_2\) has it with \(\sigma\) the identity.
+Let \(T\) be affine, with this property, and preserve \(\Delta S\).
+An element of \(\mathcal U_0\) whose square is \(1\) is \(1-2P\), with \(P\) a projection of finite rank and range in \(\mathcal D_0\); write \(R_v=1-2P_v\) for a unit vector \(v\in\mathcal D_0\), and \(C(J)\) for the centralizer of \(J\) in \(\mathcal U_0\).
+For \(J=R_v\), every commutator of elements of \(C(J)\) fixes \(v\) and maps \(v^\perp\) to itself; a central element of \(C(J)\) that is a product of such commutators fixes \(v\) and commutes with every \(R_w\), \(w\in\mathcal D_0\cap v^\perp\), so it is a multiple of the identity on that infinite-dimensional space, and it is the identity, because it differs from \(1\) by an operator of finite rank.
+So the centre of \(C(R_v)\) meets the commutator subgroup of \(C(R_v)\) only in \(1\).
+For \(J=1-2P\) with \(P\) of rank \(k\ge2\), the element \(\omega P+1-P\), \(\omega=e^{2\pi\mathrm i/k}\), is central in \(C(J)\) and different from \(1\), and it is a product of commutators of elements of \(C(J)\): in an orthonormal basis of the range of \(P\), a diagonal unitary of determinant \(1\) is a product of the commutators
+\[
+\operatorname{diag}(c,1)\,S\,\operatorname{diag}(c,1)^{-1}S^{-1}=\operatorname{diag}(c,c^{-1})
+\]
+on pairs of adjacent basis vectors, with \(S\) their exchange.
+The rank-one reflections are therefore the involutions \(J\neq1\) whose centralizer has a centre meeting its commutator subgroup only in \(1\), a property that every automorphism preserves; so \(\sigma(R_v)=R_{\varphi(v)}\) for a bijection \(\varphi\) of the lines of \(\mathcal D_0\), with inverse obtained from \(\sigma^{-1}\).
+Two rank-one projections with different lines commute exactly when the lines are orthogonal, so \(\varphi\) preserves orthogonality in both directions, and \(\sigma(V)R_{\varphi(u)}\sigma(V)^{-1}=\sigma(R_{Vu})\) gives \(\sigma(V)\varphi(u)=\varphi(Vu)\) as lines.
+For a unit vector \(u\in\mathcal D_0\), the finite-rank part \(F\) of the \(k\)-th component of \(L\) applied to the fluctuation with \(P_u\) in the label \(l\) and zero elsewhere commutes, by covariance, with \(\sigma(R_v)\) for every unit \(v\in\mathcal D_0\cap u^\perp\) and with \(\sigma(R_u)\), hence with \(P_w\) for every line \(w\) orthogonal to \(\varphi(u)\) and with \(P_{\varphi(u)}\); as in the preceding paragraph, \(F=r\,P_{\varphi(u)}\).
+Covariance and the transitivity of \(\mathcal U_0\) on the unit vectors of \(\mathcal D_0\) make \(r=r_{kl}\) and the scalar part \(s_{kl}\) of that component independent of \(u\).
+Not every \(r_{kl}\) vanishes: otherwise every \(T(Y)\) differs from \(X\) by multiples of the identity, since for a constant shift the finite-rank part commutes with every \(\sigma(R_v)\), hence with every rank-one projection, and vanishes, so that \(\Delta S(T(Y))=0\); but the coefficient of \(t^4\) in \(\Delta S(X+t\mathsf a)\) is \(S_4[\mathsf a]\neq0\) for \(\mathsf a\) with non-commuting \(A\) and \(B\) in two labels and zero elsewhere, since \(\operatorname{Tr}([A,B]^2)<0\).
+Fix \(r_{kl}\neq0\) and let \(\Theta(\mathsf a)\) be the finite-rank part of the \(k\)-th component of \(L\) applied to \(\mathsf a\) in the label \(l\), divided by \(r_{kl}\); it is real-linear with \(\Theta(P_u)=P_{\varphi(u)}\).
+For a finite-rank Hermitian \(\mathsf a=\sum_i\lambda_iP_{u_i}\) with orthonormal \(u_i\in\mathcal D_0\), \(\Theta(\mathsf a)=\sum_i\lambda_iP_{\varphi(u_i)}\) with orthogonal lines \(\varphi(u_i)\), so \(\Theta(\mathsf a^2)=\Theta(\mathsf a)^2\) and \(\operatorname{Tr}\Theta(\mathsf a)=\operatorname{Tr}\mathsf a\); hence \(\Theta\) preserves the product \(\mathsf a\circ\mathsf b=\tfrac12(\mathsf a\mathsf b+\mathsf b\mathsf a)\) and the product
+\[
+\mathsf a\mathsf b\mathsf a=2\,\mathsf a\circ(\mathsf a\circ\mathsf b)-\mathsf a^2\circ\mathsf b .
+\]
+Fix a unit vector \(e\in\mathcal D_0\) and a unit vector \(f\) on the line \(\varphi(e)\).
+For \(x\in\mathcal D_0\cap e^\perp\) the operator \(N_x=|x\rangle\langle e|+|e\rangle\langle x|\) satisfies \(P_e\circ N_x=\tfrac12N_x\) and \(P_eN_xP_e=0\); its image has the same two properties with \(P_f\), which forces
+\[
+\Theta(N_x)=|f\rangle\langle y|+|y\rangle\langle f|,\qquad y=\Theta(N_x)f\perp f,
+\]
+and we put \(\mathcal Ux=y\), a real-linear map on \(\mathcal D_0\cap e^\perp\).
+From \(N_x^2=|x\rangle\langle x|+\lVert x\rVert^2P_e\) one gets \(\Theta(|x\rangle\langle x|)=|\mathcal Ux\rangle\langle\mathcal Ux|\) and \(\lVert\mathcal Ux\rVert=\lVert x\rVert\).
+Since \(|x\rangle\langle\mathrm ix|+|\mathrm ix\rangle\langle x|=0\), polarization of the preceding identity gives \(\mathcal U(\mathrm ix)=\pm\mathrm i\,\mathcal Ux\); comparing \(x\), \(x'\) and \(x+x'\) for linearly independent \(x,x'\), whose images span different lines because \(\varphi\) is injective, and comparing dependent vectors through a third one, shows that the sign does not depend on \(x\), so \(\mathcal U\) is linear or antilinear.
+Put \(\mathcal Ue=f\) and extend \(\mathcal U\) to \(\mathcal D_0\) linearly or antilinearly accordingly; for \(z=\lambda e+x\) with \(x\perp e\) the decomposition
+\[
+|z\rangle\langle z|=\lvert\lambda\rvert^2P_e+N_{\bar\lambda x}+|x\rangle\langle x|
+\]
+gives \(\Theta(|z\rangle\langle z|)=|\mathcal Uz\rangle\langle\mathcal Uz|\) for every \(z\in\mathcal D_0\).
+With the trace this makes \(\mathcal U\) an isometry of \(\mathcal D_0\), onto \(\mathcal D_0\) because \(\varphi\) is onto, so it extends to a unitary or antiunitary \(U\) of \(\mathcal H\) with \(U\mathcal D_0=\mathcal D_0\), and \(\Theta(\mathsf a)=U\mathsf aU^*\) for every finite-rank Hermitian \(\mathsf a\) with range in \(\mathcal D_0\).
+Hence
+\[
+L(\mathsf a+c)_k=R_k{}^lU\mathsf a_lU^*+\mu_k{}^l\operatorname{Tr}\mathsf a_l+M_k{}^lc_l
+\]
+with \(R_k{}^l=r_{kl}\), \(\mu_k{}^l=s_{kl}\) and a real constant matrix \(M\), the form found in the preceding paragraph, so \(L\) has its gauge-covariance property with this \(U\), and that paragraph gives \(R^{\mathsf T}\operatorname{diag}(w)R=\operatorname{diag}(w)\) and \(T=T_{\mathrm c}+\kappa\) with \(T_{\mathrm c}\) in the class.
+Moreover \(\sigma(V)\) maps the line of \(Uv\) to the line of \(UVv\) for every \(v\in\mathcal D_0\), so \((UVU^*)^*\sigma(V)\) is an element of \(\mathcal U_0\) that maps every line of \(\mathcal D_0\) to itself; it is a multiple of the identity and therefore the identity, and \(\sigma(V)=UVU^*\) for every \(V\in\mathcal U_0\).
+The centre of \(\mathcal U_0\) is trivial, so no central character enters, and a unimodular multiple of \(\sigma(V)\) would leave the covariance relation unchanged.
+A homomorphism of \(\mathcal U_0\) into itself that is one-to-one but not onto is not covered.
+In polar coordinates \((\rho,\theta)\), the map sending \(g\otimes e_1+h\otimes e_2\) to the function
+\[
+(\rho,\theta)\mapsto g(\rho,2\theta)+e^{\mathrm i\theta}h(\rho,2\theta)
+\]
+is a unitary \(\mathcal Z\) from \(\mathcal H\otimes\mathbb C^2\) onto \(\mathcal H\) that maps \(\mathcal D_0\otimes\mathbb C^2\) onto \(\mathcal D_0\).
+Then \(V\mapsto\mathcal Z(V\otimes1)\mathcal Z^*\) is such a homomorphism, under which no image differs from \(1\) by an operator of rank one, and the real-linear map \(\mathsf a\mapsto2^{-1/4}\mathcal Z(\mathsf a\otimes1)\mathcal Z^*\) of the finite-rank parts is covariant under it and preserves \(S_4\), while it maps each \(P_u\) to an operator of rank \(2\).
+These are an exact derivation, from the automorphism property, the affinity property and the kinetic action, of a unitary or antiunitary \(U\) with \(U\mathcal D_0=\mathcal D_0\) and \(\sigma(V)=UVU^*\), obtained from a group-theoretic characterization of the rank-one reflections and from the Jordan structure of the linear part, so that the preceding paragraph applies without its implementing operator as an input, with exact symbolic and finite-matrix computations.
+They do not prove that every automorphism of \(\mathcal U_0\) is implemented without reference to \(L\), treat homomorphisms of \(\mathcal U_0\) into itself that are not onto, including the example above, for which the terms \(S_2\) and \(S_3\) are not examined, or gauge covariance through unitaries outside \(\mathcal U_0\), remove the affinity property or the constant shift \(\kappa\), treat the maps \(\mathcal Y(1\otimes\mathsf V)\mathcal Y^*\) beyond the statements above or an interacting action, prove that the stated symmetry class is the full symmetry group of the action, derive the selection of \(\mathsf j_{\mathrm P}\), identify the generator of the flow with \(H_D\) of Definition~\ref{def:rhoD}, derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{One-to-one endomorphisms of the gauge group of the rank-\(4\) point and the terms \(S_2\) and \(S_3\).}
+Keep the background with its signs \(w_k\), not of split signature, the domain \(\mathcal D_0\), the group \(\mathcal U_0\), the configurations \(Y=X+\mathsf a+c\), the difference \(\Delta S\), the affinity property, the terms \(S_2\), \(S_3\) and \(S_4\) of the paragraphs on quadratic fluctuations, on the third-order term and on the fourth-order term, the class, the reflections \(R_v\) and the unitary \(\mathcal Z\) of the preceding paragraph.
+Replace its automorphism by a homomorphism \(\sigma\) of \(\mathcal U_0\) into itself that is one-to-one, with \(L(V\mathsf fV^*)=\sigma(V)\,L(\mathsf f)\,\sigma(V)^*\) for every \(V\in\mathcal U_0\) and every fluctuation \(\mathsf f\).
+For a linear isometry \(\mathcal I\) of \(\mathcal H\otimes\mathbb C^m\) into \(\mathcal H\) with \(\mathcal I(\mathcal D_0\otimes\mathbb C^m)\subset\mathcal D_0\), the map
+\[
+\sigma_{\mathcal I}(V)=\mathcal I(V\otimes1)\mathcal I^*+1-\mathcal I\mathcal I^*
+\]
+is such a homomorphism, onto exactly when \(m=1\) and \(\mathcal I\) is a unitary with \(\mathcal I\mathcal D_0=\mathcal D_0\), since otherwise some \(R_v\) is not an image.
+It is the homomorphism of the preceding paragraph for \(m=2\) and \(\mathcal I=\mathcal Z\); for \(m=1\) it contains the compression with \((\mathcal If)(\psi(\zeta))=(\lvert\zeta\rvert/(\lvert\zeta\rvert+1))^{1/2}f(\zeta)\), where \(\psi(\zeta)=(\lvert\zeta\rvert+1)\,\zeta/\lvert\zeta\rvert\), and \(\mathcal If=0\) on \(\lvert\zeta\rvert\le1\).
+Let \(\sigma=\sigma_{\mathcal I}\) and \(\mathcal K=(1-\mathcal I\mathcal I^*)\mathcal H\).
+The finite-rank part \(F\) of the \(k\)-th component of \(L\) applied to the fluctuation with \(P_u\) in the label \(l\) and zero elsewhere commutes with every \(\sigma(V)\) for which \(V\) maps the line of \(u\) to itself; these act on the range of \(\mathcal I\) as \(\mathcal I(V\otimes1)\mathcal I^*\), without nonzero invariant vectors, and as \(1\) on \(\mathcal K\), so \(F=\mathcal I(P_u\otimes B)\mathcal I^*+G\) with a Hermitian \(m\times m\) matrix \(B\) and \(G\) of finite rank on \(\mathcal K\), and covariance makes \(B=B_{kl}\) and \(G=G_{kl}\) independent of \(u\).
+Since \(G_{kl}\) and the scalar part enter through \(\operatorname{Tr}\mathsf a_l\), for fluctuations \(\mathsf a\) whose components have trace zero
+\[
+L(\mathsf a)_k=\sum_l\mathcal I\bigl(\mathsf a_l\otimes B_{kl}\bigr)\mathcal I^* ,
+\]
+and for \(m=1\) each \(B_{kl}\) is a real number.
+Call the coefficients factorized when \(B_{kl}=R_k{}^l\beta\) with a real matrix \(R\) and a Hermitian \(\beta\), which in a suitable basis of \(\mathbb C^m\) is \(\operatorname{diag}(b_1,\dots,b_m)\); for \(m=1\) they always are, and the map \(\mathsf a\mapsto2^{-1/4}\mathcal Z(\mathsf a\otimes1)\mathcal Z^*\) of the preceding paragraph is of this kind.
+The third-order term is the derivative of the fourth-order term in the direction of the background,
+\[
+S_3=-\frac{1}{g_{\mathrm{YM}}^2}\sum_\mu w_\mu\operatorname{Tr}\bigl(X_\mu\mathsf J_\mu(\mathsf a)\bigr),\qquad
+\mathsf J_\mu(\mathsf a)=\sum_\nu w_\nu\bigl[\mathsf a_\nu,[\mathsf a_\mu,\mathsf a_\nu]\bigr],
+\]
+with \(\mathsf J\) of finite rank, built from the fluctuation alone, and \(\mathsf J(R\mathsf a)=R\,\mathsf J(\mathsf a)\) when \(R^{\mathsf T}\operatorname{diag}(w)R=\operatorname{diag}(w)\); for a fluctuation \(\alpha\) in the single label \(j\),
+\[
+S_2=\frac{w_j}{2g_{\mathrm{YM}}^2}\sum_{\mu\neq j}w_\mu\,\lVert[X_\mu,\alpha]\rVert_{\mathrm{HS}}^2 .
+\]
+If symmetric operators \(Y_k\) on \(\mathcal D_0\) give \(\sum_kw_k\operatorname{Tr}(Y_k\mathsf J_k(\mathsf a))=0\) for every fluctuation with components of trace zero, each \(Y_k\) is a real multiple of the identity on \(\mathcal D_0\): for orthonormal \(u,v,v'\in\mathcal D_0\), \(A=P_u-P_{v'}\) and \(C\) equal to \(|u\rangle\langle v|+|v\rangle\langle u|\) or to \(\mathrm i(|u\rangle\langle v|-|v\rangle\langle u|)\), one has \([A,[A,C]]=C\), the coefficient of \(s\) for \(\mathsf a_j=A\), \(\mathsf a_k=sC\) is \(-w_jw_k\operatorname{Tr}(Y_kC)\), and the argument of the paragraph on configuration-dependent symmetries applies.
+Now let \(T\) be affine with this covariance property, preserve \(\Delta S\), and have factorized coefficients.
+Each fluctuation has one with components of trace zero and the same commutators, also after applying \(R\), obtained by subtracting \(\operatorname{Tr}(\mathsf a_l)P_{v}\) with \(v\) orthogonal to all ranges; as \(\mathcal I\) is an isometry, the fourth-order terms give \(\tau S_4[R\mathsf a]=S_4[\mathsf a]\) with \(\tau=\sum_ib_i^4\), not zero since \(S_4\) is not, so the argument of the paragraph on affine gauge-covariant transformations makes \(\tau^{1/4}R\) preserve \(\operatorname{diag}(w)\); rescaling, \(R^{\mathsf T}\operatorname{diag}(w)R=\operatorname{diag}(w)\) and \(\tau=1\).
+With \(\mathcal I_i=\mathcal I(\,\cdot\otimes e_i)\) and \(X^{(i)}_\mu=\mathcal I_i^*X_\mu\mathcal I_i\), one has \(\mathsf J(L\mathsf a)=\mathcal I(\mathsf J(R\mathsf a)\otimes\beta^3)\mathcal I^*\), so the third-order terms and the statement above give real \(y_\mu\) with
+\[
+\sum_ib_i^3X^{(i)}_\mu=(RX)_\mu+y_\mu\quad\text{on }\mathcal D_0 .
+\]
+Choose \(j\) with the \(w_\mu\), \(\mu\neq j\), all equal, which the signature allows, and take \(\mathsf a\) with \(R\mathsf a=\alpha\) in the label \(j\) alone, \(\alpha\) of trace zero.
+Then \(L(\mathsf a)\) is \(\Phi=\mathcal I(\alpha\otimes\beta)\mathcal I^*\) in the label \(j\), \(S_2\) of \(\mathsf a\) about \(X\) equals \(S_2\) of \(\alpha\) about \(RX\), and with \(P=\mathcal I\mathcal I^*\), \(\hat X_\mu=\mathcal I^*X_\mu\mathcal I\),
+\[
+\begin{aligned}
+\lVert[X_\mu,\Phi]\rVert_{\mathrm{HS}}^2&=\lVert[\hat X_\mu,\alpha\otimes\beta]\rVert_{\mathrm{HS}}^2+2\,\lVert(1-P)X_\mu\mathcal I(\alpha\otimes\beta)\rVert_{\mathrm{HS}}^2\\
+&\ge\sum_ib_i^2\,\lVert[X^{(i)}_\mu,\alpha]\rVert_{\mathrm{HS}}^2
+\ge\Bigl\lVert\sum_ib_i^3[X^{(i)}_\mu,\alpha]\Bigr\rVert_{\mathrm{HS}}^2=\lVert[(RX)_\mu,\alpha]\rVert_{\mathrm{HS}}^2 ,
+\end{aligned}
+\]
+the last step by the Cauchy--Schwarz inequality and \(\tau=1\).
+The second-order terms therefore force equality throughout for \(\mu\neq j\), and the same comparison in another label, whose other terms are then equalities, gives it for \(\mu=j\).
+Equality gives \((1-P)X_\mu\mathcal I_i=0\) when \(b_i\neq0\); \(\mathcal I_i^*X_\mu\mathcal I_{i'}=0\) for \(i\neq i'\) when exactly one of \(b_i,b_{i'}\) vanishes, and a multiple of the identity, zero unless \(b_i=b_{i'}\), when neither does; and \(X^{(i)}_\mu=b_i(RX)_\mu+\mathsf c_{\mu,i}\) with real \(\mathsf c_{\mu,i}\).
+So for the isometry \(\mathcal I'\) carried by the \(m'\) indices with \(b_i\neq0\), with \(\beta'\) the corresponding part of \(\beta\),
+\[
+X_\mu\mathcal I'=\mathcal I'\bigl((RX)_\mu\otimes\beta'+1\otimes\mathsf c_\mu\bigr)\quad\text{on }\mathcal D_0\otimes\mathbb C^{m'},
+\]
+with Hermitian matrices \(\mathsf c_\mu\) commuting with \(\beta'\).
+The brackets of \(\mathcal A_{4,12}\) pass through this relation, and since \(1\) and the \(X_n\) are linearly independent on \(\mathcal D_0\), \(R_k{}^pR_l{}^qc_{pq}{}^n\beta'^2=c_{kl}{}^pR_p{}^n\beta'\) and \(c_{kl}{}^p\mathsf c_p=[\mathsf c_k,\mathsf c_l]/(\mathrm i\ell)\).
+Hence all \(b_i\) with \(b_i\neq0\) equal one \(b\), and \(R'=bR\) is an automorphism of \(\mathcal A_{4,12}\); the image of \(E_0\) acts as the identity on \(\operatorname{span}(E_2,E_3)\) and that of \(E_1\) with eigenvalues \(\pm\mathrm i\), so \(R'E_0=E_0+\delta_0\) and \(R'E_1=\pm E_1+\delta_1\) with \(\delta_0,\delta_1\in\operatorname{span}(E_2,E_3)\), and orthonormality of the rows of \(R=R'/b\) for \(\operatorname{diag}(w)\) gives \(\delta_0=\delta_1=0\) and \(b^2=1\).
+Then \(m'b^4=\tau=1\) gives \(m'=1\), the \(\mathsf c_\mu\) are numbers with \(\mathsf c_2=\mathsf c_3=0\), and \(U=\mathcal I'\) satisfies \(X_\mu U=U X''_\mu\) on \(\mathcal D_0\) with \(X''=R'X+\mathsf c\), where \(X''_0=X_0+\mathsf c_0\), \(X''_1=\pm X_1+\mathsf c_1\) and \(X''_2,X''_3\) are real combinations of \(X_2,X_3\).
+Each \(X''_\mu\) and each \(X_\mu\) is essentially self-adjoint on \(\mathcal D_0\), which is invariant under the dilations and rotations and under multiplication by \(f\pm\mathrm i\) and its inverse for real linear \(f\), so the relation passes to the closures, their resolvents and their unitary groups.
+The range of \(U\) is then invariant under the unitary groups of all \(X_\mu\), so by the irreducibility of the paragraph on Weyl pairs \(U\) is a unitary, \(m=1\) and \(\mathcal K=0\).
+The spectrum \(\ell\mathbb Z\) of \(X_1\) gives \(\mathsf c_1\in\ell\mathbb Z\), and \(U_{\alpha,n}O\), with \(\ell\alpha=-\mathsf c_0\), \(\ell n=\mathsf c_1\) and \(O\) the orthogonal map of the plane realising \(R'\) on \(X_2,X_3\), satisfies the same relation, so \((U_{\alpha,n}O)^*U\) commutes with the unitary groups of all \(X_\mu\) and is a unimodular constant.
+Hence \(U\mathcal D_0=\mathcal D_0\), \(\sigma(V)=UVU^*\) is an automorphism, \(L\) has the gauge-covariance property of the paragraph on affine gauge-covariant transformations with this \(U\), and \(T=T_{\mathrm c}+\kappa\) with \(T_{\mathrm c}\) in the class.
+In particular no homomorphism \(\sigma_{\mathcal I}\) that is not onto carries such a \(T\) for \(m=1\), and for \(\mathcal I=\mathcal Z\) no factorized covariant map does; for \(2^{-1/4}\mathcal Z(\,\cdot\otimes1)\mathcal Z^*\) already the third-order term excludes it, as multiplication by \(\zeta_1\) or \(\zeta_2\) changes the parity of the angular mode, so that the diagonal blocks of \(\mathcal Z^*X_2\mathcal Z\) vanish and \((RX)_2\) would be a multiple of the identity.
+The fourth-order term alone does not force factorized coefficients: for \(m=6\), with the indices labelled by the pairs \(p<q\) of labels, \(\mathcal I_{pq}\) the corresponding parts of \(\mathcal I\), \(e_{pq}\) the projection onto the pair and \(E_k\) the projection onto the three pairs containing \(k\), the covariant map with \(B_{kl}=\delta_{kl}E_k\) has \([L(\mathsf a)_k,L(\mathsf a)_l]\) equal to \(\mathcal I([\mathsf a_k,\mathsf a_l]\otimes e_{kl})\mathcal I^*\) and preserves \(S_4\) for every \(w\).
+The second- and third-order terms exclude it: for \(j\in\{2,3\}\) with the \(w_\mu\), \(\mu\neq j\), equal and \(q\) the other element of \(\{2,3\}\), the third-order term gives \(\mathcal I_{j\mu}^*X_\mu\mathcal I_{j\mu}=X_\mu+y_\mu\), for \(\alpha\) of trace zero in the label \(j\), \(\lVert[X_\mu,\mathcal I(\alpha\otimes E_j)\mathcal I^*]\rVert_{\mathrm{HS}}^2\) is at least the sum over the three pairs \(jp\) of \(\lVert[\mathcal I_{jp}^*X_\mu\mathcal I_{jp},\alpha]\rVert_{\mathrm{HS}}^2\), hence at least \(\lVert[X_\mu,\alpha]\rVert_{\mathrm{HS}}^2\), so the second-order term forces equality and, as above, each \(X_\mu\), \(\mu\neq j\), acts on the three pairs containing \(j\) as \(X_\mu\otimes e_{j\mu}+1\otimes C_\mu\) with a Hermitian \(C_\mu\), and \([X_0,X_q]=\mathrm i\ell X_q\) then requires \([C_0,e_{jq}]=\mathrm i\ell e_{jq}\), whose two sides have traces \(0\) and \(\mathrm i\ell\).
+These are an exact derivation, for the homomorphisms \(\sigma_{\mathcal I}\) with factorized coefficients and from the affinity property, the second-, third- and fourth-order terms of the kinetic action and the irreducibility of the \(X_k\), that \(\sigma_{\mathcal I}\) is onto and implemented by a unitary \(U\) with \(U\mathcal D_0=\mathcal D_0\), so that the paragraph on affine gauge-covariant transformations applies, an exact exclusion of the recorded non-factorized example, and exact symbolic and finite-matrix computations.
+They do not treat coefficients for \(m\ge2\) that are neither factorized nor of that example, isometries \(\mathcal I\) that are antilinear, one-to-one homomorphisms that are not of the form \(\sigma_{\mathcal I}\), for instance those acting on a line of \(\mathcal K\) by a power of the determinant, or gauge covariance through unitaries outside \(\mathcal U_0\), remove the affinity property or the constant shift \(\kappa\), treat the maps \(\mathcal Y(1\otimes\mathsf V)\mathcal Y^*\) beyond the statements above or an interacting action, prove that the stated symmetry class is the full symmetry group of the action, derive the selection of \(\mathsf j_{\mathrm P}\), identify the generator of the flow with \(H_D\) of Definition~\ref{def:rhoD}, derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{The constant shift \(\kappa\) of the affine gauge-covariant transformations of the rank-\(4\) point.}
+Keep the background with its signs \(w_k\), not of split signature, the domain \(\mathcal D_0\), the group \(\mathcal U_0\), the configurations \(Y=X+\mathsf a+c\), the difference \(\Delta S\), the affinity and gauge-covariance properties, the unitary or antiunitary \(U\), the matrices \(R\), \(\mu\) and \(M\), the map \(T_{\mathrm c}\) and the shift \(\kappa\) of the paragraph on affine gauge-covariant transformations, to which the two preceding paragraphs reduce covariance through an automorphism of \(\mathcal U_0\) and through the homomorphisms \(\sigma_{\mathcal I}\) with factorized coefficients.
+Conversely, for every element \(T_{\mathrm c}\) of the class whose \(U\) maps \(\mathcal D_0\) onto itself and all real \(4\times4\) matrices \(\mu\) and \(M\), the map \(T=T_{\mathrm c}+\kappa\) with
+\[
+\kappa(Y)_k=\mu_k{}^l\operatorname{Tr}\mathsf a_l+(M-R)_k{}^lc_l
+\]
+is affine, has the gauge-covariance property with the same \(U\), since \(\operatorname{Tr}(V\mathsf a_lV^*)=\operatorname{Tr}\mathsf a_l\) and real multiples of the identity commute with every unitary and antiunitary, and preserves \(\Delta S\), which depends on the matrices only through their commutators.
+So the transformations with these properties are exactly these maps, the shift carries the \(32\) real entries of \(\mu\) and \(M-R\), and neither the kinetic action nor covariance under \(\mathcal U_0\) restricts them.
+Each value of \(\kappa\) is a constant shift, under which the kinetic action is invariant, and \(T(Y+c')=T(Y)+Mc'\) for every constant shift \(c'\).
+Hence \(T\) maps classes of configurations modulo constant shifts to classes, and on these classes it agrees with \(T_{\mathrm c}\): it acts on the finite-rank parts by \(\mathsf a_k\mapsto R_k{}^lU\mathsf a_lU^*\), the action of the class on the fluctuations.
+Modulo constant shifts, which in the paragraph on quadratic fluctuations are zero directions that are not Hilbert--Schmidt, the Hilbert--Schmidt fluctuations carry only this action.
+For Hermitian \(N\times N\) matrices, where the identity has finite rank, the real-linear maps that commute with every conjugation by an element of \(U(N)\) are the maps \(\mathsf a\mapsto r\,\mathsf a+s\operatorname{Tr}(\mathsf a)\,1\), since the complexified trace-free part is the irreducible adjoint representation; there the analogue of \(\kappa\) changes only the trace parts, which drop out of the kinetic term, and it vanishes on trace-free configurations.
+Two regularity properties that every element of the class has constrain the shift on the full configuration space: the first removes \(\mu\), the second the whole shift.
+Let \(u_1,u_2,\dots\) be an orthonormal basis of \(\mathcal H\) in \(\mathcal D_0\), obtained from a dense sequence in \(\mathcal D_0\) by the Gram--Schmidt process, and \(Q_j\) the projection onto the span of \(u_1,\dots,u_j\), so that \(Q_j\to1\) strongly.
+The fluctuation \(Q_j/j\) in the label \(l\) has Hilbert--Schmidt norm \(j^{-1/2}\), operator norm \(1/j\) and trace \(1\), and the \(k\)-th component of its image is \(R_k{}^lUQ_jU^*/j+\mu_k{}^l\), whose operator norm is at least \(\lvert\mu_k{}^l\rvert\), as an operator \(b\) of finite rank has \(b+s=s\) on the kernel of \(b\).
+So \(\mu=0\) when \(L\) is continuous at \(0\) from the Hilbert--Schmidt norm, or the operator norm, of the finite-rank fluctuations to the operator norm; continuity in the trace norm does not suffice, since \(\lvert\operatorname{Tr}\mathsf a\rvert\) is at most the trace norm of \(\mathsf a\).
+Call \(T\) compatible with finite-rank truncation when \(L(Q_j\mathsf fQ_j)\to L(\mathsf f)\) strongly for every fluctuation \(\mathsf f\).
+Every element of the class is compatible, since \(Q_j\mathsf fQ_j\to\mathsf f\) strongly and conjugation by \(U\) preserves strong convergence, and the map \(Y_0\mapsto Y_0+\operatorname{Tr}\mathsf a_2\) of the paragraph on affine gauge-covariant transformations is not, since its truncations of a constant shift \(c_2\) add \(jc_2\) to \(Y_0\).
+For the fluctuation with components \(c_lQ_j\),
+\[
+L(cQ_j)_k=R_k{}^lc_l\,UQ_jU^*+j\,\mu_k{}^lc_l ,
+\]
+and \(UQ_jU^*\to1\) strongly, so convergence forces \(\mu c=0\), and then the limit \(Rc\) equals \(L(c)=Mc\), for every \(c\).
+Hence compatibility with finite-rank truncation, already for one such sequence and for the constant shifts alone, gives \(\mu=0\), \(M=R\), \(\kappa=0\) and \(T=T_{\mathrm c}\), which is of the recorded form and lies in the class.
+Under the affinity and gauge-covariance properties and the kinetic action, compatibility with finite-rank truncation is therefore equivalent to \(\kappa=0\).
+Without regularity, part of \(M\) follows from covariance under the unitaries \(U_{\alpha,n}\) of the paragraph on Weyl pairs, which map the configurations to themselves, as \(U_{\alpha,n}XU_{\alpha,n}^*=X+s\) with \(s=\ell(\alpha,-n,0,0)\).
+If \(T(VYV^*)=W\,T(Y)\,W^*\) with \(W=UVU^*\) also for \(V=U_{\alpha,n}\), then \(U^*X_kU=R_k{}^lX_l+C_k\), which is \(T_{\mathrm c}(X)=X\), gives \(WXW^*=X+Rs\), while \(T(X+s)=X+Ms\).
+So \(M=R\) on the shifts of \(X_0\) and \(X_1\), and this relation leaves \(\mu\) and the action on the shifts of \(X_2\) and \(X_3\) free.
+These are an exact parametrization of the shifts left by the affinity property, gauge covariance and the kinetic action, an exact statement that \(T\) agrees with \(T_{\mathrm c}\) modulo constant shifts, exact derivations of \(\mu=0\) from norm continuity, of \(\kappa=0\) from compatibility with finite-rank truncation and of \(M=R\) on the shifts of \(X_0\) and \(X_1\) from covariance under the \(U_{\alpha,n}\), and exact symbolic and finite-matrix computations.
+They do not derive the continuity, the compatibility with finite-rank truncation or the covariance under the \(U_{\alpha,n}\) from the matrix model, remove the affinity property, treat the coefficients and homomorphisms left open by the two preceding paragraphs, the maps \(\mathcal Y(1\otimes\mathsf V)\mathcal Y^*\) beyond the statements above or an interacting action, prove that the stated symmetry class is the full symmetry group of the action, derive the selection of \(\mathsf j_{\mathrm P}\), identify the generator of the flow with \(H_D\) of Definition~\ref{def:rhoD}, derive the dictionary assumption, and close nothing in Problem~A.
+
 \paragraph{Missing step.}
 An error-controlled identification of the algebraic inclusion generated
 by \(K_0\) (or of \([\hat X,\Phi]\)) with the modular Hamiltonian \(H_D\)

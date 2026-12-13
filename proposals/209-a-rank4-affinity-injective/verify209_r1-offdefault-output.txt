@@ -1,0 +1,608 @@
+params n=5 m=3 seed=7
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(1, 1, 1, 1)
+PASS V1b S_4 = K(a) (background-free), w=(1, 1, 1, 1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(1, 1, 1, 1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, 1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, 1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, 1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, 1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(-1, -1, -1, -1)
+PASS V1b S_4 = K(a) (background-free), w=(-1, -1, -1, -1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(-1, -1, -1, -1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, -1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, -1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, -1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, -1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(1, 1, -1, 1)
+PASS V1b S_4 = K(a) (background-free), w=(1, 1, -1, 1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(1, 1, -1, 1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, 1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, 1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, 1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, 1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(1, 1, 1, -1)
+PASS V1b S_4 = K(a) (background-free), w=(1, 1, 1, -1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(1, 1, 1, -1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, -1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, -1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, -1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, -1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(-1, -1, 1, -1)
+PASS V1b S_4 = K(a) (background-free), w=(-1, -1, 1, -1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(-1, -1, 1, -1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, 1, -1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, 1, -1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, 1, -1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, 1, -1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(-1, -1, -1, 1)
+PASS V1b S_4 = K(a) (background-free), w=(-1, -1, -1, 1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(-1, -1, -1, 1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, 1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, 1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, 1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, 1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(1, 1, -1, -1)
+PASS V1b S_4 = K(a) (background-free), w=(1, 1, -1, -1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(1, 1, -1, -1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, -1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, -1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, -1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, -1) j=3
+PASS V2a sampled R lies in O(w), w=(1, 1, 1, 1)
+PASS V2b J(Ra) = R J(a), w=(1, 1, 1, 1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(1, 1, 1, 1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(1, 1, 1, 1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(1, 1, 1, 1)
+PASS V2a sampled R lies in O(w), w=(-1, -1, -1, -1)
+PASS V2b J(Ra) = R J(a), w=(-1, -1, -1, -1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(-1, -1, -1, -1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(-1, -1, -1, -1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(-1, -1, -1, -1)
+PASS V2a sampled R lies in O(w), w=(1, 1, -1, 1)
+PASS V2b J(Ra) = R J(a), w=(1, 1, -1, 1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(1, 1, -1, 1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(1, 1, -1, 1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(1, 1, -1, 1)
+PASS V2a sampled R lies in O(w), w=(1, 1, 1, -1)
+PASS V2b J(Ra) = R J(a), w=(1, 1, 1, -1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(1, 1, 1, -1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(1, 1, 1, -1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(1, 1, 1, -1)
+PASS V2a sampled R lies in O(w), w=(-1, -1, 1, -1)
+PASS V2b J(Ra) = R J(a), w=(-1, -1, 1, -1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(-1, -1, 1, -1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(-1, -1, 1, -1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(-1, -1, 1, -1)
+PASS V2a sampled R lies in O(w), w=(-1, -1, -1, 1)
+PASS V2b J(Ra) = R J(a), w=(-1, -1, -1, 1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(-1, -1, -1, 1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(-1, -1, -1, 1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(-1, -1, -1, 1)
+PASS V3a test fluctuations A=P_u-P_w, C, iC are traceless
+PASS V3b [A,[A,C]] = C and [A,[A,iC]] = iC
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, 1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, 1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, 1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, -1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, -1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, -1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, -1, 1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, -1, 1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, -1, 1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, -1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, -1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, -1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, 1, -1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, 1, -1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, 1, -1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, 1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, 1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, 1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3f scalar Y annihilates the S_3 functional (J traceless)
+PASS V4a Z is an isometry (Z*Z = 1), not onto (N > nm)
+PASS V4b J(Z((Ra)(x)beta)Z*) = Z(J(Ra)(x)beta^3)Z*, w=(1, 1, 1, 1)
+PASS V4c K(Z((Ra)(x)beta)Z*) = tr(beta^4) K(Ra), w=(1, 1, 1, 1)
+PASS V4d TEETH non-factorized B: J is not of the factorized form (nonzero, generic)
+PASS V4b J(Z((Ra)(x)beta)Z*) = Z(J(Ra)(x)beta^3)Z*, w=(-1, -1, -1, -1)
+PASS V4c K(Z((Ra)(x)beta)Z*) = tr(beta^4) K(Ra), w=(-1, -1, -1, -1)
+PASS V4d TEETH non-factorized B: J is not of the factorized form (nonzero, generic)
+PASS V4b J(Z((Ra)(x)beta)Z*) = Z(J(Ra)(x)beta^3)Z*, w=(1, 1, -1, 1)
+PASS V4c K(Z((Ra)(x)beta)Z*) = tr(beta^4) K(Ra), w=(1, 1, -1, 1)
+PASS V4d TEETH non-factorized B: J is not of the factorized form (nonzero, generic)
+PASS V5a ||[X,Phi]||^2 = ||[Xh,a(x)beta]||^2 + 2||(1-P)X Z (a(x)beta)||^2
+PASS V5b ||[Xh,a(x)beta]||^2 >= sum_i b_i^2 ||[Xh_ii,a]||^2
+PASS V5c Cauchy-Schwarz: sum b_i^2||y_i||^2 >= ||sum b_i^3 y_i||^2 / sum b_i^4
+PASS V5d TEETH generic (leaking, non-scalar) configuration: the chain is strict
+PASS V5a ||[X,Phi]||^2 = ||[Xh,a(x)beta]||^2 + 2||(1-P)X Z (a(x)beta)||^2
+PASS V5b ||[Xh,a(x)beta]||^2 >= sum_i b_i^2 ||[Xh_ii,a]||^2
+PASS V5c Cauchy-Schwarz: sum b_i^2||y_i||^2 >= ||sum b_i^3 y_i||^2 / sum b_i^4
+PASS V5d TEETH generic (leaking, non-scalar) configuration: the chain is strict
+PASS V5a ||[X,Phi]||^2 = ||[Xh,a(x)beta]||^2 + 2||(1-P)X Z (a(x)beta)||^2
+PASS V5b ||[Xh,a(x)beta]||^2 >= sum_i b_i^2 ||[Xh_ii,a]||^2
+PASS V5c Cauchy-Schwarz: sum b_i^2||y_i||^2 >= ||sum b_i^3 y_i||^2 / sum b_i^4
+PASS V5d TEETH generic (leaking, non-scalar) configuration: the chain is strict
+PASS V5e equality case X = Z(Y(x)b + 1(x)c)Z*, b^4 m = 1: the S_2 chain alone allows m = 3 (bracket step needed)
+PASS V6a y_i = b_i Y gives equality in sum b_i^2|y_i|^2 >= |sum b_i^3 y_i|^2 (sum b^4 = 1)
+PASS V6b TEETH generic y_i: strict inequality
+PASS V7a ad(aE_0+bE_1+delta)|_d = aI + bJ, J the rotation [E_1, .] on d
+PASS V7b eigenvalues of aI + bJ are a +- ib: = I forces (a,b)=(1,0); similar to J forces (a,b)=(0,+-1)
+PASS V7c eps=1: automorphisms have M commuting (eps=1) / anticommuting (eps=-1) with J, d1 fixed by d0: [{d12: -d03, d13: d02, m32: -m23, m33: m22}]
+PASS V7c eps=-1: automorphisms have M commuting (eps=1) / anticommuting (eps=-1) with J, d1 fixed by d0: [{d12: d03, d13: -d02, m32: m23, m33: -m22}]
+PASS V7d w=(1, 1, 1, 1): phi automorphism with phi/b in O(w) => b^2 = 1, delta = 0; Lorentzian on d: M = +-1 (32 branches)
+PASS V7d w=(1, 1, -1, 1): phi automorphism with phi/b in O(w) => b^2 = 1, delta = 0; Lorentzian on d: M = +-1 (8 branches)
+PASS V7d w=(1, 1, 1, -1): phi automorphism with phi/b in O(w) => b^2 = 1, delta = 0; Lorentzian on d: M = +-1 (8 branches)
+PASS V7e O(-w) = O(w) (overall sign of w immaterial)
+PASS V8a [X_0,X_2] = i l X_2, [X_0,X_3] = i l X_3
+PASS V8b [X_1,X_2] = i l X_3, [X_1,X_3] = -i l X_2
+PASS V8c [X_0,X_1] = 0 = [X_2,X_3]
+PASS V8d 1, X_0, X_1, X_2, X_3 linearly independent on D_0 (local differential operators)
+PASS V8e U_{a,n}^{-1} X_0 U_{a,n} = X_0 - l alpha
+PASS V8f U_{a,n}^{-1} X_1 U_{a,n} = X_1 + l n
+PASS V8g orthogonal map O of the plane (det 1): O* X_0 O = X_0, O* X_1 O = det(O) X_1, X_2,X_3 rotated/reflected
+PASS V8g orthogonal map O of the plane (det -1): O* X_0 O = X_0, O* X_1 O = det(O) X_1, X_2,X_3 rotated/reflected
+PASS V9a zeta_1, zeta_2 (cos, sin of the angle) flip the angular parity, so Z*X_2Z and Z*X_3Z have zero diagonal blocks; -i d_theta acts as 2L on block 1 and 2L+1 on block 2
+PASS V9b Z isometric on angular modes (cross terms of even/odd modes integrate to 0)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(1, 1, 1, 1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(-1, -1, -1, -1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(1, 1, -1, 1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(1, 1, 1, -1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(-1, -1, 1, -1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(-1, -1, -1, 1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(1, 1, -1, -1)
+PASS V10b plane-splitting coefficients B_kl = delta_kl E_k are not of the form R_kl beta
+PASS V10c plane-splitting: J_mu = sum_{nu!=mu} w_nu W_(mu nu) [a_nu,[a_mu,a_nu]] W_(mu nu)^*
+PASS V10d tr[C_0,e_3] = 0 != tr(i l e_3): the bracket [X_0,X_3] = i l X_3 cannot hold on the split space
+PASS V10e products of operators on orthogonal blocks vanish
+PASS V11a w=(1, 1, 1, 1): some j has all w_mu (mu != j) equal, j in [0, 1, 2, 3]
+PASS V11a w=(-1, -1, -1, -1): some j has all w_mu (mu != j) equal, j in [0, 1, 2, 3]
+PASS V11a w=(1, 1, -1, 1): some j has all w_mu (mu != j) equal, j in [2]
+PASS V11a w=(1, 1, 1, -1): some j has all w_mu (mu != j) equal, j in [3]
+PASS V11a w=(-1, -1, 1, -1): some j has all w_mu (mu != j) equal, j in [2]
+PASS V11a w=(-1, -1, -1, 1): some j has all w_mu (mu != j) equal, j in [3]
+PASS V11b TEETH split w=(1,1,-1,-1): no such j (the positivity step needs non-split w)
+PASS V12a a - Tr(a)P_w (w orthogonal to the ranges) is traceless with the same commutators
+PASS V12b the same holds after the label rotation R
+PASS V13 W f(psi(zeta)) = (rho/(rho+1))^{1/2} f(zeta), psi: rho -> rho+1, is isometric onto L^2(|zeta|>1)
+VERIFY209-R1 PASS, 200 PASS, 0 FAIL
+===
+params n=8 m=2 seed=31
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(1, 1, 1, 1)
+PASS V1b S_4 = K(a) (background-free), w=(1, 1, 1, 1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(1, 1, 1, 1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, 1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, 1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, 1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, 1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(-1, -1, -1, -1)
+PASS V1b S_4 = K(a) (background-free), w=(-1, -1, -1, -1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(-1, -1, -1, -1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, -1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, -1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, -1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, -1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(1, 1, -1, 1)
+PASS V1b S_4 = K(a) (background-free), w=(1, 1, -1, 1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(1, 1, -1, 1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, 1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, 1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, 1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, 1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(1, 1, 1, -1)
+PASS V1b S_4 = K(a) (background-free), w=(1, 1, 1, -1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(1, 1, 1, -1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, -1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, -1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, -1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, -1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(-1, -1, 1, -1)
+PASS V1b S_4 = K(a) (background-free), w=(-1, -1, 1, -1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(-1, -1, 1, -1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, 1, -1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, 1, -1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, 1, -1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, 1, -1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(-1, -1, -1, 1)
+PASS V1b S_4 = K(a) (background-free), w=(-1, -1, -1, 1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(-1, -1, -1, 1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, 1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, 1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, 1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, 1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(1, 1, -1, -1)
+PASS V1b S_4 = K(a) (background-free), w=(1, 1, -1, -1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(1, 1, -1, -1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, -1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, -1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, -1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, -1) j=3
+PASS V2a sampled R lies in O(w), w=(1, 1, 1, 1)
+PASS V2b J(Ra) = R J(a), w=(1, 1, 1, 1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(1, 1, 1, 1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(1, 1, 1, 1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(1, 1, 1, 1)
+PASS V2a sampled R lies in O(w), w=(-1, -1, -1, -1)
+PASS V2b J(Ra) = R J(a), w=(-1, -1, -1, -1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(-1, -1, -1, -1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(-1, -1, -1, -1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(-1, -1, -1, -1)
+PASS V2a sampled R lies in O(w), w=(1, 1, -1, 1)
+PASS V2b J(Ra) = R J(a), w=(1, 1, -1, 1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(1, 1, -1, 1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(1, 1, -1, 1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(1, 1, -1, 1)
+PASS V2a sampled R lies in O(w), w=(1, 1, 1, -1)
+PASS V2b J(Ra) = R J(a), w=(1, 1, 1, -1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(1, 1, 1, -1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(1, 1, 1, -1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(1, 1, 1, -1)
+PASS V2a sampled R lies in O(w), w=(-1, -1, 1, -1)
+PASS V2b J(Ra) = R J(a), w=(-1, -1, 1, -1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(-1, -1, 1, -1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(-1, -1, 1, -1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(-1, -1, 1, -1)
+PASS V2a sampled R lies in O(w), w=(-1, -1, -1, 1)
+PASS V2b J(Ra) = R J(a), w=(-1, -1, -1, 1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(-1, -1, -1, 1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(-1, -1, -1, 1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(-1, -1, -1, 1)
+PASS V3a test fluctuations A=P_u-P_w, C, iC are traceless
+PASS V3b [A,[A,C]] = C and [A,[A,iC]] = iC
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, 1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, 1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, 1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, -1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, -1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, -1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, -1, 1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, -1, 1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, -1, 1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, -1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, -1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, -1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, 1, -1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, 1, -1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, 1, -1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, 1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, 1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, 1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3f scalar Y annihilates the S_3 functional (J traceless)
+PASS V4a Z is an isometry (Z*Z = 1), not onto (N > nm)
+PASS V4b J(Z((Ra)(x)beta)Z*) = Z(J(Ra)(x)beta^3)Z*, w=(1, 1, 1, 1)
+PASS V4c K(Z((Ra)(x)beta)Z*) = tr(beta^4) K(Ra), w=(1, 1, 1, 1)
+PASS V4d TEETH non-factorized B: J is not of the factorized form (nonzero, generic)
+PASS V4b J(Z((Ra)(x)beta)Z*) = Z(J(Ra)(x)beta^3)Z*, w=(-1, -1, -1, -1)
+PASS V4c K(Z((Ra)(x)beta)Z*) = tr(beta^4) K(Ra), w=(-1, -1, -1, -1)
+PASS V4d TEETH non-factorized B: J is not of the factorized form (nonzero, generic)
+PASS V4b J(Z((Ra)(x)beta)Z*) = Z(J(Ra)(x)beta^3)Z*, w=(1, 1, -1, 1)
+PASS V4c K(Z((Ra)(x)beta)Z*) = tr(beta^4) K(Ra), w=(1, 1, -1, 1)
+PASS V4d TEETH non-factorized B: J is not of the factorized form (nonzero, generic)
+PASS V5a ||[X,Phi]||^2 = ||[Xh,a(x)beta]||^2 + 2||(1-P)X Z (a(x)beta)||^2
+PASS V5b ||[Xh,a(x)beta]||^2 >= sum_i b_i^2 ||[Xh_ii,a]||^2
+PASS V5c Cauchy-Schwarz: sum b_i^2||y_i||^2 >= ||sum b_i^3 y_i||^2 / sum b_i^4
+PASS V5d TEETH generic (leaking, non-scalar) configuration: the chain is strict
+PASS V5a ||[X,Phi]||^2 = ||[Xh,a(x)beta]||^2 + 2||(1-P)X Z (a(x)beta)||^2
+PASS V5b ||[Xh,a(x)beta]||^2 >= sum_i b_i^2 ||[Xh_ii,a]||^2
+PASS V5c Cauchy-Schwarz: sum b_i^2||y_i||^2 >= ||sum b_i^3 y_i||^2 / sum b_i^4
+PASS V5d TEETH generic (leaking, non-scalar) configuration: the chain is strict
+PASS V5a ||[X,Phi]||^2 = ||[Xh,a(x)beta]||^2 + 2||(1-P)X Z (a(x)beta)||^2
+PASS V5b ||[Xh,a(x)beta]||^2 >= sum_i b_i^2 ||[Xh_ii,a]||^2
+PASS V5c Cauchy-Schwarz: sum b_i^2||y_i||^2 >= ||sum b_i^3 y_i||^2 / sum b_i^4
+PASS V5d TEETH generic (leaking, non-scalar) configuration: the chain is strict
+PASS V5e equality case X = Z(Y(x)b + 1(x)c)Z*, b^4 m = 1: the S_2 chain alone allows m = 2 (bracket step needed)
+PASS V6a y_i = b_i Y gives equality in sum b_i^2|y_i|^2 >= |sum b_i^3 y_i|^2 (sum b^4 = 1)
+PASS V6b TEETH generic y_i: strict inequality
+PASS V7a ad(aE_0+bE_1+delta)|_d = aI + bJ, J the rotation [E_1, .] on d
+PASS V7b eigenvalues of aI + bJ are a +- ib: = I forces (a,b)=(1,0); similar to J forces (a,b)=(0,+-1)
+PASS V7c eps=1: automorphisms have M commuting (eps=1) / anticommuting (eps=-1) with J, d1 fixed by d0: [{d12: -d03, d13: d02, m32: -m23, m33: m22}]
+PASS V7c eps=-1: automorphisms have M commuting (eps=1) / anticommuting (eps=-1) with J, d1 fixed by d0: [{d12: d03, d13: -d02, m32: m23, m33: -m22}]
+PASS V7d w=(1, 1, 1, 1): phi automorphism with phi/b in O(w) => b^2 = 1, delta = 0; Lorentzian on d: M = +-1 (32 branches)
+PASS V7d w=(1, 1, -1, 1): phi automorphism with phi/b in O(w) => b^2 = 1, delta = 0; Lorentzian on d: M = +-1 (8 branches)
+PASS V7d w=(1, 1, 1, -1): phi automorphism with phi/b in O(w) => b^2 = 1, delta = 0; Lorentzian on d: M = +-1 (8 branches)
+PASS V7e O(-w) = O(w) (overall sign of w immaterial)
+PASS V8a [X_0,X_2] = i l X_2, [X_0,X_3] = i l X_3
+PASS V8b [X_1,X_2] = i l X_3, [X_1,X_3] = -i l X_2
+PASS V8c [X_0,X_1] = 0 = [X_2,X_3]
+PASS V8d 1, X_0, X_1, X_2, X_3 linearly independent on D_0 (local differential operators)
+PASS V8e U_{a,n}^{-1} X_0 U_{a,n} = X_0 - l alpha
+PASS V8f U_{a,n}^{-1} X_1 U_{a,n} = X_1 + l n
+PASS V8g orthogonal map O of the plane (det 1): O* X_0 O = X_0, O* X_1 O = det(O) X_1, X_2,X_3 rotated/reflected
+PASS V8g orthogonal map O of the plane (det -1): O* X_0 O = X_0, O* X_1 O = det(O) X_1, X_2,X_3 rotated/reflected
+PASS V9a zeta_1, zeta_2 (cos, sin of the angle) flip the angular parity, so Z*X_2Z and Z*X_3Z have zero diagonal blocks; -i d_theta acts as 2L on block 1 and 2L+1 on block 2
+PASS V9b Z isometric on angular modes (cross terms of even/odd modes integrate to 0)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(1, 1, 1, 1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(-1, -1, -1, -1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(1, 1, -1, 1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(1, 1, 1, -1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(-1, -1, 1, -1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(-1, -1, -1, 1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(1, 1, -1, -1)
+PASS V10b plane-splitting coefficients B_kl = delta_kl E_k are not of the form R_kl beta
+PASS V10c plane-splitting: J_mu = sum_{nu!=mu} w_nu W_(mu nu) [a_nu,[a_mu,a_nu]] W_(mu nu)^*
+PASS V10d tr[C_0,e_3] = 0 != tr(i l e_3): the bracket [X_0,X_3] = i l X_3 cannot hold on the split space
+PASS V10e products of operators on orthogonal blocks vanish
+PASS V11a w=(1, 1, 1, 1): some j has all w_mu (mu != j) equal, j in [0, 1, 2, 3]
+PASS V11a w=(-1, -1, -1, -1): some j has all w_mu (mu != j) equal, j in [0, 1, 2, 3]
+PASS V11a w=(1, 1, -1, 1): some j has all w_mu (mu != j) equal, j in [2]
+PASS V11a w=(1, 1, 1, -1): some j has all w_mu (mu != j) equal, j in [3]
+PASS V11a w=(-1, -1, 1, -1): some j has all w_mu (mu != j) equal, j in [2]
+PASS V11a w=(-1, -1, -1, 1): some j has all w_mu (mu != j) equal, j in [3]
+PASS V11b TEETH split w=(1,1,-1,-1): no such j (the positivity step needs non-split w)
+PASS V12a a - Tr(a)P_w (w orthogonal to the ranges) is traceless with the same commutators
+PASS V12b the same holds after the label rotation R
+PASS V13 W f(psi(zeta)) = (rho/(rho+1))^{1/2} f(zeta), psi: rho -> rho+1, is isometric onto L^2(|zeta|>1)
+VERIFY209-R1 PASS, 200 PASS, 0 FAIL
+===
+params n=4 m=4 seed=99
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(1, 1, 1, 1)
+PASS V1b S_4 = K(a) (background-free), w=(1, 1, 1, 1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(1, 1, 1, 1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, 1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, 1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, 1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, 1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(-1, -1, -1, -1)
+PASS V1b S_4 = K(a) (background-free), w=(-1, -1, -1, -1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(-1, -1, -1, -1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, -1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, -1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, -1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, -1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(1, 1, -1, 1)
+PASS V1b S_4 = K(a) (background-free), w=(1, 1, -1, 1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(1, 1, -1, 1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, 1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, 1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, 1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, 1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(1, 1, 1, -1)
+PASS V1b S_4 = K(a) (background-free), w=(1, 1, 1, -1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(1, 1, 1, -1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, -1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, -1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, -1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, 1, -1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(-1, -1, 1, -1)
+PASS V1b S_4 = K(a) (background-free), w=(-1, -1, 1, -1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(-1, -1, 1, -1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, 1, -1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, 1, -1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, 1, -1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, 1, -1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(-1, -1, -1, 1)
+PASS V1b S_4 = K(a) (background-free), w=(-1, -1, -1, 1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(-1, -1, -1, 1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, 1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, 1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, 1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(-1, -1, -1, 1) j=3
+PASS V1a S_3 = -(1/g^2) sum_mu w_mu Tr(X_mu J_mu(a)), w=(1, 1, -1, -1)
+PASS V1b S_4 = K(a) (background-free), w=(1, 1, -1, -1)
+PASS V1c S_3 equals the derivative of S_4 at a in the direction X, w=(1, 1, -1, -1)
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, -1) j=0
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, -1) j=1
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, -1) j=2
+PASS V1d single-label S_2 = (w_j/2g^2) sum_{mu!=j} w_mu ||[X_mu,alpha]||^2, w=(1, 1, -1, -1) j=3
+PASS V2a sampled R lies in O(w), w=(1, 1, 1, 1)
+PASS V2b J(Ra) = R J(a), w=(1, 1, 1, 1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(1, 1, 1, 1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(1, 1, 1, 1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(1, 1, 1, 1)
+PASS V2a sampled R lies in O(w), w=(-1, -1, -1, -1)
+PASS V2b J(Ra) = R J(a), w=(-1, -1, -1, -1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(-1, -1, -1, -1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(-1, -1, -1, -1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(-1, -1, -1, -1)
+PASS V2a sampled R lies in O(w), w=(1, 1, -1, 1)
+PASS V2b J(Ra) = R J(a), w=(1, 1, -1, 1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(1, 1, -1, 1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(1, 1, -1, 1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(1, 1, -1, 1)
+PASS V2a sampled R lies in O(w), w=(1, 1, 1, -1)
+PASS V2b J(Ra) = R J(a), w=(1, 1, 1, -1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(1, 1, 1, -1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(1, 1, 1, -1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(1, 1, 1, -1)
+PASS V2a sampled R lies in O(w), w=(-1, -1, 1, -1)
+PASS V2b J(Ra) = R J(a), w=(-1, -1, 1, -1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(-1, -1, 1, -1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(-1, -1, 1, -1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(-1, -1, 1, -1)
+PASS V2a sampled R lies in O(w), w=(-1, -1, -1, 1)
+PASS V2b J(Ra) = R J(a), w=(-1, -1, -1, 1)
+PASS V2c sum w Tr(Y J(Ra)) = sum w Tr((R^-1 Y) J(a)), w=(-1, -1, -1, 1)
+PASS V2d K(R(X+ta)) = K(X+ta): S_2, S_3, S_4 O(w)-invariant, w=(-1, -1, -1, 1)
+PASS V2e TEETH J(Ba) != B J(a) for B not in O(w), w=(-1, -1, -1, 1)
+PASS V3a test fluctuations A=P_u-P_w, C, iC are traceless
+PASS V3b [A,[A,C]] = C and [A,[A,iC]] = iC
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, 1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, 1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, 1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, -1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, -1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, -1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, -1, 1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, -1, 1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, -1, 1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, -1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, -1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(1, 1, 1, -1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(1, 1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, 1, -1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, 1, -1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, 1, -1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, 1, -1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, 1) (j,k)=(0,2)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, 1) (j,k)=(3,1)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3c linear-in-s coefficient = -w_j w_k Tr(Y_k C), w=(-1, -1, -1, 1) (j,k)=(2,0)
+PASS V3d Tr(Y_k C) = 2 Re<v,Y_k u> (teeth: nonzero for generic Y), w=(-1, -1, -1, 1)
+PASS V3e TEETH generic non-scalar Y_k has <v,Y_k u> != 0, so the lemma bites
+PASS V3f scalar Y annihilates the S_3 functional (J traceless)
+PASS V4a Z is an isometry (Z*Z = 1), not onto (N > nm)
+PASS V4b J(Z((Ra)(x)beta)Z*) = Z(J(Ra)(x)beta^3)Z*, w=(1, 1, 1, 1)
+PASS V4c K(Z((Ra)(x)beta)Z*) = tr(beta^4) K(Ra), w=(1, 1, 1, 1)
+PASS V4d TEETH non-factorized B: J is not of the factorized form (nonzero, generic)
+PASS V4b J(Z((Ra)(x)beta)Z*) = Z(J(Ra)(x)beta^3)Z*, w=(-1, -1, -1, -1)
+PASS V4c K(Z((Ra)(x)beta)Z*) = tr(beta^4) K(Ra), w=(-1, -1, -1, -1)
+PASS V4d TEETH non-factorized B: J is not of the factorized form (nonzero, generic)
+PASS V4b J(Z((Ra)(x)beta)Z*) = Z(J(Ra)(x)beta^3)Z*, w=(1, 1, -1, 1)
+PASS V4c K(Z((Ra)(x)beta)Z*) = tr(beta^4) K(Ra), w=(1, 1, -1, 1)
+PASS V4d TEETH non-factorized B: J is not of the factorized form (nonzero, generic)
+PASS V5a ||[X,Phi]||^2 = ||[Xh,a(x)beta]||^2 + 2||(1-P)X Z (a(x)beta)||^2
+PASS V5b ||[Xh,a(x)beta]||^2 >= sum_i b_i^2 ||[Xh_ii,a]||^2
+PASS V5c Cauchy-Schwarz: sum b_i^2||y_i||^2 >= ||sum b_i^3 y_i||^2 / sum b_i^4
+PASS V5d TEETH generic (leaking, non-scalar) configuration: the chain is strict
+PASS V5a ||[X,Phi]||^2 = ||[Xh,a(x)beta]||^2 + 2||(1-P)X Z (a(x)beta)||^2
+PASS V5b ||[Xh,a(x)beta]||^2 >= sum_i b_i^2 ||[Xh_ii,a]||^2
+PASS V5c Cauchy-Schwarz: sum b_i^2||y_i||^2 >= ||sum b_i^3 y_i||^2 / sum b_i^4
+PASS V5d TEETH generic (leaking, non-scalar) configuration: the chain is strict
+PASS V5a ||[X,Phi]||^2 = ||[Xh,a(x)beta]||^2 + 2||(1-P)X Z (a(x)beta)||^2
+PASS V5b ||[Xh,a(x)beta]||^2 >= sum_i b_i^2 ||[Xh_ii,a]||^2
+PASS V5c Cauchy-Schwarz: sum b_i^2||y_i||^2 >= ||sum b_i^3 y_i||^2 / sum b_i^4
+PASS V5d TEETH generic (leaking, non-scalar) configuration: the chain is strict
+PASS V5e equality case X = Z(Y(x)b + 1(x)c)Z*, b^4 m = 1: the S_2 chain alone allows m = 4 (bracket step needed)
+PASS V6a y_i = b_i Y gives equality in sum b_i^2|y_i|^2 >= |sum b_i^3 y_i|^2 (sum b^4 = 1)
+PASS V6b TEETH generic y_i: strict inequality
+PASS V7a ad(aE_0+bE_1+delta)|_d = aI + bJ, J the rotation [E_1, .] on d
+PASS V7b eigenvalues of aI + bJ are a +- ib: = I forces (a,b)=(1,0); similar to J forces (a,b)=(0,+-1)
+PASS V7c eps=1: automorphisms have M commuting (eps=1) / anticommuting (eps=-1) with J, d1 fixed by d0: [{d12: -d03, d13: d02, m32: -m23, m33: m22}]
+PASS V7c eps=-1: automorphisms have M commuting (eps=1) / anticommuting (eps=-1) with J, d1 fixed by d0: [{d12: d03, d13: -d02, m32: m23, m33: -m22}]
+PASS V7d w=(1, 1, 1, 1): phi automorphism with phi/b in O(w) => b^2 = 1, delta = 0; Lorentzian on d: M = +-1 (32 branches)
+PASS V7d w=(1, 1, -1, 1): phi automorphism with phi/b in O(w) => b^2 = 1, delta = 0; Lorentzian on d: M = +-1 (8 branches)
+PASS V7d w=(1, 1, 1, -1): phi automorphism with phi/b in O(w) => b^2 = 1, delta = 0; Lorentzian on d: M = +-1 (8 branches)
+PASS V7e O(-w) = O(w) (overall sign of w immaterial)
+PASS V8a [X_0,X_2] = i l X_2, [X_0,X_3] = i l X_3
+PASS V8b [X_1,X_2] = i l X_3, [X_1,X_3] = -i l X_2
+PASS V8c [X_0,X_1] = 0 = [X_2,X_3]
+PASS V8d 1, X_0, X_1, X_2, X_3 linearly independent on D_0 (local differential operators)
+PASS V8e U_{a,n}^{-1} X_0 U_{a,n} = X_0 - l alpha
+PASS V8f U_{a,n}^{-1} X_1 U_{a,n} = X_1 + l n
+PASS V8g orthogonal map O of the plane (det 1): O* X_0 O = X_0, O* X_1 O = det(O) X_1, X_2,X_3 rotated/reflected
+PASS V8g orthogonal map O of the plane (det -1): O* X_0 O = X_0, O* X_1 O = det(O) X_1, X_2,X_3 rotated/reflected
+PASS V9a zeta_1, zeta_2 (cos, sin of the angle) flip the angular parity, so Z*X_2Z and Z*X_3Z have zero diagonal blocks; -i d_theta acts as 2L on block 1 and 2L+1 on block 2
+PASS V9b Z isometric on angular modes (cross terms of even/odd modes integrate to 0)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(1, 1, 1, 1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(-1, -1, -1, -1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(1, 1, -1, 1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(1, 1, 1, -1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(-1, -1, 1, -1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(-1, -1, -1, 1)
+PASS V10a plane-splitting map preserves S_4 exactly, w=(1, 1, -1, -1)
+PASS V10b plane-splitting coefficients B_kl = delta_kl E_k are not of the form R_kl beta
+PASS V10c plane-splitting: J_mu = sum_{nu!=mu} w_nu W_(mu nu) [a_nu,[a_mu,a_nu]] W_(mu nu)^*
+PASS V10d tr[C_0,e_3] = 0 != tr(i l e_3): the bracket [X_0,X_3] = i l X_3 cannot hold on the split space
+PASS V10e products of operators on orthogonal blocks vanish
+PASS V11a w=(1, 1, 1, 1): some j has all w_mu (mu != j) equal, j in [0, 1, 2, 3]
+PASS V11a w=(-1, -1, -1, -1): some j has all w_mu (mu != j) equal, j in [0, 1, 2, 3]
+PASS V11a w=(1, 1, -1, 1): some j has all w_mu (mu != j) equal, j in [2]
+PASS V11a w=(1, 1, 1, -1): some j has all w_mu (mu != j) equal, j in [3]
+PASS V11a w=(-1, -1, 1, -1): some j has all w_mu (mu != j) equal, j in [2]
+PASS V11a w=(-1, -1, -1, 1): some j has all w_mu (mu != j) equal, j in [3]
+PASS V11b TEETH split w=(1,1,-1,-1): no such j (the positivity step needs non-split w)
+PASS V12a a - Tr(a)P_w (w orthogonal to the ranges) is traceless with the same commutators
+PASS V12b the same holds after the label rotation R
+PASS V13 W f(psi(zeta)) = (rho/(rho+1))^{1/2} f(zeta), psi: rho -> rho+1, is isometric onto L^2(|zeta|>1)
+VERIFY209-R1 PASS, 200 PASS, 0 FAIL

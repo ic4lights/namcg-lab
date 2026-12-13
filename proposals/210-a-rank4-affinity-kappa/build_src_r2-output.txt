@@ -1,0 +1,2 @@
+SRC r2 sha1 91bc84acbe5917b31d8a4253144ca731cfd761cd  6422 B  lines 30  (r1 lines 29); edited lines 11, 13; inserted line 25 after line 24
+CTRL backslash-survival count fires on a stripped \kappa

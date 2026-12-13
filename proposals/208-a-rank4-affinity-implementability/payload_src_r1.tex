@@ -1,0 +1,57 @@
+\paragraph{Automorphisms of the gauge group of the rank-\(4\) point and their implementation.}
+Keep the background with its signs \(w_k\), the domain \(\mathcal D_0\), the group \(\mathcal U_0\), the configurations \(Y=X+\mathsf a+c\), the difference \(\Delta S\), the affinity property, the term \(S_4\) and the class of the preceding paragraph.
+Replace its gauge-covariance property by one that names no implementing operator: there is an automorphism \(\sigma\) of the group \(\mathcal U_0\) such that
+\[
+L(V\mathsf fV^*)=\sigma(V)\,L(\mathsf f)\,\sigma(V)^*
+\]
+for every \(V\in\mathcal U_0\) and every fluctuation \(\mathsf f\), as holds when \(T(VYV^*)=\sigma(V)\,T(Y)\,\sigma(V)^*\) for all configurations.
+The elements of the class whose \(U\) maps \(\mathcal D_0\) onto itself have this property with \(\sigma(V)=UVU^*\), and the map \(Y_0\mapsto Y_0+\operatorname{Tr}\mathsf a_2\) has it with \(\sigma\) the identity.
+Let \(T\) be affine, with this property, and preserve \(\Delta S\).
+An element of \(\mathcal U_0\) whose square is \(1\) is \(1-2P\), with \(P\) a projection of finite rank and range in \(\mathcal D_0\); write \(R_v=1-2P_v\) for a unit vector \(v\in\mathcal D_0\), and \(C(J)\) for the centralizer of \(J\) in \(\mathcal U_0\).
+For \(J=R_v\), every commutator of elements of \(C(J)\) fixes \(v\) and maps \(v^\perp\) to itself; a central element of \(C(J)\) that is a product of such commutators fixes \(v\) and commutes with every \(R_w\), \(w\in\mathcal D_0\cap v^\perp\), so it is a multiple of the identity on that infinite-dimensional space, and it is the identity, because it differs from \(1\) by an operator of finite rank.
+So the centre of \(C(R_v)\) meets the commutator subgroup of \(C(R_v)\) only in \(1\).
+For \(J=1-2P\) with \(P\) of rank \(k\ge2\), the element \(\omega P+1-P\), \(\omega=e^{2\pi\mathrm i/k}\), is central in \(C(J)\) and different from \(1\), and it is a product of commutators of elements of \(C(J)\): in an orthonormal basis of the range of \(P\), a diagonal unitary of determinant \(1\) is a product of the commutators
+\[
+\operatorname{diag}(c,1)\,S\,\operatorname{diag}(c,1)^{-1}S^{-1}=\operatorname{diag}(c,c^{-1})
+\]
+on pairs of adjacent basis vectors, with \(S\) their exchange.
+The rank-one reflections are therefore the involutions \(J\neq1\) whose centralizer has a centre meeting its commutator subgroup only in \(1\), a property that every automorphism preserves; so \(\sigma(R_v)=R_{\varphi(v)}\) for a bijection \(\varphi\) of the lines of \(\mathcal D_0\), with inverse obtained from \(\sigma^{-1}\).
+Two rank-one projections with different lines commute exactly when the lines are orthogonal, so \(\varphi\) preserves orthogonality in both directions, and \(\sigma(V)R_{\varphi(u)}\sigma(V)^{-1}=\sigma(R_{Vu})\) gives \(\sigma(V)\varphi(u)=\varphi(Vu)\) as lines.
+For a unit vector \(u\in\mathcal D_0\), the finite-rank part \(F\) of the \(k\)-th component of \(L\) applied to the fluctuation with \(P_u\) in the label \(l\) and zero elsewhere commutes, by covariance, with \(\sigma(R_v)\) for every unit \(v\in\mathcal D_0\cap u^\perp\) and with \(\sigma(R_u)\), hence with \(P_w\) for every line \(w\) orthogonal to \(\varphi(u)\) and with \(P_{\varphi(u)}\); as in the preceding paragraph, \(F=r\,P_{\varphi(u)}\).
+Covariance and the transitivity of \(\mathcal U_0\) on the unit vectors of \(\mathcal D_0\) make \(r=r_{kl}\) and the scalar part \(s_{kl}\) of that component independent of \(u\).
+Not every \(r_{kl}\) vanishes: otherwise every \(T(Y)\) differs from \(X\) by multiples of the identity, since for a constant shift the finite-rank part commutes with every \(\sigma(R_v)\), hence with every rank-one projection, and vanishes, so that \(\Delta S(T(Y))=0\); but the coefficient of \(t^4\) in \(\Delta S(X+t\mathsf a)\) is \(S_4[\mathsf a]\neq0\) for \(\mathsf a\) with non-commuting \(A\) and \(B\) in two labels and zero elsewhere, since \(\operatorname{Tr}([A,B]^2)<0\).
+Fix \(r_{kl}\neq0\) and let \(\Theta(\mathsf a)\) be the finite-rank part of the \(k\)-th component of \(L\) applied to \(\mathsf a\) in the label \(l\), divided by \(r_{kl}\); it is real-linear with \(\Theta(P_u)=P_{\varphi(u)}\).
+For a finite-rank Hermitian \(\mathsf a=\sum_i\lambda_iP_{u_i}\) with orthonormal \(u_i\in\mathcal D_0\), \(\Theta(\mathsf a)=\sum_i\lambda_iP_{\varphi(u_i)}\) with orthogonal lines \(\varphi(u_i)\), so \(\Theta(\mathsf a^2)=\Theta(\mathsf a)^2\) and \(\operatorname{Tr}\Theta(\mathsf a)=\operatorname{Tr}\mathsf a\); hence \(\Theta\) preserves the product \(\mathsf a\circ\mathsf b=\tfrac12(\mathsf a\mathsf b+\mathsf b\mathsf a)\) and the product
+\[
+\mathsf a\mathsf b\mathsf a=2\,\mathsf a\circ(\mathsf a\circ\mathsf b)-\mathsf a^2\circ\mathsf b .
+\]
+Fix a unit vector \(e\in\mathcal D_0\) and a unit vector \(f\) on the line \(\varphi(e)\).
+For \(x\in\mathcal D_0\cap e^\perp\) the operator \(N_x=|x\rangle\langle e|+|e\rangle\langle x|\) satisfies \(P_e\circ N_x=\tfrac12N_x\) and \(P_eN_xP_e=0\); its image has the same two properties with \(P_f\), which forces
+\[
+\Theta(N_x)=|f\rangle\langle y|+|y\rangle\langle f|,\qquad y=\Theta(N_x)f\perp f,
+\]
+and we put \(\mathcal Ux=y\), a real-linear map on \(\mathcal D_0\cap e^\perp\).
+From \(N_x^2=|x\rangle\langle x|+\lVert x\rVert^2P_e\) one gets \(\Theta(|x\rangle\langle x|)=|\mathcal Ux\rangle\langle\mathcal Ux|\) and \(\lVert\mathcal Ux\rVert=\lVert x\rVert\).
+Since \(|x\rangle\langle\mathrm ix|+|\mathrm ix\rangle\langle x|=0\), polarization of the preceding identity gives \(\mathcal U(\mathrm ix)=\pm\mathrm i\,\mathcal Ux\); comparing \(x\), \(x'\) and \(x+x'\) for linearly independent \(x,x'\), whose images span different lines because \(\varphi\) is injective, and comparing dependent vectors through a third one, shows that the sign does not depend on \(x\), so \(\mathcal U\) is linear or antilinear.
+Put \(\mathcal Ue=f\) and extend \(\mathcal U\) to \(\mathcal D_0\) linearly or antilinearly accordingly; for \(z=\lambda e+x\) with \(x\perp e\) the decomposition
+\[
+|z\rangle\langle z|=\lvert\lambda\rvert^2P_e+N_{\bar\lambda x}+|x\rangle\langle x|
+\]
+gives \(\Theta(|z\rangle\langle z|)=|\mathcal Uz\rangle\langle\mathcal Uz|\) for every \(z\in\mathcal D_0\).
+With the trace this makes \(\mathcal U\) an isometry of \(\mathcal D_0\), onto \(\mathcal D_0\) because \(\varphi\) is onto, so it extends to a unitary or antiunitary \(U\) of \(\mathcal H\) with \(U\mathcal D_0=\mathcal D_0\), and \(\Theta(\mathsf a)=U\mathsf aU^*\) for every finite-rank Hermitian \(\mathsf a\) with range in \(\mathcal D_0\).
+Hence
+\[
+L(\mathsf a+c)_k=R_k{}^lU\mathsf a_lU^*+\mu_k{}^l\operatorname{Tr}\mathsf a_l+M_k{}^lc_l
+\]
+with \(R_k{}^l=r_{kl}\), \(\mu_k{}^l=s_{kl}\) and a real constant matrix \(M\), the form found in the preceding paragraph, so \(L\) has its gauge-covariance property with this \(U\), and that paragraph gives \(R^{\mathsf T}\operatorname{diag}(w)R=\operatorname{diag}(w)\) and \(T=T_{\mathrm c}+\kappa\) with \(T_{\mathrm c}\) in the class.
+Moreover \(\sigma(V)\) maps the line of \(Uv\) to the line of \(UVv\) for every \(v\in\mathcal D_0\), so \((UVU^*)^*\sigma(V)\) is an element of \(\mathcal U_0\) that maps every line of \(\mathcal D_0\) to itself; it is a multiple of the identity and therefore the identity, and \(\sigma(V)=UVU^*\) for every \(V\in\mathcal U_0\).
+The centre of \(\mathcal U_0\) is trivial, so no central character enters, and a unimodular multiple of \(\sigma(V)\) would leave the covariance relation unchanged.
+A homomorphism of \(\mathcal U_0\) into itself that is one-to-one but not onto is not covered.
+In polar coordinates \((\rho,\theta)\), the map sending \(g\otimes e_1+h\otimes e_2\) to the function
+\[
+(\rho,\theta)\mapsto g(\rho,2\theta)+e^{\mathrm i\theta}h(\rho,2\theta)
+\]
+is a unitary \(\mathcal Z\) from \(\mathcal H\otimes\mathbb C^2\) onto \(\mathcal H\) that maps \(\mathcal D_0\otimes\mathbb C^2\) onto \(\mathcal D_0\).
+Then \(V\mapsto\mathcal Z(V\otimes1)\mathcal Z^*\) is such a homomorphism, under which no image differs from \(1\) by an operator of rank one, and the real-linear map \(\mathsf a\mapsto2^{-1/4}\mathcal Z(\mathsf a\otimes1)\mathcal Z^*\) of the finite-rank parts is covariant under it and preserves \(S_4\), while it maps each \(P_u\) to an operator of rank \(2\).
+These are an exact derivation, from the automorphism property, the affinity property and the kinetic action, of a unitary or antiunitary \(U\) with \(U\mathcal D_0=\mathcal D_0\) and \(\sigma(V)=UVU^*\), obtained from a group-theoretic characterization of the rank-one reflections and from the Jordan structure of the linear part, so that the preceding paragraph applies without its implementing operator as an input, with exact symbolic and finite-matrix computations.
+They do not prove that every automorphism of \(\mathcal U_0\) is implemented without reference to \(L\), treat homomorphisms of \(\mathcal U_0\) into itself that are not onto, including the example above, for which the terms \(S_2\) and \(S_3\) are not examined, or gauge covariance through unitaries outside \(\mathcal U_0\), remove the affinity property or the constant shift \(\kappa\), treat the maps \(\mathcal Y(1\otimes\mathsf V)\mathcal Y^*\) beyond the statements above or an interacting action, prove that the stated symmetry class is the full symmetry group of the action, derive the selection of \(\mathsf j_{\mathrm P}\), identify the generator of the flow with \(H_D\) of Definition~\ref{def:rhoD}, derive the dictionary assumption, and close nothing in Problem~A.

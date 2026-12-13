@@ -1,0 +1,6 @@
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 551 pages, 3956089 bytes
+probe 'and close nothing in Problem A.': 27
+kit ok -> True | scratch removed: True

@@ -1,0 +1,10 @@
+11c11
+< The Hilbert--Schmidt fluctuations of the paragraph on quadratic fluctuations carry only this action, since there the constant shifts are zero directions that are not Hilbert--Schmidt.
+---
+> Modulo constant shifts, which in the paragraph on quadratic fluctuations are zero directions that are not Hilbert--Schmidt, the Hilbert--Schmidt fluctuations carry only this action.
+13c13
+< Two regularity properties that every element of the class has remove the shift on the full configuration space.
+---
+> Two regularity properties that every element of the class has constrain the shift on the full configuration space: the first removes \(\mu\), the second the whole shift.
+24a25
+> Under the affinity and gauge-covariance properties and the kinetic action, compatibility with finite-rank truncation is therefore equivalent to \(\kappa=0\).
