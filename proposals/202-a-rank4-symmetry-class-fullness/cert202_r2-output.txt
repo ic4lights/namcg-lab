@@ -1,0 +1,23 @@
+compile certificate (cert202r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+6a4d48aff7348091e7a65ffe78fa9bcea3193837 chapters/appH-microscopic-proofs.tex (1212364 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 539 pages, 3876056 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+probe Lie-theoretic structure                          1
+probe is not simple                                    1
+probe every derivation is inner                        1
+probe an outlined program, not a theorem proved here   1
+probe remains class-relative                           1
+probe with the fullness argument left open             1
+probe and close nothing in Problem A.                  22
+negative probes: {'is full: the continuous': 0, 'bounded fullness theorem': 0} | negative-probe control fired: True | pdf text bytes: 1326064
+closer count (PDF): 22 | source count: 22
+F-3 control: r1 test 'CERT PASS' in (ok, lines) -> False | r2 test ok -> True
+scratch removed: False
+CERT202-R2 PASS
+run_capped: rc=0 wall=20.0s

@@ -1,0 +1,4 @@
+CTRL   exactly-once control fires on re-applied surgery
+CHANGED lines [24, 34] | delta bytes 84
+WROTE  payload_src_r2.tex
+R2 SRC sha1 3239b01d8aba918d3d4f9a665093f3cf89d537c3  6637 B

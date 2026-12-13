@@ -1777,13 +1777,154 @@ They do not derive the selection datum or the input \(\mathsf j_{\mathrm P}\), p
 Keep the background with its signs \(w_k\), the realization on \(\mathcal H=L^2(\mathbb R^2,\mathrm d^2\zeta)\), the unitary \(\mathcal Y\), the multiplicity space \(\mathfrak K=L^2(\mathbb C,\mathrm d^2\mathsf q)\) with \(\mathsf q=\zeta'/(\zeta-\zeta')\), the half-space \(\mathfrak K_>=\{\operatorname{Re}\mathsf q>-\tfrac12\}\) and the one-particle space \(\mathfrak h_{\mathrm{fl}}=\mathcal Y(\mathcal H\otimes\mathfrak K_>)\), the flow \(\operatorname{Ad}h_{\mathrm P}^{\mathrm it}\) with kernel multiplier \((|1+\mathsf q|/|\mathsf q|)^{2\mathrm it}=\mathrm e^{\mathrm it\mathsf L_{\mathrm P}}\) and generator \(\mathsf L_{\mathrm P}=2\ln(|1+\mathsf q|/|\mathsf q|)\), the family \(\mathcal Y(1\otimes\mathsf V)\mathcal Y^*\), the adjoint involution \(\mathsf e\mapsto\bar{\mathsf e}(-1-\cdot)\), and the regulated trace \(\mathsf a\mapsto\operatorname{Tr}(\Lambda\mathsf a)\) of the paragraph on the regulated trace.
 The lifted family multipliers are the characters of \(\mathbb C^\times\cong\mathbb R_{>0}\times S^1\) pulled back under the multiplicative coordinate \(\mathsf r=(1+\mathsf q)/\mathsf q\); they separate the points of \(\mathbb C^\times\) and therefore generate the full multiplication von Neumann algebra of \(\mathfrak K\).
 A regulated trace is invariant under the family conjugation by these multipliers if and only if its transported kernel commutes with every multiplication, that is, is an \(\mathcal H\)-coupled multiplication; breaking this invariance requires a kernel mixing the two tensor factors, which no recorded operator supplies, the recorded operators acting on the \(\mathcal H\) factor alone.
-The multiplication operators of \(\mathfrak K\) singled out by the recorded data are the functions of \(\mathsf L_{\mathrm P}\) supplied by the spectral theorem; the odd powers \(\mathsf L_{\mathrm P}^{2k+1}\) with \(k\ge1\) are trace class, because \(|\mathsf L_{\mathrm P}|\sim2\operatorname{Re}(1/\mathsf q)\) decays like \(|\mathsf q|^{-1}\) at infinity while the cube is integrable, and they are odd under the involution, so they break the exchange as multiplication operators.
+The multiplication operators of \(\mathfrak K\) singled out by the recorded data are the functions of \(\mathsf L_{\mathrm P}\) supplied by the spectral theorem; the odd powers \(\mathsf L_{\mathrm P}^{2k+1}\) with \(k\ge1\) are integrable functions, \(\mathsf L_{\mathrm P}^{2k+1}\in L^1(\mathbb C,\mathrm d^2\mathsf q)\), because \(\mathsf L_{\mathrm P}\sim2\operatorname{Re}(1/\mathsf q)\) decays like \(|\mathsf q|^{-1}\) at infinity while the cube is integrable there and the logarithmic singularities at \(\mathsf q=0\) and \(\mathsf q=-1\) are integrable; as multiplication operators they are not trace class, since no nonzero multiplication operator on \(\mathfrak K\) is compact; and they are odd under the involution, so they break the exchange as multiplication operators.
 They do not select a candidate.
 Their positivity on \(\{\mathsf L_{\mathrm P}>0\}=\mathfrak K_>\) is the definition of \(\mathfrak h_{\mathrm{fl}}\), not a derivation of it; being multiplications they are invariant under the lifted-multiplier conjugation and hence select no complex structure; and for every odd integrable \(f\) the mass carried on \(\{\mathsf L_{\mathrm P}>0\}\) is the negative of the mass carried on \(\{\mathsf L_{\mathrm P}<0\}\), so no strict preference for one candidate arises; the pushforward of \(\mathrm d^2\mathsf q\) under \(\mathsf L_{\mathrm P}\) is exactly symmetric under \(\mathrm s\mapsto-\mathrm s\), so the involution-breaking content of any function of \(\mathsf L_{\mathrm P}\) is the odd part of the chosen function, which the matrix theory does not single out.
-The flow multipliers, the resolvents and the projection onto \(\mathfrak K_>\) are not trace class; the level sets \(\{\mathsf L_{\mathrm P}\ge\mathrm s\}\) are Apollonius disks whose reflections \(\{\mathsf L_{\mathrm P}\le-\mathrm s\}\) have equal area, so no threshold projection prefers one candidate without an imported threshold.
+The flow multipliers, the resolvents and the projection onto \(\mathfrak K_>\) are not even integrable functions; the level sets \(\{\mathsf L_{\mathrm P}\ge\mathrm s\}\) are Apollonius disks whose reflections \(\{\mathsf L_{\mathrm P}\le-\mathrm s\}\) have equal area, so no threshold projection prefers one candidate without an imported threshold.
 A matrix-determined regulated trace on the rank-4 fluctuation space therefore does not derive the selection within the recorded corpus: the multiplication kernels are invariant under the lifted multipliers and select no member, and the involution-breaking operators of the multiplicity space carry the preference as an imported choice rather than deriving it.
-These are an exact generation theorem for the family multipliers as the full multiplication algebra, an exact classification of the matrix-determined \(\mathfrak K\)-factor operators with their trace-class and involution behaviour, and exact symbolic and finite-grid verification of the oddness, the Apollonius symmetry, the mass symmetry and the family condition.
+These are an exact generation theorem for the family multipliers as the full multiplication algebra, an exact classification of the matrix-determined \(\mathfrak K\)-factor operators with their integrability, trace-class and involution behaviour, and exact symbolic and finite-grid verification of the oddness, the Apollonius symmetry, the mass symmetry and the family condition.
 They do not derive the selection datum or the input \(\mathsf j_{\mathrm P}\), prove that no selecting ingredient exists beyond the recorded corpus, prove that the stated symmetry class is the full symmetry group of the action, resolve the reading of a background fixed when the flow shifts \(X_0\), treat an interacting action, symbols of higher degree or the full family beyond multiplication subgroups, identify \(-\mathrm iK_0\) or \(\mathrm d\Gamma_{\mathrm F}(k)\) with \(H_D\) of Definition~\ref{def:rhoD} or with \(U_{\mathrm{ent}}\) of Definition~\ref{def:Uent}, derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{Lie-theoretic structure of $\mathcal A_{4,12}$ and bracket-preserving fullness.}
+The realised algebra $\mathcal A_{4,12}$ has derived algebra
+$[\mathcal A_{4,12},\mathcal A_{4,12}]=\operatorname{span}(E_2,E_3)$,
+a two-dimensional proper ideal, so $\mathcal A_{4,12}$ is not simple;
+the simple-Lie-algebra hypothesis of the Morinelli--Neeb--\'{O}l\'{a}fsson
+orthogonal-Euler-pair classification therefore does not apply to it.
+Its centre is trivial and
+$\operatorname{Der}(\mathcal A_{4,12})=\operatorname{ad}(\mathcal A_{4,12})$,
+so every derivation is inner, as used above, and the identity component of
+the automorphism group consists of inner automorphisms.
+For the transformations of the matrix configuration that preserve the
+kinetic action, preserve the $\mathcal A_{4,12}$ bracket relations up to an
+overall sign and fix the background, the fullness of the recorded symmetry
+class $X_k\mapsto R_k{}^lUX_lU^*+c_k$ -- that the continuous part of any
+such transformation is exactly the flow $\operatorname{Ad}h_{\mathrm P}^{\mathrm it}$
+for the time index on $E_2$ or $E_3$, with the rotations generated by $E_1$
+and the rotation of the labels $2,3$ added when all $w_k$ are equal -- is
+an outlined program, not a theorem proved here: the analysis above gives
+it for transformations of the recorded form, using that their label matrix
+is an automorphism of $\mathcal A_{4,12}$ up to sign and that the identity
+component consists of inner automorphisms, and the open step is to show
+that every such transformation is of the recorded form.
+The uniqueness conclusion for the time index remains class-relative, as
+recorded above. Symmetries outside the bracket-preserving class,
+including the multiplicity-unitary maps noted above, are not excluded by
+this argument. These are an exact Lie-algebra computation and an exact
+derivation-algebra classification, with the fullness argument left open.
+They do not prove that the stated symmetry class is the full symmetry
+group of the action, resolve the reading of a background fixed when the
+flow shifts $X_0$, treat an interacting action,
+and close nothing in Problem~A.
+
+\paragraph{The background fixed by the symmetry class of the rank-\(4\) point.}
+Keep the background with its signs \(w_k\), the realization on \(\mathcal H=L^2(\mathbb R^2,\mathrm d^2\zeta)\), the unitaries \(U_{\alpha,n}\), the density \(h_{\mathrm P}\), the flow \(\operatorname{Ad}h_{\mathrm P}^{\mathrm it}\), the form \(S_2\), the unitary \(\mathcal Y\) and the symmetry class \(X_k\mapsto R_k{}^lUX_lU^*+c_k\) of the paragraph on quadratic fluctuations of the rank-\(4\) point.
+A transformation of this form fixes the background when it maps the configuration \(X_k\) to itself, its constant shifts included:
+\[
+R_k{}^l\,UX_lU^*+c_k=X_k\qquad(k=0,\dots,3).
+\]
+This is the reading that the classification of that paragraph uses.
+There \(UX_lU^*\) is an affine combination of the \(X_k\), which makes \(R\) an automorphism of \(\mathcal A_{4,12}\) up to sign; for \(R\) the identity, \(UX_kU^*=X_k-c_k\), so the brackets require \(\sum_mc_{kl}{}^mc_m=0\), which gives \(c_2=c_3=0\) and leaves \(c_0\) and \(c_1\) free; and \(U\) is required to shift \(X_0\) and \(X_1\) by constants.
+Since \(U_{\alpha,n}X_0U_{\alpha,n}^{-1}=X_0+\ell\alpha\) and \(U_{\alpha,n}X_1U_{\alpha,n}^{-1}=X_1-\ell n\), the elements with \(R\) the identity are, up to a unimodular constant in \(U\), the transformations with \(U=U_{\alpha,n}\) and \((c_0,c_1,c_2,c_3)=\ell(-\alpha,n,0,0)\).
+They compose by adding \((\alpha,n)\) and the shifts, and they act on the fluctuations by \(\mathsf a_k\mapsto U\mathsf a_kU^*\), the shifts dropping out.
+The flow is the element with \(U=h_{\mathrm P}^{\mathrm it}=(2\pi)^{-2\mathrm it}U_{2t,0}\) and \(c_0=-2\ell t\): its conjugation shifts \(X_0\) by \(2\ell t\), its constant shift cancels that, and it fixes the background exactly.
+The shift of \(X_0\) by \(2\ell t\) recorded for the flow is therefore that of its conjugation part, which is the part that acts on the fluctuations, and it is consistent with the flow belonging to the class.
+The kinetic action depends on the matrices only through their commutators, so the constant shifts leave it unchanged, and \(S_2\) is invariant under \(\mathsf a_k\mapsto U\mathsf a_kU^*\).
+Under the stricter reading \(R_k{}^lUX_lU^*=X_k\), with all \(c_k=0\), an element with \(R\) the identity has \(U\) commuting with every \(X_k\), so \(U\) is a unimodular constant, since the \(X_k\) act irreducibly.
+For the time index on \(E_2\) or \(E_3\) that reading leaves no continuous symmetry acting on the fluctuations, contrary to the classification recorded there; when all \(w_k\) are equal it leaves only the rotations generated by \(E_1\).
+Under the reading above, the class is the stabilizer of the background among the transformations of the recorded form.
+The shifts are fixed by \((R,U)\) through \(c_k=X_k-R_k{}^lUX_lU^*\), so the class is the set of pairs \((R,U)\) for which every \(X_k-R_k{}^lUX_lU^*\) is a multiple of the identity.
+For a transformation that fixes the background, the image of the background satisfies the \(\mathcal A_{4,12}\) bracket relations because it is the background, so the bracket condition of the preceding paragraph constrains such a transformation only through configurations other than the background.
+This fixes the hypothesis of the open step recorded there: a transformation \(T\) of the configurations fixes the background when \(T(X)=X\).
+In this sense the background is fixed by every map \(X+\mathsf a\mapsto X+L\mathsf a\) with \(L\) real-linear on the Hermitian Hilbert--Schmidt fluctuations, including the maps \(\mathcal Y(1\otimes\mathsf V)\mathcal Y^*\) of the paragraph on quadratic fluctuations, which also leave \(S_2\) invariant.
+Those of these maps that lie outside the class are excluded from it by its form, and the recorded data that distinguish among them come from the third-order term of the kinetic action, which the paragraph on that term records as preserved by the lifted family and broken by the recorded non-lifted example.
+These are an exact identification of the reading used by the recorded classification, an exact description of its elements with the label matrix the identity, and exact symbolic and finite-matrix computations.
+They do not prove that every transformation that preserves the action and fixes the background is of the recorded form, prove that the stated symmetry class is the full symmetry group of the action, derive the selection of \(\mathsf j_{\mathrm P}\) or elevate the symmetry input to a derivation from the matrix integral, treat the maps \(\mathcal Y(1\otimes\mathsf V)\mathcal Y^*\) beyond the statement above, an interacting action or symbols of higher degree, identify the generator of the flow with \(H_D\) of Definition~\ref{def:rhoD}, derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{Configuration-dependent symmetries of the rank-\(4\) point and the recorded form.}
+Keep the background with its signs \(w_k\), the realization on \(\mathcal H=L^2(\mathbb R^2,\mathrm d^2\zeta)\), the unitaries \(U_{\alpha,n}\), the kinetic term of Equation~\eqref{eq:Smatrix} with \(C_{\mu\nu\lambda}=0\) and no matter term, its third-order term \(S_3\) of the paragraph on that term, and the symmetry class \(X_k\mapsto R_k{}^lUX_lU^*+c_k\) with the reading \(T(X)=X\) of the preceding paragraph.
+Let \(\mathcal D_0=C_c^\infty(\mathbb R^2\setminus\{0\})\), which every \(X_k\) maps into itself and every \(U_{\alpha,n}\) maps onto itself.
+Take as configurations the \(Y=X+\mathsf a+c\), with each \(\mathsf a_k\) Hermitian of finite rank with range in \(\mathcal D_0\) and each \(c_k\) a real multiple of the identity; the elements of the class with \(R\) the identity map this set to itself.
+Write \(\Delta S(Y)\) for the kinetic term of \(Y\) minus that of \(X\); it is a polynomial of degree four in \(\mathsf a\), given by finite-rank traces, and it does not depend on \(c\).
+The three conditions of the open step recorded above, \(T(X)=X\), \(\Delta S(T(Y))=\Delta S(Y)\) and the \(\mathcal A_{4,12}\) bracket relations carried to themselves up to an overall sign, do not force the recorded form, because they do not tie together the values of \(T\) at different configurations.
+Fix a unit vector \(u\in\mathcal D_0\) with projection \(P_u\), a smooth real function \(g\) with \(g(0)=0\), and real \(\delta_0,\delta_1\), and put \(\delta_2=\delta_3=0\),
+\[
+\phi(Y)=g\bigl(\langle u,(Y_2-X_2)u\rangle\bigr),\qquad
+T_s(Y)=e^{\mathrm is\phi(Y)P_u}\,Y\,e^{-\mathrm is\phi(Y)P_u},
+\]
+\[
+T'_s(Y)_k=Y_k+s\,\phi(Y)\,\delta_k\qquad(s\in\mathbb R).
+\]
+Since \(\phi\) is unchanged by conjugation with \(e^{\mathrm irP_u}\) and by shifts of \(Y_0\) and \(Y_1\), each family is a one-parameter group of bijections of the configurations, and each fixes \(X\).
+The map \(T_s\) preserves \(\Delta S\), because \(e^{\mathrm is\phi P_u}-1\) has finite rank and range in \(\mathcal D_0\), so that the trace is unchanged by the conjugation; it carries every configuration that satisfies the bracket relations with either sign to one that satisfies them with the same sign.
+The map \(T'_s\) preserves \(\Delta S\) because the kinetic term depends on the matrices only through their commutators, and it carries solutions of the bracket relations to solutions because the brackets of \(\mathcal A_{4,12}\) take values in the span of \(E_2\) and \(E_3\).
+Neither is of the recorded form.
+An element of the class that fixes \(X\) maps \(X+t\mathsf a\) to \(X+tR_k{}^lU\mathsf a_lU^*\), linearly in \(t\).
+For \(g(x)=x^2\) and \(\mathsf a=(0,0,P_u,0)\), the difference \(T_1(X+t\mathsf a)-X-t\mathsf a\) is \(e^{\mathrm it^2P_u}Xe^{-\mathrm it^2P_u}-X\), which vanishes at \(t^2=2\pi\) but not at \(t=1\), since \(u\) is not an eigenvector of \(X_2\), so it is not linear in \(t\).
+Also \(T'_1(X+\mathsf a)-X\) differs from the finite-rank \(\mathsf a\) by a nonzero multiple of the identity whenever \(\phi\) and \(\delta\) are nonzero, whereas for an element of the class that fixes \(X\) it is the finite-rank \(R_k{}^lU\mathsf a_lU^*\).
+For \(g(x)=x\) the differential of \(T_1\) at \(X\) is \(\mathsf a\mapsto\mathsf a+\mathrm i\langle u,\mathsf a_2u\rangle[P_u,X]\), which differs from the identity by a gauge direction.
+So the conditions admit configuration-dependent conjugations and configuration-dependent shifts of \(X_0\) and \(X_1\), and the open step can hold at most modulo these.
+Within transformations of the conjugation form \(T(Y)_k=R_k{}^lUY_lU^*+C_k\), with \(R\) a constant matrix as in the class, \(U\) unitary or antiunitary mapping \(\mathcal D_0\) onto itself and operators \(C_k\) on \(\mathcal D_0\) that do not depend on \(Y\), the condition \(T(X)=X\) and the kinetic action force the recorded form, without the bracket condition.
+Indeed \(T(X)=X\) gives \(C_k=X_k-R_k{}^lUX_lU^*\), so \(T(X+\mathsf a)=X+R_k{}^lU\mathsf a_lU^*\); since the kinetic term is invariant under the label rotations that preserve \(\operatorname{diag}(w)\) and under conjugation, \(\Delta S\) is preserved if and only if its expansion about \(X\) agrees, for every \(\mathsf a\), with the expansion about \(X+D\), where
+\[
+D_k=(R^{-1})_k{}^l\,U^*X_lU-X_k .
+\]
+The third-order term is linear in the background, so its agreement means \(S_3(\mathsf a;D)=0\) for every \(\mathsf a\), with \(S_3(\mathsf a;D)\) the formula of the paragraph on that term with \(X\) replaced by \(D\).
+For \(\mathsf a_j=A\), \(\mathsf a_k=sB\) with \(j\neq k\) and the other components zero, this is a polynomial in \(s\) whose linear coefficient is a nonzero multiple of \(\operatorname{Tr}(D_k[A,[A,B]])\).
+For orthonormal \(u,v\in\mathcal D_0\), \(A=P_u\) and \(B\) equal to \(|u\rangle\langle v|+|v\rangle\langle u|\) or to \(\mathrm i(|u\rangle\langle v|-|v\rangle\langle u|)\), one has \([A,[A,B]]=B\), so \(\langle v,D_ku\rangle=0\); with \((u\pm v)/\sqrt2\) in place of \(u\) and \(v\), also \(\langle u,D_ku\rangle=\langle v,D_kv\rangle\).
+Hence each \(D_k\), a symmetric operator on \(\mathcal D_0\), is a real multiple \(d_k\) of the identity on \(\mathcal D_0\), so \(C_k=R_k{}^ld_l\) is a constant, \(T\) is of the recorded form, and by the preceding paragraph it lies in the class.
+The third-order term is needed here: the point reflection \(X+\mathsf a\mapsto X-\mathsf a\), of the conjugation form with \(R=-1\), \(U=1\) and \(C=2X\), preserves the terms of second and fourth order and reverses \(S_3\), which therefore does not vanish identically, since \(2X\) is not a multiple of the identity.
+These are explicit configuration-dependent transformations that satisfy the three conditions of the open step without being of the recorded form, and an exact derivation from the third-order term that a transformation of the conjugation form with parameters independent of the configuration is of the recorded form when it fixes the background and preserves the kinetic action.
+They do not prove the open step modulo configuration-dependent conjugations and shifts, treat other configuration-dependent transformations, real-linear maps of the fluctuations that are not conjugations, including the maps \(\mathcal Y(1\otimes\mathsf V)\mathcal Y^*\), or an interacting action, prove that the stated symmetry class is the full symmetry group of the action, derive the selection of \(\mathsf j_{\mathrm P}\), identify the generator of the flow with \(H_D\) of Definition~\ref{def:rhoD}, derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{Affine gauge-covariant transformations of the rank-\(4\) point and the conjugation form.}
+Keep the background with its signs \(w_k\), the domain \(\mathcal D_0\), the configurations \(Y=X+\mathsf a+c\), the difference \(\Delta S\), the families \(T_s\) and \(T'_s\), the fourth-order term \(S_4\) of the paragraph on that term, and the conjugation form of the preceding paragraph.
+Let \(\mathcal U_0\) be the group of unitaries \(V\) for which \(V-1\) has finite rank and \(V-1\) and \(V^*-1\) have ranges in \(\mathcal D_0\); it contains every \(1+(e^{\mathrm i\theta}-1)P_v\) with \(v\in\mathcal D_0\) a unit vector, and it acts on the configurations by \(Y\mapsto VYV^*\), which maps \(X+\mathsf a+c\) to \(X+(VXV^*-X+V\mathsf aV^*)+c\).
+Consider transformations \(T\) of the configurations with two properties that do not refer to the recorded form.
+First, \(T\) is affine with a linear part that does not depend on the configuration,
+\[
+T(X+\mathsf a+c)=X+L(\mathsf a+c),
+\]
+with \(L\) real-linear on the fluctuations \(\mathsf f=\mathsf a+c\); this contains \(T(X)=X\).
+Second, \(L\) is gauge covariant: there is a unitary or antiunitary \(U\) mapping \(\mathcal D_0\) onto itself such that
+\[
+L(V\mathsf fV^*)=W\,L(\mathsf f)\,W^*,\qquad W=UVU^*,
+\]
+for every \(V\in\mathcal U_0\) and every fluctuation \(\mathsf f\), as holds when \(T(VYV^*)=W\,T(Y)\,W^*\) for all configurations.
+The elements of the class whose \(U\) maps \(\mathcal D_0\) onto itself have both properties, with \(L(\mathsf f)_k=R_k{}^lU\mathsf f_lU^*\): among them the flow, with \(U=h_{\mathrm P}^{\mathrm it}\), whose constant shift of \(X_0\) enters only through \(T(X)=X\), and, when all \(w_k\) are equal, the rotations generated by \(E_1\) with the rotation of the labels \(2,3\).
+The same maps with parameters that depend on the configuration are excluded by the first property; for instance, for \(s\neq0\), \(g\neq0\) and \(\mathsf a=(0,0,P_u,0)\) the map \(t\mapsto T_s(X+t\mathsf a)\) is not affine.
+For \(s\neq0\) and \(\delta\neq0\) the map \(T'_s\) is affine only for linear \(g\), \(g(x)=\gamma x\), and then for \(\gamma\neq0\) its linear part \(\mathsf f\mapsto\mathsf f+s\gamma\langle u,\mathsf f_2u\rangle\delta\) is not gauge covariant, since \(\langle u,V\mathsf a_2V^*u\rangle\) depends on \(V\).
+Let \(T\) have both properties and preserve \(\Delta S\). The map \(\tilde L(\mathsf f)=U^*L(\mathsf f)\,U\) commutes with every conjugation \(\mathsf f\mapsto V\mathsf fV^*\), \(V\in\mathcal U_0\).
+Each component of a fluctuation is uniquely a finite-rank part plus a real multiple of the identity, since \(\mathcal H\) is infinite-dimensional, and the conjugations preserve both parts.
+For a unit vector \(u\in\mathcal D_0\), let \(F\) be the finite-rank part of the \(k\)-th component of \(\tilde L\) applied to the fluctuation with \(P_u\) in the label \(l\) and zero elsewhere.
+Then \(F\) commutes with \(1+(e^{\mathrm i\theta}-1)P_v\) for every unit vector \(v\in\mathcal D_0\cap u^\perp\) and with \(1+(e^{\mathrm i\theta}-1)P_u\), so every vector of the infinite-dimensional space \(\mathcal D_0\cap u^\perp\) is an eigenvector of \(F\), with a common eigenvalue that vanishes because \(F\) has finite rank, and \(Fu\) is a multiple \(r\,u\).
+As \(\mathcal D_0\) is dense, \(F=rP_u\); the group \(\mathcal U_0\) acts transitively on the unit vectors of \(\mathcal D_0\), by rotations in the plane of two of them, so \(r\) and the scalar part do not depend on \(u\).
+Every Hermitian \(\mathsf a_l\) of finite rank with range in \(\mathcal D_0\) is a real combination of such \(P_u\), and for a constant shift the finite-rank part commutes with every element of \(\mathcal U_0\) and vanishes.
+Hence there are real constant matrices \(R\), \(\mu\) and \(M\) with
+\[
+L(\mathsf a+c)_k=R_k{}^lU\mathsf a_lU^*+\mu_k{}^l\operatorname{Tr}\mathsf a_l+M_k{}^lc_l .
+\]
+Since \(L\) is linear, \(\Delta S(X+tL\mathsf f)=\Delta S(X+t\mathsf f)\) for all real \(t\), so the terms of each order agree.
+The term \(S_4\) depends only on the commutators, which the scalar parts leave unchanged; with \(\mathsf b_l=U\mathsf a_lU^*\) and \(\mathsf C_{lm}=[\mathsf b_l,\mathsf b_m]\) for the six pairs \(l<m\),
+\[
+S_4[R\mathsf b]=-\frac{1}{2g_{\mathrm{YM}}^2}\sum_{p,q}(\Lambda^2G)_{pq}\operatorname{Tr}(\mathsf C_p\mathsf C_q),\qquad G=R^{\mathsf T}\operatorname{diag}(w)R,
+\]
+where \((\Lambda^2G)_{(lm),(l'm')}=G_{ll'}G_{mm'}-G_{lm'}G_{ml'}\), and \(S_4[\mathsf b]=S_4[\mathsf a]\) is the same expression with \(\operatorname{diag}(w)\) in place of \(G\), also for antiunitary \(U\), because each trace \(\operatorname{Tr}(\mathsf C_p\mathsf C_q)\) of a product of anti-Hermitian operators is real.
+Taking \(\mathsf b\) nonzero in two labels, then in three labels with independent scalings and the same operator in two of them, isolates the entries of \(\Lambda^2G-\Lambda^2\operatorname{diag}(w)\) on equal pairs and on pairs sharing a label, and these vanish because \(\operatorname{Tr}([A,B]^2)<0\) whenever \([A,B]\neq0\).
+With all four labels and the coefficient of the product of three scalings, taking the same operator in labels \(2\) and \(0\), and then in labels \(2\) and \(1\), shows that the remaining entries are a multiple of the totally antisymmetric pattern, the only relation among the traces, which is the Jacobi identity.
+That pattern violates the first Bianchi identity, which \(\Lambda^2G\) and \(\Lambda^2\operatorname{diag}(w)\) both satisfy, so \(\Lambda^2G=\Lambda^2\operatorname{diag}(w)\).
+Then \(\operatorname{diag}(w)^{-1}G\) maps every plane to itself, so it is \(\pm1\); and \(G=-\operatorname{diag}(w)\) is impossible, because \(\operatorname{diag}(w)\) and its negative have different inertia, the \(w_k\) not having two of each sign.
+So \(R^{\mathsf T}\operatorname{diag}(w)R=\operatorname{diag}(w)\), as in the class.
+Put \(T_{\mathrm c}(Y)_k=R_k{}^lUY_lU^*+C_k\) with \(C_k=X_k-R_k{}^lUX_lU^*\); it is of the conjugation form of the preceding paragraph with constant parameters, \(T_{\mathrm c}(X)=X\), and
+\[
+T(Y)=T_{\mathrm c}(Y)+\kappa(Y),\qquad \kappa(Y)_k=\mu_k{}^l\operatorname{Tr}\mathsf a_l+(M-R)_k{}^lc_l ,
+\]
+with each \(\kappa(Y)_k\) a multiple of the identity, so that \(\Delta S(T_{\mathrm c}(Y))=\Delta S(T(Y))=\Delta S(Y)\).
+By the preceding paragraph \(T_{\mathrm c}\) is of the recorded form and lies in the class.
+So a transformation with the two properties that preserves the kinetic action is an element of the class followed by the configuration-dependent constant shift \(\kappa\), without the bracket condition, and it is of the recorded form exactly when \(\kappa=0\), that is when \(L\) maps finite-rank fluctuations to finite-rank fluctuations and acts on the constant shifts by \(R\).
+The shift is not excluded by the three conditions: the map \(Y_0\mapsto Y_0+\operatorname{Tr}\mathsf a_2\), the other components unchanged, has both properties with \(U=1\), since \(\operatorname{Tr}(V\mathsf a_2V^*)=\operatorname{Tr}\mathsf a_2\), preserves \(\Delta S\), and carries solutions of the bracket relations to solutions, since these take values in the span of \(E_2\) and \(E_3\).
+These are an exact reduction, under the affinity and gauge-covariance properties stated, of a transformation that fixes the background and preserves the kinetic action to the conjugation form with constant parameters and \(R^{\mathsf T}\operatorname{diag}(w)R=\operatorname{diag}(w)\), up to an explicit configuration-dependent constant shift, obtained from the commutant of the gauge conjugations and from the fourth-order term, with exact symbolic and finite-matrix computations.
+They do not treat gauge-covariant maps whose automorphism of \(\mathcal U_0\) is not implemented by a unitary or antiunitary, real-linear maps of the fluctuations that are not gauge covariant, including the maps \(\mathcal Y(1\otimes\mathsf V)\mathcal Y^*\) beyond the statements above, transformations that are not affine, or an interacting action, prove that the stated symmetry class is the full symmetry group of the action, derive the selection of \(\mathsf j_{\mathrm P}\), identify the generator of the flow with \(H_D\) of Definition~\ref{def:rhoD}, derive the dictionary assumption, and close nothing in Problem~A.
 
 \paragraph{Missing step.}
 An error-controlled identification of the algebraic inclusion generated
@@ -2362,6 +2503,54 @@ Keep the Poisson limit, the Gaussian order, the bosonic sectors with \(n_D=0\), 
 \partial_t\bigl[\sqrt{G_\Sigma}\,\operatorname{tr}E\bigr]\big|_{t=0}\;=\;32\,Q\,b^{2}\,F'(0)\,F(0)^{-3},
 \]
 and the value is \(8Qb^2\) times the \((1,2)\)-block part of \(\Box_G\ln\rho\) at \(\Sigma\). Two structural facts follow from the same arithmetic: no \(b\)-derivative survives in the first-order density (the \((3,4)\)-contributions cancel against the area variation at \(\Sigma\)), so the datum is carried by the radial jet \(F'(0)\) alone; and the density is stationary at \(t=0\) whenever \(F'(0)=0\). The coefficient \(-16F'(0)F(0)^{-3}\) of the area-density variation \(-2Qb^2\) depends on neither \(Q\) nor the background \(b\) for this connection-sector quantity, whereas the comparison weight \(2\kappa_X\) of the paragraph on locality of the coupling on the replica cover varies with \(n_D\); no single background of this class therefore supplies a \(\kappa_X\)-weighted first-order \(\Sigma\) insertion, and within this class the first-order connection-sector endomorphism datum is exactly proportional to the area-density variation. The same first-order computation on the scalar endomorphism of the paragraph on Presentation~A in the Poisson limit gives the coefficient \(-4F'(0)F(0)^{-3}\) of the same area-density variation, so the coefficient of the first-order datum is sector-dependent at a fixed background. The boundedness input is unchanged: \(\rho^2X\) remains bounded at \(\Sigma\) (its \((1,2)\)-part vanishes as \(r^2\)), so the order \(\LUV^2\) coefficient keeps its flat-cone value. At constant \(\bar\Theta\) the density vanishes, consistent with the recorded first-order vanishing of the paragraph on the edge integral and the logarithmic-order connection-sector coefficient. These statements are for the Poisson limit, the Gaussian order, \(n_D=0\), first order in \(t\) about a smooth radial block background, along the block-diagonal path above with \(Q=Q(r^2)\); the path is Poisson at the background and for \(Q\) constant and is not Poisson away from \(t=0\) when \(Q'\neq0\), so the datum is the first variation in the block-diagonal direction with vanishing mixed components; they do not redefine the wedge, do not treat second or higher order in \(t\), the off-\(\Sigma\) first-order density, mixed-component directions, Dirac content, the Lorentzian section, or the emergent metric, and the insertion datum says nothing about stationarity of \(S_D\). Problem~B remains open and PROGRAMME CONDITIONAL.
+
+\paragraph{Sector mixtures of the first-order \(\Sigma\)-data and the weight \(\kappa_X\) (conditional; not closure).}
+Keep the setting, the block class and the path \(f_t=F(1+tQ)\), \(b_t=b(1-tQ)\) of the preceding paragraph, write \(\delta a=\partial_t\sqrt{G_\Sigma}|_{t=0}=-2Qb^2\), and for a density \(\mathcal E\) on \(\Sigma\) write \(\mathsf D[\mathcal E]=\partial_t[\sqrt{G_\Sigma}\,\mathcal E]|_{t=0}\).
+
+\emph{Two channels.} For every bivector, \(\operatorname{tr}\mathcal B_\sigma=0\) and \(E=\nabla_\sigma\omega^\sigma+\omega_\sigma\omega^\sigma\) give
+\[
+  \operatorname{tr}E_v=4E_s+\operatorname{tr}(B_\sigma B^\sigma),\qquad
+  \operatorname{tr}E_f=4E_s+\operatorname{tr}(\beta_\sigma\beta^\sigma),\qquad
+  \operatorname{tr}(\beta_\sigma\beta^\sigma)=\tfrac12\operatorname{tr}(B_\sigma B^\sigma),
+\]
+with \(\beta_\sigma\) the spinor lift of the paragraph on fermionic content; the last identity follows from
+\[
+  \operatorname{tr}(\gamma^{\mu\nu}\gamma^{\alpha\beta})=-4\bigl(\delta^{\mu\alpha}\delta^{\nu\beta}-\delta^{\mu\beta}\delta^{\nu\alpha}\bigr).
+\]
+The three identities also hold where the path is not Poisson. With the weights of the paragraph on the replica cone coefficient and of the paragraph on fermionic content (scalars \(1\), connection sector \(1\), ghosts \(-2\) with the endomorphism \(E_s\), Dirac fields \(-1\)),
+\[
+  \sum_iw_i\operatorname{tr}E_i=N_{\mathrm{tot}}E_s+\kappa_X\operatorname{tr}(B_\sigma B^\sigma),
+\]
+with \(N_{\mathrm{tot}}=N_s+2-4n_D\) and \(\kappa_X=1-\tfrac12n_D\) as in the paragraph on content dependence of the logarithmic comparison, where this split is recorded as \(\bar a_1=N_{\mathrm{tot}}(\tfrac R6-e)+\kappa_XX'\); \(\kappa_X\) is the coefficient of \(\rho^2X\), since \(\operatorname{tr}(B_\sigma B^\sigma)=-X\) at Poisson bivectors.
+
+\emph{First-order data.} Exact arithmetic over general two-jets of \(F\), \(Q\) and \(b\), with an independent finite-difference check on non-polynomial profiles, gives on \(\Sigma\)
+\[
+  \mathsf D[E_s]=-4F'(0)F(0)^{-3}\,\delta a,\qquad
+  \mathsf D[\operatorname{tr}(B_\sigma B^\sigma)]=\mathsf D[X]=0 ,
+\]
+so that \(\mathsf D[\operatorname{tr}E_v]\) and \(\mathsf D[\operatorname{tr}E_f]\) both equal \(4\,\mathsf D[E_s]\). The coefficients \(-16F'(0)F(0)^{-3}\) and \(-4F'(0)F(0)^{-3}\) of the preceding paragraph therefore differ by the fibre trace \(4\): per fibre component the scalar, connection, ghost and Dirac sectors carry the same datum. The reason is a scaling. On \(\Sigma\) the path rescales \(b\) by the constant \(1-tQ(0)\), under which \(\sqrt{G_\Sigma}\,X\) is invariant, while the \((1,2)\)-derivatives of \(\Theta\) vanish at the centre of the radial profile; the datum comes from the factor \(f_t^{-2}\) of the \((1,2)\)-block of \(G^{-1}\) in \(\Box_G\ln\rho\). These data depend on \(Q\) only through \(Q(0)\). They therefore coincide with those of the path with constant \(Q\), along which \(f_t\) and \(b_t\) keep their separate variables and the bivector is Poisson for all \(t\).
+
+\emph{Mixtures.} For real \(a\) and \(c\),
+\[
+  \mathsf D[a\operatorname{tr}E_v+cE_s]=-4(4a+c)F'(0)F(0)^{-3}\,\delta a ,
+\]
+so for \(F'(0)\neq0\) a combination cancels the first-order datum if and only if \(c=-4a\), that is, if and only if it is a multiple of \(\operatorname{tr}(B_\sigma B^\sigma)\), the channel weighted by \(\kappa_X\). The weight \(\kappa_X\) therefore enters the first-order datum of no combination, and for any combination the datum is fixed by its coefficient of \(E_s\). For the weighted sum above
+\[
+  \mathsf D\Bigl[\sum_iw_i\operatorname{tr}E_i\Bigr]=-4N_{\mathrm{tot}}F'(0)F(0)^{-3}\,\delta a .
+\]
+For \(n_D=0\) one has \(N_{\mathrm{tot}}=N_s+2\geq2\), and the weighted datum vanishes for no content. A combination with the weights of the replica functional cancels it only if \(N_{\mathrm{tot}}=0\); with a common proper-time limit this also removes the area term of the paragraph on the replica cone coefficient, which is proportional to \(\sum_iw_i\operatorname{tr}\mathbb I_i\). The value \(N_{\mathrm{tot}}=0\) requires \(N_s+2=4n_D\), for example \((N_s,n_D)=(6,2)\), where also \(\kappa_X=0\). The equality of the entropy and induced coefficients recorded in that paragraph holds for each sector separately at order \(\LUV^2\), with vanishing contact terms and no dependence on the endomorphisms, so it is linear in the weights and selects no combination.
+
+\emph{Curvature reading.} The same arithmetic gives
+\[
+  \mathsf D[R_G]=8b^2\bigl(F(0)Q'(0)+4F'(0)Q(0)\bigr)F(0)^{-3},
+\]
+so on the path with constant \(Q\) one has \(\mathsf D[E_s]=\tfrac14\mathsf D[R_G]\), and the first-order datum of the weighted sum is \(\tfrac14N_{\mathrm{tot}}\mathsf D[R_G]\), a quantity of the metric \(G\) alone. This follows from the Weitzenb\"ock identity quoted in the paragraph on the replica cone coefficient,
+\[
+  E_s=\tfrac14R_G+\tfrac1{16}T_{\lambda\mu\nu}T^{\lambda\mu\nu}+\tfrac18T_{\lambda\mu\nu}T^{\mu\lambda\nu},
+\]
+which holds on \(\Sigma\) at \(t=0\) and whose two torsion terms have vanishing first-order data, as \(X\) does. For \(Q'(0)\neq0\) the first-order datum of the difference of its two sides is \(-2b^2Q'(0)F(0)^{-2}\), the contribution of the direction that is not Poisson. With the coframe torsion as independent variable, where the scalar operator has \(Q_s=\tfrac14\), the smooth endomorphism \(E_s-\tfrac14R_G\) therefore has vanishing first-order datum on the path with constant \(Q\), and the datum sits in the curvature term that carries the contact term.
+
+These statements are for the Poisson limit, the Gaussian order, one loop, \(\alpha=1\), the block class, first order in \(t\) on \(\Sigma\) along the path of the preceding paragraph, and the endomorphism part of the \(\Sigma\)-data; the statements about the replica weights are for \(n_D=0\), because for Dirac fields the coefficient with which \(\operatorname{tr}E_f\) enters depends on the gluing of the paragraph on fermion replica gluing. They do not treat the other terms of the logarithmic coefficient (curvature of \(\Sigma\), bundle curvature, edge and holonomy terms), the treatment of the conical delta of \(R_G\) at the logarithmic order, mixed-component directions, second order in \(t\), the Lorentzian section or the emergent metric; they do not decide which combinations other than those of the replica functional are admissible, and they say nothing about stationarity of \(S_D\). Problem~B remains open and PROGRAMME CONDITIONAL.
 
 \paragraph{Nearest published statements and the reduced-action charge mechanism (conditional; not closure).}
 The nearest published analogues compute entanglement of matrix degrees of freedom rather than the response of a block to fixed-volume deformations: target-space entanglement of eigenvalue subregions with qualitative area agreement in the bubbling-geometry matrix model~\cite{TsuchiyaYamashiro2022}; momentum-space entanglement on fuzzy spheres~\cite{KawamotoKuroki2021}; perturbative interaction corrections to entanglement on fuzzy spaces, which are bulk-extensive and do not obey a pure area law~\cite{AlloucheDou2026}; the entanglement of the black 0-brane with its Hawking radiation in the BFSS model~\cite{ChoudhuryLaurenzano2024}; and the \(c=1\) string, where a dilaton-dependent area-like term is expected in the generalised entropy of bulk subregions but no singlet-sector mechanism accounts for it~\cite{Craps2026}. None of these treats fixed-volume variations of a non-conformal block, and none supplies the missing step of Problem~B. On the continuum side, the first law and equilibrium statements for causal diamonds~\cite{JacobsonVisser2019,Svesko2019} and the type-II-algebra realisation of a variant of the entanglement equilibrium hypothesis~\cite{JensenSorceSperanza2023} presuppose an existing metric or a geometric modular flow, an input that a derivation of Assumption~\ref{ass:EE} from Equation~\eqref{eq:Smatrix} must not use. For the edge-term bookkeeping, the published mechanism nearest to the \(r\)-family argument is the charge mechanism of Einstein--aether thermodynamics: the first law of stationary black holes carries an irreducible entropic aether contribution~\cite{ArataLiberatiNeri2026}, and the additional first-law term of misaligned universal horizons is the Noether charge of a genuine local symmetry \(\delta u^a=f\,a^a\) of the reduced, elliptic gauge-fixed action~\cite{ArataIsmailLiberati2026}. The NAMCG situation is the mirror obstruction, not an application of this mechanism: the compensating rotation is an isotropy of the background and not a local rotation of the matrix index, the densities \(L_r\) agree with \(L_0\) only on the stated background class, the term \(Y(\phi,\mathcal L_\xi X)\) does not drop out of the charge, and no local symmetry of the matrix data carries the coefficient \(-4\kappa_X\); the existence of such a symmetry belongs to Problem~D. These identifications record what the published mechanisms do and do not supply for Problem~B; no result is imported into the matrix theory. Problems~B and~D remain open and PROGRAMME CONDITIONAL.

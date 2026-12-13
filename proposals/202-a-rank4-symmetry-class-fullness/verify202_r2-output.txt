@@ -1,0 +1,48 @@
+== 1. Lie structure (manuscript definition of A_{4,12})
+PASS A412 Jacobi
+PASS TEETH broken algebra fails the same Jacobi check
+== 2. Derived algebra = span(E2,E3), proper ideal => not simple
+PASS derived rank 2
+PASS derived has zero E0,E1 components
+PASS derived is an ideal
+PASS TEETH su(2) derived rank 3 (perfect, no proper ideal signal)
+PASS TEETH span(E0,E2) detected as non-ideal
+== 3. Centre and derivations
+PASS centre trivial
+PASS TEETH abelian centre dim 4
+PASS dim Der = 4 and dim ad = 4 => Der = ad (all inner)
+PASS TEETH abelian dim Der = 16 > dim ad = 0 (outer derivations detected)
+PASS TEETH su(2) Der = ad (dim 3) re-run through the same solver
+== 4. Eigenvalues and involution (appH L1259, L1264)
+PASS ad E0 eigenvalues {0,0,1,1}
+PASS ad E1 eigenvalues {0,0,+i,-i}
+PASS exp(pi ad E1) = diag(1,1,-1,-1)
+PASS exp(i pi ad E0) = diag(1,1,-1,-1)
+PASS TEETH wrong involution diag(1,1,1,-1) rejected
+PASS charpoly ad y = lam^2((lam-g0)^2+g1^2)
+PASS TEETH charpoly differs from lam^2((lam-g0)^2-g1^2)
+== 5. Label-form scoping (F-2): Ad(g) with R^T diag(w) R = diag(w)
+PASS Ad exp(sE0+tE1) is identity on E0,E1 and e^s Rot(t) on span(E2,E3)
+PASS time index on E2: a=+1 (s=0,t=0) preserves
+PASS time index on E2: a=-1 (s=0,t=pi) preserves
+PASS TEETH time index on E2: a=i (t=pi/2) fails
+PASS TEETH time index on E2: |a|=2 (s=log 2) fails
+PASS all w_k equal: every |a|=1 (s=0, t symbolic) preserves
+PASS TEETH all w_k equal: |a|=2 still fails
+PASS Ad exp(b2E2+b3E3) E0 = E0 + nonzero element of span(E2,E3) for b != 0
+PASS b=(1,0) fails to preserve w=(1, 1, -1, 1)
+PASS b=(0,1) fails to preserve w=(1, 1, -1, 1)
+PASS b=(1,0) fails to preserve w=(1, 1, 1, -1)
+PASS b=(0,1) fails to preserve w=(1, 1, 1, -1)
+PASS b=(1,0) fails to preserve w=(1, 1, 1, 1)
+PASS b=(0,1) fails to preserve w=(1, 1, 1, 1)
+PASS TEETH b=0 preserves (the guard is not vacuous)
+== 6. Pins and payload wording (F-1, F-2)
+PASS PRE pin sha1 1ef012cd/1210202 B
+PASS payload_src_r2 pin sha1 f4449fbc/2129 B
+PASS F-1 no overclaim token in r2 payload
+PASS F-2 time-index scoping, all-equal exception, outlined-program wording present
+PASS TEETH r1 payload trips the overclaim detector
+PASS TEETH r1 payload trips the scoping detector
+ALL 40 CHECKS PASSED
+run_capped: rc=0 wall=1.2s

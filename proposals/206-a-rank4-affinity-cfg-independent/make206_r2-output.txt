@@ -1,0 +1,61 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+SURGERY F1 exactly-once: -67 B +98 B
+SURGERY F2 exactly-once: -227 B +307 B
+SURGERY F3a exactly-once: -81 B +98 B
+SURGERY F3b exactly-once: -73 B +216 B
+NEG    withdrawn r1 wordings absent from r2 (3); CTRL each probe fires on r1 source
+DIFF   changed source lines: [15, 17, 33, 35]
+GUARD  payload_src_r2.tex == surgery(payload_src_r1.tex)
+PRE    sha1 4d65cdfa1000ea3c888b2863c7e5e9cd53739d12  1224169 B
+GUARD  two-line anchor unique at PRE line 1880; heading-only occurs 9 times (never the anchor)
+PAYLOAD source 8243 B -> CRLF INS 8293 B, CRLF=49
+GUARD  independent CRLF re-derivation matches the kit payload
+GUARD  escape survival: identical command multiset
+CTRL   escape-survival guard fires on a removed backslash
+GUARD  content pins present exactly once (23): heading, not-the-conclusion, affinity, covariance, class-satisfies-D0, cfg-dependent-excluded, Tprime-excluded, Tprime-nondegenerate, Tprime-linear-g, Tprime-gamma-nonzero, Tprime-coefficient, same-operator-labels, antiunitary-real-trace, commutant, linear-form, jacobi, bianchi, sylvester, lemma-204, no-bracket, residual, scope, closer
+CTRL   closer-presence pin fires when the closer is removed
+CTRL   scope pin fires when the scoping sentence is removed
+GUARD  overclaim tokens absent (9); CTRL overclaim guard fires on injected "the open step holds"
+GUARD  negative pins: no closure language, no labels, no cites, no status tokens
+NEG    INS free of 3 withdrawn r1 wordings; CTRL each probe fires on injection
+GUARD  kit payload guards: all pass (598 labels checked)
+CTRL   status-token guard fires on injected status language
+CTRL   label guard fires on an undefined reference
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL   anchor-uniqueness control fires on a duplicated anchor
+CTRL   wrong-anchor control fires on the 9-occurrence heading-only anchor
+CTRL   blank-line-join control fires when the anchor loses its blank line
+POST   sha1 4ece007146c23cf94897b305ad01dff865b43d6b  1232462 B  (PRE + 8293 B)
+GUARD  anchor unique after splice
+GUARD  POST minus payload == PRE byte-exact (insert-only)
+CTRL   idempotence control fires when the payload is spliced a second time
+GUARD  written spliced file matches POST and contains payload + anchor once
+PRE   sha1 4d65cdfa1000ea3c888b2863c7e5e9cd53739d12  1224169 B
+INS   sha1 51b44e007b1089e7db046520452f72cc7389c286  8293 B  CRLF=49
+POST  sha1 4ece007146c23cf94897b305ad01dff865b43d6b  1232462 B
+anchor PRE line 1880, POST line 1929
+payload POST lines 1880-1928
+report -> splice-r2.txt
+spliced -> appH-spliced-r2.tex

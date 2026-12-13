@@ -1,0 +1,31 @@
+ok   live appH == PRE pin 4ece0071 / 1,232,462 B
+ok   payload_src_r1.tex pin 52ecff19 / 6,168 B (pure LF: True)
+ok   INS (independent CRLF form) pin 993c298b / 6,218 B / 49 CRLF
+ok   anchor heading line occurs once in PRE
+ok   POST by slicing pin b3644a02 / 1,238,680 B
+ok   appH-spliced-r1.tex == independent slice
+ok   POST has no bare LF
+ok   B closer 10 -> 11
+ok   CTRL: one removed backslash changes the INS hash (pin has teeth)
+     baseline207_r1-output.txt        sha1 ec2104962d1def7e0d76e9a395cfd4e9c0485c5d     935 B
+     cert207_r1-output.txt            sha1 56416026e195539e8dafd4fee061e70259f287b2    1307 B
+     cert207_r1.py                    sha1 d654bce1dab56c0d452d3bdf8a875ab6d5035d54    2938 B
+     ext207.py                        sha1 a1c0b4fbb52b04580ef4cefbf6cacf522269a16f    3520 B
+     fd207_r1-output.txt              sha1 6c74de856d2832eb42523a2cce315065e32cb803     914 B
+     fd207_r1.py                      sha1 817943d73400d6a8bf40210caf1f129b8b065ab4    5653 B
+     geom207.py                       sha1 7055357777d1844e67805213833e4434ec863a4a    2970 B
+     jet207.py                        sha1 cbf3213ae66dcd53aa8205e7bcba95cc937f9c7e    1954 B
+     make207_r1-output.txt            sha1 42d15322da393080fc6ec34bd5962bf9bfdc7f02    1823 B
+     make207_r1.py                    sha1 e33aec92f47502dd3940c977163efae917b86548    6787 B
+     payload_src_r1.tex               sha1 52ecff1991050e0a3832ee143ea86b1a0d7ffcd7    6168 B
+     splice-r1.txt                    sha1 6e897707c63de12760f108f978ff4b19df7776d9     318 B
+     test_pins_r1-output.txt          sha1 da39a3ee5e6b4b0d3255bfef95601890afd80709       0 B
+     test_pins_r1.py                  sha1 a8125daa0fd9073a3dc7f35ae1a34889ac926608    2777 B
+     verify207_r1-output.txt          sha1 dcddeb0c493a6d2546b22a0e6f038a152ed8c76b    3688 B
+     verify207_r1.py                  sha1 a953dd8a327ca4013b725d076f40c135ae3696d6    8725 B
+ok   verify207_r1-output.txt contains 'VERIFY207 PASS'
+ok   fd207_r1-output.txt contains 'FD207 PASS'
+ok   make207_r1-output.txt contains 'MAKE207 PASS'
+ok   cert207_r1-output.txt contains 'CERT207 post PASS'
+ok   baseline207_r1-output.txt contains 'CERT207 pre PASS'
+TESTPINS207 PASS (fails=0)

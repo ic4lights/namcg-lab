@@ -1,0 +1,24 @@
+compile certificate (cert203r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+9b962108ac1027ace2d2bc14ba1c155c1658782b chapters/appH-microscopic-proofs.tex (1217121 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 539 pages, 3881614 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+probe The background fixed by the symmetry class       1
+probe This is the reading that the classification of t 1
+probe fixes the background exactly                     1
+probe Under the stricter reading                       1
+probe contrary to the classification recorded there    1
+probe a consequence rather than an additional hypothes 1
+probe is of the recorded form                          2
+probe and close nothing in Problem A.                  23
+negative probes: {'is full:': 0, 'is therefore the full symmetry group': 0} | negative-probe control fired: True | pdf text bytes: 1330082
+closer count (PDF): 23 | source count: 23
+kit ok -> True
+scratch removed: True
+CERT203-R1 PASS
+run_capped: rc=0 wall=20.0s

@@ -1,0 +1,14 @@
+compile certificate (base202r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+1ef012cd604c93d2ace131e1ed60128f3cc11e93 chapters/appH-microscopic-proofs.tex (1210202 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 537 pages, 3871429 bytes
+probe 'and close nothing in Problem A.': 21
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+BASELINE PASS
+run_capped: rc=0 wall=16.5s

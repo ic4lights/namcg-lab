@@ -1,0 +1,15 @@
+PRE  a109bed8cfac5b23981a67d14e9fbca768553c78 1223839
+POST 4d65cdfa1000ea3c888b2863c7e5e9cd53739d12 1224169
+delta +330 B
+--- line 1780 OLD1 (200 B):
+are trace class, because \(|\mathsf L_{\mathrm P}|\sim2\operatorname{Re}(1/\mathsf q)\) decays like \(|\mathsf q|^{-1}\) at infinity while the cube is integrable, and they are odd under the involution
++++ NEW1 (501 B):
+are integrable functions, \(\mathsf L_{\mathrm P}^{2k+1}\in L^1(\mathbb C,\mathrm d^2\mathsf q)\), because \(\mathsf L_{\mathrm P}\sim2\operatorname{Re}(1/\mathsf q)\) decays like \(|\mathsf q|^{-1}\) at infinity while the cube is integrable there and the logarithmic singularities at \(\mathsf q=0\) and \(\mathsf q=-1\) are integrable; as multiplication operators they are not trace class, since no nonzero multiplication operator on \(\mathfrak K\) is compact; and they are odd under the involution
+--- line 1783 OLD2 (99 B):
+The flow multipliers, the resolvents and the projection onto \(\mathfrak K_>\) are not trace class;
++++ NEW2 (113 B):
+The flow multipliers, the resolvents and the projection onto \(\mathfrak K_>\) are not even integrable functions;
+--- line 1785 OLD3 (47 B):
+with their trace-class and involution behaviour
++++ NEW3 (62 B):
+with their integrability, trace-class and involution behaviour

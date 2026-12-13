@@ -1,0 +1,55 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+SURGERY (a) exactly once: -504 B +667 B
+SURGERY (b) exactly once: -57 B +53 B
+SURGERY (c) exactly once: -77 B +117 B
+SURGERY (d) exactly once: -44 B +54 B
+SURGERY (e) exactly once: -208 B +261 B
+SURGERY (b) remaining N_w -> N_{\mathrm{tot}}: 3 replaced; N_w left: 0
+GUARD  negatives absent in r2 source (6): N_w, old-c, old-d, old-e, old-e-tail, old-b; CTRL fires on each injection
+GUARD  N_{\mathrm{tot}} occurs 8x in r2 source (a:3, b:1, c:1, remaining:3)
+GUARD  r2 source pure printable ASCII + LF; CTRL fires on injected BEL
+SOURCE r2 6469 B sha1 150b853b407addcb5e396b9748547be64eac7138 (r1 6168 B -> r2 6469 B, delta +301)
+PRE    sha1 4ece007146c23cf94897b305ad01dff865b43d6b  1232462 B  CRLF=6268 bareLF=0
+GUARD  two-line anchor unique at PRE line 2507, preceded by the item-165 closer, inside sec:status-B
+PRE    B closer count 10
+GUARD  PRE contains none of the negative or new phrases (so POST counts are payload counts)
+PAYLOAD source 6469 B sha1 150b853b407addcb5e396b9748547be64eac7138 -> INS 6518 B sha1 597cb94fc62b5ab7a49dba1975627c74095c1a3c CRLF=48
+GUARD  escape survival identical; CTRL fires on one removed backslash
+GUARD  backslash survival of new-text commands (mathrm, LUV, bar, tfrac, kappa, rho, beta) counted
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+GUARD  content pins exactly once (22), each with a firing removal control: heading, split, recorded, dirac-identity, datum-Es, silence, fibre-trace, mixture, cancel-iff, kappa-drops, weighted, no-content, m1-line, m3-why, SU-linear, DR, quarter-RG, m2-follows, weitz-residue, Q0-only, scope-stationarity, closer
+GUARD  negatives absent in INS (6); CTRL fires on each injection
+GUARD  overclaim/forbidden tokens absent (10); CTRL fires on injected "is derived" and on an injected label
+GUARD  one status sentence (Problem~B 1x, PROGRAMME CONDITIONAL 1x)
+GUARD  negatives absent in POST
+PRE   sha1 4ece007146c23cf94897b305ad01dff865b43d6b  1232462 B
+INS   sha1 597cb94fc62b5ab7a49dba1975627c74095c1a3c  6518 B  CRLF=48
+POST  sha1 123cd0ceb5acdb54196e6827c73e818386d58520  1238980 B
+anchor PRE line 2507, POST line 2555
+payload POST lines 2507-2554
+B closer count PRE 10 -> POST 11
+POST CRLF=6316 bareLF=0
+payload source r2 sha1 150b853b407addcb5e396b9748547be64eac7138 6469 B
+MAKE207 r2 PASS

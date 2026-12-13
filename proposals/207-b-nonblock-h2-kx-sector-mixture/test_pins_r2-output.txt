@@ -1,0 +1,48 @@
+ok   live appH == PRE pin 4ece0071 / 1,232,462 B
+ok   payload_src_r2.tex pin 150b853b / 6,469 B (pure LF: True)
+ok   INS (independent CRLF form) pin 597cb94f / 6,518 B / 48 CRLF
+ok   payload_src_r2.tex has zero N_w (CTRL: injection counted)
+ok   anchor heading line occurs once in PRE
+ok   POST by slicing pin 123cd0ce / 1,238,980 B
+ok   appH-spliced-r2.tex == independent slice
+ok   POST has no bare LF
+ok   B closer 10 -> 11
+ok   CTRL: one removed backslash changes the INS hash (pin has teeth)
+     JOURNAL-r1.md                    sha1 fcdc50c786fbdb7b4b27dd51bf0b79863960d08f     950 B
+     JOURNAL-r2.md                    sha1 b511a1a0637b70c037b63c860a1ce14e54d4f8a4     858 B
+     baseline207_r1-output.txt        sha1 ec2104962d1def7e0d76e9a395cfd4e9c0485c5d     935 B
+     baseline207_r2-output.txt        sha1 f2626e6051fd63956556c826c2b4f088ab14fc1e    1482 B
+     cert207_r1-output.txt            sha1 56416026e195539e8dafd4fee061e70259f287b2    1307 B
+     cert207_r1.py                    sha1 d654bce1dab56c0d452d3bdf8a875ab6d5035d54    2938 B
+     cert207_r2-output.txt            sha1 9cc4e159736940bb2fd6be86b196f52994fad722    1981 B
+     cert207_r2.py                    sha1 2b82b70519b998e71942f2b1d149286c2d0820d0    4111 B
+     ext207.py                        sha1 a1c0b4fbb52b04580ef4cefbf6cacf522269a16f    3520 B
+     fd207_r1-output.txt              sha1 6c74de856d2832eb42523a2cce315065e32cb803     914 B
+     fd207_r1.py                      sha1 817943d73400d6a8bf40210caf1f129b8b065ab4    5653 B
+     geom207.py                       sha1 7055357777d1844e67805213833e4434ec863a4a    2970 B
+     jet207.py                        sha1 cbf3213ae66dcd53aa8205e7bcba95cc937f9c7e    1954 B
+     make207_r1-output.txt            sha1 42d15322da393080fc6ec34bd5962bf9bfdc7f02    1823 B
+     make207_r1.py                    sha1 e33aec92f47502dd3940c977163efae917b86548    6787 B
+     make207_r2-output.txt            sha1 0eb92a58d9ec3904875324d753afc8aaeef017dd    2898 B
+     make207_r2.py                    sha1 a12d1be83f51a2a3fcbe76203932e8c407c8d2f0   12833 B
+     payload_src_r1.tex               sha1 52ecff1991050e0a3832ee143ea86b1a0d7ffcd7    6168 B
+     payload_src_r2.tex               sha1 150b853b407addcb5e396b9748547be64eac7138    6469 B
+     proposal-r1.md                   sha1 a0b605ff96903611bdfe42fb12724f0a324f0ce7   35423 B
+     proposal-r2.md                   sha1 8e314a7ed97e8ba6d5c6128fd9157427a7fdf030   26643 B
+     review-r1.md                     sha1 64377b1d420769604769f43a9553f64a592fdb80   15866 B
+     splice-r1.txt                    sha1 6e897707c63de12760f108f978ff4b19df7776d9     318 B
+     splice-r2.txt                    sha1 f6523f0205338d523af6a31bd6d8b684da90403a     389 B
+     test_pins_r1-output.txt          sha1 a54fe1408a15ae18134053945b0e84d009e971d1    2264 B
+     test_pins_r1.py                  sha1 a8125daa0fd9073a3dc7f35ae1a34889ac926608    2777 B
+     test_pins_r2-output.txt          sha1 da39a3ee5e6b4b0d3255bfef95601890afd80709       0 B
+     test_pins_r2.py                  sha1 2db5d5d8104e9270850b5b9cb3816dfcd7706511    2914 B
+     verify207_r1-output.txt          sha1 dcddeb0c493a6d2546b22a0e6f038a152ed8c76b    3688 B
+     verify207_r1.py                  sha1 a953dd8a327ca4013b725d076f40c135ae3696d6    8725 B
+     verify207_r2-output.txt          sha1 6eb8ded3a6ec95f78c9b7d3ade3aa5d22995ef7a    3945 B
+     verify207_r2.py                  sha1 70591c57a77ddfa7ead717688cbf3f5e55c83978    9280 B
+ok   verify207_r2-output.txt contains 'VERIFY207 PASS'
+ok   fd207_r1-output.txt contains 'FD207 PASS'
+ok   make207_r2-output.txt contains 'MAKE207 r2 PASS'
+ok   cert207_r2-output.txt contains 'CERT207 post PASS'
+ok   baseline207_r2-output.txt contains 'CERT207 pre PASS'
+TESTPINS207 PASS (fails=0)

@@ -1,0 +1,18 @@
+PASS A.odd  arg(-1-q)*arg(q)=1 so L(-1-q) = -L(q)
+PASS A.asymptotic  L_P = 2 t cos(th) + O(t^2) = 2Re(1/q)+O(|q|^-2)
+PASS A.sign-changes  L(50)=0.0396, L(-50)=-0.0404: 2Re(1/q) takes both signs, so |L_P|~2Re(1/q) is mis-signed
+PASS B.annulus-|L|^1  ratios ['1.9999', '2.0000', '2.0000'], expected 2.000 (diverges)
+PASS B.annulus-|L|^3  ratios ['0.4984', '0.4996', '0.4999'], expected 0.500 (converges)
+PASS B.annulus-|L|^5  ratios ['0.1235', '0.1246', '0.1249'], expected 0.125 (converges)
+PASS B.disk0-|L|^3  int over rho<|q|<1/4: ['13.268094', '13.278457', '13.278457'] (converges as rho->0)
+PASS B.disk0-|L|^5  int over rho<|q|<1/4: ['355.597560', '357.958166', '357.958123'] (converges as rho->0)
+PASS B.middle-bounded  max |L_P| on the middle region = 3.218 (bounded, bounded region)
+PASS C.not-L1 flow-multiplier t=1.3  annulus ratios ['4.000', '4.000'] ~ 4 (area growth)
+PASS C.not-L1 resolvent z=0.7+0.9i  annulus ratios ['3.999', '4.000'] ~ 4 (area growth)
+PASS C.not-L1 indicator K_>  annulus ratios ['3.958', '3.979'] ~ 4 (area growth)
+PASS D.disjoint  disks pairwise disjoint (orthonormal e_n)
+PASS D.norm-bounded-below  ||M e_n|| = ['46.8', '73.9', '84.9', '88.0', '88.9', '89.1'] >= eps=0.5
+PASS D.weak-to-zero  |<g,e_n>| = ['6.81e-02', '1.74e-02', '4.36e-03', '1.09e-03', '2.73e-04', '6.82e-05'] -> 0
+PASS D.teeth-atomic  diag(a) on l^2: trace norm = sum|a_k| finite; the obstruction on K is the non-atomic d^2q, not the decay
+PASS E.mass-symmetry  m_> = 30.979639, m_< = -30.979639
+verify205_r1: 17 PASS / 0 FAIL  -> VERIFY PASS

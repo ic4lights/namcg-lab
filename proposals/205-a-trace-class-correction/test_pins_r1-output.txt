@@ -1,0 +1,16 @@
+PASS PRE-pin a109bed8cfac5b23981a67d14e9fbca768553c78 1223839
+PASS old-once 
+PASS old-once 
+PASS old-once 
+PASS POST-pin 4d65cdfa1000ea3c888b2863c7e5e9cd53739d12 1224169
+PASS spliced-file==recomputed 
+PASS byte-accounting removed 346, inserted 676, net +330
+PASS prefix-identical first 253773 B
+PASS suffix-identical last 968074 B
+PASS middle-only-pairs changed window 1992 B -> 2322 B
+PASS CRLF 6219
+PASS old-phrase-absent 
+PASS CTRL post-pin fires 
+PASS CTRL pre-pin fires 
+PASS CTRL crlf fires 
+test_pins_r1: 15 PASS / 0 FAIL -> PINS PASS

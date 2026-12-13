@@ -1,0 +1,13 @@
+case A E_s   FD 1.85973454858346  closed form 1.85973454858346  |diff| 1.97e-31  ok
+case A X     FD -5.73971850987445e-42  closed form 0.0  |diff| 5.74e-42  ok
+case A trBB  FD 5.73971850987445e-42  closed form 0.0  |diff| 5.74e-42  ok
+case A R_G   FD 9.43151092495899  closed form 9.43151092495899  |diff| 0.00e+00  ok
+case A control FIRED: coefficient 9 rejected (|diff| 2.32e-01)
+case B E_s   FD 153.267801818677  closed form 153.267801818677  |diff| 7.57e-29  ok
+case B X     FD 0.0  closed form 0.0  |diff| 0.00e+00  ok
+case B trBB  FD -5.73971850987445e-42  closed form 0.0  |diff| 5.74e-42  ok
+case B R_G   FD 613.071207274708  closed form 613.071207274708  |diff| 4.04e-28  ok
+case B control FIRED: coefficient 9 rejected (|diff| 1.92e+01)
+case B Q1 = 0: |D[E_s] - D[R_G]/4| = 0.00e+00 ok
+control FIRED: off-class path (Q += 0.2 x3) gives D[X] = -0.14182881
+FD207 PASS worst 4.04e-28 time 0.1s

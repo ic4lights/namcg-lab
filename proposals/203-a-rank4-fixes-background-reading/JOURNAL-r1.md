@@ -1,0 +1,11 @@
+# JOURNAL-r1 (item 203)
+- 2026-12-12 PRE pin verified: appH sha1 6a4d48aff7348091e7a65ffe78fa9bcea3193837, 1,212,364 B.
+- reading done: appH L146-168 (realization, U_{alpha,n}), L1097-1128 (flow), L1323-1376 (class L1354-1359, L1374), L1637-1666 (items 193/197-type), L1788-1827 (item 202, Missing step); ch17 L671-676/703-706; frontier 3 edges; 202 review-r2 L100-112; 193 review L66-70.
+- claim: L1354 reading = exact stabilizer of background configuration in affine class (c compensates); flow element (1,h^{it},-2 ell t e_0); strict c=0 reading gives no continuous symmetry.
+- verify203_r1 PASS (19 checks, 7 teeth fired); payload_src_r1.tex drafted.
+- make203_r1 PASS: POST 425d2ca6aa6f336b3ee3b6af1f9737355bdbe29a 1,217,096 B; INS ceadd907... 4,732 B CRLF 24.
+- test_pins_r1 PASS; cert203_r1 running.
+- cert203_r1 PASS: 539 pages, overfull>2pt 0, closer 23, probes 1; scratch removed (chmod handler).
+- payload refined ('read at the background'); superseded draft pins SRC b1ee9378.../4707, INS ceadd907.../4732, POST 425d2ca6.../1217096 (never submitted).
+- r1 final pins: SRC 0268f02a.../4732, INS 6d65302b.../4757 CRLF 24, POST 9b962108ac1027ace2d2bc14ba1c155c1658782b/1,217,121; test_pins PASS; cert PASS 539pp, 0 overfull, closer 23, scratch removed True.
+- proposal-r1.md complete.

@@ -1,0 +1,30 @@
+compile certificate (cert206r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+4ece007146c23cf94897b305ad01dff865b43d6b chapters/appH-microscopic-proofs.tex (1232462 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 543 pages, 3907422 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+probe Affine gauge-covariant transformations of the ra 1
+probe two properties that do not refer to the recorded 1
+probe excluded by the first property                   1
+probe is not gauge covariant, since                    1
+probe Hence there are real constant matrices           1
+probe which is the Jacobi identity                     1
+probe That pattern violates the first Bianchi identity 1
+probe have different inertia                           1
+probe The shift is not excluded by the three condition 1
+probe They do not treat gauge-covariant maps whose aut 1
+probe onto itself have both properties                 1
+probe is affine only for linear                        1
+probe the same operator in labels                      1
+probe also for antiunitary                             1
+probe and close nothing in Problem A.                  25
+negative probes: {'the open step holds': 0, 'proves the open step': 0, 'is therefore the full symmetry group': 0, 'fullness is proved': 0, 'The elements of the class that fix': 0, 'and then its linear part': 0, 'the choices b': 0} | negative-probe controls fired: {'the open step holds': True, 'proves the open step': True, 'is therefore the full symmetry group': True, 'fullness is proved': True, 'The elements of the class that fix': True, 'and then its linear part': True, 'the choices b': True} | pdf text bytes: 1342267
+closer count (PDF): 25 | source count: 25
+kit ok -> True
+scratch removed: True
+CERT206-R2 PASS

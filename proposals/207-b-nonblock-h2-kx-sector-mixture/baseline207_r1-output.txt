@@ -1,0 +1,15 @@
+compile certificate (cert207): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+4ece007146c23cf94897b305ad01dff865b43d6b chapters/appH-microscopic-proofs.tex (1232462 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 543 pages, 3907422 bytes
+probe 'Problem B remains open and PROGRAMME CONDITIONAL.': 10
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+negative probes: {'stationarity is derived': 0, 'Problem B is closed': 0, 'establishes stationarity': 0} | controls fired: True | pdf text bytes: 1342267
+closer count (PDF text): 10 | source count: 10
+scratch removed: True
+CERT207 pre PASS

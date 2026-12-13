@@ -1,0 +1,51 @@
+PRE chapters/appH-microscopic-proofs.tex a109bed8cfac5b23981a67d14e9fbca768553c78 1223839 B, 6219 lines, CRLF 6219
+pair 1 guards: CLEAN
+CTRL-FIRED pair1 old-once
+CTRL-FIRED pair1 new-absent-pre
+CTRL-FIRED pair1 new-no-eol
+CTRL-FIRED pair1 new-ascii
+CTRL-FIRED pair1 backslash-survival
+CTRL-FIRED pair1 inline-count
+CTRL-FIRED pair1 inline-balance
+OLD1 at byte 253773 (line 1780), 200 B -> NEW1 501 B, delta +301
+pair 2 guards: CLEAN
+CTRL-FIRED pair2 old-once
+CTRL-FIRED pair2 new-absent-pre
+CTRL-FIRED pair2 new-no-eol
+CTRL-FIRED pair2 new-ascii
+CTRL-FIRED pair2 backslash-survival
+CTRL-FIRED pair2 inline-count
+CTRL-FIRED pair2 inline-balance
+OLD2 at byte 255138 (line 1783), 99 B -> NEW2 113 B, delta +14
+pair 3 guards: CLEAN
+CTRL-FIRED pair3 old-once
+CTRL-FIRED pair3 new-absent-pre
+CTRL-FIRED pair3 new-no-eol
+CTRL-FIRED pair3 new-ascii
+CTRL-FIRED pair3 backslash-survival
+CTRL-FIRED pair3 inline-count
+CTRL-FIRED pair3 inline-balance
+OLD3 at byte 256033 (line 1785), 47 B -> NEW3 62 B, delta +15
+POST 4d65cdfa1000ea3c888b2863c7e5e9cd53739d12 1224169 B (delta +330), lines 6219, CRLF 6219; changed lines [1780, 1783, 1785]
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+escape survival: changed-line command deltas [('\\in', 1), ('\\mathbb', 1), ('\\mathfrak', 1), ('\\mathrm', 2), ('\\mathsf', 4)] == pinned
+MAKE PASS

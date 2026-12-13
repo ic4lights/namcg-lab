@@ -1,0 +1,40 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+PRE    sha1 4ece007146c23cf94897b305ad01dff865b43d6b  1232462 B  CRLF=6268 bareLF=0
+GUARD  two-line anchor unique at PRE line 2507, preceded by the item-165 closer, inside sec:status-B
+PRE    B closer count 10
+PAYLOAD source 6168 B sha1 52ecff1991050e0a3832ee143ea86b1a0d7ffcd7 -> INS 6218 B sha1 993c298bc02de766c5ce90f7d89973e3a2df16d1 CRLF=49
+GUARD  escape survival identical; CTRL fires on one removed backslash
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+GUARD  content pins exactly once (16), each with a firing removal control: heading, N_w, datum-Es, silence, fibre-trace, mixture, cancel-iff, kappa-drops, weighted, no-content, SU-linear, DR, weitz-residue, Q0-only, scope-stationarity, closer
+GUARD  overclaim/forbidden tokens absent (10); CTRL fires on injected "is derived" and on an injected label
+GUARD  one status sentence (Problem~B 1x, PROGRAMME CONDITIONAL 1x)
+PRE   sha1 4ece007146c23cf94897b305ad01dff865b43d6b  1232462 B
+INS   sha1 993c298bc02de766c5ce90f7d89973e3a2df16d1  6218 B  CRLF=49
+POST  sha1 b3644a02936281f291a0c3fc5f34def93d48c5f8  1238680 B
+anchor PRE line 2507, POST line 2556
+payload POST lines 2507-2555
+B closer count PRE 10 -> POST 11
+POST CRLF=6317 bareLF=0
+MAKE207 PASS

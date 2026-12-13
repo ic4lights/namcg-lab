@@ -5621,3 +5621,262 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   scout is NOW DUE; the next target choice must use a fresh scout
   report; the post-125 pathfinder pass refreshes the frontier
   including sme_scout_due.
+
+## 202 - A.map.rank4-symmetry-class-fullness (Problem A) - 2026-12-12
+- Claim: A_{4,12} is not simple (derived algebra span(E_2,E_3), a
+  proper ideal), so the MNO orthogonal-Euler-pair classification does
+  not apply; centre trivial, Der = ad, identity component of Aut
+  inner; fullness of the recorded symmetry class within the
+  bracket-preserving, background-fixing class recorded as an OUTLINED
+  PROGRAM (open step: affinity lemma - every such transformation is of
+  the recorded form X_k -> R_k^l U X_l U^* + c_k), with the time-index
+  scoping (E_2 or E_3) and the all-w_k-equal exception restored.
+- Rounds: 2 (r1 ACCEPT WITH REQUIRED REVISIONS: F-1 blocking overclaim,
+  F-2 scoping; r2 ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS:
+  improving | OPEN: 0/0). Researcher D2 relocated the open step from
+  the r1 snippet's "background-fixing/action-preservation analysis"
+  (already done at appH L1354-1359 for the recorded form) to the
+  affinity lemma; gatekeeper upheld it.
+- Integration ordinal 126: uncommitted (author to commit); integrator
+  backup scratch/integrator-backup/202-r2/chapters/appH-microscopic-proofs.tex.
+  PRE 1ef012cd.../1,210,202 B -> POST 6a4d48af.../1,212,364 B; INS
+  ebf7841b.../2,162 B/32 CRLF insert-only before the two-line
+  Missing-step anchor (PRE L1788; payload POST L1788-1819). build_check
+  PASS (full): 539 pages (537 -> 539, +2 benign end-of-appendix reflow,
+  gatekeeper-adjudicated), overfull 0, undefined/multiply-defined 0,
+  diff --check clean, PDF restored. Closer count 21 -> 22; hygiene
+  unchanged (Status: 11, CRITICAL PATH 12, PROGRAMME CONDITIONAL 61,
+  \label 16, \cite 242). No \cite added (F-5 declined: no bib key).
+- Proved: the Lie-algebra and derivation facts (exact). Bounded: MNO
+  I classification inapplicable (hypothesis class: simple algebras).
+  Restated: flow-uniqueness within the recorded affine form. Open:
+  affinity lemma; rank-5 fixes-background reading (upstream, gating);
+  Y(1 (x) V)Y* maps (L1374); interacting action. Problem A labels
+  untouched (OPEN / CRITICAL PATH for the matrix-derived label /
+  PROGRAMME CONDITIONAL).
+- Milestone: none. Scan: digest + targeted reads; 3(a) next due at
+  ordinal 128; 3(c) did not fire.
+
+## 203 - A.map.rank4-fixes-background-reading (Problem A) - 2026-12-12
+- Claim: "preserve the action and fix the background" (appH L1354) is
+  reading (F) R_k^l U X_l U^* + c_k = X_k - the reading L1357-1359 and
+  L1665 ("compensating shifts") actually use; the R=1 class elements
+  are (1, lambda U_{alpha,n}, ell(-alpha,n,0,0)) with additive group
+  law; the flow element (1, h_P^{it}, c_0 = -2 ell t) fixes the
+  background exactly (the X_0 shift at L1126/L1359 is that of its
+  conjugation part); for the item-202 open step the hypothesis is
+  fixed as T(X) = X, the bracket condition then constraining a
+  background-fixing T only through configurations other than X.
+- Bounded negative: strict reading (S) (affine recorded form, all
+  c_k = 0) leaves no continuous symmetry for the time index on E_2/E_3
+  and only the E_1 rotations when all w_k are equal (irreducibility,
+  L168) - contradicts L1359; says nothing beyond the affine form.
+- Rounds: 2 (r1 ACCEPT WITH REQUIRED REVISIONS: major - sentence 18
+  implied the item-202 bracket hypothesis redundant, clashing with
+  L1810-1811; minor - sentence 21 scope of Y-maps; minor - proposal
+  Step 2 / L168 record; r2 adopted the gatekeeper snippet verbatim ->
+  ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS: improving |
+  OPEN: 0/0).
+- Integration ordinal 127: uncommitted (author to commit); backup
+  scratch/integrator-backup/203-r2/chapters/appH-microscopic-proofs.tex.
+  PRE 6a4d48af.../1,212,364 B -> POST aa442858.../1,217,165 B; INS
+  598788bd.../4,801 B/24 CRLF insert-only before the two-line
+  Missing-step anchor (PRE L1820). build_check PASS: 539 pages
+  (unchanged), overfull 0, undefined/multiply-defined 0, diff --check
+  clean, PDF restored. Line-ending closer count 22 -> 23; hygiene
+  unchanged (Status: 11, CRITICAL PATH 12, PROGRAMME CONDITIONAL 61,
+  \label 16, \cite 242).
+- Open: affinity lemma (now with hypothesis fixed: T(X)=X, full
+  kinetic action, bracket condition off X; route: cubic-term invariance
+  then Der = ad, Aut^0 inner); Y-maps outside the class (L1374);
+  fullness; j_P selection; interacting action; H_D identification;
+  ass:dictionary. Problem A labels untouched (OPEN / CRITICAL PATH for
+  the matrix-derived label / PROGRAMME CONDITIONAL).
+- Milestone: none. Scan: digest + targeted reads; 3(c) did not fire;
+  3(a) full scan DUE at ordinal 128 (next integration's review).
+
+## 204 - A.map.rank4-affinity-lemma (Problem A) - 2026-12-13
+- Claim: BOUNDED NEGATIVE - the item-202 open step (every T with
+  T(X)=X, preserving the kinetic action and the A_{4,12} brackets up
+  to sign, is of the recorded form X_k -> R_k^l U X_l U^* + c_k) is
+  FALSE as stated: configuration-dependent conjugations
+  T_s(Y) = e^{is phi(Y) P_u} Y e^{-is phi(Y) P_u} and configuration-
+  dependent shifts of X_0, X_1 are one-parameter groups of bijections
+  satisfying all three conditions and not of the recorded form.
+  Hypothesis class: (h1) no condition linking T at different
+  configurations; (h2) kinetic action, C=0, no matter; (h3) brackets
+  in span(E_2,E_3); (h4) configuration space admits finite-rank
+  conjugations and scalar shifts. POSITIVE (DERIVED within class P):
+  constant R in O(w), U unitary/antiunitary with U D_0 = D_0, C
+  configuration-independent: T(X)=X + kinetic-action invariance force
+  the recorded form (no bracket condition needed); the cubic term is
+  necessary (point reflection preserves S_2, S_4 but not S_3).
+- Rounds: 2 (r1 ACCEPT WITH REQUIRED REVISIONS: two wording fixes
+  restoring dropped hypotheses; r2 snippet verbatim -> ACCEPT |
+  MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/0).
+  Gatekeeper ruled the item-202 sentence (L1808-1809) consistent - no
+  PRIOR-CLAIM-ERROR.
+- Integration ordinal 128: uncommitted (author to commit); backup
+  scratch/integrator-backup/204-r2/chapters/appH-microscopic-proofs.tex.
+  PRE aa442858.../1,217,165 B -> POST a109bed8.../1,223,839 B; INS
+  029dd5da.../6,674 B/36 CRLF insert-only before the two-line
+  Missing-step anchor (PRE L1844). build_check PASS: 541 pages (539 ->
+  541, +2 benign reflow, gatekeeper-adjudicated), overfull 0,
+  undefined/multiply-defined 0, diff --check clean, PDF restored.
+  Closer count 23 -> 24; hygiene unchanged (Status: 11, CRITICAL PATH
+  12, PROGRAMME CONDITIONAL 61, \label 16, \cite 242).
+- 3(a) FULL SCAN (ordinal 128) discharged as the SPLIT-PASS UNION of
+  four passes (never "one full scan"): main review r1/r2 (appH L15-20,
+  144-171, 1340-1377, 1664-1681, 1786-1851); pass A (29 non-appH files,
+  every line; scratch/gk204-scan/passA-journal.md sha1 248b91dc...);
+  pass B1 (appH L1-14, 21-143, 172-1339, 1378-1663, 1682-1785;
+  passB1-journal.md sha1 9e3350a4...); pass B2 (appH L1852-6183, 85
+  chunks, resumed once after a rate-limit interruption at L5090;
+  passB2-journal.md sha1 56f21c76...). Contradiction candidates: 0.
+  Statuses consistent with ch17. Next 3(a) due at ordinal 133.
+- Follow-up candidate (pass B1, pre-existing, item 201 text): appH
+  L1780/L1785 call odd powers of L_P "trace class"; a nonzero
+  multiplication operator on L^2 is never compact; only integrability
+  is used (L1782), conclusion unaffected. CLAIM-ERROR candidate -
+  route through researcher -> gatekeeper (re-derive first).
+- Open: open step modulo configuration-dependent symmetries
+  (avenue 1: configuration-independence hypothesis covering also the
+  flow-with-shift and E_1 rotations); real-linear class / L1374 Y-map
+  residual; fullness; j_P; H_D; ass:dictionary. Problem A labels
+  untouched (OPEN / CRITICAL PATH for the matrix-derived label /
+  PROGRAMME CONDITIONAL).
+- Milestone: none.
+
+## 205 - Correction of item-201 "trace class" claim (Problem A) - 2026-12-13
+- Claim: the integrated item-201 sentence (appH L1780) "the odd powers
+  L_P^{2k+1} with k>=1 are trace class" is FALSE: no nonzero
+  multiplication operator on K = L^2(C, d^2q) (non-atomic Lebesgue
+  measure) is compact, hence none is trace class or Hilbert-Schmidt;
+  what holds (and all that L1782 uses) is L_P^{2k+1} in L^1(C, d^2q)
+  for k>=1 (L_P = 2Re(1/q) + O(|q|^{-2}) at infinity; integrable log
+  singularities at q=0, q=-1); also "|L_P| ~ 2Re(1/q)" sign mismatch
+  corrected. Three in-place replacements: L1780 (200 -> 501 B), L1783
+  "not trace class" -> "not even integrable functions" (99 -> 113 B),
+  L1785 closer "integrability, trace-class and involution behaviour"
+  (47 -> 62 B). Conclusions of the item-201 paragraph unchanged
+  (no selection; mass symmetry; Apollonius remark; bounded negative).
+- Origin: 3(a) full-scan pass B1 at ordinal 128
+  (scratch/gk204-scan/passB1-journal.md item (d)1).
+- Rounds: 1. Gatekeeper: ACCEPT | MILESTONE: M3 | FLAGS:
+  PRIOR-CLAIM-ERROR | PROGRESS: first | OPEN: 0/0 (error re-derived
+  independently before reading the proposal). Integrated under the
+  author autonomy directive 2026-10-14 item 4 (M3 corrections integrate
+  after ACCEPT; loop continues). AUTHOR NOTE: M3 milestone recorded here.
+- Integration ordinal 129: uncommitted (author to commit); backup
+  scratch/integrator-backup/205-r1/chapters/appH-microscopic-proofs.tex.
+  PRE a109bed8.../1,223,839 B -> POST 4d65cdfa.../1,224,169 B (+330),
+  6219 CRLF lines, only L1780/1783/1785 changed. build_check PASS: 541
+  pages (unchanged), overfull 0, undefined/multiply-defined 0, diff
+  --check clean, PDF restored. Hygiene unchanged (Status: 11, CRITICAL
+  PATH 12, PROGRAMME CONDITIONAL 61, \label 16, \cite 242 - verified
+  pre/post by orchestrator; closer 24).
+- RECORD CORRECTION (reports): the `## 201` block above (and frontier
+  records) saying the odd powers are "trace class" / a "trace-class
+  regulator EXISTS" are superseded by this entry: read "integrable
+  functions (L^1), not trace-class operators".
+- Follow-ups (not integrated): (1) gatekeeper finding 2: L1779 "breaking
+  this invariance requires a kernel mixing the two tensor factors" is
+  imprecise - a product kernel A (x) B with B a non-multiplication
+  Hilbert-Schmidt operator on K also breaks it; amend in the avenue-1
+  package; (2) avenue: every nonzero admissible regulator (L1621) is
+  Hilbert-Schmidt, so nonzero ones break family invariance; open
+  question: a matrix-determined non-multiplication HS operator on K.
+- Milestone: M3. Problem A labels untouched.
+
+## 206 - A.map.rank4-affinity-cfg-independent (Problem A) - 2026-12-13
+- Claim (CONDITIONAL on supplied inputs (A),(G) plus (S)): on the
+  item-204 configurations, with (A) affinity T(X+f) = X + Lf (L
+  real-linear, configuration-independent), (G) gauge covariance
+  L(VfV*) = W L(f) W*, W = UVU*, for V in U_0 with an implementing
+  unitary/antiunitary U, U D_0 = D_0, and (S) kinetic-action
+  invariance: L(a+c)_k = R U a_l U* + mu Tr a_l + M c_l (commutant,
+  hand proof); R^T diag(w) R = diag(w) from S_4 for w NOT of split
+  (2,2) signature (covers (3,1), (1,3), Euclidean); T = T_c + kappa
+  with T_c in the class by the item-204 lemma; T of the recorded form
+  exactly when kappa = 0; kappa != 0 realized (Y_0 -> Y_0 + Tr a_2
+  satisfies all hypotheses incl. brackets). Bracket condition unused.
+- Reduction to class P: achieved only under (A)+(G) and up to kappa -
+  NOT an unconditional reduction (pathfinder post-129 pre-registered
+  switch condition: "bounded or conditional without a reduction to
+  class P" - judged MET in substance: conditional; chain switch due).
+- Rounds: 2 (r1 ACCEPT WITH REQUIRED REVISIONS: two one-clause fixes -
+  class elements restricted to U D_0 = D_0; T'_s affinity qualifiers
+  s, delta, gamma != 0; r2 verbatim + optional F3a/F3b -> ACCEPT |
+  MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/0).
+  r2 pack had a heredoc escape-eating incident in two scripts,
+  repaired; gatekeeper verified 0 control bytes, payload unaffected.
+- Integration ordinal 130: uncommitted (author to commit); backup
+  scratch/integrator-backup/206-r2/chapters/appH-microscopic-proofs.tex.
+  PRE 4d65cdfa.../1,224,169 B -> POST 4ece0071.../1,232,462 B; INS
+  51b44e00.../8,293 B/49 CRLF insert-only before the two-line
+  Missing-step anchor (PRE L1880). build_check PASS: 543 pages (541 ->
+  543, benign reflow, gatekeeper-adjudicated), overfull 0,
+  undefined/multiply-defined 0, diff --check clean, PDF restored.
+  Closer 24 -> 25; hygiene unchanged (Status: 11, CRITICAL PATH 12,
+  PROGRAMME CONDITIONAL 61, \label 16, \cite 242).
+- Open (ranked): implementability of an abstract U_0-automorphism as
+  Ad U; scalar sector kappa (translation quotient / finite-rank
+  preservation); affinity from scaling/smoothness; non-gauge-covariant
+  real-linear maps; item-202 open step, fullness, j_P, H_D,
+  ass:dictionary. Problem A labels untouched.
+- Milestone: none. Cadence: fifth integration since scout
+  sme-scout-20261212-1803 -> SME SCOUT DUE; 3(a) next at ordinal 133.
+
+## 207 - B.nonblock-h2-kx-sector-mixture (Problem B) - 2026-12-13
+- CHAIN SWITCH: first package on Problem B (chain 3) after the
+  pre-registered Problem-A switch condition was met at ## 206; SME
+  scout reports/sme-scout-20261213-0239.md (five-integration cadence
+  discharged; route 1 for A implementability deferred, route 2 used as
+  context only - nothing imported).
+- Claim (PROGRAMME-CONDITIONAL on the item-165 class: Poisson limit,
+  Gaussian order, one loop, alpha=1, block class, first order in t on
+  Sigma, endomorphism part only): Dirac identity tr(beta beta) =
+  1/2 tr(BB) for every bivector (the weighted split sum_i w_i tr E_i =
+  N_tot E_s + kappa_X tr(BB) is RECORDED structure, content-dependence
+  paragraph); D[E_s] = -4F'(0)F(0)^-3 delta a, D[X] = D[tr BB] = 0,
+  dependence on Q only through Q(0) (data coincide with the Poisson
+  constant-rescaling path - the "Poisson only at t=0" hazard is
+  removed for these quantities); the -16 vs -4 spread is exactly the
+  fibre trace 4; mixture theorem: a tr E_v + c E_s cancels the datum
+  iff c = -4a, so kappa_X is invisible to the first-order datum;
+  replica-weighted datum -4 N_tot F'F^-3 delta a, nonzero for n_D = 0
+  (N_tot = 0 iff N_s + 2 = 4 n_D, also removing the area term); the
+  recorded Susskind-Uglum equality (order L_UV^2, endomorphism-free) is
+  linear in weights and selects no combination; constant-Q path:
+  D[E_s] = 1/4 D[R_G], Weitzenboeck residue -2b^2 Q'(0) F(0)^-2.
+- Bounded no-go (exact class): real-linear mixtures of the recorded
+  endomorphism insertions, first order, block-diagonal radial paths
+  about block backgrounds, at Sigma. Gatekeeper routing judgement:
+  mostly a sharpening/widening of the item-165 negative; not
+  derivation-grade input for the B Missing step; redirects the kappa_X
+  search to mixed-component directions.
+- Rounds: 2 (r1 ACCEPT WITH REQUIRED REVISIONS: M1 major - new symbol
+  N_w duplicated recorded N_tot, novelty overstated; m1-m3 wording;
+  r2 snippet verbatim -> ACCEPT | MILESTONE: none | FLAGS: none |
+  PROGRESS: improving | OPEN: 0/0). r2 gatekeeper review interrupted
+  once by a rate limit and resumed from its journal.
+- Integration ordinal 131: uncommitted (author to commit); backup
+  scratch/integrator-backup/207-r2/chapters/appH-microscopic-proofs.tex.
+  PRE 4ece0071.../1,232,462 B -> POST 123cd0ce.../1,238,980 B; INS
+  597cb94f.../6,518 B/48 CRLF insert-only before the two-line "Nearest
+  published statements ..." anchor (PRE L2507), directly after the
+  item-165 paragraph. build_check PASS: 545 pages (543 -> 545, benign
+  reflow), overfull 0, undefined/multiply-defined 0, diff --check
+  clean, PDF restored. B closer 10 -> 11; A closer 25 unchanged;
+  hygiene: Status: 11, CRITICAL PATH 12, PROGRAMME CONDITIONAL 61 -> 62
+  (the +1 is the token inside the new B closer sentence; orchestrator
+  verified payload count = 1; NOT a label change), \label 16, \cite
+  242.
+- Open (ranked): B.nonblock-h2-mixed-firstvar (only place kappa_X can
+  carry a first-order Sigma datum); complete log-order Sigma functional
+  on the constant-Q path (incl. conical delta of R_G); Dirac log-order
+  weights per gluing (gated on A / Assumption EE); second order in t.
+  Problem B labels untouched (OPEN / CRITICAL PATH / PROGRAMME
+  CONDITIONAL).
+- Milestone: none. Scout cadence 1/5 (ordinal 131); 3(a) full scan
+  next due at ordinal 133.

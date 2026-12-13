@@ -1,0 +1,32 @@
+A1 e^{iL} X_k e^{-iL} - X_k = shifts (general Lambda)          OK
+A2 U_{a,n} X_0 U^-1 = X_0 + ell alpha                          OK
+A3 U_{a,n} X_1 U^-1 = X_1 - ell n                              OK
+A4 U_{a,n} commutes with X_2, X_3                              OK
+A5 printed form U^-1 X_0 U = X_0 - ell a, U^-1 X_1 U = X_1 + ell n OK
+A6 flow (alpha=2t, n=0): Ad h^{it} X_0 = X_0 + 2 ell t (L1126) OK
+TOOTH A6 on wrong data (claimed shift -2 ell t)                FIRED
+A7 h_P^{it} = (2pi)^{-2it} U_{2t,0} (L1124)                    OK
+B1 (1, U_{a,n}, c=ell(-a,n,0,0)) fixes every X_k exactly       OK
+B2 flow element (1, h^{it}, c_0=-2 ell t) fixes the background OK
+B3 strict reading c=0: flow leaves residual 2 ell t on X_0 only OK
+TOOTH B2 with sign-flipped c_0=+2 ell t                        FIRED
+TOOTH B2 with c=0 (strict reading S)                           FIRED
+TOOTH B1 with c_1 sign flipped                                 FIRED
+B4 sweep alpha in [-5,3], ell in {0.3,1,2.7}, n in -4..4       OK
+C1 (S): r d_r Lambda = 0 and d_theta Lambda = 0 => Lambda const (no continuous U) OK
+C2 (F): r d_r Lambda = alpha => Lambda = alpha ln r + const (one real parameter) OK
+D1 A_{4,12}: c_2 = c_3 = 0, c_0 and c_1 free                   OK
+TOOTH D1 on abelian algebra (wrong structure constants)        FIRED
+E1 T_{a1,n1} o T_{a2,n2} fixes the background; c additive      OK
+F1 T(B + a) - T(B) = U a U*  (c drops out of the fluctuation action) OK
+F2 S_2 at T(B) of U a U* = S_2 at B of a, scalar c (36 cases)  OK
+TOOTH F2 with non-scalar shifts C_k                            FIRED
+G1 [KAK, KBK] = -i KCK for complex conjugation K               OK
+TOOTH G1 claimed +i (wrong sign)                               FIRED
+H1 rotation fixes X_0, X_1 and rotates (X_2, X_3); c = 0 needed OK
+I1 T(X+a)=X+a^T fixes X; brackets hold at T(X)=X               OK
+I2 off the background T breaks the brackets (20 random g; min residual > 1e-3) OK
+TOOTH I2 with L = identity (bracket-preserving)                FIRED
+----------------------------------------------------------------------
+FAILURES: 0 []
+VERIFY203-R2 PASS

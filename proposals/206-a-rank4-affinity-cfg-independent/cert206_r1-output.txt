@@ -1,0 +1,26 @@
+compile certificate (cert206r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+bef10bad49785b348fa6f4193da05b06b174c7fa chapters/appH-microscopic-proofs.tex (1232191 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 543 pages, 3907095 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+probe Affine gauge-covariant transformations of the ra 1
+probe two properties that do not refer to the recorded 1
+probe excluded by the first property                   1
+probe is not gauge covariant, since                    1
+probe Hence there are real constant matrices           1
+probe which is the Jacobi identity                     1
+probe That pattern violates the first Bianchi identity 1
+probe have different inertia                           1
+probe The shift is not excluded by the three condition 1
+probe They do not treat gauge-covariant maps whose aut 1
+probe and close nothing in Problem A.                  25
+negative probes: {'the open step holds': 0, 'proves the open step': 0, 'is therefore the full symmetry group': 0, 'fullness is proved': 0} | negative-probe controls fired: {'the open step holds': True, 'proves the open step': True, 'is therefore the full symmetry group': True, 'fullness is proved': True} | pdf text bytes: 1342064
+closer count (PDF): 25 | source count: 25
+kit ok -> True
+scratch removed: True
+CERT206-R1 PASS

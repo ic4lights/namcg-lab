@@ -1,0 +1,7 @@
+counts: {'N1': 96, 'N1ctl': 96, 'N2': 144, 'N2ctl': 48, 'lin': 12, 'struct': 1, 'cov': 96, 's3': 48, 'split': 192, 'witness': 48, 'lemma': 96, 'refl': 48}
+harness control fires: True
+N1 (field-dependent conjugation): T(X)=X, S preserved, residual covariant, group, non-affine
+N2 (field-dependent e0/e1 shift): T(X)=X, S preserved, residual invariant, invertible, non-affine; delta=e2 control breaks residual
+P: covariance dS_X(RUaU*)=dS_{X'}(a); S3 formula; two-component split; witness; lemma <=> scalar D
+R: point reflection keeps S2,S4, flips S3
+VERIFY204-R1 PASS

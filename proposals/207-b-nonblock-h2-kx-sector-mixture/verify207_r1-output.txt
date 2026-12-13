@@ -1,0 +1,59 @@
+V0 jet machinery
+  ok: jet inverse: p * inv(p) == 1 exactly
+  control FIRED: inverse check bites on a wrong inverse
+  ok: tr(gamma^{mn} gamma^{ab}) = -4(d^{ma}d^{nb} - d^{mb}d^{na}) (explicit Euclidean gammas)
+  control FIRED: gamma trace check bites on the opposite sign
+V1 general jets on the block-diagonal path
+  ok: delta a = d/dt sqrt(G_Sigma) = -2 Q(0) b^2
+  ok: rho_t has no first-order term (exact: rho_t = F b (1 - t^2 Q^2))
+  ok: D[E_s] = -4 F1 F0^-3 delta a  (item-165 scalar value, re-derived)
+  control FIRED: scalar coefficient -16 rejected
+  ok: D[tr(B_s B^s)] = 0 and D[X] = 0 (X channel first-order silent on Sigma)
+  ok: tr(B_s B^s) = -X at t = 0 on Sigma (recorded fibre identity)
+  control FIRED: fibre identity check bites on the sign +X
+  ok: tr B^sigma = 0 identically (jet level)
+  ok: tr E_v (direct from E = nabla w + w w) = 4 E_s + tr(B B), orders t^0 and t^1
+  control FIRED: decomposition check bites on 4E_s - tr(BB)
+  ok: D[tr E_v] = -16 F1 F0^-3 delta a (item-165 connection value, re-derived directly)
+  ok: D[tr E_v] = 4 D[E_s]: the -16 vs -4 spread is the fibre trace 4
+  control FIRED: fibre-trace check bites (ratio 1 rejected)
+  ok: tr(beta_s beta^s) = 1/2 tr(B_s B^s), orders t^0, t^1 (spinor lift)
+  control FIRED: spinor-lift check bites on -1/2
+  ok: D[E_s] has no Q'(0) dependence
+  ok: D[tr(BB)] has no Q'(0) dependence
+  ok: D[tr E_v] has no Q'(0) dependence
+  time 1.5s
+V2 mixtures and replica weights
+  ok: D[a tr E_v + c E_s] = -4(4a + c) F1 F0^-3 delta a
+  ok: for F1, q0, b0 != 0 the datum cancels iff c = -4a (the pure tr(BB) channel)
+  control FIRED: cancellation check bites on c = -16a
+  ok: weighted datum = -4 N_w F1 F0^-3 delta a, N_w = N_s + 2 - 4 n_D
+  ok: n_D = 0, N_s in {0,1,6,13}: sum_s w_s tr E_s = N_tot E_s + kappa_X tr(BB), kappa_X = 1 (t^0, t^1)
+  ok: the weighted datum depends on n_D only through N_w (kappa_X drops out)
+  ok: (N_s, n_D) = (6, 2): N_w = 0 = kappa_X, weighted datum 0
+  ok: n_D = 0: weighted datum nonzero for N_s = 0..39 (N_tot >= 2)
+  control FIRED: content check bites: (6,1) gives a nonzero datum
+V3 Ricci scalar of G and the Weitzenboeck split
+  ok: D[R_G] = 8 b^2 (F0 Q'(0) + 4 F1 Q(0)) F0^-3
+  ok: Q'(0) = 0: D[E_s] = (1/4) D[R_G]
+  control FIRED: the equality fails for Q'(0) != 0 (q1 tooth)
+  ok: Weitzenboeck identity E_s = R_G/4 + TT/16 + TT'/8 at t = 0 on Sigma
+  ok: first-order Weitzenboeck residue = -2 b^2 Q'(0) F0^-2 (vanishes iff Q'(0) = 0)
+  ok: D[TT] = D[TT'] = 0, TT = X at t = 0
+  control FIRED: Weitzenboeck check bites when the TT' term is dropped
+  ok: Ricci routine: conformally flat R = -6 h^-3 Lap h
+  control FIRED: Ricci validation bites on +6
+V4 Poisson members of the path (Schouten bracket, accurate to x-degree 1)
+  ok: Q'(0) = 0: Schouten bracket vanishes through x-degree 1 at orders t^0, t^1
+  ok: Q'(0) != 0: nonzero Schouten components, each proportional to Q'(0): ['-2*q1/(F0*b0)', '2*q1/(F0*b0)']
+  control FIRED: Schouten probe alive (non-Poisson direction detected)
+V5 teeth outside the class (the silence of the X channel is class-specific)
+  control FIRED: non-radial F (F += x1/3): D[X] = -8*b0**2*q0/(9*F0**4), D[tr BB] = 8*b0**2*q0/(9*F0**4) (nonzero: probe has teeth)
+  control FIRED: Q depending on x3 (Q += x3/5): D[X] = -4*b3/(5*b0), D[tr BB] = 4*b3/(5*b0) (nonzero: probe has teeth)
+SUMMARY
+  D[E_s]   = 8*F1*b0**2*q0/F0**3
+  D[trE_v] = 32*F1*b0**2*q0/F0**3 | D[trBB] = 0 | D[X] = 0
+  D[R_G]   = 8*b0**2*(F0*q1 + 4*F1*q0)/F0**3 | Weitzenboeck residue = -2*b0**2*q1/F0**2
+  weighted = 8*F1*b0**2*q0*(N_s - 4*n_D + 2)/F0**3
+CONTROLS fired=15 dead=0
+VERIFY207 PASS (PASS=30 FAIL=0) time 3.9s

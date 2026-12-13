@@ -1,0 +1,14 @@
+- r2 start: PRE pin verified 1ef012cd/1210202; read review-r1
+- payload_src_r2.tex written (snippet + all-equal exception + accurate open step)
+- make202_r2 rc=0: INS ebf7841b/2162/32 CRLF, POST 6a4d48af/1212364
+- verify202_r2 written+run
+- test_pins_r2 ALL PINS VERIFIED; cert202_r2 written
+- cert run start
+- cert r2 first run FAIL only on hard-coded 537; baseline 537 PASS; diag: post p523 overflow 313ch + p524 openright blank => 539; verdict pin updated
+- cert202_r2 PASS 539pp 0 overfull closer 22; F-3 control printed
+- proposal part1 written
+- proposal part2 written
+- line refs corrected to L1354-1359
+- proposal part4 written
+- proposal-r2.md assembled
+- done: proposal-r2 fd5178b2/21160; r1 files untouched (git status clean apart from new files)

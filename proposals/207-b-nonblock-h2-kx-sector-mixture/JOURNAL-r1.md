@@ -1,0 +1,8 @@
+- r1 start: PRE appH sha1 4ece0071 1232462 B verified
+- read: appH B ledger L1938-1974, 165 par L2500-2505, cone/contact L2039-2058, conn-sector def L4650-4672, locality L2479-2489, ch17 L121-136/664/707, scout Route1+S5, 165 reviews; key observation: -16 = 4 x (-4) = fibre trace; X channel first-order silent (165 S2)
+- jets: D[area]=-2q0b0^2, D[Es]=8F1b0^2q0/F0^3, D[trBB]=D[X]=0, D[trEv direct]=32..., identity exact; ~1s runtime (jet207/geom207)
+- D[sqrtGS R_G]=8b0^2(F0 q1+4F1 q0)/F0^3: at q1=0 (Poisson members) D[E_s]=1/4 D[R_G]; q1-residue -2b0^2 q1/F0^2 (non-Poisson) -> test Weitzenbock split
+- verify207_r1 PASS=30 ctl 15/0; fd207_r1 PASS worst 4e-28 + off-class ctl. Next: payload
+- payload+make PASS: INS 6218 B sha1 993c298b, POST b3644a02 1238680 B; running certs
+- proposal-r1.md assembled (35,423 B); parts removed
+- r1 complete: verify PASS 30/15ctl, fd PASS, make PASS, cert pre 543p / post 545p 0 overfull 0 undef, testpins PASS

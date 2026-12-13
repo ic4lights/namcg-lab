@@ -1,0 +1,48 @@
+\paragraph{Sector mixtures of the first-order \(\Sigma\)-data and the weight \(\kappa_X\) (conditional; not closure).}
+Keep the setting, the block class and the path \(f_t=F(1+tQ)\), \(b_t=b(1-tQ)\) of the preceding paragraph, write \(\delta a=\partial_t\sqrt{G_\Sigma}|_{t=0}=-2Qb^2\), and for a density \(\mathcal E\) on \(\Sigma\) write \(\mathsf D[\mathcal E]=\partial_t[\sqrt{G_\Sigma}\,\mathcal E]|_{t=0}\).
+
+\emph{Two channels.} For every bivector, \(\operatorname{tr}\mathcal B_\sigma=0\) and \(E=\nabla_\sigma\omega^\sigma+\omega_\sigma\omega^\sigma\) give
+\[
+  \operatorname{tr}E_v=4E_s+\operatorname{tr}(B_\sigma B^\sigma),\qquad
+  \operatorname{tr}E_f=4E_s+\operatorname{tr}(\beta_\sigma\beta^\sigma),\qquad
+  \operatorname{tr}(\beta_\sigma\beta^\sigma)=\tfrac12\operatorname{tr}(B_\sigma B^\sigma),
+\]
+with \(\beta_\sigma\) the spinor lift of the paragraph on fermionic content; the last identity follows from
+\[
+  \operatorname{tr}(\gamma^{\mu\nu}\gamma^{\alpha\beta})=-4\bigl(\delta^{\mu\alpha}\delta^{\nu\beta}-\delta^{\mu\beta}\delta^{\nu\alpha}\bigr).
+\]
+The three identities also hold where the path is not Poisson. With the weights of the paragraph on the replica cone coefficient and of the paragraph on fermionic content (scalars \(1\), connection sector \(1\), ghosts \(-2\) with the endomorphism \(E_s\), Dirac fields \(-1\)),
+\[
+  \sum_iw_i\operatorname{tr}E_i=N_wE_s+\kappa_X\operatorname{tr}(B_\sigma B^\sigma),\qquad
+  N_w=\sum_iw_i\operatorname{tr}\mathbb I_i=N_s+2-4n_D,
+\]
+with \(\kappa_X=1-\tfrac12n_D\) the coefficient of \(\rho^2X\), since \(\operatorname{tr}(B_\sigma B^\sigma)=-X\) at Poisson bivectors.
+
+\emph{First-order data.} Exact arithmetic over general two-jets of \(F\), \(Q\) and \(b\), with an independent finite-difference check on non-polynomial profiles, gives on \(\Sigma\)
+\[
+  \mathsf D[E_s]=-4F'(0)F(0)^{-3}\,\delta a,\qquad
+  \mathsf D[\operatorname{tr}(B_\sigma B^\sigma)]=\mathsf D[X]=0 ,
+\]
+so that \(\mathsf D[\operatorname{tr}E_v]\) and \(\mathsf D[\operatorname{tr}E_f]\) both equal \(4\,\mathsf D[E_s]\). The coefficients \(-16F'(0)F(0)^{-3}\) and \(-4F'(0)F(0)^{-3}\) of the preceding paragraph therefore differ by the fibre trace \(4\): per fibre component the scalar, connection, ghost and Dirac sectors carry the same datum. The reason is a scaling. On \(\Sigma\) the path rescales \(b\) by the constant \(1-tQ(0)\), under which \(\sqrt{G_\Sigma}\,X\) is invariant, while the \((1,2)\)-derivatives of \(\Theta\) vanish at the centre of the radial profile; the datum comes from the factor \(f_t^{-2}\) of the \((1,2)\)-block of \(G^{-1}\) in \(\Box_G\ln\rho\). These data depend on \(Q\) only through \(Q(0)\). They therefore coincide with those of the path with constant \(Q\), along which \(f_t\) and \(b_t\) keep their separate variables and the bivector is Poisson for all \(t\).
+
+\emph{Mixtures.} For real \(a\) and \(c\),
+\[
+  \mathsf D[a\operatorname{tr}E_v+cE_s]=-4(4a+c)F'(0)F(0)^{-3}\,\delta a ,
+\]
+so for \(F'(0)\neq0\) a combination cancels the first-order datum if and only if \(c=-4a\), that is, if and only if it is a multiple of \(\operatorname{tr}(B_\sigma B^\sigma)\), the channel weighted by \(\kappa_X\). The weight \(\kappa_X\) therefore enters the first-order datum of no combination, and for any combination the datum is fixed by its coefficient of \(E_s\). For the weighted sum above
+\[
+  \mathsf D\Bigl[\sum_iw_i\operatorname{tr}E_i\Bigr]=-4N_wF'(0)F(0)^{-3}\,\delta a .
+\]
+For \(n_D=0\) one has \(N_w=N_{\mathrm{tot}}=N_s+2\geq2\), and the weighted datum vanishes for no content. A combination with the weights of the replica functional cancels it only if \(N_w=0\); with a common proper-time limit this also removes the area term of the paragraph on the replica cone coefficient, which is proportional to \(\sum_iw_i\operatorname{tr}\mathbb I_i\). The value \(N_w=0\) occurs at \((N_s,n_D)=(6,2)\), where also \(\kappa_X=0\). The equality of the entropy and induced coefficients recorded in that paragraph holds for each sector separately, with vanishing contact terms, so it is linear in the weights and selects no other combination.
+
+\emph{Curvature reading.} The same arithmetic gives
+\[
+  \mathsf D[R_G]=8b^2\bigl(F(0)Q'(0)+4F'(0)Q(0)\bigr)F(0)^{-3},
+\]
+so on the path with constant \(Q\) one has \(\mathsf D[E_s]=\tfrac14\mathsf D[R_G]\), and the first-order datum of the weighted sum is \(\tfrac14N_w\mathsf D[R_G]\), a quantity of the metric \(G\) alone. This is the Weitzenb\"ock identity quoted in the paragraph on the replica cone coefficient,
+\[
+  E_s=\tfrac14R_G+\tfrac1{16}T_{\lambda\mu\nu}T^{\lambda\mu\nu}+\tfrac18T_{\lambda\mu\nu}T^{\mu\lambda\nu},
+\]
+which holds on \(\Sigma\) at \(t=0\) and whose two torsion terms have vanishing first-order data, as \(X\) does. For \(Q'(0)\neq0\) the first-order datum of the difference of its two sides is \(-2b^2Q'(0)F(0)^{-2}\), the contribution of the direction that is not Poisson. With the coframe torsion as independent variable, where the scalar operator has \(Q_s=\tfrac14\), the smooth endomorphism \(E_s-\tfrac14R_G\) therefore has vanishing first-order datum on the path with constant \(Q\), and the datum sits in the curvature term that carries the contact term.
+
+These statements are for the Poisson limit, the Gaussian order, one loop, \(\alpha=1\), the block class, first order in \(t\) on \(\Sigma\) along the path of the preceding paragraph, and the endomorphism part of the \(\Sigma\)-data; the statements about the replica weights are for \(n_D=0\), because for Dirac fields the coefficient with which \(\operatorname{tr}E_f\) enters depends on the gluing of the paragraph on fermion replica gluing. They do not treat the other terms of the logarithmic coefficient (curvature of \(\Sigma\), bundle curvature, edge and holonomy terms), the treatment of the conical delta of \(R_G\) at the logarithmic order, mixed-component directions, second order in \(t\), the Lorentzian section or the emergent metric; they do not decide which combinations other than those of the replica functional are admissible, and they say nothing about stationarity of \(S_D\). Problem~B remains open and PROGRAMME CONDITIONAL.

@@ -1,0 +1,102 @@
+== V1 commutant of the conjugation action
+PASS V1 n=3 seed=7 commutant dim 2 == 2 (id, Tr(.)1)
+PASS V1 n=3 seed=7 id and A->Tr(A)1 commute with every Ad V
+PASS V1-TEETH n=3 seed=7 diagonal-only commutant dim 15 > 2
+PASS V1 n=3 seed=7 stabilizer commutant {r P_u + d(1-P_u)} dim 2 == 2
+PASS V1-TEETH n=3 seed=7 one diagonal stabilizer element leaves dim 3 > 2
+PASS V1 n=3 seed=8 commutant dim 2 == 2 (id, Tr(.)1)
+PASS V1 n=3 seed=8 id and A->Tr(A)1 commute with every Ad V
+PASS V1-TEETH n=3 seed=8 diagonal-only commutant dim 15 > 2
+PASS V1 n=3 seed=8 stabilizer commutant {r P_u + d(1-P_u)} dim 2 == 2
+PASS V1-TEETH n=3 seed=8 one diagonal stabilizer element leaves dim 3 > 2
+PASS V1 n=6 seed=7 commutant dim 2 == 2 (id, Tr(.)1)
+PASS V1 n=6 seed=7 id and A->Tr(A)1 commute with every Ad V
+PASS V1-TEETH n=6 seed=7 diagonal-only commutant dim 66 > 2
+PASS V1 n=6 seed=7 stabilizer commutant {r P_u + d(1-P_u)} dim 2 == 2
+PASS V1-TEETH n=6 seed=7 one diagonal stabilizer element leaves dim 6 > 2
+PASS V1 n=6 seed=8 commutant dim 2 == 2 (id, Tr(.)1)
+PASS V1 n=6 seed=8 id and A->Tr(A)1 commute with every Ad V
+PASS V1-TEETH n=6 seed=8 diagonal-only commutant dim 66 > 2
+PASS V1 n=6 seed=8 stabilizer commutant {r P_u + d(1-P_u)} dim 2 == 2
+PASS V1-TEETH n=6 seed=8 one diagonal stabilizer element leaves dim 6 > 2
+== V2 quartic-term coefficient extraction
+PASS V2 n=3 seed=7 rank of the 21 functionals = 20 == 20
+PASS V2 n=3 seed=7 the single relation is the Jacobi pattern (|cos| = 1.000000000000)
+PASS V2 n=3 seed=8 rank of the 21 functionals = 20 == 20
+PASS V2 n=3 seed=8 the single relation is the Jacobi pattern (|cos| = 1.000000000000)
+PASS V2 n=6 seed=7 rank of the 21 functionals = 20 == 20
+PASS V2 n=6 seed=7 the single relation is the Jacobi pattern (|cos| = 1.000000000000)
+PASS V2 n=6 seed=8 rank of the 21 functionals = 20 == 20
+PASS V2 n=6 seed=8 the single relation is the Jacobi pattern (|cos| = 1.000000000000)
+PASS V2-TEETH n=3 commuting (diagonal) samples give rank 0 < 20
+PASS V2-TEETH n=3 sign-flipped pattern is not the relation (|cos| = 0.3333)
+PASS V2-TEETH n=6 commuting (diagonal) samples give rank 0 < 20
+PASS V2-TEETH n=6 sign-flipped pattern is not the relation (|cos| = 0.3333)
+PASS V2 the Jacobi pattern violates Bianchi (cyclic sum 3)
+PASS V2 seed=7 Lambda^2 G of a random symmetric G satisfies Bianchi
+PASS V2-TEETH seed=7 non-symmetric G violates Bianchi
+PASS V2 seed=8 Lambda^2 G of a random symmetric G satisfies Bianchi
+PASS V2-TEETH seed=8 non-symmetric G violates Bianchi
+== V3 Lambda^2 G = Lambda^2 eta forces G = +-eta (symbolic)
+PASS V3 w=(1, 1, -1, 1): solutions of Lambda^2 G = Lambda^2 eta are exactly G = +eta, -eta (2 found)
+PASS V3-TEETH w=(1, 1, -1, 1): Lambda^2 G = 4 Lambda^2 eta gives G = +-2 eta (the solver sees the scale)
+PASS V3 w=(1, 1, 1, 1): solutions of Lambda^2 G = Lambda^2 eta are exactly G = +eta, -eta (2 found)
+PASS V3-TEETH w=(1, 1, 1, 1): Lambda^2 G = 4 Lambda^2 eta gives G = +-2 eta (the solver sees the scale)
+PASS V3 w=(-1, -1, 1, -1): solutions of Lambda^2 G = Lambda^2 eta are exactly G = +eta, -eta (2 found)
+PASS V3-TEETH w=(-1, -1, 1, -1): Lambda^2 G = 4 Lambda^2 eta gives G = +-2 eta (the solver sees the scale)
+== V4 Sylvester: R^T eta R = -eta has no real solution
+PASS V4 w=(1, 1, -1, 1) inertia (3,1) differs from that of -eta (1,3)
+PASS V4 w=(1, 1, 1, 1) inertia (4,0) differs from that of -eta (0,4)
+PASS V4-TEETH split signature (2,2) would admit R^T eta R = -eta (label swap), so the step needs w not split
+PASS V4-TEETH explicit anti-isometry for (2,2)
+== V5 quartic term under b -> R (x) Ad U b
+PASS V5 n=3 seed=7 w=(1, 1, -1, 1) R in O(w)
+PASS V5 n=3 seed=7 w=(1, 1, -1, 1) anti=False Q invariant (diff -2.27e-13)
+PASS V5 n=3 seed=7 w=(1, 1, -1, 1) anti=True Q invariant (diff -1.28e-13)
+PASS V5 n=3 seed=7 w=(1, 1, -1, 1) Q(Rb) = 2 sum Lambda^2G Tr(CC)
+PASS V5-TEETH n=3 seed=7 w=(1, 1, -1, 1) rescaled R breaks Q (diff -2.535e+01)
+PASS V5-TEETH n=3 seed=7 w=(1, 1, -1, 1) wrong-signature R breaks Q (diff -5.148e+02)
+PASS V5 n=3 seed=7 w=(1, 1, 1, 1) R in O(w)
+PASS V5 n=3 seed=7 w=(1, 1, 1, 1) anti=False Q invariant (diff 3.41e-13)
+PASS V5 n=3 seed=7 w=(1, 1, 1, 1) anti=True Q invariant (diff 3.41e-13)
+PASS V5 n=3 seed=7 w=(1, 1, 1, 1) Q(Rb) = 2 sum Lambda^2G Tr(CC)
+PASS V5-TEETH n=3 seed=7 w=(1, 1, 1, 1) rescaled R breaks Q (diff -2.150e+02)
+PASS V5-TEETH n=3 seed=7 w=(1, 1, 1, 1) wrong-signature R breaks Q (diff -2.040e+04)
+PASS V5 n=3 seed=8 w=(1, 1, -1, 1) R in O(w)
+PASS V5 n=3 seed=8 w=(1, 1, -1, 1) anti=False Q invariant (diff 1.09e-12)
+PASS V5 n=3 seed=8 w=(1, 1, -1, 1) anti=True Q invariant (diff 1.42e-12)
+PASS V5 n=3 seed=8 w=(1, 1, -1, 1) Q(Rb) = 2 sum Lambda^2G Tr(CC)
+PASS V5-TEETH n=3 seed=8 w=(1, 1, -1, 1) rescaled R breaks Q (diff -7.081e+01)
+PASS V5-TEETH n=3 seed=8 w=(1, 1, -1, 1) wrong-signature R breaks Q (diff 1.073e+02)
+PASS V5 n=3 seed=8 w=(1, 1, 1, 1) R in O(w)
+PASS V5 n=3 seed=8 w=(1, 1, 1, 1) anti=False Q invariant (diff -5.68e-14)
+PASS V5 n=3 seed=8 w=(1, 1, 1, 1) anti=True Q invariant (diff 2.27e-13)
+PASS V5 n=3 seed=8 w=(1, 1, 1, 1) Q(Rb) = 2 sum Lambda^2G Tr(CC)
+PASS V5-TEETH n=3 seed=8 w=(1, 1, 1, 1) rescaled R breaks Q (diff -1.365e+02)
+PASS V5-TEETH n=3 seed=8 w=(1, 1, 1, 1) wrong-signature R breaks Q (diff -1.692e+02)
+PASS V5 n=6 seed=7 w=(1, 1, -1, 1) R in O(w)
+PASS V5 n=6 seed=7 w=(1, 1, -1, 1) anti=False Q invariant (diff 6.54e-12)
+PASS V5 n=6 seed=7 w=(1, 1, -1, 1) anti=True Q invariant (diff 8.13e-12)
+PASS V5 n=6 seed=7 w=(1, 1, -1, 1) Q(Rb) = 2 sum Lambda^2G Tr(CC)
+PASS V5-TEETH n=6 seed=7 w=(1, 1, -1, 1) rescaled R breaks Q (diff -3.039e+02)
+PASS V5-TEETH n=6 seed=7 w=(1, 1, -1, 1) wrong-signature R breaks Q (diff 2.637e+01)
+PASS V5 n=6 seed=7 w=(1, 1, 1, 1) R in O(w)
+PASS V5 n=6 seed=7 w=(1, 1, 1, 1) anti=False Q invariant (diff 2.46e-11)
+PASS V5 n=6 seed=7 w=(1, 1, 1, 1) anti=True Q invariant (diff 2.55e-11)
+PASS V5 n=6 seed=7 w=(1, 1, 1, 1) Q(Rb) = 2 sum Lambda^2G Tr(CC)
+PASS V5-TEETH n=6 seed=7 w=(1, 1, 1, 1) rescaled R breaks Q (diff -1.081e+03)
+PASS V5-TEETH n=6 seed=7 w=(1, 1, 1, 1) wrong-signature R breaks Q (diff -3.731e+04)
+PASS V5 n=6 seed=8 w=(1, 1, -1, 1) R in O(w)
+PASS V5 n=6 seed=8 w=(1, 1, -1, 1) anti=False Q invariant (diff 5.96e-11)
+PASS V5 n=6 seed=8 w=(1, 1, -1, 1) anti=True Q invariant (diff 6.50e-11)
+PASS V5 n=6 seed=8 w=(1, 1, -1, 1) Q(Rb) = 2 sum Lambda^2G Tr(CC)
+PASS V5-TEETH n=6 seed=8 w=(1, 1, -1, 1) rescaled R breaks Q (diff -5.162e+02)
+PASS V5-TEETH n=6 seed=8 w=(1, 1, -1, 1) wrong-signature R breaks Q (diff 8.565e+02)
+PASS V5 n=6 seed=8 w=(1, 1, 1, 1) R in O(w)
+PASS V5 n=6 seed=8 w=(1, 1, 1, 1) anti=False Q invariant (diff 3.00e-11)
+PASS V5 n=6 seed=8 w=(1, 1, 1, 1) anti=True Q invariant (diff 2.64e-11)
+PASS V5 n=6 seed=8 w=(1, 1, 1, 1) Q(Rb) = 2 sum Lambda^2G Tr(CC)
+PASS V5-TEETH n=6 seed=8 w=(1, 1, 1, 1) rescaled R breaks Q (diff -1.196e+03)
+PASS V5-TEETH n=6 seed=8 w=(1, 1, 1, 1) wrong-signature R breaks Q (diff -8.494e+04)
+SUMMARY: 0 failures
+VERIFY206-R1 PASS

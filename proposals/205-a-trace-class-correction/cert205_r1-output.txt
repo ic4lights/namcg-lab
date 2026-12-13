@@ -1,0 +1,21 @@
+compile certificate (c205): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+4d65cdfa1000ea3c888b2863c7e5e9cd53739d12 chapters/appH-microscopic-proofs.tex (1224169 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 541 pages, 3894925 bytes
+probe 'are integrable functions': 1
+probe 'no nonzero multiplication operator on': 1
+probe 'are not even integrable functions': 1
+probe 'with their integrability, trace-class and involution behaviour': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+absent-probe 'are trace class, because': 0
+absent-probe 'are not trace class;': 0
+absent-probe 'with their trace-class and involution': 0
+CTRL absent-probe machinery: "trace class" occurs 11 times (>0 required)
+pages 541 (baseline 541)
+scratch trees removed: True
+CERT205 PASS

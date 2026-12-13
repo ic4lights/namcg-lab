@@ -1,0 +1,35 @@
+\paragraph{Configuration-dependent symmetries of the rank-\(4\) point and the recorded form.}
+Keep the background with its signs \(w_k\), the realization on \(\mathcal H=L^2(\mathbb R^2,\mathrm d^2\zeta)\), the unitaries \(U_{\alpha,n}\), the kinetic term of Equation~\eqref{eq:Smatrix} with \(C_{\mu\nu\lambda}=0\) and no matter term, its third-order term \(S_3\) of the paragraph on that term, and the symmetry class \(X_k\mapsto R_k{}^lUX_lU^*+c_k\) with the reading \(T(X)=X\) of the preceding paragraph.
+Let \(\mathcal D_0=C_c^\infty(\mathbb R^2\setminus\{0\})\), which every \(X_k\) maps into itself and every \(U_{\alpha,n}\) maps onto itself.
+Take as configurations the \(Y=X+\mathsf a+c\), with each \(\mathsf a_k\) Hermitian of finite rank with range in \(\mathcal D_0\) and each \(c_k\) a real multiple of the identity; the elements of the class with \(R\) the identity map this set to itself.
+Write \(\Delta S(Y)\) for the kinetic term of \(Y\) minus that of \(X\); it is a polynomial of degree four in \(\mathsf a\), given by finite-rank traces, and it does not depend on \(c\).
+The three conditions of the open step recorded above, \(T(X)=X\), \(\Delta S(T(Y))=\Delta S(Y)\) and the \(\mathcal A_{4,12}\) bracket relations carried to themselves up to an overall sign, do not force the recorded form, because they do not tie together the values of \(T\) at different configurations.
+Fix a unit vector \(u\in\mathcal D_0\) with projection \(P_u\), a smooth real function \(g\) with \(g(0)=0\), and real \(\delta_0,\delta_1\), and put \(\delta_2=\delta_3=0\),
+\[
+\phi(Y)=g\bigl(\langle u,(Y_2-X_2)u\rangle\bigr),\qquad
+T_s(Y)=e^{\mathrm is\phi(Y)P_u}\,Y\,e^{-\mathrm is\phi(Y)P_u},
+\]
+\[
+T'_s(Y)_k=Y_k+s\,\phi(Y)\,\delta_k\qquad(s\in\mathbb R).
+\]
+Since \(\phi\) is unchanged by conjugation with \(e^{\mathrm irP_u}\) and by shifts of \(Y_0\) and \(Y_1\), each family is a one-parameter group of bijections of the configurations, and each fixes \(X\).
+The map \(T_s\) preserves \(\Delta S\), because \(e^{\mathrm is\phi P_u}-1\) has finite rank and range in \(\mathcal D_0\), so that the trace is unchanged by the conjugation; it carries every configuration that satisfies the bracket relations with either sign to one that satisfies them with the same sign.
+The map \(T'_s\) preserves \(\Delta S\) because the kinetic term depends on the matrices only through their commutators, and it carries solutions of the bracket relations to solutions because the brackets of \(\mathcal A_{4,12}\) take values in the span of \(E_2\) and \(E_3\).
+Neither is of the recorded form.
+An element of the class that fixes \(X\) maps \(X+t\mathsf a\) to \(X+tR_k{}^lU\mathsf a_lU^*\), linearly in \(t\).
+For \(g(x)=x^2\) and \(\mathsf a=(0,0,P_u,0)\), the difference \(T_1(X+t\mathsf a)-X-t\mathsf a\) is \(e^{\mathrm it^2P_u}Xe^{-\mathrm it^2P_u}-X\), which vanishes at \(t^2=2\pi\) but not at \(t=1\), since \(u\) is not an eigenvector of \(X_2\), so it is not linear in \(t\).
+Also \(T'_1(X+\mathsf a)-X\) differs from the finite-rank \(\mathsf a\) by a nonzero multiple of the identity whenever \(\phi\) and \(\delta\) are nonzero, whereas for an element of the class that fixes \(X\) it is the finite-rank \(R_k{}^lU\mathsf a_lU^*\).
+For \(g(x)=x\) the differential of \(T_1\) at \(X\) is \(\mathsf a\mapsto\mathsf a+\mathrm i\langle u,\mathsf a_2u\rangle[P_u,X]\), which differs from the identity by a gauge direction.
+So the conditions admit configuration-dependent conjugations and configuration-dependent shifts of \(X_0\) and \(X_1\), and the open step can hold at most modulo these.
+Within transformations of the conjugation form \(T(Y)_k=R_k{}^lUY_lU^*+C_k\), with \(R\) a constant matrix as in the class, \(U\) unitary or antiunitary mapping \(\mathcal D_0\) onto itself and operators \(C_k\) on \(\mathcal D_0\) that do not depend on \(Y\), the kinetic action alone forces the recorded form, without the bracket condition.
+Indeed \(T(X)=X\) gives \(C_k=X_k-R_k{}^lUX_lU^*\), so \(T(X+\mathsf a)=X+R_k{}^lU\mathsf a_lU^*\); since the kinetic term is invariant under the label rotations that preserve \(\operatorname{diag}(w)\) and under conjugation, \(\Delta S\) is preserved if and only if its expansion about \(X\) agrees, for every \(\mathsf a\), with the expansion about \(X+D\), where
+\[
+D_k=(R^{-1})_k{}^l\,U^*X_lU-X_k .
+\]
+The third-order term is linear in the background, so its agreement means \(S_3(\mathsf a;D)=0\) for every \(\mathsf a\), with \(S_3(\mathsf a;D)\) the formula of the paragraph on that term with \(X\) replaced by \(D\).
+For \(\mathsf a_j=A\), \(\mathsf a_k=sB\) with \(j\neq k\) and the other components zero, this is a polynomial in \(s\) whose linear coefficient is a nonzero multiple of \(\operatorname{Tr}(D_k[A,[A,B]])\).
+For orthonormal \(u,v\in\mathcal D_0\), \(A=P_u\) and \(B\) equal to \(|u\rangle\langle v|+|v\rangle\langle u|\) or to \(\mathrm i(|u\rangle\langle v|-|v\rangle\langle u|)\), one has \([A,[A,B]]=B\), so \(\langle v,D_ku\rangle=0\); with \((u\pm v)/\sqrt2\) in place of \(u\) and \(v\), also \(\langle u,D_ku\rangle=\langle v,D_kv\rangle\).
+Hence each \(D_k\), a symmetric operator on \(\mathcal D_0\), is a real multiple \(d_k\) of the identity on \(\mathcal D_0\), so \(C_k=R_k{}^ld_l\) is a constant, \(T\) is of the recorded form, and by the preceding paragraph it lies in the class.
+The third-order term is needed here: the point reflection \(X+\mathsf a\mapsto X-\mathsf a\), of the conjugation form with \(R=-1\), \(U=1\) and \(C=2X\), preserves the terms of second and fourth order and reverses \(S_3\), which therefore does not vanish identically, since \(2X\) is not a multiple of the identity.
+These are explicit configuration-dependent transformations that satisfy the three conditions of the open step without being of the recorded form, and an exact derivation from the third-order term that a transformation of the conjugation form with parameters independent of the configuration is of the recorded form.
+They do not prove the open step modulo configuration-dependent conjugations and shifts, treat other configuration-dependent transformations, real-linear maps of the fluctuations that are not conjugations, including the maps \(\mathcal Y(1\otimes\mathsf V)\mathcal Y^*\), or an interacting action, prove that the stated symmetry class is the full symmetry group of the action, derive the selection of \(\mathsf j_{\mathrm P}\), identify the generator of the flow with \(H_D\) of Definition~\ref{def:rhoD}, derive the dictionary assumption, and close nothing in Problem~A.

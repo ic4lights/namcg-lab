@@ -1,0 +1,9 @@
+- r2 start: PRE appH sha1 4ece0071 1232462 B verified; review-r1 read (M1 + m1-m3, snippet (a)-(e) adopted verbatim)
+- L2153 content-dependence paragraph confirmed: N_tot=N_s+2-4n_D, kappa_X=1-n_D/2, abar_1=N_tot(R/6-e)+kappa_X X'; \LUV macro used in appH
+- PRE counts of probe phrases (N_w, This is the Weitzenb, selects no (other) combination, new phrases): all 0
+- r1 payload: 7 N_w; (a),(b),(c) remove 4, generic replace removes remaining 3
+- make207_r2 PASS: src 150b853b 6469 B; INS 597cb94f 6518 B CRLF=48; POST 123cd0ce 1238980 B
+- verify207_r2 PASS=32 ctl 16/0 (m1 line check added); fd207_r1 re-run PASS 4.04e-28 (no text/symbol dependency -> no fd r2)
+- cert207_r2 post PASS: 545 p (pinned), 0 overfull, 0 undef, PDF+source negatives 0 with controls
+- proposal-r2.md assembled (payload block byte-identical, asserted); CTRL count corrected 21->22
+- r2 complete: test_pins_r2 PASS; all r2 scripts/payload 0 control bytes

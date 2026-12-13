@@ -1,0 +1,54 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+PRE    sha1 6a4d48aff7348091e7a65ffe78fa9bcea3193837  1212364 B
+GUARD  two-line anchor unique at PRE line 1820; heading-only occurs 9 times (never the anchor)
+PAYLOAD source 4732 B -> CRLF INS 4757 B, CRLF=24
+GUARD  independent CRLF re-derivation matches the kit payload
+GUARD  escape survival: identical command multiset
+CTRL   escape-survival guard fires on a removed backslash
+GUARD  content pins present exactly once (14): heading, fixing-equation, reading-used, c23, R1-elements, flow-element, flow-fixes, strict-reading, strict-contrary, stabilizer, bracket-consequence, form-excludes, affinity-not-proved, closer
+CTRL   closer-presence pin fires when the closer is removed
+CTRL   affinity-not-proved pin fires when the scoping sentence is removed
+GUARD  overclaim tokens absent (6); CTRL overclaim guard fires on injected "is full:"
+GUARD  negative pins: no closure language, no labels, no cites, no status tokens
+GUARD  kit payload guards: all pass (598 labels checked)
+CTRL   status-token guard fires on injected status language
+CTRL   label guard fires on an undefined reference
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL   anchor-uniqueness control fires on a duplicated anchor
+CTRL   wrong-anchor control fires on the 9-occurrence heading-only anchor
+CTRL   blank-line-join control fires when the anchor loses its blank line
+POST   sha1 9b962108ac1027ace2d2bc14ba1c155c1658782b  1217121 B  (PRE + 4757 B)
+GUARD  anchor unique after splice
+GUARD  POST minus payload == PRE byte-exact (insert-only)
+CTRL   idempotence control fires when the payload is spliced a second time
+GUARD  written spliced file matches POST and contains payload + anchor once
+PRE   sha1 6a4d48aff7348091e7a65ffe78fa9bcea3193837  1212364 B
+INS   sha1 6d65302b2ca53ee866dbba6b225212d20e14c00c  4757 B  CRLF=24
+POST  sha1 9b962108ac1027ace2d2bc14ba1c155c1658782b  1217121 B
+anchor PRE line 1820, POST line 1844
+payload POST lines 1820-1843
+report -> splice-r1.txt
+spliced -> appH-spliced-r1.tex
+run_capped: rc=0 wall=0.2s

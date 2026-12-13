@@ -1,0 +1,24 @@
+compile certificate (cert204r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+7f9ff6234d297841c615d237ec3649600ca6b8b4 chapters/appH-microscopic-proofs.tex (1223755 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 541 pages, 3894474 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+probe Configuration-dependent symmetries of the rank   1
+probe do not force the recorded form                   1
+probe Neither is of the recorded form.                 1
+probe differs from the identity by a gauge direction   1
+probe the open step can hold at most modulo these      1
+probe without the bracket condition                    1
+probe The third-order term is needed here              1
+probe They do not prove the open step modulo           1
+probe and close nothing in Problem A.                  24
+negative probes: {'the open step holds': 0, 'proves the open step': 0, 'affinity lemma is proved': 0, 'is therefore the full symmetry group': 0} | negative-probe controls fired: {'the open step holds': True, 'proves the open step': True, 'affinity lemma is proved': True, 'is therefore the full symmetry group': True} | pdf text bytes: 1335398
+closer count (PDF): 24 | source count: 24
+kit ok -> True
+scratch removed: True
+CERT204-R1 PASS

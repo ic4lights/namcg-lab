@@ -1,0 +1,23 @@
+compile certificate (cert207): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+b3644a02936281f291a0c3fc5f34def93d48c5f8 chapters/appH-microscopic-proofs.tex (1238680 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 545 pages, 3917816 bytes
+probe 'Sector mixtures of the first-order': 1
+probe 'differ by the fibre trace': 1
+probe 'enters the first-order datum of no combination': 1
+probe 'vanishes for no content': 2
+probe 'selects no other combination': 1
+probe 'the contribution of the direction that is not Poisson': 1
+probe 'they say nothing about stationarity of': 1
+probe 'These data depend on': 1
+probe 'Problem B remains open and PROGRAMME CONDITIONAL.': 11
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+negative probes: {'stationarity is derived': 0, 'Problem B is closed': 0, 'establishes stationarity': 0} | controls fired: True | pdf text bytes: 1347062
+closer count (PDF text): 11 | source count: 11
+scratch removed: True
+CERT207 post PASS

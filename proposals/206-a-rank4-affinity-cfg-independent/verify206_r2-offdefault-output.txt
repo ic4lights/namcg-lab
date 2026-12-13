@@ -1,0 +1,56 @@
+PASS V0 verify206_r1 ['5,9', '11,13']: PASS line present, 0 FAIL lines
+PASS V6 n=5 seed=11 generic: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 8.9e-16)
+PASS V6 n=5 seed=11 generic: scalar part V-dependent for every U (|mismatch| 1.21e+01)
+PASS V6 n=5 seed=11 gamma=0: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.4e-16)
+PASS V6-DEGENERATE n=5 seed=11 gamma=0: map is the identity and covariant with U=1
+PASS V6 n=5 seed=11 s=0: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.4e-16)
+PASS V6-DEGENERATE n=5 seed=11 s=0: map is the identity and covariant with U=1
+PASS V6 n=5 seed=11 delta=0: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.4e-16)
+PASS V6-DEGENERATE n=5 seed=11 delta=0: map is the identity and covariant with U=1
+PASS V6-TEETH n=5 seed=11 nonlinear g, s*delta != 0: not affine (2nd diff 1.79e+00)
+PASS V6 n=5 seed=13 generic: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.4e-16)
+PASS V6 n=5 seed=13 generic: scalar part V-dependent for every U (|mismatch| 6.34e-01)
+PASS V6 n=5 seed=13 gamma=0: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.4e-16)
+PASS V6-DEGENERATE n=5 seed=13 gamma=0: map is the identity and covariant with U=1
+PASS V6 n=5 seed=13 s=0: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.4e-16)
+PASS V6-DEGENERATE n=5 seed=13 s=0: map is the identity and covariant with U=1
+PASS V6 n=5 seed=13 delta=0: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.4e-16)
+PASS V6-DEGENERATE n=5 seed=13 delta=0: map is the identity and covariant with U=1
+PASS V6-TEETH n=5 seed=13 nonlinear g, s*delta != 0: not affine (2nd diff 1.24e-03)
+PASS V6 n=9 seed=11 generic: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.5e-16)
+PASS V6 n=9 seed=11 generic: scalar part V-dependent for every U (|mismatch| 1.62e+01)
+PASS V6 n=9 seed=11 gamma=0: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.5e-16)
+PASS V6-DEGENERATE n=9 seed=11 gamma=0: map is the identity and covariant with U=1
+PASS V6 n=9 seed=11 s=0: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.5e-16)
+PASS V6-DEGENERATE n=9 seed=11 s=0: map is the identity and covariant with U=1
+PASS V6 n=9 seed=11 delta=0: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.5e-16)
+PASS V6-DEGENERATE n=9 seed=11 delta=0: map is the identity and covariant with U=1
+PASS V6-TEETH n=9 seed=11 nonlinear g, s*delta != 0: not affine (2nd diff 1.59e-01)
+PASS V6 n=9 seed=13 generic: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.5e-16)
+PASS V6 n=9 seed=13 generic: scalar part V-dependent for every U (|mismatch| 7.93e+00)
+PASS V6 n=9 seed=13 gamma=0: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.5e-16)
+PASS V6-DEGENERATE n=9 seed=13 gamma=0: map is the identity and covariant with U=1
+PASS V6 n=9 seed=13 s=0: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.5e-16)
+PASS V6-DEGENERATE n=9 seed=13 s=0: map is the identity and covariant with U=1
+PASS V6 n=9 seed=13 delta=0: g=gamma x affine, linear part f+s*gamma<u,f2u>delta (err 4.5e-16)
+PASS V6-DEGENERATE n=9 seed=13 delta=0: map is the identity and covariant with U=1
+PASS V6-TEETH n=9 seed=13 nonlinear g, s*delta != 0: not affine (2nd diff 1.45e-01)
+PASS V7 n=5 seed=11 w=(-1, 1, 1, 1): Tr(CpCq) real (max Im 5.3e-15); S4 unitary- and antiunitary-invariant
+PASS V7 n=5 seed=11 w=(1, 1, 1, 1): Tr(CpCq) real (max Im 5.3e-15); S4 unitary- and antiunitary-invariant
+PASS V7-TEETH n=5 seed=11 non-Hermitian inputs: complex traces (Im 1.01e+02), antiunitary equality fails
+PASS V7 n=5 seed=13 w=(-1, 1, 1, 1): Tr(CpCq) real (max Im 1.4e-14); S4 unitary- and antiunitary-invariant
+PASS V7 n=5 seed=13 w=(1, 1, 1, 1): Tr(CpCq) real (max Im 1.4e-14); S4 unitary- and antiunitary-invariant
+PASS V7-TEETH n=5 seed=13 non-Hermitian inputs: complex traces (Im 2.65e+02), antiunitary equality fails
+PASS V7 n=9 seed=11 w=(-1, 1, 1, 1): Tr(CpCq) real (max Im 7.8e-14); S4 unitary- and antiunitary-invariant
+PASS V7 n=9 seed=11 w=(1, 1, 1, 1): Tr(CpCq) real (max Im 7.8e-14); S4 unitary- and antiunitary-invariant
+PASS V7-TEETH n=9 seed=11 non-Hermitian inputs: complex traces (Im 5.18e+02), antiunitary equality fails
+PASS V7 n=9 seed=13 w=(-1, 1, 1, 1): Tr(CpCq) real (max Im 6.3e-14); S4 unitary- and antiunitary-invariant
+PASS V7 n=9 seed=13 w=(1, 1, 1, 1): Tr(CpCq) real (max Im 6.3e-14); S4 unitary- and antiunitary-invariant
+PASS V7-TEETH n=9 seed=13 non-Hermitian inputs: complex traces (Im 4.88e+02), antiunitary equality fails
+PASS V8 review snippet yields 4 backtick strings (old1,new1,old2,new2): 4
+PASS V8 finding 1: snippet old in r1 once and gone from r2; snippet new in r2 once, verbatim
+PASS V8 finding 2: snippet old in r1 once and gone from r2; snippet new in r2 once, verbatim
+PASS V8 backslashes 434 -> 459 (+3 F1, +15 F2, 0 F3a, +7 F3b)
+PASS V8-TEETH removing the F2 sentence makes its probe fire
+SUMMARY: 0 failures
+VERIFY206-R2 PASS

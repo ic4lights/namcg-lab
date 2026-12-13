@@ -1,0 +1,26 @@
+compile certificate (cert204r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+a109bed8cfac5b23981a67d14e9fbca768553c78 chapters/appH-microscopic-proofs.tex (1223839 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 541 pages, 3894573 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+probe Configuration-dependent symmetries of the rank   1
+probe do not force the recorded form                   1
+probe Neither is of the recorded form.                 1
+probe differs from the identity by a gauge direction   1
+probe the open step can hold at most modulo these      1
+probe without the bracket condition                    1
+probe The third-order term is needed here              1
+probe They do not prove the open step modulo           1
+probe and the kinetic action force the recorded form   1
+probe when it fixes the background and preserves the k 1
+probe and close nothing in Problem A.                  24
+negative probes: {'the open step holds': 0, 'proves the open step': 0, 'affinity lemma is proved': 0, 'is therefore the full symmetry group': 0, 'the kinetic action alone forces the recorded form': 0, 'independent of the configuration is of the recorded form.': 0} | negative-probe controls fired: {'the open step holds': True, 'proves the open step': True, 'affinity lemma is proved': True, 'is therefore the full symmetry group': True, 'the kinetic action alone forces the recorded form': True, 'independent of the configuration is of the recorded form.': True} | pdf text bytes: 1335481
+closer count (PDF): 24 | source count: 24
+kit ok -> True
+scratch removed: True
+CERT204-R2 PASS
