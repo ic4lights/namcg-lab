@@ -1,0 +1,23 @@
+=== payload_kit selftest ===
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+POST pin verified: f6061222735fe7d132a8da515e4924ce91df325f  1205320 B
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg200cert-hm58rxbr
+compile certificate (cert200r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+f6061222735fe7d132a8da515e4924ce91df325f chapters/appH-microscopic-proofs.tex (1205320 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 537 pages, 3864746 bytes
+probe 'does not break the exchange': 1
+probe 'the dual lowering characterisation holds': 1
+probe 'These three failures are one mechanism': 1
+probe 'carries the involution to the group automorphism': 1
+probe 'but an input from outside the recorded corpus': 1
+probe 'and close nothing in Problem A.': 20
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+RESULT: CERT PASS

@@ -1,0 +1,23 @@
+=== payload_kit selftest ===
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+POST pin verified: ae99840c67f39ee2ca5c5077f4b30f727f65bfb0  1197553 B
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg198cert-w9rt0tfh
+compile certificate (cert198r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+ae99840c67f39ee2ca5c5077f4b30f727f65bfb0 chapters/appH-microscopic-proofs.tex (1197553 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 535 pages, 3852909 bytes
+probe 'select nothing within the lifted family': 1
+probe 'preserved by the lifted family and broken by the recorded witnesses': 1
+probe 'invariant under every lifted family member at every order': 1
+probe 'decomposes exactly as': 1
+probe 'the stated symmetry input is a datum beyond them': 1
+probe 'and close nothing in Problem A.': 18
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+RESULT: CERT PASS

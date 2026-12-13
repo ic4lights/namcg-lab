@@ -1,0 +1,10 @@
+OK  heading                  count=1  b'\\paragraph{Three recorded candidates for breaking the adjoin'
+OK  sign-fails               count=1  b'does not break the exchange'
+OK  label-side-fails         count=1  b'do not break it either'
+OK  raising-dual             count=1  b'Nor does the raising characterisation'
+OK  one-mechanism            count=1  b'These three failures are one mechanism'
+OK  automorphism             count=1  b'the group automorphism'
+OK  localization             count=1  b'but an input from outside the recorded corpus'
+OK  these-are                count=1  b'candidate-by-candidate determination'
+OK  closer                   count=1  b'and close nothing in Problem~A.'
+ALL PINS MATCH

@@ -1,0 +1,62 @@
+=== Part A: kinetic-action expansion convention (finite-dim) ===
+[PASS] A1 recorded S_2 == eps^2 coefficient  |  recorded 10.5193448682  fitted 10.5193448682  diff 1.58e-12
+[PASS] A2 S_3 = -(1/2g^2) sum w w Tr(k1 k2) == eps^3 coefficient  |  formula -195.3494551910  fitted -195.3494551910  diff 1.00e-11
+[PASS] A3 S_4 = -(1/4g^2) sum w w Tr(k2 k2) == eps^4 coefficient  |  formula -3.3125081613  fitted -3.3125081612  diff 1.07e-11
+[PASS] A4 exact quartic: 6-point fit gives c5 = 0  |  c5 = 1.628e-11 (scale 1.953e+02)
+[PASS] A4 control: injected eps^5 term gives c5 != 0  |  injected c5 = 3.000 (must be ~3)
+[PASS] A5a control: order-4 formula with cubic prefactor mismatches  |  wrong -13.250033 vs -3.312508
+[PASS] A5b control: erroneous order-3 form mismatches  |  wrong 10.519345 vs -195.349455
+
+=== Part B: kernel-level grid computations ===
+--- B1: swap identity q(zeta,eta)+q(eta,zeta) = -1 ---
+[PASS] B1a numerical swap identity  |  max |q1+q2+1| = 7.11e-15 over 3000 random pairs
+[PASS] B1b sympy exact swap identity  |  simplify -> 0
+--- B2: trace cancellation Tr((Phi k)(Phi c)) = Tr(k c) ---
+[PASS] B2a trace cancellation holds for e^{is Im q} s=0.7  |  |diff| = 1.63e-16 (scale 5.70e-01)
+[PASS] B2a trace cancellation holds for lifted (1.3,0)  |  |diff| = 1.02e-16 (scale 5.70e-01)
+[PASS] B2a trace cancellation holds for lifted (1.3,2)  |  |diff| = 4.08e-17 (scale 5.70e-01)
+[PASS] B2b tooth: non-family e^{is Re q} breaks the cancellation  |  deviation 3.91e-01 (scale 5.70e-01)
+--- B3: quartic defect (2,3)-sector, direct vs formula ---
+[PASS] B3a direct (2,3)-quartic defect == derived formula (witness e^{is Im q})  |  direct -7.671528e-03  formula -7.671528e-03  rel diff 8.03e-15
+[PASS] B3b control: formula without the 1/2 on Tr(Delta^2) mismatches  |  tooth 3.420703e-01 vs direct -7.671528e-03
+[PASS] B3c control: formula without the Tr(Delta^2) term mismatches  |  tooth -3.574134e-01 vs direct -7.671528e-03
+--- B4: lifted characters, quartic defect machine zero ---
+[PASS] B4a witness tanh: direct == formula  |  direct -4.329699e-02  formula -4.329699e-02  rel diff 1.39e-15
+[PASS] B4b witness tanh: quartic defect nonzero (discriminates)  |  |defect| = 4.330e-02
+[PASS] B4c lifted (alpha=1.414, n=0): quartic defect machine zero  |  defect 2.226e-16
+[PASS] B4c lifted (alpha=1.3, n=0): quartic defect machine zero  |  defect 2.221e-16
+[PASS] B4c lifted (alpha=1.3, n=2): quartic defect machine zero  |  defect 2.278e-16
+[PASS] B4c lifted (alpha=1.3, n=-3): quartic defect machine zero  |  defect 2.354e-16
+[PASS] B4c lifted (alpha=0.7, n=5): quartic defect machine zero  |  defect 6.747e-17
+[PASS] B4c lifted (alpha=12, n=0): quartic defect machine zero  |  defect 6.463e-17
+[PASS] B4d tooth: non-integer n=1/2 gives nonzero defect (vanishing requires integer n)  |  defect 7.797e-01 (branch-cut dependent value; contrast the integer-n machine zeros)
+--- B5: phi = 1 control ---
+[PASS] B5 control: phi=1 gives defect exactly zero  |  |defect| = 0.00e+00
+--- B6: resolution stability and domain independence ---
+    e^{is Im q} s=0.7: n=40: -1.55161e-02  n=48: -1.55415e-02  n=56: -1.54693e-02
+[PASS] B6a Imq witness defect resolution-stable and nonzero (n=40,48,56)  |  min |defect| 1.547e-02; last-two rel change 4.67e-03
+    e^{is tanh(Im q)} s=0.9: n=32: -4.50770e-02  n=40: -4.50785e-02
+[PASS] B6b tanh witness defect resolution-stable and nonzero (n=32,40)  |  min |defect| 4.508e-02; last-two rel change 3.26e-05
+[PASS] B6c Imq witness defect domain-independent (R=3 n=56 vs R=4.5 n=52)  |  R=3: -1.54693e-02  R=4.5: -1.53169e-02  rel diff 9.85e-03
+--- B7: third-order defect, order-3 leg of the all-orders invariance ---
+[PASS] B7a lifted (1.3,0): third-order defect machine zero (recorded result)  |  |defect| = 4.48e-16
+[PASS] B7b lifted (sqrt2,2): third-order defect machine zero  |  |defect| = 2.64e-16
+[PASS] B7c witness e^{is Im q}: third-order defect nonzero and matches the recorded formula  |  defect 4.427e-01  rel diff 3.91e-16
+
+=== Part D: spliced-file payload checks ===
+[PASS] D0 spliced file is pure CRLF, no BOM  |  CRLF 6096, bare LF 0
+[PASS] D1 payload contains: The fourth-order term of the kinetic action, the  |  count 1
+[PASS] D1 payload contains: S_4=-\frac{1}{4g_{\mathrm{YM}}^2}  |  count 1
+[PASS] D1 payload contains: 2\operatorname{Tr}\bigl(\varphi\,\mathsf k_{\mu\  |  count 1
+[PASS] D1 payload contains: frac12\operatorname{Tr}(\Delta\Delta)  |  count 1
+[PASS] D1 payload contains: to be sought on the weight-flow or dictionary si  |  count 1
+[PASS] D1 payload contains: These are an exact fourth-order term of the kine  |  count 1
+[PASS] D1 payload contains: and close nothing in Problem~A.  |  count 1
+[PASS] D2 payload has no Status:  |  absent
+[PASS] D2 payload has no CRITICAL PATH  |  absent
+[PASS] D2 payload has no PROGRAMME CONDITIONAL  |  absent
+[PASS] D2 payload has no \label{  |  absent
+[PASS] D2 payload has no \cite{  |  absent
+[PASS] D2 payload has exactly 2 \ref (def:rhoD, def:Uent)  |  count 2
+
+ALL CHECKS PASS

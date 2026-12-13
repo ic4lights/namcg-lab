@@ -1,0 +1,46 @@
+C:\Users\redgi\Projects\namcg-lab@gpu\proposals\201-a-rank4-matrix-determined-regulator\verify201_r1.py:171: ComplexWarning: Casting complex values to real discards the imaginary part
+  "odd f: m_>=%.4f m_<=%.4f (m_< = -m_>)" % (m_gt_o, m_lt_o))
+C:\Users\redgi\Projects\namcg-lab@gpu\proposals\201-a-rank4-matrix-determined-regulator\verify201_r1.py:176: ComplexWarning: Casting complex values to real discards the imaginary part
+  "even f: m_>=%.4f m_<=%.4f (equal -> no preference)" % (m_gt_e, m_lt_e))
+C:\Users\redgi\Projects\namcg-lab@gpu\proposals\201-a-rank4-matrix-determined-regulator\verify201_r1.py:256: ComplexWarning: Casting complex values to real discards the imaginary part
+  "cube: m_>=%.4f m_<=%.4f (m_< = -m_>, total 0)" % (m_gt_cd, m_lt_cd))
+C:\Users\redgi\Projects\namcg-lab@gpu\proposals\201-a-rank4-matrix-determined-regulator\verify201_r1.py:262: ComplexWarning: Casting complex values to real discards the imaginary part
+  "anti-cube: m_>=%.4f m_<=%.4f (sign reversed)" % (m_gt_a, m_lt_a))
+PASS  A.oddness.real-slice L_P(-1-x)+L_P(x) = 0
+PASS  A.oddness.2d-grid max|L_P(-1-q)+L_P(q)| = 1.243e-14
+PASS  B.apollonius.hi-completion residual = 0
+PASS  B.apollonius.lo-completion residual = 0
+PASS  B.apollonius.equal-areas area(hi) - area(lo) = 0
+PASS  B.apollonius.area-numeric(lam=1.30) num=11.15164 sym=11.15163 rel=8.28e-07
+PASS  B.apollonius.area-numeric(lam=1.70) num=2.54165 sym=2.54170 rel=2.01e-05
+PASS  B.apollonius.area-numeric(lam=2.50) num=0.71241 sym=0.71238 rel=4.86e-05
+PASS  B.apollonius.area-numeric(lam=4.00) num=0.22342 sym=0.22340 rel=6.67e-05
+PASS  C.spectral-symmetry(s=0.40) nu([s,inf))=19.37466 nu((-inf,-s])=19.37466 rel=0.00e+00
+PASS  C.spectral-closedform(s=0.40) num=19.37466 closed=19.37524
+PASS  C.spectral-symmetry(s=0.90) nu([s,inf))=3.62681 nu((-inf,-s])=3.62681 rel=0.00e+00
+PASS  C.spectral-closedform(s=0.90) num=3.62681 closed=3.62698
+PASS  C.spectral-symmetry(s=1.60) nu([s,inf))=0.99563 nu((-inf,-s])=0.99563 rel=0.00e+00
+PASS  C.spectral-closedform(s=1.60) num=0.99563 closed=0.99577
+PASS  C.spectral-symmetry(s=3.00) nu([s,inf))=0.17324 nu((-inf,-s])=0.17324 rel=0.00e+00
+PASS  C.spectral-closedform(s=3.00) num=0.17324 closed=0.17323
+PASS  D.J-action.symbolic J-weight = exp(I*(x + 1))
+PASS  D.J-action.cube-breaking max|L_P^3(o sigma)+L_P^3| = 4.320e-12 (odd -> J-breaking)
+PASS  E.mass.odd-antisym odd f: m_>=12.6693 m_<=-12.6693 (m_< = -m_>)
+PASS  E.mass.even-equal(T3) even f: m_>=11.1250 m_<=11.1250 (equal -> no preference)
+PASS  E.mass.measure-mutation-breaks(T2) sigma-non-inv measure: m_>=30.1223 m_<=-7.3345 (antisymmetry broken)
+PASS  F.LP-not-L1.log-tail int|L_P| [10,20]=80.006 [20,40]=160.003 (grows -> divergent)
+PASS  F.LP3-in-L1.tail-decay int|L_P|^3 [10,20]=1.0712 [20,40]=0.5339 (decays -> convergent)
+PASS  F.flow-multiplier-not-integrable |e^{it L_P}| = 1 -> not L^1
+PASS  F.resolvent-not-integrable |(L_P-z)^-1| -> 1/|z| = 1.313 at |q|=400 (nonzero -> not L^1)
+PASS  F.positive-projection-infinite-trace area{Re q>-1/2,|q|<=R}: R=5:44.3 R=10:167.1 R=20:648.3 (grows ~R^2 -> infinite)
+PASS  G.cube.symmetric-masses cube: m_>=12.6693 m_<=-12.6693 (m_< = -m_>, total 0)
+PASS  G.anti-cube.opposite-preference(T4) anti-cube: m_>=-12.6693 m_<=12.6693 (sign reversed)
+PASS  H.family.e^{isImq}-conforms family deviation of e^{i s Im q} = 0.000e+00
+PASS  H.family.lifted-character-conforms family deviation of lifted character = 1.003e-14
+PASS  H.family.violator-fires(T1) family deviation of e^{i s Re q} = 1.503e+00 (>0 -> genuine violator)
+PASS  H.family.separation (1+q)/q = r  <=>  q = 1/(r-1)
+PASS  H.family.mixed-kernel-noncommuting(T5) ||[V,swap]|| = 7.788e-01 (>0 -> family-breaking needs a mixed kernel)
+PASS  H.family.multiplication-commutes ||[V,diag]|| = 0.000e+00 (multiplication kernels family-invariant)
+------------------------------------------------------------
+PASS=35 FAIL=0
+VERIFY PASS

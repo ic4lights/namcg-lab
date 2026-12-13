@@ -1,0 +1,32 @@
+n      R      cubic e^{isImq}   cubic tanh       quartic e^{isImq}   quartic tanh      q-formula rel
+12     3.00   -4.408707e-01 -4.129886e-01 -4.529161e-03 -4.253593e-02  1.23e-14
+14     3.00   -4.427120e-01 -4.117569e-01 -7.671528e-03 -4.329699e-02  8.03e-15
+16     3.00   -4.431532e-01 -4.110093e-01 -9.603437e-03 -4.423369e-02  1.75e-14
+18     3.00   -4.430701e-01 -4.106594e-01 -1.105006e-02 -4.464760e-02  1.01e-14
+20     3.00   -4.427217e-01 -4.105023e-01 -1.216087e-02 -4.484256e-02  1.38e-14
+24     3.00   -4.418440e-01 -4.103887e-01 -1.368155e-02 -4.500605e-02  8.16e-15
+28     3.00   -4.410891e-01 -4.103584e-01 -1.458806e-02 -4.506063e-02  7.69e-15
+32     3.00   -4.405616e-01 -4.103520e-01 -1.511045e-02 -4.507700e-02  2.58e-14
+40     3.00   -4.400805e-01 -4.103548e-01 -1.551611e-02 -4.507847e-02  2.15e-14
+
+--- domain scan at fixed n=20 (truncation check) ---
+R=3.0  cubic Imq -4.427217e-01  cubic tanh -4.105023e-01  quartic Imq -1.216087e-02  quartic tanh -4.484256e-02
+R=4.0  cubic Imq -4.430213e-01  cubic tanh -4.113199e-01  quartic Imq -8.718982e-03  quartic tanh -4.384942e-02
+R=5.0  cubic Imq -4.408707e-01  cubic tanh -4.129886e-01  quartic Imq -4.529161e-03  quartic tanh -4.253593e-02
+R=6.0  cubic Imq -4.288899e-01  cubic tanh -4.058719e-01  quartic Imq +7.166947e-04  quartic tanh -4.418800e-02
+
+--- fine resolution scan n=20..64 (quartic Imq witness) ---
+n=20  quartic Imq -1.216087e-02   quartic tanh -4.484256e-02
+n=24  quartic Imq -1.368155e-02   quartic tanh -4.500605e-02
+n=28  quartic Imq -1.458806e-02   quartic tanh -4.506063e-02
+n=32  quartic Imq -1.511045e-02   quartic tanh -4.507700e-02
+n=40  quartic Imq -1.551611e-02   quartic tanh -4.507847e-02
+n=48  quartic Imq -1.554153e-02   quartic tanh -4.507782e-02
+n=56  quartic Imq -1.546932e-02   quartic tanh -4.507864e-02
+n=64  quartic Imq -1.540629e-02   quartic tanh -4.507845e-02
+
+--- domain-independence check: fine-resolution scans at R=4.5 and R=6 ---
+R=4.5  Imq:  n=20:-6.82767e-03  n=28:-1.14532e-02  n=36:-1.36816e-02  n=44:-1.47966e-02  n=52:-1.53169e-02  n=60:-1.55161e-02
+R=4.5  tanh: n=20:-4.28826e-02  n=28:-4.47277e-02  n=36:-4.50061e-02  n=44:-4.50687e-02  n=52:-4.50794e-02  n=60:-4.50785e-02
+R=6.0  Imq:  n=20:+7.16695e-04  n=28:-7.67153e-03  n=36:-1.10501e-02  n=44:-1.30180e-02  n=52:-1.41943e-02  n=60:-1.48870e-02
+R=6.0  tanh: n=20:-4.41880e-02  n=28:-4.32970e-02  n=36:-4.46476e-02  n=44:-4.49467e-02  n=52:-4.50407e-02  n=60:-4.50716e-02

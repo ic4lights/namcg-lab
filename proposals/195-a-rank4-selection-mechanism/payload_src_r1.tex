@@ -1,0 +1,31 @@
+\paragraph{The third-order term of the kinetic action, the family defect, and the invariant subgroups.}
+Keep the background with its signs \(w_k\), the realization on \(\mathcal H=L^2(\mathbb R^2,\mathrm d^2\zeta)\), the unitary \(\mathcal Y\), the multiplicity space \(\mathfrak K=L^2(\mathbb C,\mathrm d^2\mathsf q)\) with \(\mathsf q=\zeta'/(\zeta-\zeta')\), the subspace \(\mathfrak K_>\) and the one-particle space \(\mathfrak h_{\mathrm{fl}}=\mathcal Y(\mathcal H\otimes\mathfrak K_>)\), the Hessian \(\mathsf D\) and the quadratic form \(S_2\) of the paragraph on quadratic fluctuations of the rank-\(4\) point, the family \(\mathcal Y(1\otimes\mathsf V)\mathcal Y^*\) and the candidate one-particle spaces \(\mathfrak h_{\mathsf L}\) of the preceding paragraph, and the kinetic term of Equation~\eqref{eq:Smatrix} with \(C_{\mu\nu\lambda}=0\) and no matter term.
+Expanding the kinetic term about the background \(X_k\mapsto X_k+\mathsf a_k\), its third-order term is
+\[
+S_3=-\frac{1}{2g_{\mathrm{YM}}^2}\sum_{\mu\nu}w_\mu w_\nu\operatorname{Tr}\bigl(\mathsf k_{\mu\nu}^{(1)}\mathsf k_{\mu\nu}^{(2)}\bigr),\qquad \mathsf k_{\mu\nu}^{(1)}=[X_\mu,\mathsf a_\nu]+[\mathsf a_\mu,X_\nu],\quad \mathsf k_{\mu\nu}^{(2)}=[\mathsf a_\mu,\mathsf a_\nu],
+\]
+whose second-order part is the recorded \(S_2\); for fluctuations with \(\mathsf a_0=\mathsf a_1=0\) only the \((2,3)\) pair survives, with
+\[
+\mathsf k_{23}^{(1)}(\zeta,\eta)=\ell\bigl[(\zeta_2-\eta_2)\mathsf a_2(\zeta,\eta)-(\zeta_1-\eta_1)\mathsf a_3(\zeta,\eta)\bigr].
+\]
+A family member with multiplier \(\varphi(\mathsf q)\) acts on the kernels by \(\varphi(\mathsf q)\)-multiplication, which commutes with the multiplication adjoints \([X_2,\cdot\,]\) and \([X_3,\cdot\,]\); write \(\varphi\mathsf a\) for its action on the fluctuation.
+The family condition \(\varphi(\mathsf q)=\overline{\varphi(-1-\mathsf q)}\) gives the trace cancellation
+\[
+\operatorname{Tr}\bigl((\varphi\mathsf k)(\varphi\mathsf c)\bigr)=\operatorname{Tr}(\mathsf k\mathsf c),
+\]
+and the commutator defect \([\varphi\mathsf a_2,\varphi\mathsf a_3]-\varphi[\mathsf a_2,\mathsf a_3]\) has kernel
+\[
+\int\bigl[\varphi(\mathsf q_1)\varphi(\mathsf q_2)-\varphi(\mathsf q_3)\bigr]\bigl[\mathsf a_2(\zeta,\eta)\mathsf a_3(\eta,\zeta')-\mathsf a_3(\zeta,\eta)\mathsf a_2(\eta,\zeta')\bigr]\,\mathrm d^2\eta,
+\]
+with \(\mathsf q_1=\eta/(\zeta-\eta)\), \(\mathsf q_2=\zeta'/(\eta-\zeta')\), \(\mathsf q_3=\zeta'/(\zeta-\zeta')=\mathsf q_1\mathsf q_2/(1+\mathsf q_1+\mathsf q_2)\); the third-order defect of the member is therefore
+\[
+S_3[\varphi\mathsf a]-S_3[\mathsf a]=-\frac{w_2w_3}{g_{\mathrm{YM}}^2}\operatorname{Tr}\bigl(\varphi\,\mathsf k_{23}^{(1)}\,\Delta\bigr),
+\]
+with \(\Delta\) the defect operator above.
+The defect vanishes identically when \(\varphi\) satisfies the cocycle equation \(\varphi(\mathsf q_1)\varphi(\mathsf q_2)=\varphi(\mathsf q_3)\), which characterizes the lifted family; the flow lies in this lifted family.
+For the recorded example \(\varphi=e^{\mathrm is\operatorname{Im}\mathsf q}\) and for \(\varphi=e^{\mathrm is\tanh(\operatorname{Im}\mathsf q)}\), with \(s\neq0\), a finite-grid computation of the defect functional gives a nonzero value for explicit Hermitian Hilbert--Schmidt fluctuations in the \((2,3)\) sector, so these members are not symmetries of the kinetic term.
+For a one-parameter subgroup with multiplier \(e^{\mathrm is\mathsf L}\), every member is lifted exactly when \(\mathsf L\) satisfies the additive cocycle \(\mathsf L(\mathsf q_1)+\mathsf L(\mathsf q_2)=\mathsf L(\mathsf q_3)\); its measurable solutions are \(\mathsf L=c\ln(|\mathsf q|/|1+\mathsf q|)=-\tfrac c2\mathsf L_{\mathrm P}\) with \(c\in\mathbb R\), so the subgroups all of whose members are lifted are exactly those with generator proportional to \(\mathsf L_{\mathrm P}=2\ln(|1+\mathsf q|/|\mathsf q|)\), and \(\{c\mathsf L_{\mathrm P}>0\}=\mathfrak K_>\) for \(c>0\).
+The recorded quadratic data are invariant under the whole family and the symmetry-class conjugations distinguish no candidate, while the third-order term of the kinetic action is not: it varies by the defect functional above, which vanishes for the lifted family and is nonzero for the recorded example.
+The interacting action therefore supplies a mechanism beyond the recorded quadratic data, and the requirement of a symmetry of the action that fixes the background is enforced by the cubic term for the lifted family and broken for the recorded non-lifted example.
+These are an exact third-order term of the kinetic action, an exact defect formula for the family action on it, an exact identification of the one-parameter subgroups all of whose members are lifted as those with generator proportional to \(\mathsf L_{\mathrm P}\), and exact symbolic and finite-grid computations with witnesses.
+They do not derive the selection of \(\mathsf j_{\mathrm P}\) among all candidate one-particle spaces, prove that every non-lifted family member breaks the cubic term, prove that the stated symmetry class is the full symmetry group of the action, resolve the reading of a background fixed when the flow shifts \(X_0\) by \(2\ell t\), treat a regulated trace, the full family beyond multiplication subgroups, symbols of higher degree, identify \(-\mathrm iK_0\) or \(\mathrm d\Gamma_{\mathrm F}(k)\) with \(H_D\) of Definition~\ref{def:rhoD} or with \(U_{\mathrm{ent}}\) of Definition~\ref{def:Uent}, derive the dictionary assumption, and close nothing in Problem~A.

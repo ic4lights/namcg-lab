@@ -1,0 +1,12 @@
+OK  heading                  count=1  b'\\paragraph{The matrix-determined multiplicity operators are '
+OK  family-generation        count=1  b'generate the full multiplication von Neumann algebra'
+OK  mixed-kernel             count=1  b'mixing the two tensor factors'
+OK  odd-powers               count=1  b'are trace class, because'
+OK  dont-select              count=1  b'They do not select a candidate.'
+OK  mass-symmetry            count=1  b'no strict preference for one candidate arises'
+OK  spectral-symmetry        count=1  b'exactly symmetric under'
+OK  apollonius               count=1  b'Apollonius disks'
+OK  conclusion               count=1  b'does not derive the selection within the recorded corpus'
+OK  these-are                count=1  b'generation theorem for the family multipliers'
+OK  closer                   count=1  b'and close nothing in Problem~A.'
+ALL PINS MATCH

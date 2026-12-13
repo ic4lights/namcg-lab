@@ -1,0 +1,14 @@
+PRE   sha1 9934403e9c7d744b941e291ac07bf7ce81cc4bf1  1184650 B
+INS   sha1 fb6bb7395424a60b9a04b786ca7759e25fe28d53  3416 B  CRLF=17
+POST  sha1 f9543bad52a0281b7b4b658c01a9ff42af19335d  1188066 B
+anchor PRE line 1701, POST line 1718
+payload POST lines 1701-1717
+payload_src_r2.tex on disk is the LF source: sha1 4c8d44a90391dbc5e62d14d824d5104783f97cb2, 3397 B, 16 lines, CRLF 0
+the CRLF-normalised insertion block spliced as INS: sha1 fb6bb7395424a60b9a04b786ca7759e25fe28d53, 3416 B, CRLF 17
+byte delta POST-PRE = 3416 = len(INS) = 3416 (payload ends CRLF CRLF; the anchor blank line is consumed)
+r1 -> r2 payload diff: exactly four lines changed (L10 alpha notation R-1; L12 a.e.-class equivalence F-1; L13 off-locus equation + forced factors F-3; L16 closer Definition refs R-2); SRC delta +132 B; all other lines byte-identical to r1
+retired r1 pins (not reused): SRC a185c6e0a1106393da9ec8ed29dc4229aa3439fd 3265 B; INS 33b705b2aa780e2356b1476158c55adaf8928702 3284 B; POST 3d3f6621247d583bb81e3b1db3db4fdabbd281bd 1187934 B
+anchor: TWO-LINE form "paragraph{Missing step.}" + the line beginning "An error-controlled identification of the algebraic inclusion generated"; the single-line heading occurs 9 times in PRE and is never the anchor
+insert-only: POST minus the INS slice equals PRE byte-exact (verified by slicing)
+kit selftest: SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+kit payload guards: CLEAN; kit positive controls: all fired; generator CTRLs: escape-survival, closer-presence, continuous-rigidity, F1-ae-class, F3-forced-factors, R2-ref-rhoD, R2-ref-Uent, status-token, label, anchor-uniqueness, wrong-anchor, blank-line-join, idempotence

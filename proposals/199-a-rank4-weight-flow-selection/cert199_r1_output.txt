@@ -1,0 +1,23 @@
+=== payload_kit selftest ===
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+POST pin verified: 3a17db313ab9844cf7978d14d1758f18e043fa27  1201093 B
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg199cert-qxac9ken
+compile certificate (cert199r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+3a17db313ab9844cf7978d14d1758f18e043fa27 chapters/appH-microscopic-proofs.tex (1201093 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 535 pages, 3858211 bytes
+probe 'reduces exactly to the sign of': 1
+probe 'antiunitary involution': 1
+probe 'so the involution commutes with the flow': 1
+probe 'does not by itself prefer': 1
+probe 'an exact symmetry analysis of the adjoint involution': 1
+probe 'and close nothing in Problem A.': 19
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+RESULT: CERT PASS

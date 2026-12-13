@@ -1,0 +1,49 @@
+# valid samples: 6242912
+
+== Part A: Mobius / composition identities ==
+[PASS] A1a composition commutative  residual = 0
+[PASS] A1b zero element a.0 = 0  comp(q1,0) = 0
+[PASS] A1c composition associative  residual = 0
+[PASS] A1d identity at q=infinity  lim_(q2->oo) a.b = q1
+[PASS] A2 r-transport r3=r1r2  r(q3)-r1r2 = 0
+[PASS] A3 u-transport u3=u1u2  u(q3)-u1u2 = 0
+[PASS] A4 lifted q-form = r-form  max|phi_r-phi_q| = 1.39e-15
+[PASS] A5 family transport r(-1-q)=1/r(q)  r(-1-q)-1/r(q) = 0
+[PASS] A6 Mobius invertibility  r(1/(r-1))-r = 0
+[PASS] A7 transport Jacobian -1/q^2  d/dq[(1+q)/q] = -1.0/qr**2
+[PASS] A8 1+q1+q2=(r1r2-1)/[(r1-1)(r2-1)]  residual = 0
+
+== Part B: lifted vanishing + witness defects ==
+[PASS] B1 lifted s=0.7 n=0 D~0  max|D| = 8.67e-15
+[PASS] B1 lifted s=1.3 n=2 D~0  max|D| = 2.47e-14
+[PASS] B1 lifted s=2.0 n=5 D~0  max|D| = 4.89e-14
+[PASS] B1 lifted s=0.0 n=0 D~0  max|D| = 0.00e+00
+[PASS] B2 witness1 s=0.3 defect nonzero  nonzero frac = 0.9988, max = 2.0000
+[PASS] B2 witness2 s=0.3 defect nonzero  nonzero frac = 0.9991, max = 0.3662
+[PASS] B2 witness1 s=0.7 defect nonzero  nonzero frac = 0.9988, max = 2.0000
+[PASS] B2 witness2 s=0.7 defect nonzero  nonzero frac = 0.9991, max = 0.8331
+[PASS] B2 witness1 s=1.3 defect nonzero  nonzero frac = 0.9988, max = 2.0000
+[PASS] B2 witness2 s=1.3 defect nonzero  nonzero frac = 0.9991, max = 1.4318
+[PASS] B2 witness1 s=2.1 defect nonzero  nonzero frac = 0.9988, max = 2.0000
+[PASS] B2 witness2 s=2.1 defect nonzero  nonzero frac = 0.9991, max = 1.9211
+[PASS] B3 witness s=0 is lifted (D=0)  max|D| = 0.00e+00
+[FIRE] B4 witness non-liftedness detected  witness defect O(1) vs lifted defect ~0 (B1/B2)
+
+== Part C: continuous rigidity ingredients ==
+[PASS] C1 singular locus is 2 real equations in R^4 (codim 2, null)  equations = ['x1 + x2 + 1', 'y1 + y2']
+[PASS] C2 circle Fourier identity holds for the test psi  int int psi(zw) z^{-m} w^{-n} = delta_{mn} psi_hat(m) on psi(u)=u^2+3u^{-1}
+[FIRE] C2-teeth constraint rules out non-characters  single-delta character satisfies; two-delta non-character violates
+[PASS] C3 radial f(t)=e^{ist} is a character  residual = 0
+[PASS] C3 control: e^{ist^2} fails additive eq (nonzero)  residual nonzero: -exp(I*s*(t1 + t2)**2) + exp(I*s*(t1**2 + t2**2))
+[PASS] C4 character is a homomorphism  max|psi(r1)psi(r2)-psi(r1r2)| = 4.88e-15
+[PASS] C5 lifted = transported character  via A4 + B1
+
+== Part D: teeth / controls ==
+[FIRE] D1 wrong composition law breaks lifted vanishing  nonzero frac = 0.9992, max|D_wrong| = 2.0000
+[FIRE] D2 non-character unimodular phi has nonzero defect  nonzero frac = 0.9998
+[FIRE] D3 positive control: lifted vanishing holds  max|D| = 2.47e-14 (must be ~0)
+[PASS] D4 lifted vanishing over off-default (s,n)  max|D| over s in {-2.5,3.3,0,-0.9}, n in {7,-6,11,0} = 1.13e-13
+[PASS] D5 witness defect nonzero over off-default s  min nonzero frac over s in {0.05,0.1,5,10} = 0.9988
+
+== Summary ==
+ALL CHECKS PASS

@@ -1,0 +1,23 @@
+=== payload_kit selftest ===
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+POST pin verified: 9934403e9c7d744b941e291ac07bf7ce81cc4bf1  1184650 B
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg195cert-hxnbqegs
+compile certificate (cert195r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+9934403e9c7d744b941e291ac07bf7ce81cc4bf1 chapters/appH-microscopic-proofs.tex (1184650 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 531 pages, 3834107 bytes
+probe 'the trace cancellation': 1
+probe 'the flow lies in this lifted family': 1
+probe 'every member is lifted exactly when': 1
+probe 'supplies a mechanism beyond the recorded quadratic data': 1
+probe 'no longer discriminated by the quadratic data alone': 1
+probe 'and close nothing in Problem A.': 15
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+RESULT: CERT PASS

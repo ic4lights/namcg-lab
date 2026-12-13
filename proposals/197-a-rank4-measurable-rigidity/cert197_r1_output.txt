@@ -1,0 +1,25 @@
+=== payload_kit selftest ===
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+POST pin verified: dea37ea3f16a6f7ca2c9c33e4bb7272084f0ca47  1192587 B
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg197cert-_fza599r
+compile certificate (cert197r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+dea37ea3f16a6f7ca2c9c33e4bb7272084f0ca47 chapters/appH-microscopic-proofs.tex (1192587 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 533 pages, 3846389 bytes
+probe 'the measurable case': 1
+probe 'read modulo null sets': 1
+probe 'coincide with those of planar Lebesgue measure': 1
+probe 'is constant on the conull set': 1
+probe 'Steinhaus': 1
+probe 'the completed Haar measure': 1
+probe 'the breaking statement in the': 1
+probe 'and close nothing in Problem A.': 17
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+RESULT: CERT PASS

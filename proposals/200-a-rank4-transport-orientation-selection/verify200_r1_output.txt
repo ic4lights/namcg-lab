@@ -1,0 +1,63 @@
+=== Part A: exact continuous identities (sympy) ===
+PASS A1a log arguments multiply to 1  [(a/b)*(b/a)=1 with a=|1+q|, b=|q|>0 off the singular set]
+PASS A1b log cancellation for positive arguments  [=> L_P(-1-q) = 2 ln(|q|/|1+q|) = -L_P(q): L_P is ODD under inv]
+PASS A2 |1+q|^2 - |q|^2 = 1 + 2 Re q  [=> {L_P>0} = {Re q > -1/2}]
+PASS A3 (1+q)/q = zeta/zeta'  [=> L_P = 2 ln(|zeta|/|zeta'|); {L_P>0} = {|zeta|>|z'|}]
+PASS A4 r(inv(q)) = 1/r(q)  [inv is inversion r -> 1/r in the multiplicative transport]
+PASS A5 q(zeta, zeta^2/zeta') = -1 - q(zeta,zeta')  [the recorded kernel substitution realizes q -> -1-q]
+PASS A6a h_P = |zeta|^2/(4pi^2), d/d|zeta|^2 = 1/(4pi^2) > 0
+PASS A6b h_P = 0 only at zeta = 0; C^{-2} positive, no sign ambiguity  [C = 2pi/|zeta| > 0 (Duflo-Moore), h_P = C^{-2} > 0 off zeta=0]
+PASS A7 raising<->lowering: u - u^2/v = u(v-u)/v, sign flips for u,v>0  [u^2/v < u <=> u < v: the inv image of the raising set is the lowering set]
+
+=== Part B: finite model (numpy), OFF-DEFAULT grids and seed ===
+PASS B0a singular set off-grid (N=41,h=0.27)  [q=0,-1 not grid points for this h]
+PASS B0b inv^2 = id on grid (N=41)
+PASS B0c inv swaps the two OPEN half-spaces (N=41)  [{Re>-1/2}: 300 pts -> {Re<-1/2}; {Re<-1/2}: 300 pts -> {Re>-1/2}]
+PASS B0d null set {Re q=-1/2} is inv-invariant and {up,down,null} partition the grid (N=41)  [null has 15 pts; partition exact]
+PASS B0a singular set off-grid (N=53,h=0.19)  [q=0,-1 not grid points for this h]
+PASS B0b inv^2 = id on grid (N=53)
+PASS B0c inv swaps the two OPEN half-spaces (N=53)  [{Re>-1/2}: 598 pts -> {Re<-1/2}; {Re<-1/2}: 598 pts -> {Re>-1/2}]
+PASS B0d null set {Re q=-1/2} is inv-invariant and {up,down,null} partition the grid (N=53)  [null has 23 pts; partition exact]
+PASS B0a singular set off-grid (N=59,h=0.23)  [q=0,-1 not grid points for this h]
+PASS B0b inv^2 = id on grid (N=59)
+PASS B0c inv swaps the two OPEN half-spaces (N=59)  [{Re>-1/2}: 551 pts -> {Re<-1/2}; {Re<-1/2}: 551 pts -> {Re>-1/2}]
+PASS B0d null set {Re q=-1/2} is inv-invariant and {up,down,null} partition the grid (N=59)  [null has 19 pts; partition exact]
+PASS B0a singular set off-grid (N=61,h=0.13)  [q=0,-1 not grid points for this h]
+PASS B0b inv^2 = id on grid (N=61)
+PASS B0c inv swaps the two OPEN half-spaces (N=61)  [{Re>-1/2}: 930 pts -> {Re<-1/2}; {Re<-1/2}: 930 pts -> {Re>-1/2}]
+PASS B0d null set {Re q=-1/2} is inv-invariant and {up,down,null} partition the grid (N=61)  [null has 31 pts; partition exact]
+PASS B1a J antiunitary: <Je1,Je2> = <e2,e1> (N=47)  [|diff|=4.44e-16]
+PASS B1b TOOTH: linear pullback fails: <Le1,Le2> = <e1,e2> != <e2,e1>  [|diff|=4.54e+00 (conjugation is load-bearing)]
+PASS B1a J antiunitary: <Je1,Je2> = <e2,e1> (N=51)  [|diff|=1.57e-16]
+PASS B1b TOOTH: linear pullback fails: <Le1,Le2> = <e1,e2> != <e2,e1>  [|diff|=1.16e+00 (conjugation is load-bearing)]
+PASS B2a L_P odd on grid (N=43)  [max|L_P(inv q)+L_P(q)|=2.66e-15]
+PASS B2b J commutes with flow: conj(m_t o inv) = m_t (t=1.7, N=43)  [max|diff|=5.39e-15]
+PASS B2b J commutes with flow: conj(m_t o inv) = m_t (t=-0.9, N=43)  [max|diff|=2.67e-15]
+PASS B2b J commutes with flow: conj(m_t o inv) = m_t (t=2.6, N=43)  [max|diff|=7.11e-15]
+PASS B2b J commutes with flow: conj(m_t o inv) = m_t (t=0.03, N=43)  [max|diff|=8.33e-17]
+PASS B2b J commutes with flow: conj(m_t o inv) = m_t (t=-3.3, N=43)  [max|diff|=7.11e-15]
+PASS B2c TOOTH-premise: even generator is inv-invariant (N=43)
+PASS B2d TOOTH: even generator INVERTS: conj(m_g o inv) = m_g^{-1} != m_g on a set of positive measure (N=43)  [inversion identity exact; differs from m_g on 100% of the grid (g=0 point excluded by the fraction); oddness of L_P is load-bearing]
+PASS B2a L_P odd on grid (N=55)  [max|L_P(inv q)+L_P(q)|=1.33e-15]
+PASS B2b J commutes with flow: conj(m_t o inv) = m_t (t=1.7, N=55)  [max|diff|=2.62e-15]
+PASS B2b J commutes with flow: conj(m_t o inv) = m_t (t=-0.9, N=55)  [max|diff|=1.32e-15]
+PASS B2b J commutes with flow: conj(m_t o inv) = m_t (t=2.6, N=55)  [max|diff|=3.55e-15]
+PASS B2b J commutes with flow: conj(m_t o inv) = m_t (t=0.03, N=55)  [max|diff|=1.11e-16]
+PASS B2b J commutes with flow: conj(m_t o inv) = m_t (t=-3.3, N=55)  [max|diff|=5.33e-15]
+PASS B2c TOOTH-premise: even generator is inv-invariant (N=55)
+PASS B2d TOOTH: even generator INVERTS: conj(m_g o inv) = m_g^{-1} != m_g on a set of positive measure (N=55)  [inversion identity exact; differs from m_g on 100% of the grid (g=0 point excluded by the fraction); oddness of L_P is load-bearing]
+PASS B3 raising<->lowering duality on random pairs  [3000/3000 pairs dual (exceptions only on the null set |zeta|=|zeta'|)]
+PASS B4 flow generator takes both signs on {zeta_1>zeta_1'} (appH L1387)  [the translation half-space cannot orient the flow; not a candidate]
+
+=== Part C: candidate-by-candidate determination ===
+PASS C1a h_P = C^{-2} > 0 and h_P*C^2 = 1 on 2000 random zeta  [2000/2000]
+PASS C1b h_P>0 forces a real principal log (no branch ambiguity)  [Im log(h_P)=0.00e+00; h_P^{it}=exp(it log h_P) single-valued]
+PASS C1c TOOTH: a negative base would carry a branch phase (Im != 0)  [Im log(-h_P)=3.142 ~ pi: this is exactly the sign ambiguity h_P does not have]
+PASS C2a lifted multiplier satisfies phi(q)=conj(phi(-1-q)) (s=1.3,n=2)  [max dev=8.95e-16 => J M_phi J = M_phi: family is J-invariant]
+PASS C2a lifted multiplier satisfies phi(q)=conj(phi(-1-q)) (s=-0.7,n=-3)  [max dev=7.35e-16 => J M_phi J = M_phi: family is J-invariant]
+PASS C2a lifted multiplier satisfies phi(q)=conj(phi(-1-q)) (s=2.2,n=5)  [max dev=1.76e-15 => J M_phi J = M_phi: family is J-invariant]
+PASS C3a raising and its inv image (lowering) are disjoint on the generic grid  [no generic point is both raising and lowering after inv]
+PASS C3b raising union lowering-image exhausts the generic set  [all 1012 generic points covered: the raising<->lowering exchange is exhaustive, not partial]
+
+NFAIL = 0
+VERIFY PASS

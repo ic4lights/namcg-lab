@@ -4460,3 +4460,1164 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   transfer to it. The ch17-named continuum-limit component stays unrouted
   (researcher-originated sub-problem only; scout 20261211-1156 negative-search
   finding: no published mechanism or obstruction found).
+
+## 194 - a-rank4-selection-candidate-set (2026-12-11, continuous run)
+
+- Problem: A (rank-4 candidate one-particle-space family; the symmetry input
+  (a) at appH L1374). Bounded non-derivability theorem; frontier edge
+  A.map.rank4-stabilizer-symmetry-derivation (chain-4 HEAD, rank 3,
+  attempted-open since the post-117 refresh), taking its
+  closable_now_post117 second disjunct: state precisely why the selection
+  principle cannot be derived from anything the matrix theory determines, on
+  the candidate set the item-193 lifting theorem narrows. Gating check
+  (hard rule 1), independently confirmed by the gatekeeper: the selection
+  principle is NOT gated upstream by the transport-relation /
+  transfer-identity gap (the selection data lives on the K tensor factor,
+  the recorded operators on the H factor - item 191 tensor-factor
+  separation); the head edge stands, no pivot.
+- Claim (one sentence): on the rank-4 recorded tensor realization, a
+  one-parameter subgroup of the family acting by multiplication
+  is exactly the multiplication by e^{isL} with L a real function odd under
+  q -> -1-q (iff, the "for every s" quantifier essential), the candidate
+  one-particle spaces are exactly h_L = Y(H tensor L^2({L>0})) (the recorded
+  complex-structure mechanism, appH L1364), the flow is the matrix-determined
+  case L_P = 2 ln(|1+q|/|q|) with {L_P>0} = {Re q > -1/2} = K_>, and both
+  recorded selection routes - the recorded functionals (blind by tensor
+  separation, item 191) and the symmetry-class conjugations (which commute
+  with every candidate generator and distinguish no candidate, item 193 C7,
+  inclusion-safe) - are exactly insufficient on this set, so the selection of
+  j_P is precisely the residual symmetry input (a).
+- Rounds: 1. r1 ACCEPT | none | none | first | 0/0. Three minor, non-blocking
+  findings, no required action on any: (1) C4 records appH L1359's main clause
+  and omits its equal-w_k conditional - not a defect, the rank-4 point
+  carries the time index on E_2 or E_3 and the conclusion does not depend on
+  uniqueness; (2) C5's lifted-multiplier mechanism is the
+  continuous-conjugation one (the discrete a=+-1 label symmetries do not act
+  by kernel multipliers) - inclusion-safe, robust, inherited from the
+  accepted item-193 C7; (3) make194_r1.py docstring says "ten content pins"
+  against 9 pins + the closer-removal control - cosmetic. Gatekeeper
+  re-derived C1-C6 independently (own seed 20261211, own parameters): the
+  "for every s" quantifier confirmed with its own tooth (the non-odd
+  L = Re q + pi + 0.5 passes at s = 1, -2, residual ~1e-15, fails at s =
+  0.3, residual 1.62); worst commutator 7.3e-15; positive-set identity exact
+  on a 300k off-default grid and symbolically. No revision rounds.
+- Final verdict: ACCEPT, integrate as-is. INTEGRATED, ordinal 118, uncommitted
+  (author to commit) on local/gpu on top of the author's commit 1c00ed2.
+  Backup scratch/integrator-backup/194-r1/ (== PRE, sha1 verified); live POST
+  re-hashed by the orchestrator post-splice (66900921..., 1,179,036 B, 6,008
+  CRLF, 0 bare LF).
+- Proved (derived, within the exact hypothesis class "the appH L1374 candidate
+  family on the rank-4 recorded tensor realization; multiplication
+  one-parameter subgroups; L real; the family condition for every s"): C1 the
+  odd-generator iff; C2 the candidate spaces as the positive spectral
+  subspaces (uniqueness not claimed for a degenerate odd L vanishing on a
+  positive-measure set - the gatekeeper confirmed such an L exists); C3 the
+  flow as the L_P case with {L_P>0}=K_>; C5 the class conjugations commute
+  with every candidate generator. C4 (the matrix determination of L_P) and C6
+  (the functionals' blindness) are recorded/cited from appH L1359, L1145,
+  L1122-1124 and item 191 (appH L1605-1617), transparently labelled, not
+  re-derived. Pack: 26 real checks + 1 injected control, 0 genuine failures;
+  generator 9 content pins + closer-removal control + 22 kit CTRL-FIRED
+  controls, 0 DEAD; kit SELFTEST PASS (23 controls); out-of-repo compile CERT
+  PASS (0 undefined refs, 0 overfull >2pt, 529 pp, probes 1/1/2/14).
+- Open: the selection of j_P remains the stated symmetry input (a). The
+  characterization is exact only for the family's multiplication
+  one-parameter subgroups; the full family of unitaries V commuting with the
+  involution gives the larger candidate set {Y(H tensor {G>0}): G self-
+  adjoint, GJ = -JG}, not characterized here. The class is not proved to be
+  the full symmetry group; the "fixes the background" reading (the flow
+  shifts X_0 by 2 ell t) is flagged, not resolved. Problem A: Status: OPEN.
+  Priority: CRITICAL PATH for the matrix-derived label. Completion:
+  PROGRAMME CONDITIONAL (unchanged; no status/priority/completion label
+  touched anywhere). Closes nothing.
+- Milestone code: none. Bounded derivation-grade sub-lemma; not a
+  BREAKTHROUGH (the live remainder - the selection mechanism - is located
+  precisely but remains open); no label change; insert-only. No blind second
+  gatekeeper (not required: no BREAKTHROUGH / LABEL-CHANGE-PROPOSED / M1).
+- Integration record: insert-only +11/-0, single hunk immediately before the
+  unique two-line Missing-step anchor (PRE L1658; the single-line heading
+  occurs 9 times and was never the anchor). PRE sha1 a2ec4568 (1,175,140 B,
+  5,997 CRLF) + INS sha1 ec671af6 (3,896 B, 11 CRLF) = POST sha1 66900921
+  (1,179,036 B, 6,008 CRLF); POST-minus-INS == PRE byte-exact; payload at
+  POST L1658-1668, anchor PRE 1658 -> POST 1669; pure CRLF, 0 bare LF, no
+  BOM; bib untouched (no \cite; citecheck not applicable). build_check PASS:
+  529 pages, overfull >2pt 0 (max 0.00pt), undefined refs/citations 0,
+  multiply-defined 0, git diff --check clean, PDF restored. Closer probe
+  "and close nothing in Problem~A." count 13 -> 14. Scan record: protocol
+  3(a) DUE (ordinal 118) and COMPLETE as the split-pass
+  union - pass A (all 29 non-appH chapter files, 9,853 manifest lines;
+  scratch/gk194-scan/passA-journal.md), pass B (appH L1658-5997, 4,340 lines;
+  passB-journal.md), pass C (appH L260-1110, 851 lines, closing the main
+  review's stated L275-1099 coverage caveat; passC-journal.md) plus the main
+  review's reads (appH L1-268, L1100-1665 and every passage cited); the
+  union covers every manifest line; recorded as a union, NOT one full scan;
+  zero contradiction candidates. 3(c) does NOT fire (insert-only proven
+  byte-exact; zero Status/CRITICAL PATH/PROGRAMME CONDITIONAL tokens; no
+  label/definition/assumption/scope change).
+- Next avenues (review-194 ranking; pathfinder re-ranks post-integration):
+  (1) derivation of the selection principle (input (a)) via a
+  mechanism the matrix integral supplies beyond the recorded quadratic data
+  (a regulated trace outside the trace class, state/defect data, or the
+  interacting action, reduced to NAMCG's objects) - top open avenue and the
+  live remainder; (2) extension of the candidate characterization to the FULL
+  family of unitaries V commuting with the involution - the most direct
+  widening of the present result; (3) derivation that the symmetry class
+  (appH L1354) is the full symmetry group (rank-4 edge
+  `A.map.rank4-symmetry-class-fullness`, untried); (4) resolution of the
+  "fixes the background" reading (rank-5 edge
+  `A.map.rank4-fixes-background-reading`, untried); (5) upstream, the
+  transport-relation /
+  transfer-identity derivation gating the Missing step - a different
+  derivation on the H tensor factor; this package does not transfer to it.
+
+## 195 - a-rank4-selection-mechanism (2026-12-11, continuous run)
+
+- Problem: A (rank-4 candidate family; the selection mechanism - the live
+  remainder of frontier edge A.map.rank4-stabilizer-symmetry-derivation
+  (chain-4 HEAD, rank 3, attempted-open), review-194 avenue (1): a mechanism
+  beyond the recorded quadratic data; the interacting action, the third of
+  the three named at appH L1615 (the regulated trace route was closed by
+  item 192; state/defect data is not carried by this background).
+- Claim (one sentence): the interacting action supplies a derived selection
+  mechanism - the cubic term S_3 of the kinetic action eq:Smatrix has the
+  exact defect functional S_3[phi a] - S_3[a] = -(w_2 w_3/g^2) Tr(phi
+  k_23^(1) Delta) with composition law q_3 = q_1 q_2/(1+q_1+q_2), which
+  vanishes identically for EVERY lifted character U_{alpha,n} of item 193
+  (the flow being the alpha=2t, n=0 member) and is broken (nonzero,
+  grid-convergent) for the recorded example e^{is Im q} and the bounded-phase
+  variant e^{is tanh(Im q)}, and the multiplication one-parameter subgroups
+  all of whose members are lifted are exactly those with generator
+  proportional to L_P = 2 ln(|1+q|/|q|), {c L_P > 0} = K_> for c > 0, exact
+  including the boundary - so the requirement of a symmetry of the action
+  that fixes the background is no longer discriminated by the quadratic data
+  alone.
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS | none | none | first | 0/1:
+  three required corrections + one ride-along, no blocking finding, math
+  sound - a tautological B5a check (the item-117 green-check-with-no-teeth
+  pattern, reported as a verified invariant); a headline sentence
+  overreach ("enforced ... for the lifted family" implying the lifted family
+  satisfies the full requirement, which the payload's own disclaimer
+  contradicts); a trace-cancellation attribution omitting unimodularity
+  (the family condition alone gives |phi|^2 = 1 only under unimodularity); a
+  B6d threshold description misstated. r2 ACCEPT | none | none | improving |
+  0/0: all four closed with the smallest text that records the corrections;
+  the B5b side effect adjudicated (the -4.427120e-01 figure is the COMMON
+  direct/formula value in the check's message format, not a discrepancy;
+  rel diff 3.91e-16 passing; the 3.25e-16 -> 3.91e-16 shift is exactly what
+  the independent kernel's floating-point path predicts); no new findings.
+- Final verdict: ACCEPT, integrate as-is on the r2 pins (r1 pins INS
+  743975b6.../5,516 B and POST c16a4b42.../1,184,552 B retired). INTEGRATED,
+  ordinal 119, uncommitted (author to commit) on local/gpu on top of the
+  author's commit 1c00ed2. Backup scratch/integrator-backup/195-r2/ (== PRE,
+  sha1 verified); live POST re-hashed by the orchestrator post-splice.
+- Proved (derived, exact; the gatekeeper re-derived every load-bearing
+  identity independently in r1): the third-order term S_3 and its expansion
+  convention (the order-3 factor 1/2 from cyclicity), with the recorded S_2
+  as its second-order part; the (2,3)-sector reduction (a_0 = a_1 = 0) and
+  the k_23^(1) formula against the manuscript realization X_2 = -ell zeta_1,
+  X_3 = -ell zeta_2 (appH L156, L1524-1526); the exact defect functional with
+  the composition law; vanishing for EVERY lifted character U_{alpha,n}
+  (alpha real, n integer - not only the multiplication subgroup, not only the
+  flow); the classification (all members lifted <=> additive cocycle with
+  the every-s quantifier <=> measurably generator proportional to -L_P/2; the
+  "only if" direction inherits the measurable-homomorphism theorem from
+  item 193's accepted precedent, labeled, not re-proven); the positive-set
+  identity including the boundary Re q = -1/2. Witness-grade (numerical,
+  convergent, off-default-checked, negative s included, cross-implementation
+  agreement 0.04%): the two non-lifted members break S_3; the analytic
+  non-vanishing is NOT proven in the package and the payload tiers it
+  honestly. Trace cancellation stated with both hypotheses explicit (family
+  condition + unimodularity |phi| = 1, mirroring appH L1638). Pack r2: 37
+  checks, 0 failures, B5a now genuine (2.29e-16 < 1e-12); generator 12
+  content pins + mutation controls, 0 DEAD; kit SELFTEST PASS (23 controls);
+  out-of-repo compile CERT PASS (0 undefined refs, 0 overfull >2pt, 531 pp).
+- Open: the selection's uniqueness and the selecting datum - input (a)
+  remains an input; the general breaking statement (every non-lifted
+  measurable unimodular member breaks S_3) is not proven; the full-family
+  characterization beyond multiplication subgroups is open; the symmetry-
+  class fullness and the fixes-background reading (the flow shifts X_0 by
+  2 ell t) are open. Problem A: Status: OPEN. Priority: CRITICAL PATH for
+  the matrix-derived label. Completion: PROGRAMME CONDITIONAL (unchanged; no
+  status/priority/completion label touched anywhere). Closes nothing.
+- Milestone code: none. Not a BREAKTHROUGH: the selecting datum is not
+  derived; the package supplies the mechanism the datum must consume (the
+  directive reserves the flag for deriving a critical-path step and warns
+  against flags that reward the supply of a means over the derivation of a
+  step). No blind second gatekeeper (not required: no BREAKTHROUGH /
+  LABEL-CHANGE-PROPOSED / M1). r2 adds no derivation; the r1 assessment
+  stands.
+- Integration record: insert-only +32/-0, single hunk immediately before the
+  unique two-line Missing-step anchor (PRE L1669-1670; the single-line
+  heading occurs 9 times and was never the anchor). PRE sha1 66900921
+  (1,179,036 B, 6,008 CRLF) + INS sha1 348c08f9 (5,614 B, 32 CRLF; the LF
+  source 7e52f0b9 / 5,580 B was never spliced) = POST sha1 9934403e
+  (1,184,650 B, 6,040 CRLF); POST-minus-INS == PRE byte-exact; payload at
+  POST L1669-1700, anchor PRE 1669 -> POST 1701; pure CRLF, 0 bare LF, no
+  BOM; bib untouched (no \cite; citecheck not applicable). build_check PASS:
+  531 pages, overfull >2pt 0 (max 0.00pt), undefined refs/citations 0,
+  multiply-defined 0, git diff --check clean, PDF restored. Closer probe
+  "and close nothing in Problem~A." count 14 -> 15; five payload-unique
+  probes each count 1. Scan record: 3(a) NOT due (ordinal 119; next due
+  123); 3(c) does NOT fire (insert-only proven byte-exact; zero Status /
+  CRITICAL PATH / PROGRAMME CONDITIONAL tokens; no label/definition/
+  assumption/scope change - verified by the gatekeeper on the r2 payload);
+  coverage "digest + targeted reads" - NOT a full scan. Reviews saved
+  verbatim: review-r1.md (23,595 B, sha1 389b6131...), review-r2.md (16,629
+  B, sha1 54b11974...).
+- Next avenues (review-r2 ranking; pathfinder re-ranks post-integration):
+  (1) the general breaking statement - prove analytically that the cocycle
+  defect D = phi(q_1) phi(q_2) - phi(q_3) is nonzero a.e. for every
+  non-lifted measurable unimodular phi (would upgrade the witnesses to a
+  theorem and complete the mechanism side of the head edge) - the immediate
+  missing step on the multiplication-subgroup candidate set; (2) the
+  full-family characterization beyond multiplication subgroups (rank-6 edge
+  `A.map.rank4-candidate-family-full-characterization`, untried); (3) the
+  selection step itself - which candidate one-particle space the action
+  symmetry selects (the head edge's requires_symbol); (4) the fixes-
+  background reading (rank-5 edge
+  `A.map.rank4-fixes-background-reading`, untried). The Missing step and the
+  upstream transport/transfer lead are unchanged.
+
+## 196 - a-rank4-general-breaking (2026-12-11, continuous run)
+
+- Problem: A (rank-4 candidate family; the general breaking statement -
+  frontier edge A.map.rank4-general-breaking-statement, rank 4,
+  untried, first in band in dispatch_order_post119; the review-195-r2
+  avenue (1) target: prove analytically that the cocycle defect
+  D = phi(q_1)phi(q_2) - phi(q_3) is nonzero a.e. for EVERY non-lifted
+  measurable unimodular phi, upgrading the two item-195 witnesses to
+  a theorem).
+- Claim (one sentence): bounded advance with one established
+  derivation - the breaking statement, read modulo null sets (lifted
+  as an almost-everywhere class), is EQUIVALENT to measurable a.e.-
+  character rigidity on C* under the transport r=(1+q)/q (Theorem 1,
+  established equivalence, neither side proven, the family-condition
+  automatic lemma via the diffeomorphism f(r,s)=(rs,1/s) supplying
+  the reverse direction); every CONTINUOUS non-lifted unimodular
+  member breaks the cubic term (Theorem 2, established derivation:
+  continuous phi with D=0 a.e. is lifted - the two item-195 witnesses
+  e^{is Im q} and e^{is tanh(Im q)} are upgraded from finite-grid
+  examples to theorem instances); and the measurable case reduces
+  exactly to a.e.-character rigidity (Theorem 3, established
+  isolation; the rigidity itself unresolved).
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS | none | none | first |
+  0/1: F-1 major - the headline equivalence sentence was FALSE under
+  the manuscript's pointwise reading of "lifted" (gatekeeper
+  counterexample: phi_0 = i on the upper half of the null circle
+  N = {|q+1/2| = 1/2}, -i on the lower half, 1 elsewhere - measurable,
+  unimodular, family-condition-satisfying, not pointwise lifted, yet
+  D=0 a.e.); corrected to the a.e.-class reading in both halves.
+  F-2 - the proposal omitted the reverse-direction automatic lemma,
+  the a.e.-class-reading rationale and the radial forcing argument
+  (C3 is a sanity check, not the forcing); recorded. F-3 - "the
+  transported psi is then a continuous homomorphism of C*" overstated
+  the direct consequence; restated as the off-antidiagonal equation
+  plus the forced circle/radial factors. Ride-alongs R-1 (radial
+  exponent s -> alpha matching appH L1651), R-2 (closer restores the
+  def:rhoD / def:Uent Definition refs), R-3 (head-edge N5 obstruction
+  restated per the adjudication) all taken. r2 ACCEPT | none | none |
+  improving | 0/0: all three corrections taken verbatim; the payload
+  r1->r2 diff is exactly 4 of 16 lines (+132 B, byte-verified diff
+  discipline); new executable Parts E/F encode the F-1 counterexample
+  (tooth E5 fires on the full conjunction; 12 exact lattice points on
+  N; 6,191,202 off-N pairs with D=0) and the automatic lemma + radial
+  forcing (F1a-e residuals 0, det = -1/s; F4 tooth fires for four
+  off-default (s_+, s_-) pairs); 7 teeth fire; the 531 -> 533 page
+  move was bisected to a benign ~133-rendered-character reflow
+  cascade with 0 overfull in every variant and ruled sound; one
+  immaterial prose-count note (21 vs 22 kit CTRL lines) requiring no
+  action.
+- Final verdict: ACCEPT, integrate as-is on the r2 pins (r1 pins SRC
+  a185c6e0 / INS 33b705b2 / POST 3d3f6621 retired, recorded in
+  splice-r2.txt, not reused). INTEGRATED, ordinal 120, uncommitted
+  (author to commit) on local/gpu on top of the author's commit
+  1c00ed2. Backup scratch/integrator-backup/196-r2/ (== PRE, sha1
+  verified); live POST re-hashed independently by the orchestrator
+  post-splice.
+- Proved (derived, exact; the gatekeeper re-derived every load-bearing
+  identity independently in r1 and re-verified every change in r2):
+  the transport r = (1+q)/q = 1+1/q identities (r_3 = r_1 r_2; the
+  family condition transports to psi(r) = conj(psi(1/r)); domain
+  bookkeeping q in C\{0,-1} <-> r in C\{0,1}; composition-monoid
+  axioms); the equivalence with the automatic lemma (the gatekeeper's
+  proof: f(r,s) = (rs, 1/s) is a global diffeomorphism of C* x C*,
+  Jacobian -1/s, Fubini gives psi(s)psi(1/s) = 1 a.e., so the
+  unrestricted and family-restricted rigidities coincide and the
+  isolation is exact); the continuous rigidity theorem (off-
+  antidiagonal transported equation; circle Fourier single delta;
+  radial half-line semigroup homomorphisms e^{is+-t} with cross
+  terms forcing s_+ = s_-; combination on a dense open set plus
+  continuity); the witness upgrade (both witnesses continuous and
+  family-condition-satisfying; non-liftedness by the recorded grid
+  result plus the appH L1693 characterization by contraposition).
+  The a.e.-class reading is load-bearing: under the pointwise reading
+  the breaking statement is FALSE (the F-1 counterexample).
+- Open: the measurable a.e.-character rigidity on C* - the single
+  remaining step between the proved continuous case and the full
+  breaking statement (the radial factor is the measurable a.e. Cauchy
+  equation; the scout negative-search record says no published
+  theorem - NOT independently verified; an SME confirmation is
+  worthwhile before dispatch and bounds the expected payoff without
+  gating the derivation). The selection datum / input (a), the
+  full-family characterization and the fixes-background reading are
+  untouched. Problem A: Status: OPEN. Priority: CRITICAL PATH for
+  the matrix-derived label. Completion: PROGRAMME CONDITIONAL
+  (unchanged; no status/priority/completion label touched anywhere).
+  Closes nothing.
+- Milestone code: none. Not a BREAKTHROUGH: a bounded advance on a
+  mechanism sub-step - the continuous class is derived but the edge's
+  full target stays open and the selecting datum is not derived (the
+  directive reserves the flag for deriving a critical-path step and
+  warns against flags that reward the supply of a means over the
+  derivation of a step). No blind second gatekeeper (not required:
+  no BREAKTHROUGH / LABEL-CHANGE-PROPOSED / M1).
+- Integration record: insert-only +17/-0, single insertion immediately
+  before the unique two-line Missing-step anchor (PRE L1701; the
+  single-line heading occurs 9 times and was never the anchor). PRE
+  sha1 9934403e (1,184,650 B, 6,040 CRLF) + INS sha1 fb6bb739
+  (3,416 B, 17 CRLF; the LF source 4c8d44a9 / 3,397 B was never
+  spliced) = POST sha1 f9543bad (1,188,066 B, 6,057 CRLF);
+  POST-minus-INS == PRE byte-exact; payload at POST L1701-1717,
+  anchor PRE 1701 -> POST 1718; pure CRLF, 0 bare LF, 0 bare CR, no
+  BOM; bib untouched (no \cite added; \ref +2 to the pre-existing
+  unique def:rhoD / def:Uent). build_check PASS: 533 pages (531 ->
+  533 benign reflow, bisected), overfull total 0 (max 0.00pt),
+  undefined refs/citations 0, multiply-defined 0, git diff --check
+  clean, PDF restored. Closer probe "and close nothing in
+  Problem~A." count 15 -> 16; hygiene: Status: 11 -> 11, CRITICAL
+  PATH 12 -> 12, PROGRAMME CONDITIONAL 61 -> 61, \label 16 -> 16,
+  \cite 242 -> 242. Scan record: 3(a) NOT due (ordinal 120; next
+  due 123); 3(c) does NOT fire (insert-only proven byte-exact; zero
+  Status / CRITICAL PATH / PROGRAMME CONDITIONAL tokens; no
+  label/definition/assumption/scope change - verified by the
+  gatekeeper on the r2 payload bytes); coverage "digest + targeted
+  reads" - NOT a full scan. Reviews saved verbatim: review-r1.md
+  (32,919 B, sha1 78d0738b...), review-r2.md (18,483 B, sha1
+  324c0120...).
+- Next avenues (review-r2 ranking; pathfinder re-ranks post-
+  integration): (1) the measurable a.e.-character rigidity on C* -
+  closes the edge if proven, redirects it if a counterexample exists;
+  most promising attack per scout N8: recast D as a measurable
+  cocycle / difference-operator object and run a Steinhaus /
+  automatic-continuity argument (Meyerovitch-Solan 2306.15979 is the
+  recorded template, NOT in bib - citecheck + bib pipeline if cited);
+  (2) the selection step itself - head edge
+  A.map.rank4-stabilizer-symmetry-derivation (rank 3, attempted-open)
+  - per the gatekeeper adjudication the N5 GMA route is NOT blocked:
+  the literal state instantiation is blocked by the recorded
+  obstruction appH L1141-1142 (phi_P is not a state; no faithful
+  normal state has sigma^P as its modular group), the weight-based
+  type-condition variant is open but unequipped, and its likely
+  negative outcome repeats the item-194 bounded shape (deprioritized
+  under rule 2a); (3) the full-family characterization beyond
+  multiplication subgroups (rank-6 edge, untried; no-go-strengthening
+  weighing); (4) the fixes-background reading (rank-5 edge, untried).
+  The Missing step and the upstream transport/transfer lead are
+  unchanged.
+## 197 - a-rank4-measurable-rigidity (2026-12-12, continuous run)
+
+- Problem: A (rank-4 candidate family; the live remainder of frontier edge
+  A.map.rank4-general-breaking-statement (chain 4, rank 4, attempted-open) -
+  the measurable a.e.-character rigidity on C*, the single remaining step
+  item 196 isolated between the proved continuous case and the full breaking
+  statement; first entry of dispatch_order_post120, ordered first on
+  derivation-first grounds).
+- Claim (one sentence): every completed-Haar-measurable psi: C* -> S^1 with
+  the homomorphism equation psi(r_1)psi(r_2) = psi(r_1 r_2) on a conull set
+  agrees a.e. with a continuous character |r|^{i alpha} e^{i n arg r}
+  (alpha real, n integer) - an ORIGINATED proof (Shape 2: Fubini good set ->
+  four-pair constancy chain -> pi homomorphism -> completed-Haar
+  measurability transfer -> Steinhaus-Weil via Cor 17 of arXiv:2406.12143v2
+  -> character classification), and via the established item-196 Theorem-1
+  equivalence (appH L1712, a.e.-class reading load-bearing per its F-1) this
+  derives the breaking statement for EVERY measurable unimodular family
+  member, completing the mechanism side of the head edge.
+- Rounds: 1. r1 ACCEPT | none | none | first | 0/0. Four minor findings, no
+  required action on any: F-1 "Haar-measurable" shorthand disambiguated in
+  context (proposal hypothesis audit + payload line 9); F-2 the a.e.-lifted
+  definition's transport compression resolved within the sentence by the kept
+  transport; F-3 the post-replacement "remaining ... established" tension
+  accepted as the minimal accurate supersession (re-framing would be a second
+  edit); F-4 integrator note (the combined POST sha1 changes once the
+  replacement is applied; the generator is not re-run - fail-closed PRE pin,
+  expected). Gatekeeper independently re-derived Steps 0-7 (including the two
+  dispatched risk points: (1) Step 4(v) extension valid - the product identity
+  is proved for ALL x,y via conull witness intersections, no factorization
+  needed, x=1 gives the inverse everywhere; (2) completed-Haar transfer -
+  Cor 17's proof consumes exactly this, and the proposal's Borel bridge
+  verified); ran the pack with its own off-default perturbations and own seeds
+  (characters (alpha,n) in {(17.3,-11), (-3.7,5), (0.001,1), (12,0)} fail
+  fraction 0; non-integer n=-1/3 tooth fires at 0.247; F-1 counterexample
+  defect shrinking at its own box/epsilon 4.3e-3 -> 6.7e-4; composition law +
+  antidiagonal identity at 20,000 random points max err ~1e-14; four-pair
+  chain test with teeth: 28,542 samples 0 violations + 1,335 active-failure
+  controls); re-fetched and read the primary records itself (arXiv:2502.01581
+  v1 HTML full text Thm 1.1/Cor 1.2; v2 removal comment; JSL DOI
+  10.1017/jsl.2025.10168; arXiv:2406.12143v2 Thm 16/Cor 17 with proof;
+  erratum cannot touch Thm 16/Cor 17). SHAPE-2 adjudication: origination is
+  the correct call - the v2 overlap is unresolvable after documented searches
+  (scout + researcher; Kleppner 1989 verified NOT the overlap; "Yongle Jian"
+  0 hits), citing a preprint version whose published successor removed the
+  material is citation-unstable (hard-rule-7 risk), derivation-first favours
+  deriving the step, and the item-193 uncited-classical precedent is verified
+  real (no bib entry). ~L1714 one-clause replacement adjudicated ACCEPT
+  (necessary to prevent a contradiction the insertion would create; smallest
+  accurate supersession; label-free; anchor unique x1 in PRE, echoed nowhere
+  else in chapters/). 3(c) does NOT fire (bookkeeping supersession, not a
+  scope/definition/assumption/status-passage change). 3(a) NOT due (ordinal
+  121; next due 123). NO PRIOR-CLAIM-ERROR: the L1714 clause was accurate
+  when written (item 196, ordinal 120) and is superseded, not false; the
+  prior scout's "no published theorem" record (reports/sme-scout-20261211-
+  2002.md L107) lives outside chapters/ and was corrected by
+  reports/sme-scout-20261212-0052.md.
+- Final verdict: ACCEPT, integrate as-is on the r1 pins (primary insert-only
+  payload + secondary one-clause replacement, applied together per the
+  review's Recommended disposition). INTEGRATED, ordinal 121, uncommitted
+  (author to commit) on local/gpu on top of the author's commit 1c00ed2.
+  Backup scratch/integrator-backup/197-r1/appH-pre-197-r1.tex (== PRE, sha1
+  verified); combined POST re-pinned by the integrator (364f99cf...), and the
+  payload-only POST independently confirmed equal to the certified dea37ea3...
+  before the combined state was computed.
+- Proved (derived, exact; every load-bearing step independently re-derived by
+  the gatekeeper): the measurable a.e.-character rigidity theorem on C*
+  (Steps 0-7 complete; the only consumed external instrument is the classical
+  Steinhaus-Weil automatic-continuity theorem, Cor 17 of arXiv:2406.12143v2,
+  statement AND proof verified verbatim by both the researcher and the
+  gatekeeper; the manuscript's own C*-character instance is recorded at appH
+  L1648, uncited-classical precedent); the breaking statement in the a.e.-
+  class reading for every measurable unimodular family member (consumes the
+  established item-196 Theorem-1 equivalence at appH L1712 with exactly its
+  adjudicated quantifiers - rigidity side "every measurable psi solving that
+  equation almost everywhere"; the "breaks" transfer is item-196 established
+  content, honestly not re-proved). Corroborated, NOT load-bearing: Rosendal
+  arXiv:2502.01581v1 Thm 1.1/Cor 1.2 (verified verbatim from the v1 HTML);
+  the v2/JSL removal of the material verified; the overlap identity UNRESOLVED
+  (documented negative search; the package cites nothing, so a record
+  question, not a dependency). Pack: 27 checks PASS (Parts A-D) with every
+  numeric control firing and off-default coverage (5 (alpha,n) pairs incl.
+  alpha=sqrt(2),pi; 5 disk centres incl. near the q=0 singularity;
+  epsilon-scalings; the F-1 counterexample; non-integer-n branch-cut control;
+  fat-set controls); generator kit selftest PASS (23 controls), 0 DEAD,
+  escape-survival guard (220 backslashes SRC==INS, command multiset
+  identical), closer/status-token/label/anchor-uniqueness/wrong-anchor/
+  blank-line-join/idempotence controls all fire; out-of-repo compile CERT
+  PASS (0 undefined refs/citations, 0 overfull >2pt, 533 pp, 8/8 probes),
+  re-run by the gatekeeper.
+- Open: the selection datum / input (a) - head edge
+  A.map.rank4-stabilizer-symmetry-derivation remains OPEN, now with the
+  mechanism side COMPLETE (the cubic term provably discriminates lifted vs
+  non-lifted measurable members, so the datum must select within the lifted
+  family); the full-family characterization beyond multiplication subgroups,
+  the fixes-background reading, the symmetry-class fullness, the regulated
+  trace, higher-degree symbols, the dictionary assumption and the Missing
+  step (the error-controlled identification with H_D/U_ent) are all
+  untouched. Problem A: Status: OPEN. Priority: CRITICAL PATH for the
+  matrix-derived label. Completion: PROGRAMME CONDITIONAL (unchanged; no
+  status/priority/completion label touched anywhere). Closes nothing.
+- Milestone code: none. The gatekeeper records that a reasonable reader could
+  flag M1 (the package derives, not assumes, the important isolated step
+  recorded at appH L1714) but adjudicates it below the milestone bar: a
+  component-level sub-step of Problem A whose Missing step, head edge and all
+  labels are untouched, on the precedent chain of items 193-196 (all ACCEPT,
+  all partial advances, none milestone). NOT a BREAKTHROUGH: the gating
+  selection datum and the dictionary identification remain; flagging would
+  reward a verified completion of an anticipated sub-step. No blind second
+  gatekeeper (not required: no BREAKTHROUGH / LABEL-CHANGE-PROPOSED / M1 flag
+  on the verdict).
+- Integration record: insert-only +13/-0 (INS sha1
+  adb8b1a0a8252e5b69b29ab7733c98373f0ebcad, 4,521 B, 13 CRLF; the LF source
+  30d3b15f.../4,506 B was never spliced) + the secondary one-clause
+  replacement at PRE L1714 (101 B -> 52 B, net -49 B: "this rigidity is not
+  established, so the breaking statement remains open beyond the continuous
+  case." -> "this rigidity is established in the next paragraph."; anchor
+  unique x1 in PRE, zero occurrences of the replacement text before the
+  edit). PRE sha1 f9543bad52a0281b7b4b658c01a9ff42af19335d (1,188,066 B,
+  6,057 CRLF) + INS - clause delta = COMBINED POST sha1
+  364f99cf8f5fda36f9e137167e745f1ee9efd498 (1,192,538 B, 6,070 CRLF; byte
+  delta +4,472 = 4,521 - 49); removing the INS slice and restoring the
+  original clause reproduces PRE byte-exact (independent slicing, not
+  asserted); payload at POST L1718-1730 (12 content lines + trailing
+  blank-line join); replacement at POST L1714 (same line, no line-count
+  change); two-line Missing-step anchor PRE 1718 -> POST 1731 (heading-only
+  9x, never used); pure CRLF, 0 bare LF, 0 bare CR, no BOM; bib untouched (no
+  \cite added; citecheck not applicable); \ref +2 (def:rhoD, def:Uent - both
+  pre-existing unique, ch06). build_check PASS (full): 533 pages (UNCHANGED
+  from the pre-integration baseline - no reflow move, no bisection needed),
+  overfull total 0 (max 0.00pt, fail threshold 2pt), undefined citations 0,
+  undefined references 0, multiply-defined 0, git diff --check clean, PDF
+  restored. Closer probe "and close nothing in Problem~A." count 16 -> 17;
+  seven payload-unique probes each count 1 ("the measurable case", "read
+  modulo null sets", "coincide with those of planar Lebesgue measure", "is
+  constant on the conull set", "Steinhaus", "the completed Haar measure",
+  "the breaking statement in the"). Hygiene: Status: 11 -> 11, CRITICAL PATH
+  12 -> 12, PROGRAMME CONDITIONAL 61 -> 61, \label 16 -> 16, \cite 242 ->
+  242. Scan record: 3(a) NOT due (ordinal 121; next due 123); 3(c) does NOT
+  fire (insert-only proven byte-exact; the replacement is label-free
+  bookkeeping supersession adjudicated by the gatekeeper; zero Status /
+  CRITICAL PATH / PROGRAMME CONDITIONAL tokens on either edit); coverage
+  "digest + targeted reads" - NOT a full scan. Reviews saved verbatim:
+  review-r1.md (23,439 B, sha1 560d2440...); proposal-r1.md (47,008 B, sha1
+  3961306d...).
+- Next avenues (review-r1 ranking; pathfinder re-ranks post-integration):
+  (1) the head edge A.map.rank4-stabilizer-symmetry-derivation - the
+  selection datum itself, now with the mechanism side complete; the N5/GMA
+  route is carried per the adjudication as NOT BLOCKED (literal state
+  instantiation blocked by the recorded obstruction appH L1141-1142 - line
+  numbers unaffected, the insertion is at L1718; the weight-based GMA-TYPE
+  variant statable and OPEN but unequipped); (2)
+  A.map.rank4-candidate-family-full-characterization - extending the
+  rigidity-based breaking statement beyond multiplication subgroups to the
+  full family {Y(1 tensor {G>0})} (rank 6, untried); (3)
+  A.map.rank4-symmetry-class-fullness (rank 4, untried) via the 2025-2026
+  modular-inclusion classification feed - Adamo-Neeb-Schober arXiv:2612.
+  12356 (normal form for complex structures commuting with a one-parameter
+  group), Koot arXiv:2503.18036 (half-sided modular inclusion nesting <->
+  spectral subspace nesting), Longo arXiv:2612.15727 (essential
+  self-adjointness of log Delta_K - log Delta_H) - scout 2026-12-12 route 2,
+  moderate feasibility, the reduction is researcher work; (4)
+  A.map.rank4-fixes-background-reading (rank 5, untried; no strong
+  literature feed). The Missing step and the upstream transport/transfer lead
+  are unchanged.
+## 198 - a-rank4-selection-datum (2026-12-12, continuous run)
+
+- Problem: A (rank-4 candidate family; head frontier edge
+  A.map.rank4-stabilizer-symmetry-derivation (chain 4, rank 3, HEAD) -
+  the selection datum / input (a) at appH L1374, now with the
+  mechanism side complete (item 197): the datum must select within
+  the lifted family; first entry of dispatch_order_post121, ordered
+  first on derivation-first grounds).
+- Claim (one sentence): the rank-4 kinetic action is exactly quartic
+  in the fluctuations, with S_4 = -(1/4g^2) sum w_mu w_nu Tr(k^(2)
+  k^(2)); the new order-4 leg plus the recorded order-0..3 legs give
+  an ALL-ORDERS invariance of the lifted family, hence the BOUNDED
+  COROLLARY that the kinetic term's invariances select nothing within
+  the lifted family - the selection datum lies on the weight-flow or
+  dictionary side (conjecture/redirect, honestly classified; nothing
+  derived or closed beyond the corollary).
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS | none | none | first
+  | 0/0; r2 ACCEPT | none | none | improving | 0/0. Gatekeeper r1
+  independently re-derived every load-bearing claim (exactly-quartic
+  structure and S_4 formula; (2,3)-sector reduction with prefactors
+  w2w3/(2g^2) on Tr(k23 k23) and 1/2 on Tr(Delta Delta); quartic
+  defect formula full and sector; swap identity
+  q(zeta,eta)+q(eta,zeta) = -1 sympy-exact and the exact pointwise
+  mechanism of the recorded trace cancellation with BOTH hypotheses
+  explicit - family condition + |phi|=1; all-orders invariance;
+  bounded corollary), re-ran the pack with own off-default
+  perturbations and own seeds, adjudicated the 533->535 page move
+  benign by own out-of-repo compiles (baseline 533, spliced 535, 0
+  overfull both, max 0.000pt), adjudicated insert-only sufficient (no
+  secondary replacement - the closers at L1699/L1716/L1729 refer to
+  the Weyl-symbol degree axis, not fluctuation order), and passed the
+  derivation-first / rule-2a / rule-8 framing audit. Three required
+  corrections (F-1 stability overstatement contradicted by the
+  recorded diag data - corrected snippet supplied verbatim; F-2 the
+  unrecorded 533->535 page move; F-3 incomplete script table incl.
+  the B4d vacuous-check fix), two optional (F-4 imprecise causal
+  clause; F-5 make-script docstring "fourteen" vs 15 pins). r2:
+  researcher applied F-1/F-2/F-3 verbatim, F-4 by drop, F-5 declined
+  with recorded reason (provenance preservation); gatekeeper r2
+  re-verified each finding with its own difflib diff (changes
+  confined to exactly the six claimed locations), re-derived central
+  identities as liveness checks, re-hashed all pins live, adjudicated
+  the researcher's three flagged residual concerns acceptable (no
+  required action); payload byte-identical on the r1 pins throughout.
+- Final verdict: ACCEPT (r2), integrate as-is on the r1 pins.
+  INTEGRATED, ordinal 122, uncommitted (author to commit) on
+  local/gpu on top of the author's commit 1c00ed2. Backup
+  scratch/integrator-backup/198-r2/appH-pre-198-r2.tex (== PRE, sha1
+  verified).
+- Proved (derived, exact; every load-bearing step independently
+  re-derived by the gatekeeper in r1 and spot-checked again in r2):
+  the exactly-quartic structure of the rank-4 kinetic action and the
+  S_4 formula (eps-expansion + 6-point fit c5=1.6e-11 vs scale
+  1.95e+02, injected-eps^5 control recovers 3.000); the (2,3)-sector
+  reduction with prefactors -(w2w3/2g^2) on Tr(k23 k23) and 1/2 on
+  Tr(Delta Delta) (teeth B3b/B3c + own seeds); the quartic defect
+  formula (direct vs formula rel 8.0e-15/1.4e-15); the swap identity
+  (sympy-exact 0, numeric 1.8e-15 over 5,000 pairs) and the exact
+  pointwise mechanism of the recorded trace cancellation with both
+  hypotheses explicit; the all-orders invariance of the lifted family
+  (order 0 constant; order 1 first variation vanishes at the
+  stationary point; order 2 recorded invariant; orders 3-4 defects
+  machine-zero for lifted characters - six of the gatekeeper's own
+  off-default pairs <=2.5e-15; no higher orders); and the bounded
+  selection corollary (valid group-theoretic consequence: every
+  lifted member is a symmetry, so every kinetic-derived quantity is
+  constant on the family).
+- Conditional (finite-grid, honestly tiered): the nonzero quartic
+  defect for the two recorded witnesses e^{is Im q} (1.55e-02) and
+  e^{is tanh(Im q)} (4.51e-02) - resolution-stable at the ~1% level
+  for n>=40 at R=3/R=4.5 (R=3 n=40..64 spread 0.88%), nonzero at
+  every resolution tested; NOT a proof for all non-lifted members;
+  the R=6 scan converges more slowly (~4% at n=60). Same evidential
+  class as the recorded cubic witnesses. The gatekeeper's own
+  a.e.-lifted-not-pointwise counterexample (phi_0 = +-i on the null
+  circle) shows the a.e.-class reading is load-bearing here too and
+  confirms the payload's scoping (recorded witnesses only, closer
+  disclaiming the general non-lifted breaking) was necessary.
+- Conjecture (not derived): "to be sought on the weight-flow or
+  dictionary side" - classified as such in the proposal and phrased
+  prospectively in the payload.
+- Open: the selection of j_P itself (input (a), appH L1374) - the
+  head edge's own target remains OPEN with the invariance side now
+  complete (kinetic invariances at every order provably select
+  nothing within the lifted family); the Missing step (error-
+  controlled identification with H_D/U_ent, appH L1757-1764); the
+  full-family characterization beyond multiplication subgroups; the
+  symmetry-class fullness; the fixes-background reading; the
+  regulated trace; higher-degree symbols; the dictionary assumption.
+  Problem A: Status: OPEN. Priority: CRITICAL PATH for the
+  matrix-derived label. Completion: PROGRAMME CONDITIONAL (unchanged;
+  no status/priority/completion label touched anywhere). Closes
+  nothing.
+- Milestone code: none. M1 consideration recorded explicitly (the
+  package derives component-level new content on the chain-4 head
+  edge) and adjudicated below the bar in BOTH rounds: the head edge's
+  own target (the selection datum) is not derived, the Missing step
+  and all labels are untouched, the headline corollary is a bounded
+  consequence; precedent chain items 193-197 all partial advances,
+  none milestone. NOT a BREAKTHROUGH: the selecting datum is not
+  derived and the dictionary identification remains. No blind second
+  gatekeeper (not required: no BREAKTHROUGH / LABEL-CHANGE-PROPOSED /
+  M1 flag).
+- Integration record: insert-only +26/-0 (INS sha1
+  29d091a03fecae1525d0de80e850ee20db268207, 5,015 B, 26 CRLF; the LF
+  source 529f371f.../4,987 B was never spliced; canonical build =
+  CRLF-convert + two trailing CRLF). PRE sha1
+  364f99cf8f5fda36f9e137167e745f1ee9efd498 (1,192,538 B, 6,070
+  CRLF) -> POST sha1 ae99840c67f39ee2ca5c5077f4b30f727f65bfb0
+  (1,197,553 B, 6,096 CRLF; delta +5,015); byte-exactness proved by
+  independent slicing (POST == PRE[:238878] + INS + PRE[238878:]);
+  payload at POST L1731-1756; two-line Missing-step anchor PRE 1731
+  -> POST 1757 (heading-only 9x, never used); pure CRLF, 0 bare LF,
+  0 bare CR, no BOM; bib untouched (no \cite added; citecheck not
+  applicable); \ref +2 (def:rhoD, def:Uent - both pre-existing
+  unique, ch06). build_check PASS (full): 535 pages - MOVED from the
+  533-page baseline, a benign reflow cascade of the item-196
+  531->533 class (adjudicated benign by the gatekeeper in r1 via own
+  out-of-repo compiles and confirmed in r2; the F-2 carry note is
+  discharged by this record), overfull total 0 (max 0.00pt, fail
+  threshold 2pt), undefined citations 0, undefined references 0,
+  multiply-defined 0, git diff --check clean, PDF restored. Closer
+  probe "and close nothing in Problem~A." count 17 -> 18; hygiene
+  unchanged (Status: 11, CRITICAL PATH 12, PROGRAMME CONDITIONAL 61,
+  \label 16, \cite 242). Scan record: 3(a) NOT due at ordinal 122
+  (DUE AT ORDINAL 123 - the next integrated item's gatekeeper review
+  requires the full scan, split-pass architecture per precedent);
+  3(c) does NOT fire (insert-only proven byte-exact; zero Status /
+  CRITICAL PATH / PROGRAMME CONDITIONAL tokens; no
+  definition/assumption/scope/status-passage change). Coverage
+  "digest + targeted reads" - NOT a full scan. Reviews saved
+  verbatim: review-r1.md (ACCEPT WITH REQUIRED REVISIONS), review-r2
+  .md (22,913 B, sha1 c1498e68...); proposal-r1.md, proposal-r2.md
+  (39,501 B, sha1 598c8d95...), assemble_r2.py (involution-proven
+  r1->r2 assembly, SELFTEST PASS).
+- Next avenues (review-r2 ranking; pathfinder re-ranks post-122):
+  (1) weight-flow-side selection - a matrix-determined functional of
+  the flow L_P = 2 ln(|1+q|/|q|), {L_P>0} = K_>, stationary precisely
+  on the selected h_L (most promising: positive-aimed, directly
+  consumes the recorded matrix-fixed generator; the post-120
+  weight-flow phrasing constraint applies - no GMA instantiation);
+  (2) dictionary-side selection - a consequence of ass:dictionary
+  breaking the alpha/n degeneracy (gated on the dictionary); (3)
+  extending the quartic breaking beyond multiplication subgroups
+  (deprioritized under rule 2a - plausible outcome is a further
+  bounded no-go). Head edge stays chain-4 HEAD; dispatch order
+  post-122 per the pathfinder pass. NEVER two chain-4 packages at
+  once.
+## 199 - a-rank4-weight-flow-selection (2026-12-12, continuous run)
+
+- Problem: A (rank-4 candidate family; head frontier edge
+  A.map.rank4-stabilizer-symmetry-derivation (chain 4, rank 3, HEAD) -
+  the selection datum / input (a) at appH L1374, with the mechanism side
+  complete (item 197) and the invariance side complete (item 198): the
+  datum must POSITIVELY SELECT within the lifted family; first entry of
+  dispatch_order_post122; route = review-198-r2 relaxation (i),
+  weight-flow-side selection: a matrix-determined functional of the flow
+  L_P = 2 ln(|1+q|/|q|), {L_P>0} = K_>, stationary precisely on the
+  selected h_L).
+- Claim (one sentence): within the lifted multiplication subgroups the
+  candidate one-particle spaces h_{cL_P} reduce exactly to sign(c) - a
+  two-element set {h_fl, h_{-L_P}} - and the transport adjoint involution
+  J is antiunitary, preserves the planar measure and the family,
+  COMMUTES with the flow (L_P odd; the D4-corrected algebra re-derived by
+  the gatekeeper with an even-generator inversion tooth) and EXCHANGES
+  the two candidates, hence NO functional of the recorded multiplicity-
+  space data prefers h_fl over its adjoint image: a BOUNDED
+  no-preference result whose residual datum is the positive-spectral-
+  subspace identification (input (a)), forking to the ranked transport-
+  orientation / matrix-integral avenue.
+- Rounds: 1. r1 ACCEPT | none | none | first | 0/0. Four minor findings,
+  NONE with required action: F-1 provenance - the candidate-one-particle-
+  space characterisation at appH L1658-1667 is ITEM 194's paragraph
+  (ledger ## 194: "payload at POST L1658-1668"), not item 197's as the
+  proposal document stated; consumed content and line citations correct;
+  THIS entry records item 194 as the source; F-2 optional one-word
+  "almost everywhere" hardening of payload line 3 NOT required and NOT
+  applied (the classification is over measurable solutions per appH
+  L1695; candidate spaces are a.e. objects; the payload makes no
+  pointwise claim; the frontier obligation is satisfied at the manuscript
+  level - pins fixed, integrated verbatim); F-3 proposal-document
+  closer-disclaimer wording overstated slightly (payload scoping honest;
+  no action); F-4 prose count (22 vs 23 kit CTRL lines - real-payload
+  config 22, synthetic cite config 23; immaterial, precedent item 196
+  r2). Gatekeeper independently re-derived all three central claims
+  (including the D4 algebra from definitions, not on trust: general law
+  J M_f J = M_{conj(f o inv)}; oddness of L_P load-bearing - an even
+  generator inverts, tooth verified); re-ran the pack with its own seed
+  (987654), own grids (N in {37,43,51,33}), own h/t/c values; verified
+  pins and insert-only by own slicing; re-ran the certificate (535
+  pages); adjudicated M1 and M2 below the bar explicitly.
+- Final verdict: ACCEPT, integrate as-is on the r1 pins, payload
+  verbatim. INTEGRATED, ordinal 123, uncommitted (author to commit) on
+  local/gpu on top of the author's commit 1c00ed2. Backup
+  scratch/integrator-backup/199-r1/appH-pre-199-r1.tex (== PRE, sha1
+  verified).
+- Proved (derived, exact; gatekeeper re-derived): the candidate-set
+  reduction to sign(c) with the two-element candidate set
+  {h_fl, h_{-L_P}} (a NEW synthesis of the recorded item-194 candidate
+  class L1658-1668 with the item-195 lifted classification L1695/L1698 -
+  item 194's set was all odd L; the lifted restriction to two elements
+  is new; cert probes confirm tree-count-0 novelty); the adjoint-
+  involution symmetry analysis (J antiunitary involution of K;
+  |Jacobian|=1 preserves d2q; preserves the family iff the family
+  condition; COMMUTES with the flow via L_P oddness; exchanges
+  {L_P>0} and {L_P<0} and hence the two candidates); and the no-
+  preference bound (every recorded multiplicity-space ingredient -
+  measure, flow multipliers, family, lifted family, witnesses - is
+  J-invariant; the only candidate-selecting ingredient, the choice of
+  K_>, is not; the mechanism is distinct from item 191's tensor-factor
+  separation, item 194's route-insufficiency and item 198's kinetic
+  corollary - not a restatement of any).
+- Bounded (exact hypothesis class): the no-preference conclusion holds
+  for functionals of the recorded multiplicity-space data at the rank-4
+  recorded background with the recorded transport Y. It does NOT exclude
+  selection by H-factor/transport-orientation data, state data,
+  interacting actions, regulated traces, higher-degree symbols, the full
+  (non-multiplication) family, or the H_D/U_ent identification.
+- Negative (first route-(i) attempt on this edge; NOT an extension of an
+  accepted no-go - new mechanism): the route-(i) functional is not
+  buildable from the recorded K-data as literally described; the
+  KMS/modular-state route is blocked by the recorded obstruction (appH
+  L1141-1142: phi_P is not a state, phi_P(1)=inf; no faithful normal
+  state has sigma^P as its modular group - re-verified live). Framing
+  audit: genuine redirect under rule 8 - it rules out the recorded-data
+  route exactly and sharpens the positive target to the matrix-integral
+  orientation question with a concrete success criterion.
+- Open: the selection of j_P/h_fl (input (a), appH L1374) - STILL A
+  DATUM, NOT DERIVED; the Missing step (error-controlled identification
+  with H_D/U_ent, appH now L1766-1773); the full-family characterization
+  beyond multiplication subgroups; the symmetry-class fullness; the
+  fixes-background reading; the regulated trace; higher-degree symbols;
+  the dictionary assumption. Problem A: Status: OPEN. Priority:
+  CRITICAL PATH for the matrix-derived label. Completion: PROGRAMME
+  CONDITIONAL (unchanged; no status/priority/completion label touched
+  anywhere). Closes nothing. Spacetime remains emergent (no fundamental
+  metric introduced).
+- Milestone code: none. M1 considered, not fired (component-level new
+  content on the chain-4 head edge; the datum, the Missing step and all
+  labels untouched; precedent items 191/194/195/198 all adjudicated
+  non-milestone on this edge). M2 considered, below the bar (a new exact
+  no-go, but bounded to the recorded-multiplicity-data sub-class,
+  explicitly forking to the transport-orientation avenue which stays
+  open; the manuscript's weight-flow redirect is a conjecture the bound
+  NARROWS rather than closes). NOT a BREAKTHROUGH (no critical-path step
+  derived; no label change warranted). No blind second gatekeeper (not
+  required: no BREAKTHROUGH / LABEL-CHANGE-PROPOSED / M1 flag).
+- Integration record: insert-only +9/-0 (INS sha1
+  fe8025047cfc196b1715d5be93204e1055b9aa3d, 3,540 B, CRLF 9; the LF
+  source febc4335.../3,529 B was never spliced). PRE sha1
+  ae99840c67f39ee2ca5c5077f4b30f727f65bfb0 (1,197,553 B, 6,096 CRLF) ->
+  POST sha1 3a17db313ab9844cf7978d14d1758f18e043fa27 (1,201,093 B,
+  6,105 CRLF; delta +3,540); byte-exactness proved by independent
+  slicing (POST - INS == PRE) and by byte-identity with the reference
+  appH-spliced-r1.tex; payload at POST L1757-1765; two-line Missing-
+  step anchor PRE 1757 (byte 243893) -> POST 1766 (heading-only 9x,
+  never used); pure CRLF, 0 bare LF, 0 bare CR, no BOM; bib untouched
+  (no \cite added; citecheck not applicable); \ref +2 (def:rhoD,
+  def:Uent - both pre-existing unique, ch06 L133/L293). build_check
+  PASS (full): 535 pages (UNCHANGED from baseline; matches the compile
+  certificate), overfull total 0 (max 0.00pt, fail threshold 2pt),
+  undefined citations 0, undefined references 0, multiply-defined 0,
+  git diff --check clean, PDF restored. Closer probe "and close nothing
+  in Problem~A." count 18 -> 19; hygiene unchanged (Status: 11,
+  CRITICAL PATH 12, PROGRAMME CONDITIONAL 61, \label 16, \cite 242).
+  Cumulative uncommitted manuscript diff vs HEAD 1c00ed2: +108 lines
+  (items 194-199: 11+32+17+13+26+9).
+- Scan record: protocol 3(a) DUE AT ORDINAL 123 and COMPLETE as the
+  split-pass UNION of three passes - main review (appH L1-60, L138-217,
+  L1096-1180, L1323-1402, L1560-1768 read IN FULL = 514 lines, plus
+  every cited passage; review-r1.md "Scan coverage" section), scan pass
+  A (ALL 29 non-appH chapter files read IN FULL, 10,053 lines;
+  scratch/gk199-scan/passA-journal.md, sha1 b43d8bf4...), scan pass B
+  (appH complement L61-137, L218-1095, L1181-1322, L1403-1559,
+  L1769-6096 = 5,582 lines in 21 chunks; scratch/gk199-scan/
+  passB-journal.md, sha1 d7687d48...); the union covers every manifest
+  line (appH 514+5,582=6,096; all non-appH files in full); ZERO
+  contradiction candidates anywhere; 598 labels, 0 duplicates; recorded
+  as a UNION, NEVER "one full scan" (ledger item-194 precedent).
+  3(c) does NOT fire (insert-only proven byte-exact; zero Status /
+  CRITICAL PATH / PROGRAMME CONDITIONAL tokens; no
+  definition/assumption/scope/status-passage change). Coverage: union
+  of main-review reads + passes A/B.
+- Next avenues (review-r1 ranking, endorsed by the gatekeeper;
+  pathfinder re-ranks post-123): (1) TRANSPORT-ORIENTATION DATUM (H-
+  factor / matrix-integral side) - most promising; the only avenue whose
+  plausible outcome is a POSITIVE derivation; success criterion: a
+  matrix-determined argument breaking the J-exchange (sign structure of
+  h_P, the time-index/w_k choice, the raising characterisation appH
+  L1372) yielding input (a) as a derivation; (2) dictionary-side
+  selection (gated on ass:dictionary, which stays an ASSUMPTION); (3)
+  regulated-trace / finite-dimensional route (item 192 records it breaks
+  the degeneracy only by importing multiplicity data; plausible outcome
+  a further bounded no-go unless that data is derived); (4) full family
+  beyond multiplication subgroups (bottom, rule 2a). Head edge stays
+  chain-4 HEAD; NEVER two chain-4 packages at once. Next cadence: SME
+  scout due about ordinal 126 (five-integration rule; 3 of 5 spent on
+  items 197-199).
+## 200 - a-rank4-transport-orientation-selection (2026-12-12, continuous run)
+
+- Problem: A (rank-4 candidate family; head frontier edge
+  A.map.rank4-stabilizer-symmetry-derivation (chain 4, rank 3, HEAD) -
+  the selection datum / input (a) at appH L1374; avenue = the
+  transport-orientation / matrix-integral side that item 199's bounded
+  no-preference result forked to (review-199-r1 ranked relaxation 1;
+  avenue 1 of dispatch_order_post123, "THE LIVE ATTACK"; success
+  criterion: a matrix-determined argument breaking the J-exchange
+  yielding input (a) as a derivation; three named candidates: sign of
+  h_P, time-index/w_k, raising characterisation; fork (b) bounded
+  negative explicitly allowed by the dispatch).
+- Claim (one sentence): BOUNDED NEGATIVE (fork (b)) - all three named
+  candidates for breaking the adjoint-involution exchange FAIL within
+  the recorded corpus: the sign of h_P is fixed positive by the record
+  (h_P = C^{-2} = |zeta|^2/(4 pi^2) > 0 a.e., appH L1114/L1118); the
+  time-index/w_k/label-side data are J-trivial (the family condition
+  phi(q) = conj(phi(-1-q)) is preserved by the involution, so no lifted
+  member breaks it); the raising characterisation (appH L1372) is
+  J-dual to the lowering one and selects nothing - one mechanism: every
+  recorded matrix datum is H-side (blind to K, item 191) or K-side
+  J-invariant (item 199), and the only coupling structure is the
+  transport r = (1+q)/q, which carries J to the group automorphism
+  r -> 1/r; hence NO functional of the recorded corpus can prefer h_fl
+  over its adjoint image, and the selecting ingredient is an input from
+  OUTSIDE the recorded corpus (matrix-determined regulated trace,
+  state/defect data the background does not carry, or an interacting
+  action beyond the recorded kinetic term). Input (a) remains OPEN and
+  undrived; nothing closed.
+- Rounds: 1. r1 ACCEPT | none | none | first | 0/0. No blocking or
+  major findings. Gatekeeper independently re-derived all three
+  candidate failures from manuscript definitions (own script, seed
+  31415926, off-default grids; its own initial C2b tooth
+  e^{is Im q} was mis-designed - family-conforming - corrected to
+  e^{is Re q}, deviation 0.959, fires); RESOLVED its own mechanism-
+  dichotomy concern by independently deriving S_2 J-invariance (with
+  A = Y(1 tensor J)Y* antiunitary and D = Y(D_H tensor 1)Y* on
+  different tensor factors: S_2[Aa] = conj(S_2[a]) = S_2[a] on
+  Hermitian fields), consistent with the item-191 record and the
+  item-198 all-orders invariance; adjudicated the 535->537 page move
+  benign by own out-of-repo compiles (baseline 535, spliced 537, 0
+  overfull both); re-ran the whole pack byte-identical (test_pins 9
+  pins ALL PINS MATCH; verify 55 PASS/0 FAIL; make SELFTEST PASS 23
+  controls; cert CERT PASS 537 pages, 0 overfull, closer 20).
+- Framing audit verdict (the central judgment): LEGITIMATE DISPATCH,
+  not the deprioritized rule-2a pattern - first attempt at the forked
+  avenue with an explicitly allowed fork-(b) return; the
+  candidate-by-candidate verification is genuinely new recorded content
+  (tree-count-0 probes); the structural separation is a genuine
+  synthesis (items 191+199 with the r -> 1/r J-action as a new
+  statement); the redirect is CONSEQUENTIAL - avenue 1's success
+  criterion is now known to fail for all three named candidates,
+  narrowing the remaining matrix-internal route to one sharp
+  derivation-grade question: does a matrix-determined regulated trace
+  exist (item-192 constraint (iii))? Rule 8: honest negation +
+  constraint, not a substituted derivation. Caveats recorded honestly:
+  the localization mirrors L1615 (not new); the separation is a
+  synthesis; the net contribution is a constraint/redirect, not a
+  derivation.
+- Proved (derived, exact; gatekeeper re-derived): the three candidate
+  failures; the structural separation; the r -> 1/r automorphism
+  (r(-1-q) r(q) = 1); h_P positivity; the raising/lowering J-duality
+  and the exchange {|zeta|>|zeta'|} <-> {|zeta'|>|zeta|}; the
+  translation half-space K_> = {Re q > -1/2} is not a candidate (the
+  flow generator takes both signs); S_2 J-invariance (gatekeeper's own
+  derivation). verify200: 55 PASS / 0 FAIL.
+- Bounded (exact hypothesis class): the negative holds WITHIN the
+  recorded corpus and FOR the three named candidates; it does not
+  prove no selecting ingredient exists beyond the corpus, does not
+  prove the stated symmetry class is the full symmetry group, does not
+  close the transport-orientation avenue broadly, and closes nothing
+  in Problem A.
+- Open: the selection datum / input (a) - STILL A DATUM, NOT DERIVED;
+  the identification of h_fl; the H_D/U_ent identification; the
+  dictionary assumption. The live derivation-grade target: the
+  matrix-determined regulated trace (item-192 constraint (iii): the
+  regulator must be determined by the matrix theory, not imported).
+  State/defect data blocked by the recorded KMS obstruction (appH
+  L1141-1142: phi_P is not a state; no faithful normal state has
+  sigma^P as its modular group - re-verified, not relitigated); an
+  interacting action beyond the recorded kinetic term is a model input;
+  the full non-multiplication family is the rule-2a bottom. The
+  Missing step (appH now L1776-1783) untouched. Problem A: Status:
+  OPEN. Priority: CRITICAL PATH for the matrix-derived label.
+  Completion: PROGRAMME CONDITIONAL (unchanged; no label touched).
+- Pathfinder-level consequence (flagged by the gatekeeper; the frontier
+  decides): the head edge has accumulated attempts 193/194/195/198/
+  199/200 WITHOUT a positive derivation, and the remaining avenues are
+  mostly negative-class or blocked - BUT avenue 1's matrix-
+  determined-regulator sub-route remains the one open derivation-grade
+  route, so the gap is NOT YET EXHAUSTED and parking is a frontier
+  judgment, not forced by this package.
+- Milestone code: none. M1 considered, not fired (component-level new
+  content on the chain-4 head edge; input (a), the Missing step and
+  all labels untouched; precedent items 191/194/195/198/199). M2
+  considered, below the bar (bounded to the three named candidates
+  within the recorded corpus; explicitly forks to the remaining
+  matrix-internal avenues which stay open; does not close the
+  transport-orientation avenue broadly). NOT a BREAKTHROUGH. No blind
+  second gatekeeper (not required: no BREAKTHROUGH / LABEL-
+  CHANGE-PROPOSED / M1 flag).
+- Integration record: insert-only +10/-0 (INS sha1
+  5118a493c5c9058a6c7b5a334428f6e0dab3a578, 4,227 B, CRLF 10; the LF
+  source 32311739.../4,216 B was never spliced). PRE sha1
+  3a17db313ab9844cf7978d14d1758f18e043fa27 (1,201,093 B, 6,105 CRLF)
+  -> POST sha1 f6061222735fe7d132a8da515e4924ce91df325f (1,205,320 B,
+  6,115 CRLF; delta +4,227); byte-exactness proved by independent
+  slicing (POST - INS == PRE) and by byte-identity with the reference
+  appH-spliced-r1.tex; payload at POST L1766-1775 (immediately after
+  the item-199 paragraph, so its "the preceding paragraph" correctly
+  refers to item 199); two-line Missing-step anchor PRE 1766 (byte
+  247433) -> POST 1776; pure CRLF, 0 bare LF, 0 bare CR, no BOM; bib
+  untouched (no \cite added; citecheck not applicable); \ref +2
+  (def:rhoD, def:Uent - both pre-existing unique, ch06 L133/L293).
+  build_check PASS (full): 537 pages - MOVED from the 535-page
+  baseline, a benign reflow cascade (adjudicated by the gatekeeper via
+  own out-of-repo compiles of baseline and spliced file, 0 overfull in
+  both; recorded per the item-196/198 precedent), overfull total 0
+  (max 0.00pt, fail threshold 2pt), undefined citations 0, undefined
+  references 0, multiply-defined 0, git diff --check clean, PDF
+  restored. Closer probe "and close nothing in Problem~A." count 19 ->
+  20; hygiene unchanged (Status: 11, CRITICAL PATH 12, PROGRAMME
+  CONDITIONAL 61, \label 16, \cite 242). Cumulative uncommitted
+  manuscript diff vs HEAD 1c00ed2: +118 lines (items 194-200:
+  11+32+17+13+26+9+10). Backup
+  scratch/integrator-backup/200-r1/appH-pre-200-r1.tex (== PRE, sha1
+  verified).
+- Integrator deviations (three, all benign, reconciled): (1) the
+  pre-existing dirty reports/ledger.md + reports/graph/frontier.yaml
+  were treated as the expected orchestrator bookkeeping set (the
+  fail-closed PRE pin on the manuscript file is the authoritative
+  guard); (2) heading-only count - the review states 9, the
+  integrator's line-exact scan finds 8 bare-heading lines: the 9th is
+  a SUBSTRING hit at PRE L2579 where the heading is followed by inline
+  text on the same line; both counts exceed 1, the never-anchor-on-
+  heading-alone control holds either way, and the two-line anchor is
+  unique exactly as pinned; (3) one pre-existing em-dash (U+2014) at
+  PRE L5291 -> POST L5301 from an earlier integration, untouched by
+  the splice - the whole-file ASCII assertion was over-broad; the
+  payload itself is pure ASCII (0 non-ASCII bytes) and per-appended-
+  line ASCII is the standing guard (ledger-ASCII lesson).
+- Scan record: 3(a) NOT due at ordinal 124 (discharged at 123 as the
+  split-pass union - main review + pass A + pass B, journals in
+  scratch/gk199-scan/; next due 128); 3(c) does NOT fire (insert-only
+  proven byte-exact; zero Status / CRITICAL PATH / PROGRAMME
+  CONDITIONAL tokens; no definition/assumption/scope/status-passage
+  change). Coverage "digest + targeted reads" - NOT a full scan.
+  Reviews saved verbatim: review-r1.md; proposal-r1.md (33,344 B,
+  sha1 497a0644...).
+- Next avenues (review-r1 ranking; pathfinder re-ranks post-124 and
+  decides the park-vs-continue question): (1) the matrix-determined
+  regulated trace (item-192 constraint (iii)) - the one open
+  derivation-grade route on the head edge; (2) state/defect data -
+  blocked by the recorded KMS obstruction; (3) interacting action -
+  model input; (4) full non-multiplication family - rule-2a bottom.
+  Alternative chain-4-adjacent targets if the frontier parks the gap:
+  symmetry-class fullness (dispatch_order_post123 rank 2; scout
+  route-2 feed, pre-publication records need citecheck/bib pipeline)
+  and k0-order-weight-principle (rank 3, needs a principled src).
+  NEVER two chain-4 packages at once. Cadence: SME scout five-
+  integration count - 4 spent since the run-start scout
+  (reports/sme-scout-20261212-0052.md: items 197, 198, 199, 200);
+  the exact due ordinal is the frontier's sme_scout_due field,
+  refreshed by the post-124 pathfinder pass.
+## 201 - a-rank4-matrix-determined-regulator (2026-12-12, continuous run)
+
+- Problem: A (rank-4 candidate family; head frontier edge
+  A.map.rank4-stabilizer-symmetry-derivation (chain 4, rank 3, HEAD) -
+  the selection datum / input (a) at appH L1374; route = the
+  matrix-determined-regulator sub-route, dispatched per the
+  post124_decision CONTINUE with the bound park trigger recorded;
+  item-192 constraint (iii) as the success criterion: the regulator
+  must be determined by the matrix theory, not imported).
+- Claim (one sentence): BOUNDED NEGATIVE (fork (b)/(c)) with genuinely
+  new structural content: a matrix-determined involution-breaking
+  trace-class regulator EXISTS (odd powers L_P^{2k+1}, k>=1, via the
+  spectral theorem on the recorded generator L_P; the class is
+  non-empty and structurally distinct from item 192's three excluded
+  structures), but NO matrix-determined regulated trace derives input
+  (a): the odd powers carry the preference as the DEFINITION of h_fl,
+  are invariant under lifted-multiplier conjugation, have exactly
+  symmetric candidate masses (m_< = -m_>, T4), and the spectral
+  pushforward is exactly s->-s symmetric (T5) - so any
+  involution-breaking is the IMPORTED odd part of the chosen function;
+  structural theorems T1-T6 derived, the negative bounded to
+  hypotheses H1-H4; input (a) remains OPEN.
+- Rounds: 1. r1 ACCEPT | none | none | first | 0/0. Three minor
+  findings, NONE requiring manuscript action: F-1 the proposal
+  markdown T3 says "diverges logarithmically" where the divergence at
+  infinity is LINEAR (8(R2-R1); the payload is correct and the
+  conclusion L_P not in L1 stands; optional one-word fix for the
+  record - the proposal folder is not integrated text); F-2 the
+  payload's "mixing the two tensor factors" is a loose prose gloss for
+  the exact commutant statement Y*LambdaY not in B(H) tensor
+  M_{L^inf}(K) (defensible; recorded for author awareness); F-3 the
+  "imported choice" phrasing - the odd powers ARE matrix-determined;
+  what is imported is the preference DIRECTION among equally
+  matrix-determined regulators, qualified in payload line 7.
+  Gatekeeper independently re-derived T1-T6 (own script, seed 7919,
+  off-default grids, run outside the repo; 38/38 PASS - including the
+  symmetric-mass identity m_> = 144.73 / m_< = -144.73 on its own odd
+  integrable f, trace-class tail linear growth 8(R2-R1), cube/quintic
+  decay, integrable log singularities, Apollonius areas at its own
+  lambda/s, spectral symmetry, J M_w J = M_{conj(w o sigma)} with
+  cube breaking 1.5e-12, lifted-character conformance plus the
+  e^{is Re q} violator tooth firing); re-ran the pack byte-identical
+  (test_pins ALL PINS MATCH; verify PASS=35 FAIL=0; make SELFTEST PASS
+  23 positive controls; cert CERT PASS 537 pages, 0 overfull, closer
+  21); re-compiled the baseline out-of-repo independently (537 pages,
+  3,864,746 B, delta 0 confirmed); adjudicated insert-only sufficient
+  (no secondary replacement); framing audit = LEGITIMATE DISPATCH
+  discharging the frontier's own queued attack (NOT the rule-2a
+  pattern): the post124 park trigger was minted precisely to handle a
+  negative outcome; the existence result plus T1/T2/T5 are genuinely
+  new recorded content; the redirect is program-level (the
+  sub-route's derivation-grade question is now answered within the
+  corpus).
+- Final verdict: ACCEPT, integrate as-is on the r1 pins. INTEGRATED,
+  ordinal 125, uncommitted (author to commit) on local/gpu on top of
+  the author's commit 1c00ed2. Backup
+  scratch/integrator-backup/201-r1/appH-pre-201-r1.tex (== PRE, sha1
+  verified).
+- Park-trigger facts (recorded by the gatekeeper; the decision is left
+  to the post-125 pathfinder): the trigger's MAIN clause ("if item
+  201 does not exhibit a matrix-determined regulator") is NOT met - a
+  regulator IS exhibited (odd powers L_P^{2k+1}; class non-empty; new
+  recorded content); its "i.e." GLOSS ("it returns a negative, or no
+  object") IS met - a bounded negative on the derivation-grade goal is
+  returned. Both redirects are source-supported: PARK to
+  A.map.rank4-symmetry-class-fullness (dispatch_order_post124 rank 2,
+  positive-aimed, untried, objects already recorded at appH
+  L1354-1358, fed by the SME scout's Adamo-Neeb-Schober normal form)
+  vs CONTINUE (the negative is bounded to H1-H4; H1/H2 relaxations -
+  new sector/field content - remain open). The review-r1
+  "Park-trigger facts" section is the source record; the pathfinder
+  decides.
+- Proved (derived, exact; gatekeeper re-derived): T1 (lifted
+  multipliers = C^x characters under r=(1+q)/q generate the full
+  multiplication von Neumann algebra of K); T2 (family-invariance iff
+  H-coupled multiplication kernel; commutant identity (1 tensor
+  M_{L^inf})' = B(H) tensor M_{L^inf}); T3 (odd powers trace class +
+  J-breaking - the class is non-empty; flow/resolvent/P_{K_>} not
+  trace class); T4 (no selection: definitional positivity,
+  family-invariance, symmetric masses m_< = -m_>; the preference is
+  carried as a definition); T5 (exact s->-s spectral symmetry, equal
+  Apollonius areas); T6 (no threshold projection prefers a candidate
+  without an imported threshold). verify201: PASS=35 / FAIL=0;
+  gatekeeper's own off-default checks 38/38.
+- Bounded (exact hypothesis class): the negative holds for regulated
+  traces a |-> Tr(Lambda a) on the rank-4 recorded realization against
+  the appH L1374 family, with Lambda a multiplication operator
+  (function of L_P) or a recorded H-side kernel, under H1-H4 (recorded
+  corpus; multiplication/threshold constructions; selection requires a
+  derived-not-imported involution-breaking preference; free functional
+  calculus). It does NOT prove no selecting ingredient exists beyond
+  the corpus, does NOT prove the stated symmetry class is the full
+  symmetry group, and closes nothing in Problem A.
+- Open: the selection datum / input (a) - STILL A DATUM, NOT DERIVED;
+  the identification of h_fl; the H_D/U_ent identification; the
+  dictionary assumption. The sub-route's derivation-grade question is
+  now answered WITHIN the corpus (negatively, bounded) - the live
+  question for the frontier is park vs continue (above). Problem A:
+  Status: OPEN. Priority: CRITICAL PATH for the matrix-derived label.
+  Completion: PROGRAMME CONDITIONAL (unchanged; no label touched).
+  Closes nothing. Spacetime remains emergent.
+- Milestone code: none. M1 considered, not fired (component-level new
+  content on the chain-4 head edge; input (a), the Missing step and
+  all labels untouched; precedent items 191/194/195/198/199/200). M2
+  considered, below the bar (bounded to the corpus and to
+  multiplication/threshold constructions; the fullness edge and the
+  H1/H2 relaxations stay open; it does not close a route class the
+  manuscript keeps open). NOT a BREAKTHROUGH (the odd-powers existence
+  is a real finding but derives no critical-path step; the selection
+  datum remains OPEN). No blind second gatekeeper (not required: no
+  BREAKTHROUGH / LABEL-CHANGE-PROPOSED / M1 flag).
+- Integration record: insert-only +12/-0 (INS sha1
+  d956d5925d48bd554bf5d4c867e3b2bdfebd895e, 4,882 B, CRLF 12; the LF
+  source 181162ae.../4,868 B was never spliced; canonical build =
+  rstrip newlines + double newline, then LF->CRLF; escape-survival
+  guard: identical 115-command backslash multiset SRC->INS). PRE sha1
+  f6061222735fe7d132a8da515e4924ce91df325f (1,205,320 B, 6,115 CRLF)
+  -> POST sha1 1ef012cd604c93d2ace131e1ed60128f3cc11e93 (1,210,202 B,
+  6,127 CRLF; delta +4,882); byte-exactness proved by independent
+  slicing (POST - INS == PRE; INS occupies POST bytes 251660-256542)
+  and by byte-identity with the reference appH-spliced-r1.tex; payload
+  at POST L1776-1787 (immediately after the item-200 paragraph; the
+  item-200 closer L1774 and blank L1775 byte-preserved); two-line
+  Missing-step anchor PRE L1776 -> POST L1788 (bare heading 9x: bare
+  lines [1776,1811,2622,3902,5223,5444,5592,5787] + substring hit
+  L2589 - never used as the anchor); pure CRLF, 0 bare LF, 0 bare CR,
+  no BOM; bib untouched (no \cite added; citecheck not applicable);
+  \ref +2 (def:rhoD, def:Uent - both pre-existing unique, ch06).
+  build_check PASS (full): 537 pages - UNCHANGED from the baseline
+  (delta 0; the gatekeeper re-compiled the baseline independently at
+  537 pages / 3,864,746 B), overfull total 0 (max 0.00pt, fail
+  threshold 2pt), undefined citations 0, undefined references 0,
+  multiply-defined 0, git diff --check clean, PDF restored
+  (byte-identical to HEAD, sha1 f7c396e5..., 3,297,804 B). Closer
+  probe "and close nothing in Problem~A." count 20 -> 21; hygiene
+  unchanged (Status: 11, CRITICAL PATH 12, PROGRAMME CONDITIONAL 61,
+  \label 16, \cite 242). Cumulative uncommitted manuscript diff vs
+  HEAD 1c00ed2: +130 lines (items 194-201: 11+32+17+13+26+9+10+12).
+- Integrator deviations (four, all benign, reconciled): (1)
+  build_check.py runs THREE pdflatex passes, not two (script
+  behaviour; all three passed at 537 pages); (2) the dispatch prose
+  said the item-200 paragraph "ends at PRE L1775" - the line-exact
+  scan puts the closer at L1774 with L1775 the blank line (cosmetic
+  off-by-one in the orchestrator's dispatch text; both lines
+  byte-preserved; the splice anchors on the Missing-step anchor); (3)
+  the pre-existing em-dash line moved PRE L5301 -> POST L5313 (+12,
+  content byte-identical); (4) two of the integrator's own check
+  scripts had first-run bugs (str-vs-bytes comparison; a line_of
+  helper mis-numbering POST lines; one assertion compared line
+  numbers instead of content) - errors in verification code, not the
+  payload; corrected and re-run; the first run aborted before any
+  write. None affected the result.
+- Scan record: 3(a) NOT due at ordinal 125 (discharged at 123 as the
+  split-pass union - main review + pass A + pass B, journals in
+  scratch/gk199-scan/; next due 128); 3(c) does NOT fire (insert-only
+  proven byte-exact; zero Status / CRITICAL PATH / PROGRAMME
+  CONDITIONAL tokens; no definition/assumption/scope/status-passage
+  change). Coverage "digest + targeted reads" - NOT a full scan.
+  Reviews saved verbatim: review-r1.md (27,252 B, sha1
+  80754b88...); proposal-r1.md (37,481 B, sha1 5baf04a6...).
+- Next avenues (review-r1 ranking; the pathfinder re-ranks post-125
+  and decides the park): (1) A.map.rank4-symmetry-class-fullness -
+  the frontier's stated park routing, positive-aimed, untried, objects
+  already recorded (appH L1354-1358); most promising if the frontier
+  parks; (2) other field content / fermions / gauge choice / edge
+  modes (H1/H2 relaxations - a new K-side structure beyond the
+  recorded bosonic matrix model); (3) interacting action / loop terms
+  / higher-degree symbols (H3 relaxation - a model input, not a
+  derivation from the recorded kinetic term); (4) other presentations
+  of the regulator (H2 relaxation - item 192 recorded every such
+  finite construction as imported; T2 shows a mixed kernel is the only
+  family-breaking option, none recorded); (5) literature mechanisms
+  (the latest SME scout found no published instrument; route 2 feeds
+  the fullness edge; GMA is template-only behind the recorded KMS
+  obstruction appH L1141-1142, not relitigated). Head edge stays
+  chain-4 HEAD; NEVER two chain-4 packages at once. Cadence: this
+  integration is the FIFTH since the run-start SME scout
+  (reports/sme-scout-20261212-0052.md covered items 197-200) - the
+  scout is NOW DUE; the next target choice must use a fresh scout
+  report; the post-125 pathfinder pass refreshes the frontier
+  including sme_scout_due.

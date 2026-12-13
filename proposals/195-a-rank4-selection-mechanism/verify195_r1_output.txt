@@ -1,0 +1,54 @@
+=== Part A: kinetic-action expansion convention (finite-dim) ===
+[PASS] A1 recorded S_2 == eps^2 coefficient  |  recorded 187.3431959078  fitted 187.3431959078  diff 3.00e-13
+[PASS] A2 S_3 = -(1/2g^2) sum w w Tr(k1 k2) == eps^3 coefficient  |  formula -20.3919825431  fitted -20.3919825431  diff 3.20e-12
+[PASS] A3 S_4 = -(1/4g^2) sum w w Tr(k2 k2) == eps^4 coefficient  |  formula -28.3118233298  fitted -28.3118233298  diff 4.77e-12
+[PASS] A4a control: order-2 formula without 2Tr(Kbar k2) mismatches  |  wrong 180.498765 vs 187.343196
+[PASS] A4b control: erroneous order-3 form mismatches  |  wrong 187.343196 vs -20.391983
+
+=== Part B: kernel-level grid computations ===
+--- B1: q-composition ---
+[PASS] B1 numerical q3 = q1 q2/(1+q1+q2)  |  max deviation 3.81e-14 over 2000 random triples
+[PASS] B1 sympy exact composition identity  |  simplify -> 0
+[PASS] B1 sympy exact u3 = u1 u2 (u = q/(1+q))  |  difference -> 0
+--- B2: family condition phi(q) phi(-1-q) = 1 ---
+[PASS] B2a family condition holds for e^{is Im q}  |  max violation 2.24e-16
+[PASS] B2b family condition holds for lifted phi_{alpha,0}  |  max violation 1.80e-15
+[PASS] B2b2 family condition holds for e^{is tanh(Im q)}  |  max violation 2.24e-16
+[PASS] B2c tooth: e^{is Re q} violates the family condition  |  max violation 0.686 (must be large)
+--- B3: cocycle defect D = phi(q1)phi(q2)-phi(q3) ---
+[PASS] B3a lifted family satisfies the cocycle exactly  |  max |D| 5.51e-15
+[PASS] B3b tooth: e^{is Im q} has D != 0  |  max |D| 2.000 (must be large)
+[PASS] B3b2 tooth: e^{is tanh(Im q)} has D != 0  |  max |D| 0.831 (must be large)
+--- B4: trace cancellation Tr((Phi o k)(Phi o c)) = Tr(k c) ---
+[PASS] B4a trace cancellation holds for family phi  |  |Tr(Fk Fc)-Tr(kc)| = 1.63e-16 (scale 5.70e-01)
+[PASS] B4b tooth: non-family phi breaks the cancellation  |  deviation 3.91e-01 (scale 5.70e-01)
+--- B5/B6: (2,3)-pair cubic defect, direct vs formula, and witness ---
+[PASS] B5a pointwise commutation k_23^{(1)}(Fa) = F k_23^{(1)}(a)  |  max deviation 0.00e+00
+[PASS] B5b direct (2,3)-defect == derived formula  |  direct -4.427120e-01  formula -4.427120e-01  rel diff 3.25e-16
+    witness defects (n=14, R=3): s=0.3: -2.3060e-01  s=0.7: -4.4271e-01  s=1.3: -4.2922e-01  tanh(0.9): -4.1176e-01  phi=1: 0.00e+00  lifted: -4.44e-16
+[PASS] B6a witness: defect nonzero for e^{is Im q} (all three s)  |  values ['-2.306e-01', '-4.427e-01', '-4.292e-01']
+[PASS] B6a2 witness: defect nonzero for bounded-phase e^{is tanh(Im q)}  |  -4.118e-01
+[PASS] B6b control: defect exactly zero for phi=1  |  |defect| 0.00e+00
+[PASS] B6c control: defect zero for lifted phi_{alpha,0}  |  |defect| 4.52e-16
+--- B6d grid-refinement convergence ---
+    e^{is Im q}, s=0.5: n=12: -0.35287  n=16: -0.35536  n=20: -0.35597
+[PASS] B6d defect converges under refinement (e^{is Im q}, s=0.5)  |  last-two relative change 1.71e-03
+    e^{is Im q}, s=1.5: n=12: -0.34016  n=16: -0.32037  n=20: -0.31419
+[PASS] B6d defect converges under refinement (e^{is Im q}, s=1.5)  |  last-two relative change 1.97e-02
+    e^{is tanh(Im q)}, s=0.9: n=12: -0.41299  n=16: -0.41101  n=20: -0.41050
+[PASS] B6d2 defect converges under refinement (tanh, s=0.9)  |  last-two relative change 1.24e-03
+--- B7: additive cocycle L(q1)+L(q2)=L(q3) ---
+[PASS] B7a additive cocycle holds for L = c L_P (c=-2.0)  |  max |Lambda| 5.68e-14
+[PASS] B7a additive cocycle holds for L = c L_P (c=-0.5)  |  max |Lambda| 1.42e-14
+[PASS] B7a additive cocycle holds for L = c L_P (c=1.0)  |  max |Lambda| 2.84e-14
+[PASS] B7a additive cocycle holds for L = c L_P (c=3.7)  |  max |Lambda| 1.07e-13
+[PASS] B7b tooth: L_P + Re q fails the additive cocycle  |  max |Lambda| 79.678
+[PASS] B7b tooth: L_P + |q| fails the additive cocycle  |  max |Lambda| 101.960
+[PASS] B7b tooth: L_P + Im q fails the additive cocycle  |  max |Lambda| 66.980
+[PASS] B7c tooth: e^{isL} cocycle fails for L = L_P + Re q at s=0.9  |  max |e^{isLambda}-1| 2.000
+--- B8: {c L_P > 0} = {L_P > 0} = {Re q > -1/2} ---
+[PASS] B8a {L_P>0} = {Re q > -1/2}  |  mismatches 0
+[PASS] B8b {c L_P>0} = {L_P>0} for c>0  |  mismatches 0
+[PASS] B8c {c L_P>0} = {L_P<0} for c<0 (adjoint image)  |  mismatches 0
+
+ALL CHECKS PASS

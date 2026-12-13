@@ -1,0 +1,34 @@
+=== Part A: symbolic transport identities ===
+PASS  A1 composition law carries to the product: r(q3) - r(q1)r(q2) = 0  | simplified difference = 0
+PASS  A1-ctrl the same procedure on a wrong RHS does not vanish  | wrong-RHS difference = -1 + 1/(q1*q2)
+PASS  A2 family condition transport: q(1/r) - (-1 - q(r)) = 0  | simplified difference = 0
+PASS  A2-ctrl the same procedure on a wrong image does not vanish  | wrong-image difference = (r**2 - r - 1)/(r - 1)
+PASS  A3 singular locus is the antidiagonal: 1+q1+q2 - (r1r2-1)/((r1-1)(r2-1)) = 0  | simplified difference = 0
+PASS  A4 transport Jacobian: dq/dr + 1/(r-1)^2 = 0 (so |dr/dq|^2 = |r-1|^4)  | simplified difference = 0
+PASS  A4-ctrl the same procedure on a wrong power does not vanish  | wrong-power difference = (r - 2)/(r**2 - 2*r + 1)
+PASS  A5 polar Jacobian: det - r = 0 (dA = r dr dtheta)  | det = r
+PASS  A6 Haar measure log-polar: d(e^s)/ds / e^s - 1 = 0 (dmu = ds dtheta)  | simplified difference = 0
+=== Part B: numeric measure bookkeeping ===
+PASS  B1 Radon-Nikodym density dmu = dA/|q|^2: disk ratios converge to 1/|q0|^2 at 5 off-default centres (incl. near the q=0 singularity), errors shrink and the finest ratio is within 10%  | |q0|=0.707 errs ['8.00e-04', '2.00e-04', '5.00e-05'] ok; |q0|=1.200 errs ['9.65e-05', '2.41e-05', '6.03e-06'] ok; |q0|=5.000 errs ['3.20e-07', '8.00e-08', '2.00e-08'] ok; |q0|=0.071 errs ['8.45e+00', '2.03e+00', '5.02e-01'] ok; |q0|=0.502 errs ['3.14e-03', '7.84e-04', '1.96e-04'] ok
+PASS  B1-ctrl the wrong density dmu=dA predicts ratio 1; the measured ratio is far from it (check has teeth)  | measured ratio 2 vs wrong-density prediction 1
+PASS  B2 transport Jacobian |dr/dq|^2 = |r-1|^4: finite differences match the formula at 5 points (incl. near q=0 and q=-1)  | |q|=0.762 det=2.97265 formula=2.97265 ok; |q|=2.500 det=0.0256 formula=0.0256 ok; |q|=0.071 det=40000 formula=40000 ok; |q|=1.050 det=0.822702 formula=0.822702 ok; |q|=0.707 det=4 formula=4 ok
+PASS  B2-ctrl the wrong formula |r-1|^2 disagrees with the measured Jacobian (check has teeth)  | det 40000 vs wrong formula 200
+PASS  B3 removed null sets (antidiagonal + two lines): pair-sampling fraction vanishes as the neighbourhood thins  | fractions ['5.00e-05', '0.00e+00', '0.00e+00']
+PASS  B3-ctrl a fat set (|r1|<1/2, sampling fraction pi/4/16 = 0.049) is bounded far below the null-set fractions (procedure discriminates)  | fat fraction = 0.049
+=== Part C: rigidity instances ===
+PASS  C1 characters satisfy the homomorphism equation exactly at 5 off-default (alpha,n) pairs (radial factor |r|^{i alpha} included)  | (a,n)=(-2.5,-3) fail=0; (a,n)=(0,2) fail=0; (a,n)=(1,7) fail=0; (a,n)=(1.41,0) fail=0; (a,n)=(3.14,-3) fail=0
+PASS  C1-ctrl non-integer n=1/2 fails the equation (classification needs n in Z)  | failure fraction = 0.252
+PASS  C2 character modified on a thin null annulus: equation failure fraction vanishes as the annulus thins (a.e. homomorphism structure)  | fractions {'eps=0.01': '6.55e-03', 'eps=0.001': '5.00e-04', 'eps=0.0001': '1.00e-04'}
+PASS  C2-ctrl fat annulus (eps=0.4): failure fraction is O(1), not vanishing (the a.e. check has teeth)  | fat fraction = 0.259
+PASS  C3 F-1 counterexample (modified on the null circle N): defect vanishes almost everywhere as N thins (D = 0 a.e. structure)  | fractions {'eps=0.01': '2.22e-02', 'eps=0.001': '2.67e-03', 'eps=0.0001': '2.00e-04'}
+PASS  C3-ctrl the F-1 multiplier is NOT pointwise lifted (differs from the lifted member phi=1 on points of N)  | values on N: ['+0.00+1.00i', '+0.00+1.00i', '+0.00+1.00i']
+PASS  C4 contrapositive instance: the non-character multiplier chi*e^{i Re r} fails the equation on a fat set  | failure fraction = 0.839
+PASS  C4-ctrl the same check applied to the character gives failure fraction 0 (the check discriminates)  | character failure fraction = 0
+=== Part D: spliced-file text checks ===
+PASS  D1 spliced file contains the payload exactly once  | count = 1
+PASS  D2 spliced file contains the two-line anchor exactly once  | count = 1
+PASS  D3 payload sits immediately before the anchor  | offset gap = 0
+PASS  D4 the item-196 equivalence sentence occurs exactly once and precedes the payload  | equivalence count = 1, offset = -1906
+PASS  D5 the payload conclusion sits inside the Problem A ledger section  | Problem A at 559, conclusion at 237841, Problem B at 239451
+
+VERIFY PASS

@@ -1,0 +1,13 @@
+PRE   sha1 6690092183a92c72912270d6294d78f529c66cae  1179036 B
+INS   sha1 348c08f91086b6009fa84bfe943c53a1b7e79eb0  5614 B  CRLF=32
+POST  sha1 9934403e9c7d744b941e291ac07bf7ce81cc4bf1  1184650 B
+anchor PRE line 1669, POST line 1701
+payload POST lines 1669-1700
+payload_src_r2.tex on disk is the LF source: sha1 7e52f0b9218cd98684d191b441b05710a12ef09e, 5580 B, 31 lines, CRLF 0
+the CRLF-normalised insertion block spliced as INS: sha1 348c08f91086b6009fa84bfe943c53a1b7e79eb0, 5614 B, CRLF 32
+byte delta POST-PRE = 5614 = len(INS) = 5614 (payload ends CRLF CRLF; the anchor blank line is consumed)
+anchor: TWO-LINE form "\paragraph{Missing step.}" + the line beginning "An error-controlled identification of the algebraic inclusion generated"; the single-line heading occurs 9 times in PRE and is never the anchor
+insert-only: POST minus the INS slice equals PRE byte-exact (verified by slicing)
+round-2 edits over round 1: Finding 2 replaces the headline sentence (r2-headline pin "no longer discriminated by the quadratic data alone"); Finding 3 inserts ", with \(\lvert\varphi\rvert=1\)," before "gives the trace cancellation" (r2-unimodular pin); Finding 1 is the verify195_r2.py B5a fix (no payload change); Finding 4 is the proposal-r2.md B6d description (no payload change)
+kit selftest: SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+kit payload guards: CLEAN; kit positive controls: all fired; generator CTRLs: escape-survival, closer-presence, r2-headline, r2-unimodular, status-token, label, anchor-uniqueness, wrong-anchor, blank-line-join, idempotence

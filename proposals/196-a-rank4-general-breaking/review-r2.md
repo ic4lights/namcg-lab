@@ -1,0 +1,92 @@
+VERDICT: ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/0
+
+## Verdict
+
+All three r1 findings (F-1 major, F-2, F-3) are closed by corrections taken verbatim from my review, the r1→r2 payload diff is exactly the four claimed lines byte-wise, the full r2 pack re-runs green and idempotently with every pin matching, and the spliced file compiles to 533 pages with zero overfull boxes — the payload is accurate, insert-only, and ready for integration.
+
+## Source reading
+
+Digest + targeted reads. Compact digest used for navigation; targeted reads in full: `chapters/appH-microscopic-proofs.tex` L13-22 (ledger label), the PRE anchor region (two-line anchor at L1701, heading 9×), items 191-195 passage and Problem B head (read in r1, unchanged — PRE hash identical); `chapters/ch17-agenda.tex` L375-388; `chapters/ch06-entanglement-equilibrium.tex` L133/L293 (label uniqueness, r1); the whole proposal folder (23 files, all read across r1/r2); `reports/sme-scout-20261211-2002.md` and `reports/ledger.md` avenue records (r1). No unreadable files. Full scan not performed and not claimed: trigger 3(a) is not due at ordinal 120; trigger 3(c) does not fire because byte verification (below) confirms the payload is insert-only with zero status/label/cite tokens and changes no definition, assumption, scope statement, or status passage; the digest was current and PRE/HEAD unmoved.
+
+## Claim under review
+
+Round 2 of proposal 196 (edge `A.map.rank4-general-breaking-statement`, proposed integration ordinal 120). The r2 package is a revision round, not new mathematics: it (i) restates the Theorem 1 equivalence under the almost-everywhere-class reading of "lifted" (F-1, my counterexample φ₀ on the null circle N = {|q+1/2| = 1/2}), (ii) records the family-condition automatic lemma and the completed radial-forcing argument that the r1 proposal under-documented (F-2), (iii) restates the continuous-case consequence as "direct consequence + forced factors" (F-3), and (iv) takes ride-alongs R-1 (radial exponent s → α matching appH L1651), R-2 (closer restores the `def:rhoD`/`def:Uent` Definition refs), R-3 (obstruction restatement matching my adjudication).
+
+Original target, quoted verbatim from the problem-ledger appendix (`chapters/appH-microscopic-proofs.tex` L15-20, `sec:status-A`): "Status: OPEN. Priority: CRITICAL PATH for the matrix-derived label. Completion: PROGRAMME CONDITIONAL. The general matrix-to-modular map remains unproved. A scope-limited Presentation-B model may retain Assumption~\ref{ass:dictionary} and claims no derivation from the matrix model." Chapter 17 L377-382 agrees: "Problem A: the infrared dictionary. *OPEN; CRITICAL PATH for the matrix-derived label.*" This proposal changes none of these labels; the payload contains zero status tokens (verified on bytes). Status: OPEN. Priority: CRITICAL PATH.
+
+## Checks performed
+
+Directly verified this round (all independent of the researcher's characterization):
+
+- **PRE/HEAD stability.** HEAD `1c00ed22ad9f5dfe608b1867d6126915e9ae25ef` unchanged; PRE `chapters/appH-microscopic-proofs.tex` sha1 `9934403e9c7d744b941e291ac07bf7ce81cc4bf1`, 1,184,650 B — identical to the r1 pin (no STOP condition); only `chapters/appH-microscopic-proofs.tex` dirty under `chapters/` (expected).
+- **Diff discipline.** Byte-wise line diff of `payload_src_r1.tex` → `payload_src_r2.tex`: 16 lines → 16 lines; changed lines exactly (10, +2 B), (12, +26 B), (13, +46 B), (16, +58 B) = +132 B total, matching the surgery record and the proposal's diff table. No undisclosed changes.
+- **INS re-derivation without the kit.** From `payload_src_r2.tex` (LF, 3,397 B): LF→CRLF, strip trailing newlines, append CRLF CRLF → sha1 `fb6bb7395424a60b9a04b786ca7759e25fe28d53`, 3,416 B, CRLF=17 — matches the pin exactly.
+- **Insert-only by my own slicing.** `appH-spliced-r2.tex` minus the INS slice equals PRE byte-exact; payload occurs once in POST; POST−PRE = 3,416 = len(INS); POST sha1 `f9543bad52a0281b7b4b658c01a9ff42af19335d`, 1,188,066 B = pinned POST; `appH-spliced-r2.tex` == POST byte-exact.
+- **Anchor.** Two-line anchor occurs exactly once in PRE and once in POST (PRE line 1701 → POST line 1718); single-line heading occurs 9× in both and is never the anchor (wrong-anchor control fires).
+- **Closer count.** Source bytes: 15 in PRE → 16 in POST; compiled PDF probe count 16 — the 15→16 record confirmed both ways.
+- **Hygiene on INS bytes.** No BOM, 0 bare LF, 0 bare CR, ASCII-only; `Status:` 0, `CRITICAL PATH` 0, `PROGRAMME CONDITIONAL` 0; `\label{` 0; `\cite` 0; `\ref` exactly 2 (`def:rhoD` ×1, `def:Uent` ×1, both pre-existing and unique at ch06 L133/L293; the generator's label guard checked 598 manuscript labels at runtime and the fresh cert reports 0 undefined references); payload ends with the closer + CRLF + CRLF.
+- **Fresh pack re-run (all green).** `python scripts/payload_kit.py selftest`: SELFTEST PASS (23 positive controls). `verify196_r2.py`: rc=0, 57 checks, output byte-identical to the stored `verify196_r2_output.txt`, ALL CHECKS PASS, 7 teeth fire (B4, C2-teeth, D1, D2, D3, E5, F4) — the expected tooth set; off-default coverage present (D4 over a ∈ {−2.5, 3.3, 0, −0.9} × n ∈ {7,−6,11,0}; D5 over s ∈ {0.05, 0.1, 5, 10}; F2/F4/F5 over off-default (α,n) and (s₊,s₋) pairs), per the item-117 lesson. `make196_r2.py`: rc=0, PRE pin fail-closed verified, 15 content pins + 6 removal controls + 13 generator CTRLs + 22 kit CTRL-FIRED lines, retired r1 wordings pinned absent, POST pin reproduced; both rewritten outputs (`appH-spliced-r2.tex`, `splice-r2.txt`) byte-identical to the stored versions (idempotent). `cert196_r2.py`: CERT PASS — rc=[0,0,0,0], 0 undefined citations, 0 undefined references, 0 multiply-defined, 0 bibtex warnings, Overfull hbox total 0 / >2pt 0 / max 0.000pt, **533 pages**, all 7 probes present, git diff --check clean with the trailing-space control firing, scratch out-of-repo and removed.
+- **Audit trail.** `review-r1.md` sha1 `78d0738b73e7cec9c9f49ac8fb6d731cb4651cb5` — matches the value in my dispatch. All nine r1 files byte-identical to their recorded hashes (payload_src_r1 `a185c6e0…`/3,265; appH-spliced-r1 `3d3f6621…`/1,187,934; splice-r1 1,204 B; make196_r1 13,161; cert196_r1 3,150; cert196_r1_output 1,200; verify196_r1 16,171; verify196_r1_output 3,000; proposal-r1 33,131). Retired r1 pins are recorded in the make docstring and splice-r2.txt and are not reused.
+
+Not verified / marked accordingly: the "no published theorem" status of a.e. character rigidity remains the scout negative-search record, **not independently verified** (rule 7); the proposal correctly marks it so and lists SME confirmation as a future avenue. I did not re-run the eight bisection compiles myself (see page-count ruling); the full-r2 533-page result is independently triple-confirmed (researcher twice + my cert re-run).
+
+## Findings
+
+### Findings closed (r1 → r2)
+
+**F-1 (r1 major) — CLOSED.** Payload L12 now carries my corrected snippet verbatim: "the statement that every member that is not almost-everywhere lifted breaks the cubic term is therefore equivalent to the rigidity that every measurable ψ solving that equation almost everywhere agrees almost everywhere with a continuous character." I re-verified that this is TRUE under the a.e.-class reading: forward, a non-a.e.-lifted family member with D = 0 a.e. transports to a measurable a.e.-solution which, by rigidity, would agree a.e. with a character, making φ a.e. lifted — contradiction; backward, an a.e.-solution pulls back to a family member *because of the automatic lemma* (an a.e. homomorphism equation does not by itself imply the family condition ψ(s)ψ(1/s) = 1; the lemma supplies it on the full-measure set E ∩ f⁻¹(E) by Fubini), so the breaking statement applies. The pointwise reading is indeed FALSE, as my φ₀ counterexample shows, and the proposal's claim classification now marks it so. Part E faithfully encodes my construction, not a weakened variant: E5's tooth fires only on the full conjunction (piecewise-constant measurable + unimodular + family condition at every point + not pointwise lifted + D = 0 a.e.); E1-E2 verify unimodularity and the family condition on a 20,001-point θ grid including the Im q = 0 points (residual 0); E3a verifies |φ₀−1| = √2 on the upper half; E3b records the density+continuity non-liftedness argument honestly as an argument, not a numerical check; E4 uses the correct implication form — D = 0 strictly on all 6,191,202 off-N lattice pairs and every nonzero-D pair touches N (the lattice genuinely contains 12 exact points of N, so a naive "D = 0 on the grid" check would have been wrong) — plus the symbolic annulus limit 2πε → 0.
+
+**F-2 (r1 required) — CLOSED.** The automatic lemma is now recorded in the proposal (L244-267) with my exact proof: f(r,s) = (rs, 1/s) is a global diffeomorphism of C*×C*, inverse (u,v) → (uv, 1/v), Jacobian [[s, r],[0, −1/s²]], det = −1/s ≠ 0; on E ∩ f⁻¹(E) full measure, ψ(r)ψ(s) = ψ(rs) and ψ(rs)ψ(1/s) = ψ(r) give ψ(s)ψ(1/s) = 1 a.e. Part F verifies the identities directly (F1a-d residuals 0; F1e det = −1/s symbolically; F2 model case at off-default (α,n) including negative α). The radial forcing is recorded with the honest demotion "C3 is a sanity check, not the forcing argument" (L223-233): F3 verifies same-sign radial pairs never hit t₁+t₂ = 0 while opposite-sign pairs include the intrinsic antidiagonal; F4 is a genuine tooth — piecewise f with s₊ ≠ s₋ violates the equation on >90% of opposite-sign pairs for four parameter pairs, with the s₊ = s₋ control at defect ~1e-15; F5 verifies the combination step ψ(r) = ψ(|r|)ψ(r/|r|) reproduces the character (deviation 0). F-2(b) (the unrestricted/family-restricted rigidity coincidence) is recorded at L269-274.
+
+**F-3 (r1 required) — CLOSED.** Payload L13 now carries my corrected snippet verbatim, and I re-checked each step as a direct consequence with no residual overstatement: continuity of D off the singular locus + a.e. vanishing ⟹ vanishing everywhere there (closed full-measure subset of an open set); transport ⟹ the homomorphism equation off the locus; the circle (Fourier, single delta) and radial (half-line semigroup homomorphisms + cross terms forcing s₊ = s₋) factors are each forced to be a character; combination + continuity ⟹ φ lifted; contrapositive ⟹ every continuous non-lifted member breaks (defect functional not identically zero, the recorded decision-3 reading), a class containing the two recorded witnesses (appH L1694: continuous, family-condition-satisfying, non-lifted by the recorded grid + L1693 characterization — the genuine upgrade verified in r1). The measurable case is explicitly left open in L14 ("this rigidity is not established, so the breaking statement remains open beyond the continuous case").
+
+### Changed-claim adjudications
+
+- **R-1 (α swap).** Payload L10 now reads ψ(r) = |r|^{iα}e^{in arg r}, α ∈ ℝ, n ∈ ℤ — exactly the transport of appH L1651's lifted family (|1+q|/|q|)^{iα}e^{in arg((1+q)/q)} under r = (1+q)/q. No collision with the witnesses' parameter s (appH L1694): different symbol in a different expression, and the payload references the witnesses only as "the two recorded witnesses". Correct.
+- **R-2 (Definition refs).** `def:rhoD` and `def:Uent` exist uniquely (ch06 L133, L293); the generator's label guard checks them against 598 manuscript labels; the fresh cert reports 0 undefined references, which would fail if either label were wrong. The cert does not pdftotext-probe the refs (documented reason: math-mode extraction is unreliable); the coverage argument — label guard + zero-undefined-references — is sound.
+- **R-3 (obstruction restatement).** Matches my r1 adjudication: appH L1141-1142 blocks literal state-based GMA instantiation; the weight-based GMA-type variant (scout N5) is statable but unequipped; likely negative repeats the item-194 bounded shape; the head edge remains the chain-4 head. No overstatement.
+
+### Fresh pack results
+
+All four components re-run green above; the pack is idempotent (regenerated `appH-spliced-r2.tex` and `splice-r2.txt` byte-identical to stored). Teeth: 7/7 fire in verify; 13/13 generator CTRLs and 22/22 kit CTRL-FIRED lines in make; 7/7 probes and all pass criteria in cert. No DEAD control, no CERT FAIL, no hash mismatch.
+
+### Pin table
+
+| Pin | Value | Status |
+|---|---|---|
+| HEAD | `1c00ed22ad9f5dfe608b1867d6126915e9ae25ef` | unchanged |
+| PRE | `9934403e9c7d744b941e291ac07bf7ce81cc4bf1` / 1,184,650 B | matches r1 pin, tree unmoved |
+| SRC r2 | `4c8d44a90391dbc5e62d14d824d5104783f97cb2` / 3,397 B / 16 lines / LF | matches; +132 B vs r1 |
+| INS r2 | `fb6bb7395424a60b9a04b786ca7759e25fe28d53` / 3,416 B / CRLF 17 | matches; independently re-derived |
+| POST r2 | `f9543bad52a0281b7b4b658c01a9ff42af19335d` / 1,188,066 B | matches; == appH-spliced-r2.tex; insert-only |
+| review-r1.md | `78d0738b73e7cec9c9f49ac8fb6d731cb4651cb5` / 32,919 B | matches dispatch |
+| Retired r1 pins | SRC `a185c6e0…`, INS `33b705b2…`, POST `3d3f6621…` | recorded, not reused; all r1 files byte-identical |
+
+### Page-count ruling
+
+The 531 → 533 record is sound; no flag. The bisection table (proposal L313-320) is arithmetically consistent with my measured per-line deltas (r1 3,265; +A 3,267; +B 3,291; +C 3,311; +D 3,323; B+C 3,337; B+C+D 3,395; full 3,397): every single change and B+C compile to 531 with 0 overfull; the jump to 533 requires D on top of B+C and is a benign reflow of ~133 rendered characters, not a structural change; 0 overfull in every variant; 533 reproduced twice by the researcher and a third time by my fresh cert (0 overfull total, not merely ≤2pt — exceeding the right-margin directive). The methodology (single-change and combination variants from the r1 source, same PRE pin and anchor, same kit, out-of-repo) is sound.
+
+### Hygiene
+
+Confirmed on the INS bytes: zero status tokens, zero `\label`, zero `\cite`, exactly two `\ref` to pre-existing unique labels, CRLF-only, ASCII, no BOM, closer+CRLF+CRLF terminator. The generator's pins were correctly updated to the r2 needles (F1-ae-class, F3-off-locus-equation, F3-forced-factors, R1-alpha-notation, R2-ref-rhoD, R2-ref-Uent) — this is the intended pin refresh, not a broken hygiene rule; the retired r1 wordings are pinned absent and the old pins are recorded as retired.
+
+### Findings (new)
+
+- **Minor (no required action; does not affect the verdict).** Location: `proposal-r2.md` L447 ("kit: 21 CTRL-FIRED"). My fresh make run prints 22 kit CTRL-FIRED lines. All controls fire and DEAD=0 is enforced by the kit raising on any dead control (rc=0), so this is a trivial miscount in the proposal's verification-prose record with no bearing on the mathematics, the bytes, or the integrated text. No correction required; noted for the record only.
+
+No blocking or major findings. Nothing reopened; no earlier finding regressed.
+
+## Scope of what is established
+
+- **Proved (exact, conditional on the stated background only):** the Möbius transport reduction of the cubic family defect to the character homomorphism problem on C* (Theorem 1 algebra, verified A1-A8); the equivalence of the breaking statement (a.e.-class reading) with measurable a.e.-character rigidity, with the family-condition automatic lemma supplying the family membership needed for one direction (my proof, recorded and machine-checked); the continuous-case rigidity theorem (Theorem 2) — continuous members that are not a.e. lifted break the cubic term, with the witnesses `e^{is Im q}`, `e^{is tanh(Im q)}` in that class (genuine upgrade over r1's grid observation); the isolation of the remaining measurable step (Theorem 3 tiering).
+- **Conditional / not established:** the measurable a.e.-character rigidity on C* is OPEN — the payload says so explicitly and closes with "close nothing in Problem~A". The "no published theorem" status of that rigidity is a scout negative-search record, not independently verified. The obstruction adjudication (R-3) remains a scope statement about GMA instantiation routes, not a derivation.
+- **Still OPEN:** Problem A — the general matrix-to-modular map remains unproved; this package is a reduction and a continuous-case theorem within it, DERIVED only for the continuous class, PROGRAMME-CONDITIONAL overall. Status labels unchanged: OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL.
+- **Avenues (unchanged by r2, restated from the r1 record, ranked):** (1) the measurable a.e.-character rigidity on C* — the single remaining step between the proved continuous case and the full breaking statement; the most promising target because the equivalence makes it exactly equivalent to the open problem within the family defect; (2) the SME-confirmation note the proposal records for the "no published theorem" status (literature question, does not gate the derivation); (3) the weight-based GMA-type variant route, blocked behind the item-194-shaped bounded negative and correctly deprioritized. No within-core relaxation of a hypothesis is available from this package: the continuous-case theorem's hypotheses (continuity, family condition) are the natural ones, and the measurable case is the stated open step, not a hidden assumption.
+
+## Recommended disposition
+
+**Integrate as-is.** This is a clean ACCEPT: FLAGS none, MILESTONE none — stated explicitly per the dispatch. All r1 required corrections are present verbatim in the r2 payload; the package is byte-verified insert-only with zero status tokens, so the integrator proceeds on the r2 pins (PRE `9934403e…`, INS `fb6bb739…`/3,416 B/CRLF 17, POST `f9543bad…`/1,188,066 B) against the current working tree, re-verifying the anchor at integration time as standing policy requires. No status-label change is proposed or warranted (the proposal's own recommendation of none is correct). No milestone trigger fires: r2 adds no derivation, changes no label, and resolves nothing decisive beyond the r1 mathematics; PROGRESS improving, OPEN 0/0. The minor 21-vs-22 control-count observation requires nothing.
+
+## Corrected snippet
+
+None needed. All three r1 corrections were taken verbatim by the researcher; the only residual note is the immaterial prose count above, for which no snippet or revision round is warranted.

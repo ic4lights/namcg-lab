@@ -1,0 +1,24 @@
+=== payload_kit selftest ===
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+POST pin verified: f9543bad52a0281b7b4b658c01a9ff42af19335d  1188066 B
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg196cert-r2-sc99r_ka
+compile certificate (cert196r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+f9543bad52a0281b7b4b658c01a9ff42af19335d chapters/appH-microscopic-proofs.tex (1188066 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 533 pages, 3840097 bytes
+probe 'family defect as character rigidity': 1
+probe 'carries the composition law to the product': 1
+probe 'the lifted family becomes the continuous characters': 1
+probe 'breaks the cubic term is therefore equivalent to the rigidity': 1
+probe 'obeys the homomorphism equation off that locus': 1
+probe 'this rigidity is not established': 1
+probe 'and close nothing in Problem A.': 16
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+RESULT: CERT PASS

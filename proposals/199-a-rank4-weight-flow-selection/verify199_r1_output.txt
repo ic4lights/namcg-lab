@@ -1,0 +1,40 @@
+=== PART A: continuous identities (sympy) ===
+PASS A1 L_P(-1-q) + L_P(q) = 0 (L_P odd)
+PASS A2 m_t(-1-q)*m_t(q) = 1 (multiplier inverts under involution)
+PASS A3 |Jacobian| = 1 (planar measure preserved)
+PASS A4 r(-1-q) = 1/r(q)
+PASS A5 lifted family condition reduces to A4 (r(-1-q)=1/r)
+
+=== PART B: finite-dimensional model (numpy), grid symmetric about -1/2 ===
+PASS B0 N=39: permutation is an involution on kept grid
+PASS B0 N=40: permutation is an involution on kept grid
+PASS B0 N=41: permutation is an involution on kept grid
+PASS B0 N=60: permutation is an involution on kept grid
+PASS B1a J^2 = id
+PASS B1b J antiunitary: <Je1,Je2> = <e2,e1>
+PASS B1c TOOTH: linear pullback is NOT antiunitary (<Le1,Le2> != <e2,e1>)
+PASS B2a t=0.7: J M J = M (commutes)
+PASS B2b t=0.7: J M J != M^-1 (does NOT invert)
+PASS B2a t=-1.3: J M J = M (commutes)
+PASS B2b t=-1.3: J M J != M^-1 (does NOT invert)
+PASS B2a t=2.0: J M J = M (commutes)
+PASS B2b t=2.0: J M J != M^-1 (does NOT invert)
+PASS B2a t=0.05: J M J = M (commutes)
+PASS B2b t=0.05: J M J != M^-1 (does NOT invert)
+PASS B2c TOOTH: even generator -> J M J = M^{-1} (inverts), proving oddness is load-bearing
+PASS B3a i in {L_P>0}  =>  perm[i] in {L_P<0}
+PASS B3b i in {L_P<0}  =>  perm[i] in {L_P>0}
+PASS B3c TOOTH: flow multiplier preserves support (no half-space exchange by the flow)
+
+=== PART C: candidate-set reduction (the sign) ===
+PASS C1 c=1.0: sign(c L_P) selects the correct half-space
+PASS C1 c=0.3: sign(c L_P) selects the correct half-space
+PASS C1 c=2.5: sign(c L_P) selects the correct half-space
+PASS C1 c=-0.7: sign(c L_P) selects the correct half-space
+PASS C1 c=-3.0: sign(c L_P) selects the correct half-space
+PASS C2 TOOTH: c=0 gives empty positive set (c=0 excluded from candidates)
+PASS C3 two-element candidate set {h_{L_P}, h_{-L_P}} = {K_>, {L_P<0}}
+
+=== SUMMARY ===
+NFAIL = 0
+VERIFY PASS
