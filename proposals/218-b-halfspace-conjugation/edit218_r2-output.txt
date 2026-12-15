@@ -1,0 +1,7 @@
+EDIT N1a  applied x1 (backslashes old 2 -> new 2 per site)
+EDIT N1b  applied x1 (backslashes old 0 -> new 3 per site)
+EDIT N2   applied x2 (backslashes old 1 -> new 1 per site)
+EDIT N3   applied x1 (backslashes old 0 -> new 0 per site)
+EDIT N4   applied x1 (backslashes old 0 -> new 0 per site)
+backslashes 409 -> 412; command deltas [('Sigma', 1)]
+wrote payload_src_r2.tex (9311 B) and payload_r1_r2.diff

@@ -1,0 +1,2 @@
+test_pins_r1.py -> test_pins_r2.py: 4 replacements, 2679 B, EOL LF, backslashes 4 unchanged
+cert218_r1.py -> cert218_r2.py: 9 replacements, 5127 B, EOL CRLF, backslashes 5 unchanged

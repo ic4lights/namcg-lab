@@ -1,0 +1,47 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+PRE    sha1 a3865d5627f1a11570622a5d6f652ca6f6ad0bd4  1317914 B
+GUARD  two-line anchor unique at PRE line 2928, directly after the item-216 paragraph
+PAYLOAD source 6798 B (sha1 0564cee3e05dfee40573a2fb703f570b29be1885) -> CRLF INS 6814 B (sha1 0f1b05ed2ab9b6b07977a3edcdf0dd7d0afc53a3), CRLF=15
+GUARD  independent CRLF re-derivation matches the kit payload
+GUARD  escape survival identical; CTRL fires on rho -> CR, bar -> 0x08, epsilon -> 0x1b, gamma -> BEL
+GUARD  backslash counts preserved for 30 commands (total 328); no control bytes
+GUARD  content pins present exactly once (19): heading, orientation, P-no-go, unique-map, P-star, lift-indep, antilinear, divergence, 10d, Omega-delta, H1-derived, (6,2), rhoD-Pstar, I-lift, no-log, count-teeth, selection-open, no-stationarity, closer
+GUARD  overclaim/process tokens absent (17); CTRL fires on an injected "proves that"
+GUARD  no label, no cite, no Status:, no CRITICAL PATH; PROGRAMME CONDITIONAL only inside the closer
+GUARD  kit payload guards: all pass (598 labels checked)
+CTRL   label guard fires on an undefined reference
+GUARD  refs ass:dictionary, ass:emergent-op, ass:EE each once and defined
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\gamma
+CTRL   anchor-uniqueness control fires
+CTRL   blank-line-join control fires
+POST   sha1 caadd596a9057e74d1f67f61e896b94e393c27ee  1324728 B  (PRE + 6814 B); insert-only by slicing; B closer 14 -> 15
+CTRL   idempotence control fires on a second splice
+PRE   sha1 a3865d5627f1a11570622a5d6f652ca6f6ad0bd4  1317914 B
+INS   sha1 0f1b05ed2ab9b6b07977a3edcdf0dd7d0afc53a3  6814 B  CRLF=15
+POST  sha1 caadd596a9057e74d1f67f61e896b94e393c27ee  1324728 B
+anchor PRE line 2928, POST line 2943
+payload POST lines 2928-2942
+report -> splice-r1.txt; spliced -> appH-spliced-r1.tex

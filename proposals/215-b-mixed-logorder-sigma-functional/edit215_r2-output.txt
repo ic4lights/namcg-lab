@@ -1,0 +1,5 @@
+applied F1-tau       +19 B
+applied F2-indep     +554 B
+applied F3-carriers  +111 B
+applied F1F4-checks  +128 B
+payload_src_r2.tex 9920 B sha1 a8abbbded3a562dde953e31e403dba01d9ff57b5

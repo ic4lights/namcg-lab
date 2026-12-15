@@ -1,0 +1,28 @@
+PASS B: rho invariant under P
+PASS B: T1 invariant under P
+PASS B: T2 invariant under P
+PASS B: rho invariant under R
+PASS B: T1 invariant under R
+PASS B: T2 invariant under R
+PASS B: rho rotation invariant
+PASS B: T1 rotation invariant
+PASS B: T2 rotation invariant
+PASS B: T2 nonzero (connection coupling present)
+PASS C1: P check fires on a background with Theta^12 not even in x2
+PASS C2: rotation check fires on a non-radial Theta^12
+PASS W: delta rho = 0 exactly
+PASS W: dT1 rotation invariant
+PASS W: dT2 rotation invariant
+PASS W: (-,-) part of dT1 vanishes
+PASS W: (-,-) part of dT2 vanishes
+PASS W: P-odd part of dT2 nonzero (the direction breaks the reflection of the slice)
+PASS W: Delta_perp domega_34 = 2 d_3 v on Sigma (Y-density)
+PASS W: D[sqrt(G_Sigma) X] equals the recorded 2 dlnb.d(da/b^2) (sample functions)
+PASS W: D[sqrt(G_Sigma) X] nonzero at a point of Sigma
+PASS W: Y-density 2 b d_3 v nonzero at the sample point
+PASS C3: delta rho check fires on a doubled A
+PASS M: delta rho = 0 exactly
+PASS M: (-,-) part of dT1 has a nonzero first normal jet at Sigma (dimension one, metric channel)
+PASS M: (-,-) part of dT2 has a nonzero value at Sigma (dimension one, connection channel)
+PASS M: (-,-) projector idempotent on dT1
+SYM216 PASS 27/27

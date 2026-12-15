@@ -1,0 +1,36 @@
+GUARD  18 new probes absent from the whole live book source; NEG probes live counts [0, 0, 0, 0, 0, 0]
+overfull boxes (pt, source lines): []
+overfull boxes in the payload lines 2943-2959 of POST appH: []
+compile certificate (cert218r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+6d3f5fcc7065e53bec982651106bb991ba56c1a0 chapters/appH-microscopic-proofs.tex (1334514 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 571 pages, 4073515 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+probe The conjugate of the half-space state and the matrix gauge t 1
+probe No reflection of the slice from the matrix algebra           1
+probe so this obstruction is four-dimensional                      1
+probe The gauge transformations select the pairing                 1
+probe which is not antisymmetric                                   1
+probe the reflection of the emergent cotangent frame               1
+probe does not extend to its gauge-invariant part                  1
+probe is the spinor form of the same condition                     1
+probe Reflected two-point forms about constant                     1
+probe one positive eigenvalue twice, so the form is positive semid 1
+probe exact at one rational point                                  1
+probe fixes the choice left open there                             1
+probe concern a different object                                   1
+probe The reconstruction is an input here                          1
+probe in the sense of the doubled integral with the fields identif 1
+probe its edge modes and the measure of the matrix integral are no 1
+probe it is not inherited from a reflection of the matrix integral 1
+probe Euclidean Gaussian measure of the background                 1
+probe Problem B remains open and PROGRAMME CONDITIONAL.            16
+negative probes: {'Problem B is closed': 0, 'stationarity is derived': 0, 'derived rather than chosen': 0, 'selects the replica': 0, 'conjugate is derived from the matrix': 0, 'Lorentzian signature is derived here': 0} | controls fired: True | pdf text bytes: 1421628
+closer count (PDF): 16 | source count: 16
+kit ok -> True | scratch removed: True
+CERT218-R2 PASS

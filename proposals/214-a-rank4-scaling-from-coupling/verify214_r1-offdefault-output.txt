@@ -1,0 +1,108 @@
+== python verify214_r1.py 3 7 0.45
+CTRL V0 w0 != w1 not stationary FIRED
+PASS V0 sum_nu w_nu ad_nu^2 = (w0-w1) P_23 on A_{4,12} (stationary iff w0 = w1)
+PASS V1a stationary X: fit residual 3.4e-13, g^-1 coefficient -2.4e-13
+PASS V1b s_3 = -16.881459 (formula -16.881459), s_4 = -61.241478 (formula -61.241478)
+PASS V1c cubic and quartic coefficients nonzero
+CTRL V1 generic X: g^-1 coefficient -56.5499 (must be nonzero) FIRED
+PASS V2 g=0.4 lam=0.60 -92.330650 vs -92.330650
+PASS V2 g=0.4 lam=0.45 -67.055681 vs -67.055681
+PASS V2 g=1.3 lam=0.60 -53.308295 vs -53.308295
+PASS V2 g=1.3 lam=0.45 -30.043280 vs -30.043280
+PASS V3 g=0.5 A_g invariant under f -> VfV* + gamma_V/g
+PASS V3 g=2.0 A_g invariant under f -> VfV* + gamma_V/g
+CTRL V3 action at g=2 of the g=0.5 gauge map: defect 2464.3742 FIRED
+PASS V4.0 Ad U fixes X (class element, R = 1, C = 0)
+PASS V4a (Tr a_2)^2 transported family gauge covariant at lam in {0.37,1,0.45,4.2}: 4.5e-15
+PASS V4b (Tr a_2)^2 Delta S preserved: 1.1e-14
+PASS V4c (Tr a_2)^2 translation identity n(f + r gamma_V) = n(f) + r gamma_W, r in {-3.7,0.2,11}: 2.2e-14
+PASS V4d (Tr a_2)^2 T delta_t - delta_t T is a multiple of 1 in each component: 1.1e-15
+CTRL V4 (Tr a_2)^2: scaling defect at t=2.5 9.4722 FIRED
+PASS V4a arctan transported family gauge covariant at lam in {0.37,1,0.45,4.2}: 2.2e-15
+PASS V4b arctan Delta S preserved: 3.6e-15
+PASS V4c arctan translation identity n(f + r gamma_V) = n(f) + r gamma_W, r in {-3.7,0.2,11}: 2.1e-14
+PASS V4d arctan T delta_t - delta_t T is a multiple of 1 in each component: 1.2e-15
+CTRL V4 arctan: scaling defect at t=2.5 0.2725 FIRED
+PASS V5 lam=0.37 delta T delta^-1 = T_c + kappa with lam sigma(./lam)
+PASS V5 lam=0.45 delta T delta^-1 = T_c + kappa with lam sigma(./lam)
+PASS V6a T_s gauge covariant at the coupling g_YM (lam = 1): 1.3e-15
+PASS V6b T_s preserves the action: 0.0e+00
+CTRL V6 transported T_s at lam=0.50: covariance defect 5.4910 FIRED
+CTRL V6 transported T_s at lam=0.45: covariance defect 5.7124 FIRED
+PASS V7a arctan example: sigma(x,c)-c = lim_j sigma(x+jc,0); Psi(x+c,c)=Psi(x,c)=Psi(x,3c)
+PASS V7b arctan example discontinuous in c_2 at 0 (jump 1.107): the continuity hypothesis is not met
+PASS V7c continuous sigma_0 = c_0 + x_2^2: lim_j sigma(x+jc,0) diverges (not truncation compatible)
+SUMMARY N=3 seed=7 lam=0.450: PASS, 0 failures
+rc 0
+== python verify214_r1.py 8 4242 3.3
+CTRL V0 w0 != w1 not stationary FIRED
+PASS V0 sum_nu w_nu ad_nu^2 = (w0-w1) P_23 on A_{4,12} (stationary iff w0 = w1)
+PASS V1a stationary X: fit residual 4.5e-13, g^-1 coefficient 3.4e-13
+PASS V1b s_3 = 203.246046 (formula 203.246046), s_4 = 0.660673 (formula 0.660673)
+PASS V1c cubic and quartic coefficients nonzero
+CTRL V1 generic X: g^-1 coefficient 151.2995 (must be nonzero) FIRED
+PASS V2 g=0.4 lam=0.60 -21.638748 vs -21.638748
+PASS V2 g=0.4 lam=3.30 -8375.285300 vs -8375.285300
+PASS V2 g=1.3 lam=0.60 -213.599041 vs -213.599041
+PASS V2 g=1.3 lam=3.30 -14938.122491 vs -14938.122491
+PASS V3 g=0.5 A_g invariant under f -> VfV* + gamma_V/g
+PASS V3 g=2.0 A_g invariant under f -> VfV* + gamma_V/g
+CTRL V3 action at g=2 of the g=0.5 gauge map: defect 76123.0729 FIRED
+PASS V4.0 Ad U fixes X (class element, R = 1, C = 0)
+PASS V4a (Tr a_2)^2 transported family gauge covariant at lam in {0.37,1,3.30,4.2}: 8.9e-15
+PASS V4b (Tr a_2)^2 Delta S preserved: 6.8e-13
+PASS V4c (Tr a_2)^2 translation identity n(f + r gamma_V) = n(f) + r gamma_W, r in {-3.7,0.2,11}: 9.1e-14
+PASS V4d (Tr a_2)^2 T delta_t - delta_t T is a multiple of 1 in each component: 4.1e-15
+CTRL V4 (Tr a_2)^2: scaling defect at t=2.5 0.0353 FIRED
+PASS V4a arctan transported family gauge covariant at lam in {0.37,1,3.30,4.2}: 9.1e-15
+PASS V4b arctan Delta S preserved: 4.5e-13
+PASS V4c arctan translation identity n(f + r gamma_V) = n(f) + r gamma_W, r in {-3.7,0.2,11}: 9.3e-14
+PASS V4d arctan T delta_t - delta_t T is a multiple of 1 in each component: 2.6e-15
+CTRL V4 arctan: scaling defect at t=2.5 0.2868 FIRED
+PASS V5 lam=0.37 delta T delta^-1 = T_c + kappa with lam sigma(./lam)
+PASS V5 lam=3.30 delta T delta^-1 = T_c + kappa with lam sigma(./lam)
+PASS V6a T_s gauge covariant at the coupling g_YM (lam = 1): 2.8e-14
+PASS V6b T_s preserves the action: 6.8e-13
+CTRL V6 transported T_s at lam=0.50: covariance defect 13.2773 FIRED
+CTRL V6 transported T_s at lam=3.30: covariance defect 26.6685 FIRED
+PASS V7a arctan example: sigma(x,c)-c = lim_j sigma(x+jc,0); Psi(x+c,c)=Psi(x,c)=Psi(x,3c)
+PASS V7b arctan example discontinuous in c_2 at 0 (jump 1.107): the continuity hypothesis is not met
+PASS V7c continuous sigma_0 = c_0 + x_2^2: lim_j sigma(x+jc,0) diverges (not truncation compatible)
+SUMMARY N=8 seed=4242 lam=3.300: PASS, 0 failures
+rc 0
+== python verify214_r1.py 4 99 1.0
+CTRL V0 w0 != w1 not stationary FIRED
+PASS V0 sum_nu w_nu ad_nu^2 = (w0-w1) P_23 on A_{4,12} (stationary iff w0 = w1)
+PASS V1a stationary X: fit residual 2.0e-13, g^-1 coefficient 5.8e-14
+PASS V1b s_3 = 26.103759 (formula 26.103759), s_4 = 8.795147 (formula 8.795147)
+PASS V1c cubic and quartic coefficients nonzero
+CTRL V1 generic X: g^-1 coefficient 7.7594 (must be nonzero) FIRED
+PASS V2 g=0.4 lam=0.60 61.350663 vs 61.350663
+PASS V2 g=0.4 lam=1.00 165.215298 vs 165.215298
+PASS V2 g=1.3 lam=0.60 63.333412 vs 63.333412
+PASS V2 g=1.3 lam=1.00 203.652359 vs 203.652359
+PASS V3 g=0.5 A_g invariant under f -> VfV* + gamma_V/g
+PASS V3 g=2.0 A_g invariant under f -> VfV* + gamma_V/g
+CTRL V3 action at g=2 of the g=0.5 gauge map: defect 15200.4143 FIRED
+PASS V4.0 Ad U fixes X (class element, R = 1, C = 0)
+PASS V4a (Tr a_2)^2 transported family gauge covariant at lam in {0.37,1,1.00,4.2}: 4.9e-15
+PASS V4b (Tr a_2)^2 Delta S preserved: 2.1e-14
+PASS V4c (Tr a_2)^2 translation identity n(f + r gamma_V) = n(f) + r gamma_W, r in {-3.7,0.2,11}: 3.8e-14
+PASS V4d (Tr a_2)^2 T delta_t - delta_t T is a multiple of 1 in each component: 4.2e-15
+CTRL V4 (Tr a_2)^2: scaling defect at t=2.5 13.2390 FIRED
+PASS V4a arctan transported family gauge covariant at lam in {0.37,1,1.00,4.2}: 2.7e-15
+PASS V4b arctan Delta S preserved: 7.1e-14
+PASS V4c arctan translation identity n(f + r gamma_V) = n(f) + r gamma_W, r in {-3.7,0.2,11}: 2.7e-14
+PASS V4d arctan T delta_t - delta_t T is a multiple of 1 in each component: 1.3e-15
+CTRL V4 arctan: scaling defect at t=2.5 0.0033 FIRED
+PASS V5 lam=0.37 delta T delta^-1 = T_c + kappa with lam sigma(./lam)
+PASS V5 lam=1.00 delta T delta^-1 = T_c + kappa with lam sigma(./lam)
+PASS V6a T_s gauge covariant at the coupling g_YM (lam = 1): 8.8e-15
+PASS V6b T_s preserves the action: 5.7e-14
+CTRL V6 transported T_s at lam=0.50: covariance defect 4.7552 FIRED
+CTRL V6 transported T_s at lam=1.00: covariance defect 0.0000 NOT FIRED
+PASS V7a arctan example: sigma(x,c)-c = lim_j sigma(x+jc,0); Psi(x+c,c)=Psi(x,c)=Psi(x,3c)
+PASS V7b arctan example discontinuous in c_2 at 0 (jump 1.107): the continuity hypothesis is not met
+PASS V7c continuous sigma_0 = c_0 + x_2^2: lim_j sigma(x+jc,0) diverges (not truncation compatible)
+SUMMARY N=4 seed=99 lam=1.000: FAIL ['CTRL-V6 lam=1.00']
+rc 1

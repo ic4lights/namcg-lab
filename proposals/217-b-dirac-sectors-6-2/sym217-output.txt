@@ -1,0 +1,71 @@
+PASS A1 Euclidean Clifford relations, Hermitian gammas
+PASS A2 gamma5^2 = 1, gamma5 Hermitian, anticommutes with every gamma^mu
+[section B start 0 s]
+PASS B P: sigma=+1 and sigma=-1 lift spaces one-dimensional, S_+ S_-^-1 = c gamma5  c = -1
+PASS B R_pi: sigma=+1 and sigma=-1 lift spaces one-dimensional, S_+ S_-^-1 = c gamma5  c = -1
+PASS B I: sigma=+1 and sigma=-1 lift spaces one-dimensional, S_+ S_-^-1 = c gamma5  c = -1
+PASS B R(alpha): sigma=+1 and sigma=-1 lift spaces one-dimensional, S_+ S_-^-1 = c gamma5  c = -1
+PASS B P1: sigma=+1 and sigma=-1 lift spaces one-dimensional, S_+ S_-^-1 = c gamma5  c = -1
+PASS B-P explicit: sigma=-1 lift proportional to gamma^2, sigma=+1 proportional to gamma5 gamma^2
+PASS B-P1 explicit: lifts of the matrix-index reflection X_1 -> -X_1 are gamma^1 (sigma=-1) and gamma5 gamma^1 (sigma=+1)
+PASS B-R explicit: sigma=+1 lift of R_pi proportional to gamma^1 gamma^2
+PASS B-I explicit: sigma=+1 lift of I proportional to gamma5
+[section C start 0 s]
+PASS C P: kernel maps of the two lifts agree on the 8 odd elements
+PASS C P: teeth - they differ by a sign on the 8 even elements (mass term lift-dependent)
+PASS C P: Ad of the two lifts agree on the 8 even elements; phase drops out
+PASS C R_pi: kernel maps of the two lifts agree on the 8 odd elements
+PASS C R_pi: teeth - they differ by a sign on the 8 even elements (mass term lift-dependent)
+PASS C R_pi: Ad of the two lifts agree on the 8 even elements; phase drops out
+PASS C I: kernel maps of the two lifts agree on the 8 odd elements
+PASS C I: teeth - they differ by a sign on the 8 even elements (mass term lift-dependent)
+PASS C I: Ad of the two lifts agree on the 8 even elements; phase drops out
+PASS C R(alpha): kernel maps of the two lifts agree on the 8 odd elements
+PASS C R(alpha): teeth - they differ by a sign on the 8 even elements (mass term lift-dependent)
+PASS C R(alpha): Ad of the two lifts agree on the 8 even elements; phase drops out
+PASS C P1: kernel maps of the two lifts agree on the 8 odd elements
+PASS C P1: teeth - they differ by a sign on the 8 even elements (mass term lift-dependent)
+PASS C P1: Ad of the two lifts agree on the 8 even elements; phase drops out
+[section D start 1 s]
+PASS D1 antilinear structure B gamma^mu* B^-1 = gamma^mu: one-dimensional, B B* = c 1 with c < 0 (quaternionic)  B B* = -1
+PASS D2 B X* B^-1 = X for all 16 real Clifford products
+PASS D3 B' = B gamma5 gives (-1)^rank on the 16 real products
+PASS D4 teeth: i gamma^1 gamma^2 is not fixed by B (complex coefficients)
+[section E start 1 s]
+PASS E0 radial block: kernel fields Clifford-odd, O_f fields Clifford-even
+PASS E P* = (chart x2 -> -x2, matrix X_1 -> -X_1), lift sigma=+1: radial block Dirac kernel and O_f fields invariant
+PASS E P* = (chart x2 -> -x2, matrix X_1 -> -X_1), lift sigma=-1: radial block Dirac kernel and O_f fields invariant
+PASS E R_pi, lift sigma=+1: radial block Dirac kernel and O_f fields invariant
+PASS E R_pi, lift sigma=-1: radial block Dirac kernel and O_f fields invariant
+PASS E R(alpha), lift sigma=+1: radial block Dirac kernel and O_f fields invariant
+PASS E R(alpha), lift sigma=-1: radial block Dirac kernel and O_f fields invariant
+PASS E recorded P = (chart and matrix index x2 -> -x2), lift sigma=+1: Dirac kernel NOT invariant, O_f fields invariant
+PASS E recorded P = (chart and matrix index x2 -> -x2), lift sigma=-1: Dirac kernel NOT invariant, O_f fields invariant
+PASS E recorded P maps the Dirac kernel to that of the reversed orientation Theta^12 -> -Theta^12 (both lifts)
+  [I-check start 3 s]
+PASS E I maps the radial block class to itself: I.fields[b] = fields[b(-x3,-x4)] (rational b with even and odd parts; general Theta in G)
+PASS E teeth: an x2-dependent block (b + x2 x3) is not P*-invariant
+PASS E uniqueness: for the chart reflection x2 -> -x2 on a constant block, the spinor maps leaving the kernel invariant form one line per sigma, the lifts of X_1 -> -X_1 (not of X_2 -> -X_2)
+PASS E bosonic fields (rho K, rho Pi d Theta) invariant under P*, recorded P, R_pi and R(alpha)
+PASS E teeth: the chart-only reflection (matrix index untouched) does not preserve the bosonic coupling field
+[section F start 5 s]
+PASS F1 d_nu(rho Theta^{mu nu}) = 0 at first order in t for a general closed direction (13 monomials x 4, symbolic)
+PASS F2 algebraic identity Pf(omega) omega^-1 = -(*omega) for a general antisymmetric omega (exact)
+PASS F3 radial block background: d_nu(rho Theta^{mu nu}) = 0 (general F, b)
+PASS F4 teeth: a non-closed direction (omega_34 += t x1) gives a nonzero divergence
+[section G start 8 s]
+PASS G1 general quadratic Theta: K[Theta(-x)](x) = K[Theta](-x) (dimension 0, even)
+PASS G2 general quadratic Theta: B[Theta(-x)](x) = -gamma5 B[Theta](-x) gamma5 (dimension 1, odd)
+PASS G3 Ad_gamma5 is the identity on the O_f first-order field (Clifford-even)
+PASS G4 kernel symbol: kappa[Theta(-x)](x) = kappa[Theta](-x) = (I.kappa)(x) with S_I = gamma5 (dimension 0, even)
+PASS G0 nonvacuity: B field nonzero for the general Theta
+PASS G5 teeth: zeroth-order kernel term mass m(x) 1 (dimension 1) has I-parity +1, not -1
+PASS G5 teeth: zeroth-order kernel term Yukawa-type gamma5 phi(x) (dimension 1) has I-parity +1, not -1
+[section H start 47 s]
+PASS H1 ten-dimensional Euclidean Clifford relations; Gamma11 squares to 1 and anticommutes with every Gamma^A
+PASS H2 both lifts of the single reflection X^1 -> -X^1 anticommute with Gamma11 (exchange the chiralities)
+PASS H3 the lift of X^1 -> -X^1 paired with X^5 -> -X^5 commutes with Gamma11 and is a lift (sigma found)  sigma = 1
+PASS H4 paired lift = (gamma^1 gamma5) x rho^1
+PASS H5 kernel map of the paired lift on gamma^mu x 1_8 equals the four-dimensional kernel map of gamma^1 gamma5
+SYM217 PASS 61/61
+rc=0

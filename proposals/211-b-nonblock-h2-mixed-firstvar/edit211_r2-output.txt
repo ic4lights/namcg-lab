@@ -1,0 +1,10 @@
+EDIT F1 applied: 69 B -> 95 B
+EDIT F2 applied: 276 B -> 319 B
+EDIT F3 applied: 107 B -> 639 B
+count rho    r1  12  r2  12
+count bar    r1   4  r2   4
+count varpi  r1   6  r2   6
+count delta  r1  44  r2  53
+control bytes in r2 (other than LF): 0; non-ASCII: 0; "@" placeholders left: 0
+payload_src_r2.tex sha1 bf7dbbd9f913f2a8c367c23e888b5baf063ade10  6883 B
+diff -> payload_r1_r2.diff

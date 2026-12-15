@@ -1,0 +1,50 @@
+GUARD  14 new probes absent from the whole live book source; NEG probes live counts [0, 0, 0, 0, 0, 0, 0]
+overfull boxes (pt, source lines): []
+overfull boxes in the payload lines 2928-2942 of POST appH: []
+closer ctx: ; it does not derive the area term or the stationarity condition, and 
+closer ctx: ounds beyond the general formula, and give no value or sign of Geff . 
+closer ctx: umption 6.1, or identify G with the emergent metric (Assumption 8.4). 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: content or the fermion coupling. They give no value or sign of Geff . 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: r block or derive Assumption 6.1, and give no value or sign of Geff . 
+closer ctx: r block or derive Assumption 6.1, and give no value or sign of Geff . 
+closer ctx: etric, and the insertion datum says nothing about stationarity of SD. 
+closer ctx: tional are admissible, and they say nothing about stationarity of SD. 
+closer ctx: ay nothing about stationarity of SD and do not derive Assumption 6.1. 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+Problem B remains (any): 16
+closers after "stationarity of the tensor block or derive Assumption" in PDF (rotation-covariant, 215 and new paragraphs): 7
+compile certificate (cert217r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+30fc1acf7da877a93f1a4fdc0c39f9015a86a272 chapters/appH-microscopic-proofs.tex (1325185 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 569 pages, 4058653 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+probe Dirac fields and the reflection of the slice                 1
+probe is not the integral over the background                      1
+probe plane of the matrix index alone                              1
+probe The doubled kernel data are therefore independent of the lif 1
+probe exchanges the two chiralities                                1
+probe is therefore derived along these directions for every        1
+probe fixed-state replica built on the doubled data                1
+probe would break this count                                       1
+probe They do not decide which replica is                          1
+probe is not derived here; defining                                1
+probe assumes that this conjugation is a symmetry of the backgroun 1
+probe the two definitions give the same first-order replica data   1
+probe In the four-dimensional Clifford algebra a Dirac mass        1
+probe in each of the three recorded replicas                       1
+probe Problem B remains open and PROGRAMME CONDITIONAL.            15
+negative probes: {'Problem B is closed': 0, 'stationarity is derived': 0, 'supplies the required term': 0, 'selects the replica': 0, 'the Dirac part of the replicas built with P is the integral': 0, 'derived rather than chosen': 0, 'with each of the three recorded gluings': 0} | controls fired: True | pdf text bytes: 1413695
+closer count (PDF): 15 | source count: 15
+kit ok -> True | scratch removed: True
+CERT217-R2 PASS

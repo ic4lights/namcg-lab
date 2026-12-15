@@ -1,0 +1,41 @@
+PASS L1 [NF=1 n=2] doubled = background without the (-,-) part  bg -2.553636e-02  dbl -2.553636e-02  diff 2.5e-16
+PASS L2 [NF=1 n=2] difference carried by the (-,-) part only  diff -2.919782e-02  diff(--) -2.919782e-02
+PASS L2b [NF=1 n=2] background integral blind to the (-,-) part
+PASS L3 [NF=1 n=2] background = mean of the states prepared by H_- and H_+  bg -2.553636e-02  mean -2.553636e-02
+PASS L4 [NF=1 n=2] background sees only the (+,+) part
+PASS L1b [NF=1 n=2] direction breaks P (nonzero (-,+) part)
+PASS L5 [NF=1 n=2] teeth: (-,-) part changes the doubled datum  R_n[dbl(dM_--)] -2.919782e-02 vs scale 2.554e-02
+PASS L6 [NF=1 n=2] difference odd under R_pi (the inversion of the reduced plane)  diff -2.919782e-02  diff(R dM) 2.919782e-02
+PASS C1 [NF=1 n=2] control fires (R_pi-breaking background, (-,+) direction)  diff -8.236e-03
+PASS C2 [NF=1 n=2] control fires (P-breaking background)  diff -1.014e-01
+PASS L1 [NF=1 n=3] doubled = background without the (-,-) part  bg 4.539657e-02  dbl 4.539657e-02  diff 0.0e+00
+PASS L2 [NF=1 n=3] difference carried by the (-,-) part only  diff -1.536770e-01  diff(--) -1.536770e-01
+PASS L2b [NF=1 n=3] background integral blind to the (-,-) part
+PASS L3 [NF=1 n=3] background = mean of the states prepared by H_- and H_+  bg 4.539657e-02  mean 4.539657e-02
+PASS L4 [NF=1 n=3] background sees only the (+,+) part
+PASS L1b [NF=1 n=3] direction breaks P (nonzero (-,+) part)
+PASS L5 [NF=1 n=3] teeth: (-,-) part changes the doubled datum  R_n[dbl(dM_--)] -1.536770e-01 vs scale 4.540e-02
+PASS L6 [NF=1 n=3] difference odd under R_pi (the inversion of the reduced plane)  diff -1.536770e-01  diff(R dM) 1.536770e-01
+PASS C1 [NF=1 n=3] control fires (R_pi-breaking background, (-,+) direction)  diff 1.861e-02
+PASS C2 [NF=1 n=3] control fires (P-breaking background)  diff -2.838e-02
+PASS L1 [NF=2 n=2] doubled = background without the (-,-) part  bg -1.609138e-01  dbl -1.609138e-01  diff 0.0e+00
+PASS L2 [NF=2 n=2] difference carried by the (-,-) part only  diff -5.693722e-02  diff(--) -5.693722e-02
+PASS L2b [NF=2 n=2] background integral blind to the (-,-) part
+PASS L3 [NF=2 n=2] background = mean of the states prepared by H_- and H_+  bg -1.609138e-01  mean -1.609138e-01
+PASS L4 [NF=2 n=2] background sees only the (+,+) part
+PASS L1b [NF=2 n=2] direction breaks P (nonzero (-,+) part)
+PASS L5 [NF=2 n=2] teeth: (-,-) part changes the doubled datum  R_n[dbl(dM_--)] -5.693722e-02 vs scale 1.609e-01
+PASS L6 [NF=2 n=2] difference odd under R_pi (the inversion of the reduced plane)  diff -5.693722e-02  diff(R dM) 5.693722e-02
+PASS C1 [NF=2 n=2] control fires (R_pi-breaking background, (-,+) direction)  diff -6.016e-06
+PASS C2 [NF=2 n=2] control fires (P-breaking background)  diff -4.720e-02
+PASS L1 [NF=2 n=3] doubled = background without the (-,-) part  bg 1.214245e-01  dbl 1.214245e-01  diff 2.2e-16
+PASS L2 [NF=2 n=3] difference carried by the (-,-) part only  diff -1.324239e-01  diff(--) -1.324239e-01
+PASS L2b [NF=2 n=3] background integral blind to the (-,-) part
+PASS L3 [NF=2 n=3] background = mean of the states prepared by H_- and H_+  bg 1.214245e-01  mean 1.214245e-01
+PASS L4 [NF=2 n=3] background sees only the (+,+) part
+PASS L1b [NF=2 n=3] direction breaks P (nonzero (-,+) part)
+PASS L5 [NF=2 n=3] teeth: (-,-) part changes the doubled datum  R_n[dbl(dM_--)] -1.324239e-01 vs scale 1.214e-01
+PASS L6 [NF=2 n=3] difference odd under R_pi (the inversion of the reduced plane)  diff -1.324239e-01  diff(R dM) 1.324239e-01
+PASS C1 [NF=2 n=3] control fires (R_pi-breaking background, (-,+) direction)  diff 7.042e-03
+PASS C2 [NF=2 n=3] control fires (P-breaking background)  diff 2.833e-02
+LATTICE216 seed 216 PASS 40/40

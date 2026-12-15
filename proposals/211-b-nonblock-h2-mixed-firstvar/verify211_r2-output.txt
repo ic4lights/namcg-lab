@@ -1,0 +1,113 @@
+seed 211
+V1 formulas (X) and (E) on fixed-volume closed directions, four off-default backgrounds x 3 seeds
+  ok: bg 0 seed 0: delta rho = 0, delta a, D[X] = 2 tang, D[trBB] = -D[X], D[E_s] formula (D[X] = 251/42, mixed comps on Sigma nonzero)
+  control FIRED: bg 0 seed 0: tang and Jt both nonzero (formula terms exercised)
+  ok: bg 0 seed 1: delta rho = 0, delta a, D[X] = 2 tang, D[trBB] = -D[X], D[E_s] formula (D[X] = 1009/315, mixed comps on Sigma nonzero)
+  control FIRED: bg 0 seed 1: tang and Jt both nonzero (formula terms exercised)
+  ok: bg 0 seed 2: delta rho = 0, delta a, D[X] = 2 tang, D[trBB] = -D[X], D[E_s] formula (D[X] = -232/45, mixed comps on Sigma nonzero)
+  control FIRED: bg 0 seed 2: tang and Jt both nonzero (formula terms exercised)
+  ok: bg 1 seed 0: delta rho = 0, delta a, D[X] = 2 tang, D[trBB] = -D[X], D[E_s] formula (D[X] = -2698/1701, mixed comps on Sigma nonzero)
+  control FIRED: bg 1 seed 0: tang and Jt both nonzero (formula terms exercised)
+  ok: bg 1 seed 1: delta rho = 0, delta a, D[X] = 2 tang, D[trBB] = -D[X], D[E_s] formula (D[X] = -87112/25515, mixed comps on Sigma nonzero)
+  control FIRED: bg 1 seed 1: tang and Jt both nonzero (formula terms exercised)
+  ok: bg 1 seed 2: delta rho = 0, delta a, D[X] = 2 tang, D[trBB] = -D[X], D[E_s] formula (D[X] = -8462/1215, mixed comps on Sigma nonzero)
+  control FIRED: bg 1 seed 2: tang and Jt both nonzero (formula terms exercised)
+  ok: bg 2 seed 0: delta rho = 0, delta a, D[X] = 2 tang, D[trBB] = -D[X], D[E_s] formula (D[X] = -625208/18225, mixed comps on Sigma nonzero)
+  control FIRED: bg 2 seed 0: tang and Jt both nonzero (formula terms exercised)
+  ok: bg 2 seed 1: delta rho = 0, delta a, D[X] = 2 tang, D[trBB] = -D[X], D[E_s] formula (D[X] = -560128/91125, mixed comps on Sigma nonzero)
+  control FIRED: bg 2 seed 1: tang and Jt both nonzero (formula terms exercised)
+  ok: bg 2 seed 2: delta rho = 0, delta a, D[X] = 2 tang, D[trBB] = -D[X], D[E_s] formula (D[X] = -261712/18225, mixed comps on Sigma nonzero)
+  control FIRED: bg 2 seed 2: tang and Jt both nonzero (formula terms exercised)
+  ok: bg 3 seed 0: delta rho = 0, delta a, D[X] = 2 tang, D[trBB] = -D[X], D[E_s] formula (D[X] = -3349/36, mixed comps on Sigma nonzero)
+  control FIRED: bg 3 seed 0: tang and Jt both nonzero (formula terms exercised)
+  ok: bg 3 seed 1: delta rho = 0, delta a, D[X] = 2 tang, D[trBB] = -D[X], D[E_s] formula (D[X] = 78413/420, mixed comps on Sigma nonzero)
+  control FIRED: bg 3 seed 1: tang and Jt both nonzero (formula terms exercised)
+  ok: bg 3 seed 2: delta rho = 0, delta a, D[X] = 2 tang, D[trBB] = -D[X], D[E_s] formula (D[X] = 519/10, mixed comps on Sigma nonzero)
+  control FIRED: bg 3 seed 2: tang and Jt both nonzero (formula terms exercised)
+V2 teeth: which hypotheses each formula uses
+  ok: (X) holds without delta rho = 0 (delta rho != 0 here): the kappa_X datum needs no volume constraint
+  control FIRED: (E) fails when delta rho != 0 (it uses the volume constraint)
+  ok: (X) holds for a non-closed delta omega (any first-order variation)
+  control FIRED: (E) fails for a non-closed delta omega (it uses closedness)
+  control FIRED: (X) fails on a non-radial background F += x1/3 (radiality used)
+  control FIRED: (E) fails on the non-radial background
+  control FIRED: arithmetic control: perturbed prediction rejected
+V3 rotation about Sigma (chart and matrix index together) leaves the data unchanged
+  ok: rotated direction still has delta rho = 0 (background is rotation invariant)
+  ok: D[E_s], D[X], delta a invariant under the 3-4-5 rotation: the data see only the rotation average
+  control FIRED: the rotated one-form differs from the original (the test is not vacuous)
+V4 witnesses
+  ok: rotation-invariant witness: delta Pf = 0 identically (all x)
+  ok: witness has nonzero mixed components [x1**2*x2/12 + x2**3/12 + x2/2, 0]
+  ok: witness: D[X] = 4 b3/b0 = 2 != 0 (Poisson for all t)
+  ok: witness: D[E_s] formula with d = 0
+  ok: fixed-area witness: delta a = 0 on Sigma, D[X] = 0, D[E_s] = -b3/F0^2 = -1/2 != 0
+  ok: rotation-invariant witness: delta Pf = 0 identically (all x)
+  ok: witness has nonzero mixed components [-7*x1**2*x2/16 - 7*x2**3/16 + 5*x2/4, 0]
+  ok: witness: D[X] = 4 b3/b0 = -32/9 != 0 (Poisson for all t)
+  ok: witness: D[E_s] formula with d = 0
+  ok: fixed-area witness: delta a = 0 on Sigma, D[X] = 0, D[E_s] = -b3/F0^2 = 16/75 != 0
+  necessity of mixed components: on Sigma dw12 = F(0) delta a/(2 b^2) (delta rho = 0) and closedness gives d_beta dw12 = d_2 dw_{1beta} - d_1 dw_{2beta}; checked below
+  ok: closedness identity d_b dw12 = d_2 dw_{1b} - d_1 dw_{2b} on Sigma
+  ok: delta rho = 0 (imposed through x-degree 2) gives dw12 = F q and its tangential first jet on Sigma, q = -dw34/b
+V5 constant b: the item-165/207 proportionality extends to every fixed-volume closed direction
+  ok: b const: D[X] = 0, D[E_s] = -4F1 F0^-3 delta a (-16/15)
+  ok: b const: D[X] = 0, D[E_s] = -4F1 F0^-3 delta a (168/125)
+  ok: b const: D[X] = 0, D[E_s] = -4F1 F0^-3 delta a (14553/20)
+  ok: b const: D[X] = 0, D[E_s] = -4F1 F0^-3 delta a (-108/9317)
+  control FIRED: teeth already shown in V1 (b nonconstant gives tang, Jt != 0)
+V6 Weitzenboeck consistency of the fields (E_s = R/4 + TT/16 + TT'/8, TT = X) at orders t^0, t^1
+  ok: Weitzenboeck identity and TT = X hold on the closed direction
+  control FIRED: a non-closed direction breaks TT = X or the Weitzenboeck identity at order t
+V7 integrated forms (symbolic functions on Sigma)
+  ok: 2 dlnb.du = div(2u dlnb) + delta a R_Sigma (delta a = b^2 u)
+  ok: Jt = div(.) - b curl d, so int Jt = -int b curl d
+  ok: R_Sigma = -2 b^-2 Lap ln b checked with an explicit Ricci computation
+  control FIRED: sign control: the opposite sign is rejected
+V8 weighted endomorphism datum and the coefficient of the tangential structure
+  ok: coefficient of tang in N_tot D[E_s] + kappa_X D[trBB] = (N_tot - 8 kappa_X)/4 = (N_s - 6)/4
+  ok: at n_D = 0 it vanishes only at N_s = 6
+  control FIRED: sign control: + kappa_X tr(BB)... rejected
+  ok: (6,2): N_tot = kappa_X = 0 (recorded)
+V9 fixed-area witness (review-r1 Finding 1): the added term is the unique x1-vanishing term; teeth
+  ok: bg 0: fixed_volume adds exactly the x-degree <= 3 Taylor part of h = -(2b)^-1 int_0^x1 F(s^2+x2^2)(s^2+x2^2) ds (the unique term vanishing at x1 = 0)
+  ok: bg 0: h vanishes at x1 = 0 and solves b d_1 h = -F r^2/2 (delta rho = 0) exactly
+  ok: bg 0: stated witness value D[E_s] = -d3b/F(0)^2 = -1/2 holds for the x1-vanishing term
+  ok: bg 0 c=2: adding c*x2*x4 keeps closedness, delta rho = 0, delta a = 0, D[X] = 0 and formula (E)
+  control FIRED: bg 0 c=2: the alternative term changes D[E_s] to 0 (d_4 shifted by -c); the wording must fix the term
+  ok: bg 0 c=1/3: adding c*x2*x4 keeps closedness, delta rho = 0, delta a = 0, D[X] = 0 and formula (E)
+  control FIRED: bg 0 c=1/3: the alternative term changes D[E_s] to -5/12 (d_4 shifted by -c); the wording must fix the term
+  ok: bg 1: fixed_volume adds exactly the x-degree <= 3 Taylor part of h = -(2b)^-1 int_0^x1 F(s^2+x2^2)(s^2+x2^2) ds (the unique term vanishing at x1 = 0)
+  ok: bg 1: h vanishes at x1 = 0 and solves b d_1 h = -F r^2/2 (delta rho = 0) exactly
+  ok: bg 1: stated witness value D[E_s] = -d3b/F(0)^2 = 16/75 holds for the x1-vanishing term
+  ok: bg 1 c=2: adding c*x2*x4 keeps closedness, delta rho = 0, delta a = 0, D[X] = 0 and formula (E)
+  control FIRED: bg 1 c=2: the alternative term changes D[E_s] to 0 (d_4 shifted by -c); the wording must fix the term
+  ok: bg 1 c=1/3: adding c*x2*x4 keeps closedness, delta rho = 0, delta a = 0, D[X] = 0 and formula (E)
+  control FIRED: bg 1 c=1/3: the alternative term changes D[E_s] to 8/45 (d_4 shifted by -c); the wording must fix the term
+  ok: bg 2: fixed_volume adds exactly the x-degree <= 3 Taylor part of h = -(2b)^-1 int_0^x1 F(s^2+x2^2)(s^2+x2^2) ds (the unique term vanishing at x1 = 0)
+  ok: bg 2: h vanishes at x1 = 0 and solves b d_1 h = -F r^2/2 (delta rho = 0) exactly
+  ok: bg 2: stated witness value D[E_s] = -d3b/F(0)^2 = -343/20 holds for the x1-vanishing term
+  ok: bg 2 c=2: adding c*x2*x4 keeps closedness, delta rho = 0, delta a = 0, D[X] = 0 and formula (E)
+  control FIRED: bg 2 c=2: the alternative term changes D[E_s] to 0 (d_4 shifted by -c); the wording must fix the term
+  ok: bg 2 c=1/3: adding c*x2*x4 keeps closedness, delta rho = 0, delta a = 0, D[X] = 0 and formula (E)
+  control FIRED: bg 2 c=1/3: the alternative term changes D[E_s] to -343/24 (d_4 shifted by -c); the wording must fix the term
+  ok: bg 3: fixed_volume adds exactly the x-degree <= 3 Taylor part of h = -(2b)^-1 int_0^x1 F(s^2+x2^2)(s^2+x2^2) ds (the unique term vanishing at x1 = 0)
+  ok: bg 3: h vanishes at x1 = 0 and solves b d_1 h = -F r^2/2 (delta rho = 0) exactly
+  ok: bg 3: stated witness value D[E_s] = -d3b/F(0)^2 = 9/968 holds for the x1-vanishing term
+  ok: bg 3 c=2: adding c*x2*x4 keeps closedness, delta rho = 0, delta a = 0, D[X] = 0 and formula (E)
+  control FIRED: bg 3 c=2: the alternative term changes D[E_s] to 0 (d_4 shifted by -c); the wording must fix the term
+  ok: bg 3 c=1/3: adding c*x2*x4 keeps closedness, delta rho = 0, delta a = 0, D[X] = 0 and formula (E)
+  control FIRED: bg 3 c=1/3: the alternative term changes D[E_s] to 15/1936 (d_4 shifted by -c); the wording must fix the term
+V10 curl d = Delta_perp delta omega_34 on Sigma (review-r1 Finding 3)
+  ok: bg 0: d_3 d_4 - d_4 d_3 = Delta_perp dw34 = 6 at the origin (closed direction)
+  control FIRED: bg 0: a non-closed addition x1 x3 to dw14 breaks the identity (closedness used)
+  ok: bg 1: d_3 d_4 - d_4 d_3 = Delta_perp dw34 = 34/15 at the origin (closed direction)
+  control FIRED: bg 1: a non-closed addition x1 x3 to dw14 breaks the identity (closedness used)
+  ok: bg 2: d_3 d_4 - d_4 d_3 = Delta_perp dw34 = 314/105 at the origin (closed direction)
+  control FIRED: bg 2: a non-closed addition x1 x3 to dw14 breaks the identity (closedness used)
+  ok: bg 3: d_3 d_4 - d_4 d_3 = Delta_perp dw34 = -3/2 at the origin (closed direction)
+  control FIRED: bg 3: a non-closed addition x1 x3 to dw14 breaks the identity (closedness used)
+  ok: fixed-area witness c=0: curl d = Delta_perp dw34 = 2 (invariant under the c*x2*x4 ambiguity)
+  ok: fixed-area witness c=2: curl d = Delta_perp dw34 = 2 (invariant under the c*x2*x4 ambiguity)
+CONTROLS fired=34 dead=0
+VERIFY211 PASS (PASS=65 FAIL=0) time 13.9s

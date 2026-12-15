@@ -1,0 +1,12 @@
+solved 15 delta-rho equations for 15 unknowns
+delta rho = 0 through x-degree 2 (exact); t=43.8s
+fields done t=143.4s
+s0 = b0**2  delta a = 2*b0*(c2_x4 - c3_x3)
+D[E_s] = -(-F0**3*b0*b3*c2_x3x4 + 2*F0**3*b0*b3*c3_x32 - 2*F0**3*b0*b4*c2_x42 + F0**3*b0*b4*c3_x3x4 + F0**3*b3**2*c2_x4 - F0**3*b3**2*c3_x3 + F0**3*b4**2*c2_x4 - F0**3*b4**2*c3_x3 - F0*b0**3*b3*c0_x1x4 - F0*b0**3*b3*c1_x2x4 + 2*F0*b0**3*b3*c3_x12 + 2*F0*b0**3*b3*c3_x22 + F0*b0**3*b4*c0_x1x3 + F0*b0**3*b4*c1_x2x3 - 2*F0*b0**3*b4*c2_x12 - 2*F0*b0**3*b4*c2_x22 + 16*F1*b0**4*c2_x4 - 16*F1*b0**4*c3_x3)/(2*F0**3*b0**3)
+D[X]   = 4*(b0*b3*c2_x3x4 - 2*b0*b3*c3_x32 + 2*b0*b4*c2_x42 - b0*b4*c3_x3x4 - b3**2*c2_x4 + b3**2*c3_x3 - b4**2*c2_x4 + b4**2*c3_x3)/b0**3
+D[trBB]= -4*(b0*b3*c2_x3x4 - 2*b0*b3*c3_x32 + 2*b0*b4*c2_x42 - b0*b4*c3_x3x4 - b3**2*c2_x4 + b3**2*c3_x3 - b4**2*c2_x4 + b4**2*c3_x3)/b0**3
+delta a = -2 b0 dw34: True
+(X) D[X] = 2 dlnb.d(delta a/b^2): True | D[trBB] = -D[X]: True
+(E) D[E_s] = -4F1F0^-3 delta a + tang/4 - Jt/(2F0^2): True
+controls (perturbed tang coefficient, perturbed Jt coefficient, F1-dependent X) rejected: [True, True, True]
+VERIFY211-SYM PASS elapsed 144.0s

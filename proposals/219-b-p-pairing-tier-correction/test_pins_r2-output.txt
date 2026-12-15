@@ -1,0 +1,21 @@
+live appH sha1 6d3f5fcc7065e53bec982651106bb991ba56c1a0 1334514 B -> PRE pin
+INV E7: new span found once, old absent in POST
+INV E6: new span found once, old absent in POST
+INV E5: new span found once, old absent in POST
+INV E4b: new span found once, old absent in POST
+INV E4a: new span found once, old absent in POST
+INV E3: new span found once, old absent in POST
+INV E2: new span found once, old absent in POST
+INV E1: new span found once, old absent in POST
+reconstructed PRE sha1 6d3f5fcc7065e53bec982651106bb991ba56c1a0 1334514 B == PRE pin
+changed lines: [2701, 2708, 2715, 2717, 2721, 2748, 2907, 2922] (no other line differs); lines 6721 delta B 756
+CTRL-FIRED corrupted POST fails the pin
+E4 split: transfer sentence on line 2721 after "breaks these statements)." and absent from line 2717
+E7: line 2922 reads "not examined here; for"
+probe count in POST 'taken here to be': 3 (PRE 0)
+probe count in POST 'paragraph on the conjugate of the half-space state': 2 (PRE 0)
+probe count in POST 'paragraph on Dirac fields and the reflection of the slice': 2 (PRE 0)
+probe count in POST 'defined with the reflection': 2 (PRE 0)
+probe count in POST 'the comparison for the pairing': 1 (PRE 0)
+probe count in POST 'not examined here': 5 (PRE 4)
+TEST PINS PASS

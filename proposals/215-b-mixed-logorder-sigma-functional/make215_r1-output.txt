@@ -1,0 +1,48 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+PRE    sha1 36c529d76d2961804a2dba2e95457b0da177fa66  1299457 B
+GUARD  two-line anchor unique at PRE line 2856, directly after the item-211 paragraph
+PAYLOAD source 9108 B (sha1 ea7143e4580a4de4dee923b2afa56d6b568dddb3) -> CRLF INS 9155 B (sha1 8e5136231d431292514893deaabf88977cfee889), CRLF=46
+GUARD  independent CRLF re-derivation matches the kit payload
+GUARD  escape survival identical; CTRL fires on \rho -> CR+ho and \bar -> BS-char+ar (the item-211 incidents)
+GUARD  backslash counts preserved for 42 commands; pinned counts rho=8, bar=3, tau=7, textstyle=5, Delta=7, mathsf=58, Sigma=28, kappa=9, frac=7, tfrac=16, begin=3, end=3; no control bytes
+GUARD  content pins present exactly once (24): heading, hypotheses, reflection-hypothesis, extrinsic-hypothesis, R-formula, Rn-formula, RS-formula, tau-formula, J-independence, independence, per, cmp-Z, Liouville, Z-6-Ns, edge-zero, Kabat, cmp-Y-zero, fs62, fs62-pointwise, contacts-split, span-dim, no-induced, no-stationarity, closer
+GUARD  drafting sign error "16A/24pi" for the Kabat contact absent (CTRL fires on injection)
+GUARD  overclaim tokens absent (14); CTRL fires on an injected "selects the replica"
+GUARD  no label, no cite, no Status:, no CRITICAL PATH; PROGRAMME CONDITIONAL only inside the closer
+GUARD  kit payload guards: all pass (598 labels checked)
+CTRL   label guard fires on an undefined reference
+GUARD  refs ass:dictionary, ass:emergent-op, ass:EE each once and defined
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\rho
+CTRL   anchor-uniqueness control fires
+CTRL   blank-line-join control fires
+POST   sha1 7052f87fc71fa36fcb250e0363b0c4847fd87729  1308612 B  (PRE + 9155 B); insert-only by slicing; B closer 12 -> 13
+CTRL   idempotence control fires on a second splice
+PRE   sha1 36c529d76d2961804a2dba2e95457b0da177fa66  1299457 B
+INS   sha1 8e5136231d431292514893deaabf88977cfee889  9155 B  CRLF=46
+POST  sha1 7052f87fc71fa36fcb250e0363b0c4847fd87729  1308612 B
+anchor PRE line 2856, POST line 2902
+payload POST lines 2856-2901
+report -> splice-r1.txt; spliced -> appH-spliced-r1.tex

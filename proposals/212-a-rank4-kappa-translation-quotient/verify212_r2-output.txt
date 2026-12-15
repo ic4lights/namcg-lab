@@ -1,0 +1,33 @@
+PASS V1 composition law (block matrix [[R,0],[mu,M]]), antiunitary incl. max dev 1.42e-14
+PASS V1-teeth naive mu-composition detected as wrong                
+PASS V1 kernel elements act trivially modulo constant shifts        
+PASS V1 kernel element is not the identity on configurations (teeth) 
+PASS V1 kernel is normal (g k g^-1 trivial modulo shifts)           
+PASS V1 inverse of class element is correct                         
+PASS V2 T == T_c modulo constant shifts for random (mu, M)          max dev 1.78e-15
+PASS V2-teeth T != T_c on configurations (kappa visible there)      max dev 2.98e+01
+PASS V3 kinetic term (commutators) blind to kappa                   rel dev 1.69e-14
+PASS V3 derivation-built functional (K_0-type) blind to kappa       rel dev 2.44e-15
+PASS V3-teeth Tr(Lambda(Y-X)) changes by Tr(Lambda) * sum kappa (Tr Lambda != 0) min |change| 3.97e+00
+PASS V3-teeth mass term Tr Y^2 sees kappa                           min |change| 8.07e+02
+PASS V3 traceless Lambda: functional blind to kappa (the scalar direction) 
+PASS V4 flow generator antisymmetric, J^2 = -1, J orthogonal        
+PASS V4 lifted flows (nu, m) induce the same J as the flow          max dev 0.00e+00
+PASS V4 lift t -> flow + t nu Tr a is a one-parameter group on configurations dev 2.67e-15
+PASS V4-teeth lift differs from the flow on configurations          
+PASS V4 pure-kappa group induces the identity modulo shifts (every vector fixed) 
+PASS V4-teeth the lift shifts the scalar component of P_u by t nu_{k2} (kappa nonzero) 
+PASS V5 cocycle mu_{t+s} = mu_t + M_t mu_s (sympy exact)            
+PASS V5 M_{t+s} = M_t M_s (sympy exact)                             
+PASS V5-teeth mu_t = t nu fails the cocycle when m != 0             
+PASS V5 numeric lift with m != 0 is a one-parameter group           dev 1.78e-15
+PASS V6 joint kernel of ad X_k (irreducible pair) is 1-dimensional (scalars) nullity 1
+PASS V6-teeth reducible (block) pair has larger joint kernel        nullity 2
+PASS V7 quotient image HS norm = |R_k1| j^{-1/2} (-> 0)             
+PASS V7 scalar component == mu_{k1} for every j (does not -> 0)     
+PASS V8 Tr of finite-rank part of VXV*-X vanishes for V = 1 + A unitary (A block) |Tr| 4.44e-16
+PASS V8 identity A + A* + A*A = 0 for V unitary                     
+PASS V8-teeth non-unitary V = 1 + 0.3 P gives a nonzero trace (= Tr(X(0.6+0.09)P)) Tr 6.919e+01
+PASS V8 mu-contribution mu_k^l Tr(finite part of V X_l V* - X_l) vanishes for every mu max 0.00e+00
+params N=14 n=5 seed=212 w=[1.0, 1.0, 1.0, -1.0]
+VERIFY212 PASS

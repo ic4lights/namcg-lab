@@ -1,0 +1,22 @@
+Int D[R] = -16*A + 2*Y
+Int D[Rii] = -16*A
+Int D[Rijij] = -16*A - 2*Y
+Int D[RS] = 0
+Int D[W] = -16*A/3 - 4*Y/3
+Int D[tau] = 16*A + 2*Y
+Int D[e] = -4*A + Y/2 + Z/8
+Int D[X] = Z
+Int D[R_ii - R] = -2Y and Int D[R_ijij] = -16A - 2Y: Y is carried by R and the normal-plane curvature only
+24pi x Int (first-order per density) = A*(4*(N_s - 4*n_D + 2)/5) + Y*(-3*(N_s - 4*n_D + 2)/10) + Z*(-(N_s - 6)/8)
+24pi x Int (first-order cmp density) = A*(-2*(3*N_s + 8*n_D - 34)/5) + Y*(-(N_s + 16*n_D - 38)/20) + Z*((N_s - 6)/16)
+24pi x Int (first-order fs density) = A*(4*(N_s - 4*n_D + 2)/5) + Y*(-(3*N_s + 8*n_D + 6)/10) + Z*(-(N_s - 6)/8)
+Z coefficient proportional to (6 - N_s) in all three replicas, independent of n_D: True
+A, Y coefficients as stated: True
+n_D = 0: fixed-state = periodic coefficientwise: True
+(N_s, n_D) = (6, 2): {'per': [0, 0, 0], 'cmp': [0, 0, 0], 'fs': [0, -4, 0]}
+recorded (6,2) density 4/3 R + 2 R_ii - 2 R_ijij + 2 W - 12 e + 3/2 X - tau integrates to -4*Y
+(6,2) completion contacts: uniform E_delta part -16*A + 2*Y ; holonomy part 16*A + 2*Y
+Kabat-type contact -(R_Sigma - R_ii): -16*A ; edge density -R_Sigma: 0
+Y coefficient vanishes for N_s = {'per': [4*n_D - 2], 'cmp': [38 - 16*n_D], 'fs': [-8*n_D/3 - 2]}
+CTRL wrong tau sign breaks the (6,2) value: True | CTRL perturbed e breaks the (6 - N_s) factor: True
+COEFF215 PASS

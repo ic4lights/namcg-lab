@@ -5983,3 +5983,330 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   Problem A.
 - Milestone: none. Scout cadence 4/5 (scout after ordinal 135); next
   3(a) full scan at ordinal 138.
+
+## 211 - B.nonblock-h2-mixed-firstvar (Problem B) - 2026-12-13
+- Claim: on the item-165 radial block class (Poisson limit, Gaussian
+  order, one loop, alpha = 1, Euclidean, first order in t at Sigma,
+  endomorphism part, weights at n_D = 0), along exact Poisson directions
+  omega-bar + t d varpi: C1 D[X] = -D[tr BB] = 2 dln b . d(delta a/b^2)
+  for every first-order delta omega; C2 D[E_s] formula with a d-term
+  not fixed by delta a (unique x^1-vanishing fixed-area witness gives
+  D[E_s] = -d_3 b/F(0)^2); C3 nonconstant delta a/b^2 needs mixed
+  components (rotation-invariant witness D[X] = 4 d_3 b/b); C4 tangential
+  coefficient (N_tot - 8 kappa_X)/4 = (N_s - 6)/4 (formal for n_D > 0);
+  C5 integrated kappa_X datum -kappa_X Int R_Sigma delta a, d-term
+  = -Int b Delta_perp delta omega_34 (closedness); C6 constant-b
+  extension of the 165/207 proportionality. kappa_X now carries a
+  nonzero first-order Sigma datum along mixed fixed-volume directions.
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS (fixed-area witness
+  ambiguous); r2 ACCEPT | none | none | improving (review-r2.md
+  verbatim). Gatekeeper: not a widening of the item-207 bounded class;
+  derivation-grade conditional input, routine, not a breakthrough.
+- Not established: entropy reading along P-breaking directions
+  (connection-sector reduced density matrix), stationarity of S_D, area
+  term vs emergent metric, other log-order terms. Uses ass:dictionary,
+  ass:emergent-op. Problem B labels untouched (OPEN / CRITICAL PATH /
+  PROGRAMME CONDITIONAL).
+- Open (ranked): full first-order log-order Sigma functional along mixed
+  directions (does Int b Delta_perp delta omega_34 cancel; does the
+  intrinsic-curvature term combine with -kappa_X Int R_Sigma delta a);
+  connection-sector RDM along P-breaking directions; P-preserving
+  direction with D[X] != 0 on nonconstant b; non-radial F; Dirac
+  weights per gluing; second order in t.
+- Integration ordinal 135: uncommitted (author to commit); appH PRE
+  b866cbb4 -> POST e79fa4bbed6fdabc0f58a9c15d5349bc021d5146
+  (1,274,533 B, 555 pp, build_check PASS, 0 overfull, 0 undefined);
+  backup scratch/integrator-backup/211-b-nonblock-h2-mixed-firstvar/.
+  (Author committed items 208-210 as 8a505a4 during this run.)
+- Researcher incident: two backslash-eating events in r1 drafting
+  (rho became CR, bar became 0x08), caught and repaired; r2 edit done
+  byte-level; gatekeeper confirmed 0 control bytes.
+- Milestone: none. Scout cadence 5/5 -> SME scout due now; next 3(a)
+  full scan at ordinal 138.
+
+## 212 - A.map.rank4-affinity-kappa-translation-quotient (Problem A) - 2026-12-13
+- Claim: under (A)+(G)+(S) in the item-206/210 setting, the constant
+  shifts are exactly the joint kernel of the derivations [X_k, .] on
+  finite-rank-plus-scalar fluctuations (the quotient is intrinsic);
+  the maps compose as (RR', UU', mu R' + M mu', MM') (semidirect,
+  pure-shift normal subgroup x class); modulo shifts every map acts as
+  a -> R U a U*, HS-bounded for all (mu, M), so the item-210 Q_j/j
+  discontinuity sits in the shift component; shifted lifts of the flow
+  exist and induce the flow; every recorded use of the symmetry class
+  (S_2-S_4, Delta S, j_P lemma and selection, h_fl, L_P, K_0 transfer
+  and calculus, H_quad specification, lifting rule, modular comparison,
+  Fock data, regulated trace) reads configurations only modulo shifts.
+  So kappa is harmless for every recorded use without (Tr) or norm
+  continuity; (Tr) is needed only for the literal recorded-form
+  statement. kappa, mu, M stay undetermined.
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS (three clause-level
+  overreaches: H_D identification form, mass term, general conjugations);
+  r2 ACCEPT | none | none | improving (review-r2.md verbatim).
+- Review note (non-blocking, not a prior-claim error): item 210's
+  justification at appH ~L2056 cites only Tr(VaV*) = Tr a; the
+  cancellation of Tr(VXV* - X) for V in U_0 is left implicit there
+  (claim true). A later touch could make it explicit.
+- Open (ranked): (A) from scaling/smoothness (now the only sub-chain
+  input every recorded use needs); matter-term translation behaviour;
+  review-209 multiplicity avenues; conjugation covariances beyond
+  (1 + finite rank) U_{alpha,n}; (Tr)/norm continuity from finite N;
+  X_2, X_3 columns of M; regulator on shifts (expected no-go).
+  Problem A labels untouched (OPEN / CRITICAL PATH / PROGRAMME
+  CONDITIONAL); closes nothing in Problem A (items 202-212).
+- Integration ordinal 136: uncommitted (author to commit); appH PRE
+  e79fa4bb -> POST fb8ad0be812e1ab782558cd6ccf23f9e1a6cb355
+  (1,282,333 B, 557 pp, build_check PASS, 0 overfull, 0 undefined);
+  backup scratch/integrator-backup/212-a-rank4-kappa-translation-quotient/.
+- Milestone: none. Scout cadence 1/5 (from ordinal 136); next 3(a) full
+  scan at ordinal 138.
+
+## 213 - A.map.rank4-affinity-from-scaling-smoothness (Problem A) - 2026-12-13
+- Claim: in the item-206/210/212 setting, the affinity input (A) is
+  replaced by the strictly weaker scaling property (S) (T commutes with
+  dilations about X, all t > 0) together with configuration-level gauge
+  covariance (G, implemented U) and Delta S invariance (K): translation
+  identity without continuity; trace-zero and span lemma
+  span_R{gamma_V = VXV* - X} = F_0^4; T = T_c + kappa with
+  kappa = sigma(Tr a, c) - Rc, sigma positively homogeneous, and the
+  converse; witness Y_0 -> Y_0 + |Tr a_2| shows (S) strictly weaker than
+  (A); truncation compatibility gives kappa = 0 even for nonlinear
+  sigma; recorded uses hold with (S) in place of (A) (conditional on the
+  item-212 audit). Bounded no-go: smoothness cannot replace (S):
+  T_s = Ad exp(s[Y_2,Y_3]) (configuration-dependent U_0 conjugation) is
+  real-analytic, covariant, Delta-S preserving, fixes X, not affine
+  modulo shifts (third-central-moment certificate); extends item 204
+  to covariant analytic conjugations, not excluded modulo U_0 orbits.
+- Rounds: 1. Verdict: ACCEPT | none | none | first (review-r1.md
+  verbatim). Optional wording touches (finite-rank remark in the T_s
+  certificate; "the gamma_V span") not applied.
+- Note: the span lemma makes explicit the Tr(VXV* - X) = 0 cancellation
+  left implicit in item 210 (review-212 note), and shows review-212
+  avenue 4 empty for U_0 itself.
+- Open (ranked): derive (S) from coupling-uniformity of the
+  background-field expansion S_g[X+gf]; smoothness modulo U_0-orbit
+  conjugations; (S) with non-implemented / sigma_I covariance;
+  matter-term translation; (Tr) from finite N; regulator on shifts.
+  Problem A labels untouched (OPEN / CRITICAL PATH / PROGRAMME
+  CONDITIONAL); closes nothing in Problem A; Missing step untouched.
+- Integration ordinal 137: uncommitted (author to commit); appH PRE
+  fb8ad0be -> POST d10cee0251cc955ae38193bc305f00ff68dfe036
+  (1,291,111 B, 559 pp, build_check PASS, 0 overfull, 0 undefined);
+  backup scratch/integrator-backup/213-a-rank4-affinity-from-scaling/.
+- Milestone: none. Scout cadence 2/5; protocol 3(a) full scan due at
+  the NEXT integration (ordinal 138).
+
+## 214 - A.map.rank4-scaling-from-coupling (Problem A) - 2026-12-13
+- Claim: S_g = g^{-2} S_1 (C = 0, no matter); at the stationary point
+  S_g[X+gf] - S_g[X] = s_2 + g s_3 + g^2 s_4; a dilation at fixed
+  canonical fluctuation is a coupling change g -> lambda g; gauge acts on
+  canonical fluctuations as f -> VfV* + g^{-1} gamma_V. Input replacing
+  the scaling property (S): gauge covariance, with ONE unitary or
+  antiunitary U, of a family uniform in the coupling on an open interval,
+  T preserving Delta S. Then without continuity and without (S):
+  T = T_c + kappa with sigma arbitrary, T(X) = X + c_*, and the converse;
+  (S) holds modulo constant shifts and every recorded use survives (via
+  the item-212 audit); (S) iff sigma positively homogeneous (witness
+  Y_0 -> Y_0 + (Tr a_2)^2); coupling-independence alone is no condition;
+  item 213's T_s is in no uniform one-U covariant family; without (S),
+  truncation removes kappa only with continuity of sigma in c (kappa =
+  c_*; discontinuous arctan counterexample). Qualifies, does not
+  contradict, items 210 (stated under affinity) and 213 (under (S)).
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS (one-U qualifier; state
+  that coupling-independence alone is vacuous); r2 ACCEPT | none | none |
+  improving. Protocol 3(a) full scan at ordinal 138 run on the r2 payload
+  as UNION of pass A (29 non-appH files FULL), B1 (appH L1-3300 FULL),
+  B2 (appH L3301-6582 FULL): contradictions none, prior-claim candidates
+  none (scan-pass*-r2.md, scan-union-r2.md; journals scratch/gk214-scan/;
+  orchestrator audited B1/B2 read coverage).
+- Scan notes (pre-existing, non-blocking): g_YM names two couplings
+  (ch03 L810, ch10 L226 vs eq:Smatrix); plain U_0 (flip) vs calligraphic
+  U_0 (gauge group); hard-coded chapter numbers (appH L2161-3069, L5602;
+  ch16, appE, ch17); \ref vs \eqref (appH L2917, L2976); appI uncited
+  studies; blank-line spacing (appH L4542, L6464, L6494).
+- Open (ranked): derive uniform covariance from the background-field
+  gauge-fixed matrix integral (Slavnov-Taylor); coupling-dependent U_g;
+  discrete couplings / smoothness modulo U_0 orbits; non-implemented
+  automorphisms; cubic/matter terms. Both reviews: marginal value of
+  further symmetry-sub-chain refinement is low except avenue 1; the
+  gating Missing step should take priority.
+  Problem A labels untouched (OPEN / CRITICAL PATH / PROGRAMME
+  CONDITIONAL); closes nothing in Problem A (items 202-214).
+- Integration ordinal 138: uncommitted (author to commit); appH PRE
+  d10cee02 -> POST 36c529d76d2961804a2dba2e95457b0da177fa66
+  (1,299,457 B, 561 pp, build_check PASS, 0 overfull, 0 undefined);
+  backup scratch/integrator-backup/214-a-rank4-scaling-from-coupling/.
+- Milestone: none. Scout cadence 3/5; next 3(a) full scan at ordinal 143.
+
+## 215 - B.nonblock-h2-mixed-logorder-sigma-functional (Problem B) - 2026-12-14
+- Claim: complete first-order log-order Sigma functional along closed,
+  fixed-volume (delta rho = 0) mixed-component directions about radial
+  block backgrounds, for the periodic, completed and fixed-state
+  replicas, in three integrated data A = F'(0)F(0)^-3 Int delta a,
+  Y = F(0)^-2 Int b Delta_perp delta omega_34 (the item-211 d-term),
+  Z = Int R_Sigma delta a. delta a = delta sqrt(G_Sigma); the unit-weight
+  Euler density has a total-derivative datum, so Z is not Euler (it is
+  the variation of a Liouville-type functional). The Z coefficient is
+  proportional to (6 - N_s) in every replica and every n_D: at N_s = 6
+  the kappa_X datum drops out. Y does not cancel against Gauss-law edge,
+  weighted edge, extrinsic-curvature (second order) or Kabat contact
+  (-16A, no Y) terms. At (N_s,n_D) = (6,2): periodic and completed
+  functionals vanish identically, fixed-state = -4Y/24pi; completion
+  contacts split as 16A + 2Y (tau_Omega) and -16A + 2Y (-(3/2) a1^bos).
+  D[tau_Omega] = -D[R_ijij] verified by exact computer algebra over
+  general second-order jets (56-dim basis + linearity; no hand
+  derivation claimed). A, Y, Z independent for nonconstant b;
+  Y = Z = 0 for constant b. Hypotheses H1 (replica integral along
+  reflection-breaking directions = cover background integral) and H2
+  (log coefficient = recorded density + O(K^2)) stated; conditional on
+  ass:dictionary and ass:emergent-op. PROGRAMME-CONDITIONAL.
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS (tau relation only
+  sampled but used generally; independence false at constant b and
+  construction left the compact class; Y-carrier and jet-dimension
+  wording); r2 ACCEPT | none | none | improving (tau proved by symbolic
+  general-jet check, rank/spanning confirmed by gatekeeper).
+- Not established: stationarity of S_D, replica selection, induced-
+  action side, H1, H2, second order in t, non-radial F, emergent metric.
+- Open (ranked): matrix-side replica selection at (6,2) (Dirac gluing /
+  contact content; decides 0 vs -4Y; gated on fermion gluing and A);
+  remove H1 (connection-sector reduced density matrix along P-breaking
+  directions); induced-action Wald-type side of A, Y, Z; non-radial F and
+  second order in t; remove H2.
+  Problem B labels untouched (OPEN / CRITICAL PATH / PROGRAMME
+  CONDITIONAL).
+- Integration ordinal 139: uncommitted (author to commit); appH PRE
+  36c529d7 -> POST 6568bdcf5f51afcecc49497d348196b3a91af7e6
+  (1,309,428 B, 563 pp, build_check PASS, 0 overfull, 0 undefined);
+  backup scratch/integrator-backup/215-b-mixed-logorder-sigma-functional/.
+- Milestone: none. Scout cadence 4/5; next 3(a) full scan at ordinal 143.
+
+## 216 - B.nonblock-h2-mixed-connection-rdm-pbreaking (Problem B) - 2026-12-14
+- Claim: background coefficient fields (rho, rho K, rho Theta d Theta)
+  of radial block backgrounds are invariant under P, R_pi and (x1,x2)
+  rotations; in the recorded doubled-data replica with the P pairing
+  (fibre identified), bosonic sectors, first order in t, exactly
+  l_n[doubled] = l_n[c++] + l_n[eps c--] and the cover-background
+  integral is l_n[c++] (the mean of the H- and H+ states), for every n
+  and every cutoff order. Hence the FIRST item-215 hypothesis (replica
+  integral along reflection-breaking directions = cover background
+  integral) is DERIVED on c-- = 0 directions, which include every
+  rotation-invariant direction (P-breaking witness on nonconstant b
+  verified), at n_D = 0 and for the bosonic part at n_D > 0; every
+  item-215 (A, Y, Z) value is attained there. General directions: under
+  a stated locality assumption L for l_n - n l_1, inversion parity kills
+  the Lambda_UV^2 and log Renyi differences; the order-Lambda_UV (d = 1)
+  term and the finite part are left open. Dirac sectors, incl. (6,2),
+  excluded. Conditional on ass:dictionary, ass:emergent-op and the
+  second item-215 hypothesis. PROGRAMME-CONDITIONAL.
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS (L as written could not
+  carry a ln s term; headline lacked the bosonic restriction; DtN
+  sentence; lattice L6 description); r2 ACCEPT | none | none | improving
+  (gatekeeper snippets verbatim + two downstream consistency edits).
+- Record note (m5): review-215-r2 Open avenue 5 says "Removing H2" but
+  describes H1 (the cover-background replica integral); avenues 2 and 5
+  of review-215-r2 are the same hypothesis. Manuscript text unaffected.
+- Open (ranked): Dirac sectors at (6,2) (P/OS invariance of fermion
+  replicas + Clifford-graded I-count); prove L (polyhomogeneous
+  expansion on the blow-up of Sigma); the d = 1 Sigma datum along (-,-)
+  directions; backgrounds invariant only under P and R_pi; second order
+  in t; chart-only reflection (likely bounded no-go).
+  Problem B labels untouched (OPEN / CRITICAL PATH / PROGRAMME
+  CONDITIONAL).
+- Integration ordinal 140: uncommitted (author to commit); appH PRE
+  6568bdcf -> POST a3865d5627f1a11570622a5d6f652ca6f6ad0bd4
+  (1,317,914 B, 567 pp, build_check PASS, 0 overfull, 0 undefined);
+  backup scratch/integrator-backup/216-b-connection-rdm-pbreaking/.
+- Milestone: none. SME scout due now (5/5); next 3(a) full scan at
+  ordinal 143.
+
+## 217 - B.nonblock-h2-dirac-sectors-6-2-os-iparity (Problem B) - 2026-12-14
+- Claim: (Poisson limit, Gaussian order, one loop, alpha = 1, radial
+  block, first order in t, Yukawa dropped, recorded replicas at integer
+  n.) Bounded no-go: the recorded reflection P (x^2 on chart and matrix
+  index) flips Theta^12 and, for every spinor lift, maps the Dirac
+  kernel to the opposite-orientation kernel, so P-doubled Dirac data
+  differ from the background at zeroth order. P_* (chart x^2 -> -x^2,
+  matrix X_1 -> -X_1) is forced among background symmetries with chart
+  part x^2 -> -x^2; its identification with the conjugation of the
+  half-space state is not derived (stated as a condition). Doubled data
+  are independent of the spinor lift (odd Clifford rank kernel);
+  scalar-monodromy gluings act on the cover; Clifford-graded inversion
+  parity (I lifted by gamma5). With rho_D defined with P_*, the first
+  item-215 hypothesis is derived along rotation-invariant directions for
+  every n_D incl. (6,2); with the second, -4Y/24pi is the log response of
+  the P_*-built fixed-state replica; under L no Lambda^2/log terms for
+  every n_D. Conditional on the P_* definition, ass:dictionary,
+  ass:emergent-op. PROGRAMME-CONDITIONAL. Gatekeeper r1: no
+  PRIOR-CLAIM-ERROR (recorded P passages are bosonic-scoped); not a 3(c)
+  structural change (new construction stated alongside); within the
+  autonomy envelope.
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS (P_* uniqueness is not a
+  derived conjugation: state as condition; gluings/replicas wording;
+  4d-Clifford qualifier); r2 ACCEPT | none | none | improving.
+- Queued follow-up (m3): scope repair of the appH "Pairing" sentence
+  (~L2748) to "the reduced density matrix of the bosonic sectors"
+  (replace-type package, own pins); not a prior-claim error.
+- Open (ranked): derive the conjugation of the half-space state (would
+  discharge the P_* condition; not gated on A); replica selection at
+  (6,2) (gated on A); prove L incl. Dirac part; d = 1 Sigma datum;
+  second order in t; L2748 scope repair; recorded P for Dirac
+  (transition-type object, not recommended).
+  Problem B labels untouched (OPEN / CRITICAL PATH / PROGRAMME
+  CONDITIONAL).
+- Integration ordinal 141: uncommitted (author to commit); appH PRE
+  a3865d56 -> POST 30fc1acf7da877a93f1a4fdc0c39f9015a86a272
+  (1,325,185 B, 569 pp, build_check PASS, 0 overfull, 0 undefined);
+  backup scratch/integrator-backup/217-b-dirac-sectors-6-2/.
+- Milestone: none. Scout cadence 1/5 (next after 145); next 3(a) full
+  scan at ordinal 143.
+
+## 218 - B.halfspace-conjugation (Problem B) - 2026-12-14
+- Claim: (Poisson limit, Gaussian order.) Lemma O (exact): every
+  (anti)linear (anti)automorphism of a nondegenerate 4d Weyl algebra,
+  and every (anti)Poisson map, preserves orientation, so no matrix
+  symmetry fixing the background reflects the slice (neither P nor P_*
+  comes from one; 2d exception). Lemma G (exact): a pairing maps every
+  matrix gauge transformation to one iff its index map is
+  +-Theta Pbar Theta(xbar)^-1; on the radial block class this is P_*,
+  the emergent cotangent-frame reflection; P maps to the reversed-
+  Theta^12 background's gauge transformations; the gauge-invariant
+  Maxwell part is P_*-invariant only (recorded P-invariance holds for
+  the gauge-fixed alpha = 1 sum). Reflected two-point forms at constant
+  Theta: Dirac PSD for P_* with lift gamma^1 (exact), field strengths
+  PSD under P_* (numerical, standard-backed). Under input (I) (slice
+  state space = OS reconstruction from the Euclidean Gaussian measure
+  of the background; OsterwalderSchrader1973/1975; not inherited from a
+  matrix reflection), the conjugation is P_* and rho_D with P_* is the
+  reduced density matrix for the whole content in the doubled-integral
+  (extended-space) sense; discharges the item-217 condition under (I).
+  Connection-sector factorisation, edge modes and the matrix measure
+  not treated. PROGRAMME-CONDITIONAL.
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS | M3 | PRIOR-CLAIM-ERROR
+  (N1 scope of "whole content"; N2 two OS cites; N3 background measure;
+  N4 not inherited from matrix reflection); r2 ACCEPT | M3 |
+  PRIOR-CLAIM-ERROR | improving, flags concerning ONLY integrated text
+  outside the payload.
+- MILESTONE M3 / PRIOR-CLAIM-ERROR (for the author): integrated appH
+  sentences L2701, L2708, L2907 assert unconditionally that the
+  conjugation / rho_D is built with P, contradicting the integrated
+  item-217 sentence "Which of P and P_* gives the conjugate ... is not
+  derived here"; L2748 ("Pairing") is false for the n_D Dirac fields of
+  its paragraph; the DtN conclusion at L2715 was computed for P and the
+  chart alone, not P_*. Under (I) the P-built objects are the wrong
+  object in the connection sector off rotation-invariant directions.
+  Overrides the 217-r1 "bosonic-scoped, not a prior-claim error"
+  judgement. Per the autonomy directive (M3 no longer stops the loop):
+  218 payload integrated; correction queued as item 219 (replace-type,
+  3(c) full scan, ordinal 143, after 218).
+- Open (ranked): recompute connection-sector conditions (L2704-2706)
+  and DtN comparisons (L2715-2717) with P_*; item 219 correction; OS
+  reading vs gauge-fixed Krein/BRST-majorant reading (majorant selects
+  the chart-alone pairing, L2721) - a real fork; replica selection at
+  (6,2) (gated on A); P_* positivity at first order in t; prove L.
+  Problem B labels untouched (OPEN / CRITICAL PATH / PROGRAMME
+  CONDITIONAL).
+- Integration ordinal 142: uncommitted (author to commit); appH PRE
+  30fc1acf -> POST 6d3f5fcc7065e53bec982651106bb991ba56c1a0
+  (1,334,514 B, 571 pp, build_check PASS, 0 overfull, 0 undefined);
+  backup scratch/integrator-backup/218-b-halfspace-conjugation/.
+- Milestone: M3 (recorded; loop continues per directive). Next 3(a)
+  full scan at ordinal 143 (item 219).

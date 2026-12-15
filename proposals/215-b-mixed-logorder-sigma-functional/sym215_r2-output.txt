@@ -1,0 +1,39 @@
+gauge-fixed parametrisation: 15 coefficients solved by delta rho = 0, 56 free
+linearity check: random rational combination of basis directions [7, 13, 18, 29, 37, 38, 40, 52]
+computed 57 directions (56 basis + 1 combination); per-direction time: basis max 17.1s, sum 259.7s; combination 28.4s; wall 29.5s
+S1 general background (8 symbols), all 56 basis directions
+  ok: (R) holds identically on every basis direction
+  ok: (Rn) holds identically on every basis direction
+  ok: (Ri) holds identically on every basis direction
+  ok: (RS) holds identically on every basis direction
+  ok: (T) holds identically on every basis direction
+  ok: (Tfix) holds identically on every basis direction
+  ok: background: tau_Omega = -R_ijij at t^0 (both J), R_ijij = -8*F1/F0**3
+  ok: background: R_ijij = -8 F1/F0^3 on Sigma
+S2 linearity: random combination of 8 basis directions (independent computation)
+  ok: combination datum DR = combination of basis data
+  ok: combination datum DRijij = combination of basis data
+  ok: combination datum DRii = combination of basis data
+  ok: combination datum DRS = combination of basis data
+  ok: combination datum Dtau = combination of basis data
+  ok: combination datum Dtaufix = combination of basis data
+  ok: combination datum da = combination of basis data
+  ok: combination datum lpw = combination of basis data
+  ok: combination datum Jt = combination of basis data
+  ok: combination datum lapdab2 = combination of basis data
+  ok: (R) holds on the combination
+  ok: (Rn) holds on the combination
+  ok: (Ri) holds on the combination
+  ok: (RS) holds on the combination
+  ok: (T) holds on the combination
+  ok: (Tfix) holds on the combination
+S3 teeth
+  control FIRED: D[tau] is not identically zero on the basis (T is not vacuous)
+  control FIRED: sign-flipped relation D[tau] = +D[R_ijij] is rejected
+  control FIRED: relation perturbed by Jt/F0^2 (the R_G - R_ijij difference) is rejected
+  control FIRED: D[tau] = -D[R_G] is rejected (tau tracks R_ijij, not R_G)
+  control FIRED: dropping the lpw term of (Rn) is rejected
+  control FIRED: every term of the formulas (delta a, Delta_perp dw34, Jt, Delta_par(da/b^2)) is exercised by the basis
+  control FIRED: delta a, Delta_perp dw34 and Jt are linearly independent linear forms on the jet space
+checks PASS=24 FAIL=0 | CONTROLS fired=7 dead=0
+SYM215-R2 PASS (PASS=24 FAIL=0) elapsed 29.8s

@@ -1,0 +1,8 @@
+EDIT M1+m2  exactly once: -418 B +571 B, backslashes 19 -> 31
+EDIT D1     exactly once: -81 B +139 B, backslashes 3 -> 12
+EDIT D2     exactly once: -54 B +62 B, backslashes 3 -> 4
+EDIT M2+m3  exactly once: -389 B +469 B, backslashes 3 -> 7
+EDIT m1     exactly once: -192 B +140 B, backslashes 7 -> 4
+CTRL   control-byte and per-command-count guards fire on rho -> CR and a dropped backslash
+backslashes 417 -> 440; changed command counts: LUV 3->2, ell 11->14, epsilon 11->14, ln 2->3, to 0->1
+payload_src_r2.tex sha1 e59910bd7009e5ced350ccd4823b8d937bd5eb62 8463 B (r1 8216 B)

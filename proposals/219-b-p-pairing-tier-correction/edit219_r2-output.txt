@@ -1,0 +1,43 @@
+CTRL-FIRED replace_once rejects non-unique anchor (count 70)
+EDIT E1 line 2701 applied exactly once (+135 B); backslash cmds delta {}; backslashes old 4 new 4
+EDIT E2 line 2708 applied exactly once (+17 B); backslash cmds delta {}; backslashes old 2 new 2
+EDIT E3 line 2715 applied exactly once (+179 B); backslash cmds delta {'\\ast': 1}; backslashes old 0 new 5
+EDIT E4a line 2717 applied exactly once (+8 B); backslash cmds delta {}; backslashes old 8 new 8
+EDIT E4b line 2721 applied exactly once (+205 B); backslash cmds delta {'\\varpi': 1, '\\rho': 1, '\\ast': 1}; backslashes old 0 new 9
+EDIT E5 line 2748 applied exactly once (+190 B); backslash cmds delta {'\\ast': 1}; backslashes old 2 new 5
+EDIT E6 line 2907 applied exactly once (+17 B); backslash cmds delta {}; backslashes old 3 new 3
+EDIT E7 line 2922 applied exactly once (+5 B); backslash cmds delta {}; backslashes old 0 new 0
+  E1 inline-math open/close before (1, 1) after (1, 1)
+  E2 inline-math open/close before (1, 1) after (1, 1)
+  E3 inline-math open/close before (0, 0) after (2, 2)
+  E4a inline-math open/close before (4, 4) after (4, 4)
+  E4b inline-math open/close before (0, 0) after (3, 3)
+  E5 inline-math open/close before (1, 1) after (2, 2)
+  E6 inline-math open/close before (1, 1) after (1, 1)
+  E7 inline-math open/close before (0, 0) after (0, 0)
+total backslashes PRE 72558 POST 72575 (delta 17)
+CTRL-FIRED control-byte scan counts an injected 0x0C
+0 new control bytes in POST; CRLF count unchanged (6721); line count unchanged
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+guarded lines (POST): [2701, 2708, 2715, 2717, 2721, 2748, 2907, 2922]
+PRE  sha1 6d3f5fcc7065e53bec982651106bb991ba56c1a0 1334514 B
+POST sha1 c3c1be54ee170af1ac6170a4666a02143a440f48 1335270 B (delta +756)

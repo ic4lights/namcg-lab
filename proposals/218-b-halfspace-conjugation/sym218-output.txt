@@ -1,0 +1,49 @@
+PASS A1 Pf(M Th M^T) = det(M) Pf(Th) for general 4x4 M, Th
+PASS A2 Pf(-Th) = Pf(Th) in 4d, so M Th M^T = +-Th forces det M = 1
+PASS A3 control 2d: diag(1,-1) is anti-symplectic with det -1 (single reflection allowed in 2d)
+PASS A4 block: P2 Tb P2^T is neither Tb nor -Tb
+PASS A5 random symplectic exp(Th S) and anti-symplectic exp(Th S) diag(1,-1,1,-1): det = +1 (20 draws)
+PASS A6 radial block: chart reflection maps Theta (chart-chart) to Theta with Theta^12 reversed only (not +-Theta)
+PASS B1 pointwise: N H symmetric for all symmetric H  =>  N = c 1
+PASS B2 N = c(x) 1 maps every gradient to a closed form  =>  dc = 0 (c constant)
+PASS C1 radial block: Theta(x) P2 Theta(P2 x)^{-1} = P1 = diag(-1,1,1,1) for general F, b
+PASS C2 P (L=P2): image L Theta(P2x) P2 of the gauge generator = R_pi Theta (Theta^12 reversed)
+PASS C3 chart alone (L=1): image Theta P2 is not antisymmetric
+PASS C4 pure gauge Theta d lam -> pure gauge under P_* (L=P1): True
+PASS C4 pure gauge Theta d lam -> pure gauge under -P_* (L=-P1): True
+PASS C4 pure gauge Theta d lam -> pure gauge under P (L=P2): False
+PASS C4 pure gauge Theta d lam -> pure gauge under chart alone (L=1): False
+PASS C5 under P_* the image of Theta d lam is Theta d(lam o P2) exactly (explicit lam)
+PASS C6 general constant Theta: L = Theta P2 Theta^{-1} is orthogonal iff P2 is an isometry of G (12 draws)
+PASS C7 general constant Theta: L is an involution (12 draws)
+PASS D1 P_*: A -> pullback P2^* A
+PASS D2 P: A -> R_pi^(12) P2^* A (pullback composed with (A_1,A_2) -> -(A_1,A_2))
+PASS D3 a = -Theta A inverts A = a omega
+PASS D4 pure gauge A=-d lam has zero image field strength under P_*: True
+PASS D4 pure gauge A=-d lam has zero image field strength under P: False
+PASS D4 pure gauge A=-d lam has zero image field strength under chart alone: False
+PASS D5 P_*: F -> theta_nu theta_lam F_{nu lam}(P2 x) (pullback of the two-form)
+PASS E1 Maxwell part invariant under P_*: True
+PASS E2 alpha=1 sum (Maxwell + gauge fixing) invariant under P_*: True
+PASS E1 Maxwell part invariant under P: False
+PASS E2 alpha=1 sum (Maxwell + gauge fixing) invariant under P: True
+PASS E1 Maxwell part invariant under chart alone: False
+PASS E2 alpha=1 sum (Maxwell + gauge fixing) invariant under chart alone: True
+PASS E3 alpha=1 sum in a-variables is (1/2)|p|_G^2 times the identity of the index
+PASS F0 Euclidean Clifford algebra, Hermitian gammas, gamma5^2 = 1
+PASS F1 sign(theta1)=+1: Gamma_n = gamma_mu Theta^{mu2}/|dx^2|_G = +1 gamma^1; Gamma_n S Hermitian, (Gamma_n S)^2 = Gamma_n S/|theta1|, trace 2/|theta1| (PSD, rank 2)
+PASS F2 sign(theta1)=+1: gamma5 Gamma_n S Hermitian, traceless and nonzero (indefinite); its square is Gamma_n S/|theta1|
+PASS F3 sign(theta1)=+1: lift gamma^2 of P gives a non-Hermitian reflected form
+PASS F3 sign(theta1)=+1: lift gamma5 gamma^2 of P gives a non-Hermitian reflected form
+PASS F1 sign(theta1)=-1: Gamma_n = gamma_mu Theta^{mu2}/|dx^2|_G = -1 gamma^1; Gamma_n S Hermitian, (Gamma_n S)^2 = Gamma_n S/|theta1|, trace 2/|theta1| (PSD, rank 2)
+PASS F2 sign(theta1)=-1: gamma5 Gamma_n S Hermitian, traceless and nonzero (indefinite); its square is Gamma_n S/|theta1|
+PASS F3 sign(theta1)=-1: lift gamma^2 of P gives a non-Hermitian reflected form
+PASS F3 sign(theta1)=-1: lift gamma5 gamma^2 of P gives a non-Hermitian reflected form
+PASS F4 numeric, 200 draws of (theta1, theta2, k), both signs: Gamma_n PSD; gamma^2 non-Hermitian
+PASS F5 convention control: with the spinor map on the right (S Gamma) the same selection holds (200 draws)
+PASS G1 field strengths, reflected form with P_* (pullback signs): Hermitian PSD (200 draws, both signs)
+PASS G2 control: with -P_* the form is negative semidefinite and nonzero
+PASS G3 control: without the reflection signs the form is not Hermitian PSD
+PASS G4 exact at theta=(1,2), k=(3,0,2) (omega=5): eigenvalues of the P_* form are >= 0: {49/20: 1, 0: 4, 19/20: 1}
+PASS G5 components a^mu at alpha=1: reflected form indefinite under P_* (a^1 negative) and under P (a^2 negative), positive under the chart alone
+SYM218 PASS 48/48

@@ -1,0 +1,37 @@
+EDIT E1 line 2701 applied exactly once (+135 B); backslash cmds delta {}
+EDIT E2 line 2708 applied exactly once (+17 B); backslash cmds delta {}
+EDIT E3 line 2715 applied exactly once (+179 B); backslash cmds delta {'\\ast': 1}
+EDIT E4 line 2717 applied exactly once (+188 B); backslash cmds delta {'\\varpi': 1, '\\rho': 1, '\\ast': 1}
+EDIT E5 line 2748 applied exactly once (+190 B); backslash cmds delta {'\\ast': 1}
+EDIT E6 line 2907 applied exactly once (+17 B); backslash cmds delta {}
+  E1 inline-math open/close before (1, 1) after (1, 1)
+  E2 inline-math open/close before (1, 1) after (1, 1)
+  E3 inline-math open/close before (0, 0) after (2, 2)
+  E4 inline-math open/close before (4, 4) after (7, 7)
+  E5 inline-math open/close before (1, 1) after (2, 2)
+  E6 inline-math open/close before (1, 1) after (1, 1)
+total backslashes PRE 72558 POST 72575 (delta 17)
+0 control bytes in new spans; CRLF count unchanged (6721); line count unchanged
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+guarded lines (POST): [2701, 2708, 2715, 2717, 2748, 2907]
+PRE  sha1 6d3f5fcc7065e53bec982651106bb991ba56c1a0 1334514 B
+POST sha1 b3f1f3d8f267f0e9820619c6d46afbd43a4f77ee 1335240 B (delta +726)

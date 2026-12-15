@@ -1,0 +1,12 @@
+PRE   sha1 fb8ad0be812e1ab782558cd6ccf23f9e1a6cb355  1282333 B
+INS   sha1 18f372639f51c391911583bc171f96ee6b0efdc0  8778 B  CRLF=44
+POST  sha1 d10cee0251cc955ae38193bc305f00ff68dfe036  1291111 B
+anchor PRE line 2111, POST line 2155
+payload POST lines 2111-2154
+payload_src_r1.tex on disk is the LF source: sha1 2af56723617d904b2702e8be6a649310cef161ae, 8733 B, 43 lines, CRLF 0
+the CRLF-normalised insertion block spliced as INS: sha1 18f372639f51c391911583bc171f96ee6b0efdc0, 8778 B, CRLF 44
+byte delta POST-PRE = 8778 = len(INS) = 8778 (payload ends CRLF CRLF; the anchor blank line is consumed)
+anchor: TWO-LINE form "paragraph{Missing step.}" + the line beginning "An error-controlled identification of the algebraic inclusion generated"; the single-line heading occurs 9 times in PRE and is never the anchor
+insert-only: POST minus the INS slice equals PRE byte-exact (verified by slicing); closer count 29 -> 30
+kit selftest: SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+kit payload guards: CLEAN; kit positive controls: all fired; generator CTRLs: escape-survival, closer-presence, scope, overclaim, status-token, item-number, label, anchor-uniqueness, wrong-anchor, blank-line-join, idempotence

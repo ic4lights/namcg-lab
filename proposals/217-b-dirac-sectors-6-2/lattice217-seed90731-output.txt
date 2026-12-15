@@ -1,0 +1,49 @@
+PASS L0 [n=2 eta=+1] the two lifts of P* give identical doubled data  max block diff 0.0e+00
+PASS L1 [n=2 eta=+1] doubled = background without the (-,-) part  bg 2.572823e-01-1.735840e+00j diff 1.7e-14
+PASS L2 [n=2 eta=+1] difference carried by the (-,-) part only
+PASS L3 [n=2 eta=+1] background = mean of the states prepared by H_- and H_+
+PASS L4 [n=2 eta=+1] background sees only the (+,+) part
+PASS L1b [n=2 eta=+1] direction breaks P* (nonzero (-,+) part)
+PASS L5 [n=2 eta=+1] teeth: (-,-) part changes the doubled datum  |diff(--)| 9.653e-01 vs scale 1.755e+00
+PASS T1 [n=2 eta=+1] control fires: mass-type (Clifford-even) direction has lift-dependent doubled data  max block diff 6.257e+00
+PASS T1b [n=2 eta=+1] a Clifford-even direction has zero first-order datum on the Clifford-odd background (both lifts)  0.0e+00
+PASS T2 [n=2 eta=+1] control fires: monodromy eta = i breaks L1  3.371e-02
+PASS T3 [n=2 eta=+1] control fires: recorded P does not preserve the background kernel  max |P.K0 - K0| 1.512, R_n change 1.666e+00
+PASS T4 [n=2 eta=+1] control fires: R_pi-breaking background, (-,+) direction  7.116e-01
+PASS L0 [n=2 eta=-1] the two lifts of P* give identical doubled data  max block diff 0.0e+00
+PASS L1 [n=2 eta=-1] doubled = background without the (-,-) part  bg -1.593578e+00+3.165846e+00j diff 1.8e-14
+PASS L2 [n=2 eta=-1] difference carried by the (-,-) part only
+PASS L3 [n=2 eta=-1] background = mean of the states prepared by H_- and H_+
+PASS L4 [n=2 eta=-1] background sees only the (+,+) part
+PASS L1b [n=2 eta=-1] direction breaks P* (nonzero (-,+) part)
+PASS L5 [n=2 eta=-1] teeth: (-,-) part changes the doubled datum  |diff(--)| 6.744e-01 vs scale 3.544e+00
+PASS T1 [n=2 eta=-1] control fires: mass-type (Clifford-even) direction has lift-dependent doubled data  max block diff 6.463e+00
+PASS T1b [n=2 eta=-1] a Clifford-even direction has zero first-order datum on the Clifford-odd background (both lifts)  0.0e+00
+PASS T2 [n=2 eta=-1] control fires: monodromy eta = i breaks L1  2.158e-01
+PASS T3 [n=2 eta=-1] control fires: recorded P does not preserve the background kernel  max |P.K0 - K0| 1.474, R_n change 3.943e+00
+PASS T4 [n=2 eta=-1] control fires: R_pi-breaking background, (-,+) direction  5.495e-01
+PASS L0 [n=3 eta=+1] the two lifts of P* give identical doubled data  max block diff 0.0e+00
+PASS L1 [n=3 eta=+1] doubled = background without the (-,-) part  bg 3.050828e+00-5.517167e-01j diff 1.1e-14
+PASS L2 [n=3 eta=+1] difference carried by the (-,-) part only
+PASS L3 [n=3 eta=+1] background = mean of the states prepared by H_- and H_+
+PASS L4 [n=3 eta=+1] background sees only the (+,+) part
+PASS L1b [n=3 eta=+1] direction breaks P* (nonzero (-,+) part)
+PASS L5 [n=3 eta=+1] teeth: (-,-) part changes the doubled datum  |diff(--)| 1.009e+00 vs scale 3.100e+00
+PASS T1 [n=3 eta=+1] control fires: mass-type (Clifford-even) direction has lift-dependent doubled data  max block diff 6.803e+00
+PASS T1b [n=3 eta=+1] a Clifford-even direction has zero first-order datum on the Clifford-odd background (both lifts)  0.0e+00
+PASS T2 [n=3 eta=+1] control fires: monodromy eta = i breaks L1  3.829e-02
+PASS T3 [n=3 eta=+1] control fires: recorded P does not preserve the background kernel  max |P.K0 - K0| 1.515, R_n change 5.856e-01
+PASS T4 [n=3 eta=+1] control fires: R_pi-breaking background, (-,+) direction  6.969e-01
+PASS L0 [n=3 eta=-1] the two lifts of P* give identical doubled data  max block diff 0.0e+00
+PASS L1 [n=3 eta=-1] doubled = background without the (-,-) part  bg -1.312334e+00+3.821435e+00j diff 1.6e-14
+PASS L2 [n=3 eta=-1] difference carried by the (-,-) part only
+PASS L3 [n=3 eta=-1] background = mean of the states prepared by H_- and H_+
+PASS L4 [n=3 eta=-1] background sees only the (+,+) part
+PASS L1b [n=3 eta=-1] direction breaks P* (nonzero (-,+) part)
+PASS L5 [n=3 eta=-1] teeth: (-,-) part changes the doubled datum  |diff(--)| 3.288e+00 vs scale 4.040e+00
+PASS T1 [n=3 eta=-1] control fires: mass-type (Clifford-even) direction has lift-dependent doubled data  max block diff 6.998e+00
+PASS T1b [n=3 eta=-1] a Clifford-even direction has zero first-order datum on the Clifford-odd background (both lifts)  0.0e+00
+PASS T2 [n=3 eta=-1] control fires: monodromy eta = i breaks L1  1.517e-02
+PASS T3 [n=3 eta=-1] control fires: recorded P does not preserve the background kernel  max |P.K0 - K0| 1.473, R_n change 4.983e+00
+PASS T4 [n=3 eta=-1] control fires: R_pi-breaking background, (-,+) direction  1.137e+00
+LATTICE217 seed 90731 PASS 48/48

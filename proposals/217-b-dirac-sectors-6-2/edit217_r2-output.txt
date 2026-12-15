@@ -1,0 +1,7 @@
+EDIT M1              applied exactly once (+393 B)
+EDIT M1-consistency  applied exactly once (+24 B)
+EDIT m1              applied exactly once (+-1 B)
+EDIT m2              applied exactly once (+41 B)
+per-command backslash counts before {'ast': 10, 'rho': 5, 'Sigma': 3, 'gamma': 21, 'emph': 4, 'ref': 3}
+per-command backslash counts after  {'ast': 12, 'rho': 7, 'Sigma': 4, 'gamma': 21, 'emph': 4, 'ref': 3}
+SRC r2 bytes 7255 backslashes 347 sha1 a07099dd53be8c3478dd3130815baaf7c4442557; 0 control bytes

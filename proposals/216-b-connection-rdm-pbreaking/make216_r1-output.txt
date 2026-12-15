@@ -1,0 +1,47 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+PRE    sha1 6568bdcf5f51afcecc49497d348196b3a91af7e6  1309428 B
+GUARD  two-line anchor unique at PRE line 2906, directly after the item-215 paragraph
+PAYLOAD source 8216 B (sha1 e76f080b651b06f93272125234941118a1c96fca) -> CRLF INS 8239 B (sha1 750863e105a20aecdbdcf25c07c78f84f89b615a), CRLF=22
+GUARD  independent CRLF re-derivation matches the kit payload
+GUARD  escape survival identical; CTRL fires on rho -> CR, bar -> 0x08, epsilon -> 0x1b
+GUARD  backslash counts preserved for 38 commands (total 417); pinned counts rho=14, bar=2, epsilon=11, ell=11, Theta=5, mathsf=4, partial=6, delta=9, Sigma=8, pi=13, Phi=5, LUV=3, ref=3, frac=1, tfrac=2, circ=1; no control bytes
+GUARD  content pins present exactly once (20): heading, pairing, identity, mean, all-orders, P-breaking, witness, Y-density, H1-derived, H2-kept, inversion, locality, parity, no-log, odd-terms, Dirac, lattice-controls, scope, no-stationarity, closer
+GUARD  overclaim/process tokens absent (15); CTRL fires on an injected "proves that"
+GUARD  no label, no cite, no Status:, no CRITICAL PATH; PROGRAMME CONDITIONAL only inside the closer
+GUARD  kit payload guards: all pass (598 labels checked)
+CTRL   label guard fires on an undefined reference
+GUARD  refs ass:dictionary, ass:emergent-op, ass:EE each once and defined
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\rho
+CTRL   anchor-uniqueness control fires
+CTRL   blank-line-join control fires
+POST   sha1 d05ab87b938e58abaacbeb8cfe7cc33373728344  1317667 B  (PRE + 8239 B); insert-only by slicing; B closer 13 -> 14
+CTRL   idempotence control fires on a second splice
+PRE   sha1 6568bdcf5f51afcecc49497d348196b3a91af7e6  1309428 B
+INS   sha1 750863e105a20aecdbdcf25c07c78f84f89b615a  8239 B  CRLF=22
+POST  sha1 d05ab87b938e58abaacbeb8cfe7cc33373728344  1317667 B
+anchor PRE line 2906, POST line 2928
+payload POST lines 2906-2927
+report -> splice-r1.txt; spliced -> appH-spliced-r1.tex

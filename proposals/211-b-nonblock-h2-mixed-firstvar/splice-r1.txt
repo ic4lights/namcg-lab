@@ -1,0 +1,11 @@
+PRE   sha1 b866cbb4acd54416dc0033e81e6f5e2d98f4e978  1267609 B
+INS   sha1 744236a0402f804e9dc61155ec0f5649b534b372  6320 B  CRLF=37
+POST  sha1 434721857bd11454da5687fd33833e85ca4d281c  1273929 B
+anchor PRE line 2707, POST line 2744
+payload POST lines 2707-2743
+payload_src_r1.tex LF source: sha1 42c2ae4e6690cb8f3b1d886a2071e5931c87ef8a, 6282 B, CRLF 0
+INS (CRLF + trailing blank CRLF): sha1 744236a0402f804e9dc61155ec0f5649b534b372, 6320 B, CRLF 37
+byte delta POST-PRE = 6320 = len(INS)
+anchor: TWO-LINE "paragraph{Nearest published statements ...}" + "The nearest published analogues compute entanglement"; directly after the item-207 paragraph
+kit selftest: SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+kit guards CLEAN; generator CTRLs: escape-survival (rho->CR), overclaim, label, anchor-uniqueness, blank-line-join, idempotence

@@ -1,0 +1,43 @@
+\paragraph{The scaling property in place of the affinity property at the rank-\(4\) point.}
+Keep the background with its signs \(w_k\), not of split signature, the domain \(\mathcal D_0\), the group \(\mathcal U_0\), the configurations \(Y=X+\mathsf a+c\), the difference \(\Delta S\), the class and the maps \(T_{\mathrm c}\) of the paragraph on affine gauge-covariant transformations, and the shift \(\kappa\) and the compatibility with finite-rank truncation of the two paragraphs on the constant shift \(\kappa\), but let \(T\) be a transformation of the configurations that is not assumed affine.
+Write \(\delta_t(Y)=X+t(Y-X)\) for the dilations about the background, \(\mathsf n(\mathsf f)=T(X+\mathsf f)-X\) for the fluctuations \(\mathsf f=\mathsf a+c\), \(F_0\) for the Hermitian operators of finite rank with range in \(\mathcal D_0\) and trace zero, and \(\gamma_V=VXV^*-X\) for \(V\in\mathcal U_0\).
+Consider three properties: the scaling property \(T\circ\delta_t=\delta_t\circ T\) for every \(t>0\); gauge covariance on the configurations, \(T(VYV^*)=W\,T(Y)\,W^*\) with \(W=UVU^*\) for every \(V\in\mathcal U_0\) and a unitary or antiunitary \(U\) mapping \(\mathcal D_0\) onto itself; and \(\Delta S(T(Y))=\Delta S(Y)\).
+Every affine \(T\) with \(T(X)=X\) has the scaling property, but not conversely: the map \(Y_0\mapsto Y_0+\lvert\operatorname{Tr}\mathsf a_2\rvert\), the other components unchanged, has all three properties and is not affine.
+For \(t>0\), gauge covariance applied to \(\delta_{1/t}(Y)\) followed by \(\delta_t\) gives, by the scaling property and since \(\delta_t(V\delta_{1/t}(Y)V^*)=X+t\gamma_V+V\mathsf fV^*\), the relation \(\mathsf n(t\gamma_V+V\mathsf fV^*)=t\gamma'_W+W\,\mathsf n(\mathsf f)\,W^*\) with \(\gamma'_W=WXW^*-X\), and comparing two values of \(t\),
+\[
+\mathsf n(\mathsf f+r\gamma_V)=\mathsf n(\mathsf f)+r\gamma'_W,\qquad \mathsf n(V\mathsf fV^*)=W\,\mathsf n(\mathsf f)\,W^*,
+\]
+for every real \(r\), every \(V\in\mathcal U_0\) and every fluctuation \(\mathsf f\), without any continuity.
+The components of each \(\gamma_V\) lie in \(F_0\): with \(P\) the projection onto a finite-dimensional subspace of \(\mathcal D_0\) containing the ranges of \(V-1\) and \(V^*-1\), the diagonal blocks of \(\gamma_V\) are \(PVPXPV^*P-PXP\) and \(0\), and the off-diagonal blocks carry no trace.
+Conversely, these components span \(F_0^4\).
+For \(V_\theta=1+(e^{\mathrm i\theta}-1)P_v\) with a unit vector \(v\in\mathcal D_0\),
+\[
+\gamma_{V_\theta}=(\cos\theta-1)\bigl(P_vX+XP_v-2P_vXP_v\bigr)+\sin\theta\;\mathrm i[P_v,X],
+\]
+and the real span of the \(\gamma_V\) is invariant under conjugation by \(\mathcal U_0\), as \(V\gamma_{V'}V^*=\gamma_{VV'}-\gamma_V\); applying the same identity to its elements, the span contains \(-[P_w,[P_v,X]]\), whose components for orthonormal \(v,w\) are \(\beta_k|w\rangle\langle v|+\bar\beta_k|v\rangle\langle w|\) with \(\beta_k=\langle w,X_kv\rangle\), and its rotations \(\beta\mapsto e^{\mathrm i\varphi}\beta\) by the phases on \(w\).
+Carried to one orthonormal pair by \(\mathcal U_0\), these give every \(\beta\) in the complex span of the vectors \((\langle w,X_kv\rangle)_k\), which is \(\mathbb C^4\): a combination \(Z=\sum_k\bar c_kX_k\) with \(\langle w,Zv\rangle=0\) for all orthonormal \(v,w\in\mathcal D_0\) has every vector of \(\mathcal D_0\) as an eigenvector, so it is a multiple of the identity, and \(X_0,\dots,X_3\) are linearly independent modulo the identity.
+So the span contains \(P_a-P_b\) in any one label, for orthonormal \(a,b\in\mathcal D_0\), and these span \(F_0^4\).
+Since the scaling property gives \(\mathsf n(0)=0\), it follows that \(\mathsf n(\mathsf f+\mathsf g)=\mathsf n(\mathsf f)+\mathsf n(\mathsf g)\) for every \(\mathsf g\in F_0^4\), that \(\mathsf n\) is real-linear and covariant on \(F_0^4\), and, by the commutant argument of the paragraph on affine gauge-covariant transformations applied to \(P_a-P_b\), with the conjugation that exchanges \(a\) and \(b\) removing the scalar part and the transitivity of \(\mathcal U_0\) on orthonormal pairs, that \(\mathsf n(\mathsf g)_k=R_k{}^lU\mathsf g_lU^*\) there, with a real \(4\times4\) matrix \(R\).
+For \(\mathsf a+c\) with \(x_l=\operatorname{Tr}\mathsf a_l\) and a unit vector \(u_0\in\mathcal D_0\), \(\mathsf a-xP_{u_0}\) lies in \(F_0^4\); covariance under the conjugations that fix \(u_0\) gives \(\mathsf n(xP_{u_0}+c)_k=\rho_kUP_{u_0}U^*+\sigma_k\) with real \(\rho_k\) and \(\sigma_k\) depending on \((x,c)\), and computing \(\mathsf n(xP_{u_1}+c)\) for a unit vector \(u_1\perp u_0\) once by the conjugation that exchanges \(u_0\) and \(u_1\) and once by adding \(x(P_{u_1}-P_{u_0})\in F_0^4\) gives \(\rho=Rx\).
+Therefore
+\[
+T(Y)=T_{\mathrm c}(Y)+\kappa(Y),\qquad \kappa(Y)=\sigma(\operatorname{Tr}\mathsf a,c)-Rc,
+\]
+with \(T_{\mathrm c}(Y)_k=R_k{}^lUY_lU^*+X_k-R_k{}^lUX_lU^*\) and \(\sigma\colon\mathbb R^8\to\mathbb R^4\) positively homogeneous of degree one, by the scaling property.
+Since \(\kappa(Y)\) is a multiple of the identity, \(T_{\mathrm c}\) preserves \(\Delta S\), and it is affine and gauge covariant, so the paragraph on affine gauge-covariant transformations gives \(R^{\mathsf T}\operatorname{diag}(w)R=\operatorname{diag}(w)\) and \(T_{\mathrm c}\) in the class.
+Conversely each such \(T_{\mathrm c}+\kappa\) has the three properties, since the trace of the finite-rank part of \(VYV^*-X\) is \(\operatorname{Tr}\mathsf a\).
+As \(T_{\mathrm c}(Y+c')=T_{\mathrm c}(Y)+Rc'\), on the classes of configurations modulo constant shifts \(T\) acts as \(T_{\mathrm c}\), the composite of two such maps acts as the composite of their elements of the class, and a one-parameter group of such maps induces there a one-parameter group of the class, so the statements of the paragraph on the constant shift \(\kappa\) and the uses of the symmetry class that concern only these classes hold with the affinity property replaced by the scaling property.
+Compatibility with finite-rank truncation, \(\mathsf n(Q_j\mathsf fQ_j)\to \mathsf n(\mathsf f)\) strongly, removes \(\kappa\) here too: \(\mathsf n(cQ_j)\) is \(R_k{}^lc_l\,UQ_jU^*+j\,\sigma(c,0)\), so \(\sigma(c,0)=0\) and \(\sigma(0,c)=Rc\), and then the truncations of a general fluctuation give \(\sigma(x,c)=Rc\) for all \(x\).
+Smoothness does not replace the scaling property.
+Since \([X_2,X_3]=0\), \(H(Y)=[Y_2,Y_3]\) is anti-Hermitian of finite rank with range in \(\mathcal D_0\), \(H(VYV^*)=VH(Y)V^*\), and
+\[
+T_s(Y)=e^{sH(Y)}\,Y\,e^{-sH(Y)}\qquad(s\in\mathbb R)
+\]
+is a one-parameter group, as \(H(T_s(Y))=H(Y)\), of maps that fix \(X\), are gauge covariant with \(U=1\), preserve \(\Delta S\) as conjugations by elements of \(\mathcal U_0\), and are real-analytic on every finite-dimensional affine family of configurations.
+For a unit vector \(u\in\mathcal D_0\) and \(\mathsf a=(0,0,0,P_u)\) the second derivative at \(t=0\) of \(T_s(X+t\mathsf a)_2\) is \(s^2[H_1,[H_1,X_2]]\) with \(H_1=[X_2,P_u]\), and
+\[
+\langle u,[H_1,[H_1,X_2]]\,u\rangle=-2\ell^3\mathsf m_3(u),
+\]
+with \(\mathsf m_3(u)\) the third central moment of \(\zeta_1\) in the density \(\lvert u\rvert^2\); for \(s\neq0\) and any \(u\) with \(\mathsf m_3(u)\neq0\), \(T_s\) is therefore not affine modulo constant shifts, and it does not have the scaling property, while each \(T_s(Y)\) lies in the orbit of \(Y\) under \(\mathcal U_0\).
+These are an exact derivation, from the scaling property, gauge covariance on the configurations and the kinetic action, that \(T\) is an element of the class followed by a constant shift that is a positively homogeneous function of \((\operatorname{Tr}\mathsf a,c)\), with its converse, the removal of that shift by compatibility with finite-rank truncation, an explicit gauge-covariant, real-analytic one-parameter group that fixes \(X\), preserves \(\Delta S\) and is not affine modulo constant shifts, and exact symbolic and finite-matrix computations.
+They do not derive the scaling property, gauge covariance or compatibility with finite-rank truncation from the matrix model, exclude configuration-dependent conjugations by smoothness modulo the orbits of \(\mathcal U_0\), treat gauge covariance through automorphisms of \(\mathcal U_0\) that are not implemented by a unitary or antiunitary or through homomorphisms of \(\mathcal U_0\) that are not onto, the maps \(\mathcal Y(1\otimes\mathsf V)\mathcal Y^*\) beyond the statements above, a matter term or an interacting action, prove that the stated symmetry class is the full symmetry group of the action, derive the selection of \(\mathsf j_{\mathrm P}\), identify the generator of the flow with \(H_D\) of Definition~\ref{def:rhoD}, derive the dictionary assumption, and close nothing in Problem~A.

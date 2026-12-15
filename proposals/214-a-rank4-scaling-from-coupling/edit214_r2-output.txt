@@ -1,0 +1,10 @@
+R1   sha1 07a2eef9b87d68e8a01130a693f7cf0343c1f481  8012 B  backslashes 459  control bytes 0
+EDIT F1  -91 +131 B, backslashes 0 -> 2
+EDIT F2  -129 +351 B, backslashes 0 -> 5
+EDIT F3  -82 +98 B, backslashes 7 -> 9
+EDIT F4  -41 +61 B, backslashes 3 -> 5
+per-command backslash delta r1->r2 (all from the edited clauses): {'(': 5, ')': 5, 'Delta': 1}
+GUARD r1 wordings gone (4); control bytes 0; doubled backslashes 0; ASCII; LF only
+CTRL  r1-wording guard fires on the r1 source
+R2   sha1 f656799896cf04b7b865c73282c62ad466c5e3bd  8310 B  backslashes 470 (r1 459, +11)  lines 34
+wrote payload_src_r2.tex, payload_r1_r2.diff

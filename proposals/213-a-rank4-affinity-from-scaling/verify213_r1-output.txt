@@ -1,0 +1,36 @@
+PASS V1 gamma_theta = (cos-1)A + sin B 
+INFO rank of X_0..X_3 modulo 1: 4 (4 needs N >= 3; at N = 2 traceless Hermitian is 3-dimensional)
+PASS V2 span{VXV*-X} has dim rank_mod1 * (N^2-1) (= 4(N^2-1) when independent) (dim 96, target 96)
+CTRL V2 teeth: X_3 = 2X_2 + 3: dim 72 = rank_mod1 3 x (N^2-1), < 4(N^2-1) -> FIRED
+PASS V2b span over rank-one phase gates = rank_mod1 * (N^2-1) (dim 96)
+PASS V2c Tr(VX_kV*-X_k)=0 
+PASS V3a -[P_w,[P_v,X_k]] = beta_k|w><v| + h.c. 
+PASS V3b Ad(phase on w) M(beta) = M(e^{i phi} beta) 
+PASS V3c i[P_w,s] = (Ad_{pi/2} s - s) - (Ad_pi s - s)/2 
+PASS V3d complex span of beta vectors = C^rank_mod1 (C^4 when independent) (rank 4)
+CTRL V3d teeth: dependent X gives complex rank 3 < 4 -> FIRED
+PASS V4 Tr(VXV*-X)=0, V-1 on E, X not preserving E (|tr| 6.7e-16, rank 6)
+PASS V5 commutant of Ad_U(N) on traceless Hermitian is 1-dim (N=4) (dim 1)
+CTRL V5 teeth: diagonal torus only -> commutant dim 21 > 1 -> FIRED
+PASS V6a T_sigma satisfies (S),(G),(K) (1.8e-15 5.8e-15 0.0e+00)
+PASS V6b T_sigma additive along traceless directions 
+PASS V6c translation identity N(f + r gamma_V) = N(f) + r gamma_W (U=1) 
+CTRL V6d T_sigma is not affine (trace sector): additivity defect 2.000 -> FIRED
+PASS V7a item-204-type shift satisfies (S) and (K) 
+CTRL V7b it violates (G): residual 5.201e-01 -> FIRED
+PASS V8a cubic map satisfies (S) and linear Ad-covariance (2.3e-16 2.3e-16)
+CTRL V8b it violates configuration-level (G): residual 3.471e-01 -> FIRED
+PASS V9a T_exp fixes X, satisfies (G) with U=1 and (K), one-parameter group (0.0e+00 5.3e-15 0.0e+00 8.9e-16)
+CTRL V9b T_exp violates (S): residual 3.040e+00 -> FIRED
+PASS V9c <u, d^2/dt^2 T(X+tP_u e_3)_2 u> = -2 s^2 l^3 kappa_3 (-0.540641 vs -0.540641)
+PASS V9d second derivative equals s^2 [H1,[H1,X_2]] (finite difference) 
+CTRL V9e nonzero second derivative (kappa_3=0.7568): |<u,.u>| = 0.5406 -> FIRED
+PASS V9f symmetric u (kappa_3 = 0) gives zero expectation (3.6e-17)
+PASS V10a <u,[D,[D,Z]]u> = 2 kappa_3 (random Hermitian Z) 
+PASS V10b symbolic: 2 Re<e,DCe> = 2(m3 - 3 m1 m2 + 2 m1^3) 
+PASS V11 sum c_k X_k + c_4 = 0 on test functions forces c = 0 [{c0: 0, c1: 0, c2: 0, c3: 0, c4: 0}]
+PASS V11b [X_2,X_3] = 0 on test functions 
+PASS V12 rho(x,c) = R x {rho: Rx}
+params N=5 seed=213 s=0.7
+VERIFY213 PASS (0 failures)
+rc=0

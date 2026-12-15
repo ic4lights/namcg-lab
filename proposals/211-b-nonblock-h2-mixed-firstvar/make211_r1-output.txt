@@ -1,0 +1,47 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+PRE    sha1 b866cbb4acd54416dc0033e81e6f5e2d98f4e978  1267609 B
+GUARD  two-line anchor unique at PRE line 2707, directly after the item-207 paragraph
+PAYLOAD source 6282 B (sha1 42c2ae4e6690cb8f3b1d886a2071e5931c87ef8a) -> CRLF INS 6320 B (sha1 744236a0402f804e9dc61155ec0f5649b534b372), CRLF=37
+GUARD  independent CRLF re-derivation matches the kit payload
+GUARD  escape survival identical; CTRL fires on \rho -> CR+ho (the drafting incident)
+GUARD  backslash counts preserved for 24 commands; no control bytes; \rho count 12
+GUARD  math delimiters balanced: \( 91/91, \[ 6/6
+GUARD  content pins present exactly once (14): heading, no-block-path, X-universal, X-delta-a, mixed-needed, d-free, const-b, kappaX-enters, Ns-6, curvature-reading, rotation, reflection-caveat, no-stationarity, closer
+GUARD  overclaim tokens absent (12); CTRL fires on an injected "supplies the required"
+GUARD  no label, no cite, no Status:, no CRITICAL PATH; PROGRAMME CONDITIONAL only inside the closer
+GUARD  kit payload guards: all pass (598 labels checked)
+CTRL   label guard fires on an undefined reference
+GUARD  refs ass:dictionary, ass:emergent-op, ass:EE each once and defined
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL   anchor-uniqueness control fires
+CTRL   blank-line-join control fires
+POST   sha1 434721857bd11454da5687fd33833e85ca4d281c  1273929 B  (PRE + 6320 B); insert-only by slicing; B closer 11 -> 12
+CTRL   idempotence control fires on a second splice
+PRE   sha1 b866cbb4acd54416dc0033e81e6f5e2d98f4e978  1267609 B
+INS   sha1 744236a0402f804e9dc61155ec0f5649b534b372  6320 B  CRLF=37
+POST  sha1 434721857bd11454da5687fd33833e85ca4d281c  1273929 B
+anchor PRE line 2707, POST line 2744
+payload POST lines 2707-2743
+report -> splice-r1.txt; spliced -> appH-spliced-r1.tex

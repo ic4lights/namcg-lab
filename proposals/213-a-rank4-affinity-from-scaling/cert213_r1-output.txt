@@ -1,0 +1,32 @@
+compile certificate (cert213r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+d10cee0251cc955ae38193bc305f00ff68dfe036 chapters/appH-microscopic-proofs.tex (1291111 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 559 pages, 4005103 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+overfull boxes in log (pt, lines): []
+probe in place of the affinity property at the rank    1
+probe that is not assumed affine                       1
+probe gauge covariance on the configurations,          1
+probe has all three properties and is not affine       1
+probe without any continuity                           1
+probe the off-diagonal blocks carry no trace           1
+probe are linearly independent modulo the identity     1
+probe removing the scalar part                         1
+probe positively homogeneous of degree one, by the sca 1
+probe Conversely each such                             1
+probe hold with the affinity property replaced by the  1
+probe Smoothness does not replace the scaling property 1
+probe lies in the orbit of                             1
+probe They do not derive the scaling property          1
+probe and close nothing in Problem A.                  30
+negative probes: {'affinity property is derived': 0, 'derives the affinity': 0, 'scaling property is derived': 0, 'derived from the matrix model': 0, 'Problem A is closed': 0, 'is pure gauge': 0, 'smoothness suffices': 0, 'equivalent to the affinity property': 0, 'the open step holds': 0} | negative-probe controls fired: {'affinity property is derived': True, 'derives the affinity': True, 'scaling property is derived': True, 'derived from the matrix model': True, 'Problem A is closed': True, 'is pure gauge': True, 'smoothness suffices': True, 'equivalent to the affinity property': True, 'the open step holds': True} | pdf text bytes: 1386401
+closer count (PDF): 30 | source count: 30
+kit ok -> True
+scratch removed: True
+CERT213-R1 PASS
+rc=0

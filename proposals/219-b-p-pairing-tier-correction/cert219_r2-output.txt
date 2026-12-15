@@ -1,0 +1,43 @@
+compile certificate (cert219r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+c3c1be54ee170af1ac6170a4666a02143a440f48 chapters/appH-microscopic-proofs.tex (1335270 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 571 pages, 4074249 bytes
+probe 'is taken here to be the Gaussian integral over that half-space': 1
+probe 'which pairing gives the conjugate of that state is treated in the paragraph on the conjugate of the half-space state': 1
+probe 'so its reduced density matrix is taken here to be the integral over': 1
+probe 'or with the reflection of the chart alone; the comparison for the pairing': 1
+probe 'of the paragraph on the conjugate of the half-space state is not made here': 1
+probe 'defined with the reflection P of the preceding paragraph': 1
+probe 'which has the same first-order replica data by the paragraph on Dirac fields and the reflection of the slice. Along these directions': 1
+probe 'is the integral over the background for the whole content, and the statements above apply': 1
+probe 'it is so for the bosonic sectors only, by that paragraph': 1
+probe 'is taken here to be the reduced density matrix on the wedge': 1
+probe 'with the recorded gluings is not examined here; for': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+exactly-once probe 'is taken here to be the Gaussian integral over that half-space': 1
+exactly-once probe 'which pairing gives the conjugate of that state is treated in the paragraph on the conjugate of the half-space state': 1
+exactly-once probe 'so its reduced density matrix is taken here to be the integral over': 1
+exactly-once probe 'or with the reflection of the chart alone; the comparison for the pairing': 1
+exactly-once probe 'of the paragraph on the conjugate of the half-space state is not made here': 1
+exactly-once probe 'defined with the reflection P of the preceding paragraph': 1
+exactly-once probe 'which has the same first-order replica data by the paragraph on Dirac fields and the reflection of the slice. Along these directions': 1
+exactly-once probe 'is the integral over the background for the whole content, and the statements above apply': 1
+exactly-once probe 'it is so for the bosonic sectors only, by that paragraph': 1
+exactly-once probe 'is taken here to be the reduced density matrix on the wedge': 1
+exactly-once probe 'with the recorded gluings is not examined here; for': 1
+exactly-once control (common phrase must count > 1): 7 -> FIRED
+absent-probe 'is the Gaussian integral over that half-space glued': 0
+absent-probe 'so its reduced density matrix is the integral over the background doubled by': 0
+absent-probe 'is therefore not the reduced density matrix of the connection sector.': 0
+absent-probe 'the reduced density matrix is the integral over the background and the statements above apply': 0
+absent-probe 'breaks these statements). Along these directions': 0
+absent-probe 'with the recorded gluings is not examined; for': 0
+absent-probe 'has the same first-order replica data, by the paragraph': 0
+absent-probe control (shared substring must be present): 1 -> FIRED
+scratch trees removed: True
+CERT219 r2 PASS

@@ -1,0 +1,31 @@
+compile certificate (cert214r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+52826d8ffa56a5dade8c8f61801d69e18078e862 chapters/appH-microscopic-proofs.tex (1299159 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 561 pages, 4017845 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+overfull boxes in log (pt, lines): []
+probe Uniformity in the coupling in place of the scali 1
+probe changes the coupling from                        1
+probe which depends on the coupling                    1
+probe uniform in the coupling when all its members act 1
+probe with one unitary or antiunitary                  1
+probe for every real r, and then                       1
+probe is any function, with                            1
+probe which does not use homogeneity                   1
+probe hold with the scaling property replaced by unifo 1
+probe together with that independence is the scaling p 1
+probe uniformity alone is strictly weaker              1
+probe of no family uniform in the coupling             1
+probe Without that continuity the shift need not vanis 1
+probe They do not derive uniformity in the coupling    1
+probe and close nothing in Problem A.                  31
+negative probes: {'scaling property is derived': 0, 'uniformity is derived': 0, 'uniformity in the coupling is derived': 0, 'derived from the matrix model': 0, 'Problem A is closed': 0, 'the scaling property follows': 0, 'removes the scaling property as an input': 0, 'the open step holds': 0, 'equivalent to the affinity property': 0} | negative-probe controls fired: {'scaling property is derived': True, 'uniformity is derived': True, 'uniformity in the coupling is derived': True, 'derived from the matrix model': True, 'Problem A is closed': True, 'the scaling property follows': True, 'removes the scaling property as an input': True, 'the open step holds': True, 'equivalent to the affinity property': True} | pdf text bytes: 1392834
+closer count (PDF): 31 | source count: 31
+kit ok -> True
+scratch removed: True
+CERT214-R1 PASS

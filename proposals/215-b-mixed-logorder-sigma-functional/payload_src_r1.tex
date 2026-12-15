@@ -1,0 +1,45 @@
+\paragraph{The first-order logarithmic \(\Sigma\)-functional along mixed-component directions (conditional; not closure).}
+Keep the setting, the directions \(\omega_t=\bar\omega+t\,\mathrm d\varpi\) with \(\delta\rho=0\) and the notation \(\mathsf D\), \(\delta a\), \(d_\gamma\), \(\Delta_\perp\) of the preceding paragraph, and the replica densities \(\sigma_{\mathrm{per}}\), \(\sigma_{\mathrm{cmp}}\), \(\sigma_{\mathrm{fs}}\) of the paragraph on content dependence of the logarithmic comparison, written with \(R_{ii}-2R_{ijij}\) in place of \(R_\Sigma-3W\). Two hypotheses are added. Along directions that break the reflection of the slice, the replica partition function is taken to be the integral over the background on the cover, which the preceding paragraph does not establish. The logarithmic coefficient of each replica is the integral over \(\Sigma\) of its recorded density plus terms at least quadratic in the extrinsic curvature of \(\Sigma\); a term linear in it would need a normal vector of dimension one built from the metric, the endomorphism and the bundle curvature, and these supply none. Write \(\Delta_\parallel=\partial_3^2+\partial_4^2\) and, for \(\delta a\) and \(d_\gamma\) with compact support in \(\Sigma\),
+\[
+  \mathsf A=\frac{F'(0)}{F(0)^3}\int_\Sigma\delta a\,\mathrm d^2x,\qquad
+  \mathsf Y=\frac{1}{F(0)^2}\int_\Sigma b\,\Delta_\perp\delta\omega_{34}\,\mathrm d^2x,\qquad
+  \mathsf Z=\int_\Sigma R_\Sigma\,\delta a\,\mathrm d^2x .
+\]
+
+\emph{Metric and holonomy data.} With \(\delta\rho=0\) the first-order metric is \(\delta G=2\phi\,(G_\perp-G_\parallel)\) plus mixed components, where \(\phi=\delta\omega_{34}/b\) and \(G_\perp\), \(G_\parallel\) are the blocks of the background along \((x^1,x^2)\) and \((x^3,x^4)\). The induced metric on \(\Sigma\) therefore stays conformal to \(b^2\delta\), and \(\Sigma\), totally geodesic on the background, acquires extrinsic curvature of first order. In \(\delta R=-R^{\mu\nu}\delta G_{\mu\nu}+\nabla^\mu\nabla^\nu\delta G_{\mu\nu}\) the Laplacians of \(\phi\) cancel against those of the mixed components by \(\delta\rho=0\) and closedness, and the normal block is rescaled by \(1+2\phi\). Hence
+\[
+  \begin{aligned}
+  \mathsf D[R_G]&=-16\,\frac{F'(0)}{F(0)^3}\,\delta a-2\,\frac{d_4\,\partial_3b-d_3\,\partial_4b}{F(0)^2},\\
+  \mathsf D[R_{ijij}]&=-16\,\frac{F'(0)}{F(0)^3}\,\delta a-2\,\frac{b\,\Delta_\perp\delta\omega_{34}}{F(0)^2},
+  \end{aligned}
+\]
+\(\mathsf D[R_\Sigma]=-\Delta_\parallel(\delta a/b^2)\), and \(\mathsf D[R_{ii}]\) follows from the Gauss equation, whose extrinsic terms are quadratic. For the normal-plane curvature of the connection sector, \(\tau_\Omega=\operatorname{tr}_V(\mathcal J\Omega^v_{12})\) with \(\mathcal J\) the rotation of the normal plane carried to the fibre by \(a^\mu\mapsto a^\mu\omega_{\mu\nu}\), exact arithmetic at the backgrounds stated below gives \(\mathsf D[\tau_\Omega]=-\mathsf D[R_{ijij}]\); the fixed rotation of the matrix index gives the same datum, and the value agrees with the sampled relation for \(\tau_\Omega\) recorded in the paragraph on the entropy assigned to the bundle curvature. With the data of the preceding paragraph,
+\[
+  \begin{aligned}
+  &\textstyle\int\mathsf D[R_G]=-16\mathsf A+2\mathsf Y,\quad \int\mathsf D[R_{ii}]=-16\mathsf A,\quad \int\mathsf D[R_{ijij}]=-16\mathsf A-2\mathsf Y,\\
+  &\textstyle\int\mathsf D[\tau_\Omega]=16\mathsf A+2\mathsf Y,\quad \int\mathsf D[R_\Sigma]=0,\quad \int\mathsf D[E_s]=-4\mathsf A+\tfrac12\mathsf Y+\tfrac18\mathsf Z,\quad \int\mathsf D[X]=\mathsf Z,
+  \end{aligned}
+\]
+all integrals over \(\Sigma\). Since \(R_{ijij}=-8F'(0)F(0)^{-3}\) on \(\Sigma\), \(\mathsf A=-\tfrac18\int_\Sigma R_{ijij}\,\delta a\,\mathrm d^2x\), and \(\mathsf Y\) is half the integral of \(R_{ijij}\,\delta a-\sqrt{G_\Sigma}\,\delta R_{ijij}\), the part of the change of the normal-plane curvature not carried by the area variation. The three are independent: \(\delta\omega_{34}=\psi+\tfrac12r^2\chi\), with \(\psi\), \(\chi\) of compact support on \(\Sigma\), obtained from \(\varpi_4\) and a term of \(\varpi_2\) that vanishes at \(x^1=0\) and restores \(\delta\rho=0\), has \(\delta a=-2b\psi\) and \(\Delta_\perp\delta\omega_{34}=2\chi\); so \(\mathsf Y\) is independent of the other two, and \(\mathsf A\), \(\mathsf Z\) are independent when \(F'(0)\neq0\) and \(R_\Sigma\) is not constant.
+
+\emph{The three replicas.} With \(N_{\mathrm{tot}}\) and \(\kappa_X\) as before,
+\[
+  \begin{aligned}
+  24\pi\textstyle\int\mathsf D[\sigma_{\mathrm{per}}]&=\tfrac45N_{\mathrm{tot}}\,\mathsf A-\tfrac3{10}N_{\mathrm{tot}}\,\mathsf Y+\tfrac18(6-N_s)\,\mathsf Z,\\
+  24\pi\textstyle\int\mathsf D[\sigma_{\mathrm{cmp}}]&=\bigl(16\kappa_X-\tfrac65N_{\mathrm{tot}}\bigr)\mathsf A+\bigl(2\kappa_X-\tfrac1{20}N_{\mathrm{tot}}\bigr)\mathsf Y-\tfrac1{16}(6-N_s)\,\mathsf Z,\\
+  24\pi\textstyle\int\mathsf D[\sigma_{\mathrm{fs}}]&=\tfrac45N_{\mathrm{tot}}\,\mathsf A-\bigl(\tfrac3{10}N_{\mathrm{tot}}+2n_D\bigr)\mathsf Y+\tfrac18(6-N_s)\,\mathsf Z,
+  \end{aligned}
+\]
+where for \(n_D>0\) the Dirac weights of the paragraph on content dependence are used.
+
+\emph{Intrinsic curvature and the weight \(\kappa_X\).} The term in \(R_\Sigma\) has unit weight and \(\mathsf D[R_\Sigma]\) is a total derivative, so the Euler density of \(\Sigma\) has no first-order datum and does not combine with the datum \(-\kappa_X\mathsf Z\) of the preceding paragraph. That datum is the first variation of \(\int_\Sigma\sqrt{G_\Sigma}\,X\,\mathrm d^2x\), which on the background equals \(\tfrac12\int_\Sigma|\partial\ln\sqrt{G_\Sigma}|^2\,\mathrm d^2x\) with the flat sum, a Liouville-type functional in the coordinates of the chart. In every replica \(\mathsf Z\) combines only with the tangential term of \(N_{\mathrm{tot}}E_s\), and its coefficient is proportional to \(6-N_s\) for every \(n_D\). For \(N_s=6\) the datum of \(\kappa_X\) therefore cancels in the complete first-order logarithmic functional, which along these directions then consists of \(\mathsf A\) and \(\mathsf Y\), data of the metric \(G\).
+
+\emph{The d-term.} The edge density \(-R_\Sigma/24\pi\) of the Gauss-law edge sector, and the weighted edge density of the paragraph on contact terms with a weight that is a function of \(\rho\), have zero integrated first-order data, since the induced metric stays conformally flat and \(\rho\) is unchanged. Terms quadratic in the extrinsic curvature have no first-order datum, and the Kabat-type contact \(-(R_\Sigma-R_{ii})/24\pi\) gives \(-16\mathsf A/24\pi\) and no \(\mathsf Y\). The datum \(\mathsf Y\) is therefore carried only by \(R_G\), by \(R_{ijij}\) through \(W\), and by \(\tau_\Omega\). Its coefficient vanishes only for \(N_{\mathrm{tot}}=0\) in the periodic replica, only for \(N_{\mathrm{tot}}=40\kappa_X\) in the completed replica, and for no content with \(N_s,n_D\ge0\) in the fixed-state replica.
+
+\emph{The content \((N_s,n_D)=(6,2)\).} Here \(N_{\mathrm{tot}}=\kappa_X=0\), so the periodic and completed functionals vanish identically, and the fixed-state functional is \(-4\mathsf Y/24\pi\). Pointwise its first-order density is
+\[
+  \frac{2}{24\pi\,F(0)^2}\bigl(d_4\,\partial_3b-d_3\,\partial_4b-b\,\Delta_\perp\delta\omega_{34}\bigr),
+\]
+with no term in \(\delta a\): the area variation and the datum of \(\kappa_X\) cancel, and the d-term is the whole first-order logarithmic response of the fixed-state replica along these directions. It is nonzero on the fixed-area direction of the preceding paragraph. The difference of the two replicas, \(24\pi(\sigma_{\mathrm{cmp}}-\sigma_{\mathrm{fs}})\), equals \(\tau_\Omega-\tfrac32\bar a_1^{\mathrm{bos}}\) and removes it: \(\tau_\Omega\) gives \(16\mathsf A+2\mathsf Y\) and \(-\tfrac32\bar a_1^{\mathrm{bos}}\) gives \(-16\mathsf A+2\mathsf Y\), so each carries half of the d-term and their area parts cancel.
+
+The pointwise formulas were checked in exact rational arithmetic at eight radial backgrounds, on directions whose jets span the space of closed first-order directions with \(\delta\rho=0\) at the point (of dimension \(56\)), so that at each of these backgrounds they hold for every such direction; the formulas for \(R_G\) and \(R_{ijij}\) fail without \(\delta\rho=0\), the one for \(R_G\) fails without closedness, and both fail on a non-radial background. These statements are for the Poisson limit, the Gaussian order, one loop, \(\alpha=1\), radial block backgrounds, first order in \(t\), the three recorded replicas with one common proper-time limit and cross terms at first order in \(1-n\), and the two hypotheses above. They do not treat the induced-action side of these data, second order in \(t\), non-radial backgrounds, Moyal corrections, the Lorentzian section or the emergent metric. The wedge is a region of the chart of the Poisson limit, which uses Assumption~\ref{ass:dictionary}, and its identification with a region of the emergent spacetime uses Assumption~\ref{ass:emergent-op}. They do not establish fixed-volume stationarity of the tensor block or derive Assumption~\ref{ass:EE}. Problem~B remains open and PROGRAMME CONDITIONAL.

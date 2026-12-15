@@ -1,0 +1,59 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+PRE    sha1 d10cee0251cc955ae38193bc305f00ff68dfe036  1291111 B
+GUARD  two-line anchor unique at PRE line 2155, directly after the item-213 paragraph; heading-only occurs 9 times
+SRC    sha1 f656799896cf04b7b865c73282c62ad466c5e3bd  8310 B
+INS    sha1 0706c4da4e5730c51c1563ac764584cb2b78b975  8346 B  CRLF=35
+GUARD  independent CRLF re-derivation matches the kit payload
+GUARD  escape survival: identical command multiset
+CTRL   escape-survival guard fires on a removed backslash
+GUARD  backslash survival (31 commands, each with a removed-backslash control)
+GUARD  math delimiters balanced: ( 132/132, [ 3/3
+GUARD  content pins present exactly once (24): heading, expansion, stationary, dilation-coupling, gauge-g-dependent, uniform-def, one-U, F1-one-U-Ts, F2-independence-vacuous, F2-clause, F3-some-u, F4-TX, no-continuity, sigma-arbitrary, converse, scaling-mod-shifts, replacement, S-iff-homog, S-equivalence, strictly-weaker, single-coupling, truncation-cex, scope, closer
+CTRL   closer-presence pin fires when the closer is removed
+CTRL   scope pin fires when the scoping sentence is removed
+GUARD  replaced r1 wordings absent (4); CTRL the guard fires on each in the r1 payload
+GUARD  backslashes r1 459 -> r2 470 (+11: 5 x (, 5 x ), 1 x Delta; other commands unchanged); control bytes 0
+GUARD  overclaim tokens absent (25); CTRL overclaim guard fires on an injected "scaling property is derived"
+GUARD  kit payload guards: all pass (598 labels checked)
+CTRL   status-token guard fires on injected status language
+CTRL   item-number guard fires on an injected process reference
+CTRL   label guard fires on an undefined reference
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL   anchor-uniqueness control fires on a duplicated anchor
+CTRL   wrong-anchor control fires on the 9-occurrence heading-only anchor
+CTRL   blank-line-join control fires when the anchor loses its blank line
+POST   sha1 36c529d76d2961804a2dba2e95457b0da177fa66  1299457 B  (PRE + 8346 B)
+GUARD  POST minus payload == PRE byte-exact (insert-only); INS immediately precedes the anchor
+GUARD  closer count 30 -> 31
+CTRL   idempotence control fires when the payload is spliced a second time
+GUARD  written spliced file matches POST
+PRE   sha1 d10cee0251cc955ae38193bc305f00ff68dfe036  1291111 B
+INS   sha1 0706c4da4e5730c51c1563ac764584cb2b78b975  8346 B  CRLF=35
+POST  sha1 36c529d76d2961804a2dba2e95457b0da177fa66  1299457 B
+anchor PRE line 2155, POST line 2190
+payload POST lines 2155-2189
+report -> splice-r2.txt
+spliced -> appH-spliced-r2.tex
+rc 0

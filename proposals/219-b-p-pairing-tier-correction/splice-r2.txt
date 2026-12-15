@@ -1,0 +1,35 @@
+PRE  sha1 6d3f5fcc7065e53bec982651106bb991ba56c1a0 1334514 B
+POST sha1 c3c1be54ee170af1ac6170a4666a02143a440f48 1335270 B (delta +756), lines 6721
+
+E1  line 2701  (+135 B)  L2701 Reflection of the slice, first sentence: tier (P1); verbatim review-218-r1 wording
+  OLD: is the Gaussian integral over that half-space glued to its image under the reflection \(P\colon x^2\mapsto-x^2\) of the chart and the matrix index.
+  NEW: is taken here to be the Gaussian integral over that half-space glued to its image under the reflection \(P\colon x^2\mapsto-x^2\) of the chart and the matrix index; which pairing gives the conjugate of that state is treated in the paragraph on the conjugate of the half-space state.
+
+E2  line 2708  (+17 B)  L2708 connection sector: tier (P1), "taken here to be"
+  OLD: so its reduced density matrix is the integral over the background doubled by \(P\)
+  NEW: so its reduced density matrix is taken here to be the integral over the background doubled by \(P\)
+
+E3  line 2715  (+179 B)  L2715 DtN conclusion: re-scope to the two pairings computed; P_* comparison not made (P1)
+  OLD: For these directions the integral over the background is therefore not the reduced density matrix of the connection sector.
+  NEW: For these directions the integral over the background is therefore not the reduced density matrix of the connection sector defined with \(P\) or with the reflection of the chart alone; the comparison for the pairing \(P_\ast\) of the paragraph on the conjugate of the half-space state is not made here.
+
+E4a  line 2717  (+8 B)  L2717 definition of rho_D: tier only ("defined with"); review 219-r1 Finding 1
+  OLD: \(H_-\), with the reflection \(P\) of the preceding paragraph: the integral over \(H_-\) glued to its image under \(P\).
+  NEW: \(H_-\), defined with the reflection \(P\) of the preceding paragraph: the integral over \(H_-\) glued to its image under \(P\).
+
+E4b  line 2721  (+205 B)  L2721 transfer of the first-order replica data to P_* (from L2931), after the computation; review 219-r1 Finding 1
+  OLD: breaks these statements). Along these directions
+  NEW: breaks these statements). Since \(\varpi\) is rotation-invariant, the same holds for \(\rho_D\) defined with \(P_\ast\), which has the same first-order replica data by the paragraph on Dirac fields and the reflection of the slice. Along these directions
+
+E5  line 2748  (+190 B)  L2748 Pairing: false for n_D Dirac fields with P (P1/m3); P_* for the whole content, P bosonic only
+  OLD: On the radial block class with the reflection \(P\) the reduced density matrix is the integral over the background and the statements above apply;
+  NEW: On the radial block class the reduced density matrix defined with the pairing \(P_\ast\) of the paragraph on Dirac fields and the reflection of the slice is the integral over the background for the whole content, and the statements above apply; defined with the reflection \(P\) it is so for the bosonic sectors only, by that paragraph;
+
+E6  line 2907  (+17 B)  L2907 item-216 rho_D: tier (P1), "taken here to be"
+  OLD: \(\rho_D\) is the reduced density matrix on the wedge
+  NEW: \(\rho_D\) is taken here to be the reduced density matrix on the wedge
+
+E7  line 2922  (+5 B)  L2922 item-216 Dirac sentence: "not examined here" (examined at L2931/L2939); review 219-r1 Finding 2
+  OLD: with the recorded gluings is not examined; for
+  NEW: with the recorded gluings is not examined here; for
+

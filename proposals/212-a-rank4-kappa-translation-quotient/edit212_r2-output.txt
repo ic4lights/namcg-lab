@@ -1,0 +1,10 @@
+edit a: backslashes old 10 -> new 10; command delta {'\\mathsf': 1, '\\mathfrak': -1}
+edit b: backslashes old 0 -> new 0; command delta {}
+edit c: backslashes old 8 -> new 14; command delta {'\\(': 2, '\\)': 2, '\\mathcal': 1, '\\alpha': 1}
+total command delta (equals the sum of the clause deltas): {'\\(': 2, '\\)': 2, '\\alpha': 1, '\\mathcal': 1, '\\mathfrak': -1, '\\mathsf': 1}
+bytes outside the three edited clauses: identical
+backslashes src 332 -> r2 338
+control bytes 0; ASCII; LF only; lines 29 (r1 29)
+CTRL control-byte check fires on an injected CR; command multiset changes on a removed backslash
+r1 wordings gone, r2 wordings present once each
+SRC r2 sha1 b3e3e0f81cf313dd370317fb7252ee6241ba1855  7769 B

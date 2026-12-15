@@ -1,0 +1,5 @@
+already applied: b'gives \\(-16\\mathsf A/24\\pi\\) and no \\(\\mathsf Y\\).'
+already applied: b'the one for \\(R_G\\) fails without closedness, and '
+already applied: b'The difference of the two replicas, \\(24\\pi(\\sigma'
+applied: b'carried to the fibre by \\(a^\\mu\\mapsto a^\\mu\\omega_{\\mu\\nu}\\'
+payload_src_r1.tex 9108 B

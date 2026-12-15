@@ -1,0 +1,8 @@
+PASS PRE  sha1 30fc1acf7da877a93f1a4fdc0c39f9015a86a272  1325185 B
+PASS SRC  sha1 3238addefc1b4069ce12d9ab6dce6b6d2a2a58cc  8895 B
+PASS POST sha1 b88485a5ce66ad554c06a8b445611ac9fd109fb3  1334098 B
+PASS INS  sha1 41b01e1e6c725c3ab500bf9e2098c17b7521d18c  8913 B  CRLF=17 (CRLF-only)
+PASS insert-only; INS directly after the item-217 paragraph, immediately before the unique anchor
+CTRL pin and insert-only checks fire on mutated bytes
+PASS B closer count 15 -> 16; CTRL count fires
+ALL PINS VERIFIED

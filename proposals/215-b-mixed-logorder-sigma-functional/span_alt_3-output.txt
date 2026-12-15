@@ -1,0 +1,12 @@
+background set alt index 3: (F0,F1,b0,b3,b4,b33,b34,b44) = (1/5, -4/5, 5/3, 6/7, -1/9, 7/2, -3/4, 1/8)
+dim V (closed, delta rho = 0 jets of d varpi through x-degree 2) = 56
+background values {'Rijij0': 800, 'Rii0': 800, 'tau0': -800, 'RS0': -33623/24500} expected R_ijij = R_ii = -tau = -8F1/F0^3, R_Sigma = -2 b^-2 lap ln b: True
+  10 spanning samples checked, rank 10/56, t=15.3s
+  20 spanning samples checked, rank 20/56, t=29.9s
+  30 spanning samples checked, rank 30/56, t=44.7s
+  40 spanning samples checked, rank 40/56, t=60.1s
+  50 spanning samples checked, rank 50/56, t=75.9s
+spanning samples 56 rank 56 = dim V 56 ; tau checked with fixed matrix-index J on 3 of them
+checks PASS=617 FAIL=0 []
+VERIFY215-SPAN alt 3 PASS elapsed 85.7s
+EXIT 0

@@ -1,0 +1,42 @@
+overfull boxes (pt, source lines): []
+overfull boxes in the payload lines 2856-2901 of POST appH: []
+closer ctx: ; it does not derive the area term or the stationarity condition, and 
+closer ctx: ounds beyond the general formula, and give no value or sign of Geff . 
+closer ctx: umption 6.1, or identify G with the emergent metric (Assumption 8.4). 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: content or the fermion coupling. They give no value or sign of Geff . 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: r block or derive Assumption 6.1, and give no value or sign of Geff . 
+closer ctx: r block or derive Assumption 6.1, and give no value or sign of Geff . 
+closer ctx: etric, and the insertion datum says nothing about stationarity of SD. 
+closer ctx: tional are admissible, and they say nothing about stationarity of SD. 
+closer ctx: ay nothing about stationarity of SD and do not derive Assumption 6.1. 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+Problem B remains (any): 14
+closers after "stationarity of the tensor block or derive Assumption" in PDF (rotation-covariant paragraph + new): 5
+compile certificate (cert215r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+7052f87fc71fa36fcb250e0363b0c4847fd87729 chapters/appH-microscopic-proofs.tex (1308612 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 563 pages, 4032184 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+probe Two hypotheses are added.                                    1
+probe which the preceding paragraph does not establish             1
+probe the fixed rotation of the matrix index gives the same datum  1
+probe a Liouville-type functional in the coordinates of the chart  1
+probe have zero integrated first-order data                        1
+probe so each carries half of the d-term and their area parts canc 1
+probe They do not treat the induced-action side of these data      1
+probe The three are independent                                    1
+probe Problem B remains open and PROGRAMME CONDITIONAL.            13
+negative probes: {'Problem B is closed': 0, 'stationarity is derived': 0, 'supplies the required term': 0, 'selects the replica': 0} | controls fired: True | pdf text bytes: 1399629
+closer count (PDF): 13 | source count: 13
+kit ok -> True | scratch removed: True
+CERT215-R1 PASS
+EXIT 0

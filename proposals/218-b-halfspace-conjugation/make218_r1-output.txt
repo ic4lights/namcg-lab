@@ -1,0 +1,48 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+PRE    sha1 30fc1acf7da877a93f1a4fdc0c39f9015a86a272  1325185 B
+GUARD  two-line anchor unique at PRE line 2943, directly after the item-217 paragraph
+PAYLOAD source 8895 B (sha1 3238addefc1b4069ce12d9ab6dce6b6d2a2a58cc) -> CRLF INS 8913 B (sha1 41b01e1e6c725c3ab500bf9e2098c17b7521d18c), CRLF=17
+GUARD  independent CRLF re-derivation matches the kit payload
+GUARD  escape survival identical; CTRL fires on rho -> CR, bar -> 0x08, theta -> TAB, Theta -> TAB
+GUARD  backslash counts preserved for 19 commands (total 409); no control bytes
+GUARD  content pins present exactly once (23): heading, orientation-head, det-1, 2d-control, L-formula, gradient-lemma, radial-block, P-image, chart-alone-image, pullback, maxwell-split, dirac-same, dirac-psd, dirac-other-lift, dirac-P-lifts, fs-psd, OS-input, M1-link, P-other-object, input-scope, selection-open, no-stationarity, closer
+GUARD  overclaim/process tokens absent (20); CTRL fires on an injected "unconditionally"
+GUARD  no label, no Status:, no CRITICAL PATH; PROGRAMME CONDITIONAL only inside the closer; cites = OsterwalderSchrader1973 x2
+GUARD  kit payload guards: all pass (598 labels, 133 bib keys checked)
+CTRL   label guard fires on an undefined reference
+GUARD  refs ass:dictionary, ass:emergent-op, ass:EE, ass:lorentzian each once and defined
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\Theta
+CTRL   anchor-uniqueness control fires
+CTRL   blank-line-join control fires
+POST   sha1 b88485a5ce66ad554c06a8b445611ac9fd109fb3  1334098 B  (PRE + 8913 B); insert-only by slicing; B closer 15 -> 16
+CTRL   idempotence control fires on a second splice
+PRE   sha1 30fc1acf7da877a93f1a4fdc0c39f9015a86a272  1325185 B
+INS   sha1 41b01e1e6c725c3ab500bf9e2098c17b7521d18c  8913 B  CRLF=17
+POST  sha1 b88485a5ce66ad554c06a8b445611ac9fd109fb3  1334098 B
+anchor PRE line 2943, POST line 2960
+payload POST lines 2943-2959
+report -> splice-r1.txt; spliced -> appH-spliced-r1.tex

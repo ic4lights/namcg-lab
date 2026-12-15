@@ -1,0 +1,4 @@
+lines still mentioning r1 (_r1/-r1 tokens; expected: only the two replaced-wording CTRL lines):
+   _r1 = pk.to_crlf_payload(open(os.path.join(HERE, 'payload_src_r1.tex'), 'rb').read())
+   assert all(_r1.count(t) >= 1 for t in REPLACED[:1] + REPLACED[2:]), 'replaced-wording guard vacuous on the r1 
+make218_r2.py written: 13620 B, backslashes 14 -> 14

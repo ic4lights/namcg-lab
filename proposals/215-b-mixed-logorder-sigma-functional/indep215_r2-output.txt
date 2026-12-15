@@ -1,0 +1,28 @@
+P pointwise realisation (exact jets at the origin; local polynomial representatives of psi, v)
+  ok: x3 version: delta rho = 0
+  ok: x3 version: (d_3, d_4) = (0, 1) as constructed
+  ok: x3 version: Delta_perp dw34 = 2 chi = 2, delta a = -2 b psi = -3
+  ok: x3 version: closedness Delta_perp dw34 = d_3 d_4 - d_4 d_3 at the point
+  ok: x4 version: delta rho = 0
+  ok: x4 version: (d_3, d_4) = (-1, 0) as constructed
+  ok: x4 version: Delta_perp dw34 = 2 chi = 0, delta a = -2 b psi = -3
+  ok: x4 version: closedness Delta_perp dw34 = d_3 d_4 - d_4 d_3 at the point
+G global integrals over Sigma (supp in [-1,1]^2; exact)
+  ok: int chi dx^3 = 0 for every x^4 (chi = d_3 v, v compact)
+  ok: d_4 = 2 int_{-1}^{x^3} chi = 2 v vanishes at x^3 = 1: d_gamma has compact support
+  ok: nonconstant b: Y = -2 F^-2 int d_3 b v = -8192/30625 != 0
+  ok: int Jt = -int b Delta_perp dw34 holds for the compact construction
+  ok: constant b: Y = 0 on the compact construction
+  ok: constant b: Y = b F^-2 int curl d = 0 for a generic compact d_gamma
+  ok: d_3 b = 0: the x3 construction gives Y = 0, the swapped one (chi = d_4 v) gives Y = -2 int d_4 b v != 0
+G teeth
+  control FIRED: without int chi dx^3 = 0 (chi = v) d_4 does not vanish for x^3 >= 1 (leaves the compact-support class)
+  control FIRED: without it, int Jt = -int b Delta_perp dw34 fails on the square (boundary term b d_4 at x^3 = 1)
+  control FIRED: without it, constant b would give Y = 2 b F^-2 int chi != 0
+  control FIRED: the unswapped construction is blind when d_3 b = 0 (swap needed)
+G independence of (A, Y, Z): 30-digit quadrature, F1 != 0, R_Sigma nonconstant
+  ok: R_Sigma is not constant on the support
+  ok: two psi directions and the chi direction give (A, Y, Z) of rank 3 (|det| = 0.00314752)
+  control FIRED: with F1 = 0 (A column zero) the rank drops: the condition F1 != 0 is needed
+checks PASS=17 FAIL=0 | CONTROLS fired=5 dead=0
+INDEP215-R2 PASS (PASS=17 FAIL=0) elapsed 5.6s

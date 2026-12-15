@@ -1,0 +1,55 @@
+seed 215
+V1 formulas on fixed-volume closed directions (spot check; full proof per background in verify215_span.py)
+  ok: bg 0: (R) (Rn) (Ri) (RS) (T) {'R': True, 'Rn': True, 'Ri': True, 'RS': True, 'T': True}
+  control FIRED: bg 0: Jt, Delta_perp dw34, tang, Delta_par(da/b^2) all nonzero (every term exercised)
+  ok: bg 1: (R) (Rn) (Ri) (RS) (T) {'R': True, 'Rn': True, 'Ri': True, 'RS': True, 'T': True}
+  control FIRED: bg 1: Jt, Delta_perp dw34, tang, Delta_par(da/b^2) all nonzero (every term exercised)
+V2 teeth: hypotheses used by each formula
+  ok: delta rho != 0 on the unconstrained direction
+  control FIRED: (R) fails without delta rho = 0 (the Delta_par cancellation uses it)
+  control FIRED: (Rn) fails without delta rho = 0 (normal block rescaled by +2 dw34/b uses it)
+  ok: (RS) holds without delta rho = 0 (intrinsic curvature sees only dw34 on Sigma)
+  control FIRED: (R) fails for a non-closed delta omega (closedness gives curl d = Delta_perp dw34)
+  control FIRED: formulas fail on the non-radial background F += x1/3: {'R': False, 'Rn': False, 'Ri': False, 'RS': True, 'T': True}
+  control FIRED: arithmetic control: dropping the lpw term of (Rn) is rejected
+V3 the holonomy datum does not depend on the choice of unit rotation generator J
+  ok: frame-transported J and fixed matrix-index J give the same tau and D[tau] (-7616/2187)
+  control FIRED: D[tau] nonzero on this direction (test not vacuous)
+  ok: consistency with the recorded sampled relation tau = R_Sigma - 2W + (a_1^v - X/2), a_1^v = 4(R/6 - E_s) + X, at t^0 and for the first-order datum
+V4 induced metric on Sigma stays conformally flat at first order; extrinsic curvature is first order
+  ok: first-order delta G_34 = 0 and delta G_33 = delta G_44 on Sigma through x-degree 2 (h conformally flat)
+  ok: rho unchanged at first order (so any edge weight w(rho) is unchanged)
+  ok: background: Gamma^i_ab = 0 on Sigma (totally geodesic)
+  control FIRED: first order: Gamma^i_ab != 0 (extrinsic curvature is O(t), so k^2 terms are O(t^2))
+V5 realisation of the functionals independently: dw34 = psi(x3,x4) + r^2 chi(x3,x4)/2 (varpi_4 = B4), the
+   fixed-volume completion adds to varpi_2 a multiple of x1 (it changes dw12 and mixed components, not dw34)
+  ok: psi only: dw34 = psi + r^2 chi/2 exactly after the completion
+  ok: psi only: delta rho = 0 and formulas hold {'R': True, 'Rn': True, 'Ri': True, 'RS': True, 'T': True}
+  control FIRED: psi realises delta a = -3 with Delta_perp dw34 = 0
+  ok: chi only: dw34 = psi + r^2 chi/2 exactly after the completion
+  ok: chi only: delta rho = 0 and formulas hold {'R': True, 'Rn': True, 'Ri': True, 'RS': True, 'T': True}
+  control FIRED: chi realises Delta_perp dw34 = 2 with delta a = 0
+  ok: psi and chi: dw34 = psi + r^2 chi/2 exactly after the completion
+  ok: psi and chi: delta rho = 0 and formulas hold {'R': True, 'Rn': True, 'Ri': True, 'RS': True, 'T': True}
+  control FIRED: psi = x3 on nonconstant b realises tang = 32/27 != 0 (the Z density)
+  ok: psi only: dw34 = psi + r^2 chi/2 exactly after the completion
+  ok: psi only: delta rho = 0 and formulas hold {'R': True, 'Rn': True, 'Ri': True, 'RS': True, 'T': True}
+  control FIRED: psi realises delta a = -14/3 with Delta_perp dw34 = 0
+  ok: chi only: dw34 = psi + r^2 chi/2 exactly after the completion
+  ok: chi only: delta rho = 0 and formulas hold {'R': True, 'Rn': True, 'Ri': True, 'RS': True, 'T': True}
+  control FIRED: chi realises Delta_perp dw34 = 2 with delta a = 0
+  ok: psi and chi: dw34 = psi + r^2 chi/2 exactly after the completion
+  ok: psi and chi: delta rho = 0 and formulas hold {'R': True, 'Rn': True, 'Ri': True, 'RS': True, 'T': True}
+  control FIRED: psi = x3 on nonconstant b realises tang = 45/98 != 0 (the Z density)
+V6 fixed-area witness of item 211 (delta a = 0 on Sigma): the (6,2) fixed-state density is pointwise the d-term
+  ok: witness: delta a = 0 and D[X] = 0 on Sigma
+  ok: witness: (6,2) fixed-state first-order density = 2 (Jt - b Delta_perp dw34)/F0^2 = -136/75
+  control FIRED: witness: the (6,2) fixed-state first-order density is nonzero although delta a = 0
+  ok: witness: delta a = 0 and D[X] = 0 on Sigma
+  ok: witness: (6,2) fixed-state first-order density = 2 (Jt - b Delta_perp dw34)/F0^2 = -688/27
+  control FIRED: witness: the (6,2) fixed-state first-order density is nonzero although delta a = 0
+V7 the Liouville reading of the kappa_X channel: sqrt(G_Sigma) X = (1/2)|d ln sqrt h|^2 on the background
+  ok: background: sqrt(h) X = (1/2)|d ln sqrt h|^2 = 178/81
+  ok: background: sqrt(h) X = (1/2)|d ln sqrt h|^2 = 11169/19208
+checks PASS=27 FAIL=0 | CONTROLS fired=17 dead=0
+VERIFY215 PASS (PASS=27 FAIL=0) elapsed 15.5s

@@ -1,0 +1,37 @@
+closer ctx: ; it does not derive the area term or the stationarity condition, and 
+closer ctx: ounds beyond the general formula, and give no value or sign of Geff . 
+closer ctx: umption 6.1, or identify G with the emergent metric (Assumption 8.4). 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: content or the fermion coupling. They give no value or sign of Geff . 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: r block or derive Assumption 6.1, and give no value or sign of Geff . 
+closer ctx: r block or derive Assumption 6.1, and give no value or sign of Geff . 
+closer ctx: etric, and the insertion datum says nothing about stationarity of SD. 
+closer ctx: tional are admissible, and they say nothing about stationarity of SD. 
+closer ctx: ay nothing about stationarity of SD and do not derive Assumption 6.1. 
+Problem B remains (any): 12
+own closer (after the new scoping sentence) in PDF: 1
+compile certificate (cert211r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+434721857bd11454da5687fd33833e85ca4d281c chapters/appH-microscopic-proofs.tex (1273929 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.220pt
+Output written: 555 pages, 3975691 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+probe Mixed-component directions with                              1
+probe and no block-diagonal path is used                           1
+probe closed or not and with or without                            1
+probe therefore needs mixed components                             1
+probe For constant b both extra terms vanish                       1
+probe enters the first-order datum along these directions          1
+probe depend on a direction only through its rotation average      1
+probe is not established as the reduced density matrix of the conn 1
+probe Problem B remains open and PROGRAMME CONDITIONAL.            11
+negative probes: {'Problem B is closed': 0, 'stationarity is derived': 0, 'supplies the required term': 0} | controls fired: True | pdf text bytes: 1372749
+closer count (PDF): 11 | source count: 12
+kit ok -> True | scratch removed: True
+CERT211-R1 PASS

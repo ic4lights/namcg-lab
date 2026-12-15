@@ -1,0 +1,46 @@
+GUARD  11 new probes absent from live chapters; NEG probes live counts [0, 0, 0, 0, 0, 0, 0, 0, 0]
+overfull boxes (pt, source lines): []
+overfull boxes in the payload lines 2906-2927 of POST appH: []
+closer ctx: ; it does not derive the area term or the stationarity condition, and 
+closer ctx: ounds beyond the general formula, and give no value or sign of Geff . 
+closer ctx: umption 6.1, or identify G with the emergent metric (Assumption 8.4). 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: content or the fermion coupling. They give no value or sign of Geff . 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: r block or derive Assumption 6.1, and give no value or sign of Geff . 
+closer ctx: r block or derive Assumption 6.1, and give no value or sign of Geff . 
+closer ctx: etric, and the insertion datum says nothing about stationarity of SD. 
+closer ctx: tional are admissible, and they say nothing about stationarity of SD. 
+closer ctx: ay nothing about stationarity of SD and do not derive Assumption 6.1. 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+closer ctx: xed-volume stationarity of the tensor block or derive Assumption 6.1. 
+Problem B remains (any): 15
+closers after "stationarity of the tensor block or derive Assumption" in PDF (rotation-covariant, 215 and new paragraphs): 6
+compile certificate (cert216r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+a3865d5627f1a11570622a5d6f652ca6f6ad0bd4 chapters/appH-microscopic-proofs.tex (1317914 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 567 pages, 4047202 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+probe these include directions that break the reflection           1
+probe with the second, which is unchanged                          1
+probe this is a locality assumption analogous to the second hypoth 1
+probe is therefore derived for the bosonic sectors                 1
+probe and of their bosonic part for                                1
+probe replicas built on the doubled data of                        1
+probe from the constant block                                      1
+probe therefore has no term of order                               1
+probe the Dirac part of the functionals keeps the first hypothesis 1
+probe the first identity fails when the background breaks          1
+probe They do not treat the reflection of the chart alone          1
+probe Problem B remains open and PROGRAMME CONDITIONAL.            14
+negative probes: {'of the same kind as the second hypothesis': 0, 'itself along a rotation-invariant direction': 0, 'to radial block backgrounds and to every order': 0, 'The difference therefore has no term': 0, 'Problem B is closed': 0, 'stationarity is derived': 0, 'supplies the required term': 0, 'selects the replica': 0, 'is the reduced density matrix of the connection sector': 0} | controls fired: True | pdf text bytes: 1407470
+closer count (PDF): 14 | source count: 14
+kit ok -> True | scratch removed: True
+CERT216-R2 PASS
