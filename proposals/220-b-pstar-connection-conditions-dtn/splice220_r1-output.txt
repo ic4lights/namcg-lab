@@ -1,0 +1,32 @@
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+PRE   sha1 c3c1be54ee170af1ac6170a4666a02143a440f48  1335270 B
+INS   sha1 222f7fcd869c3fb194fe72ad954772eb2e5b92c2  2265 B  CRLF=7
+POST  sha1 3f7c099ffbae130675450651a73239d2b54e95ff  1337535 B
+anchor PRE line 2725, POST line 2732
+payload POST lines 2725-2731
+PRE  sha1 c3c1be54ee170af1ac6170a4666a02143a440f48 1335270 B
+POST sha1 3f7c099ffbae130675450651a73239d2b54e95ff 1337535 B (delta +2265)
+payload 2265 B; backslash cmds in payload: 17 distinct; anchor count POST 1
+SPLICE220 OK

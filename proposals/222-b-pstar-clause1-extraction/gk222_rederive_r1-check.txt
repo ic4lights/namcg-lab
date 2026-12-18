@@ -1,0 +1,29 @@
+PASS det Theta-bar = t1^2 t2^2 (invertibility excluded locus)
+PASS CHECK 1: Method-B dal components == recorded appH L2697 forms (all six independent pairs)
+PASS CHECK 1b: dal antisymmetric
+PASS CHECK 2: delta-Theta_01 = t1^2 * dal_01 = 2 t1^2 (A + x1^2 d_S A + x2^2 d_S A)
+PASS CHECK 2b: delta-Theta_03 = -t1 t2 dal_12 = t1 t2 (x1 d_3 A + x2 d_3 C - 2 x2 d_S B3)
+PASS CHECK 2c: delta-Theta_02 = +t1 t2 dal_13 = t1 t2 (2 x2 d_S B4 - x1 d_4 A - x2 d_4 C)
+--- hand-derivation intermediates ---
+dal_01 = 2*x1**2*Derivative(A(S, x3, x4), S) + 2*x2**2*Derivative(A(S, x3, x4), S) + 2*A(S, x3, x4) | const coeff: 2*A(S, x3, x4)
+Th1_01 = 2*t1**2*(x1**2*Derivative(A(S, x3, x4), S) + x2**2*Derivative(A(S, x3, x4), S) + A(S, x3, x4)) | const coeff: 2*t1**2*A(S, x3, x4)
+N^3_01 = 2*t1**2*t2*(x1**2*Derivative(A(S, x3, x4), S, x3) + x2**2*Derivative(A(S, x3, x4), S, x3) + Derivative(A(S, x3, x4), x3)) | const coeff: 2*t1**2*t2*Derivative(A(S, x3, x4), x3)
+Res(3,0,1) const coeff = 4*t1**2*t2*Derivative(A(S, x3, x4), x3)
+PASS HAND (3,0,1): const coeff == +4 t1^2 t2 d_3 A
+N^2_01 = -2*t1**2*t2*(x1**2*Derivative(A(S, x3, x4), S, x4) + x2**2*Derivative(A(S, x3, x4), S, x4) + Derivative(A(S, x3, x4), x4)) | const coeff: -2*t1**2*t2*Derivative(A(S, x3, x4), x4)
+Res(2,0,1) const coeff = -4*t1**2*t2*Derivative(A(S, x3, x4), x4)
+PASS HAND (2,0,1): const coeff == -4 t1^2 t2 d_4 A
+N^0_03 = -t1**2*t2*(2*x1*x2*Derivative(A(S, x3, x4), S, x3) - 4*x2**2*Derivative(B3(S, x3, x4), (S, 2)) + 2*x2**2*Derivative(C(S, x3, x4), S, x3) - 2*Derivative(B3(S, x3, x4), S) + Derivative(C(S, x3, x4), x3)) | const coeff: t1**2*t2*(2*Derivative(B3(S, x3, x4), S) - Derivative(C(S, x3, x4), x3))
+Res(0,0,3) const coeff = 2*t1**2*t2*(2*Derivative(B3(S, x3, x4), S) - Derivative(C(S, x3, x4), x3))
+PASS HAND (0,0,3): const coeff == +2 t1^2 t2 (2 d_S B3 - d_3 C)
+Res(0,0,2) const coeff = -2*t1**2*t2*(2*Derivative(B4(S, x3, x4), S) - Derivative(C(S, x3, x4), x4))
+PASS HAND (0,0,2): const coeff == -2 t1^2 t2 (2 d_S B4 - d_4 C)
+Res(3,1,0) const coeff = -4*t1**2*t2*Derivative(A(S, x3, x4), x3)
+PASS HAND (3,1,0): const coeff == -4 t1^2 t2 d_3 A
+PASS CHECK 4: all 10 table entries: const_coeff(Res) == lambda * R exactly, c != 0, lambda != 0 (symbolic theta, general formal profiles)
+PASS CHECK 4b: the lambda set is exactly {+-2 t1^2 t2, +-4 t1^2 t2}
+PASS CHECK 5: each lambda vanishes exactly on {t1=0} u {t2=0} (off-axis samples nonzero)
+PASS CHECK 6 (teeth): profile A = x3 (d_3 A = 1) leaves the R1 forcing coefficients exactly 4 t1^2 t2 != 0 and the R2/R3/R4 forcing coefficients 0
+nonzero coupling residuals among the 64: 40
+PASS CHECK 7: the coupling system has 64 residual components (4x4x4), 40 nonzero
+ALL PASS

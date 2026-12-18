@@ -6310,3 +6310,1150 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   backup scratch/integrator-backup/218-b-halfspace-conjugation/.
 - Milestone: M3 (recorded; loop continues per directive). Next 3(a)
   full scan at ordinal 143 (item 219).
+
+## 219 - B.p-pairing-tier-correction (Problem B) - 2026-12-15
+- Claim: M3 / PRIOR-CLAIM-ERROR replace-type correction (queued by ledger ## 217/## 218):
+  re-tier the 8 integrated appH lines (L2701, 2708, 2715, 2717, 2721, 2748, 2907, 2922)
+  so the half-space conjugation / rho_D is no longer asserted unconditionally as built
+  with the reflection P; under input (I) (item 218) the conjugation is P_*, otherwise
+  not derived; the L2715 DtN comparison re-scoped to P + chart alone; the L2748
+  "Pairing" sentence scoped to the bosonic sectors; L2922 scoped locally ("not examined
+  here"). No new mathematics, assumptions, definitions or citations; closes no problem;
+  Problem B remains OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL.
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS | M3 | PRIOR-CLAIM-ERROR (provisional on
+  full scan; finding 1 E4 transfer-sentence split, finding 2 L2922 "here"); r2 ACCEPT |
+  M3 | PRIOR-CLAIM-ERROR | improving, OPEN 0/0 - both findings closed verbatim; mechanics
+  independently reproduced twice (stage 1 + final verdict): PRE 6d3f5fcc... / POST
+  c3c1be54..., +756 B, changed-line set exactly the 8 lines; cert rc=[0,0,0,0], 571 pp,
+  0 overfull, 0 undefined, 11/11 new probes exactly once, 7/7 old probes absent, controls
+  FIRED; payload_kit selftest PASS (23 controls).
+- Full scan 3(a)/3(c) discharged as the SPLIT-PASS UNION (journals scratch/gk219-scan/):
+  pass A = 29 non-appH files IN FULL (RESULT 0 contradictions, 0 prior-claim candidates);
+  pass B1 = appH L1-3400 IN FULL (RESULT 0/0; all 10 "Other appH hits not edited"
+  tier-consistency items verified; 3 POST spot-checks L2701-2nd-s / L2748-1st-s / L2956
+  PRE==POST and conditional); pass B2 = appH L3401-6722 IN FULL (RESULT 0/0; payload
+  inertness confirmed programmatically; labels E/F/G/N/H/I/J verbatim-untouched; no
+  duplicate labels or conflicting headings). Union covers the whole manifest.
+- Integration ordinal 143: uncommitted (author to commit); appH PRE
+  6d3f5fcc7065e53bec982651106bb991ba56c1a0 (1,334,514 B) -> POST
+  c3c1be54ee170af1ac6170a4666a02143a440f48 (1,335,270 B, 571 pp, build_check PASS,
+  0 overfull >=2pt, 0 undefined/multiply-defined refs, git diff --check clean); backup
+  scratch/integrator-backup/219-b-p-pairing-tier-correction/.
+- Milestone: M3 / PRIOR-CLAIM-ERROR (integrated per author autonomy directive 2026-10-14
+  item 4; loop continues). The M3 flag clears for L2701/L2708/L2715/L2717/L2748/L2907 and
+  the stale L2922 scope sentence. No label change proposed; no AUTHOR-DECISION required.
+  Cadence: next 3(a) periodic full scan at ordinal 148; SME scout next after ordinal 145
+  (this item's scan was the 3(c)-mandated one, consumed at 143).
+- Open (ranked, unchanged by this correction; from ledger ## 218): recompute connection-
+  sector conditions (L2704-2706) and DtN comparisons (L2715-2717) with P_*; OS reading (I)
+  vs gauge-fixed Krein/BRST-majorant reading of the half-space state - a real fork;
+  replica selection at (Ns,n_D)=(6,2) (gated on A); P_* reflection positivity at first
+  order in t; prove L (incl. Dirac part), d=1 Sigma datum, second order in t.
+
+## 220 - B.pstar-connection-conditions-dtn (Problem B) - 2026-12-15
+- Claim: recompute the connection-sector conditions (appH L2702-2706) and the DtN
+  comparison (L2715) with the pairing P_* in place of P, recorded inputs only.
+  ESTABLISHED (input-free): the action-level invariance law
+  N^c_{n'm'}(y) = P_c L_{n'} L_{m'} N^c_{n'm'}(sigma y) (chart Jacobian on the
+  derivative slot, index map L on the two delta-Theta slots); L=P reproduces the
+  recorded item-144 P-conditions (identical 22-function set); L=L_* gives P_*-
+  coupling conditions equal to the P-conditions on block components and
+  sign-reversed on mixed (factor 0 / +-2); the two metric PDEs are
+  pairing-independent; the constant relative rescaling satisfies delta-rho=0 and
+  both systems; the simplest metric-only direction violates the coupling for both.
+  DtN recompute (item-146 machinery, P_* flip): constant rescaling
+  D_OS=D_OS*=D_plain=0; simplest metric-only D_OS!=0, D_plain=0, D_OS*!=0
+  (sampled points/directions, not a general theorem) - fills the L2715
+  "P_* comparison is not made here" gap. Interpretation as the RDM-relevant
+  comparison is CONDITIONAL on input (I), stated explicitly as a hypothesis.
+  Closes nothing; Problem B remains OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL.
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS | none | none | first (payload math
+  fully independently re-derived and sound - invariance law, C1-C5, DtN E0-E2;
+  both plan-hazards satisfied: (I) stated as hypothesis, anchors on post-219
+  wording; Finding 1 MAJOR record-only: the "Remaining open step" falsely claimed
+  the P_*-coupling is quadratic in the jet variables - the gatekeeper verified the
+  P_*-system is LINEAR (additivity+homogeneity, generator degrees); corrected
+  snippet verbatim; Finding 2 MINOR: E2 D_OS*!=0 claim now gated by report(),
+  teeth control TEETH-OK; r2 ACCEPT | none | none | improving, OPEN 0/0 - both
+  findings closed faithfully with evidence, corrected claim independently
+  re-derived clause by clause, payload bytes unchanged since r1, cert valid for
+  the unchanged POST pin).
+- Open step (CORRECTED LINEAR framing - the next dispatch reads this, not the
+  r1 "quadratic" text): the P_*-system is linear in the jet variables; the
+  obstruction to transferring the recorded P-uniqueness consequence (L2706) is
+  different equations (sign-reversed on mixed components), not nonlinearity; the
+  solution space of the linear P_*-system must be computed - a linear jet-space /
+  polynomial-profile null-space analysis decides whether the constant relative
+  rescaling is the unique P_*-invariant delta-rho=0 direction (the P_*-uniqueness
+  analogue). Not gated on anything upstream. Other ranked avenues (review-r1):
+  (2) P_* reflection positivity at first order in t (the (I) hypothesis-side
+  input); (3) OS reading vs gauge-fixed Krein/BRST-majorant reading (a real fork);
+  (4) P_*-uniqueness with the ghost operators included (L2706 ranges over scalar,
+  connection AND ghost operators; the recompute covers connection + scalar).
+- Integration ordinal 144: uncommitted (author to commit); appH PRE
+  c3c1be54ee170af1ac6170a4666a02143a440f48 (1,335,270 B) -> POST
+  3f7c099ffbae130675450651a73239d2b54e95ff (1,337,535 B; +2,265 B insert-only,
+  7 CRLF lines before the unique L2725 anchor; 571 pp; build_check PASS, 0
+  overfull >=2pt, 0 undefined/multiply-defined; status-sentence count 16->17 =
+  the paragraph's own scoped closer; insert-only proven by deleting the 7 lines
+  reproducing the backup byte-for-byte); backup
+  scratch/integrator-backup/220-b-pstar-connection-conditions-dtn/.
+- Milestone: none. Scan: 3(c) does NOT fire (no definition/assumption/scope/
+  status change; input (I) restated, not new); periodic 3(a) full scan due at
+  ordinal 148; SME scout due after ordinal 145. Record edits: Finding-1
+  correction is a proposal-record edit (proposal-r1.md + JOURNAL.md in place,
+  directed by review-r1; artifact finding1_snippet_verbatim.txt sha1 e0543fb2...,
+  775 B); r2 test gate pstar_dtn.py L210 (original preserved
+  pstar_dtn_r1-original.py sha1 21590f2c..., edited sha1 f515f909...; both
+  hashes recorded). No label change proposed; no author decision required.
+## 221 - B.pstar-linear-solution-space (Problem B) - 2026-12-15
+- Claim: compute the solution space of the linear P_*-system (the item-220 open
+  step): on rotation-invariant polynomial profiles of total degree <= d at the
+  computed parameters (d=2,3 at five theta pairs; d=4 at theta=(1,3)), the null
+  space is exactly span{constant relative rescaling} + {dvarpi=0 closed-gauge
+  modes}, nullity = 1 + gauge-dim (20/35/56); every such solution has dvarpi and
+  A constant; the P_*-uniqueness analogue of the recorded appH L2706 consequence
+  holds within this polynomial class at the computed degrees; the structural
+  chain (coupling forces the reduced conditions -> cross-derivative symmetry ->
+  differentiating delta-rho=0 -> regularity at r=0 gives A constant) is licensed
+  clause by clause, clauses (2),(3),(4) proved as exact identities for general
+  profiles (new this round; teeth control shows clause (3) genuinely depends on
+  clause (1)); the ghost operators add no independent condition (record argument
+  appH L2961, L5113-5114 + TIE-3 + the r2 tie_chart/teeth_mixed/ctrl_false
+  controls). Fills the item-220 limitation clause on a stated class. Closes
+  nothing; Problem B remains OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL.
+- Rounds: 2 (+ two tool-echo deaths recovered). r1 ACCEPT WITH REQUIRED
+  REVISIONS | none | none | first, OPEN 0/1 (computation independently re-
+  derived in exact rational arithmetic and sound; Finding 1 MAJOR payload
+  wording: uniqueness stated unconditionally while the computation is per-degree-
+  bound - review supplied the corrected two-sentence snippet; Finding 2 MINOR:
+  vacuous ghost control met_P==met_S comparing identical expressions). r2: the
+  snippet applied verbatim (payload byte-verified against review-r1), the vacuous
+  control replaced by the TIE-3 trio (38 PASS / 0 FAIL), licensing_r2.py added
+  (10/10 PASS; found and closed the clause-(3) gap - the delta-rho-differentiation
+  step had no r1 check - now proved from the exact identity
+  d_s(delta-rho) = 2*theta_1*d_s^2(r^2 A) + (theta_2/2)(d_3 Ccond4 - d_4 Ccond3)
+  on the C-condition solution set, teeth: violating Ccond3 by 2x_4 leaves exactly
+  -theta_2), claim-table rows 3-4 degree-scoped, row 9 re-anchored; both
+  researcher passes died echoing an Edit (never applied) and a fresh grounded
+  agent completed the round per the death-recovery playbook. Gatekeeper r2
+  ACCEPT | none | none | improving, OPEN 0/0: both findings closed; licensing
+  identities independently re-derived in exact sympy arithmetic; the theta_1!=0
+  dependency (clause (3)) resolved as automatically licensed by the recorded
+  appH L2691 setting (omega=Theta^-1 about the invertible constant block);
+  Finding R2-1 MINOR record-only (stale "9 PASS" at proposal-r2.md L315, actual
+  10) - applied at review-save time (proposal-r2.md cd048953... -> a075fa59...,
+  43,950 B).
+- Open step (the next dispatch reads this): clause (1) is the ONLY unproved link
+  of the structural chain - a degree-uniform and theta-uniform extraction theorem
+  (every (x1,x2)-monomial coefficient of the 64 coupling residuals vanishing
+  forces the four reduced conditions, beyond the five sampled pairs); success
+  upgrades the per-degree result to a structural one on the polynomial class at
+  arbitrary theta. Ranked relaxations (review-r2): (1) close the clause-(1) gap;
+  (2) extend to the smooth class (Claim 8 - the formal-S extraction subtlety);
+  (3) P_* reflection positivity at first order in t (the (I) hypothesis-side
+  input); (4) OS reading vs gauge-fixed Krein/BRST-majorant reading (a real
+  fork). Not gated on anything upstream.
+- Integration ordinal 145: uncommitted (author to commit); appH PRE
+  3f7c099ffbae130675450651a73239d2b54e95ff (1,337,535 B) -> POST
+  db1ba18b8031ce8622c251a033d3270af173cd8c (1,340,474 B; +2,939 B insert-only
+  INS e3fa5bfdf7ca7dcae524f4804dd2d8290d436bf5, 10 CRLF lines before the unique
+  anchor, now at L2742, payload L2732-2741; 573 pp; build_check PASS, 0 overfull
+  above 2pt, 0 undefined/multiply-defined; status-sentence count 17->18 = the
+  paragraph's own scoped closer; insert-only proven by the gatekeeper's
+  independent INS reconstruction and the integrator's PRE-reconstruction
+  byte-for-byte; POST byte-identical to the ACCEPTed artifact appH-spliced-r2.
+  tex); backup scratch/integrator-backup/145-221-b-pstar-linear-solution-space/.
+- Milestone: none. Scan: 3(c) does NOT fire (insert-only conditional paragraph;
+  no definition/assumption/scope/status change); periodic 3(a) full scan due at
+  ordinal 148; SME scout due after ordinal 145 (fifth-integration boundary). No
+  label change proposed; no author decision required. Blind second gatekeeper NOT
+  triggered (no BREAKTHROUGH/LABEL-CHANGE flags, no M1).
+## 222 - B.pstar-clause1-extraction (Problem B) - 2026-12-15
+- Claim: the clause-(1) extraction theorem closes the ONLY unproved link of the
+  structural chain recorded at appH L2736 (clauses (2)-(4) are the item-221 r2
+  licensing record). ESTABLISHED (input-free, exact arithmetic; independently
+  re-derived by the gatekeeper from the recorded forms, including five
+  hand-computed entries with printed intermediates): on the rotation-invariant
+  class at arbitrary theta with theta_1*theta_2 != 0, for formal profiles
+  (r^2 kept formal, the Method-B recorded extraction), the vanishing of every
+  (x1,x2)-monomial coefficient of the 64 P_*-coupling residuals forces the four
+  reduced conditions (partial_3 A = 0, partial_4 A = 0, 2 partial_S B_3 =
+  partial_3 C, 2 partial_S B_4 = partial_4 C) via exact differential-polynomial
+  identities at symbolic theta, with forcing multiples +-2 t_1^2 t_2 and
+  +-4 t_1^2 t_2 whose common zero locus is exactly the invertibility-excluded
+  locus {t_1=0} union {t_2=0} (det Theta-bar = t_1^2 t_2^2, appH L2691):
+  theta-UNIFORM and degree-UNIFORM, no exceptional theta inside the domain.
+  Bounds held: the null-space DECOMPOSITION stays the item-221 per-degree
+  statement; the chain-to-constant-A upgrade at arbitrary theta is CONDITIONAL;
+  input (I) stated as a hypothesis; the smooth class (Claim 8) stays OPEN;
+  Problem B's original target untouched. Closes nothing; Problem B remains
+  OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL.
+- Rounds: 1. r1 ACCEPT | none | none | first, OPEN 0/0 (the Method-B code path
+  confirmed to implement the recorded appH L2697 framework, not an internal
+  convention; pins, splice and cert byte-reproducing under gatekeeper re-runs;
+  all overclaiming phrasings verified absent from the payload bytes; the
+  per-degree row-span cross-check ranks 15/36/70 at d=2,3,4 as an independent
+  code path). Findings, all MINOR non-blocking: G222-1 record-only stale count
+  in the reproduction pack ("14 PASS lines" vs actual 13 PASS lines plus the
+  ALL PASS summary) - applied at review-save time (proposal-r1.md 9b849d11...
+  -> 6fc878fc..., 30,324 B); G222-2 OPTIONAL wording refinement ("with r^2
+  kept formal" in the class sentence, payload L4) NOT applied - the gatekeeper
+  accepted the payload as written and surfaced it for the author at
+  diff-review time (author may apply or decline); G222-3 reproduction-pack
+  completeness note (a custom cert with absent probes is the stronger pattern
+  for future uniqueness-adjacent payloads) - no action this package. Milestone
+  decision (gatekeeper): the researcher's "candidate trigger 1, bounded"
+  assessed BOUNDED, not milestone-worthy - a sub-lemma of a PROGRAMME-
+  CONDITIONAL mechanism, the Missing step untouched, consistent with the
+  item-221 precedent (clauses (2)-(4) accepted with MILESTONE none). No label
+  change proposed; no author decision required. Blind second gatekeeper NOT
+  triggered (no BREAKTHROUGH/LABEL-CHANGE flags, no M1).
+- Open step (the next dispatch reads this): the smooth-class extension
+  (Claim 8) is review-r1's rank-1 relaxation and the exact downstream
+  continuation - prove the coupling step for general smooth profiles (the
+  formal-r^2 extraction subtlety: for smooth profiles the residual carries
+  r^2-dependent jet arguments, 4 t_1^2 t_2 (partial_3 A(r^2) + r^2
+  partial_{S3} A(r^2))-type, and vanishing gives partial_S[r^2 partial_3 A]=0,
+  not partial_3 A=0 directly; a regularity/Taylor step replaces the formal
+  constant-coefficient step). Ranked others (review-r1): (2) null-space
+  decomposition beyond the computed degrees (a structural route to rescalings
+  direct-sum closed-gauge at arbitrary degree, upgrading the conditional claim
+  5); (3) P_* reflection positivity at first order in t (the (I)-hypothesis-
+  side input); (4) OS reading vs gauge-fixed Krein/BRST-majorant fork;
+  (5) the Problem-B Missing step (delta-S_D=0 from microscopic dynamics; still
+  upstream-gated on Problem A for DERIVED status).
+- Integration ordinal 146: uncommitted (author to commit); appH PRE
+  db1ba18b8031ce8622c251a033d3270af173cd8c (1,340,474 B) -> POST
+  b6d697076f51e6e6b81398ef95b9e05788fb112e (1,342,909 B; +2,435 B insert-only
+  INS df947c25f872cc59a571f497941fb26771b9451a, 10 CRLF lines before the
+  unique anchor, now at L2752, payload L2742-2751 between the item-221
+  paragraph and the anchor; 573 pp; build_check PASS, 0 overfull above 2pt,
+  0 undefined/multiply-defined; exact-sentence status count 18->19; insert-only
+  proven twice by deleting INS and reproducing PRE byte-for-byte; POST
+  byte-identical to the ACCEPTed artifact appH-spliced-r1.tex); backup
+  scratch/integrator-backup/146-222-b-pstar-clause1-extraction/.
+- Milestone: none. Scan: 3(c) does NOT fire (insert-only conditional
+  paragraph; the item-221 bound clause L2736 kept verbatim); periodic 3(a)
+  full scan due at ordinal 148; SME scout done after ordinal 145
+  (reports/sme-scout-20261215-1733.md), next due after ordinal 150.
+## 223 - B.pstar-smooth-class-claim8 (Problem B) - 2026-12-15
+- Claim: the smooth-class extension (Claim 8) of the item-222 clause-(1)
+  extraction theorem - review-222-r1's rank-1 relaxation and the chain-3
+  head edge B.nonblock-h2-pstar-smooth-class-claim8 (rank 7). ESTABLISHED
+  (input-free, exact, within the stated class; independently re-derived by
+  the gatekeeper by hand and with a fresh symbolic probe, without relying
+  on verify_smooth.py): for A, C, B3, B4 smooth in (r^2, x^3, x^4) on the
+  chart and regular at r^2=0, with Theta-bar invertible (det =
+  theta_1^2 theta_2^2, so theta_1 theta_2 != 0, inherited from appH L2691),
+  pointwise vanishing of the 64 P_*-coupling residuals (r^2 substituted
+  before differentiating - the smooth-class replacement of the formal
+  monomial-coefficient hypothesis) forces the four reduced conditions
+  partial_3 A = 0, partial_4 A = 0, 2 partial_s B_3 = partial_3 C,
+  2 partial_s B_4 = partial_4 C. Mechanism: four residuals of the uniform
+  form Res = (multiple)[R_i + c partial_s R_i] (multiples +-4 theta_1^2
+  theta_2 with c = r^2 for R_1, R_2; +-2 theta_1^2 theta_2 with chart
+  function c = 2(x^2)^2 for R_3, R_4), resolving the formal-r^2 extraction
+  subtlety (pointwise vanishing gives partial_s(S R_1) = 0, not R_1 = 0
+  directly) by (i) the regularity/Taylor step partial_s(sR) = 0 with R
+  bounded near S = 0 implies R = 0 for R_1, R_2, and (ii) slice/axis
+  evaluation at x^2 = 0 / x^1 = 0 for R_3, R_4. Teeth with bite:
+  A = x^3/r^2 satisfies all 64 residuals on r^2 > 0 yet violates R_1;
+  exponent a = 1 is the unique sampled member of the family A = u_2/S^a
+  with all 64 vanishing. Scoped corollary: the P_*-uniqueness analogue of
+  appH L2706 for the smooth class. Bounds held: the null-space DECOMPOSITION
+  stays the item-221 per-degree statement; input (I) stated as hypothesis;
+  read as an RDM statement the corollary inherits input (I) and stays
+  PROGRAMME CONDITIONAL until Problem A (ch17 L671-676 ass:dictionary
+  gating); the Missing step (delta-S_D = 0 from microscopic dynamics) is
+  UNTOUCHED; the item-221 per-degree and item-222 formal-profile records
+  are preserved verbatim. Closes nothing; Problem B remains OPEN /
+  CRITICAL PATH / PROGRAMME CONDITIONAL.
+- Rounds: 1. r1 ACCEPT | none | none | first, OPEN 0/0 (verdict line at
+  line 5 after a prose preamble). Adjudications: A - the one-clause replace
+  (L2747 record-state clause "remains open" -> "is established in the
+  following paragraph", 74 -> 103 B, +29) ACCEPTED via pk.replace_once
+  (author-approved shared-kit mechanism; this run's first insert+replace
+  integration): L2747 is a record-state clause (no "here" scoping word)
+  that would sit false directly above its proof, while the item-221 L2736
+  paragraph-scoped "not established here" stays true and is cert-controlled
+  intact; B - protocol 3(c) does NOT fire (no definition/assumption/scope/
+  label change; a record-coherence edit of the kind the ledger performs
+  when an Open step is discharged), so no pre-integration full scan; the
+  periodic 3(a) scan remains due at ordinal 148. Findings, all MINOR
+  record-only, applied in passing at review-save time (proposal-r1.md
+  6159fe50... -> 7c3a748f..., 29,934 -> 30,275 B; JOURNAL.md 350649a0...
+  -> b3071974..., 5,213 B unchanged): Finding 1 control count 28 -> 29
+  (23 kit + 3 token-pin + 3 overclaim; the kit emits 23 under this
+  GuardConfig - 22 base + the first-token_counts control, cite control
+  skipped since cite_keys=None) in the reproduction pack and JOURNAL M7,
+  plus ONE extra stale instance found by the orchestrator scan at
+  proposal L235 ("payload guards + 28 positive controls") corrected under
+  the review's count-fix intent; Finding 2 E1 attribution (Method-A/B
+  agreement lives in explore_smooth.py L163-177, not explore_smooth2.py)
+  fixed in prose L99, the claim table L163 and the verification-scripts
+  table (E1 moved to a new explore_smooth.py row); Finding 3
+  exploratory-script artifacts ANNOTATED in the verification-table rows
+  per the "fix or annotate" ruling (3a E0 formal-S comparison artifact,
+  difference vanishes at S := x_1^2+x_2^2; 3b E2 zero-test bug
+  sp.Poly(0,...).monoms() returns [(0,0)], accepted record 40 nonzero /
+  24 zero confirmed correct; 3c T4 final collect diagnostic crashes after
+  printing the main result). Milestone decision: not M1 (a sub-lemma of
+  the PROGRAMME-CONDITIONAL mechanism, the Missing step untouched - the
+  item-222 BOUNDED precedent confirmed); not M2/M3/M4/M5. No label change
+  proposed; blind second gatekeeper NOT triggered (no BREAKTHROUGH /
+  LABEL-CHANGE flags, no M1).
+- Open step (the next dispatch reads this): review-r1's ranked relaxations -
+  (1) null-space decomposition beyond the computed degrees (the NAMED
+  SECOND CONTINUATION; review-222-r1 relaxation 2 / review-221-r2): a
+  structural route upgrading the item-221 per-degree statement to
+  arbitrary degree, hence - with the now-proved smooth-class coupling
+  step - completing the P_*-uniqueness description; most promising, the
+  item-221 licensing machinery is on record; (2) the Problem-B Missing
+  step delta-S_D = 0 (the actual completion criterion; upstream-gated on
+  Problem A for DERIVED status; scout Task 4 reports no route reaches it,
+  chain 4 parked); (3) resolving input (I) / the OS-vs-gauge-fixed
+  Krein/BRST-majorant fork (review-222-r1 relaxation 4, rank 8; scout
+  Task 3: the Gupta-Bleuler/Krein triplet analyses are the closest
+  logical-shape template); (4) P_* reflection positivity at first order
+  in t (review-222-r1 relaxation 3, rank 10; the (I)-hypothesis-side
+  input; scout: an absence - the Lu-Shao / Grosse-Wulkenhaar RP-failure
+  results counsel that RP must be proved, not assumed by analogy);
+  (5) the regularity hypothesis itself (classify axis-singular profiles;
+  the a-family teeth suggest a leading-singularity classification; lower
+  priority - regularity is natural for the rotation-invariant class and
+  the recorded chain L2706/L2736 already consumes it). CADENCE: periodic
+  3(a) full scan due at ordinal 148 - if item 224 integrates at 148, its
+  gatekeeper review requires the split-pass full scan chain (4 dispatches,
+  item-219 precedent); SME scout next due after ordinal 150 (last:
+  reports/sme-scout-20261215-1733.md, done after ordinal 145).
+- Integration ordinal 147: uncommitted (author to commit); appH PRE
+  b6d697076f51e6e6b81398ef95b9e05788fb112e (1,342,909 B) -> POST
+  1851ca8cbc1c96be79f3a033964c0fc5c5a8a167 (1,347,220 B; +4,311 B = insert
+  INS 24ea986760d271fc83bcd8d4bc24321f2479f35f, 4,282 B, 11 CRLF lines,
+  immediately before the unique anchor (PRE L2752 -> POST L2763; payload
+  POST L2752-2762, between the item-222 paragraph and the anchor) plus the
+  adjudicated one-clause replace +29 B at L2747; 6,759 CRLF lines, 0 bare
+  LF, no BOM; exact-sentence status count 19 -> 20 (the payload's own
+  scoped closer); 575 pp - identical to the gatekeeper's 4-pass cert, no
+  pagination drift; build_check PASS, 0 undefined/multiply-defined refs,
+  0 Overfull above 2pt (max 0.00pt); insert+replace proven by reverse
+  reconstruction reproducing the live PRE byte-for-byte (extracted INS
+  sha1 matches the pin; the kit-normalized payload source equals the
+  extracted INS exactly); POST byte-identical to the gatekeeper-verified
+  artifact appH-spliced-r1.tex; backup
+  scratch/integrator-backup/147-223-b-pstar-smooth-class-claim8/.
+- Milestone: none. Scan: 3(c) ruled NOT firing (adjudication B); periodic
+  3(a) full scan due at ordinal 148.
+## 224 - B.pstar-nullspace-decomposition (Problem B) - 2026-12-16
+- Claim: the null-space decomposition of the linear P_* system beyond the
+  computed degrees - the item-223 review-r1 rank-1 relaxation and the
+  chain-3 head edge B.nonblock-h2-pstar-nullspace-decomposition-beyond-
+  computed-degrees (rank 7). ESTABLISHED (within the recorded linear
+  framework of items 220-223; independently re-derived by the gatekeeper
+  across three review rounds with fresh symbolic probes): for every
+  polynomial degree d >= 1 and theta_1 theta_2 != 0, on polynomial
+  profiles of degree <= d, null(P_*) = span{r} (+) G_d with
+  r = (-theta_2/(2 theta_1), 0, 0, x^3) and nullity C(d+4,3) (20/35/56 at
+  d=2/3/4, consistent with the item-221 per-degree record); the Psi map
+  is a Poincare homotopy isomorphism on the star-shaped chart domain; the
+  d=0 necessity is recorded (dim G_0 = 3 != C(4,3) = 4). The smooth
+  analogue is CONDITIONAL on regularity at r^2=0 (hypothesis stated in
+  the payload, not derived). Corrected F1/E4 sub-lemma (non-load-bearing):
+  all 16 metric residuals ARE automatic on the reduced set within the
+  framework class. Scoped: input (I) (the OS-reconstruction hypothesis of
+  item 220) consumed as stated input; LINEAR framing permanent; read as
+  an RDM statement the results inherit input (I) and stay PROGRAMME
+  CONDITIONAL until Problem A (ch17 L671-676 ass:dictionary gating); the
+  Missing step (delta-S_D = 0 from microscopic dynamics) UNTOUCHED;
+  item-221/222/223 records preserved verbatim. Payload carries exactly one
+  scoped status sentence (exact-sentence count 20 -> 21), title "(conditional;
+  not closure)", no new \label/\cite, ASCII-only. Closes nothing; Problem B
+  remains OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL.
+- Rounds: 3. r1 ACCEPT WITH REQUIRED REVISIONS | none | RESEARCHER-DECISION
+  | first, OPEN 0/2. Findings: F1 - the researcher's recorded bounded
+  negative was FALSE (r1 claimed 8 of the 16 metric residuals are nonzero
+  on the reduced set; the gatekeeper's own probe gk-e4probe-r1.py ran 12/12
+  random reduced-set trials with all 16 vanishing at symbolic and rational
+  theta - the sub-claim is TRUE within the framework class; the
+  researcher's E4 code had been deleted and its comment block internally
+  inconsistent); fixed in r2 via resolution (a): the E4 probe reconstructed
+  as explore_decomposition_r2.py with the corrected statement, recorded
+  non-load-bearing, explicitly NOT propagated to ledger/frontier. F2 -
+  payload line-5 false attribution (d=2,3,4 plus nullities 20/35/56
+  attributed to the solution-space paragraph, which records d=2,3
+  structure only); fixed with variant A (chosen, rationale in Decisions
+  Taken): the nullities stated as arithmetic consequences of the formula;
+  the 'not restated here as new facts' token preserved x1. r2 ACCEPT WITH
+  REQUIRED REVISIONS | none | RESEARCHER-DECISION | improving, OPEN 0/1.
+  Finding: the anchorless "all 81 residuals" clause on payload line 4
+  (B1/B2 grep-verified: "81" appears nowhere in chapters/ as a
+  residual-count antecedent); fixed in r3 with the review's byte-exact
+  snippet as the primary NEW wording (Decisions Taken #1): "satisfies all
+  (81) residuals identically in theta" (56 B) -> "satisfies every
+  residual of the P_* system identically in theta" (75 B, +19 B). r3
+  ACCEPT | none | none | improving, OPEN 0/0 (verdict line first, no
+  preamble): 194/194 verification checks, fresh out-of-repo cert
+  byte-identical, all 26 frozen r1/r2 artifacts byte-unchanged,
+  integration-ready against the ROUND-3 pins. Scan record: this review
+  consumed the periodic 3(a) full scan due at ordinal 148 as a SPLIT-PASS
+  UNION (item-219 precedent, 4 dispatches): stage1 + PASS A (29/29
+  non-appH manifest files IN FULL; 0 contradictions, 0 blocking) -> PASS
+  B1 (appH L1-3400; 0/0 plus one wording finding, the L2730 disclaimer
+  adjudicated scoped-TRUE) -> PASS B2 (appH L3401-6759; 0 contradictions,
+  1 pre-existing prior-claim candidate, 8 report-only minors; tiling
+  confirmed complete) -> final-verdict dispatch; journals in
+  scratch/gk224-scan/ (stage1.md, passA.md, passB1.md, passB2.md,
+  final.md, final-r3.md). Save-hygiene notes (MINOR, record-only):
+  review-r2.md begins with a chat-spillage line before the VERDICT line
+  (pin 1e0d6555... NOT altered; r3 dispatches instruct VERDICT-first and
+  r3 complies); full 40-hex pins for review-r1.md and proposal-r2.md were
+  never recorded (frozen-set checks rely on prefix + size + mtime for
+  those two; future change lists carry full hashes). Milestone decision:
+  not M1 (a sub-lemma of the PROGRAMME-CONDITIONAL mechanism, the Missing
+  step untouched - the item-222/223 BOUNDED precedent confirmed); not
+  M2/M3/M4/M5. No label change proposed; blind second gatekeeper NOT
+  triggered (no BREAKTHROUGH / LABEL-CHANGE flags, no M1).
+- Open step (the next dispatch reads this): review-r3's ranked avenues -
+  (1) Problem A (gating, upstream): the ass:dictionary derivation; the
+  derivation-first directive names A the highest-value target, BUT chain 4
+  is PARKED per scout Task 4 ("no routable edge, do not manufacture an A
+  edge") - pathfinder must reconcile this post-148 before any A-target
+  dispatch; (2) the Problem-B Missing step delta-S_D = 0 (the actual
+  completion criterion; upstream-gated on Problem A for DERIVED status);
+  (3) the smooth class WITHOUT the regularity hypothesis at r^2=0 (or with
+  a derived replacement for it), extending the null-space decomposition -
+  NEW avenue from review-r3. Chain-3 tail after head consumption: fork
+  rank 8, wald-side rank 8, locality rank 9, positivity rank 10.
+  ORCHESTRATOR NOTES (from the 3(a) split-pass scan, B2 report-only;
+  route as future correction-proposal candidates - the gatekeeper
+  re-derives first, an upheld prior-claim error goes through M3 as usual;
+  M3 does not stop the loop): P1 Problem-J large-radius tail - the
+  recorded B[1-2M/r] = 144M^2/r^5+O(r^-6) with tail -216 alpha M^2/r^6 +
+  368 alpha M^3/r^7 vs B2's term-by-term 16M^2/r^3+128M^2/r^5-(736/3)M^3/
+  r^6 and delta = -24 alpha M^2/r^4-192 alpha M^2/r^6+368 alpha M^3/r^7
+  (the r^-7 coefficient 368 matches; possible error mode 144 = 128+16);
+  minors M1-M8 (M1 L4422 transpose slip; M2 L3884/L4167 Killing-form
+  looseness; M3 L4213 parenthetical; M4 L5381 "+2 among negative
+  eigenvalues" wording; M5 L5687 normalisation chain; M6 L5752 q_b^2
+  likely missing "/"; M7 L5844-5847 doubling-slopes ordering verb; M8
+  L5947 "convex" likely "concave"). CADENCE: next periodic 3(a) full scan
+  due at ordinal 153; SME scout next due after ordinal 150 (last:
+  reports/sme-scout-20261215-1733.md, done after ordinal 145).
+- Integration ordinal 148: uncommitted (author to commit); appH PRE
+  1851ca8cbc1c96be79f3a033964c0fc5c5a8a167 (1,347,220 B) -> POST
+  d39752ea2e28b887f800e1f73129dc4c80562bcf (1,350,461 B; +3,241 B = insert
+  INS 4d7206d308eabbd65ebc3ae5781c79deb404cfb0, 3,269 B, 10 CRLF lines,
+  immediately before the unique anchor (PRE L2763 -> POST L2773; payload
+  POST L2763-2772, between the item-223 paragraph and the anchor) plus two
+  adjudicated clause replaces (-23 B at L2747, -5 B at L2758); accounting
+  1,347,220 + 3,269 - 23 - 5 = 1,350,461 CLOSED; 6,769 CRLF lines, 0 bare
+  LF, no BOM; exact-sentence status count 20 -> 21 (the payload's own
+  scoped closer); build_check PASS, 575 pp, 0 undefined/multiply-defined
+  refs, 0 Overfull above 2pt (max 0.00pt, no baseline regression); insert
+  + two replaces proven by reverse reconstruction reproducing the live PRE
+  byte-for-byte (extracted INS sha1 matches the pin; replace literals
+  taken via AST from splice224_r3.py, not retyped); POST byte-identical
+  to the gatekeeper-verified artifact appH-spliced-r3.tex; old line-4
+  clause x0 / new clause x1 / "(81)" x0 whole-file; backup and integrator
+  verify script under scratch/integrator-backup/148-224-b-pstar-nullspace-decomposition/.
+- Milestone: none. Scan: 3(c) ruled NOT firing (r3 is a wording fix; no
+  definition/assumption/scope/label change); the periodic 3(a) full scan
+  due at ordinal 148 was CONSUMED by this item's split-pass chain; next
+  periodic 3(a) full scan due at ordinal 153.
+## 225 - B.os-versus-krein-majorant-reading (Problem B) - 2026-12-16
+- Claim: the honest fork statement on input (I) - the OS (one-sided
+  reconstruction) versus the gauge-fixed Krein/BRST-majorant reading of
+  the half-space state space (chain-3 head edge
+  B.nonblock-h2-os-versus-krein-majorant-reading, rank 8, consumed by
+  this item). ESTABLISHED as a consistency/dependency analysis of the
+  recorded sources (not a new derivation; closes nothing): the recorded
+  framework forces NEITHER reading - the fork is LIVE. Evidence: the OS
+  reading is a stated hypothesis, not derived (appH L3006: the
+  reconstruction "is an input here ... not inherited from a reflection
+  of the matrix integral"); the gauge-structure selection picks P_*
+  only conditional on the OS test-algebra condition (b) (L2996-3000,
+  L3004); Lemma O blocks the reflection route for both readings equally
+  (L2994); the chart-alone pairing fails the gauge-structure requirement
+  and the flat-cone statement is not established for it (L2796, L3000,
+  L3002); the chain-3 results (items 221-224) are conditional on input
+  (I) (L2730/L2738/L2748/L2759/L2769); the Krein/BRST-majorant reading
+  is raised as "a real fork" by the item-218 reviews and carried at
+  frontier rank 8, but is NOT developed in the manuscript (gatekeeper
+  grep: no BRST matches; the Krein hits at L374/L2647/L6500 are
+  self-adjoint-extension / spectral-shift contexts, not half-space
+  constructions). The item-218 "real fork" characterisation remains the
+  strongest recorded statement; the package does not upgrade it.
+  Missing ingredient identified: a derivation of the half-space state
+  space from the matrix integral.
+- Rounds: 1. r1 ACCEPT | none | none | first, OPEN 0/0 - first pass,
+  no revisions required. The gatekeeper re-ran the verification pack
+  (29 MATCH lines, ALL CHECKS PASS, exit 0; positive controls have
+  teeth: the L2770/L3005 negative probes fire) and re-derived every
+  load-bearing src claim against live bytes (appH d39752ea.../1,350,461
+  B; ledger 9969b893...; frontier ada9eb5f...; scout 02bdbbb7...).
+  Findings: one MINOR (suggested, NOT blocking): proposal-r1 sections
+  3 vs 6 wording tension - section 3 says the chart-alone gauge-
+  structure failure is "fatal only within the OS framework, not within
+  a BRST framework" while section 6 avenue 2 says the failure
+  "persists"; reconcilable (the failure persists as a fact but is not
+  fatal to the Krein/BRST reading's consistency; the no-go concerns the
+  development route - no named machinery - not the reading being ruled
+  out), but the distinction is not made explicit; any future payload
+  carrying this analysis should qualify section 6 accordingly. One
+  clarification (dispatch-side, not a package defect): the fork is
+  carried as a ranked avenue from ledger ## 220 onward (from
+  review-220-r1), not first appearing in ## 222/## 223. Milestone:
+  none; blind second gatekeeper NOT triggered (no BREAKTHROUGH /
+  LABEL-CHANGE flags, no M1); no label change proposed; scan
+  obligations NOT due (periodic 3(a) at ordinal 153; 3(c) does not fire
+  - no manuscript text, no definition/assumption/scope/status change).
+- Disposition: ACCEPTED WITH NO MANUSCRIPT PAYLOAD (the gatekeeper's
+  recommended disposition, adopted): the package is complete as a
+  ledger + frontier record; NO integration ordinal consumed; the
+  accepted counter stays 6 and the next integrated item remains
+  ordinal 149. Rationale: the package originates no new mathematics;
+  the fork is already carried by the frontier rank-8 edge and the
+  ledger ## 220-## 223 avenues; the manuscript already records the OS
+  reading's hypothetical status (L3006 and the L2730/L2738/L2748/
+  L2759/L2769 clauses), so omitting a payload creates no stale or
+  overclaiming passage; the frontier closable_now itself prescribes "an
+  honest fork statement (closes nothing)" - a research-planning
+  observation whose faithful home is the ledger + frontier, not
+  chapters/. A manuscript paragraph would either duplicate the frontier
+  record or assert an undetermined result. No payload pins exist.
+- Open step (the next dispatch reads this): the fork stays LIVE and
+  OPEN; Problem B stays OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL
+  (the ass:dictionary ceiling, ch17 L671-676, is independent of the
+  fork); the Missing step (delta-S_D = 0) untouched and still
+  upstream-gated on Problem A for DERIVED status (chain 4 PARKED per
+  the post-148 reconciliation, branch (b)). The researcher's ranked
+  avenues, gatekeeper-checked against the derivation-first
+  qualification: (1) the rank-10 positivity edge
+  B.nonblock-h2-pstar-positivity-first-order-t - positive-aimed, would
+  supply the derivation-grade input (I) consumes and is coupled to the
+  (now-consumed) rank-8 edge per frontier ~L3858; success would
+  STRENGTHEN, not establish, the OS reading and would not by itself
+  rule out the Krein/BRST reading; (2) the Krein/BRST route is
+  RECORDED, NOT PROPOSED (no named machinery; plausible outcome the
+  same no-go in a further class - skipped per the derivation-first
+  qualification; the MINOR section-6 wording note applies to any
+  future payload carrying this analysis). Remaining chain-3 closable
+  edges for the next target choice: wald-side (rank 8),
+  smooth-class-without-regularity (rank 9, NEW post-148), locality
+  (rank 9), positivity (rank 10). CADENCE unchanged: next periodic 3(a)
+  full scan due at ordinal 153; SME scout next due after ordinal 150
+  (last: reports/sme-scout-20261215-1733.md, done after ordinal 145).
+## 226 - B.pstar-smooth-class-without-regularity (Problem B) - 2026-12-16
+- Claim: the smooth-class P_* direct sum without the regularity
+  hypothesis at r^2 = 0 (chain-3 edge
+  B.nonblock-h2-pstar-smooth-class-without-regularity-hypothesis, rank
+  9; pathfinder-recommended post-225 as the only unconditional
+  positive-derivation candidate on chain 3). TWO-OUTCOME package, first
+  pass: (1) BOUNDED NO-GO, DERIVED (exact): on the chart minus the
+  rotation axis, within the rotation-invariant ansatz and
+  theta_1 theta_2 != 0, the UNQUALIFIED smooth-class direct sum is
+  FALSE - the angular profile (p_0/r^2, 0, 0, 0) = p_0 d theta is a
+  full-system solution (d theta closed with loop integral 2 pi != 0: a
+  genuine cohomology residue) lying outside span{r} (+) G; the failure
+  is exactly the one-dimensional angular cohomology residue.
+  A-channel classification (C = B_3 = B_4 = 0), DERIVED: the metric
+  conditions force p = const (pointwise, plus coefficient-level nullity
+  1 for deg p <= 2). Teeth sharpening, DERIVED: the recorded teeth are
+  NOT full-system solutions (they violate the metric conditions:
+  x2-parity obstruction in dG[0,3] and partial_3 A = 1/S != 0; not on
+  the reduced set) - mutually consistent with the ## 223 teeth clause
+  (coupling-scoped) and the ## 224 E4 sub-lemma (metric residuals
+  automatic ON the reduced set); no record overstates. (2) REPLACEMENT,
+  CONDITIONAL: the strictly weaker hypothesis (*) "r^2 A extends
+  continuously to the axis with value 0" recovers null(P_*) = span{r}
+  (+) G; (*) is strictly weaker than regularity (witness
+  A = x^3/sqrt(S): S*A -> 0 but A unbounded near the axis);
+  H_SA-violating profiles are not full-system solutions (the hypothesis
+  is genuinely consumed). (*) is a hypothesis, not derived. Problem B
+  stays OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL; the Missing step
+  (delta-S_D = 0) is untouched; input (I) stays a hypothesis (the
+  item-225 fork is untouched); LINEAR framing permanent; item-
+  221/222/223/224 records preserved verbatim. Payload carries exactly
+  one scoped status sentence (exact-sentence count 21 -> 22), title
+  "(conditional; not closure)", no new \label/\cite, ASCII-only.
+- Rounds: 1. r1 ACCEPT | none | none | first, OPEN 0/0 - first pass, no
+  revisions required. The gatekeeper independently re-derived the
+  central mathematics (scratch/gk226/gk_rederive.py, fresh construction
+  from appH L2691-2699, not the researcher's buildA): d theta closed +
+  loop integral 2 pi; closed profile => delta-Theta = 0 => dG = N =
+  delta-rho = 0 (the angular class is a full-system solution); the four
+  metric identities for A = p/S (exact); the chain step under the
+  C-conditions WITHOUT regularity; the teeth parity obstruction and
+  partial_3 A != 0 (teeth not on the reduced set). Reproduction pack
+  re-run in full: verify_direct_sum.py 25/25 ALL PASS (actual split:
+  16 predicates + 9 fault-injection/discriminator controls, V1-V7
+  groups); explore_axis_singular.py 23/23; splice226_r1.py guards
+  CLEAN + 23 kit controls + 5 manual teeth FIRE, regenerated artifact
+  byte-identical to the pin; cert226_r1.py re-run FRESH out-of-repo:
+  CERT226R1 PASS, rc=[0,0,0,0], 575 pp, 0 undefined/multiply-defined
+  refs, 0 Overfull above 2pt (max 0.000), 10 NEW + 4 present-controls
+  + 9 absent probes, injection teeth True, git-diff control FIRED. The
+  pdftotext "st"-ligature probe fix verified probe-side (payload line 5
+  retains "strictly"; probe-diag2.txt documents the artifact) with
+  teeth intact. Reverse reconstruction POST - INS == live PRE
+  byte-for-byte. No anchorless residual counts in the payload (the
+  item-224 r2/r3 lesson applied). Findings, all MINOR: F1 record-only
+  kit-control count 22 -> 23 (the item-223 off-by-one precedent) and F2
+  record-only verify split 18+7 -> 16+9 - both applied in passing at
+  review-save time by the orchestrator via byte surgery
+  (proposal-r1.md 267d46d4... -> 49cc3479..., 31,404 B unchanged;
+  JOURNAL.md 98840ec8... -> 479655ce..., 12,580 B unchanged - two
+  extra stale instances corrected under the count-fix intent: "22 kit
+  positive controls" and "18 predicates + 7 positive controls"); F3
+  coherence ADJUDICATED insert-only-correct (appH L2757 "The
+  regularity hypothesis is essential" stays true under its
+  coupling-scoped reading; the payload records the (*) refinement
+  adjacently; the author may optionally clarify at diff-review); F4
+  wording (the payload's "four of the metric residuals" is
+  verification-framework terminology; chapters/ records "two metric
+  conditions" (L2733/L2764) - the mathematics is correct either way,
+  the gatekeeper verified both; author diff-review note). review-r1.md
+  saved verbatim INCLUDING its one-line process preamble before the
+  VERDICT line (save-hygiene note, same class as item-224 review-r2;
+  the 2 HTML-entity remnants unescaped at save: 10,072 -> 10,066 B,
+  final sha1 26d981df...). Milestone: none; blind second gatekeeper
+  NOT triggered (no BREAKTHROUGH / LABEL-CHANGE flags, no M1).
+- Open step (the next dispatch reads this): review-r1's ranked avenues
+  after the bounded no-go - (1) derive (*) or an equivalent axis
+  condition from the programme's own structure (matrix-integral measure
+  / OS selection of P_*); GATED on input (I) / the item-225 fork (LIVE,
+  neither reading forced) - per the derivation-first qualification,
+  queue only if a plausible outcome supplies derivation-grade data for
+  a missing step; (2) the full no-regularity classification of the B/C
+  channel (C, B_3, B_4) - only the A channel is classified here; (3)
+  the Problem-B Missing step delta-S_D = 0 itself (the actual
+  completion gate, upstream-gated on Problem A for DERIVED status;
+  chain 4 PARKED, post-148 reconciliation branch (b)). Remaining
+  chain-3 closable edges: wald-side (rank 8, CONDITIONAL closable_now -
+  the induced-action functional is supplied by nothing upstream, the
+  induced-EH coefficient is a blocked Problem-F output, and the only
+  named machinery is given-metric external literature carrying the
+  non-emergence hazard), locality (rank 9, rule-1 flagged), positivity
+  (rank 10, no named machine; scout Task 3 records the literature
+  absence). The unqualified direct sum is proved FALSE - it is not an
+  open step; any closure must be conditional on (*)/regularity or
+  re-scope the target. CADENCE: next periodic 3(a) full scan due at
+  ordinal 153; SME scout next due after ordinal 150 (last:
+  reports/sme-scout-20261215-1733.md, done after ordinal 145).
+- Integration ordinal 149: uncommitted (author to commit); appH PRE
+  d39752ea2e28b887f800e1f73129dc4c80562bcf (1,350,461 B) -> POST
+  969868f3808857c3351b1ffa0e6d761311bc0b44 (1,353,883 B; +3,422 B =
+  insert INS a547e7423527f5392165cc7d047aaace5a9c929b, 3,422 B, 9 CRLF
+  lines, immediately before the unique anchor (PRE L2773 -> POST
+  L2782; payload POST L2773-2781, between the item-224 paragraph and
+  the anchor)); INSERT-ONLY, no clause replaces (the F3 adjudication:
+  the item-223 teeth clause and the item-224 conditional smooth
+  analogue untouched); accounting 1,350,461 + 3,422 = 1,353,883
+  CLOSED; 6,778 CRLF lines, 0 bare LF, no BOM; exact-sentence status
+  count 21 -> 22 (the payload's own scoped closer); build_check PASS,
+  575 pp, 0 undefined/multiply-defined refs, 0 Overfull above 2pt
+  (max 0.00pt, no regression); insert proven by reverse reconstruction
+  reproducing the live PRE byte-for-byte (36/36 checks; extracted INS
+  sha1 matches the pin; binary install with a PRE-pin guard); POST
+  byte-identical to the gatekeeper-verified artifact
+  appH-spliced-r1.tex; backup
+  scratch/integrator-backup/149-226-b-pstar-smooth-class-without-regularity/.
+- Milestone: none. Scan: 3(c) not invoked by the gatekeeper (targeted-
+  reads review, no full scan claimed; insert-only record-coherence
+  addition beside the Problem-B ledger section, item-223 precedent; the
+  (*) hypothesis is recorded, not substituted for any existing
+  assumption); periodic 3(a) full scan due at ordinal 153.
+## 227 - B.pstar-induced-action-wald-side (Problem B) - 2026-12-16
+- Claim: the wald-side chain-3 edge (an induced action of the
+  Wald/Zahn type on the emergent metric), attempted as a
+  dependency-resolution package over 2 rounds; resolved as Branch B
+  with NO manuscript payload. Branch B, DERIVED (bounded,
+  documentary): no source states an induced-action functional of the
+  emergent metric with a derived coefficient - a survey found 42
+  relevant mentions, of which 16 are Osterwalder-Schrader substring
+  false positives and 26 semantic. Three bounded results, all at the
+  record/consistency level (no new derivation; closes nothing):
+  (1) the no-condensate-derivative scaffold mechanism IS derived in
+  appH L4922-4979 for the square-locked-block class (connection held
+  at background value, not integrated; composite coefficient
+  1/(16pi G_eff) = N_0 Lambda^2/(192 pi^2) conditional on
+  ass:emergent-op + the Repair-II trace class) - the r1 claim that
+  the mechanism is "asserted, not derived ANYWHERE" is FALSE (the
+  researcher had read appH from L5014 on) and is retracted in r2;
+  (2) the C5 coefficient cross-check, DERIVED: ch17 L232-233
+  induced coefficient 3/(8 pi G_eff) vs the appH L4977 composite
+  coefficient - structural multiplier exactly 6, both reducing to
+  Lambda^2/pi^2 at N_0 = 32; the sign is asserted nowhere (ch17
+  L235-236 declares the condition); magnitude agreement only;
+  (3) the same-object consistency finding: the wald-side edge and
+  the Problem-F block are two sides of one emergent-metric
+  specification gap - discharging ass:emergent-op would deliver the
+  B area clause and the induced-EH coefficient but NOT delta-S_D = 0
+  and NOT DERIVED status - documentary consistency, an interpretive
+  step, not a mathematical identity. Problem B stays OPEN /
+  CRITICAL PATH / PROGRAMME CONDITIONAL; the Missing step
+  (delta-S_D = 0) is untouched; input (I) stays a hypothesis (the
+  item-225 fork is untouched); LINEAR framing permanent; the items
+  220-226 records are preserved verbatim.
+- Rounds: 2. r1 ACCEPT WITH REQUIRED REVISIONS | none | none |
+  first | OPEN 0/2 - F1/F2 major (the "mechanism not derived
+  anywhere" claim false against appH L4922-4979; survey table
+  mis-scoped and missing the product-background record at
+  appH L5583-5604) plus F3/F4/F5 minor; r2 ACCEPT | none | none |
+  improving | OPEN 0/0 - all 5 findings CLOSED against live bytes;
+  the 42/16/26 decomposition independently reproduced; C5
+  re-derived from manuscript text (multiplier 6; ratio-1 agreement
+  at N_0 = 32); the new controls fire; verify227_r2.py 125 pass /
+  0 fail. F4 ruling: the reviewer's r1 line offsets were off by one
+  (appH L5084-5085, ch04 L25-28) - the researcher's r2 deviations
+  are CORRECT; recorded as a review-record correction (MINOR), the
+  r1 verdict unchanged.
+- Disposition: recorded scoped result (the item-225 pattern): NO
+  manuscript payload, NO integration ordinal consumed; the accepted
+  counter stays 7 (ordinals 143-149); the next integrated item is
+  ordinal 150, after which the SME scout is due; the periodic 3(a)
+  full scan remains due at ordinal 153. No blind second gatekeeper
+  (no BREAKTHROUGH / LABEL-CHANGE-PROPOSED / M1).
+- Open: successor avenues from r2: AV-1 relax the frozen internal
+  connection (H2 of the ch08 mechanism) - conjecture/unresolved with
+  a success criterion, sharpened by the appH L4922-4979 record as
+  the H2-fixed baseline (the only positive-aim avenue; mintability
+  per the derivation-first qualification decided by the pathfinder);
+  AV-2 gated on Problem A (ties derivative indices to tangent
+  indices, appH L5084-5085); AV-3 bottom-ranked; AV-4 excluded
+  (non-emergence hazard). Chain-3 remaining closable edges:
+  locality (rank 9, rule-1 flagged, the only edge with a named
+  published machine), positivity (rank 10, no named machine),
+  deeper band 11-27; replica-selection (15) stays blocked. The
+  frontier update is pending.
+## 228 - F.h2-relax-dynamical-connection (Problem F) - 2026-12-16
+- Claim: the Problem-F chain-5 edge minted post-227 (relax H2 of
+  the ch08 mechanism: internal connection a_mu dynamical, integrated
+  exactly as an auxiliary field in the one-loop condensate-sector
+  action), attempted over 2 rounds; r1 REJECTED on a truncation
+  (block extraction dropped the -iaP coupling; the headline no-go
+  was unsupported), and the r2 full-W redo REVERSED the no-go into
+  a bounded positive datum: with H2 relaxed the one-loop action of
+  eq:Smicro gains delta-W = -LambdaUV^2 (d sigma)^2/(pi^2
+  (v+sigma)^2) - a genuine LambdaUV^2 (d sigma)^2-type term with
+  the 1/v^2 structure - via the B_2 endomorphism channel: the exact
+  degree-2 a-mixing block is exhaustively {B_1, B_2} (G2c; control
+  G-CTRL1 proves the r1 truncation artifact), completing the square
+  leaves residual -(ds^2/r^2) Tr(P^dag P), i.e. endomorphism
+  delta-O = -(ds^2/r^2) 1 with positive trace 32 ds^2/r^2 over the
+  32 real components, and the recorded endomorphism-linear
+  LambdaUV^2 mechanism (appH L4947-4951) transfers it; at sigma=0
+  the coefficient equals the recorded induced-EH coefficient at
+  N_0=32 (-LambdaUV^2/(pi^2 v^2) = -32 LambdaUV^2/(32 pi^2 v^2);
+  the 192/6=32 reduction of appH L4975-4977). r1 claims C-g/C-h
+  RETRACTED cleanly. Four load-bearing caveats: (1) the coefficient
+  is sigma-RUNNING, (1+sigma/v)^-2 = 1 - 2sigma/v + 3sigma^2/v^2
+  - ..., not the constant induced-EH term; (2) the gauge completion
+  is NOT performed - B_2 is gauge-variant (even the U(1) shift
+  a -> a + c 1 changes Tr(aP) by c Tr(P) != 0), resolved NEITHER
+  way: the #1 open step; (3) exact class: flat scaffold
+  (ass:aux-metric), pure-trace Phibar=(v+sigma)I, A-bar=0,
+  quadratic in fluctuations, one loop, proper-time regulator
+  appH L4940-4945, the recorded endomorphism-linear mechanism taken
+  as given, pure-trace gauge slice; (4) PROGRAMME CONDITIONAL,
+  A-gated (ch17 L671-676). By-products C-i/C-j/C-k restate
+  manuscript values (tr E(sigma) = 16 lambda (v^2 + 4 v sigma +
+  2 sigma^2) reproducing appH L4972; the conformal identity at
+  appH L4969; the induced arithmetic at appH L4975-4977) -
+  no payload. The appH L5095-5096 "Not covered here" record is
+  confirmed live: the manuscript itself names the H2-relaxed
+  auxiliary integration as outside the H2-fixed records. Problem F
+  stays OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL; the missing
+  step (appH L5092-5095, discharging ass:emergent-op or replacing
+  it) is untouched; no label changes. Compliance clean: LINEAR
+  framing permanent (all 10 quadratic occurrences are
+  expansion-order language); input (I) absent; no item-224/226
+  re-quotes; no given-metric import (AV-4 excluded); the item-227
+  survey table referenced, not re-run.
+- Rounds: 2. r1 REJECT | none | none | first | OPEN 1/2 (F1
+  BLOCKING truncation; F2/F3 MAJOR; F4/F5 MINOR). r2 ACCEPT WITH
+  REQUIRED REVISIONS | none | none | improving | OPEN 0/0 - the r1
+  blocking finding genuinely closed: full-W redo exhaustive,
+  machine-checked, byte-reproducible; 12 pins re-verified;
+  independent re-run byte-identical; verify228_r2.py 21 pass /
+  0 fail / 9 controls fired; helper C CAS chain 6/6 CONFIRMED,
+  zero MISMATCH (scratch/gk228/cas_results_r2.txt); the two MINOR
+  required corrections applied IN PASS at review-save time by
+  orchestrator byte surgery (item-226 precedent; snippets
+  extracted programmatically from the saved verdict): F1 gauge-law
+  sign slip corrected (a -> UaU^dag - i(dU)U^dag, the law making
+  the D_mu Phi = d_mu Phi - i A_mu Phi of ch03 L216 covariant
+  under Phi -> U Phi, ch03 L281-283), F2 cross-channel scope
+  bullet appended; proposal-r2.md PRE 624caf08.../34820 B -> POST
+  0ed33cf8.../35390 B (+570 B; 484 -> 483 lines; LF preserved;
+  verify script / output / frozen r1 pins untouched - text-only
+  corrections). Accepted WITHOUT a further round per the verdict's
+  disposition.
+- Disposition: recorded scoped result (the item-225/227 pattern):
+  NO manuscript payload, NO integration ordinal consumed; ordinal
+  150 NOT consumed; the accepted counter stays 7 (ordinals
+  143-149); the SME scout is due after the next integrated item
+  (the ordinal-150 payload); the periodic 3(a) full scan remains
+  due at ordinal 153. Payload adjudication confirmed, not
+  contested: the coefficient is new but NOT derivation-grade for
+  the named missing step (the gauge completion could remove or
+  shift it; it is sigma-running, not the constant-coefficient
+  induced-EH term of ass:emergent-op); the anchor is recorded for
+  the follow-up payload (proposal-r2.md L336-344) with the
+  sigma-running and gauge caveats to be carried verbatim. NOT
+  BREAKTHROUGH - the gatekeeper's stated criterion, recorded so
+  the loop does not flag prematurely: a package proving delta-W
+  survives a gauge-covariant elimination is the breakthrough
+  candidate. No blind second gatekeeper (no BREAKTHROUGH /
+  LABEL-CHANGE-PROPOSED / M1).
+- Open: finding-2 scope note, REQUIRED in this entry by
+  review-r2: delta-W is the ENDOMORPHISM-channel contribution
+  only; the 2B_1B_2/O_a cross channel (H3b) enters the
+  phi-operator as a first-order-derivative part with coefficient
+  d sigma/r, whose LambdaUV^2 content (terms quadratic in the
+  first-order coefficient, outside the recorded endomorphism-
+  linear mechanism) is unanalyzed and NOT excluded - the avenue-1
+  package must compute the FULL new LambdaUV^2 (d sigma)^2 content
+  (endomorphism + cross-channel first-order part). Successor:
+  edge F.h2-relax-dynamical-connection advances to the avenue-1
+  target - gauge-invariant (Faddeev-Popov or background-covariant)
+  completion of the B_2 channel, success criterion at proposal-r2.
+  md L281-286 (prove or disprove that delta-W survives a
+  gauge-covariant elimination), within-core, decisive either way
+  (mintable per the derivation-first qualification, per the
+  gatekeeper's avenue re-ranking). Ranked further relaxations:
+  (2) genuine kinetic term for the connection - GATED on Problem
+  A; corrected transferable datum: no principal symbol survives
+  (C-f), the 2-vs-1 power counting is incomplete (B_2 has zero
+  Phibar vertices); (3) H3 relax (non-trace condensate) - header
+  WITHDRAWN, open, not proposed; (4) H4/H5 - corrected rationale,
+  open, not proposed; (5) AV-4 excluded (non-emergence hazard).
+  The cross-channel LambdaUV^2 accounting is part of avenue 1,
+  not a separate avenue. Anchor counts (record-only): "Problems
+  B, C, D and F remain open" = 2 occurrences (appH L5098);
+  "Problem F remains open" = 19 occurrences. Death/recovery
+  lineage: 4 dead passes (researcher x2 on the r1 source reading,
+  gatekeeper r1 mid-read, CAS helper A mid-orientation); cures:
+  fresh grounded dispatch with death-resistance discipline, split
+  gatekeeper passes (CAS helper + verdict with embedded anchors),
+  journal-first incremental writes; dead passes consumed no
+  rounds; stalled_in_a_row stays 0. The frontier update is
+  pending.
+## 229 - F.h2-b2-gauge-invariant-completion (Problem F) - 2026-12-16
+- Claim: the Problem-F chain-5 edge minted post-228 (the avenue-1
+  successor: gauge-invariant completion of the B_2 channel, carrying
+  the finding-2 FULL-content requirement), attempted over 2 rounds;
+  r1 REJECTED on a false survival mechanism, r2 (executing the
+  RESEARCHER-DECISION option (c) the r1 reviewer recommended: the
+  actual gauge-fixed Faddeev-Popov computation within the item-228
+  class, then the record) settled the MATTER channel against
+  survival: (FP1) the gauge law's infinitesimal form delta-A =
+  d alpha + i[alpha, A] preserves Hermitian but not anti-Hermitian
+  A, forcing Hermitian a for compact U(n), manuscript-consistent
+  (appH L4813); (FP2) B_2 = 2 ds Im Tr(aP) = 2 ds Im Tr(aK) couples
+  to the Goldstone block only, corroborating ch05 L255-258 and
+  appH L4830-4831 (gatekeeper machine-checked extra, NOT claimed by
+  the proposal: for Hermitian a, B_1 also reduces to K-only
+  derivative mixing, 2irTr(dK.a), n=2,3); (FP3/FP4) the B_2^2
+  channel endomorphism is -(ds^2/r^2)Tr(K^dag K) (Hermitian
+  reading) - ZERO on the K=0 slice ("complete cancellation") - or
+  -(ds^2/r^2)Tr(P^dag P) (complexified), whose slice restriction
+  keeps the Hermitian half: delta-W_gf = (1/2) delta-W_slice; the
+  r1 survival claim is FALSE in both conventions (F1 settled by
+  computation, CTRL-4 detects it); the FP measure/ghost sector is
+  NOT computed and stays UNRESOLVED (item-228 C-u "resolved NEITHER
+  way" STANDS); F3 fixed (S_2(v_g) = 2 ds r Tr(alpha d alpha) != 0,
+  two independent routes + the review's 28/15 test point). Part B
+  is preserved as established (cross channel = total derivative,
+  traceless E_cross; symmetric-operator no-b^2 argument; the full
+  new LUV^2 (d sigma)^2 content of the channel is the B_2^2
+  endomorphism term alone WITHIN the class - discharges item-228
+  review-r2 finding 2). Bounded no-go, recorded with its exact
+  hypothesis class (R8; LaTeX original at proposal-r2.md R8,
+  post-surgery pin; ledger-ASCII transliteration): "the
+  matter-channel (d sigma)^2 LUV^2 endomorphism does not survive
+  the K=0 gauge slice unchanged - it is 0 (Hermitian/compact-U(n)
+  reading) or 1/2 (complexified reading)" holds exactly within: the
+  item-228 H2-relaxed class; the K=0 slice gauge; quadratic order;
+  one loop; the recorded endomorphism-linear mechanism input; the
+  matter sector only. It does NOT extend to: the full FP
+  determinant (measure/ghost sector unresolved), gauges beyond the
+  slice, the a-gradient orbit, nonlinear (degree >= 1) orbit
+  effects, or the SO(3,1)-compatible construction (appH
+  L4611-4616: U(4) is "a different compact-symmetry model"; L4636:
+  discrepancy "recorded, not resolved"). Problem F stays OPEN /
+  CRITICAL PATH / PROGRAMME CONDITIONAL; the Missing step
+  (appH L4565-4572) is untouched beyond the executed
+  slice-gauge-condition / orbit-count / matter-determinant parts;
+  no label changes. Compliance clean: LINEAR framing permanent;
+  input (I) absent; no item-220/224/225/226/227/228 re-quotes;
+  AV-4/given-metric excluded; no citations used (rule 7 clean);
+  anchor counts (record-only): "Problems B, C, D and F remain
+  open" grep count = 2 (appH L5098, L5263), both pre-existing; the
+  r1 payload was never integrated (grep-verified), so no
+  manuscript text is stale.
+- Rounds: 2. r1 REJECT | none | RESEARCHER-DECISION | first | OPEN
+  1/1 (F1 BLOCKING: the survival mechanism false - the parent
+  F = Tr(W^dag W) IS exactly gauge-invariant but the invariance
+  does NOT descend to the degree-2 projected Schur residual;
+  Tr(J^dag J) not orbit-invariant, verified three independent ways;
+  F2 MAJOR: the ghost/measure "(d sigma)^2 absent" inference
+  tautological; F3 MINOR: "no zero modes" wording misleading;
+  payload not integrated; ordinal 150 not consumed). r2 ACCEPT
+  WITH REQUIRED REVISIONS | none | none | improving | OPEN 0/0 -
+  F1 CLOSED by computation (not retraction alone); F2 CLOSED via
+  the permitted unresolved-input branch (the tautological check
+  replaced by content-bearing background-level FP5a-d facts; C-u
+  stands); F3 CLOSED (wording fixed, formula + test point
+  reproduced two ways); the gatekeeper's independent re-derivation
+  by hand AND machine 40/40 (scratch/gk229/r2_indep_check.py,
+  matrix-unit builders, no shared code); reproduction
+  byte-identical (verify229_r2.py 44 pass / 0 fail / 12 controls;
+  frozen verify229_r1.py re-runs byte-identical; payload_kit
+  selftest PASS, 23 controls); the five MINOR required corrections
+  S1-S5 PLUS the recommended S6 applied IN PASS at review-save
+  time by orchestrator byte surgery (item-226/228 precedent;
+  snippets extracted programmatically from the saved verdict;
+  every old-string count==1 asserted pre, presence/absence
+  asserted post): S1 commutator identity misprint ([alpha,A]^dag =
+  -[alpha,A]); S2 Tr(Sa_*) intermediate sign (+2(ds^2/r^2)Tr(K^2));
+  S3a/S3b Part-B provenance relabelled (proposal-r1 Part B,
+  discharges item-228 review-r2 finding 2 within the class); S4
+  garbled quotation repaired to the 16-dim G_int form; S5 one R8
+  row added for the established fragment "F = Tr(W^dag W) exactly
+  gauge-invariant; invariance does NOT descend to the degree-2
+  projected residual" - the true half of the refuted r1 mechanism,
+  required by the r1 disposition; S6 the eq:Phi-transform
+  citation scoped to the internal sector Lambda = 1 (this class's
+  gauge symmetry) at both locations. proposal-r2.md PRE
+  0154ceb273262a8c461c196762eaeb57fda5268c / 45121 B -> POST
+  91db75db1d57a9f693676c9db813e5c3e50feec9 / 45657 B (+536 B;
+  669 -> 670 lines; LF preserved; verify scripts / outputs /
+  frozen r1 artifacts / both reviews untouched - text-only
+  corrections). review-r2.md saved at review-save time: sha1
+  e0bbaddceb7c3bc96c1d144a6cbde753ff4387cf / 34108 B (VERDICT line
+  first). Accepted WITHOUT a further round per the verdict's
+  disposition.
+- Disposition: recorded scoped result (the item-225/227/228
+  pattern): NO manuscript payload, NO integration ordinal
+  consumed; ordinal 150 NOT consumed; the accepted counter stays 7
+  (ordinals 143-149); the SME scout is due after the next
+  integrated item (the ordinal-150 payload); the periodic 3(a)
+  full scan remains due at ordinal 153. NO PAYLOAD ACCEPTED - all
+  four reasons verified (the item-228 H2-relaxed class is absent
+  from the manuscript, reviewer grep-confirmed; the result is
+  partial by construction, matter channel only; the r1 disposition
+  is satisfied at proposal level once S5 applied; a coherent
+  future vehicle is recorded, R8-3). Trigger 1 NOT fired -
+  survival DISPROVEN, not proven; the pre-stated breakthrough
+  criterion (ledger ## 228) is not met. Not a trigger-2/M2-class
+  milestone either: the bounded no-go rules out no route the
+  manuscript currently keeps open; it IS a ledger-recordable
+  bounded no-go with the exact class above. No PRIOR-CLAIM-ERROR
+  (item-228 C-r/C-u intact; the Hermitian reading is a convention
+  addition recorded as a discrepancy, not a refutation of C-r
+  within its complexified convention). No blind second gatekeeper
+  (no BREAKTHROUGH / LABEL-CHANGE-PROPOSED / M1). No author
+  decision (the r1 RESEARCHER-DECISION was within researcher
+  scope and is resolved in Decisions Taken item 1).
+- Open: avenue-1 success-criterion adjudication (review-r2, as
+  requested): DISPROVEN within the matter channel - the "or
+  disprove" branch exercised for the C-r coefficient in both
+  reality conventions, within the class, on the K=0 slice, under
+  the mechanism input; settled NEITHER way at the full level - the
+  measure/ghost sector is now the only possible source of any
+  nonzero (d sigma)^2 content. Successor per derivation-first
+  (2026-11-20): avenue R8-1 - complete the FP measure/ghost sector
+  within the class (gauge-fix the a-gradient orbit; gauge-condition
+  Jacobian beyond the vacuum; ghost couplings to sigma and the
+  fluctuations; weights, w=-2 complex ghost pair, appH
+  L4836-4838; the full determinant's (d sigma)^2 content) - the
+  only avenue that can yield positive derivation-grade data for
+  the named Missing step, decisive either way; the two no-go
+  hypotheses a within-core route could relax are named (the
+  unfixed a-gradient orbit gauge sector; the mechanism-input
+  conditionality). Ranked: (2) full-level (unprojected)
+  Schur/residual analysis - clarifying, feeds (1), not decisive
+  alone; (3) integration vehicle when (1) completes - ONE minimal
+  conditional paragraph through the full generator/cert chain,
+  item-228 L335-343 anchor discipline, caveat set UPDATED: the
+  payload will record the bounded no-go (exact class) plus the
+  unresolved measure sector, NOT a surviving coefficient; (4)
+  recorded, not proposed while (1)-(2) are open: genuine kinetic
+  term for a (changes the hypothesis class; GATED on Problem A),
+  H3 non-pure-trace backgrounds, H4/H5; AV-4/given-metric
+  excluded outright. Transfer to any future F derivation that
+  survives the A-gating: the reality convention (R1), the
+  Goldstone-only coupling (R3), and the matter-channel
+  determination (R5) are part of the gauge-fixed specification the
+  Missing step names and any completed F computation must consume.
+  Missing step remainder: diffeomorphism/Lorentz-ghost operators,
+  weights, per-sector proper-time limits, the continuation, and
+  the finite-counterterm scheme. Item lineage: no dead passes this
+  item (both rounds completed in the foreground); the r1
+  gatekeeper's orphaned background orbit-constancy check was
+  declared non-load-bearing by the reviewer; review-r1.md was
+  saved from the delivered response with verbatim capture
+  provenance (scratch/orch229/interim-verdict-r1.md, capture pin
+  fbfce614...). Cadence: next integrated item = ordinal 150 ->
+  SME scout due after it; periodic 3(a) full scan at ordinal 153.
+  The frontier update is pending.
+## 230 - F.fp-measure-ghost-completion (Problem F) - 2026-12-16
+- Claim: the Problem-F chain-5 edge minted post-229 (avenue R8-1, the FP
+  measure/ghost completion - the only avenue that can yield positive
+  derivation-grade data for the named Missing step, decisive either way),
+  attempted over 1 round; the FP measure/ghost sector is computed and
+  settled at ZERO (d sigma)^2 content within the item-228 H2-relaxed
+  class, discharging no-go hypothesis (1): (M-formula) for the
+  manuscript's own condition K=(P-P^dag)/2=0 and Phi=rI+P, the FP
+  operator away from the vacuum is M[alpha] = ir alpha + (i/2)(alpha P +
+  P^dag alpha) = ir(1+L_P/r), algebraic, site-local, A_mu-blind, exact
+  to all orders in P; (spec) on the slice (P=H Hermitian) spec M =
+  i[r+(h_a+h_b)/2], det M = i^(n^2) prod[r+(h_a+h_b)/2], invertible iff
+  r+(h_a+h_b)/2 != 0 for all a,b; (gauge) K=0 fixes the gauge completely
+  as a LOCAL statement on the invertible open set (inverse-function-
+  theorem argument + independent damped-Newton check) - no residual
+  a-gradient freedom; the a-orbit is acted on by the same gauge group,
+  fixed locally by K=0 through the Phi sector, and its volume is divided
+  out by the ghost determinant; (Gaussian) the connection sector is
+  exactly Gaussian (W linear in a; degree <= 2; the a-a block Phi^dag
+  Phi is algebraic, no derivative of a; the degree-3 P-mixed leakage at
+  P != 0 recorded, dropped by the class's quadratic truncation);
+  (Jacobian) the field-redefinition Jacobian is constant and surjective
+  (no measure content); (weight) w=-2 and the normalisation M_mine =
+  iv M_appH with field-independent factor reproducing the recorded I_16;
+  and the headline - each of the FP-ghost, connection-block and measure
+  sectors carries ZERO one-loop LUV^2 (d sigma)^2 content, by a
+  mechanism-independent argument (derivative-free symbol =>
+  derivative-free log-determinant, appH L3716-3721) and
+  convention-insensitively (only the inherited matter channel is
+  convention-sensitive). Hence, within the class, the FULL one-loop
+  LUV^2 (d sigma)^2 content equals the item-229 matter-channel value: 0
+  (Hermitian) / 1/2 of the slice value (complexified), and the avenue-1
+  criterion is DISPROVEN at the full level. NO PAYLOAD; Problem F stays
+  OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL.
+- Rounds: 1. r1 ACCEPT WITH REQUIRED REVISIONS | none | none | first |
+  OPEN 0/3 - the central mathematics re-derived by the reviewer by hand
+  AND machine (independent scripts scratch/gk230/indep_check2-4.py,
+  different seeds/methods, no shared code: M-formula by central
+  difference; spectrum by power sums; determinant; singular-H det=0;
+  FD-Jacobian spectrum of the nonlinear slice map; damped-Newton gauge
+  completeness; degree <= 2 in a by finite differences with a cubic
+  injection caught); reproduction byte-identical (verify230_r1.py 117
+  pass / 0 fail / 29 controls, cmp clean; SUMMARY pass=117 fail=0
+  ctrl=29); payload_kit selftest PASS, 23 controls. Three MAJOR
+  evidence-record defects and seven MINOR, all corrected IN PASS at
+  review-save time by orchestrator byte surgery (item-226/228/229
+  precedent; snippets S1-S9 extracted programmatically from the saved
+  review's fenced blocks; every old-string count==1 asserted pre,
+  presence asserted post): F1 MAJOR vacuous CTRL-D1b (closed by the
+  text-only path, option b - the cubic-detection claim rests on D1a
+  plus the reviewer's injection demonstration, c_3 moves to 4.6e2; the
+  script is UNCHANGED); F2 MAJOR the described CTRL-B6b a->a+10^3*a
+  substitution does not exist in the code (M_of takes no a argument;
+  the A_mu-blindness claim rests on the a-free formula, G=K involving
+  only Phi (appH L4831), and B6a/E1c); F7 MAJOR residual false "scanned
+  to |p|=400" coverage claim (the only momentum-like test is D3b's
+  four-phase plane-wave independence; M's symbol carries no p by
+  construction); F3/F4/F6/F8/F9/F10 MINOR (future-payload anchor spec
+  rewritten per S4; E1b parenthetical scoped to the tested scales; R7
+  zero-mode wording; stale JOURNAL pin row; CTRL-A1a run-site; reason-
+  (ii) caveat). F5 MINOR (script comments) recorded for the next script
+  pass, changes no claim. S5's quoted PRE had been reflowed by the
+  reviewer (a soft line-wrap joined to one line); its PRE was
+  re-extracted from the proposal's actual bytes so the replacement is
+  byte-exact. proposal-r1.md PRE
+  80490b3f2ada26b5a5761a945d5b7050dae8b5b8 / 63879 B -> POST
+  48e4410b792cd517ea8247822e24f92d27dea0cb / 66979 B (+3100 B; 982 ->
+  1021 lines; PRE bytes preserved at
+  scratch/orch230/proposal-r1-PRE-80490b3f.md; verify scripts / outputs
+  / review untouched - text-only corrections). review-r1.md saved at
+  review-save time: sha1 f79f247c89c70ea4c740d998691bea827ecea9cb /
+  47561 B (VERDICT line first). Accepted WITHOUT a further round per
+  the verdict's disposition.
+- Disposition: recorded scoped result with the extended bounded no-go
+  (the item-225/227/228/229 pattern): NO manuscript payload, NO
+  integration ordinal consumed; ordinal 150 NOT consumed; the accepted
+  counter stays 7 (ordinals 143-149); the SME scout is due after the
+  next integrated item (the ordinal-150 payload); the periodic 3(a)
+  full scan remains due at ordinal 153. Bounded no-go, recorded with
+  its exact class and non-extension list (the reviewer's adjudication;
+  ledger-ASCII transliteration; LaTeX original at proposal-r1.md R8 and
+  the review's disposition): the extended no-go holds exactly within -
+  the item-228 H2-relaxed class (Presentation-B eq:Smicro + eq:V; flat
+  scaffold per ass:aux-metric; pure-trace background Phi-bar=(v+sigma)I
+  with A-bar=0; quadratic order in (P,a); internal connection integrated
+  exactly; one loop; proper-time regulator of the appH L4940-4945 form;
+  the recorded endomorphism-linear LUV^2 mechanism (appH L4947-4951) as
+  input) PLUS the K=0 slice gauge (the manuscript's Y/v=0 written for
+  rI, appH L4831) PLUS the compact-U(n) branch (U(4) at n=4, "a
+  different compact-symmetry model") PLUS the manuscript's own condition
+  G=K (Phi-only); on the slice P=H Hermitian for the spectral formulas.
+  It does NOT extend to: the composite-metric route / ass:emergent-op
+  (L4974-4979 untouched; outside H1/H4); diffeomorphism and local-
+  Lorentz ghost sectors and weights; proper-time limits, thresholds,
+  continuation, counterterm scheme; the SO(3,1)-compatible construction
+  (L4611-4616 / L4636); gauges beyond the slice; global gauge-orbit
+  statements (completeness is local); singular configurations
+  r+(h_a+h_b)/2=0; higher loops (H5); non-pure-trace backgrounds (H3);
+  curved scaffold (H4); the matter/ghost SPLIT (gauge-dependent - only
+  the total is asserted); and it does not relax the mechanism input (2)
+  - the matter-channel 0 (Hermitian) / 1/2 (complexified) verdict
+  remains conditional on item-229 FP3/FP4 plus that mechanism.
+  Hypothesis (1) (unfixed a-gradient orbit) is DISCHARGED within the
+  class; hypothesis (2) is carried, not relaxed; the ghost/a/measure
+  zeros are mechanism-independent. NO PAYLOAD ACCEPTED - correct;
+  reasons (i) and (iii) fully verified independently (appH L3716-3725 +
+  L4836-4843 verbatim; grep "dynamical auxiliary" count 0, "Schur
+  complement" once in an unrelated context); reason (ii)'s citations
+  verify but are weaker as presented (F10) - the decision rests on
+  reasons (i)+(iii) and the disproven criterion. The recorded
+  future-payload anchor spec was repaired per F3/S4 before reliance.
+  Trigger 1 NOT fired - the structural conclusion is already manuscript
+  content and survival is DISPROVEN, not proven; the pre-stated
+  breakthrough criterion (ledger ## 228 / item-229 review-r1) is not
+  met. NOT a trigger-2/M2-class milestone: the no-go rules out no route
+  the manuscript keeps open (appH L3722-3725 already excluded the
+  internal/Lorentz FP determinants from the kinetic sector sum; the
+  Missing step's diffeomorphism/Lorentz ghosts, weights, proper-time
+  limits, thresholds, continuation and counterterm scheme, the
+  ass:emergent-op discharge, the U(4)/SO(3,1) compatibility question
+  and the A_mu dynamics all remain open after this package) - exactly
+  the item-229 review-r2 precedent; it IS a ledger-recordable bounded
+  no-go. Triggers 3/4/5 not fired; no LABEL-CHANGE-PROPOSED; no
+  AUTHOR-DECISION; no RESEARCHER-DECISION (the corrections are exact);
+  no SME-CONSULT; no PRIOR-CLAIM-ERROR. No blind second gatekeeper (no
+  BREAKTHROUGH / LABEL-CHANGE-PROPOSED / M1).
+- Open: avenue-1 success-criterion standing: DISPROVEN at the full level
+  within the class (Hermitian reading; 1/2 complexified). Item-229's
+  "settled NEITHER way at full level" is resolved - the measure/ghost
+  sector is NOT the source of any nonzero (d sigma)^2 content. The
+  criterion can now be met only by widening the class (a different
+  research question), not as an avenue-1 re-run. Successor per
+  derivation-first (2026-11-20): avenue R10.1 - discharging
+  ass:emergent-op (sub-step (b) only; the manuscript's own named missing
+  step, appH L5092-5095; A-gated) - with the R10.1 caveat recorded
+  verbatim (sub-step (a), the conditional composite-metric coefficient
+  appH L4974-4979, is ALREADY manuscript content and must not be
+  re-proposed as a derivation; the plausible near-term outcome may be a
+  bounded no-go inside the class of appH L5077-5088, whose hypothesis
+  list is then the relaxation menu - a no-go is a fork, not a stop).
+  Avenue R10.2 (full-level unprojected Schur/residual analysis) stays
+  open as clarifying, now partly redundant (the measure sector is
+  settled; only whether the degree-2 projection lost a carrier
+  remains). Recorded, not proposed while R10.1/R10.2 are open: genuine
+  kinetic term for a (changes the class; A-gated), H3 non-pure-trace
+  backgrounds, H4 non-flat scaffold, H5 higher loops; AV-4/given-metric
+  excluded outright. Missing step remainder: diffeomorphism-ghost and
+  local-Lorentz-ghost operators and weights (appH L3733-3735: the
+  diffeomorphism ghost is a supplied IR input), per-sector proper-time
+  limits, threshold functions, the continuation, and the finite-
+  counterterm scheme; then the weighted a_1 and curvature-linear a_2
+  contributions. Item lineage: no dead passes this item (the single
+  round completed in the foreground; the reviewer left no orphaned
+  background work). review-r1.md saved verbatim from the delivered
+  response (scratch/orch230/extract_review.py; the task .output file
+  was 0 B). Cadence: next integrated item = ordinal 150 -> SME scout
+  due after it; periodic 3(a) full scan at ordinal 153. The frontier
+  update is pending.

@@ -1,0 +1,143 @@
+
+== A. gauge law, orbit of Phibar, sigma-inertness ==
+  PASS  A1a-n2 expm(i t alpha) = Taylor series to O(t^4) dev 2.31e-10 (elementwise exp deviates by 1.00e+00)
+  PASS  CTRL-A1a elementwise np.exp is NOT the matrix exponential 
+  PASS  A1b-n2 gauge law da = d alpha + i[alpha,a] (lattice derivative) dev 4.92e-06
+  PASS  CTRL-A1b-n2 opposite commutator sign fails 
+  PASS  CTRL-A1b-n2 inhomogeneous term alone (d alpha) fails 
+  PASS  A2a-n2 orbit delta P = i r alpha + i alpha P dev 2.53e-05
+  PASS  A2a2-n2 exact P(U) = r(U-1) + U P 
+  PASS  CTRL-A2b-n2 'Phibar preserved' (delta P = i alpha P only) fails 
+  PASS  A3a-n2 delta Phi(P=0) anti-Hermitian => sigma inert at linear order herm-part max 0.00e+00
+  PASS  A3b-n2 sigma NOT exactly gauge-invariant (herm part i[alpha,P]/2) max 5.116e+00 (recorded limitation)
+  PASS  A1a-n3 expm(i t alpha) = Taylor series to O(t^4) dev 2.99e-08 (elementwise exp deviates by 1.00e+00)
+  PASS  CTRL-A1a elementwise np.exp is NOT the matrix exponential 
+  PASS  A1b-n3 gauge law da = d alpha + i[alpha,a] (lattice derivative) dev 2.98e-05
+  PASS  CTRL-A1b-n3 opposite commutator sign fails 
+  PASS  CTRL-A1b-n3 inhomogeneous term alone (d alpha) fails 
+  PASS  A2a-n3 orbit delta P = i r alpha + i alpha P dev 1.78e-04
+  PASS  A2a2-n3 exact P(U) = r(U-1) + U P 
+  PASS  CTRL-A2b-n3 'Phibar preserved' (delta P = i alpha P only) fails 
+  PASS  A3a-n3 delta Phi(P=0) anti-Hermitian => sigma inert at linear order herm-part max 0.00e+00
+  PASS  A3b-n3 sigma NOT exactly gauge-invariant (herm part i[alpha,P]/2) max 1.652e+01 (recorded limitation)
+  [A] orbit of Phibar=rI is {rU}; sigma inert at linear order only (R-k stands;
+      exact invariance NOT claimed -- A3b records the degree-1 leakage).
+
+== B. Faddeev-Popov operator of G = K (exact, all orders in P) ==
+  PASS  B1a-n2 M = i r a + (i/2)(aP + P^dag a) [finite diff of nonlinear map] max dev 5.54e-10
+  PASS  CTRL-B1b-n2 background-only M = i r alpha fails off-vacuum dev 9.86e+00
+  PASS  B2a-n2 M[alpha] anti-Hermitian (Hermitian alpha) max 4.44e-16
+  PASS  B2b-n2 P=0 operator = i r * identity on the Lie algebra (FP5a / appH I_16) dev 1.27e-09
+  PASS  CTRL-B2c-n2 'M = i r * matrix identity' (wrong object) fails 
+  PASS  B3a-n2 M = i r (1 + L_P/r), L_P(X) = (XP + P^dag X)/2 
+  PASS  B4a-n2 lattice: M at every site = pointwise formula 
+  PASS  B4b-n2 M_j invariant under a 1e6 perturbation at a neighbour site max dev 0.00e+00
+  PASS  CTRL-B4c-n2 derivative gauge condition IS non-local (control fires) non-local part max 3.288e+01
+  PASS  B4d-n2 G=K operator equals the local formula on the lattice dev 1.56e-09
+  PASS  B5a-n2 M blind to a (re-evaluation identical) 
+  PASS  B6a-n2 a-orbit direction = d alpha + i[alpha,a] (derivative-bearing) dev 1.12e-06
+  PASS  CTRL-B6b-n2 a-orbit NOT seen by G=K (M unchanged under a -> a + 1e3 a) 
+  PASS  B1a-n3 M = i r a + (i/2)(aP + P^dag a) [finite diff of nonlinear map] max dev 2.31e-08
+  PASS  CTRL-B1b-n3 background-only M = i r alpha fails off-vacuum dev 2.36e+01
+  PASS  B2a-n3 M[alpha] anti-Hermitian (Hermitian alpha) max 1.78e-15
+  PASS  B2b-n3 P=0 operator = i r * identity on the Lie algebra (FP5a / appH I_16) dev 1.12e-08
+  PASS  CTRL-B2c-n3 'M = i r * matrix identity' (wrong object) fails 
+  PASS  B3a-n3 M = i r (1 + L_P/r), L_P(X) = (XP + P^dag X)/2 
+  PASS  B4a-n3 lattice: M at every site = pointwise formula 
+  PASS  B4b-n3 M_j invariant under a 1e6 perturbation at a neighbour site max dev 0.00e+00
+  PASS  CTRL-B4c-n3 derivative gauge condition IS non-local (control fires) non-local part max 5.360e+01
+  PASS  B4d-n3 G=K operator equals the local formula on the lattice dev 4.37e-08
+  PASS  B5a-n3 M blind to a (re-evaluation identical) 
+  PASS  B6a-n3 a-orbit direction = d alpha + i[alpha,a] (derivative-bearing) dev 7.94e-05
+  PASS  CTRL-B6b-n3 a-orbit NOT seen by G=K (M unchanged under a -> a + 1e3 a) 
+  PASS  B1a-n4 M = i r a + (i/2)(aP + P^dag a) [finite diff of nonlinear map] max dev 5.84e-08
+  PASS  CTRL-B1b-n4 background-only M = i r alpha fails off-vacuum dev 5.02e+01
+  PASS  B2a-n4 M[alpha] anti-Hermitian (Hermitian alpha) max 0.00e+00
+  PASS  B2b-n4 P=0 operator = i r * identity on the Lie algebra (FP5a / appH I_16) dev 1.41e-08
+  PASS  CTRL-B2c-n4 'M = i r * matrix identity' (wrong object) fails 
+  PASS  B3a-n4 M = i r (1 + L_P/r), L_P(X) = (XP + P^dag X)/2 
+  PASS  B4a-n4 lattice: M at every site = pointwise formula 
+  PASS  B4b-n4 M_j invariant under a 1e6 perturbation at a neighbour site max dev 0.00e+00
+  PASS  CTRL-B4c-n4 derivative gauge condition IS non-local (control fires) non-local part max 9.402e+01
+  PASS  B4d-n4 G=K operator equals the local formula on the lattice dev 4.20e-08
+  PASS  B5a-n4 M blind to a (re-evaluation identical) 
+  PASS  B6a-n4 a-orbit direction = d alpha + i[alpha,a] (derivative-bearing) dev 7.67e-05
+  PASS  CTRL-B6b-n4 a-orbit NOT seen by G=K (M unchanged under a -> a + 1e3 a) 
+  [B] M[alpha] = i r alpha + (i/2)(alpha P + P^dag alpha) = i r (1 + L_P/r):
+      exact, algebraic (local), a-independent.  Beyond-vacuum content = L_P term.
+
+== C. FP determinant: spectrum, sigma-dependence, (d sigma)^2 content ==
+  PASS  C1a-n2 spec(M) = i[r+(h_a+h_b)/2] (eigenvectors v_a v_b^dag) max dev 0.00e+00
+  PASS  C1b-n2 M[v_a v_b^dag] = i[r+(h_a+h_b)/2] v_a v_b^dag max dev 1.78e-15
+  PASS  C2a-n2 det M = i^{n^2} * prod[r+(h_a+h_b)/2] dev 1.14e-13
+  PASS  C2b-n2 ln|det M| = sum_ab ln|r+(h_a+h_b)/2| 
+  PASS  C3a-n2 lattice: M at every site = pointwise formula 
+  PASS  C3b-n2 M_j invariant under 1e6 neighbour perturbation (multiplication op) max dev 0.00e+00
+  PASS  CTRL-C3c-n2 derivative gauge condition IS non-local (control fires) non-local part max 8.721e+01
+  PASS  C3d-n2 det factorises over sites: every site determinant finite and nonzero (no momentum mixing) min |det| = 3.871e+02
+  PASS  C4a-n2 d(ln|det M|)/dsigma algebraic d1=1.179114 pred=1.179114
+  PASS  C4b-n2 d2(ln|det M|)/dsigma^2 algebraic d2=-1.298686 pred=-1.298690
+  PASS  C4c-n2 sigma enters only through r (algebraic, no ds) 
+  PASS  CTRL-C5a-n2 singular M detected (det = 0) -- control fires |det| = 0.00e+00
+  PASS  C5b-n2 generic M invertible 
+  PASS  C6a-n2 P=0: |det M| = r^{n^2} (FP5b) 
+  PASS  C7a-n2 tr L_P = n Re Tr P tr L_P = -5.121561, n Re Tr P = -5.121561
+  PASS  C1a-n3 spec(M) = i[r+(h_a+h_b)/2] (eigenvectors v_a v_b^dag) max dev 0.00e+00
+  PASS  C1b-n3 M[v_a v_b^dag] = i[r+(h_a+h_b)/2] v_a v_b^dag max dev 8.88e-16
+  PASS  C2a-n3 det M = i^{n^2} * prod[r+(h_a+h_b)/2] dev 8.19e-12
+  PASS  C2b-n3 ln|det M| = sum_ab ln|r+(h_a+h_b)/2| 
+  PASS  C3a-n3 lattice: M at every site = pointwise formula 
+  PASS  C3b-n3 M_j invariant under 1e6 neighbour perturbation (multiplication op) max dev 0.00e+00
+  PASS  CTRL-C3c-n3 derivative gauge condition IS non-local (control fires) non-local part max 6.902e+01
+  PASS  C3d-n3 det factorises over sites: every site determinant finite and nonzero (no momentum mixing) min |det| = 1.606e+04
+  PASS  C4a-n3 d(ln|det M|)/dsigma algebraic d1=1.992774 pred=1.992774
+  PASS  C4b-n3 d2(ln|det M|)/dsigma^2 algebraic d2=-0.533955 pred=-0.533953
+  PASS  C4c-n3 sigma enters only through r (algebraic, no ds) 
+  PASS  CTRL-C5a-n3 singular M detected (det = 0) -- control fires |det| = 0.00e+00
+  PASS  C5b-n3 generic M invertible 
+  PASS  C6a-n3 P=0: |det M| = r^{n^2} (FP5b) 
+  PASS  C7a-n3 tr L_P = n Re Tr P tr L_P = 19.353362, n Re Tr P = 19.353362
+  [C] ln det M = sum_ab ln[r + (h_a+h_b)/2] + phase: ALGEBRAIC in (sigma, H).
+      M is a multiplication operator => its symbol carries no momentum =>
+      ln det M contains NO (d sigma)^2 and NO LUV^2 term at any order.
+
+== D. a-sector: exact Gaussianity and the algebraic block ==
+  PASS  D1a-n3 Q(a) exactly quadratic in a: c4, c3 coefficients vanish c4=-9.59e-14 c3=-1.24e-12
+  PASS  CTRL-D1b-n3 a cubic a-vertex WOULD be caught by the degree-4 fit 
+  PASS  D2a-n3 a-a block (P=0) = r^2 Tr(a a) (Hermitian a: Tr(a^dag a) = Tr(a^2)) quad=707.715921 pred=707.715921
+  PASS  CTRL-D2b-n3 a wrong a-a coefficient (r^2 Tr(a)Tr(a)) is rejected 
+  PASS  D2c-n3 at P != 0 the a^2 coefficient exceeds r^2 Tr(a^2) (degree-3 vertices dropped by the truncation) quadP=8164.6314 > pred=707.7159
+  PASS  D3a-n3 a-block log-det is algebraic in r (= 8n^2 ln r), no ds d=27.692308 pred=27.692308
+  PASS  D3b-n3 a-block coefficient independent of the plane-wave phase (no principal symbol, no p^2) spread 2.27e-13
+  [D] W = D Phi is LINEAR in a, so Tr(W^dag W) is exactly quadratic in a:
+      the a-integral is exactly Gaussian; its block r^2*1 is algebraic in r.
+
+== E. assembly: cross-section, weights, and the (d sigma)^2 verdict ==
+  PASS  E1a-n2 slice point has K = 0 
+  PASS  E1b-n2 orbit leaves the slice for every alpha != 0 (cross-section) max |K| off-slice = 2.043e+00
+  PASS  E1c-n2 connection moves under the gauge orbit (a-sector is gauge) max |delta a| = 8.427e+00
+  PASS  E2a-n2 ghost sector at the vacuum = -Tr ln M = -n^2(ln r + i pi/2) dev 0.00e+00
+  PASS  E2b-n2 the vacuum ghost contribution is sigma-independent up to n^2 ln r (algebraic, no ds) 
+  PASS  E3a-n2 lattice FP operator is exactly block diagonal by SITE (multiplication operator: no momentum / neighbour mixing) max inter-site element 0.00e+00
+  PASS  E3b-n2 ln|det| factorises over sites (sum of algebraic site terms) dev 3.55e-14
+  PASS  CTRL-E3c-n2 a SITE-value change does move the block (control fires) 
+  PASS  E1a-n3 slice point has K = 0 
+  PASS  E1b-n3 orbit leaves the slice for every alpha != 0 (cross-section) max |K| off-slice = 3.527e+00
+  PASS  E1c-n3 connection moves under the gauge orbit (a-sector is gauge) max |delta a| = 1.355e+00
+  PASS  E2a-n3 ghost sector at the vacuum = -Tr ln M = -n^2(ln r + i pi/2) dev 0.00e+00
+  PASS  E2b-n3 the vacuum ghost contribution is sigma-independent up to n^2 ln r (algebraic, no ds) 
+  PASS  E3a-n3 lattice FP operator is exactly block diagonal by SITE (multiplication operator: no momentum / neighbour mixing) max inter-site element 0.00e+00
+  PASS  E3b-n3 ln|det| factorises over sites (sum of algebraic site terms) dev 1.56e-13
+  PASS  CTRL-E3c-n3 a SITE-value change does move the block (control fires) 
+  PASS  E4a field-redefinition Jacobian is constant (linear change of variables) max dev 6.66e-10
+  PASS  E4b Jacobian has full rank 2n^2 (no zero mode from the redefinition) 
+  PASS  E5a-n4 M_mine/(i v) at the vacuum = identity on the Lie algebra (appH I_16) dev 1.03e-08
+  PASS  CTRL-E5b-n4 the unnormalised M_mine = i v * 1 is NOT I_16 (control fires) 
+  PASS  E5c-n4 normalisation shifts ln|det M| by the constant n^2 ln v (field-independent, so it carries no (d sigma)^2) shift 8.490052, n^2 ln v = 8.490052
+  [E] The gauge condition K = 0 fixes the gauge completely (E1): the
+      a-gradient orbit is not left unfixed.  Ghost weight w = -2 gives
+      -Tr ln M (E2).  The operator agrees with the manuscript's I_16 at the
+      vacuum up to the field-independent factor i v (E5).  Ghost and a-block
+      (d sigma)^2 coefficients are both 0.
+
+SUMMARY pass=117 fail=0 ctrl=29

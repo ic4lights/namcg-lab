@@ -1,0 +1,31 @@
+=== E1: the angular class (p0/S, 0, 0, 0) - a full-system solution outside span{r}(+)G ===
+PASS E1 the angular profile (p0/S,0,0,0) satisfies ALL 81 Method-A residuals identically on S>0 (0 nonzero of 81)
+PASS E1-b the angular profile is closed: all 6 dal components vanish (d varpi = 0 as a 2-form)
+PASS E1-c dtheta = (x1 dx2 - x2 dx1)/S is a closed 1-form on S>0 (all components of d dtheta vanish)
+PASS E1-d the angular profile lies outside span{r} (+) G: A = p0/S is non-constant (d_3 A = 0 but d_S A = -p0/S^2 != 0) while every element of span{r} (+) G has A constant
+=== E2: the recorded teeth (x^3/S, 0, 0, 0) are NOT full-system solutions ===
+PASS E2 the teeth satisfy all 64 coupling residuals and delta-rho on S>0 (the recorded teeth; 0 nonzero coupling, 0 nonzero drho)
+PASS E2-b the teeth VIOLATE the metric conditions: the nonzero metric residuals are ['met03', 'met13', 'met30', 'met31']
+PASS E2-c the violated metric component dG[0,3] of the teeth has a nonzero ODD part in x2 (the (0,3) condition dG[0,3] = +dG[0,3](sigma x) requires purely even): the violation is a genuine parity obstruction, odd_part = -t1**2*t2*x2/(x1**2 + x2**2)
+PASS E2-d the (0,3) metric residual of the teeth is nonzero (the violation is real)
+=== E3: the general A-channel family A = p(x3,x4)/S, C=B3=B4=0 ===
+PASS E3 the 81-residual system on A = p/S (p deg <= 2) has nullity 1 (expected 1: the angular class p = const)
+PASS E3-b the null direction is exactly p = const (the angular class): the null vector is proportional to the constant-monomial coefficient only (v = [1, 0, 0, 0, 0, 0])
+PASS E3-c the teeth direction p = x3 is NOT a solution of the 81-residual system (a positive control: the metric conditions genuinely bite on the analytic teeth)
+=== E3-d: the metric conditions force p = const for GENERAL smooth p(x3,x4) ===
+PASS E3-d the four metric residuals of A = p/S are exactly met02 = 2 t1^2 t2 x2 d_4 p / S, met03 = -2 t1^2 t2 x2 d_3 p / S, met12 = -2 t1^2 t2 x1 d_4 p / S, met13 = 2 t1^2 t2 x1 d_3 p / S (all four identity checks pass)
+PASS E3-e the coefficients 2 t1^2 t2 x2 / S and 2 t1^2 t2 x1 / S are nonzero off the slices x2=0, x1=0 (the forcing is genuine, not vacuous)
+PASS E3-f hence for general smooth p the metric conditions force d_3 p = d_4 p = 0, so p = const on each connected component: the A-channel full-system solutions with a 1/S pole are exactly the angular class (a pointwise classification, not a degree-truncation artifact)
+=== E4: the replacement hypothesis H_SA and the chain ===
+PASS E4 the chain output S*A = p(x3,x4) + S*q0 has limit p(x3,x4) as S->0+; H_SA (limit 0) forces p = 0 and then A = q0 is constant (the regularity step is replaced by this limit step)
+PASS E4-b under H_SA (A = q0 const) the difference from lambda*r has all dal components zero under the solution-set constraints (it is a closed-gauge mode): the item-224 decomposition algebra goes through with the regularity step replaced by H_SA
+PASS E4-c the A-component of the difference vanishes (Ap = 0), so the difference is in G (A = 0)
+=== E5: positive controls ===
+PASS E5 the a-family member a=1/2 leaves 2 nonzero coupling residuals (the recorded uniqueness of a=1 among the sampled exponents; control fires on a != 1)
+PASS E5 the a-family member a=2 leaves 2 nonzero coupling residuals (the recorded uniqueness of a=1 among the sampled exponents; control fires on a != 1)
+PASS E5-b the profile A = p0/S + x3 (S*A -> p0 != 0: H_SA fails) is NOT a full-system solution (7 nonzero residuals of 81): H_SA is genuinely consumed by the chain
+PASS E5-c the constant relative rescaling r satisfies all 81 residuals (the system is not vacuous; the recorded solution)
+=== E6: the angular class is non-exact (the structural reason for the no-go) ===
+PASS E6 the loop integral of dtheta around the axis is 2*pi != 0 (so dtheta is closed but NOT exact on the chart minus the axis: the angular class is a genuine cohomology residue)
+PASS E6-b control: the loop integral of an exact form d(sin t) is 0 (the test has teeth)
+ALL PASS

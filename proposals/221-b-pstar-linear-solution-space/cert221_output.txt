@@ -1,0 +1,23 @@
+compile certificate (cert221): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+87f99f94a9e999e3207dff3d25b769873598bcf2 chapters/appH-microscopic-proofs.tex (1340307 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 573 pages, 4082237 bytes
+probe 'The solution space of the linear': 1
+probe 'null space is the direct sum': 1
+probe 'constant relative rescalings of the two blocks': 1
+probe 'the scalar, connection and ghost operators are all': 2
+probe 'ghost conditions add no independent condition': 1
+probe 'constant by regularity': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+present-control 'do not determine the full solution space': 1
+present-control 'sign-reversed on mixed components': 1
+absent-probe 'the researcher computes the null space': 0
+absent-probe 'this package derives the solution space': 0
+scratch trees removed: True
+CERT221 PASS
+CERT_EXIT=0

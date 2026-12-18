@@ -1,0 +1,59 @@
+==========================================================================
+Section G   FULL-W extraction: the complete quadratic form in (P, a)
+==========================================================================
+PASS       G1  a-block = r^2 Tr(a^dag a) with the FULL W: UNCHANGED from r1 (C-c survives)  | the -i*a*P term is cubic/quartic in a; the quadratic a-block is untouched
+PASS       G1b the a-block carries NO derivative and NO curvature (B2b survives)  | O_a = (v+sigma)^2 * 1: algebraic, no principal symbol (C-f unaffected by B2)
+PASS       G2a the (eps=1, dl=1) coefficient equals B1 = -i r Tr(dP^dag a) + h.c.  | B1 ~ r: ONE power of Phibar (r1 C-d, restricted to B1)
+PASS       G2b the (eps=1, pi=1) coefficient equals B2 = -i ds Tr(aP) + i ds Tr(aP)^*  | B2 ~ ds = d(sigma): ZERO powers of Phibar -- the vertex r1 dropped
+  quadratic-order a-mixing classes (eps, pi, dl) present: [(1, 0, 1), (1, 1, 0), (2, 0, 0)]
+PASS       G2c EXHAUSTIVE: the only quadratic-order a-mixing classes are (1,0,1), (1,1,0), (2,0,0)  | no further a-mixing vertex exists at quadratic order in (P, a)
+PASS       G2d B2 carries ZERO powers of r = v + sigma  | B2 ~ (d sigma) Im Tr(aP): NO Phi-bar vertex -- this is what r1 Wsc omitted
+CTRL-FIRED  G-CTRL1  the r1 truncated model Wsc_r1 = dl*(dsI+dP) - i r eps a has NO B2  | DETECTS the r1 truncation: Wsc_r1 contains no P, so its B2 vanishes identically
+CTRL-FIRED  G-CTRL2  the degree count is SENSITIVE to the r-power of B2 (r*B2 != B2 in degree)  | if B2 carried r the r1 cancellation argument would not see the r^{-2} channel
+
+==========================================================================
+Section H   the FULL Schur complement and its sigma-dependence
+==========================================================================
+PASS       H1  the r1 truncated Schur B1^2/O_a ~ c_B^2/c_A is v- and sigma-independent  | C-d/C-e survive RESTRICTED to the B1 subsector (the r1 result, correctly scoped)
+PASS       H2  the FULL Schur (B1+B2)^2/O_a DEPENDS on sigma (r1 B4 would FAIL with full W)  | the r1 truncation was load-bearing: with full W, diff(schur,sigma) != 0
+PASS       H3a B1^2/O_a channel is r^0 (the surviving cancellation)  | c_B^2/c_A: condensate cancels (r1 C-e for B1)
+PASS       H3b the 2*B1B2/O_a cross channel is r^{-1}  | B1 ~ r, B2 ~ ds (no r), O_a ~ r^2 -> ds/r
+PASS       H3c the B2^2/O_a channel is r^{-2}  | B2 has NO r factor -> ds^2/r^2: the new sigma-dependence r1 missed
+CTRL-FIRED  H-CTRL1  a B2 WITH one power of r would kill the r^{-2} channel (control)  | if B2 ~ r*ds the channel would be r^0 and the new term would not appear
+CTRL-FIRED  H-CTRL2  dropping the B2^2 channel would hide the sigma-dependence (control)  | B1-only is sigma-free; the cross term alone already breaks it
+
+PASS       H4a completing the square: S2|B2 = r^2*(shifted)^2 + residual (exact identity)  | the a-integration leaves the residual -(ds^2/r^2)*Tr(P^dag P)
+PASS       H4b the residual equals -(ds^2/r^2)*Tr(P^dag P): an ENDOMORPHISM (no d phi)  | delta-O = -(ds^2/r^2)*1 on the phi-operator: a phi-mass insertion, not a derivative term
+PASS       H4c the endomorphism kernel a_ker = (ds^2/r^2)*1 is >= 0 with tr a_ker = 32 a_ker > 0  | a_ker = B2^dag O_a^{-1} B2 / ds^2 = 1/r^2 >= 0; over 32 real phi components tr = 32/r^2 > 0
+
+==========================================================================
+Section I   the LUV^2 coefficient shift and the sigma=0 match
+==========================================================================
+  delta-W (LUV^2 coefficient shift) = -Lambda**2*ds**2/(pi**2*(sigma + v)**2)
+PASS       I1  the H2-relaxed action GAINS delta-W = -LUV^2 (d sigma)^2/(pi^2 r^2)  | a genuine LUV^2 (d sigma)^2-type term with condensate derivative -- REVERSES r1 C-g/C-h
+PASS       I2  at sigma=0 the new term EQUALS the recorded induced term at N_0=32  | -LUV^2(ds)^2/(pi^2 v^2) == -32 LUV^2(ds)^2/(32 pi^2 v^2): the 192/6=32 arithmetic
+PASS       I3  the new coefficient is -LUV^2/(pi^2 (v+sigma)^2), NOT the constant -LUV^2/(pi^2 v^2)  | agrees with the recorded induced coefficient ONLY at sigma=0; deviates at O(sigma/v)
+PASS       I4  the coefficient runs as -LUV^2/(pi^2 v^2)*(1 - 2 sigma/v + 3 sigma^2/v^2 + ...)  | the running is the honest caveat -- NOT a constant-coefficient induced EH term
+  coefficient series in sigma: -3*sigma**2/(pi**2*v**4) + 2*sigma/(pi**2*v**3) - 1/(pi**2*v**2)
+CTRL-FIRED  I-CTRL1  using N_0 != 32 would break the sigma=0 match (control)  | the match is specific to N_0 = 32 (the 32 real components)
+CTRL-FIRED  I-CTRL2  a constant-coefficient reading would be wrong (control)  | the coefficient genuinely runs with sigma: not the constant induced EH term
+
+==========================================================================
+Section J   gauge-variation of the B2 vertex (the open gauge question)
+==========================================================================
+PASS       J1  the B2 vertex Tr(aP) is gauge-variant: Tr((a+c*1)P) - Tr(aP) = c*Tr(P) != 0  | the B2 channel is gauge-dependent; a gauge-invariant completion may cancel or shift it
+CTRL-FIRED  J-CTRL1  assuming Tr(aP) gauge-invariant would be wrong (control)  | the inhomogeneous gauge piece shifts the B2 vertex: the gauge question is real
+  J2 (structural): pure-trace slice breaks the gauge symmetry completely
+     (stabilizer of r*I trivial); gauge-invariant completion is the #1 open step.
+
+==========================================================================
+Section K   parameter-range coverage and counterexample teeth
+==========================================================================
+PASS       K1  the running coefficient matches the recorded induced term at sigma=0 and differs at sigma!=0, over the range  | 0 failures; match is at sigma=0 only, running elsewhere
+PASS       K2  the FULL Schur sigma-derivative is nonzero over the range (r1 B4 fails throughout)  | 0 failures; the r1 truncation was load-bearing at every tested (v, sigma)
+CTRL-FIRED  K-CTRL1  assuming the match holds at sigma != 0 would be detected  | at sigma/v = 0.3 the running coefficient differs from the constant one
+CTRL-FIRED  K-CTRL2  assuming sigma-independence of the full Schur would be detected  | the B2^2 channel carries r^{-2}: sigma-dependence is unavoidable with full W
+
+==========================================================================
+SUMMARY   pass=21  fail=0  controls fired=9
+==========================================================================

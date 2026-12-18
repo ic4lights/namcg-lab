@@ -1,0 +1,42 @@
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:Osterwalder-Schrader reconstruction
+CTRL-token FIRED with the regularity hypothesis
+CTRL-token FIRED not restated here as new facts
+CTRL-overclaim-without-regularity FIRED
+CTRL-overclaim-arbitrary-profiles FIRED
+PRE   sha1 1851ca8cbc1c96be79f3a033964c0fc5c5a8a167  1347220 B
+INS   sha1 4d7206d308eabbd65ebc3ae5781c79deb404cfb0  3269 B  CRLF=10
+POST  sha1 d39752ea2e28b887f800e1f73129dc4c80562bcf  1350461 B
+anchor PRE line 2763, POST line 2773
+payload POST lines 2763-2772
+PRE  sha1 1851ca8cbc1c96be79f3a033964c0fc5c5a8a167  1347220 B
+POST sha1 d39752ea2e28b887f800e1f73129dc4c80562bcf  1350461 B  (written to appH-spliced-r3.tex)
+INS  sha1 4d7206d308eabbd65ebc3ae5781c79deb404cfb0  3269 B
+OLD_A->NEW_A delta -23 B; OLD_B->NEW_B delta -5 B
+PRE  CRLF 6759 bare-LF 0 BOM False
+POST CRLF 6769 bare-LF 0
+status exact-sentence count PRE 20 -> POST 21
+byte accounting: POST 1350461 = PRE 1347220 + INS 3269 + (-23) + (-5)
+SPlice224_r3 OK

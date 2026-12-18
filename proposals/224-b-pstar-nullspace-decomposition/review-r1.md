@@ -1,0 +1,41 @@
+VERDICT: ACCEPT WITH REQUIRED REVISIONS | MILESTONE: none | FLAGS: RESEARCHER-DECISION | PROGRESS: first | OPEN: 0/2
+
+JOURNALS AND OUTPUTS (all under C:\Users\redgi\Projects\namcg-lab@gpu\scratch\gk224-scan\)
+- stage1.md — 80d4439a1e4b09777e8d1d84f20e1ca7f6e21e71, 20,843 B (main review + Pass A journal header: pins, source reading, re-runs, byte probes, hand re-derivations, E4 probe, findings F1-F4, adjudications Q1-Q5, verdict direction)
+- passA.md — 881954b106795657ae29b2c291e26ec045e199f7, 29,769 B (29/29 non-appH files in full, per-file results, RESULT line, B1/B2 spot-check requests)
+- gk-reconstruct-r1-out.txt — 91b20c279c5cba9f9c07b5f9439f9f92261803a1, 2,058 B
+- gk-e4probe-r1-out.txt — b5b1316b08c4c37229a59f1c4c0672d7ee8017de, 3,706 B
+- gk-cert-r1-out.txt — 22ba91d54d49f3da621dde0f5e3dd30c6b8462e2, 2,277 B
+- gk-verify-r1-out.txt — 316afe070ad0cc697be792f48b5fa5549f5ece20, 2,200 B
+- gk-explore-r1-out.txt — a98d9bfca324e57489132743c483cca4380b682a, 5,725 B
+- gk-selftest-r1.txt — 8c49bb3d89acdafe15a6d139cbf9d7133a9e29b7, 80 B
+
+REPRODUCTION-PACK CHECKLIST (exact counts)
+- Kit selftest: PASS, 23 positive controls, all fired.
+- verify_decomposition.py re-run: ALL PASS, output identical to saved verify_run_r1.txt (316afe07...).
+- explore_decomposition.py re-run: ALL PASS in 63.2 s; identical to saved output except timing lines; nullities 10/20/35/56/84 and gauge-dims reproduced.
+- Splice verified WITHOUT re-running splice224_r1.py: independent reconstruction (gk-reconstruct-r1.py) forward byte-identical to appH-spliced-r1.tex (db4e009fe9b37e8a6cd9fd5ca269fe542d94dbf5, 1,350,366 B) and reverse round-trip byte-identical to PRE appH (1851ca8c..., 1,347,220 B); INS payload 3,174 B CRLF sha ea05eb5b...; deltas -23 B / -5 B; status 20 to 21; anchor PRE L2763 to POST L2773; all GuardConfig token counts and overclaim-teeth confirmed.
+- cert224_r1.py re-run into fresh out-of-repo dir C:/Users/redgi/gk224r1-cert/: PASS rc=[0,0,0,0]; 10/10 NEW probes present x1; 3/3 CTRL x1; 6/6 ABSENT x0 with injection teeth fired; 0 undefined/multiply-defined refs; 0 Overfull hbox above 2pt (max 0.000pt); 575 pp; git diff --check clean; output line-identical (37/37) to saved cert_run_r1.txt.
+- E4 bounded-negative probe (my own, gk-e4probe-r1.py): P1 12/12 random reduced-set trials give ALL 16 metric residuals zero at symbolic and rational theta; P2 teeth fire on non-reduced profiles (4+4 nonzero); P3 4/4 mixed-dal identities x 6 trials exact; P4 4/4 dG diagonal structures with sigma-invariant entries; P5 r-profile 0 nonzero. The recorded bounded negative "16 metric residuals automatic on reduced set" is FALSE as a claim about the researcher's 8-of-16 nonzero trials: within the framework class all 16 vanish, matching their own dG structure. Their comment block is internally inconsistent; the E4 code that produced the artifact was deleted, cause not identifiable.
+
+FINDINGS (stage 1)
+- F1 MAJOR (proposal-internal, payload unaffected): recorded E4 bounded negative false; sub-claim "16 metric residuals automatic on reduced set R1..R4=0" TRUE within the framework class; correction required in proposal text only; must NOT propagate to ledger/frontier.
+- F2 MAJOR (payload wording): payload L5 attributes d=2,3,4 and nullities 20/35/56 to the solution-space paragraph, which records d=2,3 structure only (no nullity numbers, no d=4; those exist only in ledger/frontier). Two corrected variants drafted in stage1.md preserving token 'not restated here as new facts' x1 and the cert probe: variant A ("...the nullities C(d+4,3)=20, 35 and 56 at d=2,3,4 are arithmetic consequences of the formula...") and variant B ("...the nullities 20, 35 and 56 of the formula at d=2,3,4 are not restated here as new facts."). Variant choice is a RESEARCHER-DECISION; splice+cert must re-run with corrected payload bytes.
+- F3 MINOR: cert224_r1.py comment byte offsets stale (767499/767657 vs current 767510/767668; 11-byte shift from the delta change); count-2 justification unaffected.
+- F4 NOTE: "two metric conditions" (appH L2730/2733/2737) vs "81 residuals" are consistent (abstract description vs 1+16+64 implementation count, sourced in item-221 pstar_nullspace.py); L2730 disclaimer is scoped-true ("These computations"), pending B1 context confirmation.
+
+ADJUDICATIONS (researcher questions)
+- Q1 ACCEPT: extrapolation to all d>=1 is a degree-uniform structural derivation (forward inclusion chain + converse verified by my own re-derivation); suggest rewording "extrapolated" to "degree-uniform structural derivation" (RESEARCHER-DECISION, wording only).
+- Q2 ACCEPT: coherence edits (2)/(3) fine on the adjudication-A precedent; no intended disclaimer lost; formal-profile scoping survives and is cert-controlled.
+- Q3 KEEP: L2735 flagged-not-edited.
+- Q4 ACCEPT: both cert-probe exclusion rationales mechanically verified (the "for arbitrary profiles" absence teeth are correct given the regularity hypothesis).
+- Q5 RETAIN: *_prev.py superseded scripts (bytes convention).
+
+MATH RE-DERIVATION (independent, central claims)
+Forward chain verified: coupling residuals force R1..R4=0; cross-derivative forces d_s(dw34)=0; delta-rho separation forces d_s(sA) constant; polynomial regularity forces A constant; dw34=w0 constant; v=u-w0*r has dvarpi=0 and lies in G_d (degree preserved, d>=1). Converse: dvarpi=0 implies dTheta=0 implies all 81 residuals vanish; r is in the null space by a theta-symbolic identity; direct sum via dvarpi(r)[1,2]=-t2/t1 != 0. Nullity C(d+4,3) via Psi/Poincare homotopy (degree-preserving). d=0 necessity confirmed (dim G_0=3 != C(4,3)=4; missing dimension exactly r). Forcing identities Res(3,0,1), Res(2,0,1), Res(0,0,3), Res(0,0,2) re-derived by hand and matching. Mixed-dal identities and reduced-set dG structure re-derived. Metric-signature, dimensions and normalization conventions consistent throughout.
+
+PASS A RESULT: 0 contradictions, 0 prior-claim candidates (29/29 non-appH files read in full; details in passA.md). Registered pre-existing items re-adjudicated: ch14 N2 (eq:ratio) RESOLVED in working tree (conditional d-independence text present, math re-derived correct); N3 nu-drift RESOLVED (1.35 at all three sites); beta_ECG dimension tension ch13 L91 vs L97-98 PERSISTS as registered (report-only); ch16 hard-coded "Theorems 7.3--12.4"/"Theorem 7.3" number-check CORRECT against the shared chapter counter but fragile (minor, recommend \ref); new minor observations journaled (ch05 eq:lie-pieces second-line ambiguity; ch12 10^-120 vs 10^-122 drift; ch16 chain item 11 lacks the ch12 dimensional-status caveat — smallest fix: pointer to the remark and sec:status-G). All emergence invariants hold; signature (-,+,+,+) consistent; no non-emergent content anywhere in PASS A. ch17 re-read confirms the current completion criterion (A, B, C, D1, E, F, G-derived, N), the L674-676 ass:dictionary gating, the D2 rule, G completion levels, and Problem B "CRITICAL PATH; OPEN" verbatim.
+
+SPOT-CHECK REQUESTS (in passA.md): B1 (appH L1-3400): (1) Problem-B ledger entry ~L2196-2257 missing-step wording vs payload — B must stay OPEN; (2) coherence edits (2)/(3) semantic read in POST L2745-2783; (3) KEY: L2730 disclaimer still scoped-true after the T1 insertion 30+ lines below; (4) sweep for nullity/solution-space/20-35-56/computed-degrees clauses the insertion could stale. B2 (appH L3401-6759): (1) problem-ledger appendix Problem-B status/priority/missing-step verbatim, no label change; (2) sweep appendix region for 20/35/56 or nullity statements conflicting with C(d+4,3); (3) stale P_* null-space statements elsewhere in the appendix region.
+
+VERDICT DIRECTION: ACCEPT WITH REQUIRED REVISIONS — core decomposition (T1/T2/T3 + d=0 necessity + extrapolation) is valid and independently re-derived; required revisions are the F2 payload-wording correction (variant choice: RESEARCHER-DECISION, then splice+cert re-run with corrected bytes), the F1 proposal-internal correction of the false E4 bounded negative (must not propagate to ledger/frontier), and F3 cert-comment offset refresh. No blocking findings. Flags: RESEARCHER-DECISION (F2 variant + Q1 wording). MILESTONE: none. PROGRESS: first. OPEN: 0 blocking / 2 major.

@@ -1,0 +1,38 @@
+absent-bytes 'the researcher': spliced count 0 (must be 0), injection-teeth True
+absent-bytes 'this package': spliced count 0 (must be 0), injection-teeth True
+absent-bytes 'Problem~B is now solved': spliced count 0 (must be 0), injection-teeth True
+absent-bytes 'is now derived': spliced count 0 (must be 0), injection-teeth True
+absent-bytes 'holds for arbitrary smooth profiles': spliced count 0 (must be 0), injection-teeth True
+absent-bytes 'without the regularity hypothesis': spliced count 0 (must be 0), injection-teeth True
+absent-bytes 'at every degree': spliced count 0 (must be 0), injection-teeth True
+compile certificate (cert223r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+1851ca8cbc1c96be79f3a033964c0fc5c5a8a167 chapters/appH-microscopic-proofs.tex (1347220 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 575 pages, 4092883 bytes
+probe 'The coupling step for general smooth profiles': 1
+probe 'pointwise vanishing of these': 1
+probe 'monomial-coefficient hypothesis of the preceding paragraph': 1
+probe 'regularity step replaces the formal constant-coefficient step': 1
+probe 'the conclusion fails without regularity': 1
+probe 'differs from the constant relative rescaling of the two blocks by a closed-gauge mode': 1
+probe 'remains a statement at the computed degrees of polynomial profiles': 1
+probe 'remains scoped to formal profiles': 1
+probe 'is established in the following paragraph': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+present-control 'the extension of the coupling step beyond these polynomial profiles is not established here': 1
+present-control 'sign-reversed on mixed components': 1
+absent-probe 'the researcher': 0
+absent-probe 'this package': 0
+absent-probe 'Problem~B is now solved': 0
+absent-probe 'is now derived': 0
+absent-probe 'holds for arbitrary smooth profiles': 0
+absent-probe 'without the regularity hypothesis': 0
+absent-probe 'at every degree': 0
+scratch trees removed: True
+CERT223R1 PASS
+CERT_EXIT=0

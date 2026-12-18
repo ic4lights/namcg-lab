@@ -1,0 +1,19 @@
+=== E0: recorded dal forms on smooth general-function profiles (both methods) ===
+FAIL E0 Method-B dal reproduces the recorded appH L2697 forms on smooth profiles: dal_01 = 2 d_S(S A), dal_{i beta} = x^i(2 d_S B_beta - d_beta C) - (Jx)^i d_beta A
+PASS E0 Method-A dal (S substituted) equals the recorded forms at S = x1^2+x2^2
+=== E1: chain-rule agreement on SMOOTH profiles: Method-B residual (S substituted) == Method-A residual, all 64 coupling components ===
+PASS E1 all 64 coupling residuals: Method-B(S:=x1^2+x2^2) == Method-A pointwise, smooth general-function profiles (the N4 coincidence extended to the smooth class)
+=== E2: (x1,x2)-structure of the 64 Method-A residuals (smooth profiles) ===
+   nonzero coupling residuals: 64 / 64
+   identically-zero components: []
+   (x1,x2)-monomial support across nonzero residuals (mono -> #residuals): {(0, 0): 36, (0, 1): 10, (0, 2): 8, (1, 0): 10, (1, 1): 8, (2, 0): 8}
+=== E3: the four item-222 forcing residuals, SMOOTH Method-A form ===
+   Res(3, 0, 1) (R1 d_3A):
+      {x1**2: 4*t1**2*t2*Subs(Derivative(A(S, x3, x4), S, x3), S, x1**2 + x2**2), x2**2: 4*t1**2*t2*Subs(Derivative(A(S, x3, x4), S, x3), S, x1**2 + x2**2), 1: 4*t1**2*t2*Derivative(A(x1**2 + x2**2, x3, x4), x3)}
+   Res(2, 0, 1) (R2 d_4A):
+      {x1**2: -4*t1**2*t2*Subs(Derivative(A(S, x3, x4), S, x4), S, x1**2 + x2**2), x2**2: -4*t1**2*t2*Subs(Derivative(A(S, x3, x4), S, x4), S, x1**2 + x2**2), 1: -4*t1**2*t2*Derivative(A(x1**2 + x2**2, x3, x4), x4)}
+   Res(0, 0, 3) (R3 2 d_S B3 - d_3 C):
+      {x2**2: 8*t1**2*t2*Subs(Derivative(B3(S, x3, x4), (S, 2)), S, x1**2 + x2**2) - 4*t1**2*t2*Subs(Derivative(C(S, x3, x4), S, x3), S, x1**2 + x2**2), 1: -2*t1**2*t2*Derivative(C(x1**2 + x2**2, x3, x4), x3) + 4*t1**2*t2*Subs(Derivative(B3(S, x3, x4), S), S, x1**2 + x2**2)}
+   Res(0, 0, 2) (R4 2 d_S B4 - d_4 C):
+      {x2**2: -8*t1**2*t2*Subs(Derivative(B4(S, x3, x4), (S, 2)), S, x1**2 + x2**2) + 4*t1**2*t2*Subs(Derivative(C(S, x3, x4), S, x4), S, x1**2 + x2**2), 1: 2*t1**2*t2*Derivative(C(x1**2 + x2**2, x3, x4), x4) - 4*t1**2*t2*Subs(Derivative(B4(S, x3, x4), S), S, x1**2 + x2**2)}
+SOME FAIL

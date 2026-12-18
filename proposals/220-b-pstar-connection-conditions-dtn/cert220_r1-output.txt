@@ -1,0 +1,22 @@
+compile certificate (cert220): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+3f7c099ffbae130675450651a73239d2b54e95ff chapters/appH-microscopic-proofs.tex (1337535 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 571 pages, 4076855 bytes
+probe 'These computations take as hypothesis the selection': 1
+probe 'the chart Jacobian': 1
+probe 'acts on the derivative slot': 1
+probe 'sign-reversed on mixed components': 1
+probe 'carries no fluctuation index and transforms by the chart reflection alone': 1
+probe 'Osterwalder-Schrader reconstruction': 1
+probe 'do not determine the full solution space': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+present-control 'the comparison for the pairing': 1
+absent-probe 'the researcher recomputes': 0
+absent-probe 'this package derives': 0
+scratch trees removed: True
+CERT220 PASS

@@ -1,0 +1,38 @@
+T0 PASS: E2 gate line present exactly once in pstar_dtn.py
+PASS E0 (t1,t2)=(1,3) k=(4, 1, 0) zeroth order: Q_+ = Q_- o P = Q_- o P_* = Q_-, diag K t1^2/2
+PASS E0 (t1,t2)=(1,3) k=(7, 2, 2) zeroth order: Q_+ = Q_- o P = Q_- o P_* = Q_-, diag K t1^2/2
+PASS E0 (t1,t2)=(1,1) k=(1, 2, 2) zeroth order: Q_+ = Q_- o P = Q_- o P_* = Q_-, diag K t1^2/2
+PASS E0 (t1,t2)=(1,1) k=(2, 3, 6) zeroth order: Q_+ = Q_- o P = Q_- o P_* = Q_-, diag K t1^2/2
+PASS class (t1,t2)=(1,3) constant rescaling (full P): drho = 0
+PASS E1 (t1,t2)=(1,3) constant rescaling (full P): D_OS = 0 (P, control item-146 D3) and D_OS* = 0 (P_*) for c=-2,1
+PASS E1 (t1,t2)=(1,3) constant rescaling (full P): D_plain = 0 for c=-2,1
+PASS class (t1,t2)=(1,3) simplest metric-only: drho = 0
+PASS E2 (t1,t2)=(1,3) simplest metric-only: D_OS != 0 (P) and D_plain = 0 for c=-2,1 (control item-146 D3)
+PASS E2 (t1,t2)=(1,3) simplest metric-only: D_OS* != 0 (P_*) for c=-2,1
+      E2 (t1,t2)=(1,3) simplest metric-only: P_* comparison D_OS* zero for c=-2,1? False
+         sample D_OS*(c=-2) entry (beta,m,n)=((0, 0, 0), 0, 2) : 4*I/5
+         sample D_OS*(c=1) entry (beta,m,n)=((0, 0, 0), 0, 2) : -2*I/5
+PASS class (t1,t2)=(1,1) constant rescaling (full P): drho = 0
+PASS E1 (t1,t2)=(1,1) constant rescaling (full P): D_OS = 0 (P, control item-146 D3) and D_OS* = 0 (P_*) for c=-2,1
+PASS E1 (t1,t2)=(1,1) constant rescaling (full P): D_plain = 0 for c=-2,1
+PASS class (t1,t2)=(1,1) simplest metric-only: drho = 0
+PASS E2 (t1,t2)=(1,1) simplest metric-only: D_OS != 0 (P) and D_plain = 0 for c=-2,1 (control item-146 D3)
+PASS E2 (t1,t2)=(1,1) simplest metric-only: D_OS* != 0 (P_*) for c=-2,1
+      E2 (t1,t2)=(1,1) simplest metric-only: P_* comparison D_OS* zero for c=-2,1? False
+         sample D_OS*(c=-2) entry (beta,m,n)=((0, 0, 0), 0, 1) : 4*I/3
+         sample D_OS*(c=1) entry (beta,m,n)=((0, 0, 0), 0, 1) : -2*I/3
+--- summary (OS-zero, OS*-zero, plain-zero) ---
+    (1, 3, 'constant rescaling (full P)') (True, True, True)
+    (1, 3, 'simplest metric-only') (False, False, True)
+    (1, 1, 'constant rescaling (full P)') (True, True, True)
+    (1, 1, 'simplest metric-only') (False, False, True)
+ALL PASS
+T1: pstar_dtn import completed (see PASS lines / ALL PASS above)
+T1 PASS: suite ok=True; summary keys = [(1, 1, 'constant rescaling (full P)'), (1, 1, 'simplest metric-only'), (1, 3, 'constant rescaling (full P)'), (1, 3, 'simplest metric-only')]
+    gate condition `not ops_zero` = False for (1, 3, 'constant rescaling (full P)')  (ops_zero=True)
+    gate condition `not ops_zero` = True  for (1, 3, 'simplest metric-only')  (ops_zero=False)
+    gate condition `not ops_zero` = False for (1, 1, 'constant rescaling (full P)')  (ops_zero=True)
+    gate condition `not ops_zero` = True  for (1, 1, 'simplest metric-only')  (ops_zero=False)
+T2 PASS: gate condition is computed (not constant); False on constant-rescaling direction (D_OS*=0 -> would fire), True on simplest direction (D_OS*!=0 -> passes)
+T3 PASS: real report() prints FAIL and flips the accumulator on a false condition (output was: FAIL TEETH-CONTROL (deliberately false): D_OS* != 0)
+TEETH-OK

@@ -1,0 +1,37 @@
+absent-bytes 'the researcher': spliced count 0 (must be 0), injection-teeth True
+absent-bytes 'this package': spliced count 0 (must be 0), injection-teeth True
+absent-bytes 'Problem~B is now solved': spliced count 0 (must be 0), injection-teeth True
+absent-bytes 'is now derived': spliced count 0 (must be 0), injection-teeth True
+absent-bytes 'holds for arbitrary smooth profiles': spliced count 0 (must be 0), injection-teeth True
+absent-bytes 'without the regularity hypothesis': spliced count 0 (must be 0), injection-teeth True
+compile certificate (cert224r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+db4e009fe9b37e8a6cd9fd5ca269fe542d94dbf5 chapters/appH-microscopic-proofs.tex (1350366 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 575 pages, 4097590 bytes
+probe 'The null-space decomposition of the linear': 1
+probe 'at arbitrary polynomial degree': 1
+probe 'The converse inclusions are elementary': 1
+probe 'the two families meet only at zero': 1
+probe 'parametrised by the gauge potential modulo constants': 1
+probe 'homotopy operator on the star-shaped chart domain': 1
+probe 'not restated here as new facts': 1
+probe 'There is a smooth analogue': 1
+probe 'description of the null space is established for every degree': 1
+probe 'decomposition of the paragraph on the solution space is established for every degree': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+present-control 'the extension of the coupling step beyond these polynomial profiles is not established here': 1
+present-control 'sign-reversed on mixed components': 1
+present-control 'remains scoped to formal profiles': 1
+absent-probe 'the researcher': 0
+absent-probe 'this package': 0
+absent-probe 'Problem~B is now solved': 0
+absent-probe 'is now derived': 0
+absent-probe 'holds for arbitrary smooth profiles': 0
+absent-probe 'without the regularity hypothesis': 0
+scratch trees removed: True
+CERT224R1 PASS

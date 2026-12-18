@@ -1,0 +1,33 @@
+=== V1: the four smooth forcing identities (Method A) + the item-222 cross-check ===
+   Res(3, 0, 1): Method-A residual - claimed form == 0 ? True
+   Res(2, 0, 1): Method-A residual - claimed form == 0 ? True
+   Res(0, 0, 3): Method-A residual - claimed form == 0 ? True
+   Res(0, 0, 2): Method-A residual - claimed form == 0 ? True
+PASS V1 the four smooth forcing identities hold exactly (Method A, S:=x1^2+x2^2, general smooth profiles, symbolic theta)
+   Res(3, 0, 1): Method-B const coeff - item-222 record == 0 ? True
+   Res(2, 0, 1): Method-B const coeff - item-222 record == 0 ? True
+   Res(0, 0, 3): Method-B const coeff - item-222 record == 0 ? True
+   Res(0, 0, 2): Method-B const coeff - item-222 record == 0 ? True
+PASS V1-b cross-check: the Method-B (x1,x2)-constant coefficients reproduce the item-222 forcing record (+-4 t1^2 t2 R1/R2, +-2 t1^2 t2 R3/R4)
+=== V2: the regularity/Taylor step ===
+PASS V2 d_S(S u) = 0 has the general solution u = f/S (exact: d_S(S * f/S) = 0 for constant f)
+PASS V2 the singular branch u = f/S (f != 0) is unbounded as S->0+ (so regularity at S=0, not the ODE, forces f = 0)
+PASS V2 with f = 0: u = 0 solves the ODE and is regular at S=0 (the conclusion R1 = R2 = 0)
+=== V3: the x2=0 extraction for R3, R4 ===
+   Res(0, 0, 3) at x2=0 equals the claimed form and is nonzero (a genuine forcing): True
+   Res(0, 0, 2) at x2=0 equals the claimed form and is nonzero (a genuine forcing): True
+PASS V3 the x2=0 evaluation of Res(0,0,3), Res(0,0,2) forces R3 = 0, R4 = 0 (the reduced conditions; no regularity needed)
+=== V4: TEETH - the singular profile A = x3/S (regularity at S=0 is essential) ===
+PASS V4 teeth: A = x3/S (smooth on S>0, singular at S=0) satisfies ALL 64 Method-A coupling residuals on S>0 (0 nonzero) yet violates R1 (d_3 A = 1/S != 0) - the conclusion FAILS without regularity at S=0, so the regularity hypothesis is essential (control FIRES on dropping it)
+PASS V4-b teeth family A = x3/S^a: a=1 is the UNIQUE exponent with all 64 residuals vanishing while R1 is violated (counts {1/2: 2, 1: 0, 2: 2, 3: 2})
+=== V5: the full-system corollary (decomposition algebra; rescaling/gauge solutions) ===
+PASS V5 decomposition: for any smooth solution (A = beta const, R3 = R4 = 0, d_3 B_4 - d_4 B_3 = -2 t1 beta/t2), the difference from the rescaling lambda = -2 t1 beta/t2 has d varpi = 0 (all dal components vanish under the constraints) - it is a closed-gauge mode
+PASS V5-b the constant relative rescaling satisfies delta-rho = 0 and the reduced conditions and is NOT gauge (d_3 B_4 - d_4 B_3 = 1 != 0)
+PASS V5-c closed-gauge modes (A=0, R3=R4=0, d_3B_4=d_4B_3) satisfy delta-rho=0 and the reduced conditions (they are full-system solutions)
+=== V6: random-rational-theta cross-check of V1 (off-default) ===
+PASS V6 the four smooth forcing identities specialize correctly at 8 random rational theta pairs with t1*t2 != 0 (off-default: negative and fractional values)
+=== V7: controls with teeth ===
+PASS V7-ctrl a wrong lambda (+1) breaks the Res(3,0,1) identity (control FIRES)
+PASS V7-ctrl the Res(3,0,1) Method-A residual is not identically zero for general profiles (not vacuous)
+PASS V7-ctrl the profile A = x3 (d_3 A = 1) leaves the Res(3,0,1) Method-B constant coefficient exactly 4 t1^2 t2 != 0 (the forcing is genuinely sensitive to R1)
+ALL PASS

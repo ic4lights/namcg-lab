@@ -1,0 +1,1 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)

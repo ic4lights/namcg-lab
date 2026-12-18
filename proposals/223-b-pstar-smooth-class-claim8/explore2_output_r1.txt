@@ -1,0 +1,42 @@
+=== E0: recorded dal forms (appH L2697), S-formal avatars ===
+PASS E0 dal avatars match the recorded appH L2697 forms
+=== T1: structure of the 64 Method-B residuals ===
+   identically-zero components (24): [(0, 0, 0), (0, 0, 1), (0, 1, 0), (0, 1, 1), (0, 2, 2), (0, 3, 3), (1, 0, 0), (1, 0, 1), (1, 1, 0), (1, 1, 1), (1, 2, 2), (1, 3, 3), (2, 0, 0), (2, 1, 1), (2, 2, 2), (2, 2, 3), (2, 3, 2), (2, 3, 3), (3, 0, 0), (3, 1, 1), (3, 2, 2), (3, 2, 3), (3, 3, 2), (3, 3, 3)]
+   monomial support (mono -> count): {(0, 0): 12, (0, 1): 10, (0, 2): 8, (1, 0): 10, (1, 1): 8, (2, 0): 8}
+PASS T1 the coupling system has 64 components, 40 nonzero (the item-222 record: 40 nonzero)
+=== T2: singular teeth A = x3/S (Method A, S:=x1^2+x2^2) ===
+   A=x3/S: 0 / 64 residuals NONZERO in Method A (S substituted):
+   the four proof-route residuals:
+      Res(3, 0, 1) = 0
+      Res(2, 0, 1) = 0
+      Res(0, 0, 3) = 0
+      Res(0, 0, 2) = 0
+=== T3: teeth family A = x3/S^a, a = 1/2, 1, 2, 3 (Method A) ===
+   a=1/2: d_3A = S^(-1/2) != 0 (R1 violated); 2/64 residuals nonzero: [(3, 0, 1), (3, 1, 0)]
+   a=1: d_3A = S^(-1) != 0 (R1 violated); 0/64 residuals nonzero: []
+   a=2: d_3A = S^(-2) != 0 (R1 violated); 2/64 residuals nonzero: [(3, 0, 1), (3, 1, 0)]
+   a=3: d_3A = S^(-3) != 0 (R1 violated); 2/64 residuals nonzero: [(3, 0, 1), (3, 1, 0)]
+=== T4: the (2,3)-block residuals (general smooth profiles) ===
+   Res(0, 2, 3) = {Derivative(B4(S, x3, x4), S, x3): -4*t1*t2**2*x2, Derivative(B3(S, x3, x4), S, x4): 4*t1*t2**2*x2}
+   Res(1, 2, 3) = {Derivative(B3(S, x3, x4), S, x4): -4*t1*t2**2*x1, Derivative(B4(S, x3, x4), S, x3): 4*t1*t2**2*x1}
+   Res(2, 2, 3) = {}
+   Res(3, 2, 3) = {}
+Traceback (most recent call last):
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\223-b-pstar-smooth-class-claim8\explore_smooth2.py", line 158, in <module>
+    c023 = sp.collect(sp.expand(resid(PROF, 0, 2, 3)), sp.diff(d23, S), evaluate=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\simplify\radsimp.py", line 182, in collect
+    rv = collect(expr.subs(reps), syms,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\simplify\radsimp.py", line 416, in collect
+    terms = [parse_term(i) for i in args]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\simplify\radsimp.py", line 416, in <listcomp>
+    terms = [parse_term(i) for i in args]
+             ^^^^^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\simplify\radsimp.py", line 306, in parse_term
+    sexpr, deriv = parse_derivative(expr)
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\redgi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sympy\simplify\radsimp.py", line 243, in parse_derivative
+    raise NotImplementedError(
+NotImplementedError: Improve MV Derivative support in collect

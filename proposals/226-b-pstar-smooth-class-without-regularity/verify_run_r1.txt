@@ -1,0 +1,35 @@
+=== V1 (N1 witness): the angular profile is a full-system solution outside span{r}(+)G ===
+PASS V1 the angular profile (p0/S,0,0,0) = p0 dtheta satisfies ALL 81 Method-A residuals identically on S>0 (0 nonzero of 81)
+PASS V1-ctl FAULT INJECTION: A = p0/S + 1 (d varpi != 0) leaves delta-rho nonzero (drho = -2/t2): the V1 predicate is not vacuous
+=== V2 (N1 outside): the angular profile lies outside span{r}(+)G ===
+PASS V2 A = p0/S is non-constant (d_S A = -p0/S^2 != 0) while every element of span{r}(+)G has A constant (G requires A = 0 by definition; r has A = -t2/(2 t1) constant)
+PASS V2-ctl DISCRIMINATOR: the rescaling r = (-t2/(2 t1),0,0,x3) has constant A-component (d_S A = 0, no x-dependence): a member of span{r}(+)G passes the constancy test
+=== V3 (N2): dtheta is closed and not exact ===
+PASS V3-a dtheta = (x1 dx2 - x2 dx1)/S is closed on S>0 (all components of d dtheta vanish)
+PASS V3-b the loop integral of dtheta around the axis is 2 pi != 0 (closed but NOT exact: the angular class is a genuine cohomology residue)
+PASS V3-ctl FAULT INJECTION: the loop integral of an exact form d(sin t) is 0 (the non-exactness test has teeth)
+=== V4 (N3): the recorded teeth are NOT full-system solutions ===
+PASS V4-a the teeth (x3/S,0,0,0) satisfy all 64 coupling residuals and delta-rho on S>0 (the recorded teeth; 0 nonzero coupling, 0 nonzero drho)
+PASS V4-b the teeth VIOLATE the metric conditions: nonzero metric residuals ['met03', 'met13', 'met30', 'met31'] (a genuine x2-parity obstruction: dG[0,3] has odd part -t1^2 t2 x2/S while the (0,3) condition requires even)
+PASS V4-ctl DISCRIMINATOR: the angular profile (p0/S,0,0,0) has 0 nonzero metric residuals (the parity obstruction bites only on the non-closed teeth)
+=== V5 (N4): the metric classification of the A-channel 1/S-pole family ===
+PASS V5-a the four metric residuals of A = p/S are exactly met02 = 2 t1^2 t2 x2 d_4 p / S, met03 = -2 t1^2 t2 x2 d_3 p / S, met12 = -2 t1^2 t2 x1 d_4 p / S, met13 = 2 t1^2 t2 x1 d_3 p / S (all four identity checks pass)
+PASS V5-ctl FAULT INJECTION: the wrong-sign prediction met03 = +2 t1^2 t2 x2 d_3 p / S does NOT vanish (the identity check discriminates the sign)
+PASS V5-b the coefficients 2 t1^2 t2 x2 / S and 2 t1^2 t2 x1 / S are nonzero off the slices x2=0, x1=0 (the forcing is genuine, not vacuous)
+=== V5b (N4, coefficient level): the null space of the 81-residual system on A = p/S ===
+PASS V5b-a the 81-residual system on A = p/S (p of degree <= 2) has nullity 1
+PASS V5b-b the null direction is exactly p = const (the angular class): the null vector is proportional to the constant-monomial coefficient only (v = [1, 0, 0, 0, 0, 0])
+PASS V5b-ctl FAULT INJECTION: the teeth direction p = x3 is NOT in the null space (some residual row has a nonzero pairing): the metric conditions genuinely bite on the analytic teeth
+=== V6 (N5): the replacement hypothesis H_SA and the decomposition algebra ===
+PASS V6-a the chain output S*A = p(x3,x4) + S*q0 has limit p(x3,x4) as S->0+; H_SA (limit 0) forces p = 0 and then A = q0 is constant (the regularity step is replaced by this limit step)
+PASS V6-b under H_SA (A = q0 const) the difference from lambda*r has all dal components zero under the solution-set constraints (it is a closed-gauge mode): the item-224 decomposition algebra goes through with the regularity step replaced by H_SA
+PASS V6-c the A-component of the difference vanishes (Ap = 0), so the difference is in G (A = 0)
+PASS V6-ctl FAULT INJECTION: with the wrong rescaling weight lambda = 0 the difference has Ap = q0 != 0 (not in G) and, on the pure-A slice, dal[0,1] = 2*q0 != 0 (not closed): the decomposition algebra consumes lambda = w
+=== V6b (N5, H_SA consumed): profiles violating H_SA are not full-system solutions ===
+PASS V6b-a the profile A = p0/S + x3 (S*A -> p0 != 0: H_SA fails) is NOT a full-system solution (7 nonzero residuals of 81): H_SA is genuinely consumed by the chain
+PASS V6b-ctl DISCRIMINATOR: the angular profile (p0/S,0,0,0), which satisfies H_SA, has 0 nonzero residuals (the H_SA-violation predicate discriminates)
+=== V7 (N6): H_SA is strictly weaker than regularity at S=0 ===
+PASS V7-a H_SA holds for A = x3/sqrt(S) on the slice x3=1: S*A = sqrt(S) -> 0 as S->0+ (limit = 0)
+PASS V7-b but A = x3/sqrt(S) is UNBOUNDED near the axis on that slice (limit = oo): it is not regular, so H_SA is strictly weaker than regularity as a class hypothesis
+PASS V7-ctl FAULT INJECTION: the teeth profile A = x3/S has S*A = x3 -> x3 != 0 as S->0+, so it violates H_SA (the limit-0 requirement discriminates)
+ALL PASS

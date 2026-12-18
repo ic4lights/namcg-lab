@@ -1,0 +1,15 @@
+=== clause (1): recorded licensing ===
+PASS L1 SOL is exactly the solution set of the two C-conditions (both vanish on it, and Ccond3 does not vanish off it): the conditions used in clauses (2)-(4) are literally the reduced conditions 2 d_S B_3 - d_3 C and 2 d_S B_4 - d_4 C of N2(c), which the P_*-coupling generator extraction supplies at the five theta pairs (appH L2706 records the same step for P)
+=== clause (2): cross-derivative symmetry of C ===
+PASS L2 identity d_S(delta omega_34) = (1/2)(d_3 Ccond4 - d_4 Ccond3)  [exact, general C]
+PASS L2 consequence imposed on the solution set: Ccond3 = Ccond4 = 0  =>  d_S(delta omega_34) = 0  (N2(a) checked only the substituted fragment d_3(d_4 C/2) - d_4(d_3 C/2) = 0)
+=== clause (3): differentiating delta rho = 0 ===
+PASS L3 identity d_S(delta rho) = 2 theta_1 d_S^2(r^2 A) + (theta_2/2)(d_3 Ccond4 - d_4 Ccond3)  [exact, general profiles]
+PASS L3 consequence imposed on the solution set: d_S(delta rho) = 2 theta_1 d_S^2(r^2 A) exactly, so delta rho = 0 and theta_1 != 0 force d_S^2(r^2 A) = 0
+PASS CTRL clause (3) has teeth: violating Ccond3 by 2 x4 (i.e. d_S B_3 = d_3 C/2 + x4) leaves the residual exactly -theta_2, so d_S^2(r^2 A) = 0 is NOT forced by delta rho = 0 alone and clause (3) genuinely depends on clause (1)
+=== clause (4): regularity at r = 0 ===
+PASS L4 the general solution A = alpha/S + beta of d_S^2(r^2 A) = 0 satisfies it identically
+PASS L4 the alpha/S branch is singular at S = 0 from both sides (so regularity, not the ODE, forces alpha = 0)
+PASS L4 with alpha = 0: A = beta is constant (d_S A = 0) and d_S(r^2 A) = beta is constant, matching the recorded appH L2706 conclusion "regularity at r=0 makes A constant"
+PASS L4 recorded separation form: with A = A(S) and d_S(delta omega_34) = 0, the (x3,x4)-dependence of 2 theta_1 d_S(r^2 A) and the S-dependence of -theta_2 delta omega_34 both vanish, so delta rho = 0 equates two constants
+ALL PASS

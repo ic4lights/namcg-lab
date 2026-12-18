@@ -1,0 +1,228 @@
+P deg=2 (t1,t2)=(1,3): unknowns=40 rank=20 nullity=20
+   basis[0]: A=0 C=1 B3=0 B4=0
+   basis[1]: A=0 C=x1**2 + x2**2 B3=0 B4=0
+   basis[2]: A=0 C=(x1**2 + x2**2)**2 B3=0 B4=0
+   basis[3]: A=0 C=0 B3=1 B4=0
+   basis[4]: A=3/2 C=0 B3=x4 B4=0
+   basis[5]: A=0 C=0 B3=x3 B4=0
+   basis[6]: A=0 C=0 B3=x3**2 B4=0
+   basis[7]: A=0 C=2*x3 B3=x1**2 + x2**2 B4=0
+   basis[8]: A=0 C=x3**2 B3=x3*(x1**2 + x2**2) B4=0
+   basis[9]: A=0 C=4*x3*(x1**2 + x2**2) B3=(x1**2 + x2**2)**2 B4=0
+   basis[10]: A=0 C=0 B3=0 B4=1
+   basis[11]: A=0 C=0 B3=0 B4=x4
+   basis[12]: A=0 C=0 B3=0 B4=x4**2
+   basis[13]: A=-3/2 C=0 B3=0 B4=x3
+   basis[14]: A=0 C=0 B3=x4**2/2 B4=x3*x4
+   basis[15]: A=0 C=0 B3=2*x3*x4 B4=x3**2
+   basis[16]: A=0 C=2*x4 B3=0 B4=x1**2 + x2**2
+   basis[17]: A=0 C=x4**2 B3=0 B4=x4*(x1**2 + x2**2)
+   basis[18]: A=0 C=2*x3*x4 B3=x4*(x1**2 + x2**2) B4=x3*(x1**2 + x2**2)
+   basis[19]: A=0 C=4*x4*(x1**2 + x2**2) B3=0 B4=(x1**2 + x2**2)**2
+P deg=2 (t1,t2)=(1,1): unknowns=40 rank=20 nullity=20
+   basis[0]: A=0 C=1 B3=0 B4=0
+   basis[1]: A=0 C=x1**2 + x2**2 B3=0 B4=0
+   basis[2]: A=0 C=(x1**2 + x2**2)**2 B3=0 B4=0
+   basis[3]: A=0 C=0 B3=1 B4=0
+   basis[4]: A=1/2 C=0 B3=x4 B4=0
+   basis[5]: A=0 C=0 B3=x3 B4=0
+   basis[6]: A=0 C=0 B3=x3**2 B4=0
+   basis[7]: A=0 C=2*x3 B3=x1**2 + x2**2 B4=0
+   basis[8]: A=0 C=x3**2 B3=x3*(x1**2 + x2**2) B4=0
+   basis[9]: A=0 C=4*x3*(x1**2 + x2**2) B3=(x1**2 + x2**2)**2 B4=0
+   basis[10]: A=0 C=0 B3=0 B4=1
+   basis[11]: A=0 C=0 B3=0 B4=x4
+   basis[12]: A=0 C=0 B3=0 B4=x4**2
+   basis[13]: A=-1/2 C=0 B3=0 B4=x3
+   basis[14]: A=0 C=0 B3=x4**2/2 B4=x3*x4
+   basis[15]: A=0 C=0 B3=2*x3*x4 B4=x3**2
+   basis[16]: A=0 C=2*x4 B3=0 B4=x1**2 + x2**2
+   basis[17]: A=0 C=x4**2 B3=0 B4=x4*(x1**2 + x2**2)
+   basis[18]: A=0 C=2*x3*x4 B3=x4*(x1**2 + x2**2) B4=x3*(x1**2 + x2**2)
+   basis[19]: A=0 C=4*x4*(x1**2 + x2**2) B3=0 B4=(x1**2 + x2**2)**2
+P deg=3 (t1,t2)=(1,3): unknowns=80 rank=45 nullity=35
+   basis[0]: A=0 C=1 B3=0 B4=0
+   basis[1]: A=0 C=x1**2 + x2**2 B3=0 B4=0
+   basis[2]: A=0 C=(x1**2 + x2**2)**2 B3=0 B4=0
+   basis[3]: A=0 C=(x1**2 + x2**2)**3 B3=0 B4=0
+   basis[4]: A=0 C=0 B3=1 B4=0
+   basis[5]: A=3/2 C=0 B3=x4 B4=0
+   basis[6]: A=0 C=0 B3=x3 B4=0
+   basis[7]: A=0 C=0 B3=x3**2 B4=0
+   basis[8]: A=0 C=0 B3=x3**3 B4=0
+   basis[9]: A=0 C=2*x3 B3=x1**2 + x2**2 B4=0
+   basis[10]: A=0 C=x3**2 B3=x3*(x1**2 + x2**2) B4=0
+   basis[11]: A=0 C=2*x3**3/3 B3=x3**2*(x1**2 + x2**2) B4=0
+   basis[12]: A=0 C=4*x3*(x1**2 + x2**2) B3=(x1**2 + x2**2)**2 B4=0
+   basis[13]: A=0 C=2*x3**2*(x1**2 + x2**2) B3=x3*(x1**2 + x2**2)**2 B4=0
+   basis[14]: A=0 C=6*x3*(x1**2 + x2**2)**2 B3=(x1**2 + x2**2)**3 B4=0
+   basis[15]: A=0 C=0 B3=0 B4=1
+   basis[16]: A=0 C=0 B3=0 B4=x4
+   basis[17]: A=0 C=0 B3=0 B4=x4**2
+   basis[18]: A=0 C=0 B3=0 B4=x4**3
+   basis[19]: A=-3/2 C=0 B3=0 B4=x3
+   basis[20]: A=0 C=0 B3=x4**2/2 B4=x3*x4
+   basis[21]: A=0 C=0 B3=x4**3/3 B4=x3*x4**2
+   basis[22]: A=0 C=0 B3=2*x3*x4 B4=x3**2
+   basis[23]: A=0 C=0 B3=x3*x4**2 B4=x3**2*x4
+   basis[24]: A=0 C=0 B3=3*x3**2*x4 B4=x3**3
+   basis[25]: A=0 C=2*x4 B3=0 B4=x1**2 + x2**2
+   basis[26]: A=0 C=x4**2 B3=0 B4=x4*(x1**2 + x2**2)
+   basis[27]: A=0 C=2*x4**3/3 B3=0 B4=x4**2*(x1**2 + x2**2)
+   basis[28]: A=0 C=2*x3*x4 B3=x4*(x1**2 + x2**2) B4=x3*(x1**2 + x2**2)
+   basis[29]: A=0 C=x3*x4**2 B3=x4**2*(x1**2 + x2**2)/2 B4=x3*x4*(x1**2 + x2**2)
+   basis[30]: A=0 C=2*x3**2*x4 B3=2*x3*x4*(x1**2 + x2**2) B4=x3**2*(x1**2 + x2**2)
+   basis[31]: A=0 C=4*x4*(x1**2 + x2**2) B3=0 B4=(x1**2 + x2**2)**2
+   basis[32]: A=0 C=2*x4**2*(x1**2 + x2**2) B3=0 B4=x4*(x1**2 + x2**2)**2
+   basis[33]: A=0 C=4*x3*x4*(x1**2 + x2**2) B3=x4*(x1**2 + x2**2)**2 B4=x3*(x1**2 + x2**2)**2
+   basis[34]: A=0 C=6*x4*(x1**2 + x2**2)**2 B3=0 B4=(x1**2 + x2**2)**3
+P deg=3 (t1,t2)=(1,1): unknowns=80 rank=45 nullity=35
+   basis[0]: A=0 C=1 B3=0 B4=0
+   basis[1]: A=0 C=x1**2 + x2**2 B3=0 B4=0
+   basis[2]: A=0 C=(x1**2 + x2**2)**2 B3=0 B4=0
+   basis[3]: A=0 C=(x1**2 + x2**2)**3 B3=0 B4=0
+   basis[4]: A=0 C=0 B3=1 B4=0
+   basis[5]: A=1/2 C=0 B3=x4 B4=0
+   basis[6]: A=0 C=0 B3=x3 B4=0
+   basis[7]: A=0 C=0 B3=x3**2 B4=0
+   basis[8]: A=0 C=0 B3=x3**3 B4=0
+   basis[9]: A=0 C=2*x3 B3=x1**2 + x2**2 B4=0
+   basis[10]: A=0 C=x3**2 B3=x3*(x1**2 + x2**2) B4=0
+   basis[11]: A=0 C=2*x3**3/3 B3=x3**2*(x1**2 + x2**2) B4=0
+   basis[12]: A=0 C=4*x3*(x1**2 + x2**2) B3=(x1**2 + x2**2)**2 B4=0
+   basis[13]: A=0 C=2*x3**2*(x1**2 + x2**2) B3=x3*(x1**2 + x2**2)**2 B4=0
+   basis[14]: A=0 C=6*x3*(x1**2 + x2**2)**2 B3=(x1**2 + x2**2)**3 B4=0
+   basis[15]: A=0 C=0 B3=0 B4=1
+   basis[16]: A=0 C=0 B3=0 B4=x4
+   basis[17]: A=0 C=0 B3=0 B4=x4**2
+   basis[18]: A=0 C=0 B3=0 B4=x4**3
+   basis[19]: A=-1/2 C=0 B3=0 B4=x3
+   basis[20]: A=0 C=0 B3=x4**2/2 B4=x3*x4
+   basis[21]: A=0 C=0 B3=x4**3/3 B4=x3*x4**2
+   basis[22]: A=0 C=0 B3=2*x3*x4 B4=x3**2
+   basis[23]: A=0 C=0 B3=x3*x4**2 B4=x3**2*x4
+   basis[24]: A=0 C=0 B3=3*x3**2*x4 B4=x3**3
+   basis[25]: A=0 C=2*x4 B3=0 B4=x1**2 + x2**2
+   basis[26]: A=0 C=x4**2 B3=0 B4=x4*(x1**2 + x2**2)
+   basis[27]: A=0 C=2*x4**3/3 B3=0 B4=x4**2*(x1**2 + x2**2)
+   basis[28]: A=0 C=2*x3*x4 B3=x4*(x1**2 + x2**2) B4=x3*(x1**2 + x2**2)
+   basis[29]: A=0 C=x3*x4**2 B3=x4**2*(x1**2 + x2**2)/2 B4=x3*x4*(x1**2 + x2**2)
+   basis[30]: A=0 C=2*x3**2*x4 B3=2*x3*x4*(x1**2 + x2**2) B4=x3**2*(x1**2 + x2**2)
+   basis[31]: A=0 C=4*x4*(x1**2 + x2**2) B3=0 B4=(x1**2 + x2**2)**2
+   basis[32]: A=0 C=2*x4**2*(x1**2 + x2**2) B3=0 B4=x4*(x1**2 + x2**2)**2
+   basis[33]: A=0 C=4*x3*x4*(x1**2 + x2**2) B3=x4*(x1**2 + x2**2)**2 B4=x3*(x1**2 + x2**2)**2
+   basis[34]: A=0 C=6*x4*(x1**2 + x2**2)**2 B3=0 B4=(x1**2 + x2**2)**3
+P* deg=2 (t1,t2)=(1,3): unknowns=40 rank=20 nullity=20
+   basis[0]: A=0 C=1 B3=0 B4=0
+   basis[1]: A=0 C=x1**2 + x2**2 B3=0 B4=0
+   basis[2]: A=0 C=(x1**2 + x2**2)**2 B3=0 B4=0
+   basis[3]: A=0 C=0 B3=1 B4=0
+   basis[4]: A=3/2 C=0 B3=x4 B4=0
+   basis[5]: A=0 C=0 B3=x3 B4=0
+   basis[6]: A=0 C=0 B3=x3**2 B4=0
+   basis[7]: A=0 C=2*x3 B3=x1**2 + x2**2 B4=0
+   basis[8]: A=0 C=x3**2 B3=x3*(x1**2 + x2**2) B4=0
+   basis[9]: A=0 C=4*x3*(x1**2 + x2**2) B3=(x1**2 + x2**2)**2 B4=0
+   basis[10]: A=0 C=0 B3=0 B4=1
+   basis[11]: A=0 C=0 B3=0 B4=x4
+   basis[12]: A=0 C=0 B3=0 B4=x4**2
+   basis[13]: A=-3/2 C=0 B3=0 B4=x3
+   basis[14]: A=0 C=0 B3=x4**2/2 B4=x3*x4
+   basis[15]: A=0 C=0 B3=2*x3*x4 B4=x3**2
+   basis[16]: A=0 C=2*x4 B3=0 B4=x1**2 + x2**2
+   basis[17]: A=0 C=x4**2 B3=0 B4=x4*(x1**2 + x2**2)
+   basis[18]: A=0 C=2*x3*x4 B3=x4*(x1**2 + x2**2) B4=x3*(x1**2 + x2**2)
+   basis[19]: A=0 C=4*x4*(x1**2 + x2**2) B3=0 B4=(x1**2 + x2**2)**2
+P* deg=2 (t1,t2)=(1,1): unknowns=40 rank=20 nullity=20
+   basis[0]: A=0 C=1 B3=0 B4=0
+   basis[1]: A=0 C=x1**2 + x2**2 B3=0 B4=0
+   basis[2]: A=0 C=(x1**2 + x2**2)**2 B3=0 B4=0
+   basis[3]: A=0 C=0 B3=1 B4=0
+   basis[4]: A=1/2 C=0 B3=x4 B4=0
+   basis[5]: A=0 C=0 B3=x3 B4=0
+   basis[6]: A=0 C=0 B3=x3**2 B4=0
+   basis[7]: A=0 C=2*x3 B3=x1**2 + x2**2 B4=0
+   basis[8]: A=0 C=x3**2 B3=x3*(x1**2 + x2**2) B4=0
+   basis[9]: A=0 C=4*x3*(x1**2 + x2**2) B3=(x1**2 + x2**2)**2 B4=0
+   basis[10]: A=0 C=0 B3=0 B4=1
+   basis[11]: A=0 C=0 B3=0 B4=x4
+   basis[12]: A=0 C=0 B3=0 B4=x4**2
+   basis[13]: A=-1/2 C=0 B3=0 B4=x3
+   basis[14]: A=0 C=0 B3=x4**2/2 B4=x3*x4
+   basis[15]: A=0 C=0 B3=2*x3*x4 B4=x3**2
+   basis[16]: A=0 C=2*x4 B3=0 B4=x1**2 + x2**2
+   basis[17]: A=0 C=x4**2 B3=0 B4=x4*(x1**2 + x2**2)
+   basis[18]: A=0 C=2*x3*x4 B3=x4*(x1**2 + x2**2) B4=x3*(x1**2 + x2**2)
+   basis[19]: A=0 C=4*x4*(x1**2 + x2**2) B3=0 B4=(x1**2 + x2**2)**2
+P* deg=3 (t1,t2)=(1,3): unknowns=80 rank=45 nullity=35
+   basis[0]: A=0 C=1 B3=0 B4=0
+   basis[1]: A=0 C=x1**2 + x2**2 B3=0 B4=0
+   basis[2]: A=0 C=(x1**2 + x2**2)**2 B3=0 B4=0
+   basis[3]: A=0 C=(x1**2 + x2**2)**3 B3=0 B4=0
+   basis[4]: A=0 C=0 B3=1 B4=0
+   basis[5]: A=3/2 C=0 B3=x4 B4=0
+   basis[6]: A=0 C=0 B3=x3 B4=0
+   basis[7]: A=0 C=0 B3=x3**2 B4=0
+   basis[8]: A=0 C=0 B3=x3**3 B4=0
+   basis[9]: A=0 C=2*x3 B3=x1**2 + x2**2 B4=0
+   basis[10]: A=0 C=x3**2 B3=x3*(x1**2 + x2**2) B4=0
+   basis[11]: A=0 C=2*x3**3/3 B3=x3**2*(x1**2 + x2**2) B4=0
+   basis[12]: A=0 C=4*x3*(x1**2 + x2**2) B3=(x1**2 + x2**2)**2 B4=0
+   basis[13]: A=0 C=2*x3**2*(x1**2 + x2**2) B3=x3*(x1**2 + x2**2)**2 B4=0
+   basis[14]: A=0 C=6*x3*(x1**2 + x2**2)**2 B3=(x1**2 + x2**2)**3 B4=0
+   basis[15]: A=0 C=0 B3=0 B4=1
+   basis[16]: A=0 C=0 B3=0 B4=x4
+   basis[17]: A=0 C=0 B3=0 B4=x4**2
+   basis[18]: A=0 C=0 B3=0 B4=x4**3
+   basis[19]: A=-3/2 C=0 B3=0 B4=x3
+   basis[20]: A=0 C=0 B3=x4**2/2 B4=x3*x4
+   basis[21]: A=0 C=0 B3=x4**3/3 B4=x3*x4**2
+   basis[22]: A=0 C=0 B3=2*x3*x4 B4=x3**2
+   basis[23]: A=0 C=0 B3=x3*x4**2 B4=x3**2*x4
+   basis[24]: A=0 C=0 B3=3*x3**2*x4 B4=x3**3
+   basis[25]: A=0 C=2*x4 B3=0 B4=x1**2 + x2**2
+   basis[26]: A=0 C=x4**2 B3=0 B4=x4*(x1**2 + x2**2)
+   basis[27]: A=0 C=2*x4**3/3 B3=0 B4=x4**2*(x1**2 + x2**2)
+   basis[28]: A=0 C=2*x3*x4 B3=x4*(x1**2 + x2**2) B4=x3*(x1**2 + x2**2)
+   basis[29]: A=0 C=x3*x4**2 B3=x4**2*(x1**2 + x2**2)/2 B4=x3*x4*(x1**2 + x2**2)
+   basis[30]: A=0 C=2*x3**2*x4 B3=2*x3*x4*(x1**2 + x2**2) B4=x3**2*(x1**2 + x2**2)
+   basis[31]: A=0 C=4*x4*(x1**2 + x2**2) B3=0 B4=(x1**2 + x2**2)**2
+   basis[32]: A=0 C=2*x4**2*(x1**2 + x2**2) B3=0 B4=x4*(x1**2 + x2**2)**2
+   basis[33]: A=0 C=4*x3*x4*(x1**2 + x2**2) B3=x4*(x1**2 + x2**2)**2 B4=x3*(x1**2 + x2**2)**2
+   basis[34]: A=0 C=6*x4*(x1**2 + x2**2)**2 B3=0 B4=(x1**2 + x2**2)**3
+P* deg=3 (t1,t2)=(1,1): unknowns=80 rank=45 nullity=35
+   basis[0]: A=0 C=1 B3=0 B4=0
+   basis[1]: A=0 C=x1**2 + x2**2 B3=0 B4=0
+   basis[2]: A=0 C=(x1**2 + x2**2)**2 B3=0 B4=0
+   basis[3]: A=0 C=(x1**2 + x2**2)**3 B3=0 B4=0
+   basis[4]: A=0 C=0 B3=1 B4=0
+   basis[5]: A=1/2 C=0 B3=x4 B4=0
+   basis[6]: A=0 C=0 B3=x3 B4=0
+   basis[7]: A=0 C=0 B3=x3**2 B4=0
+   basis[8]: A=0 C=0 B3=x3**3 B4=0
+   basis[9]: A=0 C=2*x3 B3=x1**2 + x2**2 B4=0
+   basis[10]: A=0 C=x3**2 B3=x3*(x1**2 + x2**2) B4=0
+   basis[11]: A=0 C=2*x3**3/3 B3=x3**2*(x1**2 + x2**2) B4=0
+   basis[12]: A=0 C=4*x3*(x1**2 + x2**2) B3=(x1**2 + x2**2)**2 B4=0
+   basis[13]: A=0 C=2*x3**2*(x1**2 + x2**2) B3=x3*(x1**2 + x2**2)**2 B4=0
+   basis[14]: A=0 C=6*x3*(x1**2 + x2**2)**2 B3=(x1**2 + x2**2)**3 B4=0
+   basis[15]: A=0 C=0 B3=0 B4=1
+   basis[16]: A=0 C=0 B3=0 B4=x4
+   basis[17]: A=0 C=0 B3=0 B4=x4**2
+   basis[18]: A=0 C=0 B3=0 B4=x4**3
+   basis[19]: A=-1/2 C=0 B3=0 B4=x3
+   basis[20]: A=0 C=0 B3=x4**2/2 B4=x3*x4
+   basis[21]: A=0 C=0 B3=x4**3/3 B4=x3*x4**2
+   basis[22]: A=0 C=0 B3=2*x3*x4 B4=x3**2
+   basis[23]: A=0 C=0 B3=x3*x4**2 B4=x3**2*x4
+   basis[24]: A=0 C=0 B3=3*x3**2*x4 B4=x3**3
+   basis[25]: A=0 C=2*x4 B3=0 B4=x1**2 + x2**2
+   basis[26]: A=0 C=x4**2 B3=0 B4=x4*(x1**2 + x2**2)
+   basis[27]: A=0 C=2*x4**3/3 B3=0 B4=x4**2*(x1**2 + x2**2)
+   basis[28]: A=0 C=2*x3*x4 B3=x4*(x1**2 + x2**2) B4=x3*(x1**2 + x2**2)
+   basis[29]: A=0 C=x3*x4**2 B3=x4**2*(x1**2 + x2**2)/2 B4=x3*x4*(x1**2 + x2**2)
+   basis[30]: A=0 C=2*x3**2*x4 B3=2*x3*x4*(x1**2 + x2**2) B4=x3**2*(x1**2 + x2**2)
+   basis[31]: A=0 C=4*x4*(x1**2 + x2**2) B3=0 B4=(x1**2 + x2**2)**2
+   basis[32]: A=0 C=2*x4**2*(x1**2 + x2**2) B3=0 B4=x4*(x1**2 + x2**2)**2
+   basis[33]: A=0 C=4*x3*x4*(x1**2 + x2**2) B3=x4*(x1**2 + x2**2)**2 B4=x3*(x1**2 + x2**2)**2
+   basis[34]: A=0 C=6*x4*(x1**2 + x2**2)**2 B3=0 B4=(x1**2 + x2**2)**3

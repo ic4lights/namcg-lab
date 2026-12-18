@@ -1,0 +1,37 @@
+C:\Users\redgi\Projects\namcg-lab@gpu\proposals\232-b-locality-L-polyhomogeneous\verify232_r1.py:301: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val, _ = quad(rad, 0.0, rmax, points=pts, epsabs=1e-12, epsrel=1e-10, limit=400)
+C:\Users\redgi\Projects\namcg-lab@gpu\proposals\232-b-locality-L-polyhomogeneous\verify232_r1.py:416: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  return _quad(g, 0.0, 8.0, points=[1.0, 2.0, 4.0, 5.5], epsabs=1e-14,
+C:\Users\redgi\Projects\namcg-lab@gpu\proposals\232-b-locality-L-polyhomogeneous\verify232_r1.py:416: IntegrationWarning: The maximum number of subdivisions (300) has been achieved.
+  If increasing the limit yields no improvement it is advised to analyze 
+  the integrand in order to determine the difficulties.  If the position of a 
+  local difficulty can be determined (singularity, discontinuity) one will 
+  probably gain from splitting up the interval and calling the integrator 
+  on the subranges.  Perhaps a special-purpose integrator should be used.
+  return _quad(g, 0.0, 8.0, points=[1.0, 2.0, 4.0, 5.5], epsabs=1e-14,
+PASS A1 Tr(O^-1 dO) = int_0^inf dt Tr(dO e^-tO) (random SPD, 5 draws)
+PASS A2 d=0: int_smin^1 s^-2 ds = 1/smin - 1 (unbounded part smin^-1 = Lambda_UV^2)  (1 - smin)/smin
+PASS A2 d=1: int_smin^1 s^-3/2 ds = 2/sqrt(smin) - 2 (unbounded part ~ Lambda_UV)  -2 + 2/sqrt(smin)
+PASS A2 d=2: int_smin^1 s^-1 ds = -ln(smin) (log term)  -log(smin)
+PASS A3 parity selection: covariance + homogeneity force Lambda_0 = Lambda_2 = 0, Lambda_1 free  [{Lambda_0: 0, Lambda_0p: 0, Lambda_2: 0, Lambda_2p: 0}]
+PASS B1a n=1 cone kernel = exact flat 2D heat kernel (6 random pts x 2 s)
+PASS B1b-i mode-wise radial semigroup composition (nu in {0,1/2,1,3/2,2})  worst rel 8.68e-16
+PASS B1c diagonal kernel psi-independent, = f_n(r^2/2s)/(4 pi n s)
+PASS B1d f_1 = 1; f_2(300), f_3(300) -> n; f_2(0) = 1 (z=1e-16 sample)  f1=1.000000000 f2(300)=2.000000 f3(300)=3.000000 f2(1e-16)=1.000e+00
+PASS B1e small-z fractional structure, n=2  val 1.015957 approx 1.015958 (z^{2/n} next term ~ 1.0e-04)
+PASS B1e small-z fractional structure, n=3  val 1.085512 approx 1.082511 (z^{2/n} next term ~ 3.0e-03)
+PASS C0 sector-aligned psi grid invariant under psi -> psi + pi/n (n=2,3)
+PASS C1 I-odd alternating insertions vanish: T[s](eps_n b) = 0 (n=2,3; 3 random b each; s=0.05,0.3,1)  worst |T|/T_|a| = 2.41e-17
+PASS C2a I-even insertions nonzero and equal their angular-mean trace (n=2,3; s=0.05,0.3,1)  worst |Te-Tmean|/Tmean = 2.91e-16
+PASS C2b almost-odd tooth T = 0.2 T_const, odd leading mode alone = 0 (n=2,3; s=0.05,0.3,1)  worst rel 1.06e-15
+PASS C3a0 probe |f_n(z)-n| < 1e-14 at z = 30, 45, 64 (n=2,3): cone diagonal flat to machine precision off the tip
+PASS C3a closed flat-region coefficient A_delta = n Gamma((delta+2)/2)/4: s*T(s) -> A_delta (n=2,3; delta=0,1,2)  worst |sT-A|/A over grid = 2.94e-03
+PASS C3b graded coefficient B_delta = 2^{delta/2} J_delta with J_delta = int x^{delta+1}(f_n(x^2)-n)dx: (T-A/s)/s^{delta/2} -> B_delta, O(s) convergence (n=2,3; delta=0,1,2)  worst rel at s=3e-4 = 5.00e-04
+PASS C3c residual exponent: R/s^{delta/2+1} -> -2^{delta/2+1}K_delta, K_delta = int x^{delta+3}(f_n(x^2)-n)dx, resolvable at the listed s (delta=0,1: 1e-3,3e-4; delta=2: 1e-2,3e-3; n=2,3)  worst |dqR|/|qR| = 9.08e-03
+PASS C4a isometry covariance T[a o I] = T[a] for generic data (n=2,3; 2 random trials; s=0.05,0.3)  worst |T[a o I]-T[a]|/T_|a| = 3.02e-16
+PASS C4b eps_n-odd data: a o I = -a pointwise, T[a o I] = -T[a] (linearity) and T[a o I] = T[a] (isometry) => T[a] = 0 (n=2,3; 2 trials; s=0.05,0.3)  worst rel = 2.97e-17
+VERIFY232-R1 A+B+C: 21/21

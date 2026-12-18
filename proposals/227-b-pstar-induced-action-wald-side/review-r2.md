@@ -1,0 +1,48 @@
+VERDICT: ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/0
+
+## Verdict
+All five r1 findings (F1/F2 major, F3/F4/F5 minor) are genuinely closed against live bytes; the new C5 cross-check independently verifies; the researcher's F4 deviations are correct and my r1 offsets were off by one (review-record correction, MINOR); no new blocking or major findings; the r1 duty-6 disposition (no payload) stands.
+
+## Source reading
+Digest + targeted reads. The r2 package is a record-correction (no definition/assumption/scope/status change), no milestone, and the tree is pinned unchanged since r1, so no full scan is required. Read in full: `C:\Users\redgi\Projects\namcg-lab@gpu\proposals\227-b-pstar-induced-action-wald-side\proposal-r2.md` (sha1 `6619d589…`, 43,424 B) and the verification script/output. Live bytes read at every cited site: `chapters/appH-microscopic-proofs.tex` (L2590, L4922–4979, L5082–5088, L5583–5604), `chapters/ch04-vierbein-emergence.tex` (L25–28), `chapters/ch02-preliminaries.tex` (L163), `chapters/ch10-lorentz-locking.tex` (L328), `chapters/ch12-hbev.tex` (L11, L87, L90), `chapters/ch17-agenda.tex` (L232–236, L246–248). Journal: `C:\Users\redgi\Projects\namcg-lab@gpu\scratch\gk227\journal-r2.md` (new); r1 journal untouched.
+
+## Re-verification of F1–F5 (live bytes, not the change list)
+
+**F1 (major) — CLOSED.** Result 2 (proposal L35–53), survey row 3 and classification rows 5–6 now state the mechanism *is derived* in appH L4922–4979 for the square-locked-block class (connection held at background value, not integrated; O = −g⁽⁰⁾D̄²+E(φ̄) with no φ̄-derivative in E; the ch08 L381–385 exercise comparison is performed at L4965–4979; composite coefficient 1/(16πG_eff)=N_0Λ²/(192π²) conditional on `ass:emergent-op` + Repair-II trace class; Branch B stands; AV-1 sharpened to use appH L4922–4979 as the H2-fixed baseline). Grep confirms the retracted claim appears only inside explicit retraction framings (L436, L442, L466: "is **retracted**", "is false"), never as an assertion; the F1b probe (absence of the three literal assertion forms PLUS presence of "retracted") passes legitimately, and the new F1b-CTRL control fires.
+
+**F2 (major) — CLOSED.** Table heading scoped ("mentions relevant to the edge's functional criterion … not a claim to have read every occurrence"); 17 rows. Row 14 (appH L5583–5604): W_R = ∫ds/s²(v^K−τ^K), W_X = −(1/8)∫ds/s²τ^K match live L5595–5596 exactly; finiteness without cutoff, W_X<0, W_R no fixed sign, c_T = ⅙W_R−4W_X match L5598; the L5604 closer withholding the emergent identification is verbatim. New rows 15–17: ch02 L163 (GHY), ch10 L328 ("The induced action on \(g_{\mu\nu}\) is"), ch12 L11/L87/L90 (`eq:GHY-again`) — all verified. Rows 3, 7 (exact appH L2590 text), 9 (L5084–5085 + L5086–5088), 10 (L5213–5214) corrected.
+
+**F3 (minor) — CLOSED.** Result 1 records 42 total / 16 Osterwalder–Schrader substring false positives / 26 semantic, with the appH FP line list and the ch10 L328 transformation-law note. My independent re-scan reproduces exactly 42/16/26 and the FP line list (appH L2730, 2738, 2748, 2759, 2769, 2778, 3011×2, 3013×2, 4186×2, 4373×2, 6641×2) — identical to the proposal.
+
+**F4 (minor) — CLOSED; ruling: the researcher is right; my r1 offsets were off by one.**
+- "ties derivative indices to tangent indices": live `grep -n`/`sed` show L5083 = "quadratic tests of Section~…", L5084 = "generated in this way. These structures need an ingredient that ties", L5085 = "derivative indices to tangent indices. The". The phrase spans **L5084–5085**; my r1 said L5083–5084. The researcher's account ("L5083 is the preceding line") matches the bytes exactly. r2 cites L5084–5085 in row 9 and AV-2 — correct.
+- ch04 frame-positing sentence: "it posits the Repair~II" at L25, "No Einstein equation is derived" at L27, "here." at L28; the sentence spans **L25–28**. My r1 said L25–27, one line short. r2 cites L25–28 — correct.
+- ρ²X sign at L5213–5214 and the exact row-7 text at appH L2590: match live bytes.
+- Per the dispatch instruction I record this as a correction to my r1 review record — MINOR, does not change the r1 verdict (the substantive r1 F4 point, that proposal-r1's citations pointed at the wrong sentences, was correct). The F4a probe accepts L5084–5085 (truth) or L5083–5085 (wider span) and correctly rejects my erroneous L5083–5084.
+
+**F5 (minor) — CLOSED.** Result 3 is softened to "the same emergent-metric specification gap (two sides of one missing ingredient)" with the inline qualification (ass:emergent-op is an assumption about the operator, ch17's criterion a requirement about a metric map; the manuscript does not assert their identity), the dependency-chain (iii) marked interpretive, and the classification row reading "documentary consistency — an interpretive step, not a mathematical identity". Not upgraded. Correct.
+
+## Checks performed
+- **Reproduction pack**: `python -I verify227_r2.py` → **125 pass / 0 fail, exit 0**, `VERIFY227R2 PASS`; fresh stdout byte-identical to saved `verify227_r2_output.txt` (sha1 `e4efb6ac…`, 13,113 B). All pins MATCH, including the three frozen r1 artifacts (proposal-r1 `714460c1…`, verify227_r1.py `aa231509…`, output `57933d10…`) and review-r1.md (`7ddc9503…`); manuscript pins unchanged (appH `969868f3…`, ch17 `76e2d8bf…`, ledger `0a1bf3c8…`, frontier `7a0b76d5…`).
+- **New controls verified to fire** (code read, values recomputed): C5-CTRL1 at N_0=16 → −Λ²/(2π²) ≠ 0; C5-CTRL2 multiplier 3 → ≠ 0; F1b-CTRL synthesizes an asserting document and trips; F3-CTRL (16>0; "Osterwalder-Schrader" contains one "Wald"); A/L/S/F-CTRL unchanged from r1.
+- **C5 independently re-derived** from manuscript text: 1/(16πG_eff) = N_0Λ²/(192π²) (appH L4977); ch17's induced coefficient 3/(8πG_eff) (L232–233); structural ratio [3/(8π)]/[1/(16π)] = 6; 6·N_0Λ²/(192π²) = N_0Λ²/(32π²) (6/192 = 1/32) = appH's operator-on-g coefficient magnitude (L4975–4976); at N_0=32 both reduce to Λ²/π²; ratio 1. Cross-consistent with eq:Z-sigma (−½Z(∂σ)², Z = 2N − 3/(4πG_eff v²)). Sign nowhere asserted — correctly scoped to the declared condition (ch17 L235–236); "ratio exactly 6" (multiplier) and the script's "ratio=1" (agreement) are compatible statements.
+- **Three fixed defects confirmed**: clean C5 check ships (the exploratory factor-2 slip is recorded, L415–419, not shipped); all 50 A-group anchors pass against live bytes; F1b probe strengthened with the firing control above.
+- **Bib**: IyerWald1994 / JacobsonKangMyers1994 pre-exist in `bib/namcg.bib` (review-verified r1); no new entries; the proposal marks them not independently re-verified — no citecheck obligation triggered.
+- **Scope/classification/non-emergence**: all r1 bounds preserved — labels untouched; Problem B OPEN / Priority: CRITICAL PATH / Completion: PROGRAMME CONDITIONAL (verbatim appH L2203–2205); missing step untouched; input (I) hypothesis; item-225/226 records untouched; LINEAR permanent; AV-4 excluded ("No argument in this package consumes a given metric"); AV-1 remains conjecture/unresolved.
+
+## Findings
+1. **Minor (review-record; not a proposal defect)** — Location: my r1 review, F4. Finding: my corrected line offsets were each off by one (appH L5083–5084 → actually L5084–5085; ch04 L25–27 → actually L25–28). The researcher's r2 deviations are right. Required action: recorded here and in `C:\Users\redgi\Projects\namcg-lab@gpu\scratch\gk227\journal-r2.md`; nothing to change in the proposal.
+2. **Minor (cosmetic, no action required)** — Location: proposal-r2.md pin table. Finding: the entry for proposal-r2.md itself is its pre-final-edit hash (`ddf50377…`), honestly labelled as such; a file cannot pin its own final hash, and my fresh run against the final file (6619d589…) reproduces the saved output, so there is no verification staleness. Note also the proposal's descriptive "F 21" group label vs 20 F-group entries in the output — harmless.
+No blocking findings. No major findings.
+
+## Scope of what is established
+- **Established (documentary consistency, scoped)**: the appH L4922–4979 record does derive the no-condensate-derivative mechanism for the square-locked-block class with the connection held at background value; its conditional composite coefficient agrees in magnitude with ch17's induced coefficient (structural multiplier 6; both → Λ²/π² at N_0=32; sign not asserted); the 42/16/26 decomposition is exact; the corrected citation offsets are live-verified.
+- **Conditional**: the coefficient identity holds under `ass:emergent-op` + Repair-II trace class; Branch B stands because no source states the induced-action functional.
+- **Still OPEN**: Problem B's missing step — the induced-action functional at the emergent metric, gated behind Problem A / discharge of `ass:dictionary` (ch17 L671–676). Untouched by this package.
+- **Not a breakthrough**: a bounded record correction; no M1–M5 trigger.
+
+## Recommended disposition
+**Integrate as a recorded scoped result — and nothing further (the r1 duty-6 answer stands).** ACCEPT: complete as ledger + frontier record only; **NO manuscript payload; NO integration ordinal consumed**; accepted counter stays 7; next integrated item remains ordinal 150; the periodic 3(a) full scan remains due at ordinal 153. No blind second gatekeeper required (no BREAKTHROUGH / LABEL-CHANGE-PROPOSED / M1).
+
+## Corrected snippet
+Not required. No manuscript text is proposed and no proposal-r2.md change is required. The only correction this round is to my own r1 review record (the two line offsets above), recorded here and in `C:\Users\redgi\Projects\namcg-lab@gpu\scratch\gk227\journal-r2.md`.

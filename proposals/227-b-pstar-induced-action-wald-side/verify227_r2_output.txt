@@ -1,0 +1,174 @@
+[P] sha1:chapters/appH-microscopic-proofs.tex: PASS  -- got 969868f3808857c3351b1ffa0e6d761311bc0b44 want 969868f3808857c3351b1ffa0e6d761311bc0b44
+[P] size:chapters/appH-microscopic-proofs.tex: PASS  -- got 1353883 want 1353883
+[P] sha1:chapters/ch17-agenda.tex: PASS  -- got 76e2d8bfbb938631eae3295fa3caef30097e6e34 want 76e2d8bfbb938631eae3295fa3caef30097e6e34
+[P] sha1:proposals/227-b-pstar-induced-action-wald-side/proposal-r1.md: PASS  -- got 714460c1c6280ea6f79705801c60e8297cff9cd8 want 714460c1c6280ea6f79705801c60e8297cff9cd8
+[P] size:proposals/227-b-pstar-induced-action-wald-side/proposal-r1.md: PASS  -- got 34012 want 34012
+[P] sha1:proposals/227-b-pstar-induced-action-wald-side/review-r1.md: PASS  -- got 7ddc95030fa902b923e30d563f9ddf7e78bb0f4a want 7ddc95030fa902b923e30d563f9ddf7e78bb0f4a
+[P] size:proposals/227-b-pstar-induced-action-wald-side/review-r1.md: PASS  -- got 15484 want 15484
+[P] sha1:proposals/227-b-pstar-induced-action-wald-side/verify227_r1.py: PASS  -- got aa2315096d2b76e56eb549c17388509e3e92e9b6 want aa2315096d2b76e56eb549c17388509e3e92e9b6
+[P] sha1:proposals/227-b-pstar-induced-action-wald-side/verify227_r1_output.txt: PASS  -- got 57933d1006a1114e5cacb4815465aa3b387e8ede want 57933d1006a1114e5cacb4815465aa3b387e8ede
+[P] sha1:reports/graph/frontier.yaml: PASS  -- got 7a0b76d594152d4554b1cc9dfc6628405003ab6d want 7a0b76d594152d4554b1cc9dfc6628405003ab6d
+[P] size:reports/graph/frontier.yaml: PASS  -- got 2953244 want 2953244
+[P] sha1:reports/ledger.md: PASS  -- got 0a1bf3c8af654ed0897f370840cfeb59a47a1d58 want 0a1bf3c8af654ed0897f370840cfeb59a47a1d58
+[P] size:reports/ledger.md: PASS  -- got 1095890 want 1095890
+[P-CTRL] wrong-sha-control-fires: PASS  -- control must fire
+[A] anchor:B-missing-step-area-clause: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:B-missing-step-specified-map: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:item215-closer-no-induced-action: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:item215-closer-emergent-op: PASS  -- count=7 expected=7 in chapters/appH-microscopic-proofs.tex
+[A] anchor:measurefactor-closer: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:iyer-wald-no-selection: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:no-value-sign-Geff: PASS  -- count=11 expected=11 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F-no-induced-EH: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F-index-tying-ingredient: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F-assumption-assumed-not-derived: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F-discharge-is-missing-step: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F-discharge-or-replace: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F-missing-step-head: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:D-induced-action-not-examined: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:measurefactor-sigma-v: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:item215-area-cancels-at-6-2: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:Ntot-definition: PASS  -- count=5 expected=5 in chapters/appH-microscopic-proofs.tex
+[A] anchor:ch8-remark-displayed-action-does-not-supply: PASS  -- count=1 expected=1 in chapters/ch08-heat-kernel.tex
+[A] anchor:ch8-remark-mechanism: PASS  -- count=1 expected=1 in chapters/ch08-heat-kernel.tex
+[A] anchor:ch8-remark-discharge: PASS  -- count=1 expected=1 in chapters/ch08-heat-kernel.tex
+[A] anchor:ass-emergent-op-body: PASS  -- count=1 expected=1 in chapters/ch08-heat-kernel.tex
+[A] anchor:ch6-area-from-emergent: PASS  -- count=1 expected=1 in chapters/ch06-entanglement-equilibrium.tex
+[A] anchor:ch6-Geff-is-a-name: PASS  -- count=1 expected=1 in chapters/ch06-entanglement-equilibrium.tex
+[A] anchor:ch17-specified-map: PASS  -- count=1 expected=1 in chapters/ch17-agenda.tex
+[A] anchor:ch17-declared-condition: PASS  -- count=1 expected=1 in chapters/ch17-agenda.tex
+[A] anchor:ch17-dictionary-gating: PASS  -- count=1 expected=1 in chapters/ch17-agenda.tex
+[A] anchor:ch4-frame-posited: PASS  -- count=1 expected=1 in chapters/ch04-vierbein-emergence.tex
+[A] anchor:ch4-no-einstein: PASS  -- count=1 expected=1 in chapters/ch04-vierbein-emergence.tex
+[A] anchor:F1-scaffold-induces-head: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F1-connection-held: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F1-E-no-derivative: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F1-no-condensate-derivative: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F1-independent-of-LUV: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F1-N0-32: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F1-composite-vanishes: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F1-no-dsigma-squared: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F1-induced-term-of-Zsigma: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F1-replacement-supplies: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F2-product-background-head: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F2-Wfinite: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F2-emergent-identification-withheld: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F2-no-value-sign-Geff: PASS  -- count=2 expected=2 in chapters/appH-microscopic-proofs.tex
+[A] anchor:ch02-GHY-site: PASS  -- count=1 expected=1 in chapters/ch02-preliminaries.tex
+[A] anchor:ch10-lie-derivative: PASS  -- count=1 expected=1 in chapters/ch10-lorentz-locking.tex
+[A] anchor:ch12-GHY-site: PASS  -- count=1 expected=1 in chapters/ch12-hbev.tex
+[A] anchor:F4-ties-derivative-indices: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F4-rho2X-sign: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F4-row7-exact-L2590: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F4-ch4-frame-posited: PASS  -- count=1 expected=1 in chapters/ch04-vierbein-emergence.tex
+[A] anchor:F5-specified-map-between-them: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A-CTRL1] absent-string-control-fires: PASS  -- an absent string must count 0, never 1
+[A-CTRL2] multi-occurrence-control-fires: PASS  -- status sentence occurs 22 times (payload convention: 22)
+[L] label-defined:sec:status-B: PASS  -- definitions=1
+[L] label-defined:sec:status-F: PASS  -- definitions=1
+[L] label-defined:ass:emergent-op: PASS  -- definitions=1
+[L] label-defined:ass:dictionary: PASS  -- definitions=1
+[L] label-defined:eq:first-law: PASS  -- definitions=1
+[L] label-defined:eq:W-expand: PASS  -- definitions=1
+[L] label-defined:eq:Z-sigma: PASS  -- definitions=1
+[L] label-defined:eq:O-eta: PASS  -- definitions=1
+[L] label-defined:thm:Geff: PASS  -- definitions=1
+[L] label-defined:rem:ch8-scaffold-vs-emergent: PASS  -- definitions=1
+[L] label-defined:sec:status-C: PASS  -- definitions=1
+[L] label-defined:sec:status-D: PASS  -- definitions=1
+[L] label-defined:ch:vierbein-emergence: PASS  -- definitions=1
+[L-CTRL] fabricated-label-control-fires: PASS  -- fabricated label must define 0 times
+[L] ass:emergent-op-used: PASS  -- use sites=33
+[C1] A-equals-minus-one-eighth-R_ijij-da: PASS  -- residual=0
+[C1-CTRL] wrong-prefactor-control-fires: PASS  -- prefactor -1/4 must give a nonzero residual
+[C2] Ntot-at-6-2-is-zero: PASS  -- N_tot(6,2)=0
+[C2-CTRL] neighbouring-content-control-fires: PASS  -- N_tot(6,1)=4 must be nonzero
+[C3] fixed-state-6-2-is-minus-4Y: PASS  -- got -4*Y
+[C3-CTRL1] periodic-6-2-vanishes-control: PASS  -- periodic at (6,2) must vanish, got 0
+[C3-CTRL2] wrong-content-control-fires: PASS  -- a wrong content must not vanish
+[C4a] two-contributions-sum-to-4Y: PASS  -- sum=4*Y
+[C4b] area-parts-cancel: PASS  -- A-coefficient=0
+[C4-CTRL1] wrong-contribution-control-fires: PASS  -- identical contributions must leave a nonzero A-coefficient
+[C4c] replica-difference-at-6-2-is-4Y: PASS  -- A=0 Y=4 Z=0
+[C4d] replica-difference-agrees-with-stated-sum: PASS  -- recorded difference must equal the stated 4Y sum
+[S] mention-scan-runs: PASS  -- 42 mention sites across 4 files
+[S] ch06-recorded-name-disclaimer: PASS  -- ch06 says 1/(4Geff) is a NAME, not a derived coefficient
+[S] ch17-recorded-declared-condition: PASS  -- ch17 says the sign of Geff is a declared condition
+[S] item215-records-no-induced-action-side: PASS
+[S] item215-records-emergent-op-gate: PASS
+[S] F-missing-step-includes-discharge: PASS  -- appH records: F's missing step includes discharging ass:emergent-op
+[S-CTRL] disclaimer-absence-control-fires: PASS  -- absence check must be able to report absence
+[C5a] appH-and-ch17-induced-coefficients-agree: PASS  -- appH=LUV**2/pi**2 ch17=LUV**2/pi**2 diff=0
+[C5b] the-ratio-is-exactly-one: PASS  -- ratio=1
+[C5c] N0-32-gives-LUV-squared-over-pi-squared: PASS  -- with N_0=32 the coefficient is LUV**2/pi**2
+[C5-CTRL1] wrong-N0-control-fires: PASS  -- N_0=16 must not reproduce the identity
+[C5-CTRL2] wrong-multiplier-control-fires: PASS  -- multiplier 3 (not 6) must not reproduce the identity
+[F1a] r2-states-the-mechanism-is-derived-in-appH: PASS  -- the corrected result-2 wording must cite appH L4922-4979
+[F1b] r2-retracts-the-anywhere-claim: PASS  -- the false claim must be absent AND the retraction present
+[F1c] r2-records-the-conditional-coefficient: PASS  -- the appH L4976-4977 coefficient identity must be recorded
+[F1d] r2-keeps-AV1-on-its-success-criterion: PASS  -- AV-1 must survive, resting on H2
+[F2a] r2-has-the-scaffold-row: PASS  -- survey row for appH L4922-4979
+[F2b] r2-has-the-product-background-row: PASS  -- survey row for appH L5583-5604
+[F2c] r2-has-the-GHY-Lie-sites: PASS  -- the ch02/ch10/ch12 GHY and Lie-derivative sites
+[F2d] r2-records-W_R-and-W_X: PASS  -- the derived coefficients W_R, W_X must be named
+[F2e] r2-scopes-or-completes-the-table: PASS  -- the 'Every mention' claim must be scoped or the table completed
+[F3a] r2-notes-the-osterwalder-false-positive: PASS  -- the 16 Osterwalder-Schrader false positives and the 26 semantic count
+[F3b] mention-count-reproduces-42-16-26: PASS  -- total=42 false-positive=16 semantic=26
+[F3-CTRL] false-positive-detection-has-teeth: PASS  -- the filter must actually catch the substring case
+[F4a] r2-corrects-ties-derivative-indices-offset: PASS  -- the 'ties derivative indices' citation
+[F4b] r2-corrects-ch04-offset: PASS  -- the ch04 frame-positing citation
+[F4c] r2-corrects-rho2X-offset: PASS  -- the rho^2 X sign citation
+[F4d] r2-uses-the-exact-L2590-text: PASS  -- row 7 must carry the manuscript's exact appH L2590 wording
+[F5a] r2-softens-the-same-object-claim: PASS  -- the softened synthesis wording
+[F5b] r2-keeps-documentary-consistency-class: PASS  -- classification stays documentary consistency, not mathematical identity
+[F-CTRL] absent-probe-control-fires: PASS  -- absence probe must report absence
+[F1b-CTRL] asserted-claim-control-fires: PASS  -- an asserting document must trip the F1b test
+
+  A        50 pass  0 fail
+  A-CTRL1   1 pass  0 fail
+  A-CTRL2   1 pass  0 fail
+  C1        1 pass  0 fail
+  C1-CTRL   1 pass  0 fail
+  C2        1 pass  0 fail
+  C2-CTRL   1 pass  0 fail
+  C3        1 pass  0 fail
+  C3-CTRL1  1 pass  0 fail
+  C3-CTRL2  1 pass  0 fail
+  C4-CTRL1  1 pass  0 fail
+  C4a       1 pass  0 fail
+  C4b       1 pass  0 fail
+  C4c       1 pass  0 fail
+  C4d       1 pass  0 fail
+  C5-CTRL1  1 pass  0 fail
+  C5-CTRL2  1 pass  0 fail
+  C5a       1 pass  0 fail
+  C5b       1 pass  0 fail
+  C5c       1 pass  0 fail
+  F-CTRL    1 pass  0 fail
+  F1a       1 pass  0 fail
+  F1b       1 pass  0 fail
+  F1b-CTRL  1 pass  0 fail
+  F1c       1 pass  0 fail
+  F1d       1 pass  0 fail
+  F2a       1 pass  0 fail
+  F2b       1 pass  0 fail
+  F2c       1 pass  0 fail
+  F2d       1 pass  0 fail
+  F2e       1 pass  0 fail
+  F3-CTRL   1 pass  0 fail
+  F3a       1 pass  0 fail
+  F3b       1 pass  0 fail
+  F4a       1 pass  0 fail
+  F4b       1 pass  0 fail
+  F4c       1 pass  0 fail
+  F4d       1 pass  0 fail
+  F5a       1 pass  0 fail
+  F5b       1 pass  0 fail
+  L        14 pass  0 fail
+  L-CTRL    1 pass  0 fail
+  P        13 pass  0 fail
+  P-CTRL    1 pass  0 fail
+  S         6 pass  0 fail
+  S-CTRL    1 pass  0 fail
+TOTAL 125 pass, 0 fail
+VERIFY227R2 PASS

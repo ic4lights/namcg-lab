@@ -1,0 +1,96 @@
+[P] sha1:chapters/appH-microscopic-proofs.tex: PASS  -- got 969868f3808857c3351b1ffa0e6d761311bc0b44 want 969868f3808857c3351b1ffa0e6d761311bc0b44
+[P] size:chapters/appH-microscopic-proofs.tex: PASS  -- got 1353883 want 1353883
+[P] sha1:chapters/ch17-agenda.tex: PASS  -- got 76e2d8bfbb938631eae3295fa3caef30097e6e34 want 76e2d8bfbb938631eae3295fa3caef30097e6e34
+[P] sha1:reports/graph/frontier.yaml: PASS  -- got 7a0b76d594152d4554b1cc9dfc6628405003ab6d want 7a0b76d594152d4554b1cc9dfc6628405003ab6d
+[P] size:reports/graph/frontier.yaml: PASS  -- got 2953244 want 2953244
+[P] sha1:reports/ledger.md: PASS  -- got 0a1bf3c8af654ed0897f370840cfeb59a47a1d58 want 0a1bf3c8af654ed0897f370840cfeb59a47a1d58
+[P] size:reports/ledger.md: PASS  -- got 1095890 want 1095890
+[P-CTRL] wrong-sha-control-fires: PASS  -- control must fire
+[A] anchor:B-missing-step-area-clause: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:B-missing-step-specified-map: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:item215-closer-no-induced-action: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:item215-closer-emergent-op: PASS  -- count=7 expected=7 in chapters/appH-microscopic-proofs.tex
+[A] anchor:measurefactor-closer: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:iyer-wald-no-selection: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:no-value-sign-Geff: PASS  -- count=11 expected=11 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F-no-induced-EH: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F-index-tying-ingredient: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F-assumption-assumed-not-derived: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F-discharge-is-missing-step: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F-discharge-or-replace: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:F-missing-step-head: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:D-induced-action-not-examined: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:measurefactor-sigma-v: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:item215-area-cancels-at-6-2: PASS  -- count=1 expected=1 in chapters/appH-microscopic-proofs.tex
+[A] anchor:Ntot-definition: PASS  -- count=5 expected=5 in chapters/appH-microscopic-proofs.tex
+[A] anchor:ch8-remark-displayed-action-does-not-supply: PASS  -- count=1 expected=1 in chapters/ch08-heat-kernel.tex
+[A] anchor:ch8-remark-mechanism: PASS  -- count=1 expected=1 in chapters/ch08-heat-kernel.tex
+[A] anchor:ch8-remark-discharge: PASS  -- count=1 expected=1 in chapters/ch08-heat-kernel.tex
+[A] anchor:ass-emergent-op-body: PASS  -- count=1 expected=1 in chapters/ch08-heat-kernel.tex
+[A] anchor:ch6-area-from-emergent: PASS  -- count=1 expected=1 in chapters/ch06-entanglement-equilibrium.tex
+[A] anchor:ch6-Geff-is-a-name: PASS  -- count=1 expected=1 in chapters/ch06-entanglement-equilibrium.tex
+[A] anchor:ch17-specified-map: PASS  -- count=1 expected=1 in chapters/ch17-agenda.tex
+[A] anchor:ch17-declared-condition: PASS  -- count=1 expected=1 in chapters/ch17-agenda.tex
+[A] anchor:ch17-dictionary-gating: PASS  -- count=1 expected=1 in chapters/ch17-agenda.tex
+[A] anchor:ch4-frame-posited: PASS  -- count=1 expected=1 in chapters/ch04-vierbein-emergence.tex
+[A] anchor:ch4-no-einstein: PASS  -- count=1 expected=1 in chapters/ch04-vierbein-emergence.tex
+[A-CTRL1] absent-string-control-fires: PASS  -- an absent string must count 0, never 1
+[A-CTRL2] multi-occurrence-control-fires: PASS  -- status sentence occurs 22 times (payload convention: 22)
+[L] label-defined:sec:status-B: PASS  -- definitions=1
+[L] label-defined:sec:status-F: PASS  -- definitions=1
+[L] label-defined:ass:emergent-op: PASS  -- definitions=1
+[L] label-defined:ass:dictionary: PASS  -- definitions=1
+[L] label-defined:eq:first-law: PASS  -- definitions=1
+[L] label-defined:eq:W-expand: PASS  -- definitions=1
+[L] label-defined:eq:Z-sigma: PASS  -- definitions=1
+[L] label-defined:eq:O-eta: PASS  -- definitions=1
+[L] label-defined:thm:Geff: PASS  -- definitions=1
+[L] label-defined:rem:ch8-scaffold-vs-emergent: PASS  -- definitions=1
+[L] label-defined:sec:status-C: PASS  -- definitions=1
+[L] label-defined:sec:status-D: PASS  -- definitions=1
+[L] label-defined:ch:vierbein-emergence: PASS  -- definitions=1
+[L-CTRL] fabricated-label-control-fires: PASS  -- fabricated label must define 0 times
+[L] ass:emergent-op-used: PASS  -- use sites=33
+[C1] A-equals-minus-one-eighth-R_ijij-da: PASS  -- residual=0
+[C1-CTRL] wrong-prefactor-control-fires: PASS  -- prefactor -1/4 must give a nonzero residual
+[C2] Ntot-at-6-2-is-zero: PASS  -- N_tot(6,2)=0
+[C2-CTRL] neighbouring-content-control-fires: PASS  -- N_tot(6,1)=4 must be nonzero
+[C3] fixed-state-6-2-is-minus-4Y: PASS  -- got -4*Y
+[C3-CTRL1] periodic-6-2-vanishes-control: PASS  -- periodic at (6,2) must vanish, got 0
+[C3-CTRL2] wrong-content-control-fires: PASS  -- a wrong content must not vanish
+[C4a] two-contributions-sum-to-4Y: PASS  -- sum=4*Y
+[C4b] area-parts-cancel: PASS  -- A-coefficient=0
+[C4-CTRL1] wrong-contribution-control-fires: PASS  -- identical contributions must leave a nonzero A-coefficient
+[C4c] replica-difference-at-6-2-is-4Y: PASS  -- A=0 Y=4 Z=0
+[C4d] replica-difference-agrees-with-stated-sum: PASS  -- recorded difference must equal the stated 4Y sum
+[S] mention-scan-runs: PASS  -- 42 mention sites across 4 files
+[S] ch06-recorded-name-disclaimer: PASS  -- ch06 says 1/(4Geff) is a NAME, not a derived coefficient
+[S] ch17-recorded-declared-condition: PASS  -- ch17 says the sign of Geff is a declared condition
+[S] item215-records-no-induced-action-side: PASS
+[S] item215-records-emergent-op-gate: PASS
+[S] F-missing-step-includes-discharge: PASS  -- appH records: F's missing step includes discharging ass:emergent-op
+[S-CTRL] disclaimer-absence-control-fires: PASS  -- absence check must be able to report absence
+
+  A        28 pass  0 fail
+  A-CTRL1   1 pass  0 fail
+  A-CTRL2   1 pass  0 fail
+  C1        1 pass  0 fail
+  C1-CTRL   1 pass  0 fail
+  C2        1 pass  0 fail
+  C2-CTRL   1 pass  0 fail
+  C3        1 pass  0 fail
+  C3-CTRL1  1 pass  0 fail
+  C3-CTRL2  1 pass  0 fail
+  C4-CTRL1  1 pass  0 fail
+  C4a       1 pass  0 fail
+  C4b       1 pass  0 fail
+  C4c       1 pass  0 fail
+  C4d       1 pass  0 fail
+  L        14 pass  0 fail
+  L-CTRL    1 pass  0 fail
+  P         7 pass  0 fail
+  P-CTRL    1 pass  0 fail
+  S         6 pass  0 fail
+  S-CTRL    1 pass  0 fail
+TOTAL 72 pass, 0 fail
+VERIFY227R1 PASS

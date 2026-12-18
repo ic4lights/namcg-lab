@@ -1,0 +1,72 @@
+==========================================================================
+Section A   tr E(sigma) recovered from eq:V (ch03 L240-245)
+==========================================================================
+  order-1 part of Tr M^2: 12 terms (drops out of the Hessian)
+  order-2 part: 128 terms
+  tr E(sigma) = 16*lambda*(2*sigma**2 + 4*sigma*v + v**2)
+PASS       A1  tr E(sigma) == 16 lam (v^2 + 4 v sigma + 2 sigma^2)   [appH L4972]  | exact 4x4 algebra from eq:V alone, no hand reduction
+CTRL-FIRED  A-CTRL1  the order-1 piece 2Tr(AB1) is NOT silently counted as quadratic  | including 2Tr(AB1) changes tr E
+CTRL-FIRED  A-CTRL2  a factor-2 error in E = (1/2)Hessian is detected  | E = Hessian (no 1/2) gives 2x target
+CTRL-FIRED  A-CTRL3  dropping Tr(B1^2) (keeping only 2Tr(AB2)) is detected  | the r^2 Tr((Psi+Psi^dag)^2) piece is essential
+==========================================================================
+Section B   the (phi, a) blocks of eq:Smicro with A dynamical
+==========================================================================
+PASS       B1  D Phi depends on a ALGEBRAICALLY (no d a anywhere in eq:Smicro)  | A has no kinetic term: its EOM is the current identity eq:gauge-eom
+  a-block            = r^2 * Tr(a^dag a) ? True
+  a-block / r^2      = Tr(a^dag a), independent of v, sigma and LUV
+PASS       B2  a-block = r^2 * Tr(a^dag a): derivative-free, no curvature, 2 powers of Phibar  | O_a = (v+sigma)^2 * (flat metric on the a-space): NO derivative of a
+PASS       B2b the action contains no derivative of a (A is auxiliary)  | eq:Smicro has no kinetic term for A; its EOM is the current identity
+  degrees in (v,sigma):  a-block = 2   a-C mixing = 1
+PASS       B3  a-(d phi) mixing carries exactly ONE power of Phibar (r^1)  | B ~ r * (derivative of phi): 1 power of Phibar vs 2 in O_a
+  Schur correction B^2/O_a      = v- and sigma-free (checked in B4)
+PASS       B4  Schur complement B^T O_a^-1 B is independent of v AND of sigma  | condensate dependence cancels EXACTLY: B has 1 power, O_a has 2
+  structural Schur scalar B^2/O_a = c_B**2/c_A
+PASS       B5  the structural Schur scalar is v- and sigma-free  | c_B^2/c_A: no condensate scale at all
+CTRL-FIRED  B-CTRL1  an a-block with ONE power of r would leave a v-dependence  | O_a ~ r^1 instead of r^2 breaks the cancellation
+CTRL-FIRED  B-CTRL2  a mixing block with TWO powers of r would leave a v-dependence  | B ~ r^2 breaks the cancellation
+CTRL-FIRED  B-CTRL3  a mixing block with ZERO powers of r would leave a v-dependence  | B ~ r^0 breaks the cancellation
+CTRL-FIRED  B-CTRL4  a wrong power of r in the a-block is detected
+CTRL-FIRED  B-CTRL5  a derivative of a in the action would be detected  | eq:Smicro contains no d A, so no kinetic term for the internal connection
+
+==========================================================================
+Section C   heat trace of the a-block: no condensate derivative, no LUV^2
+==========================================================================
+  I(a,b) through k=5 = a**5*m2**5/600 - a**4*m2**4/96 + a**3*m2**3/18 - a**2*m2**2/4 + a*m2 - b**5*m2**5/600 + b**4*m2**4/96 - b**3*m2**3/18 + b**2*m2**2/4 - b*m2 - log(a) + log(b)
+PASS       C1  the ln-LUV coefficient of the a-determinant is m^2-INDEPENDENT  | it is the a_0 volume term: sigma (hence r, hence Phibar) drops out
+PASS       C2  I - log(1/a) has a FINITE a->0 limit: no power divergence in LUV  | I = log(1/a) + F(b,m) + o(1) with F finite: no LUV^2 or LUV^4 term from a derivative-free operator; F = -b**5*m2**5/600 + b**4*m2**4/96 - b**3*m2**3/18 + b**2*m2**2/4 - b*m2 + log(b)
+PASS       C3  the a-block heat trace contains no derivative of the condensate  | O_a = r(x)^2 * 1 has no principal symbol, so no (d sigma)^2 at any order in s
+CTRL-FIRED  C-CTRL1  a wrong log coefficient (m^2-dependent) would be detected  | if the log coefficient carried m^2 the C1 test would fail
+CTRL-FIRED  C-CTRL2  keeping the k=1 term as a->0 finite would be detected  | k>=1 terms carry (b^k - a^k) -> b^k, finite: they are LUV-independent
+CTRL-FIRED  C-CTRL3  an operator WITH a Laplacian would put (d phi)^2 into a_2  | structural: the a-block has no principal symbol at all
+==========================================================================
+Section D   baseline reduction: frozen limit and induced-EH arithmetic
+==========================================================================
+PASS       D1  frozen limit recovers appH L4935  O = -g0 Dbar^2 + E(Phibar)  | the a-block is simply dropped; no term of it survives at a = 0
+PASS       D2  tr E(sigma) contains no derivative of the condensate  | appH L4957-4960: no LUV^4/LUV^2/ln LUV term has a d(Phibar) outside a total derivative
+  (1/16piGeff) * int sqrt(g) R = Lambda**2*N_0*dsig2/(32*pi**2*v**2)
+PASS       D3  (1/(16 pi G_eff)) * 6 (d sigma)^2 / v^2 == N_0 LUV^2 (d sigma)^2 /(32 pi^2 v^2)  | reproduces appH L4975-4977 exactly; 192/6 = 32
+CTRL-FIRED  D-CTRL1  using 192 pi^2 in place of 32 pi^2 would be detected
+CTRL-FIRED  D-CTRL2  dropping the 1/v^2 from sqrt(g)R would be detected
+==========================================================================
+Section E   the conformal identity behind appH L4969 and L4975-4977
+==========================================================================
+PASS       E1  sqrt(g)R[g] = 6 (d sigma)^2/v^2 + total divergence   [appH L4969]  | exact identity; the "up to a total derivative" is exhibited explicitly
+CTRL-FIRED  E-CTRL1  dropping the -6 sigma Box(sigma)/v^2 piece would be detected
+CTRL-FIRED  E-CTRL2  a wrong power of v in the 6(d sigma)^2/v^2 term would be detected
+CTRL-FIRED  E-CTRL3  a sign flip of the total divergence would be detected
+PASS       E2  (1/(16 pi G_eff)) 6 (d sigma)^2/v^2 = N_0 LUV^2 (d sigma)^2/(32 pi^2 v^2)  | reproduces appH L4975-4977; 192/6 = 32
+PASS       E3  at N_0 = 32 the induced coefficient is LUV^2 (d sigma)^2/(pi^2 v^2)
+CTRL-FIRED  E-CTRL4  using 192 pi^2 in place of 32 pi^2 would be detected
+CTRL-FIRED  E-CTRL5  dropping the 1/v^2 from sqrt(g)R would be detected
+==========================================================================
+Section F   parameter-range coverage and counterexample teeth
+==========================================================================
+PASS       F1  the condensate cancellation holds over the full (v, sigma) range tested  | sigma/v from -0.9 to 3 (both signs), v from 0.3 to 100; 0 failures
+PASS       F2  tr E is quadratically homogeneous in v and linear in lambda  | three v and three lambda; 0 failures
+CTRL-FIRED  F-CTRL1  a cancellation that only held at the default v would be detected  | O_a ~ r^1 fails at every v, including the default
+CTRL-FIRED  F-CTRL2  a tr E missing the 2 sigma^2 term would be detected
+CTRL-FIRED  F-CTRL3  a cancellation that failed for sigma < 0 would be detected
+
+==========================================================================
+SUMMARY   pass=18  fail=0  controls fired=21
+==========================================================================

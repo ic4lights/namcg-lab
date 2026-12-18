@@ -1,0 +1,19 @@
+- id: B.nonblock-h2-prove-locality-L-polyhomogeneous
+    named_as: "review-216-r2 Open avenues, ranked, item 2, verbatim (ASCII-ised): Prove L for l_n - n l_1 with coefficients that jump across the slice, via a polyhomogeneous expansion on the blow-up of Sigma. This would make the general-direction area/log statement unconditional in the bosonic sectors. [proposals/216-b-connection-rdm-pbreaking/review-r2.md Open avenues item 2; review-r1.md item 2; appH item-216 paragraph (assumption L)]"
+    requires_symbols:
+    - "the small-s expansion of l_n[eps c--] - n l_1[eps c--] for coefficients jumping across the slice through Sigma, in the bosonic sectors"
+    available_from:
+    - "appH item-216 paragraph (The reduced density matrix along directions that break the reflection of the slice, appH L2906-2927: c_{++}, c_{--} decomposition, I-parity count, assumption L, Dirac exclusion)"
+    - "appH item-215 paragraph (appH L2856-2905: data A, Y, Z; three replica functionals; (6,2) result; hypotheses H1, H2)"
+    missing_inputs:
+    - "no source proves the expansion; SME scout 20261214-0446 Route 1 finds no paper with an interface through the edge stratum and says the self-adjoint extension must be named"
+    - "the choice of extension at Sigma is a prescription not recorded as fixed"
+    prior_attempts: []
+    state: untried
+    rank: 9
+    rank_reason: "MINTED post-140 from review-216-r2 avenue 2. Positive-aimed with a named published machine (scout lead), few missing inputs (rule 3), but RULE 1 flag: c-- = 0 directions already attain every (A, Y, Z) value, so success makes only the general-direction bosonic statement unconditional; ranks below the Dirac edge and the Wald edge."
+    lead_for_researcher: "review-216-r2 avenue 2 only. SME scout 20261214-0446 Route 1 as LEAD (abstract-level, not independently verified, none in the bib): Mazzeo-Vertman arXiv:1103.0448, Vertman arXiv:1301.7290, Bahuaud-Dryden-Vertman arXiv:1105.5119, Gilkey-Kirsten-Vassilevich hep-th/0101105; the scout's model-operator target is its own statement, not a source of this frontier."
+    closable_now: "conditional - scoped package; serialised in chain 3 behind the Dirac and Wald edges"
+    post143_note: "POST-143 (items 217, 218). Named again as review-217-r2 Open avenues item 3, verbatim: Prove L, now including the Dirac part. Item 217 extended the I-parity count to the Dirac sectors (I lifted by gamma5, odd Clifford rank breaks the count), so the Dirac half of L is now stated inside the same assumption rather than excluded; what remains missing is the expansion itself. Review-218-r2 avenue 6 lists L again. Rank 9 unchanged: rule 1 still flags it (the c-- = 0 directions already attain every (A, Y, Z) value)."
+    post225_note: "POST-225 (item 225; no integration ordinal; ledger ## 225 Open step). Rank 9 CONFIRMED (co-band second, behind B.nonblock-h2-pstar-smooth-class-without-regularity-hypothesis on rule 3). The rule-1 flag is unchanged: the c-- = 0 directions already attain every (A, Y, Z) value, so success makes only the general-direction bosonic statement unconditional. Nothing in item 225 changes this edge record."
+    post226_note: "POST-226 (item 226, ordinal 149; ledger ## 226). Rank 9 CONFIRMED (co-band; rule-1 flag unchanged: the c-- = 0 directions already attain every (A, Y, Z) value, so success makes only the general-direction bosonic statement unconditional; the expansion is proved by no source and the extension prescription at Sigma is not recorded as fixed). Recorded as the FIRST ALTERNATE for item-227 (the only remaining chain-3 edge with a named published machine - the scout Route-1 leads; the package attempt itself is unconditional). Nothing in item 226 changes this edge record."

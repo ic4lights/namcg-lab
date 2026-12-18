@@ -1,0 +1,10 @@
+dal[0,1] = 2*x1**2*Derivative(A(S, x3, x4), S) + 2*x2**2*Derivative(A(S, x3, x4), S) + 2*A(S, x3, x4)
+  (x1,x2)-const coeff of dal[0,1]: 2*A(S, x3, x4)
+Th1[0,1] = 2*t1**2*(x1**2*Derivative(A(S, x3, x4), S) + x2**2*Derivative(A(S, x3, x4), S) + A(S, x3, x4))
+  (x1,x2)-const coeff of Th1[0,1]: 2*t1**2*A(S, x3, x4)
+N^3_{01} = 2*t1**2*t2*(x1**2*Derivative(A(S, x3, x4), S, x3) + x2**2*Derivative(A(S, x3, x4), S, x3) + Derivative(A(S, x3, x4), x3))
+  (x1,x2)-const coeff of N^3_{01}: 2*t1**2*t2*Derivative(A(S, x3, x4), x3)
+residual(3,0,1) = 4*t1**2*t2*(x1**2*Derivative(A(S, x3, x4), S, x3) + x2**2*Derivative(A(S, x3, x4), S, x3) + Derivative(A(S, x3, x4), x3))
+  (x1,x2)-const coeff of residual(3,0,1): 4*t1**2*t2*Derivative(A(S, x3, x4), x3)
+  equals 4 t1^2 t2 * d_3 A ? True
+residual(3,1,0) const coeff: -4*t1**2*t2*Derivative(A(S, x3, x4), x3)  equals -4 t1^2 t2 d_3 A ? True

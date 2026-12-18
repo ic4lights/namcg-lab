@@ -1,0 +1,17 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+b6d697076f51e6e6b81398ef95b9e05788fb112e chapters/appH-microscopic-proofs.tex (1342909 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 573 pages, 4085779 bytes
+probe 'The extraction of the reduced conditions from the': 1
+probe 'uniform in the profile degree and in': 1
+probe 'remains a statement at the computed degrees': 1
+probe 'takes as hypothesis the selection of': 2
+probe 'the extension of the coupling step to general smooth profiles remains open': 1
+probe 'each reduced condition is an exact nonzero polynomial multiple': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS

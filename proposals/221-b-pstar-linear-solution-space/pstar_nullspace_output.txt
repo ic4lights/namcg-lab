@@ -1,0 +1,47 @@
+=== N4: Method B residual with S := x1^2+x2^2 equals the Method-A residual ===
+PASS N4 Method-B residual (S substituted) == Method-A residual, component-by-component (both pairings, two theta pairs, random degree-2 profiles)
+=== N0: P-system control (reproduces the recorded P-uniqueness consequence, appH L2706) ===
+PASS N0 P deg=2 theta=(1,3) method A: nullity=20 = 1 + gauge-dim(19); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N0 P deg=2 theta=(1,1) method A: nullity=20 = 1 + gauge-dim(19); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N0 P deg=3 theta=(1,3) method A: nullity=35 = 1 + gauge-dim(34); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N0 P deg=3 theta=(1,1) method A: nullity=35 = 1 + gauge-dim(34); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+=== N1: P_*-system (headline): null space = rescalings (+) gauge; d varpi forced constant ===
+PASS N1 P* deg=2 theta=(1,3) method A: nullity=20 = 1 + gauge-dim(19); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 P* deg=2 theta=(1,1) method A: nullity=20 = 1 + gauge-dim(19); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 P* deg=2 theta=(1,-1) method A: nullity=20 = 1 + gauge-dim(19); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 P* deg=2 theta=(5/2,1/7) method A: nullity=20 = 1 + gauge-dim(19); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 P* deg=2 theta=(-2/3,9/4) method A: nullity=20 = 1 + gauge-dim(19); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 P* deg=3 theta=(1,3) method A: nullity=35 = 1 + gauge-dim(34); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 P* deg=3 theta=(1,1) method A: nullity=35 = 1 + gauge-dim(34); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 P* deg=3 theta=(1,-1) method A: nullity=35 = 1 + gauge-dim(34); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 P* deg=3 theta=(5/2,1/7) method A: nullity=35 = 1 + gauge-dim(34); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 P* deg=3 theta=(-2/3,9/4) method A: nullity=35 = 1 + gauge-dim(34); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 P* deg=2 theta=(1,3) method B: nullity=20 = 1 + gauge-dim(19); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 P* deg=2 theta=(1,1) method B: nullity=20 = 1 + gauge-dim(19); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 P* deg=3 theta=(1,3) method B: nullity=35 = 1 + gauge-dim(34); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 P* deg=3 theta=(1,1) method B: nullity=35 = 1 + gauge-dim(34); rescaling in system=True; gauge in system=True; rescaling not gauge=True; d-varpi constant on basis=True; A constant on basis=True
+PASS N1 Method-B containment: the constant relative rescaling and the closed-gauge mode (C = 1), as S-symbolic profiles, satisfy the Method-B P_* residual at theta=(1,3),(1,1); with nullity = 1 + gauge-dim this gives Method-B null space = rescalings (+) gauge
+=== N3: degree growth of the P_* null space (reported honestly) ===
+   deg=2: nullity=20, gauge-dim=19, nullity-1-gauge-dim=0
+   deg=3: nullity=35, gauge-dim=34, nullity-1-gauge-dim=0
+   deg=4: nullity=56, gauge-dim=55, nullity-1-gauge-dim=0
+PASS N3 P_* nullity = 1 + gauge-dim at deg 2,3,4 (theta=(1,3)): the rescaling part is degree-independent (1-dimensional); the gauge part grows with degree
+=== N2: structural mechanism (smooth class) ===
+PASS N2(a) C-conditions 2 d_S B_beta = d_beta C force d_S (delta omega_34) = 0 (cross-derivative symmetry of C)
+PASS N2(b) d_S (S A) = S d_S A + A (identity); d_S^2 (S A) = 0 => S A affine => A constant for regular/polynomial A
+PASS N2(c) the P_*-coupling generator extraction at all five theta pairs contains the reduced conditions d_3 A = 0, d_4 A = 0, 2 d_S B3 - d_3 C = 0, 2 d_S B4 - d_4 C = 0 as theta-multiples
+=== Teeth ===
+PASS Teeth theta=(1,3): simplest metric-only direction violates the P_*-system
+PASS Teeth theta=(1,1): simplest metric-only direction violates the P_*-system
+PASS Teeth theta=(1,3): nonconstant-d-varpi profile A = S violates the P_*-system
+PASS Teeth theta=(1,1): nonconstant-d-varpi profile A = S violates the P_*-system
+PASS Teeth theta=(1,3): constant relative rescaling satisfies the P_*-system
+PASS Teeth theta=(1,1): constant relative rescaling satisfies the P_*-system
+PASS Teeth theta=(1,-1): constant relative rescaling satisfies the P_*-system
+PASS Teeth theta=(5/2,1/7): constant relative rescaling satisfies the P_*-system
+PASS Teeth theta=(-2/3,9/4): constant relative rescaling satisfies the P_*-system
+PASS Teeth theta=(1,3): closed-gauge mode (C = 1) satisfies the P_*-system
+PASS Teeth theta=(1,1): closed-gauge mode (C = 1) satisfies the P_*-system
+=== Ghost rider control ===
+PASS Ghost rider: the metric residual is L-independent (identical for L = P and L = L_*; the ghost operator is -O_s, appH L5113-5114; scalar and ghost carry no block index, appH L2961; hence the ghost conditions are the two metric PDEs already in the system)
+ALL PASS

@@ -1,0 +1,57 @@
+=== E0: consistency with the item-221 record (nullity 20/35/56 = C(d+4,3)) ===
+   d=2 theta=(1,3): nullity=20 gauge-dim=19 formula C(d+4,3)=20
+   d=2 theta=(1,1): nullity=20 gauge-dim=19 formula C(d+4,3)=20
+   d=2 theta=(1,-1): nullity=20 gauge-dim=19 formula C(d+4,3)=20
+   d=2 theta=(5/2,1/7): nullity=20 gauge-dim=19 formula C(d+4,3)=20
+   d=2 theta=(-2/3,9/4): nullity=20 gauge-dim=19 formula C(d+4,3)=20
+   d=3 theta=(1,3): nullity=35 gauge-dim=34 formula C(d+4,3)=35
+   d=3 theta=(1,1): nullity=35 gauge-dim=34 formula C(d+4,3)=35
+   d=3 theta=(1,-1): nullity=35 gauge-dim=34 formula C(d+4,3)=35
+   d=3 theta=(5/2,1/7): nullity=35 gauge-dim=34 formula C(d+4,3)=35
+   d=3 theta=(-2/3,9/4): nullity=35 gauge-dim=34 formula C(d+4,3)=35
+   RECORD d=2 theta=(1,3): nullity=20 recorded=20 formula=20 -> True
+   RECORD d=3 theta=(1,3): nullity=35 recorded=35 formula=35 -> True
+   RECORD d=4 theta=(1,3): nullity=56 recorded=56 formula=56 -> True
+PASS E0 the closed form nullity = C(d+4,3) (= 1 + gauge-dim, gauge-dim = C(d+4,3)-1) reproduces the item-221 record 20/35/56 at d=2,3,4 and holds at all five recorded theta pairs for d=2,3
+=== E1: the constant relative rescaling satisfies all 81 residuals at SYMBOLIC theta ===
+   all 81 Method-A residuals of r = (-t2/(2 t1), 0, 0, x3) identically zero at symbolic theta: True
+   teeth A -> A + x3 (nonconstant A): residual nonzero = True
+   teeth B4 -> x3 + x3**2 (w34 not the rescaling value): residual nonzero = True
+   teeth C -> x3 (non-gauge C shift): residual nonzero = True
+   teeth B3 -> x4 (w34 shifts by -1, breaks delta-rho): residual nonzero = True
+PASS E1 the constant relative rescaling is a full-system solution at symbolic theta (degree-independent identity), and the four perturbations each leave some residual nonzero (the check has teeth)
+=== E2: closed-gauge modes Psi(Phi) satisfy all 81 residuals at SYMBOLIC theta ===
+   d=1: 10 gauge-parameter monomials (degree <= 2), residuals nonzero: 0
+   d=2: 20 gauge-parameter monomials (degree <= 3), residuals nonzero: 0
+   d=3: 35 gauge-parameter monomials (degree <= 4), residuals nonzero: 0
+   teeth A = x3 (nonconstant A, not gauge): residual nonzero = True
+   teeth C = x3 (non-gauge C, not 2 d_S Phi): residual nonzero = True
+   teeth B4 = x3 (rescaling B4 alone, delta-rho != 0): residual nonzero = True
+PASS E2 every Psi(Phi) for a monomial gauge parameter Phi of degree <= deg+1 (deg=1,2,3) satisfies all 81 residuals at symbolic theta (linearity lifts to general Phi), and the three non-closed perturbations each fail (teeth)
+=== E3: d varpi = 0 => delta-Theta = 0 => all residuals vanish (general smooth Phi) ===
+PASS E3 on general smooth gauge-parameter profiles (Method B, Function jets, symbolic theta): all dal components of d varpi vanish by commuting partials, delta-Theta = 0 and all 81 residuals simplify to zero; teeth: the profile A = d_S Phi2 (not closed gauge) leaves a nonzero dal component
+=== E5: per-degree null space = span{r} (+) G_d with nullity C(d+4,3), d=1..5 ===
+   d=1: nullity=10 (formula 10), gauge-dim=9 (formula 9), structure=True, r in system=True, G_d in system=True, r not gauge=True  [0.1s]
+   d=2: nullity=20 (formula 20), gauge-dim=19 (formula 19), structure=True, r in system=True, G_d in system=True, r not gauge=True  [0.6s]
+   d=3: nullity=35 (formula 35), gauge-dim=34 (formula 34), structure=True, r in system=True, G_d in system=True, r not gauge=True  [1.9s]
+   d=4: nullity=56 (formula 56), gauge-dim=55 (formula 55), structure=True, r in system=True, G_d in system=True, r not gauge=True  [6.2s]
+   d=5: nullity=84 (formula 84), gauge-dim=83 (formula 83), structure=True, r in system=True, G_d in system=True, r not gauge=True  [21.2s]
+   d=1 theta=(5/2,1/7): nullity=10 (formula 10) -> True
+   d=2 theta=(5/2,1/7): nullity=20 (formula 20) -> True
+   d=3 theta=(5/2,1/7): nullity=35 (formula 35) -> True
+PASS E5 for d=1..5 at theta=(1,3) (and d=1..3 at theta=(5/2,1/7)): the null space has nullity C(d+4,3) = 1 + gauge-dim; every null vector u decomposes as u = lambda_u r + (closed-gauge) with lambda_u = -2 t1 A_u/t2 and A_u constant; r is a solution and is not gauge, so the sum is direct
+=== E6: Psi: poly_{d+1}/constants -> G_d is an isomorphism (Poincare homotopy) ===
+   d=1: rank(Psi on poly_2 monomials)=9, gauge-dim(nullity)=9, formula C(d+4,3)-1=9, homotopy identities (H Psi = id mod const, Psi H = id) = True
+   d=2: rank(Psi on poly_3 monomials)=19, gauge-dim(nullity)=19, formula C(d+4,3)-1=19, homotopy identities (H Psi = id mod const, Psi H = id) = True
+   d=3: rank(Psi on poly_4 monomials)=34, gauge-dim(nullity)=34, formula C(d+4,3)-1=34, homotopy identities (H Psi = id mod const, Psi H = id) = True
+PASS E6 the gauge-parametrisation Psi: poly_{d+1}/constants -> G_d is an isomorphism at d=1,2,3 (rank = C(d+4,3)-1 = gauge-dim), with the Poincare homotopy operator H as a two-sided inverse mod constants on random polynomial tests
+=== E7: Method B (formal) agreement at general degree ===
+PASS E7-a lift control (extension of the item-221 N4 record to d=3,4): the Method-B residual with S := x1^2+x2^2 equals the Method-A residual component-by-component for random profiles at two theta pairs
+   MB d=2 theta=(1,3): nullity=20 (formula 20) -> True
+   MB d=2 theta=(1,1): nullity=20 (formula 20) -> True
+   MB d=3 theta=(1,3): nullity=35 (formula 35) -> True
+   MB d=3 theta=(1,1): nullity=35 (formula 35) -> True
+PASS E7-b/c the Method-B (formal) null space at d=2,3 has nullity C(d+4,3), and the rescaling, the C=1 gauge mode and every monomial-Psi gauge profile satisfy the MB residuals at symbolic theta (MB-null = MA-null between the containments)
+
+elapsed 64.6 s
+ALL PASS

@@ -1,0 +1,4 @@
+PASS TIE-1 metric residual extraction is exactly the two metric PDEs up to t-multiples (mc1 = t1 d3A + t2(2 dS B4 - d4C), mc2 = t1 d4A - t2(2 dS B3 - d3C); appH L2702-2705)
+PASS TIE-2 coupling residual for L = L_* obeys the C4 structural law dPs - dP = P_c (P_n P_m - L_*_n L_*_m) N(sigma y): block components identical to the P condition, mixed components sign-flipped
+PASS TIE-3 the metric residual is the chart-reflection condition dG - Pbar G1(sigma x) with the chart Jacobian Pbar (no fluctuation index map): teeth, Pbar != L_* index map on the mixed slot, so the metric condition is pairing-independent and equals the ghost condition
+ALL PASS

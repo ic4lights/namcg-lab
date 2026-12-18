@@ -1,0 +1,49 @@
+==========================================================================
+Section A   the a-elimination residual, three independent ways
+==========================================================================
+PASS  A0  S2 (quadratic part of Tr(W^dag W)) is real in the components
+PASS  A1a the a-block is r^2 * sum(X^2+Y^2): O_a = r^2 * 1 (item-228 C-c)
+PASS  A1b const part = bare kinetic fsq(dU)+fsq(dW) (no potential in Tr(W^dag W))
+PASS  A2 = A3  entry-wise residual = complex-source residual (Hermitian norm)
+CTRL-FIRED  A-CTRL1 bilinear sum J_ik^2 (= Tr(J^T J), no conjugation) != Hermitian norm (wrong-norm ctrl)
+CTRL-FIRED  A-CTRL2 holomorphic Tr(J J) (no transpose, no conjugation) != Hermitian norm (wrong-norm ctrl)
+PASS  A1c BRUTE-FORCE numeric residual = symbolic residual at the numeric point
+PASS  A1d BRUTE-FORCE numeric residual = symbolic residual (off-default point: v<1, sigma<0, ds<0)
+PASS  A4  source identity: B1+B2 = Tr(J^dag a + a^dag J) with B1 = 2r[<dU,Y>-<dW,X>], B2 = 2 ds Im Tr(aP)
+
+==========================================================================
+Section B   channel decomposition of the verified residual
+==========================================================================
+PASS  B1  residual = cross + B2^2 closed forms (B1^2 channel cancels const=fsq(dP))
+PASS  B2  B1^2/O_a channel = fsq(dU)+fsq(dW) = bare kinetic (r1 cancellation)
+PASS  B3  item-228 H4a: B2-only completing-the-square identity is exact
+PASS  B4  B2^2/O_a residual = (ds^2/r^2) Tr(P^dag P) (item-228 H4b)
+
+==========================================================================
+Section C   the cross channel: total derivative + traceless endomorphism
+==========================================================================
+PASS  C1  d Tr(U^2) = 2 Tr(U dU)  (chain rule; cross is a total derivative)
+PASS  C2  cross = -(ds/r) d[Tr(U^2)-Tr(W^2)]  (total-derivative form)
+PASS  C3  tr T = n and tr diag(T,-T) = 0 at n=2 (cross-after-IBP TRACELESS)
+PASS  C3  tr T = n and tr diag(T,-T) = 0 at n=3 (cross-after-IBP TRACELESS)
+
+==========================================================================
+Section E   Part A gauge analysis
+==========================================================================
+PASS  E1  stabilizer of rI is trivial: U(rI) = rI  =>  U = I (n=2)
+PASS  E2  infinitesimal gauge covariance D(Phi') = U D(Phi), delta A = d al + i[al,A]
+PASS  E3  B2 gauge-variance: a -> a + c*1 changes Tr(aP) by c*Tr(P) (item-228 J1)
+PASS  E4  inhomogeneous Goldstone: at P=0, U(rI) - rI = i r al (orbit nonzero)
+PASS  E5  ghost operator i r*1 is ds-independent: no explicit (d sigma) beyond r
+
+==========================================================================
+Controls  (each must FIRE)
+==========================================================================
+CTRL-FIRED  CTRL-1  r1 truncated model (P=0): B2 = 2 ds Im Tr(aP) = 0 identically
+CTRL-FIRED  CTRL-2  wrong gauge-law sign (delta A = d al - i[al,A]) breaks covariance
+CTRL-FIRED  CTRL-3  same-sign block diag(T,+T) has trace 2n = 4 != 0
+CTRL-FIRED  CTRL-4  B2^2 channel with ds/r (one power of r) != -(ds^2/r^2)Tr(P^dag P)
+
+==========================================================================
+SUMMARY  pass=20  fail=0  controls_fired=6
+==========================================================================

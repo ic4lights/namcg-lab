@@ -1,0 +1,11 @@
+PASS PRE sha1/length
+PASS POST sha1/length
+PASS POST = PRE + payload (byte accounting)
+PASS anchor exactly once in PRE and POST
+PASS payload exactly once in POST, zero in PRE
+PASS no BOM in POST
+PASS CRLF count POST = PRE + payload
+PASS no bare LF introduced
+PASS corrupted-anchor control absent
+PASS status sentence count POST = PRE + 1
+PINS220 PASS

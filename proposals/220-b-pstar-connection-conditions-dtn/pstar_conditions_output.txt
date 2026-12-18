@@ -1,0 +1,45 @@
+PASS C0 block class (radial F, any b): scalar and coupling coefficients P-invariant (item 144 V0)
+PASS C1 direct law with L = Pbar and item 144 img()-based comparison give the SAME extracted condition set
+PASS C3 L=Pbar: metric conditions are exactly {t1 d3A + t2(2 dS B4 - d4C), t1 d4A - t2(2 dS B3 - d3C)} up to factors
+PASS C3 L=Pbar: coupling conditions contain d3 A = 0, d4 A = 0, dS(curl_par B) = 0 (recorded P-conditions)
+PASS C2 metric condition L-independent: metric_diff equals the chart-reflection condition dG - Pbar G1(sigma x) (Jacobian Pbar, same for all pairings); teeth: Pbar != P_* index map on mixed slot (0,2)
+--- C4: P_* coupling-condition generating functions (coefficients in x1,x2 monomials) ---
+    -12*Derivative(A(S, x3, x4), S, x3)
+    -12*Derivative(A(S, x3, x4), S, x4)
+    -12*Derivative(A(S, x3, x4), x3)
+    -12*Derivative(A(S, x3, x4), x4)
+    -12*Derivative(B3(S, x3, x4), S) + 6*Derivative(C(S, x3, x4), x3)
+    -12*Derivative(B4(S, x3, x4), S) + 6*Derivative(C(S, x3, x4), x4)
+    -18*Derivative(A(S, x3, x4), (x3, 2))
+    -18*Derivative(A(S, x3, x4), (x4, 2))
+    -18*Derivative(A(S, x3, x4), x3, x4)
+    -24*Derivative(B3(S, x3, x4), (S, 2)) + 12*Derivative(C(S, x3, x4), S, x3)
+    -24*Derivative(B4(S, x3, x4), (S, 2)) + 12*Derivative(C(S, x3, x4), S, x4)
+    -36*Derivative(B3(S, x3, x4), S, x4) + 36*Derivative(B4(S, x3, x4), S, x3)
+    12*Derivative(A(S, x3, x4), S, x3)
+    12*Derivative(A(S, x3, x4), S, x4)
+    12*Derivative(A(S, x3, x4), x3)
+    12*Derivative(A(S, x3, x4), x4)
+    12*Derivative(B3(S, x3, x4), S) - 6*Derivative(C(S, x3, x4), x3)
+    12*Derivative(B4(S, x3, x4), S) - 6*Derivative(C(S, x3, x4), x4)
+    18*Derivative(A(S, x3, x4), (x3, 2))
+    18*Derivative(A(S, x3, x4), (x4, 2))
+    18*Derivative(A(S, x3, x4), x3, x4)
+    24*Derivative(B3(S, x3, x4), (S, 2)) - 12*Derivative(C(S, x3, x4), S, x3)
+    24*Derivative(B4(S, x3, x4), (S, 2)) - 12*Derivative(C(S, x3, x4), S, x4)
+    36*Derivative(B3(S, x3, x4), S, x4) - 36*Derivative(B4(S, x3, x4), S, x3)
+--- end C4 ---
+PASS C4 structural: dPs - dP = P_c (P_n P_m - L_*_n L_*_m) N(sigma y); zero on block components (P_* condition = P condition), nonzero (sign flip) on mixed components
+PASS C5 (1, 3) teeth: constant relative rescaling satisfies drho = 0
+PASS C5 (1, 3) teeth: constant relative rescaling satisfies the P system
+PASS C5 (1, 3) teeth: constant relative rescaling satisfies the P_* system
+PASS C5 (1, 3) teeth: simplest metric-only direction satisfies drho = 0 and the metric system (item 146 D2)
+PASS C5 (1, 3) teeth: simplest direction violates the coupling P-condition (item 146 D3)
+      C5 (1, 3): simplest direction P_* coupling residual nonzero? True
+PASS C5 (1, 1) teeth: constant relative rescaling satisfies drho = 0
+PASS C5 (1, 1) teeth: constant relative rescaling satisfies the P system
+PASS C5 (1, 1) teeth: constant relative rescaling satisfies the P_* system
+PASS C5 (1, 1) teeth: simplest metric-only direction satisfies drho = 0 and the metric system (item 146 D2)
+PASS C5 (1, 1) teeth: simplest direction violates the coupling P-condition (item 146 D3)
+      C5 (1, 1): simplest direction P_* coupling residual nonzero? True
+ALL PASS

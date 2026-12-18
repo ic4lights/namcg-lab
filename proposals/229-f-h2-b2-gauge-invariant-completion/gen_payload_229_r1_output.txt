@@ -1,0 +1,30 @@
+PRE  chapters/appH-microscopic-proofs.tex sha1=969868f3808857c3351b1ffa0e6d761311bc0b44 bytes=1353883
+INS  payload_src_r1.tex sha1=910377cb91529b8c2da7cd8a64302cdcfab5cd30 bytes=2492 (normalised CRLF)
+BACKSLASH-SURVIVAL src-vs-payload command-multiset diff: {}
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+POST chapters/appH-microscopic-proofs.tex sha1=5024cff6f3cc94f6e48c5bf1a9044c271da71e06 bytes=1356375 (PRE 1353883 + payload 2492)
+ANCHOR count in POST: 1 ; payload count in POST: 1
+wrote spliced file: C:\Users\redgi\Projects\namcg-lab@gpu\proposals\229-f-h2-b2-gauge-invariant-completion\appH-spliced.tex (1356375 bytes)
+GEN-OK

@@ -1,0 +1,2 @@
+'chart minus the axis the null space is the direct sum span{r} ⊕ G with G the closed-gauge modes there; (∗) is s√trictly weaker than regularity at r2 = 0 as a class hypothesis (for example A = x3/ r2 satisfies it but is unbounded) and forces'
+RAW: ' multiple of r has dϖ = 0. Hence on the chart minus the axis the null space is the direct sum span{r} ⊕ G with G the closed-gauge modes there; (∗) is s√trictly weaker than regularity at r2 = 0 as a class hypothesis (for example A = x3/ r2 satisfies it but is unbounded) and forces A constant on the solution set exactly '
