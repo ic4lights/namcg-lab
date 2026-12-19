@@ -1,0 +1,9 @@
+CTRL PASS (3 positive controls fired)
+PRE  proposal-r1.md sha1 08655fb5b42d618271423c20a328671ed076b5d9, 56108 B (pin verified; left byte-unchanged)
+OK   A header/round-2 block
+OK   B Result item 2 (Finding 1, optional)
+OK   C Sec. 4.7 route R3 (Finding 2, required)
+OK   D Claim-classification row 9 (Finding 2, required)
+GUARD PASS (backslash survival, corrections present, old wording absent)
+POST proposal-r2.md sha1 79eade5fbcd358f805582d4c111933bb7069476f, 58428 B, 896 lines (delta +2320 B vs r1)
+R2 EDITS APPLIED

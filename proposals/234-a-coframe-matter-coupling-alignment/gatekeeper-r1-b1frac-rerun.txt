@@ -1,0 +1,31 @@
+[ok] seed 11 l=2: G1 EE^T + Omega^2 = 0
+[ok] seed 11 l=2: G2 K symmetric
+[ok] seed 11 l=2: G3 Pf^2 = det Theta
+[ok] seed 11 l=3/2: G1 EE^T + Omega^2 = 0
+[ok] seed 11 l=3/2: G2 K symmetric
+[ok] seed 11 l=3/2: G3 Pf^2 = det Theta
+[ok] seed 12 l=2: G1 EE^T + Omega^2 = 0
+[ok] seed 12 l=2: G2 K symmetric
+[ok] seed 12 l=2: G3 Pf^2 = det Theta
+[ok] seed 12 l=3/2: G1 EE^T + Omega^2 = 0
+[ok] seed 12 l=3/2: G2 K symmetric
+[ok] seed 12 l=3/2: G3 Pf^2 = det Theta
+[ok] CONTROL subclass Theta=25*Jhat, l=5: R(1) = 0 exactly
+[ok] seed 101: Theta-weights supported on {-1,-3,-5} (exact consistency at s=1/2,5)
+[ok] seed 101: teeth C5 != 0
+[ok] seed 102: Theta-weights supported on {-1,-3,-5} (exact consistency at s=1/2,5)
+[ok] seed 102: teeth C5 != 0
+[ok] seed 103: Theta-weights supported on {-1,-3,-5} (exact consistency at s=1/2,5)
+[ok] seed 103: teeth C5 != 0
+[ok] seed 104: Theta-weights supported on {-1,-3,-5} (exact consistency at s=1/2,5)
+[ok] seed 104: teeth C5 != 0
+[ok] CONTROL subclass: A = 0 and B = -C (all entries)
+[ok] seed 201: l-weights supported on {+2,+6} (exact consistency at s=3,1/2,5)
+[ok] seed 201: teeth C6 != 0
+[ok] seed 202: l-weights supported on {+2,+6} (exact consistency at s=3,1/2,5)
+[ok] seed 202: teeth C6 != 0
+[ok] seed 203: l-weights supported on {+2,+6} (exact consistency at s=3,1/2,5)
+[ok] seed 203: teeth C6 != 0
+[ok] CONTROL subclass l-scaling: A2 + C6 = 0 (all entries)
+
+B1FRAC PASS

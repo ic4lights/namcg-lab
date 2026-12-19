@@ -7457,3 +7457,454 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   was 0 B). Cadence: next integrated item = ordinal 150 -> SME scout
   due after it; periodic 3(a) full scan at ordinal 153. The frontier
   update is pending.
+## 232 - B.locality-L-polyhomogeneous (Problem B) - 2026-12-17
+- Claim (one sentence): a model-level numeric verification that the locality-L mechanism
+  (the I-parity/grading-law selection and the graded insertion-trace expansion) holds on a
+  maximally symmetric cone-cover model, recording that the self-adjoint extension at Sigma
+  is not free and locating the obstruction as operator existence with slice-jumping
+  coefficients - without proving L and without closing Problem B.
+- Target: Problem B (fixed-volume tensor-block stationarity), chain-3 frontier edge
+  B.nonblock-h2-prove-locality-L-polyhomogeneous (rank 9, untried) - the manuscript's named
+  open avenue (review-216-r2 Open avenues item 2, re-carried by review-217-r2 avenue 3 and
+  review-218-r2 avenue 6): prove L for ell_n[eps c--] - n ell_1[eps c--] with coefficients
+  jumping across the slice via a polyhomogeneous expansion on the blow-up of Sigma. L is a
+  locality ASSUMPTION (appH L2979); its analytic existence is the missing input.
+- Rounds / verdict: 1 round. r1 ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS: first |
+  OPEN: 0/0. No revisions; no blind second gatekeeper (no BREAKTHROUGH/LABEL-CHANGE/M1).
+  review-r1.md saved verbatim from the subagent transcript (sha1
+  f3d9b0fe8b9fafabb33e4de1a56d32a82a813515 / 24,298 B; VERDICT line first; extractor
+  scratch/extract_review_232_r1.py).
+- Package (RECORD-ONLY, no payload): verify232_r1.py 21/21 on a maximally symmetric
+  cone-cover model M (researcher choice). Check A (resolvent<->proper-time, exact power
+  dictionary, parity selection Lambda_0=Lambda_2=0 / Lambda_1 free); Check B (cone-kernel
+  normalisation, Weber-type mode-wise radial semigroup composition B1b-i, diagonal
+  psi-independence, limits, fractional small-z); Check C (insertion-trace vanishing for
+  I-odd alternating data, teeth, graded expansion A_delta = n Gamma((delta+2)/2)/4,
+  B_delta = 2^{delta/2} J_delta, residual -2^{delta/2+1} s^{delta/2+1} K_delta, covariance).
+  Gatekeeper re-derived the central identities independently (Weber composition + an
+  independent nu=1/2 cross-check; C3 closed forms; A3 selection; model geometry), re-ran the
+  reproduction pack (21/21, byte-identical invariants; payload_kit selftest PASS 23
+  controls) and added an independent scipy.special.ive path (J/K match to displayed
+  precision). Pins: verify232_r1.py 749792e6.../29,356 B; output 906ded16.../3,899 B.
+- NOT claimed / open: the package does NOT prove L and does NOT close Problem B. L's
+  analytic existence is UNRESOLVED (name the self-adjoint extension at Sigma; control the
+  interface where coefficients jump). RULE-1 flag preserved (the c-- = 0 directions already
+  attain every (A,Y,Z) value; success only makes the general-direction statement
+  unconditional). Problem B stays OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL (appH
+  L2203-2204 verbatim); Missing step unchanged in both clauses. The Dirac half of L (appH
+  L2994) is inside the same assumption and is not exercised.
+- Recorded findings: (1) the extension at Sigma is not free - the model implicitly uses the
+  Friedrichs-type branch regular at m=0 (appH L2330); Vertman's non-Friedrichs exotic terms
+  (arXiv:1301.7290, verified live) make the choice consequential (sharpens missing_input
+  (ii)); (2) the obstruction is located as operator existence with slice-jumping
+  coefficients (not parity, normalisation, or expansion shape).
+- Literature (gatekeeper fetched live): Mazzeo-Vertman arXiv:1103.0448 (Adv. Math. 231
+  (2012) 1000-1040); Vertman arXiv:1301.7290 (J. Anal. Math. 125 (2015) 285-318);
+  Bahuaud-Dryden-Vertman arXiv:1105.5119 (Math. Nachr. 288 (2015) 126-361);
+  Gilkey-Kirsten-Vassilevich hep-th/0101105 (Nucl. Phys. B601 (2001) 125-148). The
+  proposal's two "not independently verified" sub-claims (BDV blown-up heat space; GKV
+  leading-symbol continuity) are accurate against the abstracts. None is in bib/namcg.bib.
+  The scout's absence claim and NAMCG-side mapping remain not independently verified /
+  conjecture.
+- Errata (minor, for a future round editing the proposal folder; none blocking; corrected
+  wording in review-r1.md "Corrected snippet"): F1 stale Check-C header comment in
+  verify232_r1.py L250-255 (comment-only; code/output correct; researcher scheduled the fix
+  as Remaining open step 5); F2 the proposal's digest-staleness rationale used a
+  cross-function hash comparison (digest per-file hashes are sha256[:12] and DO match the
+  working tree; the conservative direct-read conclusion stands); F3 two inaccuracies in the
+  B1e description (proposal L368-373); F4 "Both files are LF (0 CRLF)" is false for
+  verify232_r1_output.txt (CRLF; a Python-on-Windows stdout-capture artefact).
+- Disposition: RECORD-ONLY. NOT integrated (no manuscript payload; a model-level consistency
+  check stays out of chapters/ per rule 3 and the smallest-text rule). Accepted counter stays
+  7 (ordinals 143-149); ordinal 150 NOT consumed; the SME scout is due after the next
+  integrated item (ordinal 150); the periodic 3(a) full scan remains due at ordinal 153.
+  chapters/appH-microscopic-proofs.tex byte-UNCHANGED, so every anchor pin holds. No status,
+  priority or completion label touched; none proposed.
+- Milestone: none. MILESTONE.md routine list covers consistency checks and toy-model
+  calculations; triggers 1-5 individually verified as not fired by the gatekeeper.
+- Not integrated (record-only). Ledger/frontier/proposal-folder changes are uncommitted
+  (author to commit). The frontier edge is ready to be consumed by the next pathfinder pass
+  (the post-232 diff update is pending).
+## 231 - F.emergent-op-discharge (Problem F) - 2026-12-17
+- Claim (one sentence): a bounded structural no-go, inside the exactly stated completion
+  class C_B (eq:Smicro + eq:V + eq:D-both grammar; world slots g^(0) only; matrix/tangent
+  slots Tr/delta only; no coframe/composite-metric/Theta object; closed under
+  products/contractions), that no tree/loop order of the formal series discharges
+  ass:emergent-op sub-step (b) - the generated fluctuation operator never has a
+  coframe-tied composite metric as defining data and the Lambda^2/ln Lambda structures
+  carry R[g^(0)] only - without proving the discharge and without closing Problem F.
+- Target: Problem F (discharge the emergent-operator sub-step), chain-5 frontier edge
+  F.discharge-emergent-op-substep-b (avenue R10.1) - the manuscript's named missing step:
+  the ass:emergent-op discharge clause (appH L5092-5095) inside the conditional paragraph
+  L5077-5098. Sub-step (b) ONLY; sub-step (a) (appH L4974-4979 composite-metric
+  coefficient) consumed as manuscript content, NOT re-proposed.
+- Rounds / verdict: 2 rounds. r1 ACCEPT WITH REQUIRED REVISIONS | MILESTONE: none |
+  FLAGS: none | PROGRESS: first | OPEN: 0/2 (F1/F2 MAJOR wording-only corrections, F3/F5
+  minor, F4 orchestrator note; gatekeeper supplied exact Corrected-snippet text). r2 ACCEPT
+  | MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/0. F1/F2/F5 applied
+  word-for-word (gatekeeper proved diff containment mechanically: re-executed the 12
+  anchor-asserted edits in memory, all anchors occur exactly once, one disclosed
+  header-polish difference; snippet fidelity by normalized character comparison); F3
+  de-duplication re-ran green and byte-identical (47/0, 13/13 controls); the one flagged
+  extra rewrite (Special-instructions containment bullet) confirmed a necessary consistency
+  extension, not overreach. Four residual nits N1-N4 recorded OPTIONAL (all originate in the
+  round-1 gatekeeper snippet; "do not spend a round on them"). No blind second gatekeeper
+  (no BREAKTHROUGH/LABEL-CHANGE/M1). review-r1.md (25,290 B) and review-r2.md (32,122 B)
+  saved verbatim from the subagent transcripts (extractors scratch/extract_review_231_r1.py,
+  scratch/extract_review_231_r2.py; notification results carried HTML entities).
+- Package (RECORD-ONLY, no payload): Lemma 1 (slot-grammar closure of C_B; 13-term
+  tree-level core machine-audited, 4 non-vacuous controls); Prop 1 (conformally scaffold
+  principal symbol; tree level machine-verified exactly over 24 configurations, degree-2
+  part g(p,p) Tr(eta-dagger eta) connection-independent; all orders via slot induction -
+  researcher-flagged weak point); Theorem (bounded structural no-go). Per-relaxation
+  verdicts on appH L5070-5075: (ii), (iii), (iv) CLOSED as discharge routes only; (i) the
+  Theta-built Presentation-A route is the only live positive avenue, gated on Problem A's
+  coframe identification (appH L5152-5155; ch17 L674-676). The false containment/subset
+  claim is WITHDRAWN, replaced by compatibility-by-definitional-boundary + subsumption of
+  appH L5089-5092. Pins: proposal-r2.md d6ceb9af.../62,671 B (supersedes r1 62038c65.../
+  52,932 B); verify231_r1.py f2b3ca0b.../22,983 B (de-duplicated; pre-dedup .bak
+  preserved); output b51495a8.../6,136 B byte-identical r1->r2.
+- NOT claimed / open: does NOT prove the discharge and does NOT close Problem F. F
+  sub-step (b) remains OPEN with its named missing step intact. F: OPEN / CRITICAL PATH /
+  PROGRAMME CONDITIONAL (appH L4555-4559 verbatim). No DERIVED claim is made. Gilkey-type
+  heat-kernel facts remain "not independently verified" (marking confirmed honest).
+- Milestone: none. Researcher-flagged candidate trigger 2 (new no-go ruling out routes the
+  manuscript keeps open) resolved by the gatekeeper as NOT firing: the conclusion coincides
+  with the manuscript's own displayed observation (appH L5084-5085) and discharge clause,
+  so the new content is a class-precise formalisation + routing verdicts, not a new
+  obstruction; C_B excludes the discharge target by construction (C7); RECORD-ONLY; the
+  all-orders step is machine-checked at tree level only. The revisit condition is a
+  conjunction (verdicts integrated into the manuscript, OR induction hardened with F1
+  corrected) and neither half holds. MILESTONE.md routine list covers "restatements with
+  sharper scope". No milestone => no full scan mandatory.
+- Routing (gatekeeper disposition): attach the record to frontier edge
+  F.discharge-emergent-op-substep-b; mark sub-step (b) "analysed: bounded no-go + routing;
+  F remains OPEN"; queue avenue 1 (Problem A coframe identification - the upstream gate;
+  most promising, operator-construction half already displayed) and avenue 2 verification
+  (D1 locked frame dictionary-independence: read the Problem D1 ledger entry + ass:frame-lock
+  body, then decide) as the next positive-aimed packages. Per derivation-first priority,
+  attack the upstream gate (Problem A) before further F edges.
+- Carry-over (orchestrator): F4 - the Problems-A/B conflation in
+  reports/sme-scout-20261215-1733.md L88 - remains open; correct at that report's next
+  touch. Not this item's defect.
+- Disposition: RECORD-ONLY. NOT integrated (no manuscript payload; a bounded-no-go record
+  stays out of chapters/ per rule 3 and the smallest-text rule; the fallback insertion
+  point after appH L5098 is correctly NOT proposed). Accepted counter stays 7 (ordinals
+  143-149); ordinal 150 NOT consumed; the SME scout is due after the next integrated item
+  (ordinal 150); the periodic 3(a) full scan remains due at ordinal 153.
+  chapters/appH-microscopic-proofs.tex byte-UNCHANGED (969868f3.../1,353,883 B / 6778
+  lines), so every anchor pin holds. No status, priority or completion label touched; none
+  proposed. The covariant-completion STRUCTURAL option (appH L3788-3792) remains deferred
+  to the author, explicitly not proposed, keeps spacetime emergent.
+- Not integrated (record-only). Ledger/frontier/proposal-folder changes are uncommitted
+  (author to commit). The frontier edge is ready to be consumed by the next pathfinder pass
+  (the post-231 diff update is pending, alongside the post-232 update).
+## 233 - A.coframe-identification-route-i (Problem A) - 2026-12-17
+- Claim (one sentence): a BOUNDED NEGATIVE on the route-(i) coframe identification
+  (appH L5152-5155, "This identification is not derived") - the identification
+  <Phi>/v = the Theta-built coframe is not derivable from the displayed matrix/
+  condensate data and is EXCLUDED for generic Theta, being consistent with the
+  eq:V vacuum manifold only on a codimension-4 subclass - without deriving it and
+  without closing Problem A.
+- Target: Problem A (matrix-derived label gate), frontier edge
+  A.coframe-identification-route-i (chain-4 head, rank 1, was untried) - the
+  UPSTREAM GATE that the Problem-F ass:emergent-op discharge on route (i) consumes
+  (appH L5092-5095); ch17 L671-676 A-gate. Operator half already displayed
+  (appH L5120-5151); the missing piece is the identification itself.
+- Rounds / verdict: 2 rounds. r1 ACCEPT WITH REQUIRED REVISIONS | MILESTONE: none
+  | FLAGS: none | PROGRESS: first | OPEN: 0/0 (no blocking/major; core bounded
+  negative accepted as sound; Finding 2 minor REQUIRED quotation-marked citation
+  misattribution item 122 -> item 059; Finding 1 minor optional phrasing). r2
+  applied both corrections; the orchestrator verified the r1->r2 diff is EXACTLY
+  the gatekeeper's Corrected-snippet text (4 hunks: header + Finding 1 + Finding 2
+  at Sec 4.7 and Claim-classification row 9; no other change; mathematically inert
+  - no claim depends on either corrected phrase), per the gatekeeper's explicit
+  pre-approval "revise (one trivial citation fix), then accept as-is and record";
+  no separate review-r2 was required. No blind second gatekeeper (no
+  BREAKTHROUGH/LABEL-CHANGE/M1). review-r1.md saved verbatim from the subagent
+  transcript (extractor scratch/extract_review_233_r1.py; notification carried HTML
+  entities).
+- Package (RECORD-ONLY, no payload): (1) NON-DERIVABILITY inventory - eq:Phi-eom is
+  Theta-free (ch03), S_matter is an unspecified placeholder (ch03 L166-170), the
+  vacuum representative / frame-lock / Repair-II promotion are assumptions
+  (ass:frame-lock; eq:VEV), ass:dictionary is an assumed matching, rem:ch3-varying-
+  theta chooses Theta by hand. (2) GENERIC EXCLUSION - the identification is
+  consistent with the eq:V vacuum manifold IFF (Theta/l^2)^2 = -I (orthogonal
+  complex-structure class, displayed at appH L5272); e^T e + omega-hat^2 = 0 is an
+  exact identity; the consistent Theta form a 2-parameter codimension-4 subvariety
+  of the 6-dim bivector space where G = I - 2 n n^T (reflection metric) with tangent
+  dimension 2; for generic Theta the identification contradicts the displayed vacuum
+  structure. (3) CONSEQUENCE - a derived tie could discharge ass:emergent-op only on
+  that subclass, NOT on the rank-six Theta-built family. Gatekeeper INDEPENDENTLY
+  re-derived the exclusion identity, codimension/tangent counts, reflection reduction
+  and scale bookkeeping (off-default parameters, teeth); verify233_r1.py exit 0
+  (gatekeeper re-run byte-identical). Pins: proposal-r2.md 79eade5f.../58,428 B
+  (supersedes r1 08655fb5.../56,108 B); verify233_r1.py cce695f2.../14,943 B; output
+  492ad677.../5,301 B.
+- NOT claimed / open: route-(i) identification remains NOT DERIVED (appH L5155 and
+  L5274 stand, strengthened not contradicted). Problem A stays OPEN / CRITICAL PATH
+  for the matrix-derived label / PROGRAMME CONDITIONAL; Problem F stays OPEN /
+  CRITICAL PATH / PROGRAMME CONDITIONAL. A.identification-and-continuum (the
+  modular-identification Missing step, appH L2190-2197) stays BLOCKED and unrouted -
+  this edge does not touch it. No DERIVED claim; any positive on this edge stays
+  PROGRAMME-CONDITIONAL (ch17 L671-676).
+- Milestone: none. Researcher-flagged candidate trigger 2 resolved NOT firing: the
+  exclusion is the CONTRAPOSITIVE of the already-displayed L5272 iff (the consistency
+  analysis, complex-structure class, reflection form and two-of-six tangent count are
+  all displayed manuscript content), so the new material is a reading + inventory +
+  routing (MILESTONE.md routine list: "restatements with sharper scope", "consistency
+  checks"); the exclusion BOUNDS rather than rules out route (i) (route stays open on
+  the subclass and via R1-R3); parallel to the item-231 trigger-2 non-firing
+  precedent. No full scan mandatory.
+- Routing (gatekeeper disposition + researcher ranking): mark edge
+  A.coframe-identification-route-i "analysed: bounded negative (non-derivability
+  inventory + generic-Theta exclusion + subclass restriction); route (i) remains the
+  only live positive avenue; missing inputs (a)-(d); ranked routes R1-R4 recorded".
+  Positive-aimed routes, ranked: R1 specify the matter coupling + derive the alignment
+  (the ONLY avenue whose plausible outcome is a positive derivation - an alignment
+  lemma; relaxes the unspecified-matter-sector hypothesis); R2 derive the scale tie l
+  (currently an input at L5272); R3 derived frame-lock via the D1 chain (gated on the
+  D1 noncompact-SO(3,1) open point, item 059, and the chain-7 author-park); R4 wider-
+  class mapping (record-only bottom; same bounded negative expected per derivation-
+  first). Keep A.identification-and-continuum blocked; keep avenue 2
+  (D1.locked-frame-dictionary-independence) queued behind its chain-7 park.
+- Disposition: RECORD-ONLY. NOT integrated (no payload; the load-bearing content is
+  already manuscript; the new content - contrapositive exclusion reading, mechanism
+  inventory, scale-tie observation, ranked routing - belongs in the record, item-231
+  precedent). Accepted counter stays 7 (ordinals 143-149); ordinal 150 NOT consumed;
+  SME scout due after the next integrated item (ordinal 150); 3(a) full scan due at
+  ordinal 153. chapters/appH-microscopic-proofs.tex byte-UNCHANGED (969868f3.../
+  1,353,883 B / 6778 lines). No status, priority or completion label touched; none
+  proposed. Emergence preserved (R1-R4 all keep the coframe/tie emergent, matrix-built).
+- Not integrated (record-only). Ledger/frontier/proposal-folder changes are uncommitted
+  (author to commit). The frontier edge is ready to be consumed by the next pathfinder
+  pass (the post-233 diff update is pending).
+## 234 - a-coframe-matter-coupling-alignment (Problem A) - 2026-12-18
+- Item: positive-aimed follow-up to 233 (frontier edge A.coframe-matter-coupling-alignment, route R1): can a matrix-motivated matter coupling derive the route-(i) coframe identification <Phi^A_mu>/v = e(Theta/l^2)?
+- Result: BOUNDED NEGATIVE, RECORD-ONLY. Gatekeeper ACCEPT r1: VERDICT: ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/0. Within the exactly stated class (leading Poisson order; c-number background Theta; forced kinetic transfer per item-127 no-go; eq:V-type internal-invariant algebraic potential; delta/eta internal-contraction grammar; 4 coordinates; no fermionic determinants, no Moyal corrections at cutoff, no dynamical operator Theta): (i) no matrix-motivated matter coupling derives the alignment; (ii) R1 exhausted within its class. Five blocking arguments: scaling lemma (R not identically 0; weights {-1,-3,-5} under Theta->sTheta and {+2,+2,+6} under l->s l; top coefficients nonzero, reading-invariant via the cubic defect coefficient); selection/energy obstruction (Delta >= 0, equality exactly on the constant item-233 subclass); grammar lemma (frame-lock is the only coordinate x internal bridge); spectrum obstruction (V(vE) = 2U(m1)+2U(m2), criticality forces f(m1)+f(m2)=0 with f=mU'; arbitrary background Theta pins U constant); jet-degree separation (defect is jet-free; derivative couplings cannot cancel it within the class).
+- Verification: canonical run v4 ALL CHECKS PASS (59 checks, exit 0, ~100 min; verify234_r1.py sha1 ef627cb8267c1b54b25206f17dea6938dc0bdf3d); addendum 8 identities PASS; b1frac 29 checks PASS; standalone checkF 11/11, checkD 12/12 PASS. Preserved pre-fix bytes sha1 chain a6aae1b0 -> 6989f666 -> 6194449d -> ef627cb8 (two mid-package check-code bugs diagnosed and fixed: check_F missing l^4 factors; check_D distinct-eigenvalues demand unsatisfiable vs the forced double degeneracy of K_E = -Theta^2; gatekeeper audited that claims were not altered to match the fixed code). Gatekeeper re-ran all fast scripts and off-default probes; did not re-run the 100-min main script (not required).
+- Gatekeeper findings: 2 minor, no action required (Finding 1: proposal-body citation anchor, the C2-family 'appH L5292' reference should be ch03 L609-615 / appH L3548 / appH L5181; Finding 2: addendum docstring says 'nine True' vs actual eight; proposal text correct). Milestone none: trigger 2 does not fire (class-bounded exclusion; F3 out-of-class mechanisms remain open; consistent with the item-231/233 non-firing precedent). No full scan mandatory, none performed (compact digest + targeted reads).
+- Disposition: RECORD-ONLY - no chapters/ payload; appH L5155 ('This identification is not derived') stands, strengthened not contradicted. Problem A unchanged: OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL. No label change.
+- Routing: edge consumed as analysed-bounded-negative; missing input localized to the frame-lock bridge; fork menu F1-F4 recorded. F1 (R3/D1 derived frame-lock) = only positive-aimed avenue, gated behind chain-7 AUTHOR-PARK (D1.locked-frame-dictionary-independence) and the item-059 noncompact-SO(3,1) open point; F1 rank rises per the derivation-first directive. F2 (A.coframe-scale-tie-l-derived): necessary but not sufficient, not a standalone next package. F3 (out-of-class: Moyal corrections at cutoff, fermionic/additional-scalar determinants, dynamical operator Theta): recorded, not proposed; any success must supply (i) a grammar-violating bridge, (ii) a spectrum-obstruction-evading deformation (within the invariant family that means selecting Theta itself, out of class), or (iii) genuine cutoff dynamics. F4 (R4 wider-class mapping): record-only bottom, acceptance criteria = F3(i)-(iii).
+- Streak note: fourth consecutive record-only bounded negative (231 F-discharge, 232 B-locality consistency, 233 A-route-i identification, 234 A-R1 matter coupling); no positive derivation among them; the only positive-aimed avenue remaining on the coframe gap is F1, author-parked.
+- Bookkeeping: record-only; consumes no integration ordinal (accepted counter stays 7; next integrated item ordinal 150; SME scout due after ordinal 150 integrates; periodic 3(a) full scan due at ordinal 153). Record: proposals/234-a-coframe-matter-coupling-alignment/ (proposal-r1.md 79,309 B / 1,291 lines final; review-r1.md; JOURNAL t0-t27; verification stack with saved outputs and gatekeeper-r1-* re-run files).
+## 235 - B.nonblock-h2-prove-locality-L-polyhomogeneous (Problem B) - 2026-12-18
+- Item: positive-aimed attack (frontier chain-3 head, rank 9) on Problem B's non-blocking H2 locality / polyhomogeneity of Assumption L, within the item-232 avenue-1 interface-deformed replica-cone model class (flat cone total angle 2*pi*n, rays chi_j = j*pi, ell = pi, uniform transmission u+ = tau*u-, u'+ = tau^-1*(u'+ + sigma*u-), tau > 0, sigma real).
+- Result: CONDITIONAL - bounded classification plus an exact unboundedness proof; INTEGRATED at ordinal 150 (accepted counter 7 -> 8). Gatekeeper r1 and r2 both ACCEPT WITH REQUIRED REVISIONS. r1 blocking F1: the headline claim that sigma < 0 creates exactly 2n negative angular modes is false outside the pack's strong-coupling test region, with counterexamples from two independent code paths. r2 closed all r1 findings, OPEN 0/1, single required revision R1 = payload escape-tail rewrap pre-certified byte-identical, R2-R6 recommended. Verdict: ACCEPT WITH REQUIRED REVISIONS | MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/1. The integrated conditional paragraph records the branch equation spec(L_J) = {mu^2 : T(mu) = 2*cos(pi*k/n)}, T(mu) = (tau + 1/tau)*cos(mu*ell) + (sigma/(tau*mu))*sin(mu*ell); the tau=1 vs tau!=1 dichotomy; and the provable obstruction that the tau=1, k=0 branch tanh(nu*pi/2) = |sigma|/(2*nu) has exactly one root for every sigma < 0, so the radial form is unbounded below (exact, not asymptotic). For tau != 1 the negative-mode count can be zero (witness (n,tau,sigma) = (2,1.7,-0.01), FEM lowest eigenvalue 0.1563 > 0); the exactly-2n count holds only at the strong-coupling test points. Conditional result; does NOT close Problem B (no closure by scope).
+- Verification: verify235_r1_spectrum.py 41/41 (sha1 5b3d9cae..., output c8ade120..., 6222 B) and verify235_r1_radial.py 47/47 (sha1 0782ced5..., output 5d268011..., 8000 B); both re-run byte-identical by the orchestrator pre-integration. R4 replaced a tautological radial check with 7 teeth checks (symbolic constant extraction; numeric chain at mu^2 in {2.25, 0.81, -0.36}; wrong-sign controls that FAIL); R5 added C8a3 (TWO FEM zeros at sigma = -2/pi where T(0)=0 is the double target k=1,3; ONE at sigma = -4/pi where T(0)=-2; NONE at sigma = -0.5). Guards CLEAN with all 22 positive controls (payload_kit_r3_guards_output.txt).
+- Two adjudications (r2, both FOR the researcher): (a) the n=2 monodromy constant is T^2*(T^2 - 4)/2, NOT /8 (a factor-4 error in the gatekeeper's own r1 review; survives only as a verification artifact in review-r1.md, never cited in any proposal); (b) the (2,1,-2) gap between 3 sign changes and 4 genuine roots is an eigenvalue DEGENERACY (double target k=1,3 via a monodromy double root at T=0), not a touching root (the gatekeeper's own P2/P3/P5 probes confirm).
+- Author-facing note (escape-tail guard): the item-144 escape-tail fragment list has a known false-positive class - ordinary English words at a line start (e.g. the word angle) can trip the fail-closed guard even though the TeX is valid. The fix here was a content-neutral rewrap (moving the word total from payload line 4 to line 5), certified byte-identical (3,644 B, sha1 de2e689b...). No payload-side workaround exists; the guard config or fragment list would need an author decision. Recorded for the author.
+- No third gatekeeper round (item-233 precedent): the single required revision R1 was a pre-certified byte-identical rewrap with exact text supplied, so the orchestrator verified the r3 package mechanically (13-file hash table; payload fence byte-identity to de2e689b...; containment re-run reproducing proposal-r3.md from the pinned proposal-r2.md via apply_r3_edits.py; byte-identical script re-runs) and integrated without a further gatekeeper round. Decision documented here.
+- Disposition: CONDITIONAL payload integrated into chapters/appH-microscopic-proofs.tex (Problem B ledger section, before the heading anchor Which first law is established). The splice reproduced the gatekeeper's certified accounting byte-for-byte (POST sha1 8ca118bb..., 1,357,581 B, delta +3,698, payload at lines 2236-2287, backslash +243, zero bare LF/CR, no BOM, identical to gatekeeper-r2_appH-spliced.tex). Gates: payload_kit CLEAN 22 controls; compile cert PASS (577 pages, 0 undefined, 0 overfull >2pt, probe found 1); build_check PASS (577 pages, 0 undefined refs, max 0.00pt overfull, git diff --check clean). Problem B label UNCHANGED (Status OPEN / Priority CRITICAL PATH / Completion PROGRAMME CONDITIONAL); 52 insertions, 0 deletions; bib/ untouched. No label change.
+- Routing: edge consumed (integrated). Pathfinder frontier diff-update dispatched. Problem B remains open - the conditional records a bounded classification and an exact unboundedness obstruction, but the missing step (a full polyhomogeneity/locality proof for Assumption L at the stated scope) is not closed by a conditional (no closure by scope). Periodic 3(a) full scan due at ordinal 153.
+- Streak note: first integrated item after the record-only bounded-negative run (231/232/233/234 were record-only); item 235 integrated a derivation-grade conditional payload but is not a closure of Problem B.
+- Bookkeeping: ordinal 150 integrated, accepted counter 7 -> 8. Record: proposals/235-b-nonblock-h2-locality-proof/ (proposal-r1.md 45eb0949... and proposal-r2.md 08e0ab5a... byte-unchanged; proposal-r3.md 05527524... 39,117 B; review-r1.md; review-r2.md; apply_r3_edits.py 7efa1abb...; verify235_r1_spectrum.py + verify235_r1_radial.py with saved outputs; gatekeeper-r1_* and gatekeeper-r2_* artifacts incl. gatekeeper-r2_payload_rewrapped.tex de2e689b... and gatekeeper-r2_appH-spliced.tex 8ca118bb...; JOURNAL.md t0-t11). Uncommitted for the author.
+## 236 - B.nonblock-h2-identify-gluing-transmission-data (Problem B) - 2026-12-18
+- Item: positive-aimed attack (frontier chain-3 head, rank 9, untried; item-235 review-r2 avenue 1; proposal-r3 named it the next package) on Problem B's missing input (2): which transmission data / operator domain the NAMCG doubling gluing produces on the replica cover, within the item-232 avenue-1 interface-deformed replica-cone model class (flat cone total angle 2*pi*n, rays chi_j = j*pi, ell = pi, uniform transmission u+ = tau*u-, u'+ = tau^-1*(u'+ + sigma*u-)).
+- Result: CONDITIONAL identification; INTEGRATED at ordinal 151 (accepted counter 8 -> 9). Gatekeeper r1 ACCEPT (MILESTONE none, FLAGS none, PROGRESS first, OPEN 0/0). The doubling gluing is identified as carrying the CONTINUITY transmission data (tau=1, sigma=0) with jump matrix J = identity - the unique member of the uniform item-235 family with trivial jump - together with the forced Dirac monodromy (-1)^(n+1); the doubled coefficients enter as a bounded jumping potential, not a point interaction. The item-235 tau=1 / sigma<0 unboundedness obstruction does NOT apply (it requires sigma < 0; the NAMCG data sit at sigma = 0, where T(i*nu) = 2*cosh(nu*pi) >= 2 leaves no attractive root), so the angular spectrum is the free cone lattice mu^2 = (k/n)^2 >= 0 and the radial form is bounded below (lambda = 1/4 - mu^2 <= 1/4). This supplies Problem B's missing input (2) WITHOUT closing it (the full polyhomogeneity / locality proof for Assumption L stays open; no closure by scope). The identification is conditional on the Friedrichs-extension step (claim 3), flagged as the load-bearing assumption.
+- Verification: verify236_r1.py 17/17 PASS (script sha1 096dd3d7..., output sha1 c49e5192...); the gatekeeper re-ran it byte-identical and added an independent off-default sigma-sign probe (for sigma in -3.7, -0.037, -12.5, 0, 0.5, 3.0 solving the true equation T(i*nu)=2 the verdict flips exactly with sgn(sigma); sigma=0 has no attractive root), teeth and positive-control checks (the G-ctrl injected-error controls fire; the D5 false-obstruction bug class is demonstrated and the corrected equation is silent for sigma >= 0), citecheck on all 6 bib-insert-r1.bib records (VERIFIED), and an independent re-derivation of the central equations (branch equation, the sigma=0 escape, Dirac monodromy, radial boundedness, Friedrichs forcing J=identity). Payload guards CLEAN with all 22 positive controls; standalone compile 0 overfull / 0 undefined.
+- Findings (5 minor, all non-blocking; gatekeeper disposition integrate-as-is): (1) verify236_r1.py check D2 is tautological - it sets order = abs(j/n + sgn*0.5), always >= 0, then tests order < -1e-12, which can never fire (28 cases, 0 fires), so it inflates the 17/17 count; the substantive Dirac cone-order index identity it should check, |j/n +- 1/2| = |ell +- (n-1)/2|/n, does hold and the gatekeeper supplied a replacement snippet; (2) dead code lambda_of (L264-265) never called, with an inline comment stating 1/2 - mu^2 instead of the correct 1/4 - mu^2; (3) the proposal Results headline reads stronger than the conditional classification (the conditionality is carried by the claim table, the payload scope sentence and the PROGRAMME-CONDITIONAL classification, so this is summary-wording tension, not an overclaim in the integrated text); (4) the payload closing is near-identical to the immediately preceding item-235 payload closing (consecutive conditional paragraphs; follows the one-scoped-status-sentence-per-paragraph convention; the certified wrapped closer must not be varied or the guard fails); (5) the proposal does not record a payload_kit guard run / compile certificate / payload byte-count, and its Special-instructions mention a display formula the payload does not contain. These are proposal-record polish for the researcher to address opportunistically; none blocks integration and none touches the integrated manuscript text.
+- Disposition: CONDITIONAL payload integrated into chapters/appH-microscopic-proofs.tex (Problem B ledger section, insert-only before the heading anchor Which first law is established). Splice: PRE sha1 8ca118bb... (1,357,581 B) + payload sha1 20fdfd8c... (1,887 B, CRLF, 21 backslashes) = POST sha1 931b39b7... (1,359,468 B, 6,851 lines, +21 added / 0 removed), payload at lines 2288-2308, anchor moved to 2309, zero bare LF/CR, no BOM, prefix and suffix byte-identical to PRE. Gates: payload_kit wrapped-closer GuardConfig CLEAN with all 22 positive controls fired (payload_kit has no check_payload CLI subcommand, so the integrator called the API function directly on the final spliced bytes); build_check PASS (577 pages, 0 undefined refs, 0 undefined citations, max 0.00pt overfull, git diff --check clean, tracked PDF restored). Problem B label UNCHANGED (Status OPEN / Priority CRITICAL PATH / Completion PROGRAMME CONDITIONAL, byte-identical at L2202-2205); the payload adds no closure language (scoped-closer line count 62 -> 63, the one new scoped sentence); bib/ untouched (the payload cites nothing and is self-contained, so bib-insert-r1.bib was correctly not applied). No label change.
+- Routing: edge consumed (integrated). Pathfinder frontier diff-update dispatched. Problem B remains open - the identification supplies missing input (2) conditionally but does not close the missing step (no closure by scope). The gatekeeper ranked open avenues put (1) discharging the Friedrichs conditional (claim 3) first - the only avenue whose success criterion is positive derivation-grade data for the same named missing step - then (2) connection-sector transmission data, (3) per-ray / non-uniform transmission data, (4) the 4D matrix-fibre lift, (5) the redirected polyhomogeneous expansion, (6) the Dirac half of locality assumption L. Periodic 3(a) full scan due at ordinal 153.
+- Bookkeeping: ordinal 151 integrated, accepted counter 8 -> 9. Record: proposals/236-b-identify-gluing-transmission-data/ (proposal-r1.md sha1 f9f4aa1d... 29,695 B; review-r1.md sha1 dc51a6e4... 16,470 B extracted verbatim from the gatekeeper JSONL transcript; verify236_r1.py + verify236_r1_output.txt; bib-insert-r1.bib 6 records citecheck-VERIFIED). Canonical payload scratch/payload236_canonical.tex sha1 20fdfd8c... (1,887 B); integrator backup scratch/integrator-backup/151-236-gluing-transmission-data/; guard and splice scripts scratch/integrator-236/. SME scout not due (next due after the fifth integration, ordinal 155). Uncommitted for the author.
+## 237 - B.nonblock-h2-discharge-friedrichs-conditional (Problem B) - 2026-12-18
+- Item: proposals/237-b-discharge-friedrichs-conditional/ (Problem B; chain-3 head; discharges
+  item-236 claim 3, the Friedrichs-extension conditional).
+- Result: ACCEPT at ordinal 152. Rounds: r1 gatekeeper ACCEPT WITH REQUIRED REVISIONS (0 blocking /
+  1 major / 2 minor / 1 recommendation; Finding 1 = the proposal twice attributed to verify237_r1.py
+  section D a branch-function verification T(i nu)=2cosh(nu pi)>=2 that the script does not perform -
+  corrected with the gatekeeper's own Option-(b) attribution text, no new code; Findings 2-3 =
+  payload wording, applied in the canonical bytes; Finding 4 = optional later citation of the first
+  representation theorem, none asserted). r2 gatekeeper ACCEPT | MILESTONE: none | FLAGS: none |
+  PROGRESS: improving | OPEN: 0/0, all r1 findings closed, no new findings. Claim discharged: within
+  the one-loop/Gaussian scope, the recorded doubling structure and the bounded jumping coefficient,
+  the one-loop operator is the Hessian of the doubled-coefficient quadratic action and hence the
+  Friedrichs extension of that form (Kato first representation theorem); the form domain H^1 forces
+  [u]=0 at each ray and the operator equation forces the normal-derivative jump to vanish, so the
+  ray domain is the regular scalar domain and the transmission data are the unique (tau,sigma)=(1,0),
+  J=identity. The identification stays PROGRAMME-CONDITIONAL (path-integral premise appH L2220-2222
+  used, not derived; one-loop scope); Problem B is NOT closed; the finite-N continuum limit is
+  Problem A (gated on ass:dictionary). Scout tension resolved: the escape from the item-235
+  obstruction is sigma=0, not tau!=1; the uniform class is the right first step (rotation symmetry
+  appH L3039); per-ray/non-uniform data remain a separate open avenue.
+- Verification: verify237_r1.py 45/45 PASS, re-run byte-identical in both gatekeeper rounds;
+  independent injected-error teeth (A2b constant 1/3 to 1/2, D2b threshold 0.25 to 0.5, C1a
+  uniqueness test tau==1 to tau==2 each fail exactly that check); payload guards CLEAN with 24
+  positive controls all fired (incl. escape-tail item-144 and token-count controls); out-of-repo
+  compile certificate PASS (pdflatex;bibtex;pdflatex;pdflatex rc 0,0,0,0; 0 undefined citations and
+  references; 0 overfull hbox above 2pt, max 0.000pt; 579 pages; PDF content probes x1 each);
+  fence-to-canonical byte identity verified independently by the orchestrator and the r2 gatekeeper;
+  no-math-drift word-level diff r1 to r2 (exactly the three Finding substitutions).
+- Findings: r1 - 1 major (false script attribution; corrected via the Option-(b) text), 2 minor
+  (payload wording: 'matrix action itself' to 'one-loop quadratic form'; Dirac-half distinction made
+  explicit), 1 recommendation (optional later citation - verify the theorem location with
+  citecheck.py before any citation command; exact location 'not independently verified'). r2 - none.
+- Disposition: integrate as-is (r2). Splice accounting: PRE 931b39b7b75b04ff230399f8b32086213aaa45b9
+  (1,359,468 B) + payload fd5d827fa3f4be46c3e61ae469a3f724f34d24ca (1,579 B) insert-only before the
+  anchor = POST 87c3c02c7abf7f31ee4487815af11f49de324f1a (1,361,047 B, 6,872 lines); payload at
+  working-tree L2309-2329; the anchor paragraph (Which first law is established, conditional; not
+  closure) moved L2309 to L2330; prefix/suffix byte-identical; item-236 payload kept verbatim;
+  build_check PASS (579 pages, 0 overfull, 0 undefined refs; tracked PDF restored unchanged);
+  labels UNCHANGED (Problem B stays Status: OPEN. Priority: CRITICAL PATH. Completion: PROGRAMME
+  CONDITIONAL.). Uncommitted for the author.
+- Routing: frontier edge B.nonblock-h2-discharge-friedrichs-conditional consumed (do not re-dispatch).
+  Ranked open avenues after 237 (gatekeeper r2): (1) finite-N continuum limit - the gating upstream
+  step, gated on Problem A (ass:dictionary); (2) connection-sector transmission data; (3)
+  per-ray/non-uniform transmission data; (4) 4D matrix-fibre lift; (5) redirected polyhomogeneous
+  expansion; (6) Dirac half of Assumption L (the monodromy statement). Periodic 3(a) full scan due
+  at ordinal 153.
+- Bookkeeping: accepted counter 9 to 10 (ordinals 143-152). Records: proposal-r1.md 2edd5089...
+  (28,423 B; retains the pre-correction text as pinned history by design), review-r1.md 0ec7fdf4...
+  (19,646 B), proposal-r2.md d454d02d... (13,240 B), review-r2.md f3074410... (14,933 B),
+  verify237_r1.py 889d0f55... (19,051 B), verify237_r1_output.txt dc59cdb8... (4,055 B), canonical
+  payload scratch/payload237_r2_canonical.tex fd5d827f... (1,579 B), JOURNAL.md bd1a7233... (8,530 B),
+  splice script scratch/splice237_r2.py, integrator backup under scratch/integrator-backup/. SME
+  scout not due until after ordinal 155.
+## 238 - B.nonblock-h2-connection-sector-transmission-data (Problem B) - 2026-12-18
+- Item: proposals/238-b-connection-sector-transmission-data/ (Problem B; chain-3 head; identifies
+  the connection-sector transmission data from the recorded structure - avenue 2 of the item-236
+  gatekeeper review, "needed for the full missing input (2)").
+- Result: ACCEPT at ordinal 153. Rounds: r1 gatekeeper ACCEPT WITH REQUIRED REVISIONS (OPEN 1/0;
+  blocking Finding 1 = documentation-only miscount: the verification pack has nine F-section
+  positive controls (F1,F2,F2b,F3,F3b,F4,F5,F6,F7; 11+3+11+4+3+9+3=44) while the proposal prose
+  said "eight" in four places; the gatekeeper supplied exact corrected lines; Findings 2-3 = minor
+  optional wording (tautological E2 clause; Wronskian-phrasing refinement), NOT applied and NOT
+  bundled; Finding 4 = author-directed scan observation (citation hygiene in appI/ch16), routed as
+  a separate future item; certification deferral accepted with explicit r2 requirements). r2
+  gatekeeper ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/0 - Finding 1
+  CLOSED by a verified correction record and a fully reconstructed journal migration chain; the
+  deferred certification independently reproduced on re-run. Result: the recorded NAMCG structure
+  conditionally determines the connection-sector transmission data per eigencomponent of the
+  selected pairing index map (L = diag(-1,1,1,1), P_*, c=+1): (tau,sigma)=(lambda,0) at every ray,
+  full jump L(x) tensor the 2x2 identity (det 1; Wronskian conserved component-wise via
+  lambda^2=1), normal one-form component antiperiodic and tangential periodic, free-cone lattice
+  mu^2=(k/n)^2 for every component because the ray count 2n is even (the odd-ray counterexamples
+  m=3,5 prove the even-ray scoping essential). Conditional identification, NOT closure: conditional
+  on one-loop/Gaussian order, OS reconstruction as input, radial block class, fibre-inert operator
+  structure, flat-cone model, even ray count. Problem B remains OPEN / CRITICAL PATH / PROGRAMME
+  CONDITIONAL; the Chapter 17 gating is honored (a derivation of B invoking ass:dictionary is
+  DERIVED only after Problem A).
+- Verification: verify238_r1.py 44/44 PASS (sections A-G), re-run byte-identical in both gatekeeper
+  rounds; nine built-in F-section positive controls; independent teeth (five corrupted copies
+  outside the repo, each failing exactly its predicted set); payload_kit selftest PASS (23
+  controls); guards CLEAN with all 24 positive controls fired, escape_survival empty, token_counts
+  pinning 17 distinct command tokens / 27 occurrences; out-of-repo compile certificate PASS
+  (pdflatex;bibtex;pdflatex;pdflatex rc 0,0,0,0; 0 undefined citations and references; 0 overfull
+  hbox, max 0.000pt equal to the item-237 baseline; 579 pages; content probes x1 each); r1 FULL
+  SCAN 30/30 chapter files (journal scratch/gatekeeper238-scan-journal.md, 85,154 B), valid for r2
+  (no chapters/ changes; the payload is byte-verbatim the scanned r1 fence, independently rebuilt
+  three ways).
+- Findings: r1 - 1 blocking (documentation-only "eight" vs "nine" miscount; corrected with the
+  exact lines), 2 minor optional (E2 tautological clause; Wronskian phrasing), 1 scan observation
+  (author-directed: appI L43-49/L32-34 and ch16 prose attributions - Banik 2024; Pittordis,
+  Sutherland and Shepherd 2025; quality-framework study 2026; El-Badry et al. Gaia DR3 wide
+  binaries - carry zero citation commands and no bib records; routed as a future author-directed
+  citation-hygiene item). r2 - none blocking; two minor record-level notes requiring no rework:
+  (a) the proposal-r2 "quotes the old fragment once" wording is true of the FULL fragment (journal
+  L88), L81 carries an abbreviated location identifier; (b) scratch/fix_journal238.py's post-write
+  assert contradicts its own appended entry (the script exits non-zero AFTER writing the correct
+  file; the on-disk result was independently verified correct).
+- Disposition: integrate as-is (r2). Splice accounting: PRE 87c3c02c7abf7f31ee4487815af11f49de324f1a
+  (1,361,047 B) + payload 3f1449dd1a174c4ccdd5f838e9f1225f8af0f7bc (3,752 B, 43 CRLF pairs, 67
+  backslashes, wrapped closer spanning the two lines PROGRAMME / CONDITIONAL.) insert-only before
+  the anchor = POST 8285d3b6f8f38c724e173f53a05025b8dd726bee (1,364,799 B, 6,915 lines); payload at
+  working-tree L2330-2372; the anchor paragraph (Which first law is established, conditional; not
+  closure) moved L2330 to L2373; prefix/suffix byte-identical; the item-237 payload kept verbatim
+  (exactly once in PRE and once in POST); build_check PASS (579 pages, 0 overfull, 0 undefined
+  refs, tracked PDF restored); labels UNCHANGED (Problem B stays Status: OPEN. Priority: CRITICAL
+  PATH. Completion: PROGRAMME CONDITIONAL.); bib/ untouched (cite_keys empty). Uncommitted for the
+  author.
+- Routing: frontier edge B.nonblock-h2-connection-sector-transmission-data consumed (do not
+  re-dispatch). Ranked open avenues after 238 (gatekeeper r2): (1) Problem A - derive the
+  dictionary rather than assume it (the upstream gating problem; attack first per the
+  derivation-first directive); (2) the stationarity assembly for the tensor block (B's original
+  target; the conditional input now feeds a concrete sub-problem); (3) the Dirac half-integer
+  sector and the matrix-fibre lift; (4) relaxing the radial block class to non-radial backgrounds;
+  (5) gauge edge modes at the fixed-point surface; (6) deriving OS reconstruction from core
+  dynamics instead of taking it as input; (7) polyhomogeneous expansions and explicit cone-angle
+  coefficient values (the Fursaev-Miele1997 lead). Periodic 3(a) full scan discharged at ordinal
+  153 (r1 review). SME scout due after ordinal 155.
+- Bookkeeping: accepted counter 10 to 11 (ordinals 143-153). Records: proposal-r1.md 68f5db8d...
+  (41,536 B; byte-immutable, retains the miscount as pinned history by design), review-r1.md
+  215e5034... (26,294 B), proposal-r2.md cb0364aa... (21,275 B; no fence restatement - the text of
+  record is the r1 fence verbatim), review-r2.md 001ec05d... (12,453 B, extracted verbatim from the
+  gatekeeper JSONL transcript), verify238_r1.py 73bc9f3c... (30,185 B), verify238_r1_output.txt
+  f6b843be... (5,628 B), canonical payload scratch/payload238_r2_canonical.tex 3f1449dd... (3,752
+  B), JOURNAL.md 652b6513... (8,889 B; old 2506913d... 5,035 B, intermediate 68bacfb6... 5,038 B,
+  backup scratch/JOURNAL_238_r1_backup.md), scan journal
+  scratch/gatekeeper238-scan-journal.md (85,154 B), splice script scratch/splice238_r2.py,
+  integrator backup scratch/integrator-backup/238/ (PRE pin). Uncommitted for the author.
+## 239 - B.nonblock-h2-stationarity-assembly (Problem B) - 2026-12-18
+- Item: proposals/239-b-stationarity-assembly/ (Problem B; chain-3 head minted post-238; attacks
+  Problem B's named missing step - the fixed-volume tensor-block stationarity delta S_D=0, the
+  area contribution, and the map g^(0)->emergent metric; ch17 order item 5 names the task).
+- Result: ACCEPT at ordinal 154. BOUNDED LOCALISATION (not a no-go, not a closure): the recorded
+  structure does not derive the stationarity. The missing step decomposes into T1 stationarity /
+  T2 area contribution / T3 map: T2 is ESTABLISHED conditionally in the one-loop class as a
+  recorded result (delta S_D|_{LUV^2} = delta A_G(Sigma)/(4G), cited appH L2854-2858 + coefficient
+  relation L2445-2449; the emergent-metric reading is gated on T3); T3 is NOT supplied
+  (Assumption ass:emergent-op, "assumed, not derived" appH L5225; coframe identification "is not
+  derived" L5289-5292; discharge is part of Problem F L5230-5232); T1 is NOT derivable from the
+  transmission-data family: the item-235..238 data are state-independent operator-domain /
+  heat-trace data carrying no data for H_D or delta rho_D, and the H_D identification is Problem
+  A's missing step. The obstruction is a localisation: the stationarity is not shown impossible,
+  only unreachable from this family. Rounds: r1 gatekeeper ACCEPT WITH REQUIRED REVISIONS (OPEN
+  0/0, FLAGS RESEARCHER-DECISION; no blocking/major findings; 3 minor optional + certification
+  deferral accepted with explicit r2 requirements); r2 gatekeeper ACCEPT | none | none | improving
+  | 0/0 - all three findings ADOPTED (Finding 1: the gatekeeper's exact sharpening extracted
+  programmatically from review-r1.md, provenance + reversal identity + deterministic re-wrap
+  verified; Findings 2-3: record-pointer corrections live-verified), full certification reproduced.
+  Problem B remains OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL; the Chapter 17 gating is honored
+  (a derivation of B invoking ass:dictionary is DERIVED only after Problem A).
+- Verification: verify239_r1.py 22/22 PASS + verify239_r2.py 33/33 PASS (both re-run
+  byte-identical in the r2 review); gatekeeper independent re-derivation 40 checks 0 failures
+  (two-level-algebra witness by explicit 2x2 matrix products; off-default pair p=0.49/0.51 gives
+  +/-ln(51/49); five injected-error controls rejected in each suite); the witness holds under BOTH
+  readings (strong: H_D not identified in the matrix algebra at all; weak: the identified
+  transmission data are a strict subset even if rho_D were an operator-data functional); payload
+  guards CLEAN with 24 positive controls (10 tokens / 16 occurrences pinned; wrapped closer;
+  closer token unique); payload_kit selftest PASS (23 controls); out-of-repo compile certificate
+  PASS (rc [0,0,0,0]; 0 undefined; 0 overfull, max 0.000pt baseline-equal; 579 pages; probes "The
+  stationarity assembly and its localisation" x1 + "the recorded scaffold-chart response" x1 - the
+  second proves the Finding-1 text renders); r1 scan position stands (periodic scan discharged at
+  153; next due 158; 3(c)/(d) not triggered). Journal-backup gap adjudicated immaterial by
+  prefix-hash proof (the first 3,230 bytes of the final JOURNAL.md hash to the old pin ->
+  append-only provable).
+- Findings: r1 - none blocking/major; 3 minor optional (wording compression of the two map-side
+  records - sharpening adopted in r2; item-227-vs-item-231 attribution at frontier L3362 -
+  corrected; citation-range off-by-one appH L2440-2444 vs L2445 - corrected) + 1 observation
+  (three consecutive near-identical scoped closers - the wrapped-closer GuardConfig accommodates
+  them, per-payload exact). r2 - none. Gatekeeper transparency: 3 FAILs in their first independent
+  suite were artifacts of their own check logic (wrap-spanning search, trailing-CRLF line-count
+  convention, inverted integrity condition); corrected logic passes; the package never exhibited
+  the issues.
+- Disposition: integrate as-is (r2 certified). Splice accounting: PRE
+  8285d3b6f8f38c724e173f53a05025b8dd726bee (1,364,799 B) + payload
+  bf6ba5318e0facd2853c209c8368c952bbb4f8b0 (2,450 B, 29 CRLF pairs, 34 backslashes, wrapped
+  closer "open and / PROGRAMME CONDITIONAL.") insert-only before the anchor = POST
+  681437c7bbeba54084fc1aef3b8ba6770a17d022 (1,367,249 B, 6,944 lines); payload at working-tree
+  L2373-2401; the anchor paragraph (Which first law is established, conditional; not closure)
+  moved L2373 to L2402; prefix (345,278 B) and suffix (1,019,521 B) byte-identical; difflib
+  proof: exactly one opcode, the +29-line insertion; item-237/238 payloads verbatim exactly once
+  each; Problem B label lines byte-identical; build_check PASS (579 pages, 0 overfull, 0 undefined
+  refs, tracked PDF restored unchanged); labels UNCHANGED. Uncommitted for the author.
+- Routing: frontier edge B.nonblock-h2-stationarity-assembly consumed (do not re-dispatch).
+  Ranked avenues after 239 (gatekeeper-confirmed): (1) Problem A modular identification - wholly
+  AUTHOR-PARKED on the routable side (no dispatchable edge); (2) discharging ass:emergent-op (the
+  map) - supplies T3 and completes the T2 area clause but NOT delta S_D=0 (standing item-227
+  dependency record quoted at frontier L3362); (3) tensor-block source deformation (input (i),
+  appH L2430-2432, tied to the map); (4) extending the transmission-data family - record-only
+  bottom (same-localisation outcome for stationarity; live for the area sector and class scope
+  only). Pathfinder diff-update dispatched for the post-239 frontier.
+- Bookkeeping: accepted counter 11 to 12 (ordinals 143-154). Records: proposal-r1.md 440cfc71...
+  (32,625 B, byte-immutable), review-r1.md 92190ace... (16,998 B), proposal-r2.md aba09ecc...
+  (32,429 B), review-r2.md ce4ffe4b... (13,502 B; extraction fixed one-time - the shared
+  extractor's first-line rule over-joined from the r1 block because the r2 message opens with a
+  preamble; final = the last verdict-bearing block), verify239_r1.py eac7f20e... (10,967 B) +
+  output c12bad3f... (1,426 B), verify239_r2.py d101b04a... (9,716 B) + output 8b1dbc40...
+  (2,015 B), canonical payload scratch/payload239_r2_canonical.tex bf6ba531... (2,450 B),
+  JOURNAL.md 972f73b5... (6,934 B; old 63a1825b.../3,230 recorded), helpers
+  scratch/build239_payload.py, emit239_payload.py, guard239_r2.py, cert239_r2.py,
+  splice239_r2.py, verify239_r2_post.py, integrator backup
+  scratch/integrator-backup/239/appH-pre239.tex (PRE pin). Uncommitted for the author.
+- Erratum (line drift, recorded by the post-239 pathfinder diff-update and re-verified by the orchestrator against the live tree): the appH line numbers cited above that sit BELOW the item-239 payload shift +29 in the current tree. Post-239 values: the anchor paragraph L2402; the tensor-block source-deformation record L2459-2464; the coefficient relation L2474-2478; the first-order area response L2883-2887; the ass:emergent-op ''assumed, not derived'' sentence L5252-5254; the Problem-F discharge sentence L5258-5261; the undelivered coframe identification L5317-5321. Payload convention: the 29 inserted lines are 28 content lines (L2373-2400) + the trailing blank L2401. Above the insert and unchanged: Problem A missing step L2190-2197, Problem B status L2202-2205, Problem B missing step L2225-2234, the item-238 non-treatment record L2365-2371. The frontier post239_repin record carries both numberings; ch17 unchanged (76e2d8bf.../39,763 B).

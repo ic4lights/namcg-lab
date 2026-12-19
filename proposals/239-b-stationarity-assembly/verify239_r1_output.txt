@@ -1,0 +1,25 @@
+PASS  A1  d_eps S_D = -f(1, epsilon) + Subs(Derivative(f(n, epsilon), n), n, 1); target = -f(1, epsilon) + Subs(Derivative(f(n, epsilon), n), n, 1)
+PASS  A1b  h(1) = -f(1,eps)+f(1,eps) = 0
+PASS  A2  equivalence is the same identity read at zero (A1)
+PASS  A3  concrete instance: lhs=-a + c(epsilon), rhs=-a + c(epsilon)
+PASS  A4  second instance: lhs=sqrt(2)*epsilon**2*cos(pi/4 + 1), rhs=sqrt(2)*epsilon**2*cos(pi/4 + 1)
+FIRE  A-CTRL  (injected-error control fired as required)
+FIRE  A-CTRL2  (injected-error control fired as required)
+PASS  B1  G = 12*pi/X
+PASS  B2  1/(4G) = X/(48 pi)
+PASS  B3  delta S_D|_{LUV^2} = delta A_G/(4G)
+PASS  B4  S = A_G/(4G)
+FIRE  B-CTRL  (injected-error control fired as required)
+PASS  C1  first-law structure
+PASS  C2  delta S_D=0 <=> modular response = -area response
+FIRE  C-CTRL  (injected-error control fired as required)
+PASS  D1  heat-trace free symbols = ['h0', 'h1', 's'] (no state variable)
+PASS  D2  Tr(delta rho H_D) = t ln((1-p)/p)
+PASS  D3  residual = 0 at p = 1/2 (H_D proportional to identity)
+PASS  D4  residuals p=3/10: 0.847298, p=2/5: 0.405465 (differ; same H, same heat trace)
+PASS  D5  residual nonzero off p=1/2 over the sampled range and sign-flips across it
+PASS  D6  area-formula free symbols = ['X', 'deltaA'] (operator + geometry only)
+FIRE  D-CTRL  (injected-error control fired as required)
+
+TOTAL: 22 checks, 0 failures
+ALL CHECKS PASS

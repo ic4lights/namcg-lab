@@ -1,0 +1,19 @@
+item 234 verify234_r1.py - A.coframe-matter-coupling-alignment
+
+=== Check A: E E^T + Omega^2 = 0 (delta-contraction iff) ===
+[PASS] A.seed11: E E^T + Omega^2 = 0 exactly
+[PASS] A.seed12: E E^T + Omega^2 = 0 exactly
+[PASS] A.seed13: E E^T + Omega^2 = 0 exactly
+[PASS] A.subclass.l=1: (Theta/l^2)^2 = -I (membership)
+[PASS] A.subclass.l=1: E E^T = I exactly (positive control)
+[PASS] A.subclass.l=5/3: (Theta/l^2)^2 = -I (membership)
+[PASS] A.subclass.l=5/3: E E^T = I exactly (positive control)
+[PASS] A.teeth: generic Theta has E E^T != I
+
+=== Check F: convention pinning ===
+[PASS] F: Pf(Theta)^2 = det(Theta)
+[PASS] F: K symmetric
+[FAIL] F: E^T eta E vs K^{-1}: identity (either reading)  -- E^T eta E == K^-1: False; == eta K^-1 eta: False
+[FAIL] F: subclass reflection form G = I - 2 n n^T, n = -J e_0 spatial unit  -- G = [[1/81, 0, 0, 0], [0, -1/81, 0, 0], [0, 0, 1/81, 0], [0, 0, 0, 1/81]], n = [[0, -1, 0, 0]]
+
+=== Check B1: scaling lemma (Theta -> s Theta), jet symbols ===

@@ -1,0 +1,48 @@
+[PASS] A1 term-list completeness 9 kinetic (3x3 D-expansion) + 4 potential (M^2) = 13 terms
+[PASS] A2 slot audit of the full grammar every term: world slots = {g0} only, matrix slots = {Tr} only, no eta_tangent/frame_e/composite_g/Theta object, no free world indices (0 violations)
+[PASS] A-CTRL1 composite-metric world slot (control: real check FIRED on injected wrong object)
+[PASS] A-CTRL2 tie object (eta/frame) in the grammar (control: real check FIRED on injected wrong object)
+[PASS] A-CTRL3 kinetic term without g0 (control: real check FIRED on injected wrong object)
+[PASS] A-CTRL4 varied scaffold metric (control: real check FIRED on injected wrong object)
+[PASS] B0 symbol (n=2,euclid) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B1 symbol (n=4,lorentz) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B2 symbol (n=2,random) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B3 symbol (n=4,euclid) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B4 symbol (n=2,lorentz) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B5 symbol (n=4,random) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B6 symbol (n=2,euclid) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B7 symbol (n=4,lorentz) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B8 symbol (n=2,random) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B9 symbol (n=4,euclid) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B10 symbol (n=2,lorentz) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B11 symbol (n=4,random) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B12 symbol (n=2,euclid) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B13 symbol (n=4,lorentz) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B14 symbol (n=2,random) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B15 symbol (n=4,euclid) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B16 symbol (n=2,lorentz) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B17 symbol (n=4,random) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B18 symbol (n=2,euclid) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B19 symbol (n=4,lorentz) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B20 symbol (n=2,random) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B21 symbol (n=4,euclid) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B22 symbol (n=2,lorentz) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B23 symbol (n=4,random) deg2==g0(p,p)Tr(eta^dag eta); Q==T+L+C exactly; deg2 invariant under re-randomized connections
+[PASS] B24 configuration count 24/24 configurations ran
+[PASS] B-CTRL1 doubled top-degree prediction (control: real check FIRED on injected wrong object)
+[PASS] B-CTRL2 sign-flipped prediction (control: real check FIRED on injected wrong object)
+[PASS] B-CTRL3 connection-dependent prediction (control: real check FIRED on injected wrong object)
+[PASS] C0 potential second variation S=2H (K cancels); T2=4TrH^2; T3,T4 homogeneous cubic/quartic in d (=> const and linear parts vanish); quadratic part of V = lambda v^2 Tr H^2, K-independent (appH L4579-4582)
+[PASS] C1 potential second variation S=2H (K cancels); T2=4TrH^2; T3,T4 homogeneous cubic/quartic in d (=> const and linear parts vanish); quadratic part of V = lambda v^2 Tr H^2, K-independent (appH L4579-4582)
+[PASS] C2 potential second variation S=2H (K cancels); T2=4TrH^2; T3,T4 homogeneous cubic/quartic in d (=> const and linear parts vanish); quadratic part of V = lambda v^2 Tr H^2, K-independent (appH L4579-4582)
+[PASS] C-CTRL1 non-anti-Hermitian K injection (S != 2H) (control: real check FIRED on injected wrong object)
+[PASS] C-CTRL2 wrong Hermitian projection (S != 2H) (control: real check FIRED on injected wrong object)
+[PASS] D1 Ricci conformal identity R[g = Omega^2 delta] = -6 Omega^{-3} Box Omega exactly (sympy, polynomial Omega)
+[PASS] D1-CTRL wrong curvature coefficient 5 (control: real check FIRED on injected wrong object)
+[PASS] D2 Ricci conformal identity R[g = Omega^2 delta] = -6 Omega^{-3} Box Omega exactly (sympy, polynomial Omega)
+[PASS] D2-CTRL wrong curvature coefficient 5 (control: real check FIRED on injected wrong object)
+[PASS] D3 sigma chain identity sqrt(g) R = -6 Box(sigma)/v + 6 (partial sigma)^2/v^2 - 3 Box(sigma^2)/v^2 pointwise; outer two terms are divergences => int sqrt(g) R = int 6 (partial sigma)^2/v^2 mod total derivatives (appH L4968-4970)
+[PASS] E1 sub-step-(a) normalisation arithmetic 6/192 = 1/32 exactly: induced (1/16piG_eff)*6/v^2 with 1/(16piG_eff) = N0 LUV^2/(192 pi^2) equals the displayed N0 LUV^2/(32 pi^2 v^2) (appH L4975-4977), in magnitude; sign per the stated Euclidean-section convention. tr E(sigma) consumed as displayed (appH L4972), not re-derived
+[PASS] E-CTRL1 wrong denominator 193 (control: real check FIRED on injected wrong object)
+[PASS] E-CTRL2 dropped factor 6 (control: real check FIRED on injected wrong object)
+ALL CHECKS PASS (47 pass / 0 fail)

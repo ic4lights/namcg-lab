@@ -1,0 +1,344 @@
+"""verify235_r1_spectrum.py - item 235, round 1.
+
+MODEL-CLASS DERIVATION CHECK 1: the interface-deformed angular spectrum on the
+replica cone, by transfer matrix, verified against an independent P1 finite
+element solve of the transmission eigenvalue problem.
+
+Geometry (re-derived in proposal-r1.md, "Geometry"):
+  the n-sheeted branched cover of the chart is the flat cone of total angle
+  2*pi*n; angular coordinate chi in [0, 2 pi n), metric dr^2 + r^2 dchi^2,
+  measure r dr dchi.  The slice {x^2 = 0} lifts to the 2n rays
+  chi_j = j*pi, j = 0..2n-1, equally spaced by ell = pi.
+
+  Angular operator  L_J = -d^2/dchi^2  with UNIFORM transmission data
+  (tau, sigma), tau > 0, sigma real, at every ray:
+
+      u(chi_j^+) = tau u(chi_j^-),
+      u'(chi_j^+) = tau^-1 ( u'(chi_j^-) + sigma u(chi_j^-) ).
+
+  Self-adjoint for the L^2(dchi) pairing: the Wronskian identity W^+ = W^-
+  is checked symbolically in CW.
+
+  Transfer matrix across one arc for -u'' = mu^2 u:
+      P = [[cos(mu ell), sin(mu ell)/mu], [-mu sin(mu ell), cos(mu ell)]],
+      J = [[tau, 0], [sigma/tau, 1/tau]],     det P = det J = 1.
+
+  BLOCH reduction.  The shift chi -> chi + ell preserves the configuration,
+  so L_J decomposes into sectors Phi(chi + ell) = e^{i beta} Phi(chi).  On one
+  arc the propagation is P and the matching is J, so the sector condition is
+  that e^{i beta} is an eigenvalue of JP; det(JP) = 1 gives
+
+      T(mu) := tr(JP) = (tau + 1/tau) cos(mu ell) + (sigma/(tau mu)) sin(mu ell)
+             = 2 cos(beta).                                     (dispersion)
+
+  Well-definedness on the circle of circumference 2 pi n = 2n ell forces
+  e^{2 i n beta} = 1, beta = pi k / n, k = 0..2n-1.  Hence
+
+      spec(L_J) = { mu^2 : T(mu) = 2 cos(pi k / n),  k = 0..2n-1 }.   (*)
+
+  Equivalently, with M = (JP)^{2n} in SL(2) and the Frobenius identity
+  tr(A^m) = 2 T_m(tr A / 2), the monodromy form is T_{2n}(T(mu)/2) = 1.
+
+  Free case tau = 1, sigma = 0: T(mu) = 2 cos(pi mu) and (*) reduces to
+  mu in (1/n) Z_{>=0}, the free cone angular spectrum.
+
+CHECKS
+  C1  det P = 1, det J = 1 exactly (sympy).
+  C2  tr(J P) equals the closed form (sympy, exact).
+  CW  Wronskian identity W^+ = W^- (sympy, exact).
+  C3  Frobenius identity, symbolic SL(2) m=1..4 and numerically on A = JP.
+  C4  free case: (*) vanishes at mu = k/n (n=1..4) and is bounded away from 0
+      off those points (teeth); Chebyshev route == explicit matrix powers.
+  C5  POSITIVE CONTROL: the wrong arc length ell = pi/n fails the free case.
+  C6  (*) roots vs an independent P1 finite element solve of
+      -u'' + sigma sum_j delta(chi - chi_j) on the circle (the tau = 1 member),
+      for n = 2 and several sigma, at two mesh refinements (convergence).
+  C7  POSITIVE CONTROL: sigma = 0 the FEM spectrum returns mu = k/n and does
+      not match the deformed roots.
+  C8  deformed roots are OFF mu in Z/n (the new-indicial-root content), for
+      sigma != 0 and for tau != 1.
+
+Run:  python proposals/235-b-nonblock-h2-locality-proof/verify235_r1_spectrum.py
+"""
+
+from __future__ import annotations
+
+import math
+import sys
+
+import numpy as np
+import sympy as sp
+from scipy.linalg import eigh
+
+RESULTS: list[tuple[bool, str]] = []
+
+
+def check(ok: bool, label: str, detail: str = "") -> None:
+    RESULTS.append((bool(ok), label))
+    print(("PASS " if ok else "FAIL ") + label + (("  | " + detail) if detail else ""))
+
+
+# --------------------------------------------------------------------------
+# symbolic transfer matrix
+# --------------------------------------------------------------------------
+
+def check_C1_C2():
+    mu = sp.symbols("mu", positive=True)
+    ell = sp.symbols("ell", positive=True)
+    tau = sp.symbols("tau", positive=True)
+    sigma = sp.symbols("sigma", real=True)
+    c, s = sp.cos(mu * ell), sp.sin(mu * ell)
+    P = sp.Matrix([[c, s / mu], [-mu * s, c]])
+    J = sp.Matrix([[tau, sp.Integer(0)], [sigma / tau, sp.Integer(1) / tau]])
+    check(P.det() == 1, "C1a det P = 1 exactly", f"det P = {P.det()}")
+    check(J.det() == 1, "C1b det J = 1 exactly", f"det J = {J.det()}")
+    closed = (tau + 1 / tau) * sp.cos(mu * ell) + (sigma / (tau * mu)) * sp.sin(mu * ell)
+    diff = sp.simplify(sp.trigsimp((J * P).trace() - closed))
+    check(diff == 0, "C2  tr(J P) = closed form exactly", f"residual = {diff}")
+
+
+def check_CW():
+    um, ump, vm, vmp = sp.symbols("um ump vm vmp")
+    tau = sp.symbols("tau", positive=True)
+    sigma = sp.symbols("sigma", real=True)
+    ump_exp = (um * sigma + ump) / tau
+    vmp_exp = (vm * sigma + vmp) / tau
+    W_minus = ump * sp.conjugate(vm) - um * sp.conjugate(vmp)
+    W_plus = ump_exp * sp.conjugate(tau * vm) - (tau * um) * sp.conjugate(vmp_exp)
+    resid = sp.simplify(sp.expand_complex(W_plus - W_minus))
+    check(resid == 0, "CW  Wronskian identity W^+ = W^- (transmission family)",
+          f"residual = {resid}")
+
+
+def cheb_T_expr(m: int) -> sp.Expr:
+    x = sp.Symbol("x")
+    if m == 0:
+        return sp.Integer(1)
+    if m == 1:
+        return x
+    Tprev, Tcur = sp.Integer(1), x
+    for _ in range(2, m + 1):
+        Tprev, Tcur = Tcur, sp.expand(2 * x * Tcur - Tprev)
+    return Tcur
+
+
+def check_C3():
+    a, b, c = sp.symbols("a b c", complex=True)
+    d = (1 + b * c) / a
+    A = sp.Matrix([[a, b], [c, d]])
+    t = sp.simplify(A.trace())
+    worst = 0.0
+    for m in range(1, 5):
+        lhs = sp.simplify(sp.expand((A ** m).trace()))
+        rhs = sp.simplify(2 * cheb_T_expr(m).subs(sp.Symbol("x"), t / 2))
+        diff = sp.simplify(lhs - rhs)
+        if diff != 0:
+            worst = max(worst, abs(complex(diff.subs({a: 1.3, b: 0.7, c: -0.4}))))
+    check(worst == 0.0, "C3a Frobenius identity tr(A^m)=2T_m(trA/2), symbolic SL(2), m=1..4",
+          f"worst symbolic residual {worst:.3e}")
+
+    mu, ell, tau, sigma = sp.symbols("mu ell tau sigma", positive=True)
+    P = sp.Matrix([[sp.cos(mu * ell), sp.sin(mu * ell) / mu],
+                   [-mu * sp.sin(mu * ell), sp.cos(mu * ell)]])
+    Jm = sp.Matrix([[tau, sp.Integer(0)], [sigma / tau, sp.Integer(1) / tau]])
+    Afun = sp.lambdify((mu, ell, tau, sigma), Jm * P, "numpy")
+    worst2 = 0.0
+    grid = [(0.7, 1.3, 2.0, 0.4), (1.9, 0.8, 0.5, -1.2), (0.35, 2.1, 3.0, 0.9),
+            (1.13, 0.61, 0.7, 3.3), (2.7, 1.9, 1.6, -0.2)]
+    for n in (1, 2, 3):
+        for (v1, v2, v3, v4) in grid:
+            An = np.array(Afun(v1, v2, v3, v4), dtype=float)
+            tr = float(np.trace(An))
+            lhs = float(np.trace(np.linalg.matrix_power(An, 2 * n)))
+            rhs = (2 * math.cos(2 * n * math.acos(tr / 2)) if abs(tr / 2) <= 1
+                   else 2 * math.cosh(2 * n * math.acosh(abs(tr / 2))))
+            worst2 = max(worst2, abs(lhs - rhs) / max(1.0, abs(lhs)))
+    check(worst2 < 1e-10, "C3b Frobenius identity on A = J P (grid, n=1..3)",
+          f"worst rel resid {worst2:.3e}")
+
+
+# --------------------------------------------------------------------------
+# characteristic equation (*)
+# --------------------------------------------------------------------------
+
+def T_of_mu(mu: float, ell: float, tau: float, sigma: float) -> float:
+    if mu == 0.0:
+        return (tau + 1.0 / tau) + (sigma / tau) * ell
+    return (tau + 1.0 / tau) * math.cos(mu * ell) + (sigma / (tau * mu)) * math.sin(mu * ell)
+
+
+def char_eq(mu: float, n: int, ell: float, tau: float, sigma: float) -> float:
+    """2 cos(2 n beta) - 2 via Chebyshev; zero on spec(*)."""
+    t = T_of_mu(mu, ell, tau, sigma) / 2.0
+    val = math.cos(2 * n * math.acos(t)) if abs(t) <= 1.0 else math.cosh(2 * n * math.acosh(abs(t)))
+    return 2.0 * val - 2.0
+
+
+def char_eq_direct(mu: float, n: int, ell: float, tau: float, sigma: float) -> float:
+    if mu == 0.0:
+        P = np.array([[1.0, ell], [0.0, 1.0]])
+    else:
+        c, s = math.cos(mu * ell), math.sin(mu * ell)
+        P = np.array([[c, s / mu], [-mu * s, c]])
+    J = np.array([[tau, 0.0], [sigma / tau, 1.0 / tau]])
+    return float(np.trace(np.linalg.matrix_power(J @ P, 2 * n)).real) - 2.0
+
+
+def branch_roots(n: int, ell: float, tau: float, sigma: float, kmax: int = 6,
+                 mmax: int = 200000):
+    """Roots of T(mu) = 2 cos(pi k / n), k = 0..2n-1, by per-branch scan +
+    bisection.  Each branch equation is scanned separately, so the double roots
+    of the monodromy polynomial (which carry no sign change) are found."""
+    roots: list[float] = []
+    step = 1.0e-4
+    for k in range(2 * n):
+        target = 2.0 * math.cos(math.pi * k / n)
+        g = lambda mu: T_of_mu(mu, ell, tau, sigma) - target
+        mu = 1e-7
+        prev = g(mu)
+        for _ in range(mmax):
+            mu += step
+            cur = g(mu)
+            if prev * cur < 0:
+                lo, hi = mu - step, mu
+                for _ in range(100):
+                    mid = 0.5 * (lo + hi)
+                    if g(lo) * g(mid) <= 0:
+                        hi = mid
+                    else:
+                        lo = mid
+                r = 0.5 * (lo + hi)
+                if r > 1e-6 and all(abs(r - q) > 1e-7 for q in roots):
+                    roots.append(r)
+                    if len(roots) >= kmax:
+                        roots.sort()
+                        return roots
+            prev = cur
+    roots.sort()
+    return roots
+
+
+def check_C4_C5():
+    worst = 0.0
+    for n in range(1, 5):
+        for k in range(0, 6 * n + 1):
+            worst = max(worst, abs(char_eq(k / n, n, math.pi, 1.0, 0.0)))
+    check(worst < 1e-9, "C4a free case: char eq vanishes at mu = k/n (n=1..4)",
+          f"worst |resid| {worst:.3e}")
+
+    worst_off = 1e9
+    for n in (1, 2, 3):
+        for i in range(1, 3000):
+            mu = (i + 0.5) * 1e-3
+            if min(abs(mu - k / n) for k in range(0, 300)) > 1e-6:
+                worst_off = min(worst_off, abs(char_eq(mu, n, math.pi, 1.0, 0.0)))
+    check(worst_off > 1e-6, "C4b free case teeth: char eq bounded away from 0 off Z/n",
+          f"smallest |resid| off-root {worst_off:.3e}")
+
+    bad = max(abs(char_eq(k / n, n, math.pi / n, 1.0, 0.0))
+              for n in (2, 3) for k in range(0, 6 * n + 1))
+    check(bad > 1e-3, "C5 POSITIVE CONTROL: wrong arc length ell = pi/n FAILS",
+          f"worst |resid| with wrong ell {bad:.3e} (must be > 1e-3)")
+
+    worst_x = 0.0
+    for n in (1, 2, 3):
+        for tau, sigma in [(1.0, 0.0), (1.0, 2.0), (2.0, 0.0), (0.5, -1.5), (1.3, 0.7)]:
+            for mu in [0.13, 0.41, 0.77, 1.05, 1.9]:
+                a = char_eq(mu, n, math.pi, tau, sigma)
+                b = char_eq_direct(mu, n, math.pi, tau, sigma)
+                worst_x = max(worst_x, abs(a - b) / max(1.0, abs(b)))
+    check(worst_x < 1e-9, "C4c Chebyshev route == explicit matrix powers (grid)",
+          f"worst rel resid {worst_x:.3e}")
+
+
+# --------------------------------------------------------------------------
+# independent P1 finite element solve (tau = 1 member, delta interaction)
+# --------------------------------------------------------------------------
+
+def fem_delta_spectrum(n: int, sigma: float, K: int):
+    """P1 finite elements on the circle of circumference 2 pi n subdivided into
+    2n arcs of K elements each; the ray nodes are shared, so continuity is
+    built in, and the delta interaction sigma*delta(chi - chi_j) enters as the
+    diagonal term sigma on the ray nodes.  Solves K u = mu^2 M u.
+
+    This is independent of the transfer-matrix construction: it discretises the
+    quadratic form  int |u'|^2 + sigma sum_j |u(chi_j)|^2  rather than solving
+    the ODE arc by arc.
+    """
+    L = 2.0 * math.pi * n
+    Nel = 2 * n * K
+    h = L / Nel
+    N = Nel
+    Kh = np.zeros((N, N))
+    M = np.zeros((N, N))
+    # element matrices on a uniform P1 mesh
+    ke = (1.0 / h) * np.array([[1.0, -1.0], [-1.0, 1.0]])
+    me = (h / 6.0) * np.array([[2.0, 1.0], [1.0, 2.0]])
+    for e in range(Nel):
+        idx = [e, (e + 1) % N]
+        for a in range(2):
+            for b in range(2):
+                Kh[idx[a], idx[b]] += ke[a, b]
+                M[idx[a], idx[b]] += me[a, b]
+    for j in range(2 * n):
+        Kh[j * K, j * K] += sigma
+    w = eigh(Kh, M, eigvals_only=True)
+    return np.sqrt(np.maximum(w, 0.0))
+
+
+def check_C6_C7_C8():
+    n = 2
+    # C7 positive control: sigma = 0 returns the free cone spectrum
+    fem0 = fem_delta_spectrum(n, 0.0, K=200)
+    free_sorted = np.sort(np.array([k / n for k in range(0, 2 * n * 6)]))
+    err0 = float(np.max(np.abs(fem0[:len(free_sorted)] - free_sorted)))
+    check(err0 < 1e-3, "C7a POSITIVE CONTROL: sigma=0 FEM spectrum == mu = k/n",
+          f"worst abs err {err0:.3e}; FEM {np.round(fem0[:6], 5)} vs exact {free_sorted[:6]}")
+
+    # C6: deformed spectrum, two refinements, compared with (*)
+    for sigma in (2.0, 6.0, -2.0):
+        r1 = fem_delta_spectrum(n, sigma, K=100)
+        r2 = fem_delta_spectrum(n, sigma, K=400)
+        roots = np.array(branch_roots(n, math.pi, 1.0, sigma, kmax=6))
+        conv = float(np.max(np.abs(r1[:len(roots)] - r2[:len(roots)])))
+        a = np.sort(r2[:len(roots)])
+        err = float(np.max(np.abs(a - roots))) if len(a) == len(roots) else float("inf")
+        check(conv < 5e-3 and err < 5e-3,
+              f"C6a n=2 sigma={sigma}: FEM spectrum == (*) roots (two refinements)",
+              f"refinement drift {conv:.3e}; FEM-vs-(*) err {err:.3e}; "
+              f"FEM {np.round(a, 4)} vs (*) {np.round(roots, 4)}")
+
+    # C8: deformed roots off Z/n  (new indicial roots)
+    for sigma in (3.0, 7.0):
+        roots = np.array(branch_roots(n, math.pi, 1.0, sigma, kmax=6))
+        dist = min(min(abs(r - k / n) for k in range(0, 80)) for r in roots)
+        check(dist > 1e-3, f"C8a n=2 sigma={sigma}: deformed roots OFF Z/n",
+              f"min distance to Z/n {dist:.3e}; roots {np.round(roots, 5)}")
+
+    r_tau = np.array(branch_roots(2, math.pi, 1.7, 4.0, kmax=5))
+    dist_tau = min(min(abs(r - k / 2) for k in range(0, 80)) for r in r_tau)
+    check(dist_tau > 1e-3, "C8b tau != 1 member: roots off Z/n",
+          f"min distance to Z/n {dist_tau:.3e}; roots {np.round(r_tau, 5)}")
+
+    # C8c continuity: sigma -> 0 recovers Z/n
+    r_small = np.array(branch_roots(2, math.pi, 1.0, 1e-3, kmax=5))
+    r_free = np.array([k / 2 for k in range(1, 7)])
+    # the small-sigma roots must approach the free ones (matched by index)
+    drift = float(np.max(np.abs(np.sort(r_small) - np.sort(r_free)[:len(r_small)])))
+    check(drift < 5e-3, "C8c continuity in sigma: sigma=1e-3 roots approach Z/n",
+          f"max drift {drift:.3e}; roots {np.round(r_small, 5)}")
+
+
+def main() -> int:
+    check_C1_C2()
+    check_CW()
+    check_C3()
+    check_C4_C5()
+    check_C6_C7_C8()
+    npass = sum(1 for ok, _ in RESULTS if ok)
+    print(f"\nVERIFY235-R1-SPECTRUM: {npass}/{len(RESULTS)}")
+    return 0 if npass == len(RESULTS) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

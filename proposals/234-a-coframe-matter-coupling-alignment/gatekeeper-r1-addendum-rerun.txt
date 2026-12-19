@@ -1,0 +1,9 @@
+G == l^4 K^-1: True
+det G == -l^16/Pf^4: True
+sqrt|g| g^mn == l^4 rho^2 K^mn: True
+e(sT) == s^-1 e(T): True
+K(sT) == s^2 K: True
+rho(sT)|Pf(sT)| == rho|Pf|: True
+rho K e weight -1: True
+l^4 rho^2 K weight -2: True
+ADDENDUM PASS

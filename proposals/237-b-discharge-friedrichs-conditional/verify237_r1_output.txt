@@ -1,0 +1,60 @@
+
+=== A. The form domain H^1 forces continuity [u]=0 at a ray ===
+  PASS  A1a  d(Heaviside)/dx = DiracDelta (a jump is a surface delta in the gradient)
+  PASS  A1b  |u'|^2 = DiracDelta^2 is not an integrable function (symbolic non-eval)
+  PASS  A2a  Q[jump_eps] diverges as eps->0: Q(1/256)/Q(1) ~ 256 and Q(1/256) > 50
+  PASS  A2b  Q[jump_eps]*eps -> 1/3 (the local jump constant; |err| < 2e-3 at eps=1/256)
+  PASS  A2c  the constant is L-independent (jump is local): L=6 gives the same 1/3
+  PASS  A3   a continuous smooth profile (sech) has finite form int|u'|^2 ~ 2/3
+  PASS  A4a  Q scales as h^2 in the jump height (teeth: wrong power is caught)
+  PASS  A4b  TEETH: a wrong h^1 scaling would give ratio 2; the h^2 test rejects it
+
+=== B. The operator domain (Hu in L^2) forces no kink [u']=0 ===
+  PASS  B1a  d^2(|x|)/dx^2 = 2 DiracDelta (a kink is a surface delta in the Laplacian)
+  PASS  B1b  the delta is not an L^2 function (Hu not in L^2 for a kink)
+  PASS  B2a  int|u''|^2[kink_eps] diverges as eps->0: ratio(1/256)/ratio(1) ~ 256, value > 200
+  PASS  B2b  int|u''|^2[kink_eps]*eps -> 3pi/8 (|err| < 2e-3 at eps=1/256)
+  PASS  B3   a smooth profile (sech, no kink) has finite int|u''|^2 (bounded)
+  PASS  B4a  the kink is in the FORM domain: Q[kink_eps] -> 2L (finite) as eps->0
+  PASS  B4b  TEETH: the same kink is NOT in the operator domain (int|u''|^2 diverges, B2a)
+
+=== C. The regular domain gives (tau,sigma)=(1,0), the unique J=identity member ===
+  PASS  C0   det J = 1 (Wronskian conserved across a ray)
+  PASS  C1a  J = identity  <=>  (tau,sigma) = (1,0)  (unique solution)
+  PASS  C2a  a jump [u]!=0 gives tau = 1+[u]/u- != 1 (not the regular domain)
+  PASS  C2b  a pure jump (u+'=u') carries sigma = (tau-1)u'/u- != 0 (not regular)
+  PASS  C3a  a kink [u']!=0 with [u]=0 gives tau = 1 but sigma = [u']/u- != 0 (not regular)
+  PASS  C4   TEETH: J = identity only at (tau,sigma)=(1,0) on a 7x5 grid (1 hit)
+  PASS  C5   TEETH: the claim '(1,1) is J=identity' is FALSE (sigma=1 gives J != identity)
+
+=== D. Semi-boundedness of the form and the sharp Hardy threshold ===
+  PASS  D1   V=-0.0: Q = 4.9348 >= -M||u||^2 = -0.0000
+  PASS  D1   V=-1.0: Q = 4.4348 >= -M||u||^2 = -0.5000
+  PASS  D1   V=-5.0: Q = 2.4348 >= -M||u||^2 = -2.5000
+  PASS  D1   V=-20.0: Q = -5.0652 >= -M||u||^2 = -10.0000
+  PASS  D2a  Hardy ratio for u=r^0.3: int|u'|^2/int(|u|^2/r^2) = alpha^2 = 0.0900
+  PASS  D2a  Hardy ratio for u=r^0.5: int|u'|^2/int(|u|^2/r^2) = alpha^2 = 0.2500
+  PASS  D2a  Hardy ratio for u=r^0.7: int|u'|^2/int(|u|^2/r^2) = alpha^2 = 0.4900
+  PASS  D2b  the Hardy threshold ratio at alpha=1/2 is 1/4 (the sharp constant)
+  PASS  D2c  c=0.1 <= 1/4: form at threshold >= 0 (0.150)
+  PASS  D2c  c=0.25 <= 1/4: form at threshold >= 0 (0.000)
+  PASS  D2c  c=0.5 > 1/4: form at threshold < 0 (-0.250) - bounded-below fails
+  PASS  D2c  c=1.0 > 1/4: form at threshold < 0 (-0.750) - bounded-below fails
+
+=== E. Kato first representation theorem: the form domain selects the extension ===
+  PASS  E1   H^1_0 form -> Dirichlet Laplacian: ground state ~ pi^2 (FD, N=2000)
+  PASS  E2   H^1 form -> Neumann: the constant is a zero-energy state (Q[const]=0)
+  PASS  E3   TEETH: H^1_0 excludes the constant (no zero mode): forced-constant Q > 0
+
+=== F. Positive controls: injected wrong inputs are caught ===
+  PASS  F1   TEETH: wrong jump constant 1/2 is caught (|1/2 - 1/3| > tol)
+  PASS  F2   TEETH: wrong kink constant pi/4 is caught (|pi/4 - 3pi/8| > tol)
+  PASS  F3   TEETH: the claim 'regular domain = (1,-1)' is caught (sigma=-1 != 0)
+  PASS  F4   TEETH: the claim 'c=0.5 inverse-square is bounded below' is false (0.5 > 1/4)
+  PASS  F5   TEETH: the jump constant is a finite nonzero number near 1/3
+  PASS  F6   TEETH: the kink constant is a finite nonzero number near 3pi/8
+  PASS  F7   TEETH: the divergence test FAILS on a smooth (finite-Q) profile
+  PASS  F8   TEETH: the uniqueness test FAILS on the wrong jump (tau,sigma)=(1,1)
+
+=== G. Summary ===
+RESULT: all 45 checks PASS.

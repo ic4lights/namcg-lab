@@ -1,0 +1,66 @@
+==============================================================================
+verify235_r1_radial.py  --  item 235 r1: radial / indicial side
+==============================================================================
+PASS R1a r^+mu solves r^2 R'' + r R' - mu^2 R = 0 exactly  | residual 0
+PASS R1a r^-mu solves r^2 R'' + r R' - mu^2 R = 0 exactly  | residual 0
+PASS R1b Liouville transform: R'' + R'/r - mu^2 R/r^2 = r^{-1/2}[u'' - (mu^2-1/4)u/r^2]  | residual 0
+PASS R1c besselj(k r, mu) solves the radial Helmholtz equation exactly  | residual 0
+PASS R1c bessely(k r, mu) solves the radial Helmholtz equation exactly  | residual 0
+PASS R1d mu=0: 1 solves r^2 R'' + r R' = 0 exactly  | residual 0
+PASS R1d mu=0: log(r) solves r^2 R'' + r R' = 0 exactly  | residual 0
+PASS R2a int_0^1 r^{1 +- 2mu} dr converges exactly iff 1 +- 2mu > -1 (sympy is_convergent)  | 70 cases; disagreements []
+PASS R2b POSITIVE CONTROL: mu=2 gives the divergent exponent p = 1-2mu = -3  | p = -3.0
+PASS R2c the weighted Wronskian r(R1 R2' - R2 R1') of r^{+-mu} is the constant -2 mu  | W = -2*mu (r-independent, so the flux through the apex is conserved)
+PASS R2d limit point at r=0  <=>  c = mu^2 - 1/4 >= 3/4  <=>  mu >= 1  | grid mu in [0,2], step 0.05, no disagreement
+PASS R3a form equivalence (Liouville map): the radial form densities differ by exactly (1/2)(v^2)', a total derivative  | difference = v(x)*Derivative(v(x), x) (vanishes on compactly supported v, so the forms are equal)
+PASS R3a2a transformed constant extracted from the form derivation = 1/4 + c (symbolic)  | coefficient of v^2 in the reduced density = c + 1/4
+PASS R3a2b mu^2=2.25: chain c=mu^2-1/4, lambda=-c gives K=1/4-lambda=mu^2  | c=+2.0000, lambda=-2.0000, K=2.250000 = mu^2=2.25
+PASS R3a2c POSITIVE CONTROL mu^2=2.25: the wrong sign lambda=+c FAILS the identity  | K_wrong=1/4-c=-1.750000 != mu^2=2.25
+PASS R3a2b mu^2=0.81: chain c=mu^2-1/4, lambda=-c gives K=1/4-lambda=mu^2  | c=+0.5600, lambda=-0.5600, K=0.810000 = mu^2=0.81
+PASS R3a2c POSITIVE CONTROL mu^2=0.81: the wrong sign lambda=+c FAILS the identity  | K_wrong=1/4-c=-0.310000 != mu^2=0.81
+PASS R3a2b mu^2=-0.36: chain c=mu^2-1/4, lambda=-c gives K=1/4-lambda=mu^2  | c=-0.6100, lambda=+0.6100, K=-0.360000 = mu^2=-0.36
+PASS R3a2c POSITIVE CONTROL mu^2=-0.36: the wrong sign lambda=+c FAILS the identity  | K_wrong=1/4-c=0.860000 != mu^2=-0.36
+PASS R3b mu=0.5: c=+0.0000 -> limit circle  | c = mu^2 - 1/4 vs the 3/4 threshold
+PASS R3b mu=0.999: c=+0.7480 -> limit circle  | c = mu^2 - 1/4 vs the 3/4 threshold
+PASS R3b mu=1.0: c=+0.7500 -> limit point  | c = mu^2 - 1/4 vs the 3/4 threshold
+PASS R3b mu=1.5: c=+2.0000 -> limit point  | c = mu^2 - 1/4 vs the 3/4 threshold
+PASS R3c form identity under u = r^{1/2} g(log r): Q[u] = int(|g'|^2 + (1/4-lambda)|g|^2)dx up to a total derivative  | difference = g(x)*Derivative(g(x), x)
+PASS R3d bump closed forms verified for lambda=0.3  | int g^2 34.414423 vs 3W/8 34.414423; int g'^2 0.053773 vs pi^2/(2W) 0.053773
+PASS R3d-e POSITIVE CONTROL lambda=0.3 > 1/4: the bracket is negative at W = 4 Wcrit  | bracket -1.666949 < 0; Wcrit 22.9429
+PASS R3d-f lambda=0.3: Q/||u||^2 = bracket/(e^(2X) J) -> -inf as X -> -inf  | J=5.2754e+73; ratios at X=-10,-60,-200: ['-1.533e-65', '-4.121e-22', '-1.650e+100'] (bracket -1.6669 < 0)
+PASS R3d bump closed forms verified for lambda=1.0  | int g^2 8.885766 vs 3W/8 8.885766; int g'^2 0.208260 vs pi^2/(2W) 0.208260
+PASS R3d-e POSITIVE CONTROL lambda=1.0 > 1/4: the bracket is negative at W = 4 Wcrit  | bracket -6.456064 < 0; Wcrit 5.9238
+PASS R3d-f lambda=1.0: Q/||u||^2 = bracket/(e^(2X) J) -> -inf as X -> -inf  | J=8.1184e+16; ratios at X=-10,-60,-200: ['-3.858e-08', '-1.037e+36', '-4.152e+157'] (bracket -6.4561 < 0)
+PASS R3d bump closed forms verified for lambda=4.0  | int g^2 3.973835 vs 3W/8 3.973835; int g'^2 0.465684 vs pi^2/(2W) 0.465684
+PASS R3d-e POSITIVE CONTROL lambda=4.0 > 1/4: the bracket is negative at W = 4 Wcrit  | bracket -14.436199 < 0; Wcrit 2.6492
+PASS R3d-f lambda=4.0: Q/||u||^2 = bracket/(e^(2X) J) -> -inf as X -> -inf  | J=6.3077e+06; ratios at X=-10,-60,-200: ['-1.110e+03', '-2.985e+46', '-1.195e+168'] (bracket -14.4362 < 0)
+PASS R3g POSITIVE CONTROL lambda=0.25 <= 1/4: the bracket is positive for every width  | brackets ['49.3480', '4.9348', '0.4935', '0.0049'] (sharp Hardy constant 1/4)
+PASS R3g POSITIVE CONTROL lambda=0.1 <= 1/4: the bracket is positive for every width  | brackets ['49.3536', '4.9911', '1.0560', '56.2549'] (sharp Hardy constant 1/4)
+PASS R3g POSITIVE CONTROL lambda=0.0 <= 1/4: the bracket is positive for every width  | brackets ['49.3574', '5.0286', '1.4310', '93.7549'] (sharp Hardy constant 1/4)
+PASS R3g POSITIVE CONTROL lambda=-0.5 <= 1/4: the bracket is positive for every width  | brackets ['49.3761', '5.2161', '3.3060', '281.2549'] (sharp Hardy constant 1/4)
+PASS R3e mu^2=-beta^2: u = r^{1/2 +1 i beta} solves u'' = (c/r^2)u exactly  | residual 0
+PASS R3e mu^2=-beta^2: u = r^{1/2 -1 i beta} solves u'' = (c/r^2)u exactly  | residual 0
+PASS R3f mu=0 borderline c=-1/4: u = sqrt(r) solves u'' = -(1/4)u/r^2 exactly  | residual 0 (the log-resonant case: the two reduced indicial roots coincide at 1/2)
+PASS R3f mu=0 borderline c=-1/4: u = sqrt(r) log r solves u'' = -(1/4)u/r^2 exactly  | residual 0 (the log-resonant case: the two reduced indicial roots coincide at 1/2)
+
+--- apex-extension census (per angular eigenvalue mu) ---
+  n=2 tau=1.0 sigma=+0.0: 13 roots in [0,12]; limit-circle (0<=mu<1): 1 [0.5]; limit-point (mu>=1): 12   (mu=0 excluded: the scan starts above 0)
+  n=2 tau=1.0 sigma=+3.0: 35 roots in [0,12]; limit-circle (0<=mu<1): 2 [0.7164, 0.8379]; limit-point (mu>=1): 33   (mu=0 excluded: the scan starts above 0)
+  n=2 tau=1.0 sigma=-2.0: 33 roots in [0,12]; limit-circle (0<=mu<1): 0 ; limit-point (mu>=1): 33   (mu=0 excluded: the scan starts above 0)
+  n=2 tau=1.7 sigma=+0.0: 36 roots in [0,12]; limit-circle (0<=mu<1): 3 [0.1615, 0.5, 0.8385]; limit-point (mu>=1): 33   (mu=0 excluded: the scan starts above 0)
+  n=2 tau=1.7 sigma=+3.0: 36 roots in [0,12]; limit-circle (0<=mu<1): 3 [0.6063, 0.7537, 0.9543]; limit-point (mu>=1): 33   (mu=0 excluded: the scan starts above 0)
+  n=3 tau=1.0 sigma=+0.0: 25 roots in [0,12]; limit-circle (0<=mu<1): 2 [0.3333, 0.6667]; limit-point (mu>=1): 23   (mu=0 excluded: the scan starts above 0)
+  n=3 tau=1.0 sigma=+3.0: 47 roots in [0,12]; limit-circle (0<=mu<1): 3 [0.7164, 0.7746, 0.9099]; limit-point (mu>=1): 44   (mu=0 excluded: the scan starts above 0)
+  n=3 tau=1.0 sigma=-2.0: 44 roots in [0,12]; limit-circle (0<=mu<1): 0 ; limit-point (mu>=1): 44   (mu=0 excluded: the scan starts above 0)
+  n=3 tau=1.7 sigma=+0.0: 48 roots in [0,12]; limit-circle (0<=mu<1): 4 [0.1615, 0.356, 0.644, 0.8385]; limit-point (mu>=1): 44   (mu=0 excluded: the scan starts above 0)
+  n=3 tau=1.7 sigma=+3.0: 48 roots in [0,12]; limit-circle (0<=mu<1): 4 [0.6063, 0.6774, 0.8407, 0.9543]; limit-point (mu>=1): 44   (mu=0 excluded: the scan starts above 0)
+PASS R4b n=2 sigma=-2.0: exactly 2n=4 negative angular modes at the tested point -> mu^2<0 -> c<-1/4  | 4 negative eigenvalues of L_J; lowest -1.0715 -> c = -1.3215
+PASS R4b n=2 sigma=-6.0: exactly 2n=4 negative angular modes at the tested point -> mu^2<0 -> c<-1/4  | 4 negative eigenvalues of L_J; lowest -3.0004 -> c = -3.2504
+PASS R4b n=3 sigma=-3.0: exactly 2n=6 negative angular modes at the tested point -> mu^2<0 -> c<-1/4  | 6 negative eigenvalues of L_J; lowest -1.5251 -> c = -1.7751
+PASS R4c POSITIVE CONTROL n=2 sigma=+3.0: no negative angular mode  | lowest 0.716359
+PASS R4c POSITIVE CONTROL n=2 sigma=+8.0: no negative angular mode  | lowest 0.864498
+PASS R4c POSITIVE CONTROL n=3 sigma=+5.0: no negative angular mode  | lowest 0.802307
+
+==============================================================================
+VERIFY235-R1-RADIAL: 47/47
+==============================================================================

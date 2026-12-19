@@ -1,0 +1,17 @@
+PRE   sha1 681437c7bbeba54084fc1aef3b8ba6770a17d022  1367249 B  6944 CRLF pairs
+INS   sha1 9e60554611f343c91b3d51ba8162cab6d98d0eb6  5052 B  CRLF=73
+anchor: count==1, PRE line 2402, preceded by CRLF blank line
+Problem B label lines L2202-2205 byte-identical:
+  L2202 \paragraph{Ledger label.}
+  L2203 Status: OPEN. Priority: CRITICAL PATH. Completion:
+  L2204 PROGRAMME CONDITIONAL. The first-law identity is established, but
+  L2205 the stationarity condition for the tensor block is not derived.
+item-239 payload block: PRE L2373-2401, 2450 B, count==1 in PRE and POST, offset-identical
+anchor: POST line 2475 (PRE 2402 + 73); payload occupies POST L2402-2474
+POST  sha1 b6bc2d8609eecbc1cd56d53b46c5e6b822e862c8  1372301 B
+written C:\Users\redgi\Projects\namcg-lab@gpu\proposals\240-b-per-ray-nonuniform-data\appH-spliced-r2.tex
+PRE   sha1 681437c7bbeba54084fc1aef3b8ba6770a17d022  1367249 B
+INS   sha1 9e60554611f343c91b3d51ba8162cab6d98d0eb6  5052 B  CRLF=73
+POST  sha1 b6bc2d8609eecbc1cd56d53b46c5e6b822e862c8  1372301 B
+anchor PRE line 2402, POST line 2475
+payload POST lines 2402-2474

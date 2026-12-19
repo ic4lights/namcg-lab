@@ -1,0 +1,15 @@
+r1 pin OK: sha1 f84555e1bf43cd2703436e0236a05d19b8b8c828, 4884 B
+edit A/Major1+2 applied: old block count==1, 6 -> 7 lines
+edit B/Major3 applied: old block count==1, 2 -> 3 lines
+edit C/Minor4 applied: old block count==1, 3 -> 4 lines
+edit D/Minor3 applied: old block count==1, 2 -> 2 lines
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\scratch\payload240_r2_canonical.tex
+line widths: heading 102 B (pre-existing); body max 94 over 72 lines (r1 body max 94)
+per-line inline balance OK; no trailing whitespace
+ESCAPE_TAIL scan (kit regex): clean; note 'angular...' line starts are regex-safe (fragment 'angle' followed by letter 'a')
+longest inline body: 90 bytes (smallmatrix), max_inline=90, guard strict >: PASS
+false r1 texts gone (6/6); corrected texts present exactly once (5/5)
+escape_survival(edited-src, canonical): {} (normalization only; no command change)
+escape_survival(r1, canonical): {'\\pi': (10, 11), '\\mu': (11, 12), '\\Sigma': (2, 1)}
+CANONICAL: sha1 9e60554611f343c91b3d51ba8162cab6d98d0eb6, 5052 B, 73 CRLF pairs, 73 lines (content 72 + final blank)
+tail bytes: b'ay class, and they add no closure to the\r\nstationarity or to the missing step of Problem~B.\r\n\r\n'

@@ -1,0 +1,36 @@
+PASS  A1  NEW verbatim unique in review-r1.md  count=1
+PASS  A2  OLD unique in r1 fence body  count=1
+PASS  A3  reversal identity (diff confined to OLD region)  
+PASS  A4  replacement length arithmetic  delta=289
+PASS  A5  proposal-r2.md fence == canonical payload  fence lines=28
+PASS  A6  independent reconstruction == fence of record  recon lines=28
+PASS  B1  byte count  len=2450
+PASS  B2  backslash count  bs=34
+PASS  B3  CRLF pairs  crlf=29
+PASS  B4  sha1 pin  bf6ba5318e0facd2853c209c8368c952bbb4f8b0
+PASS  B5  wrapped closer present  
+PASS  B6  no bare LF/CR  
+PASS  B7  no double blank  
+PASS  B8  ASCII only  
+PASS  B9  no BOM  
+PASS  B10 starts with \paragraph{  
+PASS  B11  inline balance 9/9 overall  
+PASS  B12  inline balance per line  
+PASS  B13  no trailing whitespace  
+PASS  B14  token multiset equals pinned table  10 tokens, 16 occurrences
+PASS  B15  closer token unique  
+PASS  B16  no closure claim  
+PASS  B17  no process language  
+PASS  B18  no \cite (cite_keys=set())  
+PASS  C1  frontier L3362 attributes the record to item-227  line 3362: - "the item-227 dependency record (standing): discharging as...
+PASS  C2  frontier L3362 carries the quoted dependency content  
+PASS  C3  appH L2445 starts with the independence phrase  L2445: independent of the connection and of the endomorphism. The f...
+PASS  C4  appH L2441-2444 carries the displayed flat-cone term  L2443: =\operatorname{tr}\mathbb I\;\frac1{12}\Bigl(\frac1n-n\Bigr)...
+FIRE  D-CTRL  corrupted NEW not found in review  (injected-error control fired as required)
+FIRE  D-CTRL2  corrupted canonical breaks sha1 pin  (injected-error control fired as required)
+FIRE  D-CTRL3  OLD absent from unrelated body  (injected-error control fired as required)
+FIRE  D-CTRL4  wrong wrap width breaks reconstruction  (injected-error control fired as required)
+FIRE  D-CTRL5  wrong token pin breaks multiset check  (injected-error control fired as required)
+
+TOTAL: 33 checks, 0 failures
+ALL CHECKS PASS

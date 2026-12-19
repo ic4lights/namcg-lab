@@ -1,0 +1,15 @@
+
+=== Check D: energy comparison (Euclidean section) ===
+[PASS] D: K_E = Theta^T Theta positive definite (Sylvester, exact)  -- minors [14, 271/18, 1183/192, 28561/20736]; Pf = 13/12
+[PASS] D: K_E eigenvalue multiplicities even (double degeneracy lambda_1^2, lambda_2^2 of antisymmetric Theta)  -- multiplicities [2, 2]
+[PASS] D: K_E^{22} > 0 (entry entering Delta's gradient term)  -- K_E^22 = 69/16
+[PASS] D.teeth: degenerate Theta (Pf = 0): det K_E = 0, rank K_E = 2  -- Pf = 0, det = 0, rank = 2
+[PASS] D: constant generic Theta: Delta density > 0 (exact rational)  -- Delta = 540365249/28561
+[PASS] D: non-constant Jacobi family: Delta > 0 at sample points  -- {'0': 113/288, '1': 217/512, '-2': 1129/32, '3/2': 3643/7776}
+[PASS] D: conjugated J(x): pointwise complex structure J^2 = -I
+[PASS] D: conjugated family non-degenerate: Pf = l^4 Pf(Jhat) = 16  -- Pf = 16
+[PASS] D: non-constant pointwise-subclass Theta: Delta > 0 strictly (numeric evaluation; structure: gradient-only)  -- Delta = 4.00000000000000
+[PASS] CONTROL: constant subclass member: Delta = 0 exactly
+[PASS] D: non-constant family: dE != 0 (gradient energy present)
+[PASS] CONTROL: constant Theta: dE = 0 exactly
+FAILURES: []

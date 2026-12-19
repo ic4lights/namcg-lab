@@ -1,0 +1,62 @@
+
+=== A. The recorded pairing structure (index maps, basis consistency, Wronskian) ===
+  PASS  A1a L_* eigenvalues are {-1,+1,+1,+1} (appH L3095, L3103)
+  PASS  A1b exactly one antiperiodic component under L_*
+  PASS  A2 reflection Jacobian diag(1,-1,1,1): only the normal component A_2 flips
+  PASS  A3a B L_* B^-1 = diag(1,-1,1,1) exactly (normal A_2 flips in the A basis)
+  PASS  A3b the A-basis map flips exactly the normal component, no tangential one
+  PASS  A4a det(L_* (x) 1_2) = (det L_*)^2 = 1 (Wronskian conserved, appH L2248)
+  PASS  A4b det J_full equals (det L_*)^2 computed independently
+  PASS  A5a under P the a-basis map flips a^2 (appH L3095)
+  PASS  A5b under P the A-basis map is diag(-1,1,1,1): A_1 flips, A_2 does not (L3103)
+  PASS  A6a c=-1 map has eigenvalue pattern {+1,-1,-1,-1} != recorded P_* pattern
+  PASS  A6b the selected pairing is c=+1 (P_*): eigenvalue pattern matches the record
+
+=== B. The ray identification (constant index map, involution, global consistency) ===
+  PASS  B1a L_* is an involution: L_*^2 = 1 (two-sided identification consistent)
+  PASS  B1b crossing consistency: L a = L^-1 a for the same identification (L^2=1)
+  PASS  B2 product of the 2n identifications around the circle is the identity, n=1..8 (L^{2n}=1: the identification is globally consistent and the closure factors)
+
+=== C. Closure monodromy and the angular spectrum ===
+  PASS  C1a symbolic: det(P_{2 pi n} - 1) = 2 - 2 cos(2 pi n mu): eigenvalue 1 iff mu = k/n (closure route to the free cone lattice)
+  PASS  C1b symbolic: (-1)^(2n) = 1 for every positive integer n (closure independent of lambda)
+  PASS  C1c numeric: lambda^{2n} = 1 for lambda=+-1, n=1..8
+  PASS  C1d numeric closure: eigenvalue 1 exactly at mu=k/n (k=-3n..3n), none at half-lattice, n=1..8, both lambda (antiperiodic component does not shift the lattice)
+  PASS  C2 numeric 8x8 fibre closure: product of the 2n per-ray factors equals L^{2n} (x) P_{2 pi n} = P_{2 pi n}; eigenvalue 1 at mu=1/n with fibre multiplicity, none at mu=1.5/n, n=1,2,3
+  PASS  C3 item-235 sector equation at (tau,sigma)=(1,0): every scanned root on the free cone lattice and every lattice point a solution, n=1..4 (independent confirmation of C1)
+  PASS  C4 sector equation at (tau,sigma)=(-1,0): same free cone lattice (antiperiodic component outside the tau>0 family but with det J = 1), n=1..3
+  PASS  C4b T(i nu) = +-2 cosh(nu pi) outside [-2,2] for nu in [1e-3,50]: no attractive root at sigma=0 for either lambda (nu=0 is the lattice point mu=0)
+  PASS  C5 boundary form cancels across the ray at (lambda, sigma=0), lambda=+-1: the interface problem is symmetric although lambda=-1 is outside the tau>0 family
+  PASS  C6 counterexample m=3 odd rays: antiperiodic lattice is Z+1/2, periodic is Z: the shared free cone lattice FAILS outside the even-ray class (2n even is essential)
+  PASS  C6b counterexample at m=5: same failure of the shared-lattice claim
+
+=== D. Radial form boundedness and the item-235 obstruction ===
+  PASS  D1 radial form bounded below for every component: mu^2=(k/n)^2 >= 0 => 1/4 - mu^2 <= 1/4, n=1..8 (sharp Hardy threshold)
+  PASS  D2 no attractive root at sigma=0: T(i nu) never meets a sector target for nu > 0, lambda=+-1
+  PASS  D3 teeth: tau=+1, sigma=-1 has an attractive root nu*>0 (item-235 obstruction alive off the identified data)
+  PASS  D3b the root satisfies the recorded branch equation tanh(nu pi/2)=|sigma|/(2 nu) at sigma=-1 (appH L2274-2275)
+
+=== E. Uniqueness within the pairing-fixed fibre-uniform family ===
+  PASS  E1 trivial residual jump J_res = 1_2 forces (tau,sigma)=(1,0) per component (unique member; the fibre extension of the item-236 uniqueness statement, appH L2296-2297)
+  PASS  E2 full jump matrix is L (x) 1_2 (value and normal derivative identified by the index map), det = 1
+  PASS  E3 sigma != 0 injection changes the closure at every lambda (the identified data carry sigma=0; the spectrum is data-dependent)
+
+=== F. Positive controls: injected wrong inputs are caught ===
+  PASS  F-CTRL F1 L=+Id4 (no antiperiodic component) fires on injected wrong input
+  PASS  F-CTRL F2 pairing P instead of P_* (A_1 flips, not A_2) fires on injected wrong input
+  PASS  F-CTRL F2b c=-1 map (pattern {+1,-1,-1,-1}) fires on injected wrong input
+  PASS  F-CTRL F3 odd rays m=3 with lambda=-1 (antiperiodic on Z+1/2, not on Z) fires on injected wrong input
+  PASS  F-CTRL F3b closure exponent n instead of 2n at mu=1/2, n=2 (off the true lattice) fires on injected wrong input
+  PASS  F-CTRL F4 sigma=-1 injection at tau=+1 (item-235 attractive root exists) fires on injected wrong input
+  PASS  F-CTRL F5 A-basis map claimed diag(-1,1,1,1) (basis confusion) fires on injected wrong input
+  PASS  F-CTRL F6 Wronskian corrupted by L=diag(-1,1,1,2) fires on injected wrong input
+  PASS  F-CTRL F7 non-symplectic jump diag(1,2) (symmetry claim fails) fires on injected wrong input
+
+=== G. Parameter coverage: the full claimed range ===
+  PASS  G1 closure spectrum = free cone lattice for both lambda, n=1..8, quarter-off-lattice rejected
+  PASS  G2 NAMCG points: 3 components inside the tau>0 family at its non-obstructed point (1,0), 1 antiperiodic component outside the family, 0 components with sigma<0 (obstruction census: the item-235 negative-mode question is not load-bearing here)
+  PASS  G3 c-invariance of the spectral conclusions: lambda=-1 (c=-1 pattern) closes on the same lattice (doubled data depend on neither c nor lift)
+
+============================================================
+TOTAL: 44 checks, 0 failures
+ALL CHECKS PASS

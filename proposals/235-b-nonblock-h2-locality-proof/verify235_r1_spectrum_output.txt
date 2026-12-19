@@ -1,0 +1,44 @@
+PASS C1a det P = 1 exactly  | det P = 1
+PASS C1b det J = 1 exactly  | det J = 1
+PASS C2  tr(J P) = closed form exactly  | residual = 0
+PASS CW  Wronskian identity W^+ = W^- (transmission family)  | residual = 0
+PASS C3a Frobenius identity tr(A^m)=2T_m(trA/2), symbolic SL(2), m=1..4  | worst symbolic residual 0.000e+00
+PASS C3b Frobenius identity on A = J P (grid, n=1..3)  | worst rel resid 1.443e-15
+PASS C4a free case: monodromy char eq vanishes at mu = k/n (n=1..4)  | worst |resid| 0.000e+00
+PASS C4b free case teeth: char eq bounded away from 0 off Z/n  | smallest |resid| off-root 9.870e-06
+PASS C5 POSITIVE CONTROL: wrong arc length ell = pi/n FAILS  | worst |resid| with wrong ell 4.000e+00 (must be > 1e-3)
+PASS C4c Chebyshev route == explicit matrix powers (grid)  | worst rel resid 8.882e-15
+PASS C7a POSITIVE CONTROL: sigma=0 FEM spectrum == free cone mu = k/n  | worst abs err over the first 15 modes 2.755e-05; FEM [1.0e-05 5.0e-01 5.0e-01 1.0e+00 1.0e+00 1.5e+00] vs exact [0.  0.5 0.5 1.  1.  1.5]
+PASS C6a n=2 sigma=2.0: FEM spectrum == branch-equation roots  | refinement drift 1.779e-03; FEM->roots 1.186e-04; roots->FEM 2.451e-04
+PASS C6a n=2 sigma=6.0: FEM spectrum == branch-equation roots  | refinement drift 1.979e-03; FEM->roots 1.319e-04; roots->FEM 2.637e-04
+PASS C6a n=2 sigma=12.0: FEM spectrum == branch-equation roots  | refinement drift 2.149e-03; FEM->roots 1.432e-04; roots->FEM 2.817e-04
+PASS C6b n=2 sigma=-2 (strong coupling): 2n=4 negative modes at the tested point  | n=2 sigma=-2: 4 negative (2n = 4); lowest [-1.0715 -0.9962 -0.9962]; NOT a general-sigma claim (see C6c/C6d/C6e)
+PASS C8a tau=1 sigma=3.0: every integer 1..8 stays a branch root  | 8/8 integers are roots (T(m) = 2 cos(pi m) = +/-2 exactly, sin(pi m) = 0); m = 0 is lifted (T(0) = 2 + sigma pi is not a branch target)
+PASS C8a2 tau=1 sigma=3.0: the zero mode is lifted off the branch targets  | T(0) = 11.42478
+PASS C8a tau=1 sigma=7.0: every integer 1..8 stays a branch root  | 8/8 integers are roots (T(m) = 2 cos(pi m) = +/-2 exactly, sin(pi m) = 0); m = 0 is lifted (T(0) = 2 + sigma pi is not a branch target)
+PASS C8a2 tau=1 sigma=7.0: the zero mode is lifted off the branch targets  | T(0) = 23.99115
+PASS C8a tau=1 sigma=-2.0: every integer 1..8 stays a branch root  | 8/8 integers are roots (T(m) = 2 cos(pi m) = +/-2 exactly, sin(pi m) = 0); m = 0 is lifted (T(0) = 2 + sigma pi is not a branch target)
+PASS C8a2 tau=1 sigma=-2.0: the zero mode is lifted off the branch targets  | T(0) = 4.28319
+PASS C8a3 tau=1 sigma=-2/pi: T(0)=0 (double target k=1,3) -> TWO FEM zero eigenvalues  | T(0)=0.00e+00; |mu|<1e-3 count 2 (expected 2); two nearest |mu| [2e-06, 3e-06]
+PASS C8a3 tau=1 sigma=-4/pi: T(0)=-2 (target k=2) -> ONE FEM zero eigenvalue  | T(0)=-2.00e+00; |mu|<1e-3 count 1 (expected 1); nearest |mu| [2e-06]
+PASS C8a3 tau=1 sigma=-0.5 (generic): T(0) not a branch target -> NO FEM zero eigenvalue  | T(0)=0.4292036732; |mu|<1e-3 count 0 (expected 0)
+PASS C8b tau=1.7 != 1: NO integer 0..8 is a branch root  | integers that stay: [] (T(m) = +/- (tau+1/tau), |tau+1/tau| > 2)
+PASS C8b tau=0.6 != 1: NO integer 0..8 is a branch root  | integers that stay: [] (T(m) = +/- (tau+1/tau), |tau+1/tau| > 2)
+PASS C8c-i sigma=0: every branch root lies on the free cone lattice Z/n  | worst distance of a root to Z/n is 0.000e+00 over 8 roots
+PASS C8c-II POSITIVE CONTROL: sigma=3 creates roots OFF the lattice Z/n  | farthest root sits 2.276e-01 off Z/n (must be > 1e-3); sigma=3 roots [0.7164 0.8379 1.     1.5    1.7276 2.     2.3604 2.6633 3.     3.2735
+ 3.6249 4.     4.2175 4.6003]
+PASS C8c-III the number of Z/n-resonant roots drops when sigma turns on  | 8 resonant at sigma=0 vs 5 at sigma=3 (n=2)
+PASS C9a sin(m chi) residual CONVERGES under mesh refinement (it is an eigenpair)  | worst residual 3.289e-04 at K=200 -> 8.224e-05 at K=400 (ratio 0.250 < 0.6)
+PASS C9b POSITIVE CONTROL: cos(m chi) is NOT an eigenvector (parametrically worse)  | sin residual 8.224e-05 vs cos residual 1.002e+00: ratio 8.208e-05 (must be < 1e-3)
+PASS C10 the interface drops the integer-momenta multiplicity 2 -> 1  | n=2: multiplicity of mu=1 is 2 at sigma=0 and 1 at sigma=3
+PASS C6c tau=1 sigma=-0.01: k=0 branch tanh(nu pi/2)=|sigma|/(2 nu) has exactly one root  | monotone=True; sign changes=1; nu=0.056493; |T(i nu)-2|=0.00e+00 (>= 1 negative angular mode; not a claim of exactly 2n)
+PASS C6c tau=1 sigma=-0.1: k=0 branch tanh(nu pi/2)=|sigma|/(2 nu) has exactly one root  | monotone=True; sign changes=1; nu=0.180782; |T(i nu)-2|=0.00e+00 (>= 1 negative angular mode; not a claim of exactly 2n)
+PASS C6c tau=1 sigma=-0.5: k=0 branch tanh(nu pi/2)=|sigma|/(2 nu) has exactly one root  | monotone=True; sign changes=1; nu=0.427008; |T(i nu)-2|=0.00e+00 (>= 1 negative angular mode; not a claim of exactly 2n)
+PASS C6c tau=1 sigma=-1.0: k=0 branch tanh(nu pi/2)=|sigma|/(2 nu) has exactly one root  | monotone=True; sign changes=1; nu=0.649424; |T(i nu)-2|=8.88e-16 (>= 1 negative angular mode; not a claim of exactly 2n)
+PASS C6c tau=1 sigma=-2.0: k=0 branch tanh(nu pi/2)=|sigma|/(2 nu) has exactly one root  | monotone=True; sign changes=1; nu=1.071507; |T(i nu)-2|=3.55e-15 (>= 1 negative angular mode; not a claim of exactly 2n)
+PASS C6c tau=1 sigma=-6.0: k=0 branch tanh(nu pi/2)=|sigma|/(2 nu) has exactly one root  | monotone=True; sign changes=1; nu=3.000484; |T(i nu)-2|=0.00e+00 (>= 1 negative angular mode; not a claim of exactly 2n)
+PASS C6d FEM: 'exactly 2n' holds at strong-coupling points (4,6,8) and FAILS in weak coupling (1,1,1,3,1 < 2n)  | strong (2,-6)->4,(3,-3)->6,(4,-2)->8 == 2n; weak (2,-.01)->1,(2,-.1)->1,(2,-.5)->1,(2,-1)->3,(3,-.3)->1 < 2n; the general count is NOT 2n
+PASS C6e POSITIVE CONTROL tau=1.7 sigma=-0.01: NO negative mode; form bounded below  | census 0; constrained-FEM lowest mu = 0.1563 (> 0); gatekeeper independent FEM lowest 0.1563
+PASS C6f POSITIVE CONTROL: branch-scan undercounts (3 roots) vs FEM (4 modes); cause = monodromy double root at T=0  | naive sign-change 3; touching-aware 3; FEM 4 with degenerate |mu|=True; monodromy p(T)=T_4(T/2)-1=T**2*(T**2 - 4)/2 has double root at T=0: True
+
+VERIFY235-R1-SPECTRUM: 41/41

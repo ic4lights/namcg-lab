@@ -1,0 +1,14 @@
+=== gatekeeper r2 payload guard + splice report (item 235) ===
+payload as-written (LF no-trailing): 3644 B sha1 7427e22c234a7310ed08834a5a5c0bdeaa440fce
+payload rewrapped  (LF no-trailing): 3644 B sha1 de2e689b5e7534bfc31c0a5ddd0ad1e138af5ce7
+guards as-written: FAIL payload guards failed: ['escape-tail']
+guards rewrapped: CLEAN
+PRE   sha1 969868f3808857c3351b1ffa0e6d761311bc0b44  1353883 B
+INS   sha1 c419bccac707f3d06047d76eecffe4b9f53d8cda  3698 B  CRLF=52
+POST  sha1 8ca118bbfc619d7108e9ef59fb921ff98df044d9  1357581 B
+anchor PRE line 2236, POST line 2288
+payload POST lines 2236-2287
+POST sha1: 8ca118bbfc619d7108e9ef59fb921ff98df044d9 POST bytes: 1357581
+rewrap is byte-neutral and whitespace-normalization-identical: True
+note: rendered TeX output is independent of intra-paragraph source line breaks,
+      so the compile certificate for the rewrapped splice covers any content-neutral rewrap.

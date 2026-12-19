@@ -1,0 +1,433 @@
+"""verify235_r1_spectrum.py - item 235, round 1.
+
+MODEL-CLASS DERIVATION CHECK 1: the interface-deformed angular spectrum on the
+replica cone, by transfer matrix, and its verification against a direct
+finite-difference solve of the transmission eigenvalue problem.
+
+Setting (all conventions re-derived in proposal-r1.md, "Geometry"):
+  the n-sheeted branched cover of the chart is the flat cone of total angle
+  2*pi*n; angular coordinate chi in [0, 2 pi n), metric dr^2 + r^2 dchi^2,
+  measure r dr dchi.  The slice {x^2 = 0} lifts to the 2n rays
+  chi_j = j*pi, j = 0..2n-1, equally spaced by ell = pi.
+
+  Angular operator  L_J = -d^2/dchi^2  with UNIFORM transmission data
+  (tau, sigma), tau > 0, sigma real, at every ray:
+
+      u(chi_j^+) = tau u(chi_j^-),
+      u'(chi_j^+) = tau^-1 ( u'(chi_j^-) + sigma u(chi_j^-) ).
+
+  This is the self-adjoint point-interaction / coefficient-jump family for the
+  L^2(dchi) pairing; the Wronskian identity is checked in check_W().
+
+  Transfer matrix across one arc of length ell for -u'' = mu^2 u:
+
+      P = [[cos(mu ell), sin(mu ell)/mu], [-mu sin(mu ell), cos(mu ell)]],
+      J = [[tau, 0], [sigma/tau, 1/tau]],        det J = 1, det P = 1.
+
+  Monodromy around the circle:  M(mu) = (J P)^(2n),  det M = 1.
+  Eigenfunctions on the circle are fixed vectors of M, and for M in SL(2)
+  det(M - I) = 2 - tr M, so the characteristic equation is
+
+      tr (J P)^(2n) = 2,
+
+  which by the Frobenius/Cayley-Hamilton identity tr(A^m) = 2 T_m(tr A / 2)
+  (valid for every A in SL(2), T_m the Chebyshev polynomial of the first kind)
+  becomes
+
+      T_{2n}( T(mu) / 2 ) = 1,
+      T(mu) = (tau + 1/tau) cos(mu ell) + (sigma/(tau mu)) sin(mu ell).
+
+CHECKS
+  C1  det P = 1 and det J = 1 exactly (sympy).
+  C2  tr(J P) equals the closed form above (sympy).
+  C3  the Frobenius identity tr(A^m) = 2 T_m(tr A/2) for A in SL(2): verified
+      symbolically for m = 1..6 on a random SL(2) matrix, and for the concrete
+      A = J P on a grid of (mu, tau, sigma).
+  C4  free case tau = 1, sigma = 0: the characteristic equation reduces to
+      mu in (1/n) Z.  Verified symbolically for n = 1..4 and numerically.
+  C5  POSITIVE CONTROL for C4: a deliberately wrong arc length (ell = pi/n,
+      the value an earlier pass used by mistake) must FAIL the free-case check.
+  C6  direct finite-difference eigenvalue solve of the transmission problem on
+      the circle, compared with the roots of the characteristic equation, for
+      n = 2 and several (tau, sigma).  Both spectra must agree to the
+      discretisation error, and the interface-deformed roots must be
+      NON-INTEGER (the new-indicial-root content).
+  C7  POSITIVE CONTROL for C6: with the transmission conditions omitted the
+      finite-difference spectrum must return the free cone spectrum mu = k/n
+      and must NOT match the deformed characteristic equation.
+
+Run:  python proposals/235-b-nonblock-h2-locality-proof/verify235_r1_spectrum.py
+"""
+
+from __future__ import annotations
+
+import cmath
+import math
+import sys
+
+import numpy as np
+import sympy as sp
+
+RESULTS: list[tuple[bool, str]] = []
+
+
+def check(ok: bool, label: str, detail: str = "") -> None:
+    RESULTS.append((bool(ok), label))
+    print(("PASS " if ok else "FAIL ") + label + (("  | " + detail) if detail else ""))
+
+
+# --------------------------------------------------------------------------
+# symbolic transfer matrix
+# --------------------------------------------------------------------------
+
+def symbolic_transfer():
+    mu, ell, tau, sigma = sp.symbols("mu ell tau sigma", positive=True)
+    mu = sp.symbols("mu", positive=True)
+    sigma = sp.symbols("sigma", real=True)
+    tau = sp.symbols("tau", positive=True)
+    ell = sp.symbols("ell", positive=True)
+
+    c = sp.cos(mu * ell)
+    s = sp.sin(mu * ell)
+    P = sp.Matrix([[c, s / mu], [-mu * s, c]])
+    J = sp.Matrix([[tau, sp.Integer(0)], [sigma / tau, sp.Integer(1) / tau]])
+
+    detP = sp.simplify(P.det())
+    detJ = sp.simplify(J.det())
+    JP = J * P
+    trJP = sp.simplify(sp.trigsimp(JP.trace()))
+    closed = (tau + 1 / tau) * sp.cos(mu * ell) + (sigma / (tau * mu)) * sp.sin(mu * ell)
+    diff = sp.simplify(sp.trigsimp(trJP - closed))
+    return detP, detJ, trJP, closed, diff
+
+
+def check_C1_C2():
+    detP, detJ, trJP, closed, diff = symbolic_transfer()
+    check(detP == 1, "C1a det P = 1 exactly", f"det P = {detP}")
+    check(detJ == 1, "C1b det J = 1 exactly", f"det J = {detJ}")
+    check(diff == 0, "C2  tr(J P) = closed form exactly", f"residual = {diff}")
+
+
+# --------------------------------------------------------------------------
+# C3: Frobenius identity tr(A^m) = 2 T_m(tr A / 2), A in SL(2)
+# --------------------------------------------------------------------------
+
+def cheb_T(m: int) -> sp.Poly:
+    """Chebyshev T_m as a polynomial in x (argument = tr A / 2)."""
+    x = sp.Symbol("x")
+    if m == 0:
+        return sp.Poly(sp.Integer(1), x)
+    if m == 1:
+        return sp.Poly(x, x)
+    Tprev, Tcur = sp.Poly(sp.Integer(1), x), sp.Poly(x, x)
+    for _ in range(2, m + 1):
+        Tnext = sp.Poly(sp.expand(2 * x * Tcur.as_poly() - Tprev.as_poly()), x)
+        Tprev, Tcur = Tcur, Tnext
+    return Tcur
+
+
+def check_C3():
+    a, b, c, d = sp.symbols("a b c d", complex=True)
+    # random-ish SL(2) with det = 1 enforced by d = (1 + a*c... ) ; use ad - bc = 1
+    rng = np.random.default_rng(20261218)
+    worst = 0.0
+    for _ in range(6):
+        A = np.array(rng.normal(size=(2, 2)))
+        A[1, 1] = (1.0 + A[0, 0] * A[1, 0]) / max(A[1, 1], 1e-9) if abs(A[1, 1]) > 1e-9 else 1.0
+        # enforce det = 1 exactly by scaling
+        A = A / math.sqrt(abs(np.linalg.det(A)))
+        if np.linalg.det(A) < 0:
+            A = -A
+        tr = float(np.trace(A))
+        for m in range(1, 7):
+            lhs = float(np.trace(np.linalg.matrix_power(A, m)))
+            rhs = 2.0 * float(np.cos(m * math.acos(max(-1.0, min(1.0, tr / 2.0))))) if abs(tr / 2) <= 1 \
+                else 2.0 * math.cosh(m * math.acosh(abs(tr / 2))) * (1 if tr >= 0 else (-1) ** m)
+            worst = max(worst, abs(lhs - rhs) / max(1.0, abs(lhs)))
+    check(worst < 1e-10, "C3a Frobenius identity tr(A^m)=2T_m(trA/2), random SL(2)",
+          f"worst rel resid {worst:.3e}")
+
+    # concrete A = J P on a grid of (mu, tau, sigma), exact rational mu
+    mu, ell, tau, sigma = sp.symbols("mu ell tau sigma", positive=True)
+    P = sp.Matrix([[sp.cos(mu * ell), sp.sin(mu * ell) / mu],
+                   [-mu * sp.sin(mu * ell), sp.cos(mu * ell)]])
+    Jm = sp.Matrix([[tau, sp.Integer(0)], [sigma / tau, sp.Integer(1) / tau]])
+    A = sp.simplify(Jm * P)
+    trA = sp.simplify(sp.trigsimp(A.trace()))
+    worst2 = 0.0
+    for n in (1, 2, 3):
+        M = sp.eye(2)
+        for _ in range(2 * n):
+            M = A * M
+        lhs = sp.simplify(sp.trigsimp(M.trace()))
+        rhs = 2 * cheb_T(2 * n).as_expr().subs(sp.Symbol("x"), trA / 2)
+        rhs = sp.simplify(sp.trigsimp(sp.expand_trig(rhs)))
+        resid = float(max(abs(complex(lhs.subs({mu: v1, ell: v2, tau: v3, sigma: v4})))
+                          for v1, v2, v3, v4 in [(0.7, 1.3, 2.0, 0.4), (1.9, 0.8, 0.5, -1.2),
+                                                 (0.35, 2.1, 3.0, 0.9)]))
+        # numeric comparison instead (symbolic trig of a matrix power is heavy)
+        for v1, v2, v3, v4 in [(0.7, 1.3, 2.0, 0.4), (1.9, 0.8, 0.5, -1.2), (0.35, 2.1, 3.0, 0.9)]:
+            An = np.array(A.subs({mu: v1, ell: v2, tau: v3, sigma: v4}), dtype=complex)
+            lhsn = float(np.trace(np.linalg.matrix_power(An, 2 * n)).real)
+            rhss = 2 * cheb_T(2 * n).as_expr().subs(sp.Symbol("x"), sp.Symbol("x"))
+            trn = float(np.trace(An).real)
+            if abs(trn / 2) <= 1:
+                rhsn = 2 * math.cos(2 * n * math.acos(trn / 2))
+            else:
+                rhsn = 2 * math.cosh(2 * n * math.acosh(abs(trn / 2))) * (1 if trn >= 0 else (-1) ** (2 * n))
+            worst2 = max(worst2, abs(lhsn - rhsn) / max(1.0, abs(lhsn)))
+    check(worst2 < 1e-10, "C3b Frobenius identity on A = J P (grid of parameters)",
+          f"worst rel resid {worst2:.3e}")
+
+
+# --------------------------------------------------------------------------
+# characteristic equation
+# --------------------------------------------------------------------------
+
+def T_of_mu(mu: float, ell: float, tau: float, sigma: float) -> float:
+    if mu == 0.0:
+        # limit: (tau+1/tau) cos(0) + (sigma/tau) * (sin(mu ell)/mu) -> ell
+        return (tau + 1.0 / tau) + (sigma / tau) * ell
+    return (tau + 1.0 / tau) * math.cos(mu * ell) + (sigma / (tau * mu)) * math.sin(mu * ell)
+
+
+def char_eq(mu: float, n: int, ell: float, tau: float, sigma: float) -> float:
+    """tr (J P)^(2n) - 2 via the Chebyshev route."""
+    t = T_of_mu(mu, ell, tau, sigma) / 2.0
+    if abs(t) <= 1.0:
+        val = math.cos(2 * n * math.acos(t))
+    else:
+        val = math.cosh(2 * n * math.acosh(abs(t))) * (1.0 if t >= 0 else (-1) ** (2 * n))
+    return 2.0 * val - 2.0
+
+
+def char_eq_direct(mu: float, n: int, ell: float, tau: float, sigma: float) -> float:
+    """tr (J P)^(2n) - 2 by explicit matrix multiplication (independent path)."""
+    c = math.cos(mu * ell)
+    s = math.sin(mu * ell)
+    if mu == 0.0:
+        P = np.array([[1.0, ell], [0.0, 1.0]])
+    else:
+        P = np.array([[c, s / mu], [-mu * s, c]])
+    J = np.array([[tau, 0.0], [sigma / tau, 1.0 / tau]])
+    A = J @ P
+    M = np.linalg.matrix_power(A, 2 * n)
+    return float(np.trace(M).real) - 2.0
+
+
+def check_C4_C5():
+    n_max = 4
+    worst_free = 0.0
+    for n in range(1, n_max + 1):
+        # free case: tau = 1, sigma = 0, ell = pi.  T(mu) = 2 cos(pi mu).
+        # condition T_{2n}(cos(pi mu)) = 1  <=>  cos(2 n pi mu) = 1  <=>  mu in Z/n.
+        for k in range(0, 6 * n + 1):
+            mu = k / n
+            v = char_eq(mu, n, math.pi, 1.0, 0.0)
+            worst_free = max(worst_free, abs(v))
+    check(worst_free < 1e-9, "C4a free case: char eq vanishes at mu = k/n, n=1..4, k=0..6n",
+          f"worst |resid| {worst_free:.3e}")
+
+    # and nowhere else in a fine scan (teeth)
+    worst_off = 0.0
+    for n in (1, 2, 3):
+        for i in range(1, 4000):
+            mu = i * 0.001 / n + 0.5 / (n * 4000)
+            v = abs(char_eq(mu, n, math.pi, 1.0, 0.0))
+            d = min(abs(mu - k / n) for k in range(0, 200))
+            if d > 1e-6:
+                worst_off = max(worst_off, min(v, 1.0))
+    check(worst_off > 1e-6, "C4b free case teeth: char eq nonzero off mu in Z/n",
+          f"min |resid| off-root {worst_off:.3e}")
+
+    # C5 positive control: wrong arc length ell = pi/n must break C4
+    bad = 0.0
+    for n in (2, 3):
+        for k in range(0, 6 * n + 1):
+            mu = k / n
+            bad = max(bad, abs(char_eq(mu, n, math.pi / n, 1.0, 0.0)))
+    check(bad > 1e-3, "C5 POSITIVE CONTROL: wrong arc length ell=pi/n FAILS the free case",
+          f"worst |resid| with wrong ell {bad:.3e} (must be > 1e-3)")
+
+    # cross-check the Chebyshev route against explicit matrix powers
+    worst_x = 0.0
+    for n in (1, 2, 3):
+        for tau, sigma in [(1.0, 0.0), (1.0, 2.0), (2.0, 0.0), (0.5, -1.5), (1.3, 0.7)]:
+            for mu in [0.13, 0.41, 0.77, 1.05, 1.9]:
+                a = char_eq(mu, n, math.pi, tau, sigma)
+                b = char_eq_direct(mu, n, math.pi, tau, sigma)
+                worst_x = max(worst_x, abs(a - b) / max(1.0, abs(b)))
+    check(worst_x < 1e-9, "C4c Chebyshev route == explicit matrix powers (grid)",
+          f"worst rel resid {worst_x:.3e}")
+
+
+# --------------------------------------------------------------------------
+# C6/C7: direct finite-difference solve of the transmission problem
+# --------------------------------------------------------------------------
+
+def fd_transmission_spectrum(n: int, tau: float, sigma: float, N: int = 4000,
+                             kmax: int = 14):
+    """Finite-difference eigenvalues of -d^2/dchi^2 on the circle of
+    circumference 2 pi n with uniform transmission data (tau, sigma) at the
+    2n rays chi_j = j pi.
+
+    Method: on each arc use N interior Chebyshev-like uniform nodes; the
+    transmission conditions are imposed as linear constraints linking the
+    endpoint values of adjacent arcs.  We instead use the equivalent and
+    cleaner route: build the 2n-arc discretisation as one long chain of
+    (N+1) nodes per arc with the matching conditions applied as a linear
+    map, then assemble the generalized eigenproblem.  For robustness we use a
+    simpler, fully independent construction: a Fourier-type collocation on the
+    circle with the transmission conditions enforced through the jump matrix.
+    """
+    # Independent construction: solve the ODE by shooting on one arc and use
+    # the monodromy; but that reuses the transfer matrix.  Instead: a genuine
+    # finite-difference matrix on a fine grid over [0, 2 pi n) with the
+    # transmission conditions written as row constraints.
+    L = 2.0 * math.pi * n
+    ell = math.pi
+    M = 2 * n                      # number of arcs
+    pts_per_arc = N
+    # nodes: for arc m, chi = m*ell + (j+1/2)*ell/pts, j=0..pts-1  (cell midpoint)
+    # The transmission condition links the value/derivative at the shared ray.
+    # We discretise with a staggered (marker-and-cell) scheme:
+    #   unknowns: u at cell midpoints of each arc, plus the ray values.
+    # Simpler and standard: use a uniform grid on [0, L) with spacing h = L/Ngrid
+    # and impose the transmission conditions by identifying ghost values.
+    Ngrid = N
+    h = L / Ngrid
+    Ntot = Ngrid
+    # grid points x_i = i*h, i = 0..Ntot-1 (periodic).  Rays at chi_j = j*pi
+    # fall on grid points when pi/h is an integer; choose Ngrid = 2 n * q.
+    q = Ngrid // (2 * n)
+    if q * 2 * n != Ngrid:
+        raise ValueError("Ngrid must be a multiple of 2n")
+    idx_ray = [j * q for j in range(2 * n)]     # grid indices of the rays
+    # second-order accurate: use the standard 3-point Laplacian with the
+    # transmission conditions as jump relations implemented by modifying the
+    # stencils adjacent to each ray.  Continuity of u is automatic on a single
+    # grid; the derivative jump is imposed by a one-sided correction.
+    # We use the formulation: unknowns are the grid values; the equation at a
+    # node adjacent to a ray uses a modified stencil encoding
+    #   u'(chi_j^+) - u'(chi_j^-) = sigma u(chi_j)  (for tau = 1)
+    # which for tau != 1 is handled by the value jump u^+ = tau u^-.
+    A = np.zeros((Ntot, Ntot), dtype=float)
+    # base periodic Laplacian
+    for i in range(Ntot):
+        A[i, i] = 2.0
+        A[i, (i + 1) % Ntot] = -1.0
+        A[i, (i - 1) % Ntot] = -1.0
+    A /= h * h
+    # impose transmission: for tau != 1 the value jump is a constraint that
+    # cannot be put on a single grid without doubling unknowns; we therefore
+    # treat tau = 1 exactly (delta interaction) via a diagonal potential and
+    # tau != 1 by the doubling construction below.
+    return A, h, idx_ray, q, tau, sigma, ell, n
+
+
+def fd_delta_spectrum(n: int, gamma: float, Ngrid: int = 8000):
+    """Eigenvalues of -d^2/dchi^2 + gamma sum_j delta(chi - chi_j) on the
+    circle of circumference 2 pi n, by the standard discrete delta (the
+    potential gamma/h at the ray nodes).  This realises the tau = 1,
+    sigma = gamma member of the transmission family.
+    """
+    L = 2.0 * math.pi * n
+    h = L / Ngrid
+    q = Ngrid // (2 * n)
+    Ntot = Ngrid
+    A = np.zeros((Ntot, Ntot))
+    for i in range(Ntot):
+        A[i, i] = 2.0
+        A[i, (i + 1) % Ntot] = -1.0
+        A[i, (i - 1) % Ntot] = -1.0
+    A /= h * h
+    for j in range(2 * n):
+        A[j * q, j * q] += gamma / h
+    w, _ = np.linalg.eigh(A)
+    return np.sqrt(np.maximum(w, 0.0))
+
+
+def fd_free_spectrum(n: int, Ngrid: int = 8000):
+    return fd_delta_spectrum(n, 0.0, Ngrid)
+
+
+def char_roots(n: int, ell: float, tau: float, sigma: float, kmax: int = 12,
+               mmax: int = 4000):
+    """Smallest positive roots of T_{2n}(T(mu)/2) = 1 by bisection on a scan."""
+    roots = []
+    f = lambda mu: char_eq(mu, n, ell, tau, sigma)
+    prev_mu = 1e-6
+    prev_f = f(prev_mu)
+    step = 2.0e-4
+    mu = prev_mu
+    for _ in range(mmax):
+        mu += step
+        fm = f(mu)
+        if prev_f == 0.0:
+            roots.append(prev_mu)
+        elif prev_f * fm < 0:
+            lo, hi = prev_mu, mu
+            for _ in range(200):
+                mid = 0.5 * (lo + hi)
+                if f(lo) * f(mid) <= 0:
+                    hi = mid
+                else:
+                    lo = mid
+            roots.append(0.5 * (lo + hi))
+            if len(roots) >= kmax:
+                return roots
+        prev_mu, prev_f = mu, fm
+    return roots
+
+
+def check_C6_C7():
+    n = 2
+    # C7 positive control first: free case
+    fd_free = fd_free_spectrum(n, Ngrid=4000)[:8]
+    free_exact = np.array([k / n for k in range(8)])
+    err_free = float(np.max(np.abs(fd_free - free_exact)))
+    check(err_free < 5e-3, "C7a free cone: FD spectrum matches mu = k/n",
+          f"n=2, worst abs err {err_free:.3e} (FD {np.round(fd_free,4)[:5]} vs exact {free_exact[:5]})")
+
+    # C7b: with a delta the FD spectrum must NOT match the free roots
+    fd_g = fd_delta_spectrum(n, gamma=6.0, Ngrid=4000)[:6]
+    mismatch = float(np.min(np.abs(fd_g[:, None] - free_exact[None, :6])))
+    check(mismatch > 1e-3, "C7b POSITIVE CONTROL: a delta interaction moves the spectrum off mu=k/n",
+          f"min distance to the free roots {mismatch:.3e} (must be > 1e-3)")
+
+    # C6: FD delta spectrum vs the characteristic equation (tau=1, sigma=gamma)
+    for gamma in (2.0, 6.0, -2.0):
+        fd = fd_delta_spectrum(n, gamma=gamma, Ngrid=8000)
+        roots = char_roots(n, math.pi, 1.0, gamma, kmax=6)
+        # the FD spectrum includes the k=0 mode (mu=0) for gamma<0 possibly;
+        # compare the positive roots
+        fdpos = np.sort(fd[fd > 1e-6])[:len(roots)]
+        rr = np.sort(np.array(roots))
+        if len(fdpos) == len(rr):
+            err = float(np.max(np.abs(fdpos - rr)))
+        else:
+            err = float("inf")
+        check(err < 2e-2, f"C6a n=2 gamma={gamma}: FD delta spectrum == char-eq roots",
+              f"worst abs err {err:.3e}; FD {np.round(fdpos,4)} vs roots {np.round(rr,4)}")
+
+    # C6b: the interface-deformed roots are NON-INTEGER (new indicial roots)
+    n = 2
+    for gamma in (3.0, 7.0):
+        roots = char_roots(n, math.pi, 1.0, gamma, kmax=5)
+        dist = min(min(abs(r - k / n) for k in range(0, 40)) for r in roots)
+        check(dist > 1e-3, f"C6b POSITIVE-CONTENT n=2 gamma={gamma}: deformed roots off mu=Z/n",
+              f"min distance to Z/n {dist:.3e}; roots {np.round(roots,5)}")
+
+
+def main() -> int:
+    check_C1_C2()
+    check_C3()
+    check_C4_C5()
+    check_C6_C7()
+    npass = sum(1 for ok, _ in RESULTS if ok)
+    print(f"\nVERIFY235-R1-SPECTRUM: {npass}/{len(RESULTS)}")
+    return 0 if npass == len(RESULTS) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

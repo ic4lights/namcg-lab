@@ -1,0 +1,34 @@
+
+=== A. transmission data of the doubling gluing: (tau,sigma)=(1,0) ===
+  PASS  A1a det J = 1 for the item-235 family (Wronskian conserved across a ray)
+  PASS  A1b identified data (1,0) give J = identity (continuity, no point interaction)
+  PASS  A2 T(mu)|(tau=1,sigma=0) = 2 cos(mu pi) (symbolic reduction)
+  PASS  A3 transversal branch roots at (1,0) lie on the free cone lattice mu in Z/n, n=2..6
+  PASS  A4 identified angular spectrum is non-negative for n=2..6 (bounded below)
+  PASS  A5 no negative angular mode at (1,0): T(i nu)=2cosh(nu pi) >= 2 for all nu>0 (no attractive root)
+
+=== B. item-235 tau=1, sigma<0 obstruction: present for sigma<0, avoided at sigma=0 ===
+  PASS  B1 teeth: for every tested sigma<0 the k=0 root nu solves T(i nu)=2 AND tanh(nu pi/2)=|sigma|/(2nu), mu^2=-nu^2<0 (item-235 obstruction present; identity cross-checked)
+  PASS  B2 at sigma=0 there is no attractive root (nu undefined): the identified data are non-obstructed
+
+=== C. discrete confirmation: free cone lattice from the circle Laplacian ===
+  PASS  C1 discrete circle-Laplacian eigenvalues converge to the free cone lattice (k/n)^2 (n=2,3,4)
+
+=== D. Dirac gluing: monodromy forced by the matrix algebra (appH L2670, L2404) ===
+  PASS  D1 monodromy -e^{2 pi i n (+-1/2)} = (-1)^{n+1} for integer n=1..7 (antiperiodic polar frame)
+  PASS  D2 Dirac cone orders |j/n +- 1/2| (j in Z+1/2, ell integer) are non-negative, n=2,3, |ell|<=3
+
+=== E. radial form bounded below for the identified (non-negative) angular spectrum ===
+  PASS  E1 for every identified angular eigenvalue mu^2 >= 0, lambda = 1/4 - mu^2 <= 1/4 (bounded below)
+  PASS  E2 teeth: for a negative angular eigenvalue mu^2 < 0, lambda > 1/4 (unbounded below)
+
+=== F. consistency of the identification with the recorded domain choices ===
+  PASS  F1 (tau,sigma)=(1,0) is the unique uniform-family point with J = identity (pure continuity)
+
+=== G. positive controls: injected wrong values must make the checks FAIL ===
+  PASS  G-ctrl wrong T(mu) coefficient (injected error is caught)
+  PASS  G-ctrl injected negative angular mode (injected error is caught)
+  PASS  G-ctrl attractive root at sigma=0 (should not exist) (injected error is caught)
+
+======================================================================
+RESULT: all 17 checks PASS.

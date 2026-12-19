@@ -1,0 +1,14 @@
+
+=== Check F: convention pinning ===
+[PASS] F: Pf(Theta)^2 = det(Theta)
+[PASS] F: K symmetric
+[PASS] F.l=2: G = E eta E^T = l^4 K^-1
+[PASS] F.l=2: E^T eta E = l^4 eta K^-1 eta = eta G eta
+[PASS] F.l=2: (E eta) antisymmetric (displayed coframe condition)
+[PASS] F.l=2: E E^T + Omega^2 = 0 (cross-ref A)
+[PASS] F.l=3/2: G = E eta E^T = l^4 K^-1
+[PASS] F.l=3/2: E^T eta E = l^4 eta K^-1 eta = eta G eta
+[PASS] F.l=3/2: (E eta) antisymmetric (displayed coframe condition)
+[PASS] F.l=3/2: E E^T + Omega^2 = 0 (cross-ref A)
+[PASS] F: subclass reflection form G = l^4 K^-1 = I - 2 n n^T, n = -omega_hat e_0  -- G = [[1, 0, 0, 0], [0, -1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]], n = [[0, -1, 0, 0]]
+FAILURES: []

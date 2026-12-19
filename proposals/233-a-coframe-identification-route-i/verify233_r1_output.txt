@@ -1,0 +1,59 @@
+==============================================================================
+verify233_r1.py - item 233 round 1: route-(i) identification algebra
+==============================================================================
+
+-- Check A: displayed identity chain, first Poisson-limit paragraph ----
+   (appH L5143-5147: composite metric = operator metric G = K^{-1})
+[PASS] A: random sample 0: Gcomp == K^-1; eta_AB e^B_mu antisym in (A,mu)  | max|Gcomp-G|=1.11e-16
+[PASS] A: random sample 1: Gcomp == K^-1; eta_AB e^B_mu antisym in (A,mu)  | max|Gcomp-G|=1.67e-16
+[PASS] A: random sample 2: Gcomp == K^-1; eta_AB e^B_mu antisym in (A,mu)  | max|Gcomp-G|=5.55e-17
+[PASS] A: random sample 3: Gcomp == K^-1; eta_AB e^B_mu antisym in (A,mu)  | max|Gcomp-G|=1.78e-15
+[PASS] A: random sample 4: Gcomp == K^-1; eta_AB e^B_mu antisym in (A,mu)  | max|Gcomp-G|=1.95e-14
+[PASS] A: exact-integer antisymmetric sample, Gcomp == K^-1
+[PASS] CTRL-A-perturbed  | perturbed identity must fail (control fires)
+
+-- Check B: the displayed iff, e^T e = I  <=>  omega-hat^2 = -I -------
+   (appH L5272; exact algebra for eta^2 = I)
+[PASS] B[Lorentzian]: e^T e = -omega^2 identically on random samples (iff exact)  | residual e^Te + W^2 vanishes => e^Te=I <=> W^2=-I
+[PASS] B[Euclidean]: e^T e = -omega^2 identically on random samples (iff exact)  | residual e^Te + W^2 vanishes => e^Te=I <=> W^2=-I
+[PASS] B1[symbolic]: e^T e + omega^2 == 0 for general antisymmetric omega  | the displayed iff is an exact algebraic identity (uses only eta^2 = I)
+[PASS] B2[symbolic]: rows-mu reading F1^TF1 = -eta W^2 eta; its =I condition is equivalent to W^2 = -I  | iff is reading- and signature-robust
+[PASS] CTRL-B-generic-both-sides-fail  | generic omega-hat: e^Te != I AND W^2 != -I (exclusion fires; control non-vacuous)
+[PASS] CTRL-B-class-member-satisfies  | class member: both sides true (a vacuous iff would fail this control)
+
+-- Check C: displayed consequences on the consistent class -----------
+   (appH L5272: G = I - 2 n n^T, n = -J e_0 spatial unit vector)
+[PASS] C: class sample 0: G symmetric involution, tr=2, det=-1, Gn=-n, n_0=0, n unit spatial, G = I-2nn^T  | max|G-(I-2nn^T)|=4.44e-16
+[PASS] C: class sample 1: G symmetric involution, tr=2, det=-1, Gn=-n, n_0=0, n unit spatial, G = I-2nn^T  | max|G-(I-2nn^T)|=1.55e-15
+[PASS] C: class sample 2: G symmetric involution, tr=2, det=-1, Gn=-n, n_0=0, n unit spatial, G = I-2nn^T  | max|G-(I-2nn^T)|=7.77e-16
+[PASS] C: class sample 3: G symmetric involution, tr=2, det=-1, Gn=-n, n_0=0, n unit spatial, G = I-2nn^T  | max|G-(I-2nn^T)|=6.11e-16
+[PASS] C: class sample 4: G symmetric involution, tr=2, det=-1, Gn=-n, n_0=0, n unit spatial, G = I-2nn^T  | max|G-(I-2nn^T)|=4.44e-16
+[PASS] C: class sample 5: G symmetric involution, tr=2, det=-1, Gn=-n, n_0=0, n unit spatial, G = I-2nn^T  | max|G-(I-2nn^T)|=6.66e-16
+[PASS] C[symbolic]: canonical class member: G = I - 2 n n^T exactly  | G = [[1, 0, 0, 0], [0, -1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+[PASS] CTRL-C-wrong-n  | timelike e_0 in place of the spatial n must NOT reproduce G (control fires)
+
+-- Check D: tangent count - two of the six delta-Theta directions ----
+[PASS] D1[symbolic-exact]: canonical class member: dim{delta antisym : J delta + delta J = 0} = 2  | exact integer-rank nullity = 2 (ambient antisymmetric space dim 6)
+[PASS] D2[numeric]: nullity = 2 on 8 random SO(4)-conjugated class members  | consistent class is a 2-parameter subfamily of the bivector space
+[PASS] CTRL-D-perturbation-leaves-class  | ambient space is 6-dimensional (basis above), so tangent dim 2 is a genuine codimension-4 restriction; D3 below shows a generic delta-Theta leaves the class
+[PASS] CTRL-D-leaves-class  | generic delta-Theta leaves the consistent class ((J+d)^2 != -I)
+
+-- Check E: generic exclusion and codimension -------------------------
+[PASS] E1: generic Theta (20 samples, both eta readings): e^Te != I AND W^2 != -I  | identification inconsistent with the eq:V vacuum manifold => exclusion fires
+[PASS] E2: consistent Theta = 2-dim subvariety of the 6-dim antisymmetric space (codimension 4)  | from D1/D2; 'generic' here is codimension-4, not hand-waving
+[PASS] E3: l-rescaled class member: omega-hat^2 = -I independent of l  | l enters as a fixed input scale (proposal route R2: not derived anywhere)
+
+-- Check F: scale bookkeeping and sign robustness ---------------------
+[PASS] F1: G(Theta~) = l^4 * G(Theta) on the class (l^2 = 2.5, l^4 = 6.250)  | scale bookkeeping: the dimensionally consistent identification is <Phi>/v = e(Theta/l^2) (proposal Sec. 3, route R2)
+[PASS] F2: e^Te invariant under e -> -e (sign-convention robust)
+
+==============================================================================
+RESULT: all checks PASS (A-F); all positive controls fired as required.
+Invariant outputs for the reproduction pack:
+  - e^T e + omega^2 == 0 identically (iff exact; eta^2 = I; signature- and
+    reading-robust)
+  - class: G = I - 2 n n^T, n = -J e_0, n_0 = 0, n unit spatial,
+    tr G = 2, det G = -1, G^2 = I
+  - tangent dim {delta antisym : J delta + delta J = 0} = 2 (ambient 6)
+  - generic Theta: both iff sides fail (exclusion), all samples, both eta
+  - G(Theta/l^2) = l^4 G(Theta) on the class (scale bookkeeping)

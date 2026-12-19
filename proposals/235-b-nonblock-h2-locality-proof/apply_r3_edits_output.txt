@@ -1,0 +1,4 @@
+apply_r3_edits: 16 anchored edits applied to proposal-r2.md
+  input  proposal-r2.md  sha1 08e0ab5a59a6d8355708f0d31804730589885609  35119 B  (pin HOLDS)
+  output proposal-r3.md  sha1 0552752487d09505e400cdfa57f9de774c0bfd11  39117 B
+  delta  +3998 B

@@ -2233,6 +2233,245 @@ scaffold, the replica insertion computes a response to
 requires a specified map between them. Problem~B therefore remains
 open, although the fixed-algebra first-law identity is established.
 
+\paragraph{The interface-deformed cone operator (model classification; not closure).}
+Keep the setting of the paragraph on directions with \(c_{--}\neq 0\): the Poisson limit,
+the Gaussian order, one loop, \(\alpha=1\), radial block backgrounds and the bosonic
+sectors. Replace the \(n\)-sheeted cover of the chart by its flat model, the cone of
+total angle \(2\pi n\) with \(\mathrm ds^2=\mathrm dr^2+r^2\,\mathrm d\chi^2\) and
+\(\chi\in[0,2\pi n)\), on which the slice lifts to the \(2n\) rays \(\chi_j=j\pi\),
+equally spaced by \(\ell=\pi\), and replace the jumping coefficients by uniform
+transmission data at every ray,
+\[
+  u(\chi_j^+)=\tau\,u(\chi_j^-),\qquad
+  u'(\chi_j^+)=\tau^{-1}\bigl(u'(\chi_j^-)+\sigma\,u(\chi_j^-)\bigr),
+\]
+with \(\tau>0\) and \(\sigma\) real. The Wronskian is conserved across a ray, so this
+family is symmetric for the \(L^2(\mathrm d\chi)\) pairing, and the angular operator
+\(L_J=-\partial_\chi^{\,2}\) with these data is symmetric on the circle of circumference
+\(2\pi n\); only symmetry follows from the Wronskian identity, while self-adjointness
+would require the domain/extension argument. With \(P\) the transfer matrix across one
+ray and \(J\) the jump,
+\(\det P=\det J=1\), and \(T(\mu)=\operatorname{tr}(JP)\) is
+\[
+  T(\mu)=(\tau+\tau^{-1})\cos(\mu\ell)
+        +(\tau\mu)^{-1}\sigma\sin(\mu\ell).
+\]
+The shift
+\(\chi\mapsto\chi+\ell\) is a symmetry, the sector condition is an eigenvalue of \(JP\),
+and \(\det(JP)=1\) gives \(T(\mu)=2\cos\beta\) with \(e^{2\mathrm i n\beta}=1\), so
+\(\operatorname{spec}(L_J)\) is the set of \(\mu^2\) with \(T(\mu)=2\cos(\pi k/n)\) for
+\(k=0,\dots,2n-1\); equivalently \(T_{2n}(T(\mu)/2)=1\) with \(T_{2n}\) the Chebyshev
+polynomial of the first kind. For \(\tau=1\) every integer \(m\ge1\) is then a root for
+every \(\sigma\), carried by \(\sin(m\chi)\), and \(T(0)=2+\sigma\ell\) lifts the zero mode
+except at the isolated values of \(\sigma\) where it equals a branch target; for
+\(\tau\neq1\) no integer is a root. Per angular eigenvalue the radial operator
+is \(-\partial_r^2-r^{-1}\partial_r+\mu^2r^{-2}\), with indicial exponents \(\pm\mu\);
+under \(u=\sqrt r\,R\) it is \(-\partial_r^2+c\,r^{-2}\) with \(c=\mu^2-1/4\), which is
+limit point at the apex exactly for \(\mu\ge1\) and limit circle for \(0\le\mu<1\). The
+trial family \(u=r^{1/2}g(\log r)\) carries the form to
+\(\int(|g'|^2+(1/4-\lambda)|g|^2)\,\mathrm dx\) with \(\lambda=-c\), so the form is unbounded below for \(\lambda>1/4\), that is \(\mu^2<0\) (for
+\(\lambda\le 1/4\) it is bounded below by the sharp one-dimensional Hardy inequality).
+For \(\tau=1\) and any \(\sigma<0\) the branch equation \(T(\mu)=2\) has exactly one root
+at \(\mu=\mathrm{i}\nu\) with \(\tanh(\nu\pi/2)=|\sigma|/(2\nu)\), so \(L_J\) has a negative
+angular eigenvalue, the radial form in that sector is unbounded below, and attractive
+uniform data with \(\tau=1\) admit no bounded-below extension in this model; for
+\(\tau\neq1\) the number of negative angular modes depends on \((\tau,\sigma)\) and can
+be zero. These statements are for the flat cone of angle \(2\pi n\) with
+uniform shift-invariant transmission data, a scalar field without matrix fibre, and the
+free Laplacian plus the point interaction. They do not derive the locality assumption
+for coefficients that jump across the slice, stated below in this section, do not prove a polyhomogeneous
+expansion for such coefficients, do not identify which transmission data the NAMCG
+doubling gluing produces, do not treat the Dirac sector, and do not establish
+fixed-volume stationarity of the tensor block. Problem~B remains open
+and PROGRAMME CONDITIONAL.
+
+\paragraph{The transmission data of the doubling gluing (identification; not closure).}
+Keep the setting of the paragraph on the interface-deformed cone operator. The doubling gluing
+identifies the field across the slice by the recorded pairing, with the fibre glued without
+rotation, and doubles the coefficient fields. On the replica cover this is an identification of
+the field by the pairing, not a point interaction at the rays: the field is a section of the cover,
+continuous across each ray, and the doubled coefficients enter as a bounded jumping potential. The
+one-loop operator is the Friedrichs extension of the doubled-coefficient form, so the normal
+derivative is completed continuously. In the dictionary of the interface-deformed cone operator
+the transmission data are therefore \(\tau=1\) and \(\sigma=0\) at every ray, the unique member of
+the uniform family with trivial jump matrix, with the cyclic monodromy as the sector condition and,
+for the Dirac fields, the recorded monodromy \((-1)^{n+1}\), which the matrix algebra forces. The
+attractive uniform data with \(\tau=1\) and \(\sigma<0\), for which the radial form is unbounded
+below, are therefore not the data of the doubling gluing; the angular spectrum is the free cone
+lattice \(\mu^2=(k/n)^2\), non-negative, and the radial form is bounded below. These statements are
+for the flat cone of angle \(2\pi n\), the scalar and Dirac sectors with the recorded gluings, the
+uniform transmission data, and the Friedrichs extension of the doubled-coefficient form. They do
+not treat the connection sector's index-dependent transmission data, the non-radial backgrounds,
+the matrix-fibre lift, the Dirac half of the locality assumption, or the polyhomogeneous expansion,
+and they do not establish fixed-volume stationarity of the tensor block. Problem~B remains open
+and PROGRAMME CONDITIONAL.
+
+\paragraph{The Friedrichs extension is forced by the one-loop form (discharge; not closure).}
+Keep the setting of the paragraph on the transmission data of the doubling
+gluing. The one-loop operator is the Hessian of the quadratic action at the
+Gaussian order, which is the doubled-coefficient form; the Hessian is the
+operator associated with that closed, semi-bounded form by the representation
+theorem for such forms, so it is the Friedrichs extension, not one self-adjoint
+extension among many. The form domain, the closure of the smooth sections under
+the form norm, forces the field to be continuous across each ray, and the
+operator equation then forces the normal derivative to be continuous as well,
+since a jump would contribute a surface delta that is not square-integrable. The
+regular domain at the rays is therefore selected by the one-loop quadratic form,
+and the transmission data are the unique member \(\tau=1\), \(\sigma=0\) of the
+uniform family. These statements are for the one-loop Gaussian order, the
+recorded doubling structure, the bounded jumping coefficient, and the scalar and
+Dirac sectors' transmission data with the recorded gluings. They do not treat
+the finite-matrix continuum limit, which is gated on Problem~A, the connection
+sector's index-dependent data, per-ray data, the matrix-fibre lift, the Dirac
+half of the locality assumption (the monodromy statement), or the
+polyhomogeneous expansion, and they do not establish fixed-volume stationarity
+of the tensor block. Problem~B remains open and PROGRAMME CONDITIONAL.
+
+\paragraph{Transmission data of the connection sector (identification; not closure).}
+Keep the setting of the paragraph on the Friedrichs extension forced by the one-loop form,
+and add the connection sector with the pairing selected for its reduced density matrix. On
+the radial block class the matrix gauge transformations select \(P_\ast\) up to sign and
+lift, and the positivity of the reflected field-strength form excludes the negative sign:
+the index map on the components \(a^\mu\) is \(L=\operatorname{diag}(-1,1,1,1)\), and in the
+variable \(A_\nu=a^\mu\omega_{\mu\nu}\) the same map is the pullback by the reflection of the
+chart, which flips the sign of the normal one-form component. The reduced density matrix is
+the doubled integral with this pairing: the field is identified across the slice by the index
+map, the fibre is glued without rotation, and the coefficients are doubled and enter as
+bounded jumping coefficients. The index map is constant on the block class and an involution,
+so the identification is the same at every one of the \(2n\) rays \(\chi_j=j\pi\) and its
+product around the circle is the identity. At the Gaussian order the principal symbol of the
+connection operator is the index identity times \(\tfrac12|p|_G^2\), its endomorphism is
+bounded on the cover, the fibre is not rotated around \(\Sigma\) by a holonomy, and on the
+constant background cover the heat kernel of the operator is the scalar heat kernel times the
+fibre identity. The argument of the paragraph on the Friedrichs extension therefore applies
+to each eigencomponent of the index map: the form domain forces the identified jump of the
+field to vanish, and the operator equation forces the identified jump of the normal derivative
+to vanish. The transmission data are therefore \((\tau,\sigma)=(\lambda,0)\) at every ray on
+each eigencomponent of \(L\), \(\lambda\in\{-1,+1,+1,+1\}\); the full jump matrix is
+\(L\otimes\mathbb 1\), of determinant one, so the Wronskian is conserved and the interface
+problem stays symmetric although the antiperiodic component lies outside the \(\tau>0\)
+uniform family; in the covariant variable the normal one-form component is glued
+antiperiodically, the tangential components periodically, and the normal derivative is
+identified by the same map. The number of rays \(2n\) is even, so the closure monodromy of
+every component is that of the periodic component: the angular spectrum is the free cone
+lattice \(\mu^2=(k/n)^2\), \(k\in\mathbb Z\), on every component, the antiperiodic component
+does not shift the lattice, the radial form is bounded below for every component, and the
+attractive uniform data with \(\sigma<0\) are not the data of any component. The ghost
+operator is the scalar operator up to sign, and the ghosts carry no index of the block, so
+their data are the scalar ones. These statements are for the Poisson limit, the Gaussian
+order, one loop, \(\alpha=1\), the radial block backgrounds, the bounded jumping
+coefficients, the fibre-inert Gaussian-order operator structure with no holonomy in the
+gluing, the pairing selected by the gauge transformations under the reconstruction condition,
+and the flat cone model with the fibre identified by the index map. They do not treat the
+finite-matrix continuum limit, which is gated on Problem~A, the non-radial backgrounds,
+per-ray or non-uniform data, the matrix-fibre lift, the Dirac half of the locality
+assumption, edge modes of the gauge sector at \(\Sigma\), the polyhomogeneous expansion, or
+the heat-kernel deficit limits beyond the recorded fibre-identity structure, and they do not
+establish fixed-volume stationarity of the tensor block. Problem~B remains open and PROGRAMME
+CONDITIONAL.
+
+\paragraph{The stationarity assembly and its localisation (bounded; not closure).}
+Keep the setting of the paragraph on the transmission data of the connection sector and the
+first-law identity above. The fixed-volume tensor-block stationarity \(\delta S_D=0\) of the
+missing step decomposes into the stationarity itself, the area contribution, and the map from
+the scaffold metric \(g^{(0)}\) to the emergent metric. The replica insertion identity above
+converts the stationarity into an identity for the action insertion on the cover and records
+that non-conformal tensor-block variations require a specified source deformation, the map and
+the corresponding area variation, which the displayed microscopic action does not supply. The
+identified transmission data of the preceding paragraphs are operator-domain data of the
+one-loop operators on the cover: they determine the ray conditions, the angular spectrum and
+the heat-trace coefficients, hence the area contribution, which is recorded at order
+\(\LUV^2\) as the first-order area response of the replica entropy. They carry no data for the
+modular Hamiltonian \(H_D=-\ln\rho_D\) or for the state variations \(\delta\rho_D\) of the
+fixed-algebra identity, which is where the stationarity condition
+\(\operatorname{Tr}(\delta\rho_D H_D^{(0)})=0\) lives, and the identification of \(H_D\) with
+the matrix algebra is the missing step of Problem~A. The relation from \(g^{(0)}\) to the
+emergent metric is not supplied: the identification of the coframe with
+\(\langle\Phi\rangle/v\) is not derived, the operator assumption
+Assumption~\ref{ass:emergent-op} is assumed and not derived, and its discharge is part of
+Problem~F. The area contribution above is the recorded scaffold-chart response; its reading as
+the emergent-metric area term requires that map. The stationarity is therefore not assembled
+from the transmission data: the assembly is localised to the modular identification of
+Problem~A and the map of Problem~F, and a derivation of the stationarity that invokes
+Assumption~\ref{ass:dictionary} is DERIVED only after Problem~A. These statements are for the
+Poisson limit, the Gaussian order, one loop, the fixed-state replica, the radial block class,
+the flat cone model and the even ray count. They do not derive the stationarity, the map or
+Assumption~\ref{ass:EE}, and they close nothing in Problem~B. Problem~B remains open and
+PROGRAMME CONDITIONAL.
+
+\paragraph{The per-ray transmission data and the monodromy trace condition (derivation; not closure).}
+Keep the setting of the paragraph on the interface-deformed cone operator and replace the
+uniform transmission data by ray-dependent data
+\[
+  u(\chi_j^+)=\tau_j\,u(\chi_j^-),\qquad
+  u'(\chi_j^+)=\tau_j^{-1}\bigl(u'(\chi_j^-)+\sigma_j\,u(\chi_j^-)\bigr),
+\]
+with \(\tau_j>0\) and \(\sigma_j\) real at the \(2n\) rays. The Wronskian is conserved across
+each ray, the jump matrices
+\(J_j=\bigl(\begin{smallmatrix}\tau_j&0\\ \sigma_j/\tau_j&\tau_j^{-1}\end{smallmatrix}\bigr)\)
+of these data and the arc transfer \(P\) of the classification have determinant one, and the
+monodromy
+\[
+  M(\mu)=(PJ_{2n-1})\cdots(PJ_0)
+\]
+lies in \(\mathrm{SL}(2,\mathbb{R})\). A solution is single-valued on the cone exactly when
+\(1\) is an eigenvalue of \(M(\mu)\), so the sector condition is the trace condition
+\(\operatorname{tr}M(\mu)=2\); the Bloch reduction itself requires the shift
+\(\chi\mapsto\chi+\ell\) to be a symmetry of the data, and the data invariant under this
+shift are the uniform ones. For uniform data \(M=(PJ)^{2n}\), conjugate to the
+classification's \((JP)^{2n}\), and \(\operatorname{tr}M=2T_{2n}(T(\mu)/2)\), recovering
+the branch equation above, with the free lattice \(\mu\in\tfrac1n\mathbb{Z}\) at
+\((\tau,\sigma)=(1,0)\). Reversing the order of the factors changes
+\(\operatorname{tr}M\) in general, while interchanging the two factors of each product is
+the conjugation \(M\mapsto P^{-1}MP\), which leaves the spectrum unchanged. When the data
+have period \(n\), \(\tau_{j+n}=\tau_j\) and
+\(\sigma_{j+n}=\sigma_j\), then \(M=Q^2\) for the half-circle product
+\(Q=(PJ_{n-1})\cdots(PJ_0)\), and \(\operatorname{tr}M=(\operatorname{tr}Q)^2-2\) by
+Cayley--Hamilton, so the branch equation becomes \((\operatorname{tr}Q)^2=4\), an equation in
+\(n\) factors. For \(n=1\) the half-circle product is the single factor \(PJ_0\) and the
+branch equation is \(T(\mu)=\pm2\); for \(n=2\), with \(c=\cos(\pi\mu)\) and
+\(s=\sin(\pi\mu)\),
+\[
+  \operatorname{tr}Q
+  =c^2\Bigl(\tau_0\tau_1+\frac{1}{\tau_0\tau_1}\Bigr)
+   +\frac{cs}{\mu}\Bigl(\frac{\sigma_0\tau_1}{\tau_0}
+                              +\frac{\sigma_1\tau_0}{\tau_1}\Bigr)
+   +\frac{s^2\,\sigma_0\sigma_1}{\mu^2\tau_0\tau_1}
+   -s^2\Bigl(\frac{\tau_0}{\tau_1}+\frac{\tau_1}{\tau_0}\Bigr)
+   +\frac{cs}{\mu\,\tau_0\tau_1}\,(\sigma_0+\sigma_1).
+\]
+These statements are for the flat cone of angle \(2\pi n\), the scalar field without matrix
+fibre, and the Wronskian-conserving ray-dependent jump family. They identify the sector
+condition and its equivariant sub-cases but do not solve it for a specified gluing.
+
+\paragraph{The equivariance classes of the ray data (class scope; not closure).}
+Keep the setting of the paragraph on the per-ray transmission data. The flat model is the
+\(n\)-sheeted cover of the chart transverse to the slice, branched at the apex, and its
+angular projection is \(\chi\bmod 2\pi\): the \(2n\) rays fall over the two halves of the
+slice in the transverse chart, \(n\) rays over each (even \(j\) over \(x^1>0\), odd \(j\) over
+\(x^1<0\)), and the deck transformations are the sheet shifts \(\chi\mapsto\chi+2\pi k\). The
+rotation by \(\pi\) about \(\Sigma\), denoted \(R_\pi\), lifts to the shifts
+\(\chi\mapsto\chi+(2k+1)\pi\), the shift \(\chi\mapsto\chi+\ell\) used in the Bloch reduction
+is the \(k=0\) lift, and the chart inversion \(I\) has the same action on the ray labels, its
+additional factor being the rotation by \(\pi\) of the \((x^3,x^4)\) plane. The data
+invariant under the \(k=0\) lift are exactly the uniform data, so the uniformity of the
+classification is the equivariance condition of the shift used in the reduction. When
+\(n\) is odd the half-turn
+\(\chi\mapsto\chi+n\pi\) is the unique lift of order two, and its invariants are the
+period-\(n\) data, for which the branch equation is the \(n\)-factor equation above; when
+\(n\) is even every lift of \(R_\pi\) squares to a non-trivial deck transformation, and the
+half-turn is then a deck transformation whose invariants are the period-\(n\) data. The
+symmetries act on the cover for every choice of transmission data; they do not force
+non-uniform data at the rays, and the per-ray class is the class of directions whose data are
+not equivariant under the chosen lift. The roots \(\mu\) of the trace condition give the
+angular spectrum and hence the spectral input to the heat-trace coefficients and the area
+contribution of the localisation above, and the half-circle reduction makes the first
+non-uniform instances computable. These statements are for the flat cone model, the lift
+conventions recorded above, and the scalar transmission data. They identify no transmission
+data of the NAMCG doubling gluing beyond the recorded uniform and connection-sector data,
+they do not compute the area response of the per-ray class, and they add no closure to the
+stationarity or to the missing step of Problem~B.
+
 \paragraph{Which first law is established (conditional; not closure).}
 The identity above is a statement on a fixed diamond algebra: only
 the state varies, and \(H_D^{(0)}\) is held fixed.  As stated in the

@@ -1,0 +1,73 @@
+item 234 verify234_r1.py - A.coframe-matter-coupling-alignment
+
+=== Check A: E E^T + Omega^2 = 0 (delta-contraction iff) ===
+[PASS] A.seed11: E E^T + Omega^2 = 0 exactly
+[PASS] A.seed12: E E^T + Omega^2 = 0 exactly
+[PASS] A.seed13: E E^T + Omega^2 = 0 exactly
+[PASS] A.subclass.l=1: (Theta/l^2)^2 = -I (membership)
+[PASS] A.subclass.l=1: E E^T = I exactly (positive control)
+[PASS] A.subclass.l=5/3: (Theta/l^2)^2 = -I (membership)
+[PASS] A.subclass.l=5/3: E E^T = I exactly (positive control)
+[PASS] A.teeth: generic Theta has E E^T != I
+
+=== Check F: convention pinning ===
+[PASS] F: Pf(Theta)^2 = det(Theta)
+[PASS] F: K symmetric
+[PASS] F.l=2: G = E eta E^T = l^4 K^-1
+[PASS] F.l=2: E^T eta E = l^4 eta K^-1 eta = eta G eta
+[PASS] F.l=2: (E eta) antisymmetric (displayed coframe condition)
+[PASS] F.l=2: E E^T + Omega^2 = 0 (cross-ref A)
+[PASS] F.l=3/2: G = E eta E^T = l^4 K^-1
+[PASS] F.l=3/2: E^T eta E = l^4 eta K^-1 eta = eta G eta
+[PASS] F.l=3/2: (E eta) antisymmetric (displayed coframe condition)
+[PASS] F.l=3/2: E E^T + Omega^2 = 0 (cross-ref A)
+[PASS] F: subclass reflection form G = l^4 K^-1 = I - 2 n n^T, n = -omega_hat e_0  -- G = [[1, 0, 0, 0], [0, -1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]], n = [[0, -1, 0, 0]]
+
+=== Check B1: scaling lemma (Theta -> s Theta), jet symbols ===
+B1: jets built; verifying s-scaling identity (cancel tactics)
+[PASS] B1: R(s Theta) = s^-1 T + (lam v^2/2)(s^-5 rho E E E^T - s^-3 rho E)  -- all 16 entries cancel to zero
+[PASS] B1: det(E) = -l^8/Pf^2 (small-determinant identity)  -- det E = -l**8/(t0**2*t5**2 - 2*t0*t1*t4*t5 + 2*t0*t2*t3*t5 + t1**2*t4**2 - 2*t1*t2*t3*t4 + t2**2*t3**2)
+[PASS] B1: det(rho E E E^T) = rho^4 det(E)^3 = -l^24/Pf^10 (closed form)
+[PASS] B1: top weight coefficient nonzero: -l^24/Pf^10 != 0 as a rational function (l, Pf nonzero on the domain)  -- nonzero monomial ratio; C5 != 0 confirmed at generic samples by verify234_r1_b1frac.py
+[PASS] B1l: R(s l) = s^2 T + (lam v^2/2) rho [s^6 E E E^T - s^2 E]  -- all 16 entries cancel to zero
+[PASS] B1l: top l-weight coefficient (lam v^2/2)^4 det(rho E E E^T) = (lam v^2/2)^4 (-l^24/Pf^10) != 0
+
+=== Check C: residual at the ansatz on families ===
+[PASS] C1: constant generic Theta: kinetic term vanishes
+[PASS] C1: constant generic Theta: R = potential defect != 0
+[PASS] C2: Jacobi identity holds (all four triples)  -- {}
+[PASS] C2: non-degenerate: Pf = a*(b0 + b1*x)  -- Pf = a*(b0 + b1*x2)
+[PASS] C2: unimodular: dmu(rho Theta^{mu nu}) = 0 for all nu  -- [0, 0, 0, 0]
+[PASS] C2: R != 0 as a symbolic expression (family)
+[PASS] C2: R != 0 at all sample points (exact rationals, off-defaults)  -- points (0, 1, -2, Fraction(3, 2))
+[PASS] C2: potential defect != 0 at all sample points
+[PASS] C2: R != 0 with alternative off-default parameters
+[PASS] C3: generic perturbation: R != 0 symbolically
+[PASS] C3: R != 0 at a sample point (exact rationals)
+[PASS] CONTROL: subclass member: R = 0 exactly (item-233 consistency)
+
+=== Check D: energy comparison (Euclidean section) ===
+[FAIL] D: K_E = Theta^T Theta positive definite on random Theta  -- multiplicities [2, 2]
+[PASS] D: constant generic Theta: Delta density > 0 (exact rational)  -- Delta = 540365249/28561
+[PASS] D: non-constant Jacobi family: Delta > 0 at sample points  -- {'0': 113/288, '1': 217/512, '-2': 1129/32, '3/2': 3643/7776}
+[PASS] D: conjugated J(x): pointwise complex structure J^2 = -I
+[PASS] D: conjugated family non-degenerate: Pf = l^4 Pf(Jhat) = 16  -- Pf = 16
+[PASS] D: non-constant pointwise-subclass Theta: Delta > 0 strictly (numeric evaluation; structure: gradient-only)  -- Delta = 4.00000000000000
+[PASS] CONTROL: constant subclass member: Delta = 0 exactly
+[PASS] D: non-constant family: dE != 0 (gradient energy present)
+[PASS] CONTROL: constant Theta: dE = 0 exactly
+
+=== Check E: dressings of Phi by X-data ===
+[PASS] E1: Tr(eta Theta) = 0 on random antisymmetric Theta
+[PASS] E1: generic symbolic: Tr(eta Theta) = 0, so [X_mu,X^mu] = 0 exactly
+[PASS] E2a: c2 = -K^{22} (L's principal symbol is -K, family)
+[PASS] E2a: c2 = -K^{22} symbolically (generic Theta)
+[PASS] E2b: C2 family: rho^2 K^{22} = 1/a^2 constant along x  -- rho^2 K^22 = a**(-2)
+[PASS] E2b: C2 family: T + rho L E = 0 (proportional, condition met)
+[PASS] E2c: generic family: T + rho L E != 0 (proportionality is not an identity)
+[PASS] E2c: at the sample point T + rho L E != 0 (exact rationals)
+[PASS] E2d: generic E: E E^T not proportional to E^T E and [E, E E^T] != 0 (no polynomial-invariant cancellation)
+[PASS] CONTROL: subclass member: E E^T = I (commutes trivially)
+
+FAILURES (1):
+  - D: K_E = Theta^T Theta positive definite on random Theta
