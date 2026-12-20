@@ -1,0 +1,11 @@
+E1 / payload line 8: review L102 -> L98
+   snippet 453 chars, 2 U+2014
+   ASCII-converted snippet verbatim in the canonical payload: True
+   unconverted snippet (U+2014) absent from the payload:      True
+   the review's "from" text is a substring of the r1 payload: True
+E2 / payload line 13: review L111 -> L107
+   snippet 358 chars, 2 U+2014
+   ASCII-converted snippet verbatim in the canonical payload: True
+   unconverted snippet (U+2014) absent from the payload:      True
+   the review's "from" text is a substring of the r1 payload: True
+SNIPPET IDENTITY CHECK PASS

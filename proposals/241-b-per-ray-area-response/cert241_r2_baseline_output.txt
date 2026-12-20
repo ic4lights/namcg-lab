@@ -1,0 +1,10 @@
+compile certificate (cert241r2base): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 581 pages, 4131263 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+scratch trees removed: True
+CERT PASS
+BASELINE_OK True

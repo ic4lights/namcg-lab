@@ -1,0 +1,43 @@
+byte invariants: ASCII-only, CRLF-only, no BOM, trailing blank embedded, no double blank, no trailing ws
+PRE-build  sha1 1606883f943a316e71d06d5d755a5a904e9c1e03  3205 B  CRLF=12  lines=13
+GuardConfig: closer b'which remains open.\r\n\r\n'
+             closer_token b'which remains open.' (payload count 1); NO new label; max_inline=90
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED no-generic-completion
+CTRL-FIRED no-theorem-criterion
+CTRL-FIRED no-friedrichs-identification
+CTRL-FIRED no-sqrt-mu-tightening
+escape_survival (empty source vs payload): 70 command tokens over 26 distinct
+backslash survival: \mu \delta \operatorname \mathrm \eqref \sin \cos all present
+PRE appH sha1 817b678badc8904ef0369c732b73d6e44f8590b2  1376052 B  CRLF=7033
+anchor: count 1, byte offset 356531, appH line 2491
+PRE   sha1 817b678badc8904ef0369c732b73d6e44f8590b2  1376052 B
+INS   sha1 1606883f943a316e71d06d5d755a5a904e9c1e03  3205 B  CRLF=12
+POST  sha1 5091439242b54228f6de74d654707d81dbec3964  1379257 B
+anchor PRE line 2491, POST line 2503
+payload POST lines 2491-2502
+POST independently recomputed by slicing: identical
+POST prediction for integration: sha1 5091439242b54228f6de74d654707d81dbec3964  1379257 B  CRLF=7045  (= PRE 1376052 B + payload 3205 B)
+wrote payload_242_r1.tex  sha1 1606883f943a316e71d06d5d755a5a904e9c1e03  3205 B  CRLF=12  lines=13

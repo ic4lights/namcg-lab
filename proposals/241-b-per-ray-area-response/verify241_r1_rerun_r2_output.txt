@@ -1,0 +1,60 @@
+=== C1  conventions vs item-240 C4 n=2 closed form (appH L2434-2442) ===
+CHECK   C1 tr Q = C4 closed form (40 random n=2 data)            ok   max|diff| = 8.88e-16
+CONTROL C1-ctrl perturbed C4 coefficient must break the match    fired   max|diff| = 1.79e-02
+
+=== C2  uniform data: lattice roots, M(0) shear, M(m/n)=I (m!=0) ===
+CHECK   C2 uniform: trM(m/n)=2, M(0) shear, M(m/n)=I (m!=0), no other roots ok   
+CONTROL C2-ctrl per-ray roots must NOT lie on the uniform lattice fired   184 per-ray roots; lattice-membership = False
+
+=== C3  per-ray root structure: tr M even, +/- pairs, simple roots dim ker 1 ===
+CHECK   C3 tr M even, roots +/- paired, dim ker(M-I)=1 at simple roots ok   
+CONTROL C3-ctrl the assertion "tr M is odd" must be false        fired   trM(1.23)+trM(-1.23) = -3.91e+00 != 0
+
+=== C4  uniform Bessel sums: plane identity at n=1, limit n at n=2,3 ===
+CHECK   C4 n=1 plane identity sum_m ive(|m|,x)=1 (6 x values)    ok   
+CHECK   C4 n=2 uniform sum -> n                                  ok   2.0000000000, 2.0000000000, 2.0000000000
+CHECK   C4 n=3 uniform sum -> n                                  ok   3.0000000000, 3.0000000000, 3.0000000000
+CONTROL C4-ctrl dropping the mu=0 channel must break the plane identity fired   |sum-1| = 4.467e-02
+
+=== C5  MANDATORY uniform reduction: C(n,0) = (1/12)(1/n - n) ===
+          n=1: C=-0.0000000000  pred= 0.0000000000  diff=-1.58e-14
+          n=2: C=-0.1250000000  pred=-0.1250000000  diff=-2.66e-14
+          n=3: C=-0.2222222222  pred=-0.2222222222  diff=-1.75e-14
+CHECK   C5 C(n,0) = (1/12)(1/n-n) for n=1,2,3                    ok   
+CONTROL C5-ctrl shifting the uniform reference must break C(n,0)=0 fired   C+0.01 = 1.00e-02
+
+=== C6  twisted uniform constant C(n,a) = B2(a)/(2n) - n/12 ===
+          n=1 a=0.30: C=-0.1050000000  pred=-0.1050000000  diff=-4.03e-14
+          n=2 a=0.30: C=-0.1775000000  pred=-0.1775000000  diff= 2.93e-12
+          n=1 a=0.50: C=-0.1250000000  pred=-0.1250000000  diff=-1.02e-14
+          n=2 a=0.75: C=-0.1718750000  pred=-0.1718750000  diff= 2.76e-12
+          n=3 a=0.20: C=-0.2488888889  pred=-0.2488888889  diff= 1.40e-11
+CHECK   C6 C(n,a) at five (n,a) pairs                            ok   
+CONTROL C6-ctrl the wrong B2 (a^2+a+1/6) must break the match    fired   |C-bad pred| = 1.500e-01
+=== C7  generic per-ray data carry NO mu=0 channel; tail ratio -> 1 ===
+          trM(0)= 1.145214  mu_min=0.44884  n=2  tail ratios=0.99920,0.99944,0.99954
+          trM(0)= 1.773475  mu_min=0.99616  n=1  tail ratios=0.99962,0.99973,0.99977
+          trM(0)= 0.972477  mu_min=0.97880  n=1  tail ratios=0.99749,0.99821,0.99853
+CHECK   C7 trM(0)!=2, mu_min>0.3, (n-sum)/ive(0,x) -> 1          ok   
+CONTROL C7-ctrl "the uniform cone has no zero channel" must be false fired   uniform trM(0) = 2.000000 (=2: zero channel present)
+CONTROL C7-ctrl the generic data must show trM(0)!=2 (discriminator teeth) fired   trM(0) = 1.145214
+=== C8  generic divergence: C(X) = -sqrt(X)/sqrt(2 pi) + O(1) ===
+          X=100,200,400: C+sqrt(X/(2pi)) = -0.107875 -0.108240 -0.108173   spread=3.65e-04
+          X=100,200,400: C+sqrt(X/(2pi)) =  0.008632  0.007700  0.007204   spread=1.43e-03
+          X=100,200,400: C+sqrt(X/(2pi)) =  0.028882  0.030903  0.033387   spread=4.50e-03
+CHECK   C8 C(X)+sqrt(X/(2pi)) bounded (3 generic data sets)      ok   max spread = 4.50e-03
+CONTROL C8-ctrl the coefficient sqrt(X)/sqrt(pi) must not fit    fired   mismatch vs the wrong coefficient = 5.642
+=== C9  sub-unit-channel data: logarithmic divergence, dC/dlogX constant ===
+          mu_min=0.173445  dC/dlogX = -0.008341, -0.008343, -0.008346
+CHECK   C9 dC/dlogX constant over X=150..600                     ok   spread = 5.89e-06
+CONTROL C9-ctrl the generic (mu_min>1) data must NOT be log-divergent fired   generic dC/dlogX = -3.524404 (sqrt regime)
+=== C10 convergent subclass: sigma=0 dilation family, C finite, C ~ -kappa d^2 ===
+          d=0.200: mu_min=0.006365  C(100)=-0.00316242  C(400)=-0.00316242  |diff|=2.4e-14  C/d^2=-0.079060
+          d=0.100: mu_min=0.001592  C(100)=-0.00079450  C(400)=-0.00079450  |diff|=1.3e-14  C/d^2=-0.079450
+          d=0.050: mu_min=0.000398  C(100)=-0.00019886  C(400)=-0.00019886  |diff|=2.5e-14  C/d^2=-0.079546
+          d=0.020: mu_min=0.000064  C(100)=-0.00003183  C(400)=-0.00003183  |diff|=1.0e-14  C/d^2=-0.079572
+CHECK   C10 sigma=0 family converges in X and C/d^2 constant     ok   C/d^2 spread = 5.12e-04
+CONTROL C10-ctrl the sigma=0 family must NOT diverge like sqrt(X) fired   C(400) = -0.00003183 vs -sqrt(400/(2pi)) = -7.978846
+
+12/12 checks passed;  11/11 positive controls fired
+ALL CHECKS PASSED / ALL CONTROLS FIRED

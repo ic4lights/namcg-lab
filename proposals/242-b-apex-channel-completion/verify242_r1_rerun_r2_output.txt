@@ -1,0 +1,91 @@
+======================================================================================
+V1  closed form for tr M, n=1, sigma=0, tau=(1+d,1-d)
+======================================================================================
+CHECK   V1 closed form == matrix product, 60 seeded draws          ok  max 1.78e-15
+CONTROL V1-ctrl the d=0 coefficient form must fail for d>0         fired  max 6.369e-01
+
+======================================================================================
+V2  root set = {m +- delta},  sin(pi delta) = d^2/sqrt(4+d^4)
+======================================================================================
+CHECK   V2 certified root set == {m +- delta}, 8 values of d, R=30 ok  max 2.13e-14
+CONTROL V2-ctrl a delta shifted by 0.004 must fail to match        fired  4.000e-03
+CONTROL V2-ctrl the unshifted lattice must fail to match           fired  min root 0.014314
+
+======================================================================================
+V3  C_ray(d) = B_2(delta)/2 - 1/12
+======================================================================================
+    d=0.600  C_scan=-0.026737564664  B2/2-1/12=-0.026737564664  diff=-2.19e-14
+    d=0.500  C_scan=-0.019008288346  B2/2-1/12=-0.019008288346  diff=1.22e-14
+    d=0.400  C_scan=-0.012382485665  B2/2-1/12=-0.012382485665  diff=-1.73e-14
+    d=0.300  C_scan=-0.007054694553  B2/2-1/12=-0.007054694553  diff=-1.89e-14
+    d=0.200  C_scan=-0.003162415716  B2/2-1/12=-0.003162415716  diff=-6.30e-15
+    d=0.100  C_scan=-0.000794501590  B2/2-1/12=-0.000794501590  diff=-1.20e-14
+    d=0.050  C_scan=-0.000198864418  B2/2-1/12=-0.000198864418  diff=-1.81e-14
+CHECK   V3 C_ray = B_2(delta)/2 - 1/12, 7 values of d              ok  max 2.19e-14
+CONTROL V3-ctrl adding 0.01 must fail                              fired  1.000e-02
+CONTROL V3-ctrl the uniform value 0 must fail for d>0              fired  |C| = 7.055e-03
+
+======================================================================================
+V4  uniform reduction and the item-241 targets
+======================================================================================
+CHECK   V4 plane identity sum_m e^{-x}I_{|m|}(x) = 1               ok  
+CHECK   V4 C(n,0) = (1/12)(1/n-n), n=1,2,3                         ok  
+CHECK   V4 C(n,a) = B_2(a)/(2n) - n/12 at three (n,a)              ok  
+CONTROL V4-ctrl a shifted reference must break C(1,0)=0            fired  shifted reference
+
+======================================================================================
+V5  n=2 sector structure
+======================================================================================
+CHECK   V5 root set = two shifted lattices (integers+-dp, halves+-et) ok  max 1.07e-14 (n=120)
+CHECK   V5 both sector shifts in closed form, 6 values of d        ok  max 4.22e-15
+CONTROL V5-ctrl the n=1 shift must not give the half-integer sector shift fired  |diff| = 0.0826
+
+======================================================================================
+V6  n=2: C_ray finite, X-independent, reduces to the uniform value
+======================================================================================
+CHECK   V6 X-independence at d=0.2                                 ok  C(100)=-0.126109214 C(600)=-0.126109214 diff 1.08e-13
+CHECK   V6 X-independence at d=0.1                                 ok  C(100)=-0.125286211 C(600)=-0.125286211 diff 3.59e-14
+CHECK   V6 deviation scales as d^2 with C -> (1/12)(1/n-n) as d->0 ok  ratios 3.88,3.97; dev(0.05)=-7.211e-05
+CONTROL V6-ctrl the uniform value must not equal C_ray at d>0      fired  |dev(0.2)| = 1.109e-03
+
+======================================================================================
+V7  zero-channel criterion: root below the first lattice point <=> tr M(0) > 2
+======================================================================================
+    n=1 dilation d=0.3     trM(0)-2 = +0.008901   mu_1 = 0.014314   zero-cell half-width 0.5000  split=True  predicted=True
+    n=1 dilation d=0.1     trM(0)-2 = +0.000101   mu_1 = 0.001592   zero-cell half-width 0.5000  split=True  predicted=True
+    n=2 dilation d=0.2     trM(0)-2 = +0.006669   mu_1 = 0.006365   zero-cell half-width 0.2500  split=True  predicted=True
+    n=1 item241-C9         trM(0)-2 = +1.324357   mu_1 = 0.173445   zero-cell half-width 0.5000  split=True  predicted=True
+    n=2 generic G1         trM(0)-2 = -0.199157   mu_1 = 0.472574   zero-cell half-width 0.2500  split=False  predicted=False
+    n=1 generic            trM(0)-2 = -0.226525   mu_1 = 0.996156   zero-cell half-width 0.5000  split=False  predicted=False
+    n=3 generic            trM(0)-2 = -0.111575   mu_1 = 0.323674   zero-cell half-width 0.1667  split=False  predicted=False
+CHECK   V7 criterion holds on all 7 families                       ok  
+CONTROL V7-ctrl the inverted criterion must fail on at least one family fired  inverted criterion
+
+======================================================================================
+V8  apex form-domain selection on (0,1)
+======================================================================================
+    mu=0.20  regular r^{1/2+mu}   energy(0,1] = 1.258135e+00
+    mu=0.20  singular r^{1/2-mu}  energy(0,1] = 1.787837e+04
+CHECK   V8 mu=0.20 regular branch has finite energy                ok  1.258e+00
+CHECK   V8 mu=0.20 singular branch has infinite energy             ok  1.788e+04
+    mu=0.40  regular r^{1/2+mu}   energy(0,1] = 1.012521e+00
+    mu=0.40  singular r^{1/2-mu}  energy(0,1] = 3.140426e+06
+CHECK   V8 mu=0.40 regular branch has finite energy                ok  1.013e+00
+CHECK   V8 mu=0.40 singular branch has infinite energy             ok  3.140e+06
+    mu=0.60  regular r^{1/2+mu}   energy(0,1] = 1.008333e+00
+    mu=0.60  singular r^{1/2-mu}  energy(0,1] = 4.976418e+09
+CHECK   V8 mu=0.60 regular branch has finite energy                ok  1.008e+00
+CHECK   V8 mu=0.60 singular branch has infinite energy             ok  4.976e+09
+    mu=0.80  regular r^{1/2+mu}   energy(0,1] = 1.056250e+00
+    mu=0.80  singular r^{1/2-mu}  energy(0,1] = 7.098281e+13
+CHECK   V8 mu=0.80 regular branch has finite energy                ok  1.056e+00
+CHECK   V8 mu=0.80 singular branch has infinite energy             ok  7.098e+13
+    mu=0.99  regular r^{1/2+mu}   energy(0,1] = 1.121263e+00
+    mu=0.99  singular r^{1/2-mu}  energy(0,1] = 2.076358e+17
+CHECK   V8 mu=0.99 regular branch has finite energy                ok  1.121e+00
+CHECK   V8 mu=0.99 singular branch has infinite energy             ok  2.076e+17
+CHECK   V8 mu=0: the log branch is excluded too                    ok  8.552e+03
+CONTROL V8-ctrl the energy test must flag a known-divergent branch fired  u=r^-0.4 energy = 5.024e+15
+
+23/23 checks passed;  10/10 positive controls fired
+ALL CHECKS PASSED / ALL CONTROLS FIRED

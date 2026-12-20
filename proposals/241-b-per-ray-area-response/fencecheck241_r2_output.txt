@@ -1,0 +1,5 @@
+fence    3749 B  sha1 0f092859415ce92afa0ba7b57c5e3350698ee433  lines=15
+payload  3751 B  sha1 f931ab126fc05a44e9ec43facdb4ba52d43768be  lines=16
+fence + embedded trailing blank line == canonical payload : True
+payload ends with exactly one blank line (\r\n\r\n): True
+FENCE CHECK PASS

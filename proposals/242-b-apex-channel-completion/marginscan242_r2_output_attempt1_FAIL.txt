@@ -1,0 +1,14 @@
+preamble from C:\Users\redgi\AppData\Local\Temp\margin241r1\margin241.tex (2824 B, up to \begin{document})
+scratch directory: C:\Users\redgi\AppData\Local\Temp\margin242r2__sy18xtp
+r1 payload  sha1 1606883f943a316e71d06d5d755a5a904e9c1e03  3205 B  CRLF=12
+Traceback (most recent call last):
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\242-b-apex-channel-completion\marginscan242_r2.py", line 77, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\242-b-apex-channel-completion\marginscan242_r2.py", line 68, in main
+    worst = max(worst, max(scan(d, tag, payload) or [0.0]))
+                           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\242-b-apex-channel-completion\marginscan242_r2.py", line 42, in scan
+    assert rcs == [0, 0], 'pdflatex failed for %s: %s' % (tag, rcs)
+           ^^^^^^^^^^^^^
+AssertionError: pdflatex failed for r1: [1, 1]

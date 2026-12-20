@@ -1,0 +1,19 @@
+payload  sha1 918acc9a77857d4805090adc4e286ef8f680a193  3441 B  CRLF=12
+spliced the fence into proposal-r2.md (marker consumed); 40930 B -> 44363 B
+PASS   F1a exactly one ```latex fence in proposal-r2.md  -- found 1
+PASS   F1b fence == payload byte-for-byte after LF->CRLF  -- fence 3441 B vs payload 3441 B; sha1 918acc9a77857d48 vs 918acc9a77857d48
+PASS   F1c fence inner ends with a blank line (splice convention)  -- 'ains open.\n\n'
+PASS   CTRL F1-ctrl a one-byte mutation of the payload breaks F1b
+PASS   CTRL F1-ctrl the r1 payload does NOT match the r2 fence
+PASS   CTRL F1-ctrl a truncated fence breaks F1b
+PASS   CTRL F1-ctrl dropping the embedded blank line breaks the byte identity
+PASS   F2a exactly one ```latex fence in review-r1.md  -- found 1
+PASS   F2b review fence == snippet_242_r2.txt byte-for-byte  -- 419 B vs 419 B
+PASS   F2c the snippet occurs exactly once inside the payload  -- count 1
+PASS   F2d the snippet is pure ASCII, no CR, no trailing newline
+PASS   F2e the r1 kinetic-only sentence is absent from the r2 payload  -- absent in r2: True ; present in r1: True
+PASS   CTRL F2-ctrl a one-byte mutation of the snippet breaks F2c
+PASS   CTRL F2-ctrl the review fence is not the r1 sentence
+
+14 passed, 0 failed
+FENCE IDENTITY PASS

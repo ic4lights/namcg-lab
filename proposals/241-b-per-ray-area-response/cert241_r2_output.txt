@@ -1,0 +1,27 @@
+PRE  b6bc2d8609eecbc1cd56d53b46c5e6b822e862c8  1372301 B
+PAY  f931ab126fc05a44e9ec43facdb4ba52d43768be  3751 B
+POST 817b678badc8904ef0369c732b73d6e44f8590b2  1376052 B  CRLF=7033
+scratch root: C:\Users\redgi\AppData\Local\Temp\cert241r2_q956leof
+compile certificate (cert241r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+817b678badc8904ef0369c732b73d6e44f8590b2 chapters/appH-microscopic-proofs.tex (1376052 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 583 pages, 4138689 bytes
+probe 'The per-ray heat-trace constant is not the Bessel sum over the certified roots': 1
+probe 'When the certified roots carry no channel near the bottom of the spectrum': 1
+probe 'the three data sets checked have': 1
+probe 'and positive-root sum equal to the uniform sum minus its': 1
+probe 'Where the data do carry a channel close to': 1
+probe 'the sub-family checked has': 1
+probe 'each to 1.5': 1
+probe 'The evidence indicates that the obstruction belongs to the representation': 1
+probe 'as the missing ingredient, which the trace condition does not capture': 1
+probe 'On the sub-family': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+CERT_OK True
+rc=0

@@ -1,0 +1,98 @@
+============================================================================================
+W1  cone form on the REGULAR branch R = r^mu  (analytic value mu; 0 at mu=0)
+============================================================================================
+     mu      G(eps=1e-10)        mu(1-eps^{2mu})        diff          G at eps=1e-300    mu
+    0.00   0.000000000000e+00   0.000000000000e+00   +0.00e+00   0.000000000000e+00   0.00
+    0.05   4.500000000000e-02   4.500000000000e-02   +4.97e-15   5.000000000497e-02   0.05
+    0.10   9.900000000004e-02   9.900000000000e-02   +4.37e-14   1.000000000398e-01   0.10
+    0.20   1.999800000004e-01   1.999800000000e-01   +3.53e-13   2.000000003181e-01   0.20
+    0.30   2.999997000012e-01   2.999997000000e-01   +1.19e-12   3.000000010736e-01   0.30
+    0.40   3.999999960028e-01   3.999999960000e-01   +2.83e-12   4.000000025449e-01   0.40
+    0.49   4.899999999275e-01   4.899999999223e-01   +5.20e-12   4.900000046782e-01   0.49
+    0.50   4.999999999555e-01   4.999999999500e-01   +5.52e-12   5.000000049705e-01   0.50
+    0.51   5.099999999737e-01   5.099999999678e-01   +5.86e-12   5.100000052748e-01   0.51
+    0.60   6.000000000089e-01   5.999999999994e-01   +9.54e-12   6.000000085891e-01   0.60
+    0.70   7.000000000151e-01   7.000000000000e-01   +1.52e-11   7.000000136391e-01   0.70
+    0.80   8.000000000226e-01   8.000000000000e-01   +2.26e-11   8.000000203593e-01   0.80
+    0.90   9.000000000322e-01   9.000000000000e-01   +3.22e-11   9.000000289881e-01   0.90
+    0.99   9.900000000429e-01   9.900000000000e-01   +4.29e-11   9.900000385832e-01   0.99
+CHECK   W1 regular branch: G = mu(1-eps^{2mu}) exactly, and G -> mu as eps->0 (14 values incl. 0.5) ok  max|diff| truncated = 4.29e-11, limit = 3.86e-08
+CONTROL W1-ctrl a wrong analytic value must break the match          fired  mu=0.5 vs 0.75
+CONTROL W1b-ctrl the untruncated value mu must not match the eps=1e-10 measurement fired  G(0.05) = 0.045000 vs untruncated 0.05
+CHECK   W1b kinetic-only regular branch diverges as mu->0 (the r1 gap) ok  K(mu=1e-6) = 5.7564 vs analytic (1/4)ln(1/eps) = 5.7565
+
+============================================================================================
+W2  cone form on the SINGULAR branch R = r^-mu  (infinite for every mu in (0,1))
+============================================================================================
+     mu        G(eps=1e-10)      analytic mu(eps^-2mu - 1)      rel
+    0.05   4.500000e-01   4.500000e-01   1.10e-13
+    0.10   9.900000e+00   9.900000e+00   4.42e-13
+    0.20   1.999800e+03   1.999800e+03   1.77e-12
+    0.30   2.999997e+05   2.999997e+05   3.98e-12
+    0.40   4.000000e+07   4.000000e+07   7.07e-12
+    0.49   3.091691e+09   3.091691e+09   1.06e-11
+    0.50   5.000000e+09   5.000000e+09   1.10e-11
+    0.51   8.082955e+09   8.082955e+09   1.15e-11
+    0.60   6.000000e+11   6.000000e+11   1.59e-11
+    0.70   7.000000e+13   7.000000e+13   2.16e-11
+    0.80   8.000000e+15   8.000000e+15   2.83e-11
+    0.90   9.000000e+17   9.000000e+17   3.58e-11
+    0.99   6.246478e+19   6.246478e+19   4.33e-11
+    divergence trend at mu=0.05: 7.5594e-02  4.5000e-01  4.9995e+02
+    divergence trend at mu=0.5: 4.9995e+03  5.0000e+09  5.0000e+39
+    divergence trend at mu=0.99: 8.2345e+07  6.2465e+19  1.5690e+79
+CHECK   W2 singular branch: G = mu(eps^-2mu - 1) exactly, growing without bound as eps->0 for every mu in (0,1) including 1/2 ok  max rel = 4.33e-11
+CHECK   W2b the mu=1/2 singular branch diverges (the r1 blind spot)  ok  G(0.5) = 5.000000e+09
+CONTROL W2-ctrl a wrong growth law (exponent halved) must break the match fired  correct 5.000e+09 vs halved-exponent 5.000e+04
+
+============================================================================================
+W3  cone form on the LOG branch R = log r at mu=0  (infinite)
+============================================================================================
+     eps         G(log branch)      ln(1/eps)         diff
+    1e-04   9.210340371976e+00   9.210340371976e+00   -1.78e-15
+    1e-10   2.302585092994e+01   2.302585092994e+01   +0.00e+00
+    1e-40   9.210340371976e+01   9.210340371976e+01   +0.00e+00
+    1e-100   2.302585092994e+02   2.302585092994e+02   +0.00e+00
+CHECK   W3 log branch: G = ln(1/eps) exactly, growing without bound as eps->0 ok  max|diff| = 1.78e-15; G(1e-100) = 230.3
+CONTROL W3-ctrl a factor-of-2 log-branch value must break the match  fired  measured 230.2585 vs half 115.1293
+
+============================================================================================
+W4  TEETH: the kinetic-only test (the r1 formulation) is FALSE at mu=1/2
+============================================================================================
+    kinetic-only K for u = r^(1/2-mu) = r^0 = 1 at mu=0.5 : 0.000000e+00
+CHECK   W4 the r1 kinetic-only test gives EXACTLY 0 for the singular branch at mu=1/2 ok  K = 0.00e+00  (u is constant, so |u'|^2 = 0 identically)
+CHECK   W4b the corrected cone form nevertheless diverges there      ok  G = 5.000000e+09
+CONTROL W4-ctrl the claim "corrected form finite at mu=1/2" must be refuted fired  corrected G(0.5) = 5.000e+09 >> 0
+CONTROL W4-ctrl the r1 V8 grid omits 0.5 (which is why r1 passed)    fired  r1 grid = [0.2, 0.4, 0.6, 0.8, 0.99]
+
+============================================================================================
+W5  TEETH: the kinetic-only test cannot select at mu=0
+============================================================================================
+     eps         K(regular, kinetic only)   (1/4)ln(1/eps)      G(corrected, mu=0)
+    1e-04   2.302584973022e+00   2.302585092994e+00   0.00e+00
+    1e-10   5.756461637269e+00   5.756462732485e+00   0.00e+00
+    1e-40   2.302583064339e+01   2.302585092994e+01   0.00e+00
+    1e-100   5.756449708018e+01   5.756462732485e+01   0.00e+00
+CHECK   W5 kinetic-only K matches (1/4)ln(1/eps) and diverges as eps->0 (r1 incomplete) ok  max rel diff = 2.26e-06; K(1e-100) = 57.56
+CHECK   W5b the corrected form gives 0 for the regular branch at mu=0 (Hardy cancellation) ok  G = 0.00e+00
+CHECK   W5c the corrected form excludes the log branch at mu=0       ok  log branch infinite
+CONTROL W5-ctrl a nonzero regular-branch value at mu=0 would contradict Hardy cancellation fired  true value 0, control value 0.5
+
+============================================================================================
+W6  the two recorded forms agree (trial-family F[g] == cone form G[R])
+============================================================================================
+CHECK   W6 F[g] == G[R] on the regular branch, 13 values of mu       ok  max|diff| = 0.00e+00
+CONTROL W6-ctrl a factor-of-2 error in one form must break the agreement fired  F = 0.300000, 2G = 0.599999
+
+============================================================================================
+W7  payload byte guards (MAJOR 1 and MINOR 6)
+============================================================================================
+CHECK   W7a the r1 kinetic-only sentence is gone                     ok  
+CHECK   W7b the corrected snippet is present byte-for-byte           ok  419 B
+CHECK   W7c MINOR 6: no "derived ... two sectors at n=2"             ok  
+CHECK   W7d MINOR 6: "checked for the two sectors at" present        ok  
+CHECK   W7e the r1 regression guards still hold on the r2 payload    ok  
+CONTROL W7f-ctrl the old sentence must be findable in the r1 payload fired  
+
+16/16 checks passed;  9/9 positive controls fired
+ALL CHECKS PASSED / ALL CONTROLS FIRED

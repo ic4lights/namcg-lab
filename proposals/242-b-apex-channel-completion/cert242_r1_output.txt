@@ -1,0 +1,28 @@
+PRE  817b678badc8904ef0369c732b73d6e44f8590b2  1376052 B
+PAY  1606883f943a316e71d06d5d755a5a904e9c1e03  3205 B
+POST 5091439242b54228f6de74d654707d81dbec3964  1379257 B  CRLF=7045
+scratch root: C:\Users\redgi\AppData\Local\Temp\cert242r1_62d0beay
+compile certificate (cert242r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+5091439242b54228f6de74d654707d81dbec3964 chapters/appH-microscopic-proofs.tex (1379257 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 583 pages, 4144193 bytes
+probe 'The apex radial contribution is form-selected': 1
+probe 'shifted lattices': 2
+probe 'no self-adjoint extension at the apex is free': 1
+probe 'the representation already uses the selected branch': 1
+probe 'the certified roots are exactly': 1
+probe 'the twisted lattice': 1
+probe 'which converges': 4
+probe 'on the half-integer sector': 1
+probe 'independent of the truncation to within': 1
+probe 'occupies the zero cell': 1
+probe 'is not proved in general': 1
+probe 'they add no closure to the missing step of Problem': 2
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+CERT_OK True

@@ -1,0 +1,57 @@
+R1 payload (frozen source)  sha1 1606883f943a316e71d06d5d755a5a904e9c1e03  3205 B  CRLF=12
+corrected snippet  419 B  sha1 636e914b648c2c1fb71d50a98cf9b6fa66ae350c  (re-extracted from review-r1.md)
+snippet encoding: pure ASCII, no CR, no trailing newline -> NO conversion needed
+  applied E1/MAJOR1-apex-dichotomy         +210 B  (cumulative +210 B)
+  applied E2/MINOR1-form-domain             +18 B  (cumulative +228 B)
+  applied E3/MINOR6-n2-honesty               +8 B  (cumulative +236 B)
+edits: 3 applied, net +236 B, expected 3441 B, got 3441 B
+byte invariants: ASCII-only, CRLF-only, no BOM, trailing blank embedded, no double blank, no trailing ws
+PRE-build  sha1 918acc9a77857d4805090adc4e286ef8f680a193  3441 B  CRLF=12  lines=13
+GuardConfig: closer b'which remains open.\r\n\r\n'
+             closer_token b'which remains open.' (payload count 1); NO new label; max_inline=90
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED no-generic-completion
+CTRL-FIRED no-theorem-criterion
+CTRL-FIRED no-friedrichs-identification
+CTRL-FIRED no-sqrt-mu-tightening
+CTRL-FIRED no-kinetic-only-test
+CTRL-FIRED no-derived-for-n2
+escape_survival r1 -> r2 (cmd: src, payload, delta):
+    \lambda        (0, 1, 1)
+    \mu            (15, 20, 5)
+expected deltas from the 3 raw-byte edits: {'\\lambda': 1, '\\mu': 5}
+escape_survival total: 76 command tokens over 27 distinct
+PRE appH sha1 817b678badc8904ef0369c732b73d6e44f8590b2  1376052 B  CRLF=7033
+anchor: count 1, byte offset 356531, appH line 2491
+PRE   sha1 817b678badc8904ef0369c732b73d6e44f8590b2  1376052 B
+INS   sha1 918acc9a77857d4805090adc4e286ef8f680a193  3441 B  CRLF=12
+POST  sha1 f0d6b98e7e0618f5b42179f0f29d88ea112405c5  1379493 B
+anchor PRE line 2491, POST line 2503
+payload POST lines 2491-2502
+POST independently recomputed by slicing: identical
+POST prediction for integration: sha1 f0d6b98e7e0618f5b42179f0f29d88ea112405c5  1379493 B  CRLF=7045  (= PRE 1376052 B + payload 3441 B)
+NOTE: these POST pins are the r2-payload prediction; the integrator must
+      recompute them live at splice time against the current tree.
+wrote payload_242_r2_canonical.tex  sha1 918acc9a77857d4805090adc4e286ef8f680a193  3441 B  CRLF=12  lines=13

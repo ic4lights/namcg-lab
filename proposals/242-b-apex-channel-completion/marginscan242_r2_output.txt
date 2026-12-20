@@ -1,0 +1,11 @@
+preamble from C:\Users\redgi\AppData\Local\Temp\margin241r1\margin241.tex (2824 B, up to \begin{document}; \emergencystretch and \setstretch present)
+scratch directory: C:\Users\redgi\AppData\Local\Temp\margin242r2_81otzhcg
+r1 payload  sha1 1606883f943a316e71d06d5d755a5a904e9c1e03  3205 B  CRLF=12
+  r1  Overfull: total 0, > 2.0 pt: 0, max 0.000 pt | Underfull: 0, max 0.000 pt
+      CTRL-r1 scanner sees an injected overfull box: FIRED (1 box(es), max 272.625 pt, rc=0)
+r2 payload  sha1 918acc9a77857d4805090adc4e286ef8f680a193  3441 B  CRLF=12
+  r2  Overfull: total 0, > 2.0 pt: 0, max 0.000 pt | Underfull: 0, max 0.000 pt
+      CTRL-r2 scanner sees an injected overfull box: FIRED (1 box(es), max 272.625 pt, rc=0)
+MARGIN SCAN PASS (no Overfull \hbox above 2.0 pt; worst observed 0.000 pt)
+SCRATCH C:\Users\redgi\AppData\Local\Temp\margin242r2_81otzhcg
+scratch tree removed: C:\Users\redgi\AppData\Local\Temp\margin242r2_81otzhcg -> exists False

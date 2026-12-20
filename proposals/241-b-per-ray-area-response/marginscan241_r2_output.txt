@@ -1,0 +1,9 @@
+payload payload_241_r2_canonical.tex  sha1 f931ab126fc05a44e9ec43facdb4ba52d43768be  3751 B
+preamble from C:\Users\redgi\AppData\Local\Temp\margin241r1\margin241.tex (2824 B, up to \begin{document})
+scratch directory: C:\Users\redgi\AppData\Local\Temp\margin241r2__7ulgawa
+pdflatex rc = [0, 0]
+Overfull \hbox: 0, max 0.000 pt, > 2.0 pt: 0
+Underfull \hbox: 0, max 0.000 pt
+undefined references: 0
+SCRATCH C:\Users\redgi\AppData\Local\Temp\margin241r2__7ulgawa  (left in place for author cleanup)
+MARGIN SCAN PASS (no Overfull \hbox above 2.0 pt)

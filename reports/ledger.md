@@ -7908,3 +7908,341 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   splice239_r2.py, verify239_r2_post.py, integrator backup
   scratch/integrator-backup/239/appH-pre239.tex (PRE pin). Uncommitted for the author.
 - Erratum (line drift, recorded by the post-239 pathfinder diff-update and re-verified by the orchestrator against the live tree): the appH line numbers cited above that sit BELOW the item-239 payload shift +29 in the current tree. Post-239 values: the anchor paragraph L2402; the tensor-block source-deformation record L2459-2464; the coefficient relation L2474-2478; the first-order area response L2883-2887; the ass:emergent-op ''assumed, not derived'' sentence L5252-5254; the Problem-F discharge sentence L5258-5261; the undelivered coframe identification L5317-5321. Payload convention: the 29 inserted lines are 28 content lines (L2373-2400) + the trailing blank L2401. Above the insert and unchanged: Problem A missing step L2190-2197, Problem B status L2202-2205, Problem B missing step L2225-2234, the item-238 non-treatment record L2365-2371. The frontier post239_repin record carries both numberings; ch17 unchanged (76e2d8bf.../39,763 B).
+## 240 - B.nonblock-h2-per-ray-nonuniform-data (Problem B) - 2026-12-18
+- Item: proposals/240-b-per-ray-nonuniform-data/ (Problem B; head of the chain-3 surviving band
+  per the post-239 frontier, dispatched with the rule-1 limitation carried honestly: the per-ray
+  class is the non-equivariant class the symmetries do NOT impose; attacks the transmission-data
+  family beyond the item-235 uniform no-go class).
+- Result: ACCEPT at ordinal 155. POSITIVE BOUNDED SUBLemma + class-scope record correction (not a
+  closure). Derived (model-internal; exact hypotheses: flat cone of total angle 2 pi n, scalar
+  field without matrix fibre, Wronskian-conserving ray-dependent jump family tau_j>0, sigma_j
+  real, rays chi_j = j pi, ell = pi): C1 the per-ray monodromy trace condition tr M(mu) = 2 with
+  M = (PJ_{2n-1})...(PJ_0) in SL(2,R), equivalent to single-valuedness; C2 the uniform sub-case
+  recovers the integrated classification (M = (PJ)^{2n}, tr M = 2 T_{2n}(T/2), free lattice
+  mu in (1/n)Z); C3 the conjugacy M_JP = P^{-1} M_PJ P (spectrum insensitive to per-factor
+  order) and formal word-reversal trace sensitivity; C4 the period-n reduction M = Q^2,
+  (tr Q)^2 = 4, n=1 recovery T = +/-2 and the n=2 closed form; C5 the lift analysis: Bloch-shift
+  lifts k=0 have the uniform invariants, the unique order-two lift (n odd) has the period-n
+  invariants, the per-ray data form the non-equivariant class - the symmetries do NOT impose
+  non-uniform data. C5 and the C7 record correction are scoped class statements, NOT no-go
+  theorems. C7: the "actually impose" wording existed only in frontier/proposal records (no
+  integrated-text discrepancy). C8 unresolved: 4D gluing identification, the per-ray
+  area-response coefficient, stationarity. RULE-1: no stationarity (T1) claim; results hold for
+  every n >= 1 (no even-ray restriction needed). Problem B remains OPEN / CRITICAL PATH /
+  PROGRAMME CONDITIONAL; the Chapter 17 gating is honored (a derivation of B invoking
+  ass:dictionary is DERIVED only after Problem A). Rounds: r1 gatekeeper ACCEPT WITH REQUIRED
+  REVISIONS (OPEN 0/3; 3 major WORDING findings with exact corrected snippets; minors 3-5
+  researcher-decision); r2 gatekeeper ACCEPT | none | none | improving | 0/0 - ZERO findings;
+  all ten r1 findings closed (Major 1 via the review-sanctioned clarifying conjugacy variant,
+  Majors 2-3 verbatim; Minors 1-2 script comments fixed, 3-4 adopted, 5 corrected in the r2
+  record; Observation 1 author-directed pre-existing, Observation 2 pointers corrected live).
+- Verification: verify240_r1.py 39 checks + 11 controls ALL GREEN (output byte-identical across
+  the r1 and r2 re-runs: 2935508d.../7,731 B); gatekeeper r1 independent re-derivation: C1-C6
+  fully sound + pack re-run (scratch/gk240/gk_verify240.py, gk_verify240b.py); gatekeeper r2
+  (zero findings): independent line-level diff (exactly the four payload edits + the embedded
+  trailing blank), no-new-physics re-derivations (conjugacy residual 1.11e-16; formal
+  factor-order reversal symbolic difference nonzero vs physical reversal trace-preserving;
+  Frobenius residual 0; even/odd-j parity vs the covering convention; live mirrors at the
+  classification and R_pi passages; lift number theory brute-forced n=1..8), verify pack re-run
+  byte-identical, guards CLEAN + 24/24 controls, orchestrator reviewcheck240_r2 PASS, payload_kit
+  selftest PASS (23 controls), splice independently recomputed == the recorded POST. Payload
+  guards CLEAN with 24 positive controls (two-closer accommodation with the std-closer-absent
+  prohibition; escape-tail configured minding the ledger ## 235 false-positive class);
+  out-of-repo compile certificate PASS (rc [0,0,0,0]; 0 undefined; 0 overfull, max 0.000pt
+  baseline-equal; 581 pages = 579 + 2; probes x3 including the corrected Finding-3 text;
+  throwaway git diff --check rc=0 with the trailing-space control FIRED); margin scan zero
+  Overfull/Underfull (minimal document). Periodic full scan not due (discharged at 153; next
+  158); 3(c)/(d) not triggered (r2 wording-only; no definition/assumption/scope/status change).
+- Findings: r1 - none blocking; 3 major wording (Finding 1: "(JP)^{2n}" vs "(PJ)^{2n}" matrix
+  identity for uniform data - corrected; Finding 2: the reversal sentence conflated physical
+  reversal (M -> M^{-1}, trace-preserving in SL(2)) with formal factor-order reversal
+  (trace-sensitive) - corrected; Finding 3: "the 2n rays fall in pairs over the two sides of
+  the slice" - parity and placement corrected to the transverse-chart halves) + 3 optional
+  minors (roots/mu^2 tightening; "rotation along Sigma" -> the (x^3,x^4)-plane rotation mirror;
+  sigma<0 restored to the registered no-go class) + 2 observations (item-235 L2252-2253 "P the
+  transfer matrix" wording - pre-existing, author-directed future fix; pointer precision).
+  r2 - NONE. Transparency: the orchestrator's first reviewcheck run produced 8 FAILs, all bugs
+  in the check script itself (including raw-string \r\n literals - the item-144 class); the
+  diagnostic isolated the +2 B embedded-blank-line convention step; the pack was never
+  defective. The integrator dispatch contained an anchor-quote transposition (closure.)} vs
+  closure).}); the integrator fail-closed, used the proposal-named anchor, and the outcome is
+  proven by POST == record copy. The integrator's first run hit an infrastructure API error
+  after the splice+build completed; the resume finished verification read-only with no
+  contradiction.
+- Disposition: integrate as-is (r2 certified: "byte-as-pinned, with no further edits"). Splice
+  accounting: PRE 681437c7bbeba54084fc1aef3b8ba6770a17d022 (1,367,249 B, 6,944 CRLF pairs) +
+  payload 9e60554611f343c91b3d51ba8162cab6d98d0eb6 (5,052 B, 73 CRLF pairs, trailing blank
+  line EMBEDDED per the directed item-239 lineage convention; POST = PRE + len(file))
+  insert-only before the anchor = POST b6bc2d8609eecbc1cd56d53b46c5e6b822e862c8 (1,372,301 B,
+  7,017 CRLF pairs); payload at working-tree L2402-2474; the anchor paragraph (Which first law
+  is established, conditional; not closure) moved L2402 to L2475; prefix (347,728 B) and suffix
+  byte-identical; +73 lines / 0 deletions; the four documented edits plus the embedded blank
+  are the only changes (line-level diff); item-237/238/239 payload blocks intact within the
+  byte-identical prefix; Problem B label lines byte-identical; build_check PASS (581 pages,
+  0 overfull max 0.00pt, 0 undefined refs/citations, tracked PDF restored unchanged,
+  git diff --check clean); labels UNCHANGED. The author committed the integration batch as
+  d1a0ba2c (2026-12-18 23:57:32 -0500); the tree was clean at postconfirm. Independent
+  postconfirm: FULL RECONSTRUCTION live == PRE[:i] + canonical + PRE[i:] verified (22/23
+  checks OK; the HEAD guard fired on the author commit and was investigated - author action,
+  not an agent git write).
+- Routing: frontier edge B.nonblock-h2-per-ray-nonuniform-data consumed (do not re-dispatch);
+  the C7 frontier-record correction ("actually impose" wording) rides the post-240 pathfinder
+  diff-update. Ranked avenues after 240 (gatekeeper-confirmed, r2 review): (1) the per-ray
+  area-response computation on the now-certified T2 spectral input (roots of tr M = 2; n=2
+  closed form) - the derivation-first positive-aimed next package; (2) identification of the
+  NAMCG doubling-gluing transmission data in non-equivariant directions (closes the class scope
+  at theory level; connects to the Problem F map); (3) root analysis of tr Q = +/-2 beyond n=2
+  (scout KLP/Vertman-type caution applies; no claim made); (4) the upstream gates - Problem A
+  (wholly AUTHOR-PARKED on the routable side) and the Problem F map gate B's DERIVED status
+  regardless. Chain-3 surviving band after consumption: pstar-positivity (10), kx-family (12),
+  nonradial-F (12), squashed-cone (16). Pathfinder diff-update dispatched for the post-240
+  frontier; SME scout due on the cadence after ordinal 155.
+- Bookkeeping: accepted counter 12 to 13 (ordinals 143-155). Records: proposal-r1.md
+  201e6b42... (32,920 B, byte-immutable), review-r1.md e1cb1774... (29,468 B), proposal-r2.md
+  9c554e7e... (38,370 B), review-r2.md 44b1e723... (19,238 B, extracted verbatim - the
+  verdict-bearing-block pattern), verify240_r1.py b15654b1... (33,327 B; old df223490...
+  recorded in the JOURNAL before supersession) + output 2935508d... (7,731 B), canonical
+  payload scratch/payload240_r2_canonical.tex 9e605546... (5,052 B), record copy
+  appH-spliced-r2.tex b6bc2d86... (1,372,301 B), JOURNAL.md 4cb406b4... (24,611 B; old
+  576ae7fc.../12,566 recorded; backup scratch/JOURNAL_240_r1_backup.md), helpers
+  gen240_r2.py 670cde47..., guards240_r2.py 0310810b..., splice240_r2.py d35ec0d6...,
+  cert240_r2_output.txt 010b3252..., integrator backup scratch/integrator-backup/
+  240-b-per-ray-nonuniform-data/ (PRE pin), build_check_240.out + porcelain baseline/after
+  scratch files. Uncommitted for the author (this ledger append follows the author's d1a0ba2c
+  batch commit).
+- Line repin (post-240, verified live): the +73-line insertion at L2402 shifts every cited line
+  below it +73. Post-240 values: anchor L2475; tensor-block source-deformation record
+  L2532-2537; coefficient relation L2547-2551; first-order area response L2951-2960;
+  ass:emergent-op "assumed, not derived" L5325-5327; Problem-F discharge L5331-5334; coframe
+  identification "is not derived" L5390-5394. Above the insert, unchanged: Problem A missing
+  step L2190-2197, Problem B status L2202-2205, Problem B missing step L2225-2234, the
+  item-235 classification L2236-2286, item-239 payload L2373-2401. The frontier post240_repin
+  record will carry both numberings (post-240 pathfinder diff-update). ch17 unchanged
+  (76e2d8bf.../39,763 B).
+## 241 - B.nonblock-h2-per-ray-area-response (Problem B) - 2026-12-19
+- Item: proposals/241-b-per-ray-area-response/ (Problem B; the per-ray area-response edge on the
+  item-240 certified T2 spectral input - ranked avenue 1 of the post-240 gatekeeper-confirmed
+  list; dispatched weighing the latest SME scout report reports/sme-scout-20261219-0359.md,
+  whose route R1 (Krein / Falomir-Pisani radial bridge) corroborated the target choice).
+- Result: ACCEPT at ordinal 156. BOUNDED OBSTRUCTION (not closure; Problem B stays Status: OPEN,
+  Priority: CRITICAL PATH, Completion: PROGRAMME CONDITIONAL - the payload closer states the
+  paragraph adds no closure to the missing step of Problem B, which remains open). Derived
+  (exact hypotheses: flat cone of total angle 2 pi n; the item-240 certified per-ray root data;
+  the Bessel-sum substitution recorded at the pre-241 appH L2466-2469): the certified per-ray
+  root set does NOT determine the per-ray heat-trace constant C_ray via that substitution.
+  Three facts: (1) sqrt divergence C_ray(X) = -(2 pi)^(-1/2) sqrt(X) + O(1) on every data set
+  checked, under an explicit bounded criterion (tr M(0) != 2, mu_min >= 0.44, positive-root sum
+  equal to the uniform sum minus its mu=0 term) - three checked sets; no universality claim
+  ("the same on every data set checked" is the payload's exact scope wording); (2) mechanism: the
+  certified roots carry no channel near the bottom of the spectrum standing in for the uniform
+  cone's mu=0 zero channel, whose radially traced term e^{-x} I_0(x) ~ (2 pi x)^(-1/2) is
+  non-integrable (tail ratio -> 1.000); (3) sub-unit-channel regime (checked sub-family
+  mu_min = 0.17): data-dependent log divergence (dC/d log X constant to 5.9e-6). Machinery exact
+  on the uniform cases (plane identity n=1; C(n,0) = (1/12)(1/n - n) for n=1,2,3; twisted
+  B_2(a)/(2n) - n/12 on five pairs, each to 1.5e-11 or better). Convergent sub-family
+  sigma=0, tau=(1+-d): C converges and vanishes to second order in d; the -0.0796 fit constant
+  is NOT asserted as a result. Missing ingredient (conjectural, hedged): the radial contribution
+  at the apex of the sub-unit channel (limit-circle range 0 <= mu < 1, appH L2267-2273), not
+  captured by tr M(mu)=2; no coefficient computed; no T1/T2/T3 clauses delivered. New label
+  eq:per-ray-bessel-sum (defined once, referenced once, self-contained; zero \cite).
+- Verification: verify241_r1.py 12/12 checks + 11/11 positive controls ALL GREEN (output
+  byte-identical across three generations: researcher r2, orchestrator reviewcheck, gatekeeper
+  first-hand); gen241_r2.py fail-closed generator (7 documented edits E1-E7, net +246 B; 25/25
+  controls FIRED = 21 kit + 4 project regression guards incl. F1-mu1-criterion, F2-old-precision,
+  F3-strict-bound and universality-claim; escape-survival command-multiset deltas == documented
+  edit set; POST double-computed by two independent methods); out-of-repo compile certificate run
+  twice (researcher + gatekeeper first-hand): rc [0,0,0,0] for pdflatex;bibtex;pdflatex;pdflatex,
+  0 undefined citations/references, 0 multiply-defined, 0 Overfull >2pt (max 0.000pt), PDF probes
+  10/10, 583 pages vs the 581-page no-substitution baseline (the payload renders as 2 pages);
+  payload_kit selftest 23/23; fence->canonical and snippet-identity (review-r1.md L98/L102 and
+  L107/L111, U+2014 -> --- the only conversion) byte-identical; orchestrator
+  reviewcheck241_r2.py 103 checks PASS; postconfirm241.py 22/22 PASS.
+- Findings: r1 - ACCEPT WITH REQUIRED REVISIONS. F1 (major, required): the "no channel below
+  mu=1" regime criterion was contradicted by the researcher's own data (all three sqrt-divergent
+  sets have mu_min < 1: 0.44884, 0.97968, 0.99625; the observed separator is a channel shadowing
+  the uniform zero channel, not mu=1), with corrected snippets. F2 (minor, required): precision
+  1.5e-11. F3-F8 minor/observations: F3 adopted (bound mu_k >= 0, prose + display); F4 record
+  correction (limit-circle record is appH L2267-2273, not L2274-2278 - the tau=1, sigma<0 branch
+  statement) adopted against the live file; F5 NOT applied (pack frozen per orchestrator
+  recommendation, recorded); F6 hedges adopted (representation-vs-class "The evidence indicates
+  ..."; apex mechanism "they point to ... as the missing ingredient"); F7 recorded (root-scan-
+  completeness limitation: the scan policy fails on data whose root pairs tighten below the 0.005
+  grid, so any future generalization claim needs a scan-completeness argument); F8 recorded.
+  r2 - ACCEPT, no flags; verdict line: "VERDICT: ACCEPT | MILESTONE: none | FLAGS: none |
+  PROGRESS: improving | OPEN: 0/0". All four researcher-recorded discrepancies adjudicated
+  accepted: (1) JOURNAL backup location (write scope came from the orchestrator dispatch, not
+  CLAUDE.md - the proposal's attribution inaccurate but harmless; bytes identical == journal
+  prefix; frozen journal not rewritten); (2) "sub-unit channel" terminology survives by design
+  (names the limit-circle range, distinct from F1's removed mu=1 criterion); (3) two cosmetic
+  generator fixes after the first JOURNAL append, recorded as addenda (dead variable; unsorted-dict
+  repr order - canonical sha1 unchanged); (4) 583 vs 581 pages explained by the payload's
+  2-page rendering. One new minor, record-only, no action: JOURNAL.md L142 says "Five
+  project-specific regression guards" but enumerates four (the pinned gen output is authoritative:
+  25 = 21 + 4); journal frozen, no addendum warranted.
+- Disposition: integrate as-is (gatekeeper r2 recommended disposition). Pure byte-string
+  insertion of payload_241_r2_canonical.tex (f931ab12.../3,751 B) before the anchor
+  \paragraph{Which first law is established (conditional; not closure).} at line-start offset
+  352,780 (PRE b6bc2d86.../1,372,301); POST 817b678badc8904ef0369c732b73d6e44f8590b2/
+  1,376,052 B/7,033 CRLF; payload at POST L2475-2490, anchor -> L2491; build_check exit 0 (583
+  pages, 0 overfull >2pt, 0 undefined/multiply-defined, git diff --check clean); integrator
+  backup + auditable splice script at scratch/integrator-backup/241-r2/; nothing committed; no
+  status, priority or completion label touched; the stale passage L2466-2469 was constrained NOT
+  edited and the optional pointer at L2469 was not proposed.
+- Routing: frontier edge B.nonblock-h2-per-ray-area-response consumed (do not re-dispatch). This
+  is a representation obstruction, not a no-go theorem - no_gos_summary stays 56. Ranked
+  relaxations after 241 (gatekeeper r2, by promise for the infrared derivation): (i) apex-channel
+  completion - a spectral or trace input capturing the per-ray root splitting (the tight pairs
+  whose separation tightens ~1/sqrt(mu)); success criterion: a finite C_ray on generic certified
+  data reproducing (1/12)(1/n - n) at uniform data; aligns with scout route R1 (the Falomir-
+  Pisani radial operator (nu^2 - 1/4)/x^2 with 0 < nu < 1 IS the NAMCG per-mode radial block
+  with nu = |mu|; KLP arXiv:math/0511185; Vertman arXiv:1301.7288 and arXiv:1301.7290 - scout-
+  level citations, "not independently verified"); (ii) the apex radial contribution on the
+  limit-circle range 0 <= mu < 1, including any self-adjoint-extension dependence - the indicated
+  missing ingredient, currently uncomputed; (iii) extending the checked data sets (a family with
+  mu_min in the untested gap (0.17, 0.44)) - a statistic-extension of the same bounded result,
+  LOWER priority under the derivation-first directive. Review-r1 leads (recorded, not routed):
+  Gelfand-Yaglom / zeta-determinant (scout R3, lead only); metric-graph heat trace (scout R2,
+  lead only); root analysis beyond n=2 (negative-aimed); per-ray analogue of the item-235 tau=1
+  imaginary-mu branch (negative-aimed, unresolved). Pathfinder diff-update dispatched for the
+  post-241 frontier. Chain-3 surviving band after consumption: pstar-positivity (10), kx-family
+  (12), nonradial-F (12), squashed-cone (16); avenue-2 doubling-gluing stays serialized inside
+  chain 3. Cadence: periodic full scan due at ordinal 158; SME scout due after the fifth
+  integration following ordinal 155 (~ordinal 160).
+- Bookkeeping: accepted counter 13 to 14 (ordinals 143-156). Records: proposal-r1.md a783a03e...
+  (31,506 B, byte-frozen), review-r1.md 6b7ea54c... (20,657 B), proposal-r2.md 91054471...
+  (38,131 B), review-r2.md cfab17a4... (13,005 B, extracted verbatim - verdict-bearing-block
+  pattern; the 63-char chat preamble trimmed to the canonical VERDICT start, preamble recorded in
+  scratch/run-state.md), payload_241_r1.tex a93ff9ae... (3,505 B, frozen - retained as the
+  generator's input), payload_241_r2_canonical.tex f931ab12... (3,751 B), verify241_r1.py
+  ca7d8ae6... (15,263 B) + output d71a177e... (4,722 B), gen241_r2.py 446a509a... (11,273 B) +
+  output 9fc6af13... (2,614 B), cert241_r2.py 8d3332f2... (2,756 B) + outputs cb3c8283...
+  (1,535 B) and baseline 42ca1a5c... (523 B), JOURNAL.md 89971ea6... (20,648 B; old 795fa0c5...
+  /6,268 recorded; backup JOURNAL_241_r1_backup.md in the proposal folder - deviation adjudicated),
+  fencecheck/snippetcheck/marginscan outputs, 13 explore241*/diag241_* attempt records,
+  orchestrator scratch/reviewcheck241_r2.py + output (103 PASS; one check-script bug recorded -
+  the cert-cleanup expectation; pack clean), postconfirm241.py (22/22 PASS), integrator backup
+  scratch/integrator-backup/241-r2/ (PRE pin + splice241_r2.py), gatekeeper scripts scratch/
+  gk241/ (incl. gk_r2_compare.py, the gen copy, five r2_*_rerun.txt records). Digest refreshed
+  post-integration: 59e0ddf0... (28,213 B on-disk; make_digest stdout stats unreliable as usual).
+  Uncommitted for the author (this ledger append follows the author's d1a0ba2c batch commit).
+- Line repin (post-241, verified live): the +16-line insertion at L2475 shifts every cited line
+  below it +16. Post-241 values: payload L2475-2490; anchor L2491; tensor-block source-
+  deformation record L2548-2553; uniform flat-cone replica term L2558-2562; coefficient relation
+  L2563-2567; first-order area response L2967-2976; ass:emergent-op "assumed, not derived"
+  L5341-5343; Problem-F discharge L5347-5350; coframe identification "is not derived"
+  L5406-5410. Above the insert, unchanged: Problem A missing step L2190-2197, Problem B status
+  L2202-2205, Problem B missing step L2225-2234, limit-point/limit-circle record L2267-2273, the
+  item-235 classification L2236-2286, item-239 payload L2373-2401, item-240 payload L2402-2474,
+  computability record L2466-2469 + "do not compute" closer L2469-2473 (the new paragraph cites
+  the substitution recorded there). ch17 unchanged (76e2d8bf.../39,763 B).
+## 242 - B.nonblock-h2-apex-channel-completion (Problem B) - 2026-12-20
+- Item: proposals/242-b-apex-channel-completion/ (Problem B; the apex-channel edge minted at
+  the post-241 frontier diff-update, rank 10; attacks facet (ii) of the Problem B missing step -
+  the apex radial contribution - with the source-named success criterion: selection of the
+  limit-circle branch data at the apex. Explicitly NOT a statistic-extension and NOT an in-class
+  re-attempt, per the pathfinder record. Round 1 + round 2 revision after the r1 MAJOR 1: the r1
+  payload's apex energy-dichotomy sentence used the kinetic-only Liouville test - false at
+  mu=1/2, incomplete at mu=0).
+- Result: ACCEPT at ordinal 157 (r2 verdict verbatim: "VERDICT: ACCEPT | MILESTONE: none |
+  FLAGS: none | PROGRESS: improving | OPEN: 0/0"; r1 was ACCEPT WITH REQUIRED REVISIONS, one
+  MAJOR). CONDITIONAL BOUNDED POSITIVE INPUT (facet (ii) only; no closure; Problem B stays
+  Status: OPEN, Priority: CRITICAL PATH, Completion: PROGRAMME CONDITIONAL - the payload closer
+  states it). Established (model-internal, exact, independently re-derived by the gatekeeper from
+  the recorded appH form L2271-2273, 1/4-lambda=mu^2): on the limit-circle range 0 <= mu < 1 the
+  doubled-coefficient/cone form selects the regular branch R ~ r^mu - finite with value mu
+  (exactly 0 at mu=0 via the Hardy cancellation), infinite for the singular branch at every mu in
+  (0,1) INCLUDING 1/2, infinite for the logarithmic branch at mu=0 - hence no self-adjoint
+  extension at the apex is free for these data, conditional on the two manuscript records
+  (Friedrichs extension of the doubled-coefficient form; form domain = closure of smooth
+  sections; item-237's resolvent identification remains PROGRAMME-CONDITIONAL). Certified
+  dilation sub-family: roots exactly {m +- delta}, sin(pi delta) = d^2/sqrt(4+d^4), C_ray =
+  B_2(delta)/2 - 1/12 = delta^2/2 - delta/2 exact finite, uniform limits (n=1 -> 0, n=2 -> -1/8);
+  C_ray ~ -d^2/(4 pi) sharpens the item-241 convergent-sub-family sentence. NOT closed: finite
+  C_ray on generic certified data (item-241's (2 pi)^(-1/2) sqrt(X) divergence stands - avenue
+  (i) OPEN); the zero-cell criterion tr M(0) > 2 remains empirical (seven families, not proved);
+  the -0.0288 d^2 coefficient remains a measured fit input; the Bessel-Friedrichs kernel
+  identification remains boundary-behaviour only.
+- Verification: two rounds, both gatekeeper re-runs first-hand (own scripts under scratch/gk242/).
+  r2 pack (38 files): proposal-r2.md 67de375f.../46,968; payload_242_r2_canonical.tex
+  918acc9a77857d4805090adc4e286ef8f680a193/3,441 B/12 CRLF; snippet_242_r2.txt
+  636e914b.../419 (byte-identical to the review-r1.md corrected-snippet fence; provenance
+  verified three ways, incl. the gen code re-extracting from the pin-asserted FILE);
+  verify242_r2 16/16 + 9/9 over the mu grid {0,.05,.1,.2,.3,.4,.49,0.5,.51,.6,.7,.8,.9,.99} with
+  teeth W4/W4b/W4-ctrl/W5/W5b/W5c (W4-ctrl cross-checked against the frozen r1 grid at
+  verify242_r1.py L320); gen242_r2 mirror re-run byte-identical, guards CLEAN + 28 CTRL-FIRED
+  (22 kit + 6 project), escape-survival {lambda:+1, mu:+5}; cert242_r2 CERT PASS (rc [0,0,0,0],
+  0 overfull max 0.000pt, 16/16 probes, 583 pages, git control FIRED); marginscan242_r2 PASS
+  (attempt-1 FAIL pair preserved as an honest record - bare-payload clobber, pdflatex rc [1,1];
+  the residue r1.tex sha1 == the frozen r1 payload pin); fence identity 14 PASS; kit selftest 23;
+  injection tests: all six project guards fire AND the r1 payload trips no-kinetic-only-test +
+  no-derived-for-n2 (the two new guards have teeth against the exact motivating text);
+  orchestrator reviewcheck242_r2 80/80 PASS (independent POST recompute, snippet identity vs the
+  fence, journal prefix proof, tree hygiene). Gatekeeper independent re-derivation: quad vs
+  closed forms, off-default mu {0.01,0.25,0.75}, boundary-term bookkeeping (u-space form = F +
+  (1/2)[|g|^2]), G1 separations re-measured at high precision.
+- Findings (r2): MAJOR none. MINOR R2-1 (record-only): proposal-r2.md's own quote blocks
+  misquote its recorded outputs. CORRECTED VALUES, file-authoritative: gen242_r2_output.txt has
+  28 CTRL-FIRED lines (22 kit + 6 project), not "20"/"26"; cert242_r2_output.txt has 16 probes,
+  not "17". This is the drift origin the orchestrator hit twice in the report chain; any future
+  re-runner compares against the FILE values. MINOR R2-2 (record-only): the ledger records, in
+  the gatekeeper's corrected wording: origin of the 0.003183 quoted at proposal-r1.md L433 is
+  ambiguous at printed precision: the G1/D4 minimum integer separation (0.0031830901,
+  high-precision re-measurement) and 2*delta(d=0.1) (0.0031830723) differ only in the 8th
+  decimal and both print as 0.003183, and proposal-r1 section 5 uses the same number for the n=2
+  generic set, favoring the G1/D4 measurement as the origin. The substance is confirmed under
+  either origin: the cited number is not the binding separation (2*delta(d=0.05) = 7.9577e-4 is),
+  and the root-scan policy holds (C-run spacing 5e-4 is finer; any interval wider than the grid
+  contains a grid point). The frozen review-r1.md MINOR 4 stands as written. MINOR R2-3
+  (prose-only): E3 is an insertion of "checked " (+8 B; the first "derived", governing "dilation
+  sub-family", is retained); the authoritative three-edits section and the gen code are correct.
+  MINOR R2-4 (record-only): the "44,496 bytes" note is stale - at the fence splice the file was
+  44,496 B; it has since grown to 46,968 B with the UTF-8 excess unchanged at 133 B.
+  MINOR R2-5 (quarantine; carries the r1 discrepancy-(a) adjudication), in the gatekeeper's
+  wording: review-r1 MAJOR 1 quoted two uniform-grid trapezoid artifacts as measured values
+  (628.8 for the mu=0 regular-branch kinetic energy; 1.25e13 for the mu=1/2 cone singular
+  energy); the functional values are (1/4)ln(1/eps) = 5.7565 and (1/2)(eps^-1 - 1) = 5.0e9 at
+  eps=1e-10 (verify242_r2 W4b/W5; the artifacts were reproduced exactly - the first grid cell
+  contributes 99.4%). The qualitative divergence claims are unaffected; NEITHER ARTIFACT FIGURE
+  MAY BE QUOTED AS A MEASURED FUNCTIONAL VALUE IN ANY LATER PACKAGE. The review is frozen, so
+  this adjudication is the record.
+- Disposition: INTEGRATED at ordinal 157. Splice = the payload bytes only (postconfirm242 27/27:
+  POST == backup[:356531] + payload + backup[356531:] exact; payload L2491-2502; anchor ->
+  L2503; 0 bare LF; double-blank count 5 -> 5; no label/status change - Status 11, Priority 11,
+  PROGRAMME CONDITIONAL 77, labels 17, cites 244 all unchanged; bib untouched; spacetime remains
+  emergent). build_check exit 0, single run: 583 pages, 0 overfull (max 0.00pt, threshold 2pt),
+  0 undefined references/citations, git diff --check clean, tracked PDF restored by the script.
+  Working-tree diff vs HEAD (which predates 241): 28 insertions in appH only (241:16 + 242:12),
+  everything left uncommitted for the author. Backup + splice script at
+  scratch/integrator-backup/242-r2/. review-r2.md a9d743cde4ee1a67cd04bf9bf40b2ef089551a44/25,839
+  (extracted verbatim from the transcript; 62-char preamble trimmed and recorded).
+- Routing: edge B.nonblock-h2-apex-channel-completion consumed (facet (ii) discharged for the
+  certified data, conditional on the two manuscript records; NOT bounded - avenue (i) remains
+  open). Gatekeeper's five ranked post-242 avenues (for target selection): (1) occupation of the
+  zero cell on generic per-ray data - prove the NAMCG doubling gluing produces tr M(0) > 2 data,
+  or find the spectral input replacing the missing channel when the cell is empty (highest value,
+  derivation-grade for avenue (i) if it succeeds); (2) a proof of the zero-cell criterion
+  including the necessary direction (converts the seven-family measurement into a sub-lemma);
+  (3) resolvent/semigroup identification of the apex kernel with the Friedrichs kernel (gated on
+  item-237; would upgrade the facet-(ii) selection from boundary behaviour to a proved
+  identification); (4) closed form of C_ray beyond the dilation sub-family (incl. the unexplained
+  -0.0288 d^2 coefficient); (5) the ledger missing step itself (T1 stationarity / T2 area
+  contribution / T3 map decomposition, appH L2225-2234). Pathfinder diff-update dispatched: edge
+  consumed + the "~1/sqrt(mu)" correction note per the 241-r1 adjudication + avenue-(i) re-scope
+  + these five avenues.
+- Bookkeeping: accepted counter 14 -> 15 (ordinals 143-157); stall 0; date 2026-12-20. Integration
+  pins: PRE 817b678badc8904ef0369c732b73d6e44f8590b2/1,376,052; POST
+  f0d6b98e7e0618f5b42179f0f29d88ea112405c5/1,379,493/7,045 CRLF; payload POST L2491-2502, anchor
+  L2503. The r1 POST prediction 50914392.../1,379,257 is SUPERSEDED (grep-confirmed absent from
+  ledger, frontier and chapters). Full scan due at the NEXT integrated item (ordinal 158); SME
+  scout due ~ordinal 160.
+- Line repin (post-242, verified live, scratch/repin242.py): the +12-line insertion at L2491
+  shifts every cited line below it +12. Post-242 values: item-241 payload L2475-2490; item-242
+  payload L2491-2502; anchor L2503; tensor-block source-deformation record L2560-2565; uniform
+  flat-cone replica term L2570-2574; coefficient relation L2575-2579; first-order area response
+  L2979-2988; ass:emergent-op "assumed, not derived" passage L5353-5355; Problem-F discharge
+  L5359-5362; coframe identification "is not derived" L5418-5422. Above the insert, unchanged:
+  Problem A missing step L2190-2197, Problem B status L2202-2205, Problem B missing step
+  L2225-2234, limit-point/limit-circle record L2267-2273 (trial-family form L2271-2273), item-235
+  classification L2236-2286, item-239 payload L2373-2401, item-240 payload L2402-2474,
+  computability record L2466-2469 + "do not compute" closer L2469-2473 (the new paragraph cites
+  the substitution recorded there). ch17 unchanged (76e2d8bf.../39,763 B).

@@ -1,0 +1,32 @@
+PRE  817b678badc8904ef0369c732b73d6e44f8590b2  1376052 B  (re-verified live)
+PAY  918acc9a77857d4805090adc4e286ef8f680a193  3441 B
+POST f0d6b98e7e0618f5b42179f0f29d88ea112405c5  1379493 B  CRLF=7045
+scratch root: C:\Users\redgi\AppData\Local\Temp\cert242r2_rvdne8sr
+compile certificate (cert242r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+f0d6b98e7e0618f5b42179f0f29d88ea112405c5 chapters/appH-microscopic-proofs.tex (1379493 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 583 pages, 4144944 bytes
+probe 'In the recorded variables': 1
+probe 'the doubled-coefficient form is': 1
+probe 'it is finite for the regular branch': 1
+probe 'with value': 6
+probe 'and infinite for the singular branch': 1
+probe 'at every': 100
+probe 'and for the logarithmic branch': 1
+probe 'whose form domain is the closure of smooth sections under the form norm': 1
+probe 'and checked for the two sectors at': 1
+probe 'The apex radial contribution is form-selected': 1
+probe 'the certified roots are exactly': 1
+probe 'the twisted lattice': 1
+probe 'integer sector': 2
+probe 'the constant is finite': 1
+probe 'occupies the zero cell': 1
+probe 'they add no closure to the missing step of Problem': 2
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+CERT_OK True
