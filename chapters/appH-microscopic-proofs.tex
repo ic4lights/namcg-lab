@@ -2233,6 +2233,140 @@ scaffold, the replica insertion computes a response to
 requires a specified map between them. Problem~B therefore remains
 open, although the fixed-algebra first-law identity is established.
 
+\paragraph{Stationarity of the tensor block: an exact criterion and a counted deformation space (conditional; not closure).}
+The missing step above asks for \(\delta S_D=0\) on the allowed fixed-volume
+variations. Two exact facts localise it. Write \(H_D^{(0)}=-\ln\rho_D^{(0)}\)
+and, for a path \(\rho_\epsilon\) of states,
+\(\Sigma(\epsilon)=-S(\rho_\epsilon)+\langle H_D^{(0)}\rangle_\epsilon\). Then
+\(\Sigma(0)=0\) and \(\Sigma'(0)=0\) identically, \(\Sigma\) being the relative
+entropy \(S(\rho_\epsilon\|\rho_D^{(0)})\): the fixed-algebra first law above is
+the automatic stationarity of a nonnegative functional, carries no
+stationarity information, and \(\delta S_D=0\) is exactly the additional
+condition \(\delta\langle H_D^{(0)}\rangle=0\). \(\delta S_D=0\) cannot hold on all traceless symmetric variations unless
+\(H_D^{(0)}\) is a multiple of the identity, since
+\(\operatorname{Tr}(\delta\rho\,H_D^{(0)})=0\) for every traceless symmetric
+\(\delta\rho\) if and only if \(H_D^{(0)}\) is a multiple of the identity.
+Conditional on Assumption~\ref{ass:EE} and on \(H_D^{(0)}\) not being a scalar,
+the allowed class is then a proper subspace on which the linear functional
+\(\delta\rho\mapsto\operatorname{Tr}(\delta\rho\,H_D^{(0)})\) vanishes; the
+non-scalar-ness of \(H_D^{(0)}\) is not derived here.
+
+In the Gaussian conical-contact class of the paragraph on the
+Schwinger--Dyson insertion, pairing the response
+\(\partial_\varepsilon S_D=\operatorname{Tr}(G_1BG_1P)-\tfrac12\operatorname{Tr}(G_1B)\)
+with a traceless symmetric \(B\) gives
+\(\operatorname{Tr}\bigl(B\,Y\bigr)/2\) with \(Y:=2G_1PG_1-G_1\). The response
+then vanishes for every such \(B\) if and only if \(Y=\lambda\,\mathbb I\) for
+some scalar \(\lambda\), because the trace pairing is non-degenerate on
+symmetric matrices with scalars as its orthogonal complement in the
+traceless sector. This is \(N(N+1)/2-1\) independent conditions on
+\((G_1,P)\), and \(G_1=A_1^{-1}\) invertible makes the solution set exactly
+the one-parameter family
+\[
+  P=\tfrac12\,A_1\bigl(\mathbb I+\lambda A_1\bigr),\qquad\lambda\in\mathbb R .
+\]
+The hyperplane recorded in that paragraph is the pairing of \(B\) with \(Y\);
+the statement for all \(B\) is the scalar-ness of \(Y\). The family consists of
+polynomials in the background block operator, whereas \(P\) is recorded there as
+supported at the branch locus and its explicit form in this class is not given,
+so whether the indicated \(P\) lies in the family is not determined here.
+
+The deformation representing the block in the replica action is nonempty and
+counted. In the rotation-invariant class about a constant background, with
+\(t=r^2=(x^1)^2+(x^2)^2\), \(i,j\in\{1,2\}\) and
+\(\hat a,\hat b\in\{3,4\}\), the deformations
+\[
+  \delta G_{ij}=a(t)\,\delta_{ij}+b(t)\,x_ix_j,\qquad
+  \delta G_{\hat a\hat b}=c(t)\,\delta_{\hat a\hat b},\qquad
+  \delta G_{i\hat a}=0,\qquad c=-a-\tfrac{t}{2}\,b
+\]
+have vanishing ordinary trace identically in the two profiles \(a,b\). The paragraph on rotation-covariant directions records the first-order
+\(\delta\rho=0\) directions as the variations at fixed \(G\)-volume density, on which the
+\(G\)-trace of \(\delta G\) vanishes. Imposing transversality, which the gauge fixing of
+Definition~\ref{def:allowed} permits, gives the single equation
+\[
+  2\bigl(a+tb\bigr)^{\prime}+b=0,
+\]
+whose general solution is \(a=-tB(t)-\int^{t}\tfrac12 B+C\) for arbitrary \(B\)
+and constant \(C\); imposing the \(G\)-trace condition in place of the
+ordinary one, the fixed-volume, transverse, rotation-invariant tensor-block deformation space is one free function together with the one-parameter constant
+mode \(a=C,\ b=0\) \(\bigl(c=-\theta_1^2\theta_2^{-2}C\bigr)\), the constant relative
+rescaling of the two blocks; on the isotropic locus
+\(\theta_1^2=\theta_2^2\) this is \(c=-C\).
+
+The fixed-volume hypothesis is not the source of tensor-block stationarity. In
+the proof of Lemma~\ref{lem:arbitrary} the fixed-volume constraint acts on the
+trace sector, which the Chapter~5 split has already projected out, so it
+constrains \(T_{\mu\nu}\) not at all, and a parallel collapse is recorded
+microscopically, where about \(\bar\Theta\) the only first-order direction with
+\(\delta\rho=0\) for which the scalar, connection and ghost operators are all
+\(P\)-invariant is the constant relative rescaling of the two blocks. These
+statements are for finite \(N\), the Gaussian conical-contact class, the
+rotation-invariant block class about a constant background with vanishing mixed
+components and profiles in \(t=r^2\) alone, first order in the deformation, the
+flat matrix measure of Equation~\eqref{eq:Smatrix} and the fixed-geometry,
+fixed-measure replica prescription. They do not compute
+\(\langle\mathcal I_n\rangle_n\) for any deformation above, do not give the
+explicit branch-locus \(P\), do not establish fixed-volume stationarity of the
+tensor block, and do not derive Assumption~\ref{ass:EE}. Problem~B remains open
+and PROGRAMME CONDITIONAL.
+
+\paragraph{The fixed-volume condition on the counted tensor-block family (correction; not closure).}
+The counted family displayed above constrains the two block profiles by
+\(c=-a-\tfrac{t}{2}\,b\), the vanishing of the ordinary coordinate trace of \(\delta G\).
+That condition is not the first-order \(\delta\rho=0\) condition recorded elsewhere as the
+variations at fixed \(G\)-volume density; on the block class the two are different conditions.
+With \(G=\operatorname{diag}(\theta_1^{-2},\theta_1^{-2},\theta_2^{-2},\theta_2^{-2})\), the
+fixed-volume condition on the displayed family is the vanishing of the \(G\)-trace
+\[
+\operatorname{Tr}\bigl(G^{-1}\delta G\bigr)
+=\theta_1^2\bigl(2a+tb\bigr)+2\theta_2^2\,c ,
+\]
+so that the condition reads
+\[
+c=-\frac{\theta_1^2}{\theta_2^2}\Bigl(a+\frac{t}{2}\,b\Bigr),
+\]
+whereas the ordinary-trace condition is \(c=-a-\tfrac{t}{2}\,b\). The two are different linear
+conditions on the profiles and coincide as equations exactly on the isotropic locus
+\(\theta_1^2=\theta_2^2\); off it, imposing the ordinary condition in place of the fixed-volume
+condition selects a different subspace of deformations.
+The distinction is corroborated by the first-order metric data recorded elsewhere in this
+appendix, where at \(\delta\rho=0\) the metric variation takes the block form
+\(\delta G=2\phi\,(G_\perp-G_\parallel)\). On the radial block background
+\(\Theta^{12}=1/F(r^2)\) and \(\Theta^{34}=1/\beta\), with \(\beta\) the background scale and
+not the profile \(b(t)\), that variation has
+\(\operatorname{Tr}(G^{-1}\delta G)=0\) and ordinary trace \(4\phi\,(F^2-\beta^2)\), which
+vanishes only when \(F=\beta\). A fixed-volume variation is therefore one with vanishing
+\(G\)-trace, and the ordinary trace is not the fixed-volume condition off the isotropic locus.
+The transversality equation \(2(a+tb)^\prime+b=0\) does not involve \(\theta_1\) or
+\(\theta_2\), so replacing the ordinary trace by the \(G\)-trace leaves the structure of the
+solution space unchanged: one free function together with one constant mode. The constant mode
+of the fixed-volume condition is
+\[
+a=C,\qquad b=0,\qquad c=-\frac{\theta_1^2}{\theta_2^2}\,C ,
+\]
+whose direction is proportional to
+\[
+\operatorname{diag}\Bigl(1,\,1,\,-\theta_1^2/\theta_2^2,\,-\theta_1^2/\theta_2^2\Bigr).
+\]
+This is the constant relative rescaling of the two blocks for every \(\theta_1\theta_2\neq 0\),
+not only on the isotropic locus. The mode \((a,b,c)=(C,0,-C)\) is the same direction exactly
+when \(\theta_1^2=\theta_2^2\).
+Three limits on what this records. First, it supplies no deformation representing the block in
+the replica action, no map from the auxiliary scaffold to the emergent metric, and no area
+variation; those inputs remain the ones recorded above as not supplied. Second, it does not
+resolve the shape fork recorded above: whether the \(P\) supported at the branch locus in this
+class is a member of the one-parameter family
+\(P=\tfrac12\,A_1\bigl(\mathbb I+\lambda A_1\bigr)\), which is the solution set of the all-\(B\)
+criterion, is not determined here because the explicit form of that \(P\) is not given.
+Third, it does not evaluate the stationarity response for any nontrivial deformation: the
+operators \(A_n\), \(B\), \(P\) and \(G_n\) act on the matrix and fluctuation space, while the
+counted family is a four-dimensional chart deformation, and no map between the two is recorded
+in this appendix. The correction changes the constraint recorded in the counted family and the
+constant mode; it does not change the transversality equation, the dimension of the solution
+space, or the bounded no-go recorded above.
+Problem~B remains open and PROGRAMME CONDITIONAL.
+
 \paragraph{The interface-deformed cone operator (model classification; not closure).}
 Keep the setting of the paragraph on directions with \(c_{--}\neq 0\): the Poisson limit,
 the Gaussian order, one loop, \(\alpha=1\), radial block backgrounds and the bosonic
@@ -2499,6 +2633,123 @@ with \(T=1-d^2\), so the certified roots are exactly \(\{m\pm\delta\}_{m\in\math
 \end{equation}
 where \(B_2(a)=a^2-a+1/6\). This is finite and reduces to \(\tfrac1{12}(1/n-n)\) at \(d=0\). At \(n=2\) with \(\tau=(1+d,1-d,1+d,1-d)\) the monodromy is \(M=Q^2\), the sector condition splits into \(\operatorname{tr}Q=\pm2\), and the certified set is a union of two shifted lattices, with \(\sin^2(\pi\mu)=d^4/(4+d^4)\) on the integer sector and \(\cos^2(\pi\mu)=4d^2/(4+d^4)\) on the half-integer sector; there the constant is finite and independent of the truncation to within \(1.1\times10^{-13}\). In the seven data sets checked a certified root occupies the zero cell \((0,1/(2n))\) exactly when \(\operatorname{tr}M(0)>2\), and it is that root whose radial trace stands in for the zero angular channel of the uniform cone.
 These statements are for the flat cone of angle \(2\pi n\), the scalar transmission data with the recorded gluings, the representation \eqref{eq:per-ray-bessel-sum}, and the Friedrichs extension of the doubled-coefficient form. They are derived for the dilation sub-family and checked for the two sectors at \(n=2\); the zero-cell criterion is checked on seven families and is not proved in general; and the identification of the radially traced kernel with the Friedrichs kernel of the apex operator is established through its boundary behaviour only. They compute no area response, they supply no clause of the stationarity or of the map, and they add no closure to the missing step of Problem~B, which remains open.
+
+\paragraph{The apex monodromy trace on the vanishing-jump class and the extent of the zero-cell criterion (bounded; not closure).}
+Keep the setting of the paragraphs on the per-ray transmission data and on the apex radial contribution: the flat cone of angle \(2\pi n\), the scalar field without matrix fibre, the Wronskian-conserving jumps with \(\tau_j\neq0\) and \(\sigma_j\) real at the \(2n\) rays \(\chi_j=j\pi\), and the monodromy \(M(\mu)=(PJ_{2n-1})\cdots(PJ_0)\) of the per-ray class. Write \(T=\prod_j\tau_j\) and \(\ell=\pi\). When every \(\sigma_j\) vanishes the arc transfer at the apex is the shear \(P(0)\) with entries \(1,\ell,0,1\) and each jump matrix is \(\operatorname{diag}(\tau_j,\tau_j^{-1})\), so \(M(0)\) is a product of upper-triangular matrices and is upper triangular, with diagonal \((T,T^{-1})\). Hence
+\begin{equation}
+  \operatorname{tr}M(0)=T+T^{-1},
+\end{equation}
+which, when every \(\tau_j\) is positive, is at least \(2\), with equality exactly when \(T=1\). The identity involves no \(\sigma_j\) and no ray ordering, so on this sub-class the trace at the apex is the single number \(T+T^{-1}\); when every \(\tau_j\) is positive it cannot fall below \(2\), and the zero channel is certified exactly when \(T=1\), so the bottom channel can still be missing on this sub-class whenever \(T\neq1\), as the uniform counterexample below instantiates.
+At \(n=1\) the trace condition is solved completely on this sub-class. For \(\tau_0,\tau_1>0\) the trace is
+\begin{equation}
+  \operatorname{tr}M(\mu)=\Bigl(T+T^{-1}\Bigr)\cos^2(\pi\mu)-\Bigl(\frac{\tau_0}{\tau_1}+\frac{\tau_1}{\tau_0}\Bigr)\sin^2(\pi\mu),
+\end{equation}
+whose \(\sin^2(\pi\mu)\) coefficient is negative for positive \(\tau_0,\tau_1\), so the trace decreases strictly on \([0,1/2]\), from \(2+(T-1)^2/T\) at \(\mu=0\) to \(2-(\tau_0+\tau_1)^2/T\) at \(\mu=1/2\); the two coefficients \(T+T^{-1}\) and \(\tau_0/\tau_1+\tau_1/\tau_0\) sum to \((\tau_0^2+1)(\tau_1^2+1)/T\). There is exactly one certified root in \([0,1/2]\); it lies in the open zero cell exactly when \(T\neq1\), and it satisfies
+\begin{equation}
+  \cos(\pi\mu_1)=\frac{\tau_0+\tau_1}{\sqrt{(\tau_0^2+1)(\tau_1^2+1)}},
+  \qquad
+  \sin^2(\pi\mu_1)=\frac{(T-1)^2}{(\tau_0^2+1)(\tau_1^2+1)} .
+\end{equation}
+The zero-cell criterion of the preceding paragraph is therefore a theorem in both directions on this sub-class at \(n=1\), and the dilation sub-family \(\tau_{0,1}=1\pm d\) lies in it.
+The criterion does not extend beyond \(n=1\), even within that sub-class. For uniform data \(\tau_j=e^{\eta}\), \(\sigma_j=0\), the trace is \(2T_{2n}(\cosh\eta\,\cos(\pi\mu))\) with \(T_{2n}\) the Chebyshev polynomial of the first kind, so for \(\eta\neq0\) the certified roots solve \(\cosh\eta\,\cos(\pi\mu)=\cos(\pi k/n)\) and the smallest positive one satisfies
+\begin{equation}
+  \cos(\pi\mu_1)=\frac{1}{\cosh\eta},
+\end{equation}
+independently of \(n\), while \(T=e^{2n\eta}\) differs from \(1\) for every \(\eta\neq0\). For \(\eta\neq0\) the zero cell \((0,1/(2n))\) is occupied exactly when \(\cosh\eta\,\cos(\pi/(2n))<1\), while at \(\eta=0\) the certified set is the free lattice \(\mu\in\tfrac1n\mathbb{Z}\) recorded above and the open cell is empty, as the recorded datum below instantiates; so for every \(n\ge2\) an open interval of \(\eta\) has \(\operatorname{tr}M(0)>2\) with the zero cell empty. The threshold \(\eta^\ast(n)\) at which that equality holds satisfies \(\eta^\ast(n)=\pi/(2n)+\pi^3/(48n^3)+O(n^{-5})\), so \(T^\ast(n)=e^{2n\eta^\ast(n)}=e^{\pi}\bigl(1+\pi^3/(24n^2)+O(n^{-4})\bigr)\) approaches \(e^{\pi}\) as \(n\to\infty\); at every \(T>e^{\pi}\) the zero cell is therefore empty for all sufficiently large \(n\), although \(\operatorname{tr}M(0)=T+T^{-1}>2\). The seven-family agreement is therefore a measurement on a class and not a criterion: three of those seven are vanishing-jump members, and the counterexample is the constant-\(\tau\) vanishing-jump family, which those seven do not contain.
+The recorded transmission data lie on the vanishing-jump sub-class with \(T=1\): the scalar gluing has \(\tau_j=1\) and the connection-sector data \((\tau,\sigma)=(\lambda,0)\) have \(\tau_j=\lambda\) with \(2n\) even, so \(T=\lambda^{2n}=1\) on every eigencomponent. On every such datum \(\operatorname{tr}M(0)=2\) and \(M(0)\) is a non-trivial shear, so the root at the bottom of the spectrum is \(\mu=0\) itself with \(d=1\), the open zero cell is empty, and the uniform-cone channel that the per-ray obstruction identifies as missing is present.
+These statements are for the flat cone of angle \(2\pi n\), the scalar vanishing-jump transmission data together with the recorded gluings, and the monodromy of the per-ray class. They prove the apex trace identity, the complete \(n=1\) solution, the counterexample interval and the position of the recorded transmission data; they compute no area response, they evaluate the heat-trace constant on no counterexample data set, they supply no clause of the stationarity or of the map, and they add no closure to the missing step of Problem~B, which remains open.
+
+\paragraph{The spectral input on per-ray data with an empty zero cell (conditional; not closure).}
+The record immediately preceding this paragraph places the counterexample interval of the
+uniform-\(\tau\) family in the open zero cell: for \(\tau_j=\mathrm e^{\eta}\), \(\sigma_j=0\)
+and \(\eta>\eta^{*}(n)\) the cell \((0,1/(2n))\) contains no certified root while
+\(\operatorname{tr}M(0)>2\). On that data the trace inequality cannot serve as a certificate,
+and the heat-trace constant \eqref{eq:per-ray-bessel-sum} has to be evaluated from the
+certified set itself. Writing \(A(\mu)=P(\mu)J\) with \(J=\operatorname{diag}(\mathrm e^{\eta},\mathrm e^{-\eta})\)
+gives \(\det A=1\) and \(\operatorname{tr}A=2\cosh\eta\,\cos(\pi\mu)\); because every jump
+factor equals \(J\), the monodromy is the single power \(M(\mu)=A(\mu)^{2n}\), so
+\(\operatorname{tr}M=2T_{2n}(\cosh\eta\,\cos\pi\mu)\) in Chebyshev form and the certified roots
+solve
+\begin{equation}
+  \cosh\eta\,\cos(\pi\mu)=\cos(\pi k/n),\qquad k=0,1,\dots,n .
+\end{equation}
+For \(\eta>0\) the solutions are \(\mu\equiv\pm u_k\) modulo \(2\mathbb Z\), with
+\(u_k=\pi^{-1}\arccos(\cos(\pi k/n)\operatorname{sech}\eta)\) in \((0,1)\); the positive
+certified roots attached to \(k\) are therefore \(u_k+2j\) and \((2-u_k)+2j\) for
+\(j\ge0\). The two sectors are separated by the value of \(\operatorname{tr}A\) at the root,
+which the certified-root condition pins to \(2\cos(\pi k/n)\). For \(0<k<n\) the matrix \(A\)
+is elliptic with rotation angle \(\pi k/n\), so \(A^{2n}\) is conjugate to the identity and
+\(M=\mathbb I\) with \(d=2\). For \(k=0\) and \(k=n\) one has \(\operatorname{tr}A=\pm2\) with
+\(A\neq\pm\mathbb I\), so \(A\) is parabolic, \(M=A^{2n}\) is a non-trivial shear, and \(d=1\)
+however large its nilpotent part. The multiplicity is thus \(w_k=2\) on the elliptic sector and
+\(w_k=1\) on the parabolic sector: the deficit on the parabolic sector is exactly the excess on
+the elliptic one.
+For \(a\) in \((0,1)\) the pair of lattices attached to one offset sums to one half up
+to an exponentially small correction,
+\begin{equation}
+  S(a,x)\;=\;\sum_{j\ge0}\mathrm e^{-x}I_{a+2j}(x)
+            \;+\;\sum_{j\ge0}\mathrm e^{-x}I_{(2-a)+2j}(x)
+            \;=\;\tfrac12+O(\mathrm e^{-2x}),
+\end{equation}
+which the computation establishes and does not prove: the decay rate is what the
+numerics resolve, while neither an analytic proof of \(S\) nor the coefficient of the
+correction is supplied here. What is established is the density statement itself, that a
+spacing-two lattice of Bessel orders reproduces the uniform density, one half per offset
+pair. Attribution of the correction to Poisson summation is a mechanism reading, not a
+derived statement.
+Summing this over the \(n+1\) offsets with the weights above gives the
+radial integrand of \eqref{eq:per-ray-bessel-sum} as
+\begin{equation}
+  D(x)\;=\;\sum_{k=0}^{n}w_k\,S(u_k,x)
+        \;=\;2\cdot\tfrac12+(n-1)\cdot2\cdot\tfrac12+O(\mathrm e^{-2x})
+        \;=\;n+O(\mathrm e^{-2x}).
+\end{equation}
+The term subtracted in \eqref{eq:per-ray-bessel-sum} is exactly \(n\), so the integrand is
+exponentially small and the integral defining the per-ray heat-trace constant converges
+across the whole family, including the counterexample interval in which the zero cell is
+empty. What replaces the missing uniform-cone
+channel is therefore not a root inside the cell but the pair of split parabolic shears at
+\(\pm u_0\) and \(\pm(1-u_0)\), each of weight one, which together carry theta mass one.
+No part of the certified mass is inherited from the uniform-cone \(\mu=0\) channel: that
+channel carries the non-integrable term identified in the obstruction above, and the finite
+mass \(n\) on the uniform cone comes from the bulk lattice. What restores convergence on the
+empty-cell data is that the certified set is a spacing-two lattice whose smallest offset
+\(u_0=\pi^{-1}\arccos(\operatorname{sech}\eta)\) is strictly positive for every \(\eta>0\).
+The certificate on such data is the certified theta mass \(\textstyle\sum_k w_k/2=n\), not the
+inequality \(\operatorname{tr}M(0)>2\); the constant itself does depend on \(\eta\) and
+decreases as \(\eta\) grows, which concerns the bounded term and not convergence.
+This paragraph is conditional and narrowly scoped. It covers the constant-\(\tau\)
+vanishing-jump family on the flat cone of angle \(2\pi n\) with \(\sigma_j=0\) and
+\(\eta>0\), and it supplies no clause of the stationarity of the domain-functional variation
+and no clause of the map from the seed data to the emergent metric. It does not extend to
+generic \(\sigma_j\), to non-constant \(\tau_j\), or to a seed whose monodromy is not a single
+power of one transfer factor, and it evaluates no area response. Problem~B remains open and
+PROGRAMME CONDITIONAL.
+
+\paragraph{Analytic structure of the pair-sum correction (conditional; not closure).}
+The pair-sum \(S(a,x)\) is exactly evaluable at the two endpoints of the offset interval. At
+\(a=0\) the offset lattice is the even orders with the positive ones doubled, so
+\(S(0,x)=\mathrm e^{-x}\cosh x\), and at \(a=1\) the odd orders, each twice, so
+\(S(1,x)=\mathrm e^{-x}\sinh x\); the Bessel generating function
+\(e^{x\cos\theta}=\sum_{n\in\mathbb{Z}}I_n(x)e^{in\theta}\) at \(\theta=0,\pi\) yields
+\begin{equation}
+  S(0,x)=\tfrac12+\tfrac12\,\mathrm e^{-2x},
+  \qquad
+  S(1,x)=\tfrac12-\tfrac12\,\mathrm e^{-2x}.
+\end{equation}
+For interior \(a\in(0,1)\) the numerics resolve the same rate \(\mathrm e^{-2x}\), but the
+measured coefficient \((S-\tfrac12)\mathrm e^{2x}\) drifts with \(x\), and it is not
+\(\tfrac12\cos(\pi a)\), which vanishes at \(a=\tfrac12\) while the measured coefficient does
+not. The leading half agrees with the continuum density
+\(\int_0^\infty \mathrm e^{-x}I_\nu(x)\,d\nu\), which the numerics likewise resolve without an
+algebraic tail, whereas the integer-order one-sided lattice does carry one,
+\(\mathrm e^{-x}I_0(x)\sim(2\pi x)^{-1/2}\), from the order \(\nu=0\). A two-sided folding
+route is not available: for non-integer \(a\) the reflected orders \(a+2j\), \(j\to-\infty\),
+bring in \(K_\nu(x)\sim\tfrac12\Gamma(\nu)(x/2)^{-\nu}\), which grows for large order, so the
+signed two-sided Bessel sum diverges and the one-sided structure is essential. An analytic proof for
+interior \(a\) remains open; this paragraph supplies no clause of the stationarity, the area
+response or the map of the Problem~B missing step, and the pair-sum lemma remains a
+numerically-resolved input there.
 
 \paragraph{Which first law is established (conditional; not closure).}
 The identity above is a statement on a fixed diamond algebra: only

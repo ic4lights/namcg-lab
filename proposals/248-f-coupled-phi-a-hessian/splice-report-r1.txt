@@ -1,0 +1,30 @@
+item 248 round 1 splice report
+PRE  chapters/appH-microscopic-proofs.tex sha1=0658413f502579940f39d536d4abae9e960cf059 bytes=1400059
+PAYA sha1=f9ef877d8a6d2ff780440c0586777a4287b018e3 bytes=305
+PAYB sha1=7d5095223ce4101733d655ba3c5bd79c851bde4f bytes=784
+POST sha1=13063fed2770c2fb4d1c0144194d463a05bfb258 bytes=1400946
+EDIT A at line 5103: 202 -> 305 bytes (delta +103)
+POST CRLF lines 7310 (PRE 7296)
+PASS PRE pinned: CRLF-only, no BOM
+PASS label present in the manuscript: eq:Smicro
+PASS label present in the manuscript: eq:V
+PASS A own guards: CLEAN
+PASS A own positive controls all fire
+PASS B own guards: CLEAN
+PASS B own positive controls all fire
+PASS EDIT A old anchor occurs exactly once
+PASS EDIT B old anchor occurs exactly once
+PASS the referenced paragraph heading exists in PRE
+PASS the false gap claim is present in PRE (so EDIT A really removes it)
+PASS CTRL-248-anchor: a doubled anchor is detected
+PASS CTRL-248-para: a misspelt paragraph reference is detected
+PASS EDIT A byte accounting
+PASS EDIT A POST recomputed by slicing (prefix, payload, suffix)
+PASS EDIT B byte accounting
+PASS EDIT B POST recomputed by slicing
+PASS EDIT B is a pure insertion (OLD_B preserved)
+PASS POST: the false gap claim is gone
+PASS POST: the pointer to the compact paragraph is present
+PASS POST: the scope note is present exactly once
+PASS POST: CRLF-only preserved
+PASS POST: no BOM

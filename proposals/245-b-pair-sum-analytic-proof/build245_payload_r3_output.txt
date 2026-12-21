@@ -1,0 +1,39 @@
+=== (0) round-2 payload block, extracted from proposal-r2.md L372-L395 ===
+bytes = 1688   lines = 24   sha1 = 7bdbaa896ed8da2c6e03e6c34233933f7f4c3592
+contains CR (0x0d): False   ends with LF: False
+ROUND-2 PIN CONFIRMED (sha1 7bdbaa896ed8... / 1688 B / 24 lines).  Per review-r2 this pin is VOID for integration.
+
+=== (1) review-r2 before/after blocks ===
+before: 357 B, 4 lines, sha1 a6201d45d052fdfa
+after : 379 B, 4 lines, sha1 0028290b4c66d97a
+
+=== (2) the review before-block IS round-2 payload lines 18-21 ===
+round2 L18-L21 sha1 = a6201d45d052fdfa   review before sha1 = a6201d45d052fdfa
+MATCH (byte-exact).  The review quotes the round-2 payload faithfully.
+
+=== (3) assemble the round-3 block ===
+bytes = 1710   lines = 24   sha1 = e9c291b83adff55d90a2d7d4ea2b26944117719a
+delta vs round 2 = 22 bytes, line count unchanged
+
+=== (4) the delta is EXACTLY the prescribed insertion, once ===
+normalised round-3 == normalised round-2 with ONE occurrence of "for non-integer \(a\) " inserted after "not available: "
+inserted text length = 22 bytes  (phrase "for non-integer \(a\)" = 21 bytes + 1 separating space).  review-r2 L238 calls the insertion "21-character"; that count is the phrase without its separating space, so the byte delta is 22.
+occurrences of the inserted text in the round-3 block: 1
+
+=== (5) the OPTIONAL enrichment sentence is NOT added (review marked it not required) ===
+occurrences of the enrichment fragment: 0
+ABSENT, as required.  The minimal insertion is the smallest accurate record.
+
+=== (6) lines outside the 18-21 window are byte-identical to round 2 ===
+payload lines that CHANGED: 19, 20, 21
+every changed line lies inside the review window 18-21; the other 21 lines are byte-identical.
+
+=== (7) backslash-survival guard (payload-escape-eating memory note) ===
+backslashes: round-2 90 -> round-3 92  (delta 2, INSERT carries 2)
+no CR byte; backslash count accounts for the insertion exactly.
+
+=== (8) write payload_r3.tex (no CR, no trailing LF, UTF-8 without BOM) ===
+wrote 1710 bytes, sha1 e9c291b83adff55d90a2d7d4ea2b26944117719a
+
+NEW ROUND-3 PINS:  sha1 e9c291b83adff55d90a2d7d4ea2b26944117719a   bytes 1710   lines 24   CR 0   no trailing LF
+BUILD OK

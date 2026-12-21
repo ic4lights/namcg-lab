@@ -1,0 +1,16 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+0658413f502579940f39d536d4abae9e960cf059 chapters/appH-microscopic-proofs.tex (1400059 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 589 pages, 4179670 bytes
+probe 'condition in place of the ordinary one': 1
+probe 'on the isotropic locus': 3
+probe 'it does not resolve the shape fork recorded above': 1
+probe 'no map between the two is recorded': 1
+probe 'remains open and PROGRAMME CONDITIONAL': 38
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS

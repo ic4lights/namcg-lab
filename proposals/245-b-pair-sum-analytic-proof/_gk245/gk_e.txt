@@ -1,0 +1,10 @@
+=== endpoint identities (expected error ~1e-40 = dps floor) ===
+x=3.0: cosh-sum err=1.84e-40  sinh-sum err=0.0
+   S0-(1/2+e^-2x/2)=1.15e-41
+   S1-(1/2-e^-2x/2)=-5.74e-42
+x=6.0: cosh-sum err=0.0  sinh-sum err=2.94e-39
+   S0-(1/2+e^-2x/2)=-1.15e-41
+   S1-(1/2-e^-2x/2)=-5.74e-42
+x=10.0: cosh-sum err=0.0  sinh-sum err=0.0
+   S0-(1/2+e^-2x/2)=-2.3e-41
+   S1-(1/2-e^-2x/2)=-2.87e-41

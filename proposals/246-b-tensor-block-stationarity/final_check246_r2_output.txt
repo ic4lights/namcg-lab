@@ -1,0 +1,33 @@
+=== (1) input pins ===
+  proposal-r2.md  sha1 1040f2044ff43edfbcc986401e1ddd8615b145fa  58074 B  922 lines
+=== (2) PRE re-verified live, anchor unique, blank line before ===
+  anchor at PRE line 2236 (byte 334362)
+=== (3) POST re-derived by independent slicing ===
+  payload occupies POST lines 2236-2311; anchor moves to POST line 2312
+=== (4) payload block inside proposal-r2.md is byte-identical ===
+  payload block: lines 472-546, 75 lines, sha1 17840ee15869c2f9f2175209431e4f0ac3112f08
+=== (5) the five corrected snippets, re-extracted from review-r1.md ===
+  snippet 1 (F-A): 323 B matched verbatim in the payload
+  snippet 2 (F-B): 561 B matched verbatim in the payload
+  snippet 5 (F-G): 187 B matched verbatim in the payload
+  snippet 3 (F-D): 'nonempty and countable' -> 'nonempty and counted' applied
+  snippet 4 (F-F): 'and the same collapse is recorded' -> 'and a parallel collapse is recorded' applied
+=== (6) F-A: the constant mode is in the payload and the record ===
+=== (7) F-B: the localization consequence is conditional ===
+=== (8) F-C: the anchor field names the unique paragraph line ===
+=== (9) F-E: the five record pointers ===
+=== (10) F-F / F-G / F-H ===
+=== (11) no new labels, refs unchanged, status untouched ===
+=== (12) verify246.py re-run ===
+  fresh run: 'checks run: 61 ; failures: 0 []' (exit 0)
+=== (13) nothing outside the proposal folder was changed ===
+  (working tree, not touched by me this round):  M chapters/appH-microscopic-proofs.tex
+  (working tree, not touched by me this round):  M reports/graph/frontier.yaml
+  (working tree, not touched by me this round):  M reports/ledger.md
+  (working tree, not touched by me this round): ?? proposals/243-b-zero-cell-occupation-generic/
+  (working tree, not touched by me this round): ?? proposals/244-b-empty-cell-spectral-input/
+  (working tree, not touched by me this round): ?? proposals/245-b-pair-sum-analytic-proof/
+  (working tree, not touched by me this round): ?? reports/sme-scout-20261220-2316.md
+
+checks run: 95 ; failures: 0 []
+FINAL CHECK OK

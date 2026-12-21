@@ -1,0 +1,112 @@
+==============================================================================
+W1  tr M(0) = T + T^{-1} on random sigma=0 data
+==============================================================================
+  PASS  W1: |tr M(0) - (T + T^-1)| < 1e-11 on 24 random sigma=0 data sets, n=1..8   worst 1.421e-14
+  PASS  W1b: M(0)[1,0] = 0 (upper triangular) on the same data   worst 0.000e+00
+
+==============================================================================
+W2  n=1 closed form, monotonicity, unique root, cell membership
+==============================================================================
+  PASS  W2a: closed form matches the trace on [0,1/2]   worst 4.263e-14
+  PASS  W2b: the trace decreases strictly on [0,1/2] on all 12 data sets
+  PASS  W2c: exactly one certified root in (0,1/2), and none when T=1
+  PASS  W2d: cos(pi mu_1) = (t0+t1)/sqrt((t0^2+1)(t1^2+1))   worst 4.996e-16
+  PASS  W2e: sin^2(pi mu_1) = (T-1)^2/((t0^2+1)(t1^2+1))   worst 3.816e-16
+  PASS  W2f: mu_1 in (0,1/2) exactly when T != 1
+
+==============================================================================
+W3  uniform sigma=0 family: root formula and the exact zero-cell threshold
+==============================================================================
+  PASS  W3a: cos(pi mu_1) = 1/cosh(eta), independent of n (48 data sets)   worst 5.169e-16
+  PASS  W3b: zero cell occupied  <=>  cosh(eta) cos(pi/(2n)) < 1 (48 data sets)   mismatches 0
+       threshold eta* = arccosh(sec(pi/(2n))):
+         n=1: cos(pi/2)=0, so cosh(eta) cos(pi/2) = 0 < 1 for EVERY eta: no threshold (Theorem B: the cell is occupied for all T != 1)
+         n=2: eta* = 0.88137359  (tau* = 2.41421356);  below: occupied, above: empty
+         n=3: eta* = 0.54930614  (tau* = 1.73205081);  below: occupied, above: empty
+         n=4: eta* = 0.40319972  (tau* = 1.49660576);  below: occupied, above: empty
+         n=8: eta* = 0.19762349  (tau* = 1.21850353);  below: occupied, above: empty
+  PASS  W3c: T = e^{2n eta} != 1 for every eta != 0 on the uniform family
+
+==============================================================================
+W7  TEETH: the n>=2 counterexample interval is non-empty
+==============================================================================
+       n=2, eta=1.2: trM(0)=121.5186 > 2, mu_1=0.313756, 1/(2n)=0.2500  cell empty: True
+       n=3, eta=1.2: trM(0)=1339.4315 > 2, mu_1=0.313756, 1/(2n)=0.1667  cell empty: True
+       n=4, eta=1.2: trM(0)=14764.7816 > 2, mu_1=0.313756, 1/(2n)=0.1250  cell empty: True
+       n=8, eta=1.2: trM(0)=217998774.6792 > 2, mu_1=0.313756, 1/(2n)=0.0625  cell empty: True
+  PASS  W7: for n=2,3,4,8 at eta=1.2, tr M(0)>2 with the zero cell EMPTY
+
+==============================================================================
+W4  the recorded scalar datum tau_j=1, sigma_j=0
+==============================================================================
+       n=1: trM(0)=2.000000000000  M(0)=[[1,6.283185],[0,1]]  shear: True
+              analytic form 2cos(2n pi mu)-2: worst dev 8.88e-16, max g 0.00e+00;  2 certified grid pts = 2 lattice pts, dev to lattice 0.00e+00, lattice covered to 0.00e+00, nearest non-certified pt at 1.00e-03;  in open cell: 0;  sign-change scan (r1 routine): 0 roots [] (informational)
+       n=2: trM(0)=2.000000000000  M(0)=[[1,12.566371],[0,1]]  shear: True
+              analytic form 2cos(2n pi mu)-2: worst dev 1.55e-15, max g 0.00e+00;  3 certified grid pts = 3 lattice pts, dev to lattice 0.00e+00, lattice covered to 0.00e+00, nearest non-certified pt at 5.00e-04;  in open cell: 0;  sign-change scan (r1 routine): 0 roots [] (informational)
+       n=3: trM(0)=2.000000000000  M(0)=[[1,18.849556],[0,1]]  shear: True
+              analytic form 2cos(2n pi mu)-2: worst dev 4.44e-15, max g 0.00e+00;  3 certified grid pts = 3 lattice pts, dev to lattice 0.00e+00, lattice covered to 0.00e+00, nearest non-certified pt at 3.33e-04;  in open cell: 0;  sign-change scan (r1 routine): 0 roots [] (informational)
+       n=4: trM(0)=2.000000000000  M(0)=[[1,25.132741],[0,1]]  shear: True
+              analytic form 2cos(2n pi mu)-2: worst dev 2.66e-15, max g 1.78e-15;  4 certified grid pts = 4 lattice pts, dev to lattice 0.00e+00, lattice covered to 0.00e+00, nearest non-certified pt at 2.50e-04;  in open cell: 0;  sign-change scan (r1 routine): 1 roots [0.75] (informational)
+  PASS  W4: tr M(0)=2, M(0) the non-trivial shear with off-diagonal 2 pi n; at eta=0 tr M = 2cos(2n pi mu)-2 <= 0 with equality exactly on the free lattice k/n, so the certified set is EXACTLY that lattice and every one of its roots is TANGENTIAL - r1's sign-change scan could not see them, so its "no positive root below 1/n" evidence was vacuous; the open cell is EMPTY
+
+==============================================================================
+W5  the recorded connection-sector datum tau_j=lambda, sigma_j=0, lambda=+-1
+==============================================================================
+       n=1, lambda=+1: T=lam^(2n)=+1  trM(0)=+2.000000000000  M(0)[0,1]=+6.283185  shear: True
+       n=1, lambda=-1: T=lam^(2n)=+1  trM(0)=+2.000000000000  M(0)[0,1]=+6.283185  shear: True
+       n=2, lambda=+1: T=lam^(2n)=+1  trM(0)=+2.000000000000  M(0)[0,1]=+12.566371  shear: True
+       n=2, lambda=-1: T=lam^(2n)=+1  trM(0)=+2.000000000000  M(0)[0,1]=+12.566371  shear: True
+       n=3, lambda=+1: T=lam^(2n)=+1  trM(0)=+2.000000000000  M(0)[0,1]=+18.849556  shear: True
+       n=3, lambda=-1: T=lam^(2n)=+1  trM(0)=+2.000000000000  M(0)[0,1]=+18.849556  shear: True
+  PASS  W5: T = lambda^{2n} = 1 (2n even), so tr M(0)=2 and M(0) is a non-trivial shear on every eigencomponent
+
+==============================================================================
+W6  TEETH: random sigma != 0 data must break W1
+==============================================================================
+  PASS  W6: the identity FAILS on sigma != 0 data (positive control)   worst deviation 5.811e+02
+
+==============================================================================
+W8  the eta = 0 exception: certified set = free lattice, open cell EMPTY (Finding 3)
+==============================================================================
+       n=1: analytic dev 8.88e-16, max g 0.00e+00;  2 certified grid pts = 2 lattice pts, dev 0.00e+00, nearest non-certified 1.00e-03;  in open cell (0,0.50000): 0;  unqualified condition predicts occupied: True
+       n=2: analytic dev 1.55e-15, max g 0.00e+00;  2 certified grid pts = 2 lattice pts, dev 0.00e+00, nearest non-certified 5.00e-04;  in open cell (0,0.25000): 0;  unqualified condition predicts occupied: True
+       n=3: analytic dev 3.11e-15, max g 0.00e+00;  2 certified grid pts = 2 lattice pts, dev 0.00e+00, nearest non-certified 3.33e-04;  in open cell (0,0.16667): 0;  unqualified condition predicts occupied: True
+       n=4: analytic dev 2.66e-15, max g 1.78e-15;  3 certified grid pts = 3 lattice pts, dev 0.00e+00, nearest non-certified 2.50e-04;  in open cell (0,0.12500): 0;  unqualified condition predicts occupied: True
+       n=6: analytic dev 5.33e-15, max g 8.88e-16;  3 certified grid pts = 3 lattice pts, dev 0.00e+00, nearest non-certified 1.67e-04;  in open cell (0,0.08333): 0;  unqualified condition predicts occupied: True
+       n=8: analytic dev 6.66e-15, max g 2.66e-15;  4 certified grid pts = 4 lattice pts, dev 0.00e+00, nearest non-certified 1.25e-04;  in open cell (0,0.06250): 0;  unqualified condition predicts occupied: True
+  PASS  W8a: at eta = 0 the certified set is exactly the free lattice k/n on [0, 1/n + 1/4], n = 1..8 (tr M = 2cos(2n pi mu)-2 verified on a lattice-resolving grid, certified count equal to the lattice count)
+  PASS  W8b: the open cell (0, 1/(2n)) is EMPTY at eta = 0 for every n = 1..8, and tr M <= 0 everywhere so no root is missed outside the grid resolution
+  PASS  W8c: TEETH - the unqualified condition cosh(0) cos(pi/(2n)) < 1 is TRUE at eta = 0, so it would predict an occupied cell while the cell is empty: the eta != 0 qualification in S3 is necessary, not cosmetic
+
+==============================================================================
+W9  the occupancy biconditional against a root scan, eta != 0 (Finding 3)
+==============================================================================
+  PASS  W9a: cos(pi mu_1) = 1/cosh(eta) on a 40-point eta != 0 grid including eta = 1e-4, smallest root found by SIGN-CHANGE scan (roots are simple for eta != 0)   worst 3.794e-14, scans 40
+  PASS  W9b: zero cell occupied  <=>  cosh(eta) cos(pi/(2n)) < 1  for every eta != 0 on that grid, tested against the scanned root and not against the condition itself   mismatches 0
+       n=2: eta* = 0.881373587 (series 0.866143676);  mu_1 at eta* = 0.25000000000, 1/(2n) = 0.25000000000, boundary: True
+       n=3: eta* = 0.549306144 (series 0.547523372);  mu_1 at eta* = 0.16666666667, 1/(2n) = 0.16666666667, boundary: True
+       n=4: eta* = 0.403199719 (series 0.402792271);  mu_1 at eta* = 0.12500000000, 1/(2n) = 0.12500000000, boundary: True
+       n=8: eta* = 0.197623487 (series 0.197611189);  mu_1 at eta* = 0.06250000000, 1/(2n) = 0.06250000000, boundary: True
+  PASS  W9c: two-sided test at the threshold eta*(n) +- 1e-6 (n = 2,3,4,8): the biconditional holds strictly below and above, and at eta* the scanned mu_1 equals 1/(2n) so the OPEN cell is empty
+
+==============================================================================
+W10  TEETH for the S2 correction: on tau_j != 0 data the trace CAN fall below 2
+==============================================================================
+  PASS  W10a: n=1, (tau_0,tau_1)=(-1,+1), sigma=0: tr M(0) = T + 1/T = -2 < 2, so the r1 clause "the trace at the apex cannot fall below 2" is false on part of the tau_j != 0 sub-class (the positivity qualifier in S2 is necessary)   tr M(0) = -2.000000000000
+  PASS  W10b: mu = 0 is NOT certified there, so the bottom channel is missing on that datum even though it lies on the tau_j != 0 sub-class
+  PASS  W10c: there tr M = -2cos(2 pi mu), the certified set is the TANGENTIAL set mu = 1/2 + k, and the open cell (0,1/2) is EMPTY   analytic dev 8.88e-16, certified [0.5 1.5]
+  PASS  W10d: on positive tau data (80 sets, n = 1..4) tr M(0) >= 2 always, so the positivity qualifier in S2 is exactly the hypothesis that is needed   worst violation 0.000e+00 over 80
+  PASS  W10e: tr M(0) - 2 = (T-1)^2/T on random MIXED-SIGN sigma=0 data (so mu=0 is certified iff T = 1, for any T != 0 - the identity behind S2)   worst 4.263e-14 over 117 sets
+  PASS  W10f: mu = 0 certified on T = 1 data and NOT certified on a 2% perturbation (T != 1), n = 1..4
+
+==============================================================================
+W11  the corrected coefficient identities and endpoint, numerically (Finding 1)
+==============================================================================
+  PASS  W11a: A + B = D/T, i.e. (T+T^-1) + (t0/t1+t1/t0) = (t0^2+1)(t1^2+1)/T, on 40 random positive (t0,t1)   worst 3.553e-15
+  PASS  W11b: tr M(1/2) = -(t0^2+t1^2)/T = 2 - (t0+t1)^2/T (the corrected endpoint)   worst 2.665e-15
+  PASS  W11c: TEETH - the r1 endpoint -(t0+t1)^2/T is off by exactly +2 on all 40 sets   worst |offset - 2| 2.665e-15
+  PASS  W11d: TEETH - the r1 "second coefficient = D/T" is off by exactly (T^2+1)/T on all 40 sets   worst 5.329e-15
+  PASS  W11e: the trace decreases strictly on [0,1/2] on all 40 sets (the corrected monotonicity chain)
+
+==============================================================================
+SUMMARY: 32 PASS, 0 FAIL

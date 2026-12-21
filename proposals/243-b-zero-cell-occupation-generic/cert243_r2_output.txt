@@ -1,0 +1,23 @@
+PRE  f0d6b98e7e0618f5b42179f0f29d88ea112405c5  1379493 B  CRLF=7045
+PAY  f07959ceb918280d0ec37389f88b50d1595a790a  5132 B  CRLF=25
+POST 364b0faf9b23d14f388f11ed2260f54c6f015d30  1384625 B  CRLF=7070  (pure insertion, +5132 B, +25 lines)
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg243cert-gltx6yyc
+compile certificate (cert243r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+364b0faf9b23d14f388f11ed2260f54c6f015d30 chapters/appH-microscopic-proofs.tex (1384625 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 585 pages, 4154224 bytes
+probe 'coefficient is negative for positive': 1
+probe 'cannot fall below': 1
+probe 'the bottom channel can still be missing': 1
+probe 'the certified set is the free lattice': 1
+probe 'transmission data together with the recorded gluings': 1
+probe 'is therefore a theorem in both directions': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+scratch removed: True
+CERT PASS

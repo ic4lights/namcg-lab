@@ -1,0 +1,41 @@
+=== M2: S2a term-wise reflection residuals (parsed from explore245_f_output.txt) ===
+  rows parsed: m = [1, 2, 3, 4, 5, 6, 7, 8]
+    m=1  resid1 = 5.199e-63
+    m=2  resid1 = 5.679e-63
+    m=3  resid1 = 8.01e-64
+    m=4  resid1 = -6.936e-65
+    m=5  resid1 = -4.154e-66
+    m=6  resid1 = 4.748e-66
+    m=7  resid1 = 1.519e-64
+    m=8  resid1 = 3.039e-63
+  min |resid1| = 4.154e-66   (recorded literal -4.154e-66)
+  max |resid1| = 5.679e-63   (recorded literal 5.679e-63)
+  max |REL1|   = 5.268e-61   (recorded literal 5.268e-61)
+
+  CORRECTED RANGE asserted in proposal-r3.md: 4.154e-66 ... 5.679e-63
+  min endpoint matches: True
+  max endpoint matches: True
+  REL1 max matches the unchanged "<= 5.3e-61": True (recorded 5.268e-61 <= 5.3e-61: True)
+
+  The round-2 figure "8.0e-66" appears in the S2a block: False
+  The round-2 figure "5.2e-63" appears in the S2a block: False
+  (8.01e-64 IS present -- it is the m=3 value, which is where the round-2 figure came from.)
+
+=== M3: S2b sign-constancy residuals (parsed from explore245_f_output.txt) ===
+  a=0.25  values ['-2.33e-61', '-3.89e-61', '3.89e-61', '-3.11e-61', '-2.13e-59']
+           recorded max-magnitude literal -2.13e-59  ->  magnitude 2.13e-59
+           row max abs asserted in proposal-r3.md: 2.13e-59   match: True
+  a=0.5   values ['0.0', '0.0', '0.0', '0.0', '0.0']
+           recorded max-magnitude literal 0.0  ->  magnitude 0.0
+           row max abs asserted in proposal-r3.md: 0.0   match: True
+  a=0.9   values ['5.06e-61', '1.01e-60', '-1.13e-60', '2.1e-60', '-1.22e-59']
+           recorded max-magnitude literal -1.22e-59  ->  magnitude 1.22e-59
+           row max abs asserted in proposal-r3.md: 1.22e-59   match: True
+
+  OVERALL maximum absolute value = 2.13e-59  (at a=0.25)
+  asserted in proposal-r3.md: 2.13e-59   match: True
+  the script's own printed invariant "<= 1e-58 absolute at dps=60" holds: True
+  the round-2 figure "1.2e-59" is the a=0.9 ROW max, not the overall max: True
+
+M2/M3 EXTRACTION CONFIRMED: the corrected figures in proposal-r3.md are what the recorded
+output contains.  S2a 4.154e-66 ... 5.679e-63 absolute, REL1 <= 5.3e-61;  S2b overall max 2.13e-59

@@ -1,0 +1,14 @@
+=== (0) canonical payload_r3.tex ===
+bytes=1710 lines=24 sha1=e9c291b83adff55d90a2d7d4ea2b26944117719a CR=0 no trailing LF  -- pin confirmed
+=== part _r3_part1.md: 13758 B ===
+=== part _r3_part2.md: 8935 B ===
+=== part _r3_part3.md: 33715 B ===
+=== (1) token located: exactly one occurrence, alone on its line inside a ```latex fence ===
+=== (2) re-extraction from the assembled file ===
+fence lines 394-419; block bytes=1710 lines=24 sha1=e9c291b83adff55d90a2d7d4ea2b26944117719a
+BYTE-IDENTICAL to payload_r3.tex: True
+=== (3) backslash survival ===
+payload backslashes=92; assembled file backslashes=246 (>= payload; no escape eating)
+=== (4) write proposal-r3.md ===
+bytes=58106 lines=789 sha1=90913085592882fdb2bdd404ac83fa74318b0d56 CR=0 endsLF=True
+ASSEMBLY OK

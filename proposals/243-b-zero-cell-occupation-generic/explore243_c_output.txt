@@ -1,0 +1,46 @@
+==============================================================================
+C1  the recorded NAMCG scalar datum tau=1, sigma=0: bottom of the spectrum
+==============================================================================
+  n=1: tr M(0) = 2.000000000000;  M(0) = [[1.0000, 6.283185], [0.0000, 1.0000]]  -> a non-trivial shear, so mu=0 is a certified root with d=1
+        roots below 1/n from a 1e-4 scan: 0; the scan returns no positive root at all near 0 (the root is at mu=0): True
+        C_ray(X=100) = -0.0002760306   (flat-cone term (1/12)(1/n-n) =  0.0000000000)
+        C_ray(X=200) = -0.0683994499   (flat-cone term (1/12)(1/n-n) =  0.0000000000)
+  n=2: tr M(0) = 2.000000000000;  M(0) = [[1.0000, 12.566371], [0.0000, 1.0000]]  -> a non-trivial shear, so mu=0 is a certified root with d=1
+        roots below 1/n from a 1e-4 scan: 0; the scan returns no positive root at all near 0 (the root is at mu=0): True
+        C_ray(X=100) = -0.1256223332   (flat-cone term (1/12)(1/n-n) = -0.1250000000)
+        C_ray(X=200) = -0.2710991090   (flat-cone term (1/12)(1/n-n) = -0.1250000000)
+
+==============================================================================
+C2  C_ray on data sets either side of the derived zero-cell threshold (n=2)
+==============================================================================
+  derived threshold for n=2: eta < arccosh(sec(pi/4)) = 0.881374
+  uniform tau=1 (NAMCG)    T=   1.0000  trM(0)=      2.0000  mu_1=0.000000  cell=0.2500 EMPTY
+       X=   100:  C_ray = -1.205893   -sqrt(X/2pi) = -3.989423   C - pred =  2.783530
+       X=   200:  C_ray = -10.995851   -sqrt(X/2pi) = -5.641896   C - pred = -5.353955
+       X=   400:  C_ray = -58.732214   -sqrt(X/2pi) = -7.978846   C - pred = -50.753368
+  uniform tau=e^0.5        T=   7.3891  trM(0)=      7.5244  mu_1=0.152910  cell=0.2500 OCCUPIED
+       X=   100:  C_ray = -50.064764   -sqrt(X/2pi) = -3.989423   C - pred = -46.075341
+       X=   200:  C_ray = -100.064764   -sqrt(X/2pi) = -5.641896   C - pred = -94.422868
+       X=   400:  C_ray = -200.064764   -sqrt(X/2pi) = -7.978846   C - pred = -192.085919
+  uniform tau=e^0.9        T=  36.5982  trM(0)=     36.6256  mu_1=0.254165  cell=0.2500 EMPTY
+       X=   100:  C_ray = -50.094783   -sqrt(X/2pi) = -3.989423   C - pred = -46.105360
+       X=   200:  C_ray = -100.094783   -sqrt(X/2pi) = -5.641896   C - pred = -94.452887
+       X=   400:  C_ray = -200.094783   -sqrt(X/2pi) = -7.978846   C - pred = -192.115937
+  uniform tau=e^1.5        T= 403.4288  trM(0)=    403.4313  mu_1=0.360240  cell=0.2500 EMPTY
+       X=   100:  C_ray = -50.115234   -sqrt(X/2pi) = -3.989423   C - pred = -46.125811
+       X=   200:  C_ray = -100.115234   -sqrt(X/2pi) = -5.641896   C - pred = -94.473338
+       X=   400:  C_ray = -200.115234   -sqrt(X/2pi) = -7.978846   C - pred = -192.136388
+  random sigma=0           T=   0.9494  trM(0)=      2.0027  mu_1=0.003995  cell=0.2500 OCCUPIED
+       X=   100:  C_ray = -0.124723   -sqrt(X/2pi) = -3.989423   C - pred =  3.864700
+       X=   200:  C_ray = -0.124723   -sqrt(X/2pi) = -5.641896   C - pred =  5.517173
+       X=   400:  C_ray = -0.124723   -sqrt(X/2pi) = -7.978846   C - pred =  7.854123
+
+==============================================================================
+C3  exact root formula for uniform sigma=0 data versus the scan (n=2, eta=0.9)
+==============================================================================
+  exact (|mu|<6): [-0.745835 -0.5      -0.254165  0.254165  0.5       0.745835]
+  scan   (|mu|<6): [-5.745835 -5.254165 -4.745835 -4.254165 -3.745835 -3.254165 -2.745835
+ -2.254165 -1.745835 -1.254165 -0.745835 -0.254165  0.254165  0.745835
+  1.254165  1.745835  2.254165  2.745835  3.254165  3.745835  4.254165
+  4.745835  5.254165  5.745835]
+  max |exact - nearest scan| = 2.46e-01

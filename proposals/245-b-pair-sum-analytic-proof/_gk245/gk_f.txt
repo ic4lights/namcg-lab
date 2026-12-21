@@ -1,0 +1,120 @@
+=== S1  reflection formula  I_{-nu}(x) = I_nu(x) + (2/pi) sin(nu pi) K_nu(x) ===
+     (DLMF 10.27.2, in section 10.27 'Connection Formulas'; checked against
+      dlmf.nist.gov/10.27 on 2026-12-21.  review-r1 cited 10.27.5, which is the
+      integer-order K_n limit: a numbering slip only, the formula is unaffected.)
+     INVARIANT: RELATIVE residual <= 1e-60 at dps=60 at every (nu,x) below.
+     (The ABSOLUTE residual scales with the term magnitude, e.g. 5e-37 at x=60.)
+nu=0.37 x=3.3: |I_-nu|=6.09 |I_nu|=6.07535 |corr|=0.0146446  resid=5.469e-62  REL resid=8.981e-63
+nu=1.9 x=21.7: |I_-nu|=2.10115e+8 |I_nu|=2.10115e+8 |corr|=2.14964e-11  resid=2.151e-54  REL resid=1.024e-62
+nu=0.05 x=0.4: |I_-nu|=1.09545 |I_nu|=0.984254 |corr|=0.111193  resid=-1.945e-62  REL resid=-1.775e-62
+nu=2.71 x=60.0: |I_-nu|=5.54135e+24 |I_nu|=5.54135e+24 |corr|=7.55732e-28  resid=-5.147e-37  REL resid=-9.289e-62
+nu=0.25 x=8.0: |I_-nu|=425.775 |I_nu|=425.775 |corr|=6.61787e-5  resid=-7.064e-60  REL resid=-1.659e-62
+nu=0.5 x=3.0: |I_-nu|=4.63776 |I_nu|=4.61482 |corr|=0.0229349  resid=4.23e-61  REL resid=9.12e-62
+
+=== S2  folding identity  S = T_a + (2/pi) sin(a pi) Ksum ===
+     S2a: term-wise reflection at the reflected orders a-2m = -(2m-a), nu := 2m-a.
+          INVARIANT-1: I_{-nu} - I_nu - (2/pi) sin(nu pi) K_nu = 0   (plain reflection).
+          INVARIANT-2: I_{a-2m} - I_{2m-a} + (2/pi) sin(a pi) K_{2m-a} = 0
+                       (the folded form, using sin(nu pi) = -sin(a pi)); both at the dps floor.
+  m=1 nu=1.75: e^-x|I_-nu|=0.11693312  resid1=5.199e-63  resid2=5.199e-63  REL1=4.446e-62
+  m=2 nu=3.75: e^-x|I_-nu|=0.057142961  resid1=5.679e-63  resid2=5.679e-63  REL1=9.938e-62
+  m=3 nu=5.75: e^-x|I_-nu|=0.01748523  resid1=8.01e-64  resid2=8.011e-64  REL1=4.581e-62
+  m=4 nu=7.75: e^-x|I_-nu|=0.0035448514  resid1=-6.936e-65  resid2=-6.914e-65  REL1=-1.956e-62
+  m=5 nu=9.75: e^-x|I_-nu|=0.00049806684  resid1=-4.154e-66  resid2=-4.154e-66  REL1=-8.274e-63
+  m=6 nu=11.75: e^-x|I_-nu|=1.7601375e-5  resid1=4.748e-66  resid2=0.0  REL1=9.146e-62
+  m=7 nu=13.75: e^-x|I_-nu|=0.00038744639  resid1=1.519e-64  resid2=-3.798e-65  REL1=3.881e-61
+  m=8 nu=15.75: e^-x|I_-nu|=0.0057672167  resid1=3.039e-63  resid2=0.0  REL1=5.268e-61
+     S2b: sign constancy  sin((2m-a) pi) + sin(a pi) = 0  (the algebraic step of the folding).
+          INVARIANT: at the dps floor (<= 1e-58 absolute at dps=60).
+  a=0.25: m=1,2,3,7,50 -> ['-2.33e-61', '-3.89e-61', '3.89e-61', '-3.11e-61', '-2.13e-59']
+  a=0.5: m=1,2,3,7,50 -> ['0.0', '0.0', '0.0', '0.0', '0.0']
+  a=0.9: m=1,2,3,7,50 -> ['5.06e-61', '1.01e-60', '-1.13e-60', '2.1e-60', '-1.22e-59']
+     S2c: MATCHED truncation (both sides cut at the SAME J; here J <= x/2 so no term is large).
+          INVARIANT: T(J) + (2/pi) sin(a pi) K(J) - [P(J)+Q(J)] = 0, and
+                     T(J) + (2/pi) sin(a pi) K(J) - S_J + e^{-x} I_{2(J+1)-a}(x) = 0.
+  a=0.25 x=8.0 J=2: T=0.46367405127 corr=7.66622038645e-8 S_J=0.481159505174
+      resid1 = T+corr-(P+Q)               = 3.889e-62
+      resid2 = T+corr-S_J+e^-x I_(2J+2-a) = -1.215e-62   (tail = 0.01749)
+  a=0.25 x=8.0 J=4: T=0.499117762584 corr=8.64532811326e-7 S_J=0.499620691644
+      resid1 = T+corr-(P+Q)               = 3.889e-62
+      resid2 = T+corr-S_J+e^-x I_(2J+2-a) = 2.226e-62   (tail = 0.0005021)
+     S2d: LARGE matched J (J=400, as in explore245_a.py).  Both sides are ~1e1487, so the
+          ABSOLUTE residual is rounding at the MAGNITUDE of the terms, not a failure.
+          INVARIANT: |T+corr-S_J| / (|T|+|corr|) <= 1e-55 at dps=60.
+  a=0.1 x=8.0 J=400: T=-4.127792433e+1487 corr=4.127792433e+1487 S_J=0.5000000492
+      |T+corr-S_J| = 6.3622e+1429   RELATIVE residual = 7.7065e-59
+      explore245_a.py prints only the ABSOLUTE value 6.36e+1429 in its 'T+corr-S' column;
+      that column is cancellation noise and must not be read as a check (review-r1 F1b).
+     S2e: DIVERGENCE of the signed two-sided sum (the obstruction).  Each T(J) is computed
+          FRESH, not accumulated: accumulating from j=-256 loses the growth signal once the
+          running sum exceeds the working precision relative to the later terms.
+          INVARIANT: |T(J)| grows with J, and e^-x|I_{a-2m}| grows for 2m >> x.
+  x=8.0 a=0.1: |T(J=2)| = 0.464137
+  x=8.0 a=0.1: |T(J=4)| = 0.499143
+  x=8.0 a=0.1: |T(J=8)| = 0.496659
+  x=8.0 a=0.1: |T(J=16)| = 7.2843e+9
+  x=8.0 a=0.1: |T(J=32)| = 1.13596e+44
+  x=8.0 a=0.1: |T(J=64)| = 5.3595e+131
+  x=8.0 a=0.1: |T(J=128)| = 5.1121e+345
+  x=8.0 a=0.1: |T(J=256)| = 7.43847e+850
+  term e^-x |I_(a-2m)| at m=8: 0.00311336
+  term e^-x |I_(a-2m)| at m=32: 1.13133e+44
+  term e^-x |I_(a-2m)| at m=64: 5.35414e+131
+  term e^-x |I_(a-2m)| at m=128: 5.11084e+345
+  term e^-x |I_(a-2m)| at m=200: 4.80259e+620
+  term e^-x |I_(a-2m)| at m=256: 7.43802e+850
+  => the reflected orders do NOT tend to zero: K_nu(x) ~ (1/2)Gamma(nu)(x/2)^{-nu} GROWS
+     with order at fixed x.  The signed two-sided Bessel sum diverges.  Hypothesis class:
+     two-sided order lattice with non-integer shift; it does NOT obstruct the one-sided sum
+     or integer shifts.
+
+=== S3  the a=1 multiplicity: at a=1 the two progressions {1+2j} and {(2-1)+2j} COINCIDE, ===
+    so each odd order appears TWICE.  INVARIANT: the pair sum equals e^{-x} sinh x =
+    1/2 - e^{-2x}/2, while the multiplicity-ONE reading equals HALF of that, 1/4 - e^{-2x}/4.
+  x=3.0: S(1,x)=0.4987606239116668  e^-x sinh x=0.4987606239116668  1/2-e^-2x/2=0.4987606239116668
+      S-(1/2-e^-2x/2)=-2.334e-61   multiplicity-one e^-x sum I_(2m+1)=0.2493803119558334  (=1/4-e^-2x/4=0.2493803119558334, differs from S(1,x) by -0.2494)
+  x=6.0: S(1,x)=0.4999969278938233  e^-x sinh x=0.4999969278938233  1/2-e^-2x/2=0.4999969278938233
+      S-(1/2-e^-2x/2)=-1.167e-61   multiplicity-one e^-x sum I_(2m+1)=0.2499984639469117  (=1/4-e^-2x/4=0.2499984639469117, differs from S(1,x) by -0.25)
+  x=10.0: S(1,x)=0.4999999989694232  e^-x sinh x=0.4999999989694232  1/2-e^-2x/2=0.4999999989694232
+      S-(1/2-e^-2x/2)=1.556e-61   multiplicity-one e^-x sum I_(2m+1)=0.2499999994847116  (=1/4-e^-2x/4=0.2499999994847116, differs from S(1,x) by -0.25)
+
+=== S4  factor-2 column (F7).  explore245_b.py's LAST column is C(a)/((1/2)cos(pi a)),
+    i.e. TWICE C(a)/cos(pi a); the round-1 header mislabelled it.  INVARIANT: the two
+    conventions differ by exactly the factor 2 at every a.
+  reference x = 16.0
+  a       C(a)           cos(pi a)        C/cos(pi a)     C/((1/2)cos(pi a))  [b.py column]
+  0.1  0.4480519946  0.9510565163  0.47111  0.942219
+  0.2  0.3581312302  0.8090169944  0.442675  0.885349
+  0.25  0.3012888202  0.7071067812  0.426087  0.852173
+  0.3  0.2381222904  0.5877852523  0.405118  0.810236
+  0.4  0.09838517579  0.3090169944  0.318381  0.636762
+  0.5  -0.04912254621  4.081838735e-72  -1.20344e+70  -2.40688e+70
+  0.6  -0.1918497517  -0.3090169944  0.620839  1.24168
+  0.61  -0.2053843165  -0.3387379202  0.606322  1.21264
+  0.7  -0.3176993523  -0.5877852523  0.540502  1.081
+  0.8  -0.4160338433  -0.8090169944  0.514246  1.02849
+  0.9  -0.4785569732  -0.9510565163  0.503185  1.00637
+  At a=1/2 the divisor cos(pi a) vanishes (4e-72 at dps=70) while C(1/2,16) = -0.049 != 0, so
+  C is NOT proportional to cos(pi a): this is the numerical content of the manuscript claim
+  that the measured coefficient is not (1/2)cos(pi a), which vanishes at a=1/2.
+
+  Cross-check of the factor-2 identification against review-r1 itself: the review halved the
+  b.py column at x=16 and quoted 0.471 / 0.426 / 0.318 / 0.621 / 0.503 at a=0.1/0.25/0.4/0.6/0.9.
+  The C/cos(pi a) column above gives 0.471110 / 0.426087 / 0.318381 / 0.620839 (a=0.6) /
+  0.503185: an exact match to the review's three digits, pinning the convention independently.
+
+  Reconciliation with the item-244 r1 record (that review's L35 lists ratios 0.465, 0.371,
+  0.184, 0.676, 0.505 at a=0.07, 0.25, 0.4, 0.61, 0.9; it states neither convention nor x).
+  INVARIANT: under C/cos(pi a) at x=5 the recorded 0.371 and 0.184 are reproduced exactly;
+  the halved convention C/((1/2)cos) is ruled out at every x by a factor 2.
+  a        C/cos(pi a): x=3       x=5        x=16        r1 record
+  0.07   0.454116   0.463896   0.479451   0.465
+  0.25   0.336732   0.370894   0.426087   0.371
+  0.4   0.101693   0.183998   0.318381   0.184
+  0.61   0.731474   0.684256   0.606322   0.676
+  0.9   0.506899   0.505504   0.503185   0.505
+  => 0.371 and 0.184 match x=5 exactly; 0.465 and 0.505 match to <=0.3%; 0.676 is 1.2% from
+     the x=5 value 0.684.  The record does not state its x or its rounding, so the residual
+     offset at a=0.61 is NOT explained here and is not load-bearing: the conclusion -- C is
+     not proportional to cos(pi a), and the two packages measured at different x -- holds
+     either way.

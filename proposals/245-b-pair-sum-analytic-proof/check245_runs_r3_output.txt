@@ -1,0 +1,39 @@
+=== per-line longest space-free run (budget 65) ===
+line | round2 | round3 | changed?
+  18 |      21 |      21 | 
+  19 |      16 |      16 | CHANGED
+  20 |      48 |      48 | CHANGED
+  21 |      10 |      10 | CHANGED
+  22 |      13 |      13 | 
+
+block maximum: round2 = 59 (line 6)   round3 = 59 (line 6)
+lines whose run changed: NONE
+lines whose TEXT changed: [19, 20, 21]
+
+=== the changed lines, measured ===
+  L19: round2 run 16 -> round3 run 16   (delta +0)
+  L20: round2 run 48 -> round3 run 48   (delta +0)
+  L21: round2 run 10 -> round3 run 10   (delta +0)
+  maximum over the changed lines = 48
+
+=== the longest unbreakable token in the block, and whether the insertion created it ===
+  token: \(K_\nu(x)\sim\tfrac12\Gamma(\nu)(x/2)^{-\nu}\),   (length 48)
+  present in round-2 block: True   in round-3 block: True
+  round-2 line holding it: [20]   round-3 line holding it: [20]
+  => the 48-character run on line 20 is PRE-EXISTING, not created by the insertion.
+
+=== the inserted text itself ===
+  'for non-integer \\(a\\) '  = 22 bytes
+  longest space-free token inside the insertion: 11 characters ("for non-integer" = 16)
+
+lines over budget: round2 NONE   round3 NONE
+
+INVARIANTS CONFIRMED:
+  * the block maximum space-free run is UNCHANGED at 59 (line 6, untouched by the insertion);
+  * no line exceeds the 65-character budget in either block;
+  * the reflow changed NO line's longest space-free run (lines 19-21 measure 16/48/10 in BOTH
+    blocks), so the insertion moves no text closer to the margin;
+  * the 48-character run on line 20 is the pre-existing K_nu token, not new;
+  * review-r2 L238's "16 characters" is exactly the line-19 run; the round-3 draft's hand-
+    computed 39/14/10 was WRONG and is corrected to the measured 16/48/10 in proposal-r3.md.
+TEXTUAL SCAN ONLY.  The compile-level 2pt Overfull hbox scan is the integrator's F9.

@@ -1,0 +1,75 @@
+\paragraph{Stationarity of the tensor block: an exact criterion and a counted deformation space (conditional; not closure).}
+The missing step above asks for \(\delta S_D=0\) on the allowed fixed-volume
+variations. Two exact facts localise it. Write \(H_D^{(0)}=-\ln\rho_D^{(0)}\)
+and, for a path \(\rho_\epsilon\) of states,
+\(\Sigma(\epsilon)=-S(\rho_\epsilon)+\langle H_D^{(0)}\rangle_\epsilon\). Then
+\(\Sigma(0)=0\) and \(\Sigma'(0)=0\) identically, \(\Sigma\) being the relative
+entropy \(S(\rho_\epsilon\|\rho_D^{(0)})\): the fixed-algebra first law above is
+the automatic stationarity of a nonnegative functional, carries no
+stationarity information, and \(\delta S_D=0\) is exactly the additional
+condition \(\delta\langle H_D^{(0)}\rangle=0\). \(\delta S_D=0\) cannot hold on all traceless symmetric variations unless
+\(H_D^{(0)}\) is a multiple of the identity, since
+\(\operatorname{Tr}(\delta\rho\,H_D^{(0)})=0\) for every traceless symmetric
+\(\delta\rho\) if and only if \(H_D^{(0)}\) is a multiple of the identity.
+Conditional on Assumption~\ref{ass:EE} and on \(H_D^{(0)}\) not being a scalar,
+the allowed class is then a proper subspace on which the linear functional
+\(\delta\rho\mapsto\operatorname{Tr}(\delta\rho\,H_D^{(0)})\) vanishes; the
+non-scalar-ness of \(H_D^{(0)}\) is not derived here.
+
+In the Gaussian conical-contact class of the paragraph on the
+Schwinger--Dyson insertion, pairing the response
+\(\partial_\varepsilon S_D=\operatorname{Tr}(G_1BG_1P)-\tfrac12\operatorname{Tr}(G_1B)\)
+with a traceless symmetric \(B\) gives
+\(\operatorname{Tr}\bigl(B\,Y\bigr)/2\) with \(Y:=2G_1PG_1-G_1\). The response
+then vanishes for every such \(B\) if and only if \(Y=\lambda\,\mathbb I\) for
+some scalar \(\lambda\), because the trace pairing is non-degenerate on
+symmetric matrices with scalars as its orthogonal complement in the
+traceless sector. This is \(N(N+1)/2-1\) independent conditions on
+\((G_1,P)\), and \(G_1=A_1^{-1}\) invertible makes the solution set exactly
+the one-parameter family
+\[
+  P=\tfrac12\,A_1\bigl(\mathbb I+\lambda A_1\bigr),\qquad\lambda\in\mathbb R .
+\]
+The hyperplane recorded in that paragraph is the pairing of \(B\) with \(Y\);
+the statement for all \(B\) is the scalar-ness of \(Y\). The family consists of
+polynomials in the background block operator, whereas \(P\) is recorded there as
+supported at the branch locus and its explicit form in this class is not given,
+so whether the indicated \(P\) lies in the family is not determined here.
+
+The deformation representing the block in the replica action is nonempty and
+counted. In the rotation-invariant class about a constant background, with
+\(t=r^2=(x^1)^2+(x^2)^2\), \(i,j\in\{1,2\}\) and
+\(\hat a,\hat b\in\{3,4\}\), the deformations
+\[
+  \delta G_{ij}=a(t)\,\delta_{ij}+b(t)\,x_ix_j,\qquad
+  \delta G_{\hat a\hat b}=c(t)\,\delta_{\hat a\hat b},\qquad
+  \delta G_{i\hat a}=0,\qquad c=-a-\tfrac{t}{2}\,b
+\]
+have vanishing trace identically in the two profiles \(a,b\), and the paragraph on rotation-covariant directions records the first-order
+\(\delta\rho=0\) directions as the variations at fixed \(G\)-volume density, on
+which \(\delta G\) is traceless. Imposing transversality, which the gauge fixing of
+Definition~\ref{def:allowed} permits, gives the single equation
+\[
+  2\bigl(a+tb\bigr)^{\prime}+b=0,
+\]
+whose general solution is \(a=-tB(t)-\int^{t}\tfrac12 B+C\) for arbitrary \(B\)
+and constant \(C\); the fixed-volume, transverse, rotation-invariant tensor-block
+deformation space is one free function together with the one-parameter constant
+mode \(a=C,\ b=0\) \((c=-C)\), the constant relative rescaling of the two blocks.
+
+The fixed-volume hypothesis is not the source of tensor-block stationarity. In
+the proof of Lemma~\ref{lem:arbitrary} the fixed-volume constraint acts on the
+trace sector, which the Chapter~5 split has already projected out, so it
+constrains \(T_{\mu\nu}\) not at all, and a parallel collapse is recorded
+microscopically, where about \(\bar\Theta\) the only first-order direction with
+\(\delta\rho=0\) for which the scalar, connection and ghost operators are all
+\(P\)-invariant is the constant relative rescaling of the two blocks. These
+statements are for finite \(N\), the Gaussian conical-contact class, the
+rotation-invariant block class about a constant background with vanishing mixed
+components and profiles in \(t=r^2\) alone, first order in the deformation, the
+flat matrix measure of Equation~\eqref{eq:Smatrix} and the fixed-geometry,
+fixed-measure replica prescription. They do not compute
+\(\langle\mathcal I_n\rangle_n\) for any deformation above, do not give the
+explicit branch-locus \(P\), do not establish fixed-volume stationarity of the
+tensor block, and do not derive Assumption~\ref{ass:EE}. Problem~B remains open
+and PROGRAMME CONDITIONAL.

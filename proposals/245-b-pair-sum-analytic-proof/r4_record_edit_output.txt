@@ -1,0 +1,77 @@
+ctrl : expect_absent FIRED on present needle '1,760'
+ctrl : expect_absent FIRED on present needle '1,391,256'
+ctrl : expect_present FIRED on absent needle
+ctrl : uniqueness guard FIRED on a duplicated marker
+ctrl : fence scanner control OK (2 blocks, closing fence not re-read)
+ABORT: unterminated fence
+ctrl : unterminated-fence guard FIRED
+ok   : review-r3.md 'Corrected snippet' holds exactly 2 fenced blocks (got 2)
+ok   : Edit-1 block has 11 lines (got 11)
+ok   : Edit-1 block keeps the gatekeeper's 2-space indent
+ok   : Edit-1 block contains '1,737'
+ok   : Edit-1 block contains '1,391,233'
+ok   : Edit-1 block contains '7,137 + 25 = 7,162'
+ok   : Edit-1 block contains '160d9fbb9f18f592a39de3f4d9dd7f572bae869e'
+ok   : Edit-1 block contains 'review-r2.md'
+ok   : Edit-1 block contains 'pk.to_crlf_payload'
+ok   : Edit-1 block free of superseded figure '1,760'
+ok   : Edit-1 block free of superseded figure '1,391,256'
+ok   : Edit-2 block has 3 lines (got 3)
+ok   : Edit-2 block contains '1,737'
+ok   : Edit-2 block contains '1,391,233'
+ok   : Edit-2 block contains 'Change 1'
+ok   : Edit-2 block free of superseded figure '1,760'
+ok   : Edit-2 block free of superseded figure '1,391,256'
+
+== proposal-r3.md BEFORE ==
+   sha1 90913085592882fdb2bdd404ac83fa74318b0d56  58106 B  789 lines  CR 0
+ok   : proposal-r3.md carries no CR (LF-only record file)
+ok   : BEFORE: fenced block sha1 = e9c291b83adff55d90a2d7d4ea2b26944117719a
+ok   : BEFORE: fenced block 1710 B (pin 1710 B)
+ok   : BEFORE: fenced block 24 lines, no trailing LF
+ok   : BEFORE: fenced block carries no CR
+ok   : BEFORE: fenced block byte-identical to payload_r3.tex
+ok   : BEFORE: payload_r3.tex on disk still e9c291b83adff55d90a2d7d4ea2b26944117719a / 1710 B
+ok   : superseded figure '1,760' present before the edit (count 2)
+ok   : superseded figure '1,391,256' present before the edit (count 1)
+ok   : Edit-1 start marker occurs exactly once
+ok   : Edit-1 end marker occurs exactly once
+ok   : Edit-1 end marker follows its start marker
+ok   : Edit-1 line-initial text preserved: "  payload's last line and the anchor."
+ok   : Edit-1 region ends at a line break
+ok   : Edit-1 old region occurs exactly once
+ok   : Edit-2 start marker occurs exactly once
+ok   : Edit-2 end marker occurs exactly once
+ok   : Edit-2 end marker follows its start marker
+ok   : Edit-2 preceding sentence preserved verbatim: 'The phrase alone is 21. '
+ok   : Edit-2 region ends at a line break
+ok   : Edit-2 old region occurs exactly once
+ok   : both new regions occur exactly once
+ok   : round-trip: undoing the two edits reproduces the original file exactly
+
+== proposal-r3.md AFTER (in memory) ==
+ok   : no CR introduced
+ok   : superseded figure '1,760' no longer occurs anywhere in proposal-r3.md
+ok   : superseded figure '1,391,256' no longer occurs anywhere in proposal-r3.md
+ok   : corrected figure '1,737' present after the edit (count 4)
+ok   : corrected figure '1,391,233' present after the edit (count 2)
+ok   : corrected figure '160d9fbb9f18f592a39de3f4d9dd7f572bae869e' present after the edit (count 1)
+ok   : AFTER: fenced block sha1 = e9c291b83adff55d90a2d7d4ea2b26944117719a
+ok   : AFTER: fenced block 1710 B (pin 1710 B)
+ok   : AFTER: fenced block 24 lines, no trailing LF
+ok   : AFTER: fenced block carries no CR
+ok   : AFTER: fenced block byte-identical to payload_r3.tex
+ok   : AFTER: payload_r3.tex on disk still e9c291b83adff55d90a2d7d4ea2b26944117719a / 1710 B
+
+== written ==
+   sha1 aec066c4a98550f6b79e7d9e29098a915396234d  58607 B  795 lines  CR 0
+ok   : file on disk byte-identical to what was written
+ok   : ON-DISK: fenced block sha1 = e9c291b83adff55d90a2d7d4ea2b26944117719a
+ok   : ON-DISK: fenced block 1710 B (pin 1710 B)
+ok   : ON-DISK: fenced block 24 lines, no trailing LF
+ok   : ON-DISK: fenced block carries no CR
+ok   : ON-DISK: fenced block byte-identical to payload_r3.tex
+ok   : ON-DISK: payload_r3.tex on disk still e9c291b83adff55d90a2d7d4ea2b26944117719a / 1710 B
+ok   : on-disk file free of the superseded figures
+
+ALL CHECKS PASSED  (0 failed checks)

@@ -1,0 +1,75 @@
+repo root: C:\Users\redgi\Projects\namcg-lab@gpu
+--- F7: the four line-count quantities --------------------------------
+  files scanned                              30
+  CRLF terminators   sum(text.count(CRLF))   17062
+  round-1 split() total                      17092  (= terminators + 30)
+  text lines  (terminators + unterminated)   17091  (= terminators + 29)
+  files ending in CRLF                       1  (appH-microscopic-proofs.tex)
+  identities hold                            YES
+  REPORTED FIGURE (round-2): 17062 CRLF-terminated lines across 30 files
+
+--- object 1 (narrow): matrix / fluctuation space
+  A_n                    3 hits  appH-microscopic-proofs.tex:3025, appH-microscopic-proofs.tex:3042, appH-microscopic-proofs.tex:6416
+  G_n                    1 hits  appH-microscopic-proofs.tex:3042
+  G_1=A_1^{-1}           2 hits  appH-microscopic-proofs.tex:2263, appH-microscopic-proofs.tex:3027
+  block quadratic form   1 hits  appH-microscopic-proofs.tex:3025
+  conical-contact        5 hits  appH-microscopic-proofs.tex:2254, appH-microscopic-proofs.tex:2302, appH-microscopic-proofs.tex:3025, appH-microscopic-proofs.tex:3029, appH-microscopic-proofs.tex:3042
+  G_1BG_1P               3 hits  appH-microscopic-proofs.tex:2256, appH-microscopic-proofs.tex:3027, appH-microscopic-proofs.tex:3029
+--- object 2 (narrow): chart / tensor-block space
+  Theta^{12}            23 hits  appH-microscopic-proofs.tex:144, appH-microscopic-proofs.tex:2790, appH-microscopic-proofs.tex:2870, appH-microscopic-proofs.tex:2872, appH-microscopic-proofs.tex:2896, appH-microscopic-proofs.tex:2925, appH-microscopic-proofs.tex:2942, appH-microscopic-proofs.tex:2955
+  Theta^{34}            18 hits  appH-microscopic-proofs.tex:2790, appH-microscopic-proofs.tex:2870, appH-microscopic-proofs.tex:2872, appH-microscopic-proofs.tex:2896, appH-microscopic-proofs.tex:2907, appH-microscopic-proofs.tex:2925, appH-microscopic-proofs.tex:2940, appH-microscopic-proofs.tex:2955
+  delta G                5 hits  appH-microscopic-proofs.tex:2279, appH-microscopic-proofs.tex:2280, appH-microscopic-proofs.tex:2281, appH-microscopic-proofs.tex:3381, appH-microscopic-proofs.tex:5772
+  scaffold g^{(0)}      59 hits  appH-microscopic-proofs.tex:2232, appH-microscopic-proofs.tex:2453, appH-microscopic-proofs.tex:2464, appH-microscopic-proofs.tex:2756, appH-microscopic-proofs.tex:4105, appH-microscopic-proofs.tex:4139, appH-microscopic-proofs.tex:4188, appH-microscopic-proofs.tex:4191
+
+--- round-1 bridge count (narrow lists, replica x chart): 3
+   appH-microscopic-proofs.tex:3053
+   appH-microscopic-proofs.tex:3097
+   appH-microscopic-proofs.tex:3424
+
+--- F6: broadened hypothesis class ------------------------------------
+  OBJ1_BROAD = ['A_n', 'G_n', 'A_1', 'G_1', 'Z_n', 'S_{E,n}', 'c_n', 'G_1BG_1P', 'block quadratic form', 'conical-contact']
+  OBJ2_BROAD = ['Theta', 'delta G', 'varpi', 'delta rho', 'delta omega', 'g^{(0)}']
+  broad intersection lines: 7
+   appH-microscopic-proofs.tex:2763
+   appH-microscopic-proofs.tex:3053
+   appH-microscopic-proofs.tex:3097
+   appH-microscopic-proofs.tex:3177
+   appH-microscopic-proofs.tex:3424
+   appH-microscopic-proofs.tex:3469
+   appH-microscopic-proofs.tex:6388
+  same scan with c_n removed from OBJ1_BROAD: 6 lines
+   appH-microscopic-proofs.tex:2763
+   appH-microscopic-proofs.tex:3097
+   appH-microscopic-proofs.tex:3177
+   appH-microscopic-proofs.tex:3424
+   appH-microscopic-proofs.tex:3469
+   appH-microscopic-proofs.tex:6388
+  review reported 6 lines: [('appH-microscopic-proofs.tex', 2763), ('appH-microscopic-proofs.tex', 3097), ('appH-microscopic-proofs.tex', 3177), ('appH-microscopic-proofs.tex', 3424), ('appH-microscopic-proofs.tex', 3469), ('appH-microscopic-proofs.tex', 6388)]
+  review set == (broad minus c_n): True
+  broad is a superset of the review set: True
+  the only line the two counts differ on: [('appH-microscopic-proofs.tex', 3053)]
+
+--- per-line classification of every broad intersection line
+  appH-microscopic-proofs.tex:2763   [Z_n / Theta]
+     Z_n is the replica partition function on the n-sheeted cover; Theta is a background field pulled back to that cover. No tensor-block deformation, no conical operator.
+     text: \emph{Replica on the matrix chart.} Let \(Z_n\) be the partition function on the \(n\)-sheeted cover of the chart \(x\),...
+  appH-microscopic-proofs.tex:3053   [c_n / Theta]
+     c_n is carried over notation and Theta^{12}, Theta^{34} name the radial block background class. A setting sentence, not a map.
+     text: Keep the notation \(c_n\) of the preceding paragraph and the setting of the paragraph on the replica cone coefficient in...
+  appH-microscopic-proofs.tex:3097   [Z_n / Theta]
+     the Z_n match is the NAME COLLISION \mathbb Z_n (the cyclic group acting on the matrix index), not the replica partition function; Theta^{12} is the block background. Carries no replica quantity at all.
+     text: \emph{Selected coordinate matrix.} Let the replica carry a self-adjoint \(J\) with simple spectrum \((\mathbb N_0+j_0)/n...
+  appH-microscopic-proofs.tex:3177   [Z_n / delta G+varpi+delta rho]
+     first-order area response. Z_n is genuine; delta G is the background metric perturbation below the slice; the P here is the CHART REFLECTION "the reflection P of the preceding paragraph", not the conical-contact operator.
+     text: \emph{First-order area response.} Let \(\rho_D\) be the reduced density matrix of the state prepared by \(H_-\), defined...
+  appH-microscopic-proofs.tex:3424   [Z_n / Theta+varpi]
+     Z_n genuine (ln Z_n); Theta^{12}, Theta^{34} the radial block background; the P here is "the reflection P of the chart", not the conical operator.
+     text: Keep the setting of the two preceding paragraphs: the Poisson limit, the Gaussian order, one loop, \(\alpha=1\), the rad...
+  appH-microscopic-proofs.tex:3469   [A_1 / Theta]
+     the A_1 match is a NAME COLLISION: (A_1,A_2) are components of the gauge one-form A = A_nu dx^nu. The P discussed at length is the chart pairing/pullback P and P_*, not the conical operator.
+     text: with \(c\) a nonzero constant. The image of \(\Theta\partial\lambda\) is \(\Theta N\partial(\lambda\circ\bar P)\) with \...
+  appH-microscopic-proofs.tex:6388   [A_1 / Theta]
+     the A_1 match is a NAME COLLISION: (A_1 J)^a are fuzzy-sphere matrix coordinates; Theta_f are interval projectors, not the block-class Theta.
+     text: \emph{Selection-independence of the fixed-frame excess.} On the product of two fuzzy spheres, \(X^I=(A_1J)^a\otimes\math...
+
+invariants: ALL HOLD

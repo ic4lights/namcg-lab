@@ -1,0 +1,18 @@
+### Round-4 addendum (appended after the section above; no prior text altered)
+
+11. Pack re-run after the record edits, to prove the edits broke nothing in the reproduction pack.
+    `check245_margin_r3.py`, `check245_runs_r3.py` and `extract245_stats_r3.py` open no file for
+    writing (checked by scanning for write-mode `open(` calls: none) and locate the payload block by
+    CONTENT, not by line number. Re-ran `check245_margin_r3.py`: rc=0, and the only difference
+    against the recorded round-3 output `check245_margin_r3_output.txt` is the fence line number --
+    `L395-L418 (fence delimiters at L394 / L419)` became `L400-L423 (fence delimiters at L399 /
+    L424)`, exactly the +5 shift caused by Edit 1. Every other line is identical, including
+    `bytes = 1710`, `lines = 24`, `sha1 = e9c291b8...`, `byte-identical to payload_r3.tex: True`.
+    Saved as `r4_check245_margin_r3_rerun_output.txt`. The round-3 record
+    `check245_margin_r3_output.txt` was NOT regenerated: its line numbers are round-3 numbering and
+    it remains a valid round-3 record. `assemble245_r3.py` is the only pack script that writes, and
+    only to `proposal-r3.md` (step 7 hazard).
+12. One stale claim outside this folder, recorded and NOT acted on: the gatekeeper's own scratch
+    `_gk245r3/gk_payload_check.py` L43-44 asserts the round-3 fence line numbers L394/L419 in
+    `proposal-r3.md`. That assertion describes the round-3 file and is now stale by the same +5
+    shift. `_gk245r3/` is the gatekeeper's read-only re-run folder and was not touched.

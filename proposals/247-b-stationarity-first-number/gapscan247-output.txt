@@ -1,0 +1,25 @@
+repo root: C:\Users\redgi\Projects\namcg-lab@gpu
+files scanned: 30, total lines: 17092
+
+--- object 1: matrix / fluctuation space
+  A_n                    3 hits  appH-microscopic-proofs.tex:3025, appH-microscopic-proofs.tex:3042, appH-microscopic-proofs.tex:6416
+  G_n                    1 hits  appH-microscopic-proofs.tex:3042
+  G_1=A_1^{-1}           2 hits  appH-microscopic-proofs.tex:2263, appH-microscopic-proofs.tex:3027
+  block quadratic form   1 hits  appH-microscopic-proofs.tex:3025
+  conical-contact        5 hits  appH-microscopic-proofs.tex:2254, appH-microscopic-proofs.tex:2302, appH-microscopic-proofs.tex:3025, appH-microscopic-proofs.tex:3029, appH-microscopic-proofs.tex:3042
+  G_1BG_1P               3 hits  appH-microscopic-proofs.tex:2256, appH-microscopic-proofs.tex:3027, appH-microscopic-proofs.tex:3029
+--- object 2: chart / tensor-block space
+  Theta^{12}            23 hits  appH-microscopic-proofs.tex:144, appH-microscopic-proofs.tex:2790, appH-microscopic-proofs.tex:2870, appH-microscopic-proofs.tex:2872, appH-microscopic-proofs.tex:2896, appH-microscopic-proofs.tex:2925, appH-microscopic-proofs.tex:2942, appH-microscopic-proofs.tex:2955
+  Theta^{34}            18 hits  appH-microscopic-proofs.tex:2790, appH-microscopic-proofs.tex:2870, appH-microscopic-proofs.tex:2872, appH-microscopic-proofs.tex:2896, appH-microscopic-proofs.tex:2907, appH-microscopic-proofs.tex:2925, appH-microscopic-proofs.tex:2940, appH-microscopic-proofs.tex:2955
+  delta G                5 hits  appH-microscopic-proofs.tex:2279, appH-microscopic-proofs.tex:2280, appH-microscopic-proofs.tex:2281, appH-microscopic-proofs.tex:3381, appH-microscopic-proofs.tex:5772
+  scaffold g^{(0)}      59 hits  appH-microscopic-proofs.tex:2232, appH-microscopic-proofs.tex:2453, appH-microscopic-proofs.tex:2464, appH-microscopic-proofs.tex:2756, appH-microscopic-proofs.tex:4105, appH-microscopic-proofs.tex:4139, appH-microscopic-proofs.tex:4188, appH-microscopic-proofs.tex:4191
+
+--- lines carrying BOTH an object-1 and an object-2 string: 0
+
+--- bridge lines: a replica quantity AND a chart quantity on the same line
+   appH-microscopic-proofs.tex:3053   [c_n/Theta^{12}, c_n/Theta^{34}]
+   appH-microscopic-proofs.tex:3097   [Z_n/Theta^{12}]
+   appH-microscopic-proofs.tex:3424   [Z_n/Theta^{12}, Z_n/Theta^{34}]
+   distinct bridge lines: 3
+
+invariants: ALL HOLD

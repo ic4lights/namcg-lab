@@ -1,0 +1,58 @@
+PRE   sha1 df10164ac15ceef5e7312fb83f1a888a0dc78a45  1396124 B  CRLF=7238
+STATUS-LABEL-BLOCK present exactly once in PRE
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+KIT-CONTROLS 22, DEAD 0
+PAYLOAD  sha1 3b4af502707a36fcc4cc0279f020670e6034d108  3748 B  CRLF=56
+EDIT-ANCHORS  R1@337328(251B)  R3@337821(121B)  R2@337985(81B)  pairwise disjoint
+R1   old occurs 1 time(s) in the running text
+R1   applied; running sha1 5c5b0b7c072f6bbd2d1bd7feae6907dc01e059e1  1396144 B
+R2   old occurs 1 time(s) in the running text
+R2   applied; running sha1 c42957d832a5a65fbd61beee0e5d498085207950  1396246 B
+R3   old occurs 1 time(s) in the running text
+R3   applied; running sha1 915403a1ff9fc37450b4766f37ccb579b567d492  1396311 B
+PRE   sha1 915403a1ff9fc37450b4766f37ccb579b567d492  1396311 B
+INS   sha1 3b4af502707a36fcc4cc0279f020670e6034d108  3748 B  CRLF=56
+POST  sha1 0658413f502579940f39d536d4abae9e960cf059  1400059 B
+anchor PRE line 2314, POST line 2370
+payload POST lines 2314-2369
+POST  sha1 0658413f502579940f39d536d4abae9e960cf059  1400059 B  CRLF=7296
+STATUS-LABEL-BLOCK byte-intact in POST
+CTRL-FIRED R1 exactly-once guard rejects a duplicated anchor
+CTRL-FIRED R2 exactly-once guard rejects a duplicated anchor
+CTRL-FIRED R3 exactly-once guard rejects a duplicated anchor
+CTRL-FIRED R1 correction is not the identity on PRE
+CTRL-FIRED R2 correction is not the identity on PRE
+CTRL-FIRED R3 correction is not the identity on PRE
+CTRL-FIRED R3 signpost names the G-trace condition
+CTRL-FIRED R3 signpost is not a no-op on the running text
+CTRL-FIRED disjointness test rejects overlapping edit intervals
+CTRL-FIRED anchor uniqueness rejects a duplicated anchor
+CTRL-FIRED splice rejects a PRE already containing the payload
+CTRL-FIRED splice rejects a payload without the closer blank line
+CTRL-escape-survival FIRED (10 backslash tokens present in payload and POST)
+CTRL-FIRED escape-survival guard rejects a payload with one backslash removed
+CTRL-backslash-accounting FIRED (75536 backslashes in POST = 75384 + 152)
+CTRL-FIRED backslash accounting rejects a POST missing one backslash
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\247-b-stationarity-first-number\appH-spliced-r2.tex

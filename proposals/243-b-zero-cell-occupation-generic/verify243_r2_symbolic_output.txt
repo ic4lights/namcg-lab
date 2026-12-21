@@ -1,0 +1,126 @@
+==============================================================================
+V1  sigma=0:  tr M(0) = T + 1/T,  T = prod tau_j
+==============================================================================
+  PASS  V1 n=1: tr M(0) - (T + 1/T) = 0   resid=0
+  PASS  V1 n=1: M(0)[1,0] = 0 (upper triangular)   M0[1,0]=0
+  PASS  V1 n=1: det M(0) = 1
+  PASS  V1 n=2: tr M(0) - (T + 1/T) = 0   resid=0
+  PASS  V1 n=2: M(0)[1,0] = 0 (upper triangular)   M0[1,0]=0
+  PASS  V1 n=2: det M(0) = 1
+  PASS  V1 n=3: tr M(0) - (T + 1/T) = 0   resid=0
+  PASS  V1 n=3: M(0)[1,0] = 0 (upper triangular)   M0[1,0]=0
+  PASS  V1 n=3: det M(0) = 1
+
+==============================================================================
+V2  n=1, sigma=0: closed form of tr M(mu)
+==============================================================================
+  PASS  V2: tr M(mu) equals the closed form   resid=0
+
+==============================================================================
+V3  n=1, sigma=0: certified roots
+==============================================================================
+  PASS  V3a: c^2 + s^2 = 1
+  PASS  V3b: (T+1/T) c^2 - Sig s^2 = 2 (the trace condition)   lhs-2 = 0
+  PASS  V3c: D - (t0+t1)^2 = (T-1)^2
+  PASS  V3d: mu_1 in (0,1/2) iff T != 1  (c^2 in (0,1) iff T != 1)   c^2-1 = -(t0*t1 - 1)**2/((t0**2 + 1)*(t1**2 + 1))
+        c^2 - 1 = -(t0*t1 - 1)**2/((t0**2 + 1)*(t1**2 + 1))
+        s^2     = (t0*t1 - 1)**2/((t0**2 + 1)*(t1**2 + 1))
+
+==============================================================================
+V4  consistency with the item-242 payload (appH L2494-2496)
+==============================================================================
+  PASS  V4a: dilation-family trace matches the payload   diff=0
+  PASS  V4b: T = 1-d^2 for the dilation family
+  PASS  V4c: t0/t1+t1/t0 = 2(1+d^2)/T
+  PASS  V4d0: tr Q = A cos^2 + B sin^2   A=(-d**4 + 2*d**2 - 2)/(d**2 - 1)  B=2*(d**2 + 1)/(d**2 - 1)
+  PASS  V4d: tr Q = 2  =>  sin^2(pi mu) = d^4/(4+d^4)   sin^2 = d**4/(d**4 + 4)
+  PASS  V4d1: tr Q = -2 <=> cos^2(pi mu) = (A+2)/(A-B)   cos^2 = 4*d**2/(d**4 + 4)
+  PASS  V4e: tr Q = -2  =>  cos^2(pi mu) = 4d^2/(4+d^4)   cos^2 = 4*d**2/(d**4 + 4)
+
+==============================================================================
+V5  TEETH: sigma != 0 must break V1
+==============================================================================
+  PASS  V5 (positive control): with sigma != 0 the identity FAILS   resid = ell*(ell*s0*s1 + s0*t1**2 + s0 + s1*t0**2 + s1)/(t0*t1)
+
+==============================================================================
+V6  uniform tau=1, sigma != 0: tr M(0) = 2 T_{2n}((2+sigma*ell)/2)
+==============================================================================
+  PASS  V6 n=1: tr M(0) = 2 T_2n((2+sigma ell)/2)   resid=0
+  PASS  V6 n=2: tr M(0) = 2 T_2n((2+sigma ell)/2)   resid=0
+
+==============================================================================
+V7  uniform tau_j = e^eta, sigma_j = 0, ell = pi: tr M(mu) = 2 T_2n(cosh eta cos(pi mu))
+==============================================================================
+  PASS  V7 n=1: tr M(mu) = 2 T_{2n}(cosh(eta) cos(pi mu))   resid=0
+  PASS  V7 n=1: det M(mu) = 1   resid=0
+  PASS  V7 n=1: tr(P J) = 2 cosh(eta) cos(pi mu)   tr = 2*cos(pi*mu)*cosh(eta)
+  PASS  V7 n=2: tr M(mu) = 2 T_{2n}(cosh(eta) cos(pi mu))   resid=0
+  PASS  V7 n=2: det M(mu) = 1   resid=0
+  PASS  V7 n=2: tr(P J) = 2 cosh(eta) cos(pi mu)   tr = 2*cos(pi*mu)*cosh(eta)
+  PASS  V7 n=3: tr M(mu) = 2 T_{2n}(cosh(eta) cos(pi mu))   resid=0
+  PASS  V7 n=3: det M(mu) = 1   resid=0
+  PASS  V7 n=3: tr(P J) = 2 cosh(eta) cos(pi mu)   tr = 2*cos(pi*mu)*cosh(eta)
+  PASS  V7 n=4: tr M(mu) = 2 T_{2n}(cosh(eta) cos(pi mu))   resid=0
+  PASS  V7 n=4: det M(mu) = 1   resid=0
+  PASS  V7 n=4: tr(P J) = 2 cosh(eta) cos(pi mu)   tr = 2*cos(pi*mu)*cosh(eta)
+
+==============================================================================
+V8  the certified-root set: roots of T_2n(x) - 1 are x = cos(pi k/n)
+==============================================================================
+  PASS  V8 n=1: T_{2n}(x) - 1 has the roots cos(pi k/n), k=0..2n-1   got 2 roots
+  PASS  V8 n=2: T_{2n}(x) - 1 has the roots cos(pi k/n), k=0..2n-1   got 4 roots
+  PASS  V8 n=3: T_{2n}(x) - 1 has the roots cos(pi k/n), k=0..2n-1   got 6 roots
+  PASS  V8 n=4: T_{2n}(x) - 1 has the roots cos(pi k/n), k=0..2n-1   got 8 roots
+
+==============================================================================
+V9  TEETH: sigma != 0 must break the V7 formula
+==============================================================================
+  PASS  V9 (positive control): with sigma != 0 the V7 formula FAILS   resid = sg*(2*I*mu*exp(2*eta) - 2*I*mu*exp(4*I*pi*mu) - 2*I*mu*exp(2*eta + 4*I*pi*mu) + 2*I*mu - sg*exp(4*I*pi*mu) + 2*sg*exp(2*I*pi*mu) - sg)*exp(-2*eta - 2*I*pi*mu)/(4*mu**2)
+
+==============================================================================
+V10  the corrected coefficient identities (review-r1 Finding 1 / S1)
+==============================================================================
+  PASS  V10a: A + B = D/T  (the true summed identity; r1 mistook B for A+B)   A+B-D/T = 0
+  PASS  V10b: D = T^2 + t0^2 + t1^2 + 1  (the true expansion)
+  PASS  V10c: TEETH - r1's "second coefficient = D/T" is false: B - D/T = -(T^2+1)/T   B - D/T = -t0*t1 - 1/(t0*t1); at (3,1/2) = -2.166667
+  PASS  V10d: TEETH - r1's derivation line "t0^2+t1^2+2 = D/(t0 t1)" is false   resid at (3,1) = 5.333333  (12 vs 20/3)
+  PASS  V10e: B - 2 = (t0-t1)^2/(t0 t1), so B >= 2 > 0 and the sin^2 coefficient -B < 0   B-2 = (t0 - t1)**2/(t0*t1)
+  PASS  V10f: A - 2 = (T-1)^2/T, so A >= 2 with equality iff T=1   A-2 = (t0*t1 - 1)**2/(t0*t1)
+
+==============================================================================
+V11  the endpoint value at mu = 1/2 (review-r1 Finding 1 / S1)
+==============================================================================
+  PASS  V11a: tr M(1/2) = -B   tr M(1/2) = -t0/t1 - t1/t0
+  PASS  V11b: -B = -(t0^2+t1^2)/T
+  PASS  V11c: -B = 2 - (t0+t1)^2/T  (the corrected endpoint)
+  PASS  V11d: TEETH - r1's endpoint -(t0+t1)^2/T is off by exactly +2   tr M(1/2) - [-(t0+t1)^2/T] = 2
+  PASS  V11e: the endpoint read off the matrix itself, not only from the closed form   tr M(1/2) = -t0/t1 - t1/t0
+  PASS  V11f: numeric (t0,t1)=(3,1/2): true -37/6 = -6.166667, r1 value -49/6 = -8.166667   true -6.166667  r1 -8.166667
+
+==============================================================================
+V12  the corrected monotonicity chain on [0,1/2] (review-r1 Finding 1 / S1)
+==============================================================================
+  PASS  V12a: tr M(mu) = A - (A+B) sin^2(pi mu)
+  PASS  V12b: d/dmu tr M = -pi (A+B) sin(2 pi mu), negative on (0,1/2)
+  PASS  V12c: D has all-positive coefficients, so D > 0 and A+B = D/T > 0 for t0,t1 > 0   coeffs [1, 1, 1, 1]
+  PASS  V12d: f(0) - 2 = (T-1)^2/T >= 0, equality iff T=1   f(0)-2 = (t0*t1 - 1)**2/(t0*t1)
+  PASS  V12e: f(1/2) - 2 = -(t0+t1)^2/T < 0, so 2 lies strictly between f(1/2) and f(0) whenever T != 1, giving exactly one root in (0,1/2)   f(1/2)-2 = -(t0 + t1)**2/(t0*t1)
+  PASS  V12f: at T=1 (t1=1/t0): f - 2 = -(2 + t0^2 + t0^-2) sin^2(pi mu), so the unique root in [0,1/2] is the endpoint mu = 0 and the open cell is empty   f at T=1: (2*t0**2*cos(pi*mu)**2 - (t0**4 + 1)*sin(pi*mu)**2)/t0**2;  residual 0
+
+==============================================================================
+V13  the eta != 0 occupancy equivalence and the eta = 0 exception (Finding 3 / S3)
+==============================================================================
+  PASS  V13a: sech(eta) > c  <=>  cosh(eta) c < 1 for c > 0 (the forms differ by 1/c > 0)
+  PASS  V13b: arccos is strictly decreasing: d/dx arccos(x) = -1/sqrt(1-x^2)
+  PASS  V13c: TEETH - at eta = 0 the mu_1 formula degenerates: arccos(sech 0) = 0, not a positive root
+  PASS  V13d: at eta = 0 the certified set is the free lattice mu = k/n (T_2n(cos(pi k/n)) = 1 for k = 0..4n, n = 1..8)
+  PASS  V13e: the open cell (0, 1/(2n)) contains no lattice point: k/n - 1/(2n) = (2k-1)/(2n) > 0 for every k >= 1
+  PASS  V13f: TEETH - the unqualified condition cosh(0) cos(pi/(2n)) < 1 HOLDS for n >= 2, so it would predict an occupied cell while the cell is empty
+  PASS  V13g: arccosh(sec a) = a + a^3/6 + a^5/24 + 61 a^7/5040 + O(a^8)   61*a**7/5040 + a**5/24 + a**3/6 + a
+  PASS  V13h: eta*(n) = pi/(2n) + pi^3/(48 n^3) + pi^5/(768 n^5) + O(n^-7)  (m = 1/n)   pi**5*m**5/768 + pi**3*m**3/48 + pi*m/2
+  PASS  V13h2: the exponent 2 n eta*(n) - pi has no constant, m^1 or m^3 term and equals pi^3 m^2/24 + pi^5 m^4/384 + O(m^6): the 2n = 2/m factor is what converts eta* into T*   2 n eta* - pi = pi**5*m**4/384 + pi**3*m**2/24
+  PASS  V13i: T*(n)/e^pi = 1 + pi^3/(24 n^2) + O(n^-4): no m^1 or m^3 term   T*/e^pi = pi**5*m**4/384 + pi**6*m**4/1152 + pi**3*m**2/24 + 1
+  PASS  V13j: the n^-4 coefficient of T*/e^pi is pi^5/384 + pi^6/1152, so the payload's O(n^-4) is correct and sharp   n^4 coeff = pi**5*(3 + pi)/1152
+
+==============================================================================
+SUMMARY: 70 PASS, 0 FAIL

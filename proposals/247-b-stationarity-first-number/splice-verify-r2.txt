@@ -1,0 +1,24 @@
+S1     PASS
+       PRE  sha1 df10164ac15ceef5e7312fb83f1a888a0dc78a45  1396124 B  CRLF 7238
+S2     PASS
+       payload sha1 3b4af502707a36fcc4cc0279f020670e6034d108  3748 B  CRLF 56
+S3     PASS
+       R1  offset 337328  251 bytes  PRE line 2283
+       R3  offset 337821  121 bytes  PRE line 2291
+       R2  offset 337985  81 bytes  PRE line 2293
+S4     PASS
+       POST sha1 0658413f502579940f39d536d4abae9e960cf059  1400059 B
+S5     PASS
+       1396124 + 187 + 3748 = 1400059
+S6     PASS
+       75536 = 75384 + 152
+S7     PASS
+       CRLF 7296 = corrected PRE 7240 + payload 56; bare LF 0; bare CR 0; BOM no; UTF-8 True
+S8     PASS
+S9     PASS
+S10    PASS
+N1     PASS
+N2     PASS
+N3     PASS
+
+ALL SPLICE CHECKS PASS

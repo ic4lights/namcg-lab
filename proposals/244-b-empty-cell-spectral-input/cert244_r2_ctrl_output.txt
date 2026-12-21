@@ -1,0 +1,19 @@
+  PRE 364b0faf9b23d14f 1384625 B   payload a9d39b03dbeb4df0 4871 B   POST a88867eebc603ea5 1389496 B
+compile certificate (c244r2ctrl): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+a4f72453f62751a44f3ca33e90336f4544ca5714 chapters/appH-microscopic-proofs.tex (1389817 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 1, max 1469.141pt
+Output written: 587 pages, 4163362 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT FAIL
+[ctrl] CERT FAIL   overfull lines: 1   max overfull 1469.141 pt
+    Overfull hbox: total 1, > 2.0pt 1, max 1469.141pt
+    Output written: 587 pages, 4163362 bytes
+[ctrl] scratch removed: True
+  expectation: CERT FAIL with an Overfull \hbox above 2pt (the scan has teeth)
+
+CERT-SUMMARY  BOTH AS EXPECTED

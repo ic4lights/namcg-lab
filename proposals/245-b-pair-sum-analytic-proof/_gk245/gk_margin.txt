@@ -1,0 +1,42 @@
+=== (1) byte-exactness of the payload ===
+source: review-r1.md  L143-L166 (inside the latex fence at L142 / L167)
+fence check: L142 = b'```latex'   L167 = b'```'
+bytes = 1688   lines = 24   sha1 = 7bdbaa896ed8da2c6e03e6c34233933f7f4c3592
+contains CR (0x0d): False   ends with LF (0x0a): False
+
+=== (2) inline math chunks (payload carries no ref/eqref/label/cite => no label check) ===
+inline math chunks: 20   display [..]: 0   equation/align environments: 1
+   1. len=  6  S(a,x)
+   2. len=  3  a=0
+   3. len= 28  S(0,x)=\mathrm e^{-x}\cosh x
+   4. len=  3  a=1
+   5. len= 28  S(1,x)=\mathrm e^{-x}\sinh x
+   6. len= 55  e^{x\cos\theta}=\sum_{n\in\mathbb{Z}}I_n(x)e^{in\theta}
+   7. len= 12  \theta=0,\pi
+   8. len=  9  a\in(0,1)
+   9. len= 15  \mathrm e^{-2x}
+  10. len= 26  (S-\tfrac12)\mathrm e^{2x}
+  11. len=  1  x
+  12. len= 19  \tfrac12\cos(\pi a)
+  13. len= 10  a=\tfrac12
+  14. len= 42  \int_0^\infty \mathrm e^{-x}I_\nu(x)\,d\nu
+  15. len= 39  \mathrm e^{-x}I_0(x)\sim(2\pi x)^{-1/2}
+  16. len=  5  \nu=0
+  17. len=  4  a+2j
+  18. len= 11  j\to-\infty
+  19. len= 43  K_\nu(x)\sim\tfrac12\Gamma(\nu)(x/2)^{-\nu}
+  20. len=  1  a
+longest inline math chunk = 55 characters (budget 65)
+
+=== (3) longest space-free run per source line (TeX may break further inside math) ===
+max space-free run = 59 characters at source line 6 (budget 65)
+max source line length = 94 characters
+
+=== (4) macros used, and whether the preamble provides them ===
+  Gamma, begin, cos, cosh, end, in, infty, int, mathbb, mathrm, nu, paragraph, pi, qquad, sim, sinh, sum, tfrac, theta, to
+  preamble check: amsmath + amssymb + mathtools are loaded in namcg-book7.tex, which covers
+  \tfrac, \mathbb, \sim, \cosh, \sinh, \Gamma, \int, \sum, \mathrm, \paragraph.
+  contains ref/eqref/label/cite: False
+
+VERDICT (textual only): PASS - the longest inline math chunk (55) and the longest space-free run (59) are both within the conservative 65-character budget, so this payload adds no Overfull \hbox above 2pt by length alone.
+The compile-level scan (scripts/build_check.py) is NOT performed here; see review-r1 F9.

@@ -1,0 +1,65 @@
+==============================================================================
+W1  tr M(0) = T + T^{-1} on random sigma=0 data
+==============================================================================
+  PASS  W1: |tr M(0) - (T + T^-1)| < 1e-11 on 24 random sigma=0 data sets, n=1..8   worst 1.421e-14
+  PASS  W1b: M(0)[1,0] = 0 (upper triangular) on the same data   worst 0.000e+00
+
+==============================================================================
+W2  n=1 closed form, monotonicity, unique root, cell membership
+==============================================================================
+  PASS  W2a: closed form matches the trace on [0,1/2]   worst 4.263e-14
+  PASS  W2b: the trace decreases strictly on [0,1/2] on all 12 data sets
+  PASS  W2c: exactly one certified root in (0,1/2), and none when T=1
+  PASS  W2d: cos(pi mu_1) = (t0+t1)/sqrt((t0^2+1)(t1^2+1))   worst 4.996e-16
+  PASS  W2e: sin^2(pi mu_1) = (T-1)^2/((t0^2+1)(t1^2+1))   worst 3.816e-16
+  PASS  W2f: mu_1 in (0,1/2) exactly when T != 1
+
+==============================================================================
+W3  uniform sigma=0 family: root formula and the exact zero-cell threshold
+==============================================================================
+  PASS  W3a: cos(pi mu_1) = 1/cosh(eta), independent of n (48 data sets)   worst 5.169e-16
+  PASS  W3b: zero cell occupied  <=>  cosh(eta) cos(pi/(2n)) < 1 (48 data sets)   mismatches 0
+       threshold eta* = arccosh(sec(pi/(2n))):
+         n=1: cos(pi/2)=0, so cosh(eta) cos(pi/2) = 0 < 1 for EVERY eta: no threshold (Theorem B: the cell is occupied for all T != 1)
+         n=2: eta* = 0.88137359  (tau* = 2.41421356);  below: occupied, above: empty
+         n=3: eta* = 0.54930614  (tau* = 1.73205081);  below: occupied, above: empty
+         n=4: eta* = 0.40319972  (tau* = 1.49660576);  below: occupied, above: empty
+         n=8: eta* = 0.19762349  (tau* = 1.21850353);  below: occupied, above: empty
+  PASS  W3c: T = e^{2n eta} != 1 for every eta != 0 on the uniform family
+
+==============================================================================
+W7  TEETH: the n>=2 counterexample interval is non-empty
+==============================================================================
+       n=2, eta=1.2: trM(0)=121.5186 > 2, mu_1=0.313756, 1/(2n)=0.2500  cell empty: True
+       n=3, eta=1.2: trM(0)=1339.4315 > 2, mu_1=0.313756, 1/(2n)=0.1667  cell empty: True
+       n=4, eta=1.2: trM(0)=14764.7816 > 2, mu_1=0.313756, 1/(2n)=0.1250  cell empty: True
+       n=8, eta=1.2: trM(0)=217998774.6792 > 2, mu_1=0.313756, 1/(2n)=0.0625  cell empty: True
+  PASS  W7: for n=2,3,4,8 at eta=1.2, tr M(0)>2 with the zero cell EMPTY
+
+==============================================================================
+W4  the recorded scalar datum tau_j=1, sigma_j=0
+==============================================================================
+       n=1: trM(0)=2.000000000000  M(0)=[[1,6.283185],[0,1]]  positive roots below 1/n: 0  shear: True
+       n=2: trM(0)=2.000000000000  M(0)=[[1,12.566371],[0,1]]  positive roots below 1/n: 0  shear: True
+       n=3: trM(0)=2.000000000000  M(0)=[[1,18.849556],[0,1]]  positive roots below 1/n: 0  shear: True
+       n=4: trM(0)=2.000000000000  M(0)=[[1,25.132741],[0,1]]  positive roots below 1/n: 0  shear: True
+  PASS  W4: tr M(0)=2, M(0) the non-trivial shear with off-diagonal 2 pi n, and no positive certified root below the first free lattice point
+
+==============================================================================
+W5  the recorded connection-sector datum tau_j=lambda, sigma_j=0, lambda=+-1
+==============================================================================
+       n=1, lambda=+1: T=lam^(2n)=+1  trM(0)=+2.000000000000  M(0)[0,1]=+6.283185  shear: True
+       n=1, lambda=-1: T=lam^(2n)=+1  trM(0)=+2.000000000000  M(0)[0,1]=+6.283185  shear: True
+       n=2, lambda=+1: T=lam^(2n)=+1  trM(0)=+2.000000000000  M(0)[0,1]=+12.566371  shear: True
+       n=2, lambda=-1: T=lam^(2n)=+1  trM(0)=+2.000000000000  M(0)[0,1]=+12.566371  shear: True
+       n=3, lambda=+1: T=lam^(2n)=+1  trM(0)=+2.000000000000  M(0)[0,1]=+18.849556  shear: True
+       n=3, lambda=-1: T=lam^(2n)=+1  trM(0)=+2.000000000000  M(0)[0,1]=+18.849556  shear: True
+  PASS  W5: T = lambda^{2n} = 1 (2n even), so tr M(0)=2 and M(0) is a non-trivial shear on every eigencomponent
+
+==============================================================================
+W6  TEETH: random sigma != 0 data must break W1
+==============================================================================
+  PASS  W6: the identity FAILS on sigma != 0 data (positive control)   worst deviation 5.811e+02
+
+==============================================================================
+SUMMARY: 15 PASS, 0 FAIL

@@ -1,0 +1,38 @@
+=== (A) byte-exactness of the round-3 payload block ===
+extracted from proposal-r3.md L400-L423 (fence delimiters at L399 / L424)
+bytes = 1710   lines = 24   sha1 = e9c291b83adff55d90a2d7d4ea2b26944117719a
+contains CR (0x0d): False   ends with LF: False   BOM: False
+byte-identical to payload_r3.tex: True
+
+independent reassembly from proposal-r2.md L372-L395 + review-r2.md L232-L235: MATCH
+delta vs the round-2 block: +22 bytes, line count 24 (unchanged); payload lines 19, 20, 21 are the only ones changed
+exactly one occurrence of "for non-integer \(a\) "; optional enrichment sentence ABSENT
+backslashes 92 (round-2 carried 90; the insertion carries 2)
+round-2 pin sha1 7bdbaa896ed8... / 1688 B: CONFIRMED as the source block, and VOID for integration (round-3 sha1 differs)
+
+=== (B) right-margin textual scan of the round-3 block (NOT a compile) ===
+inline math chunks: 21   display [..]: 0   equation/align environments: 1
+longest inline math chunk = 55 characters
+max space-free run = 59 characters at source line 6 (budget 65)
+max source line length = 100 characters
+contains ref/eqref/label/cite: False
+macros: Gamma, begin, cos, cosh, end, in, infty, int, mathbb, mathrm, nu, paragraph, pi, qquad, sim, sinh, sum, tfrac, theta, to
+preamble check: amsmath + amssymb + mathtools are loaded in namcg-book7.tex, which covers
+  \tfrac, \mathbb, \sim, \cosh, \sinh, \Gamma, \int, \sum, \mathrm, \paragraph.
+
+=== (C) positive controls: every guard above must have teeth ===
+protocol: each control feeds a guard a FAULTY input; the guard must raise.
+  CTRL C1 one-byte perturbation of the whole block (core_checks): FIRED (guard caught it: block is not byte-identical to the independently assembled)
+  CTRL C2 deletion of the inserted phrase (guard_insertion): FIRED (guard caught it: delta is not exactly one prescribed insertion)
+  CTRL C3 duplicated inserted phrase (guard_insertion): FIRED (guard caught it: delta is not exactly one prescribed insertion)
+  CTRL C4 appended optional enrichment sentence (guard_no_enrichment): FIRED (guard caught it: the optional enrichment sentence was added)
+  CTRL C5 tightened character budget 10 (guard_margin): FIRED (guard caught it: ('over budget', 10, 55, 59))
+  CTRL C6 the VOID round-2 block fed to the pin guard (guard_pin): FIRED (guard caught it: block carries the VOID round-2 pin)
+  CTRL C7 a backslash removed from the block (guard_backslashes): FIRED (guard caught it: backslash delta)
+  CTRL C8 one line appended to the block (guard_identical): FIRED (guard caught it: block is not byte-identical to the independently assembled)
+
+VERDICT (textual only): PASS - the round-3 block is byte-exact, carries exactly the
+  prescribed 22-byte insertion and nothing else, and its longest inline math chunk (55) and longest space-free run (59) are both within the conservative 65-character budget.
+  All 8 positive controls fired; no guard is vacuous.
+The compile-level scan (scripts/build_check.py) and payload_kit.py cert are NOT performed
+here; they remain the integrator's F9 obligation.  Length alone does not model TeX breaking.

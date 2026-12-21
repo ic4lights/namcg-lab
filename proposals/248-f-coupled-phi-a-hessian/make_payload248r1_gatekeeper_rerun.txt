@@ -1,0 +1,86 @@
+PRE  chapters/appH-microscopic-proofs.tex  sha1=0658413f502579940f39d536d4abae9e960cf059  bytes=1400059
+OK   PRE pinned: CRLF-only, no BOM
+OK   label present in the manuscript: eq:Smicro
+OK   label present in the manuscript: eq:V
+--- payload A ---
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+OK   A own guards: CLEAN
+CTRL-248A-FIRED G1-backslash-survival
+CTRL-248A-FIRED G2-not-inline-text
+CTRL-248A-FIRED G3-spacing
+OK   A own positive controls all fire   []
+--- payload B ---
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+OK   B own guards: CLEAN
+CTRL-248B-FIRED G1-backslash-survival
+CTRL-248B-FIRED G2-not-inline-text
+CTRL-248B-FIRED G3-spacing
+OK   B own positive controls all fire   []
+OK   EDIT A old anchor occurs exactly once   count=1
+OK   EDIT B old anchor occurs exactly once   count=1
+OK   the referenced paragraph heading exists in PRE
+OK   the false gap claim is present in PRE (so EDIT A really removes it)
+OK   CTRL-248-anchor: a doubled anchor is detected
+OK   CTRL-248-para: a misspelt paragraph reference is detected
+OK   EDIT A byte accounting   delta=103 expected=+103
+OK   EDIT A POST recomputed by slicing (prefix, payload, suffix)
+OK   EDIT B byte accounting   delta=784 expected=784
+OK   EDIT B POST recomputed by slicing
+OK   EDIT B is a pure insertion (OLD_B preserved)
+OK   POST: the false gap claim is gone
+OK   POST: the pointer to the compact paragraph is present
+OK   POST: the scope note is present exactly once
+OK   POST: CRLF-only preserved
+OK   POST: no BOM
+
+PRE  sha1=0658413f502579940f39d536d4abae9e960cf059 bytes=1400059
+PAYA sha1=f9ef877d8a6d2ff780440c0586777a4287b018e3 bytes=305
+PAYB sha1=7d5095223ce4101733d655ba3c5bd79c851bde4f bytes=784
+POST sha1=13063fed2770c2fb4d1c0144194d463a05bfb258 bytes=1400946
+EDIT A: 202 -> 305 bytes (delta +103), anchor line 5103
+POST CRLF lines: 7310 (PRE 7296)
+
+own+kit checks recorded: 23   failures: 0
+RESULT: ALL PASS

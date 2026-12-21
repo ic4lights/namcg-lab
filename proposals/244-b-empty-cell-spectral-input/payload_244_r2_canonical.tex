@@ -1,0 +1,67 @@
+\paragraph{The spectral input on per-ray data with an empty zero cell (conditional; not closure).}
+The record immediately preceding this paragraph places the counterexample interval of the
+uniform-\(\tau\) family in the open zero cell: for \(\tau_j=\mathrm e^{\eta}\), \(\sigma_j=0\)
+and \(\eta>\eta^{*}(n)\) the cell \((0,1/(2n))\) contains no certified root while
+\(\operatorname{tr}M(0)>2\). On that data the trace inequality cannot serve as a certificate,
+and the heat-trace constant \eqref{eq:per-ray-bessel-sum} has to be evaluated from the
+certified set itself. Writing \(A(\mu)=P(\mu)J\) with \(J=\operatorname{diag}(\mathrm e^{\eta},\mathrm e^{-\eta})\)
+gives \(\det A=1\) and \(\operatorname{tr}A=2\cosh\eta\,\cos(\pi\mu)\); because every jump
+factor equals \(J\), the monodromy is the single power \(M(\mu)=A(\mu)^{2n}\), so
+\(\operatorname{tr}M=2T_{2n}(\cosh\eta\,\cos\pi\mu)\) in Chebyshev form and the certified roots
+solve
+\begin{equation}
+  \cosh\eta\,\cos(\pi\mu)=\cos(\pi k/n),\qquad k=0,1,\dots,n .
+\end{equation}
+For \(\eta>0\) the solutions are \(\mu\equiv\pm u_k\) modulo \(2\mathbb Z\), with
+\(u_k=\pi^{-1}\arccos(\cos(\pi k/n)\operatorname{sech}\eta)\) in \((0,1)\); the positive
+certified roots attached to \(k\) are therefore \(u_k+2j\) and \((2-u_k)+2j\) for
+\(j\ge0\). The two sectors are separated by the value of \(\operatorname{tr}A\) at the root,
+which the certified-root condition pins to \(2\cos(\pi k/n)\). For \(0<k<n\) the matrix \(A\)
+is elliptic with rotation angle \(\pi k/n\), so \(A^{2n}\) is conjugate to the identity and
+\(M=\mathbb I\) with \(d=2\). For \(k=0\) and \(k=n\) one has \(\operatorname{tr}A=\pm2\) with
+\(A\neq\pm\mathbb I\), so \(A\) is parabolic, \(M=A^{2n}\) is a non-trivial shear, and \(d=1\)
+however large its nilpotent part. The multiplicity is thus \(w_k=2\) on the elliptic sector and
+\(w_k=1\) on the parabolic sector: the deficit on the parabolic sector is exactly the excess on
+the elliptic one.
+For \(a\) in \((0,1)\) the pair of lattices attached to one offset sums to one half up
+to an exponentially small correction,
+\begin{equation}
+  S(a,x)\;=\;\sum_{j\ge0}\mathrm e^{-x}I_{a+2j}(x)
+            \;+\;\sum_{j\ge0}\mathrm e^{-x}I_{(2-a)+2j}(x)
+            \;=\;\tfrac12+O(\mathrm e^{-2x}),
+\end{equation}
+which the computation establishes and does not prove: the decay rate is what the
+numerics resolve, while neither an analytic proof of \(S\) nor the coefficient of the
+correction is supplied here. What is established is the density statement itself, that a
+spacing-two lattice of Bessel orders reproduces the uniform density, one half per offset
+pair. Attribution of the correction to Poisson summation is a mechanism reading, not a
+derived statement.
+Summing this over the \(n+1\) offsets with the weights above gives the
+radial integrand of \eqref{eq:per-ray-bessel-sum} as
+\begin{equation}
+  D(x)\;=\;\sum_{k=0}^{n}w_k\,S(u_k,x)
+        \;=\;2\cdot\tfrac12+(n-1)\cdot2\cdot\tfrac12+O(\mathrm e^{-2x})
+        \;=\;n+O(\mathrm e^{-2x}).
+\end{equation}
+The term subtracted in \eqref{eq:per-ray-bessel-sum} is exactly \(n\), so the integrand is
+exponentially small and the integral defining the per-ray heat-trace constant converges
+across the whole family, including the counterexample interval in which the zero cell is
+empty. What replaces the missing uniform-cone
+channel is therefore not a root inside the cell but the pair of split parabolic shears at
+\(\pm u_0\) and \(\pm(1-u_0)\), each of weight one, which together carry theta mass one.
+No part of the certified mass is inherited from the uniform-cone \(\mu=0\) channel: that
+channel carries the non-integrable term identified in the obstruction above, and the finite
+mass \(n\) on the uniform cone comes from the bulk lattice. What restores convergence on the
+empty-cell data is that the certified set is a spacing-two lattice whose smallest offset
+\(u_0=\pi^{-1}\arccos(\operatorname{sech}\eta)\) is strictly positive for every \(\eta>0\).
+The certificate on such data is the certified theta mass \(\textstyle\sum_k w_k/2=n\), not the
+inequality \(\operatorname{tr}M(0)>2\); the constant itself does depend on \(\eta\) and
+decreases as \(\eta\) grows, which concerns the bounded term and not convergence.
+This paragraph is conditional and narrowly scoped. It covers the constant-\(\tau\)
+vanishing-jump family on the flat cone of angle \(2\pi n\) with \(\sigma_j=0\) and
+\(\eta>0\), and it supplies no clause of the stationarity of the domain-functional variation
+and no clause of the map from the seed data to the emergent metric. It does not extend to
+generic \(\sigma_j\), to non-constant \(\tau_j\), or to a seed whose monodromy is not a single
+power of one transfer factor, and it evaluates no area response. Problem~B remains open and
+PROGRAMME CONDITIONAL.
+

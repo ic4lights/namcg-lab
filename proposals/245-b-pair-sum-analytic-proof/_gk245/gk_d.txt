@@ -1,0 +1,30 @@
+=== G(x)=Int_0^inf e^{-x} I_nu(x) dnu  vs 1/2 ===
+x=3.0: G=0.4998295501684  G-1/2=-0.00017045  sqrt(x)*(G-1/2)=-0.00029523  (G-1/2)e^2x=-0.06876
+x=5.0: G=0.49999752461466  G-1/2=-2.4754e-6  sqrt(x)*(G-1/2)=-5.5351e-6  (G-1/2)e^2x=-0.05452
+x=8.0: G=0.49999999507914  G-1/2=-4.9209e-9  sqrt(x)*(G-1/2)=-1.3918e-8  (G-1/2)e^2x=-0.04373
+x=12.0: G=0.49999999999864  G-1/2=-1.3592e-12  sqrt(x)*(G-1/2)=-4.7085e-12  (G-1/2)e^2x=-0.036
+x=16.0: G=0.5  G-1/2=-3.966e-16  sqrt(x)*(G-1/2)=-1.5864e-15  (G-1/2)e^2x=-0.03132
+x=20.0: G=0.5  G-1/2=-1.1932e-19  sqrt(x)*(G-1/2)=-5.336e-19  (G-1/2)e^2x=-0.02809
+
+=== one-sided integer sum (1+e^{-x}I_0)/2 : algebraic correction present ===
+x=5.0: S_int=0.59177040630466  S_int-1/2=0.09177  sqrt(x)*(S_int-1/2)=0.2052
+x=12.0: S_int=0.55821311060672  S_int-1/2=0.058213  sqrt(x)*(S_int-1/2)=0.20166
+x=20.0: S_int=0.54489015594241  S_int-1/2=0.04489  sqrt(x)*(S_int-1/2)=0.20075
+=> integer lattice has ~1/(2 sqrt(2 pi x)) algebraic tail; NAMCG lattice (a>0, no nu=0) does not.
+
+=== representation check (CORRECTED, F6): I_nu = A - (sin(nu pi)/pi) B,  B = Int_0^inf e^{-x cosh t - nu t} dt ===
+nu=0.3 x=5.0 T=6: I_nu=26.96209378  A=26.96295359  B=0.0033388169  tail bound<=5.26e-439
+    A-I_nu=0.00085981
+    A-(sin(pi nu)/pi)B-I_nu=0.0   [CORRECT form: dps floor]
+    A-I_nu-(sin(pi nu)/pi)K_nu=-9.8591e-5   [round-1 form: NOT an identity]
+    truncation audit: B(T)=0.0033388169  B(2T)=0.0033388169  dB=0.0
+nu=0.7 x=8.0 T=5: I_nu=413.7504111  A=413.7504425  B=0.00012199056  tail bound<=6.35e-260
+    A-I_nu=3.1415e-5
+    A-(sin(pi nu)/pi)B-I_nu=0.0   [CORRECT form: dps floor]
+    A-I_nu-(sin(pi nu)/pi)K_nu=-7.4106e-6   [round-1 form: NOT an identity]
+    truncation audit: B(T)=0.00012199056  B(2T)=0.00012199056  dB=0.0
+nu=0.25 x=0.25 T=9: I_nu=0.6642324641  A=0.9293411974  B=1.1778471  tail bound<=5.42e-441
+    A-I_nu=0.26511
+    A-(sin(pi nu)/pi)B-I_nu=0.0   [CORRECT form: dps floor]
+    A-I_nu-(sin(pi nu)/pi)K_nu=-0.10335   [round-1 form: NOT an identity]
+    truncation audit: B(T)=1.1778471  B(2T)=1.1778471  dB=0.0

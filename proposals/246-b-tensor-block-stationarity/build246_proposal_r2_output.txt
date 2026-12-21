@@ -1,0 +1,37 @@
+CTRL exactly-once matcher FIRED on both controls (doubled haystack, absent needle)
+pins confirmed: proposal-r1.md, review-r1.md, payload_r2.tex, PRE (live)
+PRE/POST re-derived: POST df10164ac15ceef5e7312fb83f1a888a0dc78a45 / 1396124 B (= PRE 1391233 + payload 4891)
+  edit title                +0 B
+  edit result-pointer     +422 B
+  edit result-item3       +151 B
+  edit source-reading-r2   +587 B
+  edit fe1                 +81 B
+  edit research-c         +481 B
+  edit fe2                  -1 B
+  edit fe4a                 -1 B
+  edit fe3a                 +0 B
+  edit research-f         +397 B
+  edit fe4b                 -1 B
+  edit fe3b                 +0 B
+  edit fe4c                 -1 B
+  edit fe5                  +6 B
+  edit fe3d                 +0 B
+  edit fe4d                 -1 B
+  edit claim7             +129 B
+  edit fe3c                 +0 B
+  edit anchor             +885 B
+  edit margin             +899 B
+  edit pack-output         +95 B
+  edit pack-expected        +0 B
+  edit pack-t8row         +366 B
+  edit pack-total         +109 B
+  edit decisions         +2424 B
+  edit fh                   -1 B
+  edit cert-duty          +850 B
+record edits applied: 27 ; net +7876 B
+payload block swapped at line 471: r1 71 lines -> r2 75 lines
+refs named in the document: ass:EE, def:allowed, eq:Smatrix, lem:arbitrary
+
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\246-b-tensor-block-stationarity\proposal-r2.md
+proposal-r2.md  sha1 1040f2044ff43edfbcc986401e1ddd8615b145fa  58074 B  922 lines
+BUILD OK

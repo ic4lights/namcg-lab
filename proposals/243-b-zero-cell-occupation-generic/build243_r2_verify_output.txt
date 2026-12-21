@@ -1,0 +1,27 @@
+==============================================================================
+build243_r2_verify
+==============================================================================
+
+-- inputs --
+  verify243_r1_symbolic.py       10042 B  sha1 64aecb80891f811e6dabc405f085fe9098700e1a
+  verify243_r1.py                10244 B  sha1 ddd74574f255d14e9c81a7bf9fb292c87b5bcb7b
+  frag243_r2_symbolic.py          8648 B  sha1 f538899491fd152ce7fc25fa34d91525b9532efb
+  frag243_r2_numeric.py          14123 B  sha1 eae0d7d1a3b723e8c68f26b73eec010614e162e9
+
+-- positive controls (each must FIRE) --
+  CTRL-SUMMARY-duplicated:  FIRED
+  CTRL-W4-marker-moved:     FIRED
+  CTRL-W4end-marker-lost:   FIRED
+  CTRL-FRAG-markers:        FIRED
+  CTRL-FRAG-append-lost:    FIRED
+
+-- verify243_r2_symbolic.py --
+  inherited r1 text (V1-V9) present verbatim: yes
+  wrote verify243_r2_symbolic.py         18626 B  sha1 1e8f8cdaa6edbf595fbbaeb8fbe60d8bd1d2db91  lf 394
+
+-- verify243_r2.py --
+  inherited r1 text (W6/W7 block) present verbatim: yes
+  wrote verify243_r2.py                  22859 B  sha1 ed40a9d888a13b34ec901e1830c94817c6a9685b  lf 501
+
+==============================================================================
+BUILD PASS: both r2 verify scripts assembled; every marker unique; every control fired.

@@ -1,0 +1,36 @@
+PASS C1 Poisson-limit dictionary (K, G, rho, sqrt G = rho^2, area density)  | K = diag(th1^2,th1^2,th2^2,th2^2); sqrt det G = (th1 th2)^-2 = rho^2
+PASS CTRL C1 one-power drift in G  | control fired (returned False)
+PASS C2 fixed-volume identity Tr(G^{-1} delta G) = 4 delta ln rho (general delta Theta)  | linear in the 6 independent components of delta Theta
+PASS CTRL C2 ordinary trace in place of the G-trace  | control fired (returned False)
+PASS CTRL C2 constant 4 replaced by 1  | control fired (returned False)
+PASS CTRL C2 sign flip  | control fired (returned False)
+PASS C3 delta rho = 0 <=> theta_1 delta omega_12 + theta_2 delta omega_34 = 0 (first order)  | d(delta ln rho)/d eps at eps=0 equals -(theta_1 p12 + theta_2 p34)
+PASS CTRL C3 sign of the theta_2 term  | control fired (returned False)
+PASS CTRL C3 missing factor theta_1  | control fired (returned False)
+PASS CTRL C3 second order must not vanish  | control fired (returned False)
+PASS C4 profile r: delta rho = 0, d(varpi) constant, delta G ~ (1,1,-th1^2/th2^2)  | d th1/th1 = -th2, d th2/th2 = +th2 (per unit eps), dg2/dg1 = -th1^2/th2^2
+PASS CTRL C4 isotropic-only identification (C,0,-C)  | control fired (returned False)
+PASS C5a counted ansatz: ordinary trace vanishes under c = -a - (t/2) b  | item-246 claim reproduced: 2a + t b + 2c = 0 identically in a, b
+PASS CTRL C5a without the constraint  | control fired (returned False)
+PASS C5b G-trace of the same ansatz = theta_1^2 (2a + t b) + 2 theta_2^2 c  | by C2 this is exactly the delta rho = 0 condition
+PASS C5c the two conditions differ by (theta_1^2 - theta_2^2)(2a + t b) on the family  | difference vanishes identically iff theta_1^2 = theta_2^2
+PASS C5d teeth: (theta_1,theta_2) = (1,2) separates them  | difference on the constrained family = -6*a - 3*b*t
+PASS C6 transversality 2(a+tb)'+b = 0 solved by a = -tB - Int(B/2) + C, b = B  | item-246 general solution reproduced (d/dt of the integral term is B/2)
+PASS CTRL C6 wrong sign on the integral  | control fired (returned False)
+PASS C6b constant mode (a,b) = (C,0) solves transversality
+PASS CTRL C6b non-constant probe  | control fired (returned False)
+PASS C7 fixed-volume constant mode is (C, 0, -(theta_1^2/theta_2^2) C)  | reduces to (C,0,-C) exactly when theta_1^2 = theta_2^2
+PASS C4 profile r: delta rho = 0, d(varpi) constant, delta G ~ (1,1,-th1^2/th2^2)  | d th1/th1 = -th2, d th2/th2 = +th2 (per unit eps), dg2/dg1 = -th1^2/th2^2
+PASS CTRL C4 isotropic-only identification (C,0,-C)  | control fired (returned False)
+PASS C7b the two constant-mode directions are proportional for all (theta_1,theta_2)  | cross of (dg1,dg2) with (1,-theta_1^2/th2^2) = 0
+PASS C7c teeth: (C,0,-C) is not the rescaling direction at (theta_1,theta_2) = (1,2)  | cross = -3
+PASS CTRL C7 isotropic collapse  | control fired (returned False)
+PASS C8 Tr(G_1 B) = -Tr(G^{-1} delta G) under B = -A_1 deltaG A_1 (exact rational, 6 trials)  | cyclicity; with A_1 = G^{-1} the fixed-volume condition is Tr(G_1 B) = 0
+PASS C8b on the fixed-volume slice the response equals Tr(G_1 B G_1 P) (6 slice trials)  | the contact term -1/2 Tr(G_1 B) is the density term
+PASS C8c teeth: off the slice the two differ (random + deterministic probe)  | off-slice resp - Tr(G_1 B G_1 P) = -1/2 Tr(G_1 B) != 0
+PASS C8d same cyclicity identity, symbolic block-diagonal A_1
+PASS CTRL C8 sign flip  | control fired (returned False)
+PASS C9 Y = lambda I on P = (1/2) A_1 (I + lambda A_1)  | item-246 criterion reproduced for n = 4 in exact rational arithmetic
+PASS C9b teeth: P = (1/2) A_1 (I + lambda A_1^2) does not give a scalar Y
+
+checks: 34   positive controls: 14   failures: 0

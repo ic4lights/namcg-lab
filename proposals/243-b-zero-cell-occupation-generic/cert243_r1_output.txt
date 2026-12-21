@@ -1,0 +1,21 @@
+PRE  f0d6b98e7e0618f5b42179f0f29d88ea112405c5  1379493 B  CRLF=7045
+PAY  4722aaf70fefdab8fa213cf14bb4f9a97e550144  4679 B  CRLF=25
+POST 1255742bbe74b80060ca8d8cc39ca50d09973d47  1384172 B  CRLF=7070  (pure insertion, +4679 B, +25 lines)
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg243cert-3p4dzg85
+compile certificate (cert243r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+1255742bbe74b80060ca8d8cc39ca50d09973d47 chapters/appH-microscopic-proofs.tex (1384172 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 585 pages, 4153784 bytes
+probe 'apex monodromy trace on the vanishing-jump class': 1
+probe 'is therefore a theorem in both directions': 1
+probe 'a measurement on a class and not a criterion': 1
+probe 'identifies as missing is present': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+scratch removed: True
+CERT PASS

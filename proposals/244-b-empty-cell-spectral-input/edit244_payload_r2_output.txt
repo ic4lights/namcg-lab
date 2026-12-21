@@ -1,0 +1,52 @@
+== pin r1 authored source ==
+  OK    r1 sha1 pinned  f0c965df31cc7147f01dba428e5087a34db2609f
+  OK    r1 length pinned  4336 B
+  OK    r1 line count  60 lines
+  OK    r1 L26 boundary  For \(a\) in \((0,1)\) the pair of latti
+  OK    r1 L36 boundary  the Schl\"afli integral, but the coeffic
+  OK    r1 L47 boundary  empty. What replaces the missing uniform
+  OK    r1 L50 boundary  theta mass that the \(\mu=0\) channel ca
+== guards on the r1 source ==
+  OK    E1 needles unique in r1  A 649 B 327 bytes
+  OK    E5 display block occurs once in r1
+== guards on the r2 result ==
+  OK    E2 replacements applied
+  OK    E3 forbidden absent / required present
+  OK    E4 closer unchanged
+  OK    E5 display unchanged
+  OK    E6 authored bytes  4802 B, 66 lines
+  OK    E7 canonical form  4871 B, 67 CRLF
+  OK    E8 escape survival  []
+  OK    E9 predicted deltas  lines +6, bytes +466
+  OK    review-r1.md sha1 pinned  cf5576244a6f50aebb2facac12731a1b9aed3941
+  OK    E10 snippets verbatim from review
+== kit guards on the canonical payload (fail-closed) ==
+  OK    kit guards clean  []
+  OK    kit positive controls all fire  []
+== injected positive controls (each calls the counted predicate) ==
+  CTRL-FIRED  ctrl E1 duplicated needle caught
+  CTRL-FIRED  ctrl E1 deleted needle caught
+  CTRL-FIRED  ctrl E2 surviving r1 needle caught
+  CTRL-FIRED  ctrl E3 inserted forbidden string caught
+  CTRL-FIRED  ctrl E3 deleted required string caught
+  CTRL-FIRED  ctrl E4 mutated closer caught
+  CTRL-FIRED  ctrl E4 deleted closer caught
+  CTRL-FIRED  ctrl E5 mutated display caught
+  CTRL-FIRED  ctrl E6 injected CR caught
+  CTRL-FIRED  ctrl E6 injected non-ASCII caught
+  CTRL-FIRED  ctrl E7 stripped blank-line join caught
+  CTRL-FIRED  ctrl E7 bare LF caught
+  CTRL-FIRED  ctrl E8 dropped backslash caught
+  CTRL-FIRED  ctrl E8 escape-eaten control byte caught
+  CTRL-FIRED  ctrl E9 wrong line-delta prediction caught
+  CTRL-FIRED  ctrl E10 mutated snippet caught
+  CTRL-FIRED  ctrl E10 swapped snippets caught
+== write ==
+== pins (recomputed live) ==
+  payload_src_r2.tex (authored, LF)      sha1 3a676771a39865fdbbea49fe300d106c1d4417ca  bytes 4802  CRLF 0  LF 65
+  payload_244_r2_canonical.tex           sha1 a9d39b03dbeb4df0433290a2e347fb8b83c9f72f  bytes 4871  CRLF 67  LF 67
+  r1 authored superseded: sha1 f0c965df31cc7147f01dba428e5087a34db2609f  4336 B  (still on disk, untouched)
+  r1 canonical recomputed live: 4399 B
+  deltas vs r1: +466 bytes, +6 lines authored; +472 bytes canonical
+
+RESULT  guards failed: 0   controls fired: 17 of 17 injected   kit controls: 22

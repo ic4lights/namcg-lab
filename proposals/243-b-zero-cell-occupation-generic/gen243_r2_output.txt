@@ -1,0 +1,56 @@
+authored source        sha1 69aa9276bd4759dbb2723808ca900cfe617af829  5105 B  CRLF=0  LF=23
+G1 byte invariants: ASCII-only, CRLF-only, no BOM, trailing blank embedded, no double blank, no trailing ws
+   PRE-build payload sha1 f07959ceb918280d0ec37389f88b50d1595a790a  5132 B  CRLF=25  lines=26
+G2 GuardConfig: closer b'which remains open.\r\n\r\n' ; closer_token count 1 ; NO new label ; max_inline=90
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+   (check_payload above already ran every kit positive control and asserted it FIRED)
+   CTRL-FIRED  no-criterion-theorem-general
+   CTRL-FIRED  no-cray-finiteness-generic
+   CTRL-FIRED  no-namcg-occupies-cell
+   CTRL-FIRED  no-criterion-extends
+   CTRL-FIRED  no-quarantined-artifacts
+   CTRL-FIRED  no-status-label-change
+G3b r2 correction guards: 9 REQUIRED + 4 FORBIDDEN
+   CTRL-FIRED                      req-s1-coefficient
+   CTRL-FIRED                      req-s1-endpoint
+   CTRL-FIRED                      req-s1-sum
+   CTRL-FIRED                      req-s2-positivity
+   CTRL-FIRED                      req-s2-missing
+   CTRL-FIRED                      req-s3a-qualifier
+   CTRL-FIRED                      req-s3b-qualifier
+   CTRL-FIRED                      req-s3b-exception
+   CTRL-FIRED                      req-f4-wording
+   CTRL-FIRED                      forbid-s1-false-coef
+   CTRL-FIRED                      forbid-s1-false-end
+   CTRL-FIRED                      forbid-s2-false-clause
+   CTRL-FIRED                      forbid-s3b-unqualified
+G4 escape survival: 154 command tokens over 33 distinct; deltas {}
+   escape control: \tau_0 -> \rho_0 survives as 5 literal bytes (no CR eating)
+G5 PRE appH sha1 f0d6b98e7e0618f5b42179f0f29d88ea112405c5  1379493 B  CRLF=7045
+   anchor unique, at line 2503, byte offset 359972, preceded by a blank line
+   INS  payload 5132 B / 25 CRLF lines
+   POST sha1 364b0faf9b23d14f388f11ed2260f54c6f015d30  1384625 B  CRLF=7070  (anchor -> line 2528)
+   deltas: +5132 B, +25 lines, 0 deletions
+WROTE payload_243_r2_canonical.tex  sha1 f07959ceb918280d0ec37389f88b50d1595a790a  5132 B

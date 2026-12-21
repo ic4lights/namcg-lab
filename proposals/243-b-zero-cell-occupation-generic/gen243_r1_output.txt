@@ -1,0 +1,42 @@
+authored source        sha1 bc4fad8e91af744373a20413b6c5c244bb1e12ed  4652 B  CRLF=0  LF=23
+G1 byte invariants: ASCII-only, CRLF-only, no BOM, trailing blank embedded, no double blank, no trailing ws
+   PRE-build payload sha1 4722aaf70fefdab8fa213cf14bb4f9a97e550144  4679 B  CRLF=25  lines=26
+G2 GuardConfig: closer b'which remains open.\r\n\r\n' ; closer_token count 1 ; NO new label ; max_inline=90
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+   (check_payload above already ran every kit positive control and asserted it FIRED)
+   CTRL-FIRED  no-criterion-theorem-general
+   CTRL-FIRED  no-cray-finiteness-generic
+   CTRL-FIRED  no-namcg-occupies-cell
+   CTRL-FIRED  no-criterion-extends
+   CTRL-FIRED  no-quarantined-artifacts
+   CTRL-FIRED  no-status-label-change
+G4 escape survival: 134 command tokens over 30 distinct; deltas {}
+   escape control: \tau_0 -> \rho_0 survives as 5 literal bytes (no CR eating)
+G5 PRE appH sha1 f0d6b98e7e0618f5b42179f0f29d88ea112405c5  1379493 B  CRLF=7045
+   anchor unique, at line 2503, byte offset 359972, preceded by a blank line
+   INS  payload 4679 B / 25 CRLF lines
+   POST sha1 1255742bbe74b80060ca8d8cc39ca50d09973d47  1384172 B  CRLF=7070  (anchor -> line 2528)
+   deltas: +4679 B, +25 lines, 0 deletions
+WROTE payload_243_r1_canonical.tex  sha1 4722aaf70fefdab8fa213cf14bb4f9a97e550144  4679 B

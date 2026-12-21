@@ -1,0 +1,19 @@
+PASS C10 appH L3381 delta G = 2 phi (G_perp - G_par) is G-traceless, not ordinarily traceless  | Tr(G^{-1} dG) = 0 ; Tr(dG) = 4*phi*(F**2 - b**2)
+PASS CTRL C10 ordinary trace read as the fixed-volume condition  | control fired (returned False)
+PASS C10b the two readings agree on the isotropic locus F = b  | Tr(dG) vanishes there, as it must
+PASS CTRL C10b ordinary trace is not identically constant  | control fired (returned False)
+PASS C11a G-trace constraint form 1: theta_1^2 (2a + t b) + 2 theta_2^2 c = 0
+PASS C11b G-trace constraint form 2: c = -(theta_1^2/theta_2^2)(a + t b / 2)  | the appH L2281 constraint c = -(a + t b/2) scaled by theta_1^2/theta_2^2
+PASS C11c on the ordinary-trace family the two constraints differ by (theta_1^2 - theta_2^2)(2a + t b)  | difference = 2*a*theta1**2 + b*t*theta1**2 - theta2**2*(2*a + b*t) ; they coincide iff theta_1^2 = theta_2^2
+PASS CTRL C11c no-difference claim  | control fired (returned False)
+PASS C11c2 teeth at (theta_1,theta_2) = (1,2)  | difference = -6*a - 3*b*t
+PASS C11d transversality 2(a+tb)' + b = 0 is theta-independent (unchanged by the correction)
+PASS C11e constant mode of the G-trace constraint is c = -(theta_1^2/theta_2^2) C  | appH L2293 records c = -C
+PASS CTRL C11e isotropic-only constant mode  | control fired (returned False)
+PASS C12 the corrected constant mode is the microscopic rescaling direction  | cross of (dg1,dg2) with (C, -theta_1^2 C/th2^2) = 0
+PASS C12b teeth: the appH L2293 mode (C,0,-C) is not it off the isotropic locus  | cross at (theta_1,theta_2)=(1,2) = -3*C
+PASS C12c the two modes coincide on the isotropic locus
+PASS CTRL C12 isotropic-only overclaim  | control fired (returned False)
+PASS C12d the microscopic direction has block ratio dg2/dg1 = -theta_1^2/theta_2^2
+
+checks: 17   positive controls: 5   failures: 0

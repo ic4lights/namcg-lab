@@ -1,0 +1,81 @@
+==============================================================================
+V1  sigma=0:  tr M(0) = T + 1/T,  T = prod tau_j
+==============================================================================
+  PASS  V1 n=1: tr M(0) - (T + 1/T) = 0   resid=0
+  PASS  V1 n=1: M(0)[1,0] = 0 (upper triangular)   M0[1,0]=0
+  PASS  V1 n=1: det M(0) = 1
+  PASS  V1 n=2: tr M(0) - (T + 1/T) = 0   resid=0
+  PASS  V1 n=2: M(0)[1,0] = 0 (upper triangular)   M0[1,0]=0
+  PASS  V1 n=2: det M(0) = 1
+  PASS  V1 n=3: tr M(0) - (T + 1/T) = 0   resid=0
+  PASS  V1 n=3: M(0)[1,0] = 0 (upper triangular)   M0[1,0]=0
+  PASS  V1 n=3: det M(0) = 1
+
+==============================================================================
+V2  n=1, sigma=0: closed form of tr M(mu)
+==============================================================================
+  PASS  V2: tr M(mu) equals the closed form   resid=0
+
+==============================================================================
+V3  n=1, sigma=0: certified roots
+==============================================================================
+  PASS  V3a: c^2 + s^2 = 1
+  PASS  V3b: (T+1/T) c^2 - Sig s^2 = 2 (the trace condition)   lhs-2 = 0
+  PASS  V3c: D - (t0+t1)^2 = (T-1)^2
+  PASS  V3d: mu_1 in (0,1/2) iff T != 1  (c^2 in (0,1) iff T != 1)   c^2-1 = -(t0*t1 - 1)**2/((t0**2 + 1)*(t1**2 + 1))
+        c^2 - 1 = -(t0*t1 - 1)**2/((t0**2 + 1)*(t1**2 + 1))
+        s^2     = (t0*t1 - 1)**2/((t0**2 + 1)*(t1**2 + 1))
+
+==============================================================================
+V4  consistency with the item-242 payload (appH L2494-2496)
+==============================================================================
+  PASS  V4a: dilation-family trace matches the payload   diff=0
+  PASS  V4b: T = 1-d^2 for the dilation family
+  PASS  V4c: t0/t1+t1/t0 = 2(1+d^2)/T
+  PASS  V4d0: tr Q = A cos^2 + B sin^2   A=(-d**4 + 2*d**2 - 2)/(d**2 - 1)  B=2*(d**2 + 1)/(d**2 - 1)
+  PASS  V4d: tr Q = 2  =>  sin^2(pi mu) = d^4/(4+d^4)   sin^2 = d**4/(d**4 + 4)
+  PASS  V4d1: tr Q = -2 <=> cos^2(pi mu) = (A+2)/(A-B)   cos^2 = 4*d**2/(d**4 + 4)
+  PASS  V4e: tr Q = -2  =>  cos^2(pi mu) = 4d^2/(4+d^4)   cos^2 = 4*d**2/(d**4 + 4)
+
+==============================================================================
+V5  TEETH: sigma != 0 must break V1
+==============================================================================
+  PASS  V5 (positive control): with sigma != 0 the identity FAILS   resid = ell*(ell*s0*s1 + s0*t1**2 + s0 + s1*t0**2 + s1)/(t0*t1)
+
+==============================================================================
+V6  uniform tau=1, sigma != 0: tr M(0) = 2 T_{2n}((2+sigma*ell)/2)
+==============================================================================
+  PASS  V6 n=1: tr M(0) = 2 T_2n((2+sigma ell)/2)   resid=0
+  PASS  V6 n=2: tr M(0) = 2 T_2n((2+sigma ell)/2)   resid=0
+
+==============================================================================
+V7  uniform tau_j = e^eta, sigma_j = 0, ell = pi: tr M(mu) = 2 T_2n(cosh eta cos(pi mu))
+==============================================================================
+  PASS  V7 n=1: tr M(mu) = 2 T_{2n}(cosh(eta) cos(pi mu))   resid=0
+  PASS  V7 n=1: det M(mu) = 1   resid=0
+  PASS  V7 n=1: tr(P J) = 2 cosh(eta) cos(pi mu)   tr = 2*cos(pi*mu)*cosh(eta)
+  PASS  V7 n=2: tr M(mu) = 2 T_{2n}(cosh(eta) cos(pi mu))   resid=0
+  PASS  V7 n=2: det M(mu) = 1   resid=0
+  PASS  V7 n=2: tr(P J) = 2 cosh(eta) cos(pi mu)   tr = 2*cos(pi*mu)*cosh(eta)
+  PASS  V7 n=3: tr M(mu) = 2 T_{2n}(cosh(eta) cos(pi mu))   resid=0
+  PASS  V7 n=3: det M(mu) = 1   resid=0
+  PASS  V7 n=3: tr(P J) = 2 cosh(eta) cos(pi mu)   tr = 2*cos(pi*mu)*cosh(eta)
+  PASS  V7 n=4: tr M(mu) = 2 T_{2n}(cosh(eta) cos(pi mu))   resid=0
+  PASS  V7 n=4: det M(mu) = 1   resid=0
+  PASS  V7 n=4: tr(P J) = 2 cosh(eta) cos(pi mu)   tr = 2*cos(pi*mu)*cosh(eta)
+
+==============================================================================
+V8  the certified-root set: roots of T_2n(x) - 1 are x = cos(pi k/n)
+==============================================================================
+  PASS  V8 n=1: T_{2n}(x) - 1 has the roots cos(pi k/n), k=0..2n-1   got 2 roots
+  PASS  V8 n=2: T_{2n}(x) - 1 has the roots cos(pi k/n), k=0..2n-1   got 4 roots
+  PASS  V8 n=3: T_{2n}(x) - 1 has the roots cos(pi k/n), k=0..2n-1   got 6 roots
+  PASS  V8 n=4: T_{2n}(x) - 1 has the roots cos(pi k/n), k=0..2n-1   got 8 roots
+
+==============================================================================
+V9  TEETH: sigma != 0 must break the V7 formula
+==============================================================================
+  PASS  V9 (positive control): with sigma != 0 the V7 formula FAILS   resid = sg*(2*I*mu*exp(2*eta) - 2*I*mu*exp(4*I*pi*mu) - 2*I*mu*exp(2*eta + 4*I*pi*mu) + 2*I*mu - sg*exp(4*I*pi*mu) + 2*sg*exp(2*I*pi*mu) - sg)*exp(-2*eta - 2*I*pi*mu)/(4*mu**2)
+
+==============================================================================
+SUMMARY: 41 PASS, 0 FAIL

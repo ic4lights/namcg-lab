@@ -1,0 +1,51 @@
+== live pins ==
+  OK    payload_src_r2.tex pinned  sha1 3a676771a39865fdbbea49fe300d106c1d4417ca  4802 B
+  OK    payload_244_r2_canonical.tex pinned  sha1 a9d39b03dbeb4df0433290a2e347fb8b83c9f72f  4871 B  67 CRLF
+  OK    appH PRE pinned live  sha1 364b0faf9b23d14f388f11ed2260f54c6f015d30  1384625 B  7070 CRLF
+  OK    r1 canonical recomputed live  4399 B
+  OK    item-243 canonical payload readable  5132 B
+== guards ==
+  OK    G1 payload pins
+  OK    G1b byte invariants
+  OK    G3a leading paragraph token
+  OK    G3b scoped closer intact
+  OK    G3c no status/priority/completion string
+  OK    G3d no closure claim
+  OK    G3e reference surface  label eq:per-ray-bessel-sum defined 1 time(s)
+  OK    G3f review corrections present
+  OK    G4 escape survival / nothing else changed
+  OK    G5 splice accounting
+== kit guards (fail-closed) ==
+  OK    kit guards clean  []
+  OK    kit positive controls all fire  []
+== injected positive controls (each calls the counted predicate) ==
+  CTRL-FIRED  ctrl G1 a one-byte payload mutation is caught
+  CTRL-FIRED  ctrl G1b an injected CR in the source is caught
+  CTRL-FIRED  ctrl G3a a mutated opening token is caught
+  CTRL-FIRED  ctrl G3b a mutated closer is caught
+  CTRL-FIRED  ctrl G3b a deleted closer is caught
+  CTRL-FIRED  ctrl G3c an inserted Status: string is caught
+  CTRL-FIRED  ctrl G3d an inserted closure claim is caught
+  CTRL-FIRED  ctrl G3e an appended duplicate label is caught (the r6 no-op mutation replaced)
+  CTRL-FIRED  ctrl G3e an eqref to a different label is caught
+  CTRL-FIRED  ctrl G3e a deleted eqref is caught
+  CTRL-FIRED  ctrl G3e an inserted ref command is caught (r1 left this guard-only)
+  CTRL-FIRED  ctrl G3e an inserted cite command is caught (r1 left this guard-only)
+  CTRL-FIRED  ctrl G3f an inserted r1 forbidden string is caught
+  CTRL-FIRED  ctrl G3f a deleted r2 required string is caught
+  CTRL-FIRED  ctrl G4 a dropped backslash is caught
+  CTRL-FIRED  ctrl G4 a substituted command is caught
+  CTRL-FIRED  ctrl G5 a duplicated anchor is caught
+  CTRL-FIRED  ctrl G5 a missing anchor is caught
+  CTRL-FIRED  ctrl G5 an item-243 payload placed after the anchor is caught
+== splice accounting (recomputed by slicing) ==
+  OK    round-trip splice
+  OK    POST length accounting  POST 1389496 = PRE 1384625 + payload 4871
+  OK    anchor placement  anchor at byte 365104, line 2528
+== byte report (the r1 docstring promised this; F8) ==
+  appH PRE  (chapters/appH-microscopic-proofs.tex)  1384625 B  sha1 364b0faf9b23d14f388f11ed2260f54c6f015d30  CRLF 7070
+  payload_src_r2.tex (authored, LF)                  4802 B  sha1 3a676771a39865fdbbea49fe300d106c1d4417ca  LF 65
+  payload_244_r2_canonical.tex                       4871 B  sha1 a9d39b03dbeb4df0433290a2e347fb8b83c9f72f  CRLF 67
+  payload canonical, r1 (superseded)                 4399 B  sha1 3c0708b3a119b28af396fa87838db8f0a7fdfd4b  CRLF 61
+  appH POST (predicted, in memory)                1389496 B  sha1 a88867eebc603ea5aae7cb15f3d041946d1433a6  not written to disk
+  POST - PRE = +4871 B = payload bytes; anchor line 2528; POST sha1 a88867eebc603ea5aae7cb15f3d041946d1433a6

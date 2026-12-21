@@ -1,0 +1,11 @@
+splice report, item 247 round 2 (proposal 247-b-stationarity-first-number)
+PRE  (live chapters/appH-microscopic-proofs.tex, pinned)  sha1 df10164ac15ceef5e7312fb83f1a888a0dc78a45  1396124 B  CRLF 7238
+       R1  251 B -> 271 B  (delta +20)
+       R2  81 B -> 183 B  (delta +102)
+       R3  121 B -> 186 B  (delta +65)
+R1+R2+R3 applied to PRE                        sha1 915403a1ff9fc37450b4766f37ccb579b567d492  1396311 B  CRLF 7240
+INS  (payload_r2.tex, CRLF-normalized)          sha1 3b4af502707a36fcc4cc0279f020670e6034d108  3748 B  CRLF 56
+POST (= INS spliced before the anchor)          sha1 0658413f502579940f39d536d4abae9e960cf059  1400059 B  CRLF 7296
+POST superseded: round-1 sha1 b3da3240d50fd40fc838d7b28456ec4c7b500d70  1400025 B
+       anchor PRE line 2314, POST line 2370
+       payload POST lines 2314-2369

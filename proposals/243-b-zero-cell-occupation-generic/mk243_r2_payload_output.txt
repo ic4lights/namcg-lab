@@ -1,0 +1,17 @@
+source payload_243_r1.tex  4652 B  sha1 bc4fad8e91af744373a20413b6c5c244bb1e12ed
+  OK   S2   needle unique; 292 B -> 386 B
+  OK   S1   needle unique; 189 B -> 316 B
+  OK   S3a  needle unique; 70 B -> 88 B
+  OK   S3b  needle unique; 109 B -> 299 B
+  OK   F4   needle unique; 94 B -> 118 B
+-- positive controls (each must FIRE) --
+  CTRL-needle-duplicated:   FIRED
+  CTRL-needle-corrupted:    FIRED
+  CTRL-S1-old-survives:    FIRED (absent from r2)
+  CTRL-S2-old-survives:    FIRED (absent from r2)
+  CTRL-S3b-old-survives:    FIRED (absent from r2)
+  CTRL-F4-old-survives:    FIRED (absent from r2)
+  CTRL-false-to \(-(\tau_:       FIRED (absent)
+  CTRL-false-second coeff:       FIRED (absent)
+WROTE payload_243_r2.tex  5105 B  sha1 69aa9276bd4759dbb2723808ca900cfe617af829  LF=23
+delta vs r1: +453 B

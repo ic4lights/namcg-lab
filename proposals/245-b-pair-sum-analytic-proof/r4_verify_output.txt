@@ -1,0 +1,42 @@
+== payload_r3.tex ==
+ok   : sha1 e9c291b83adff55d90a2d7d4ea2b26944117719a (pin e9c291b83adff55d90a2d7d4ea2b26944117719a)
+ok   : 1710 B (pin 1710 B)
+ok   : 24 lines (pin 24)
+ok   : CR count 0 (pin 0)
+ok   : no trailing LF
+ok   : not double-newline terminated
+ok   : no BOM
+ok   : decodes as UTF-8
+
+== fenced payload block in proposal-r3.md ==
+ok   : exactly one ```latex fence line (got 1) at file line [399]
+ok   : fence markers at file lines 399 and 424 (block = lines 400-423)
+ok   : block sha1 e9c291b83adff55d90a2d7d4ea2b26944117719a (pin e9c291b83adff55d90a2d7d4ea2b26944117719a)
+ok   : block 1710 B (pin 1710 B)
+ok   : block 24 lines (pin 24)
+ok   : block CR count 0 (pin 0)
+ok   : block has no trailing LF
+ok   : block byte-identical to payload_r3.tex
+ok   : review-r3.md corrected snippet yields 2 blocks (got 2)
+ok   : Edit-1 region is character-for-character the gatekeeper's block (11 lines, match=True)
+ok   : Edit-2 region is character-for-character the gatekeeper's block (3 lines, match=True)
+ok   : Edit-1 keeps the gatekeeper's review-r2.md MODEL reference
+
+== figures ==
+ok   : superseded figure '1,760' count in proposal-r3.md = 0 (pin 0)
+ok   : superseded figure '1,391,256' count in proposal-r3.md = 0 (pin 0)
+ok   : figure '1,737' count = 4 (expected 4)
+ok   : figure '1,391,233' count = 2 (expected 2)
+ok   : figure '7,162' count = 1 (expected 1)
+ok   : figure '160d9fbb9f18f592a39de3f4d9dd7f572bae869e' count = 1 (expected 1)
+
+== rest of the record ==
+ok   : recovered round-3 Edit-1 region carries both superseded figures
+ok   : recovered round-3 Edit-2 region carries the superseded figure
+ok   : both edited regions occur exactly once
+ok   : restoring the two round-3 regions (recovered from _r3_part3.md) reproduces the round-3 file exactly (sha1 90913085592882fdb2bdd404ac83fa74318b0d56)
+ok   : restored length 58106 B (round-3 pin 58106 B)
+
+proposal-r3.md now: sha1 aec066c4a98550f6b79e7d9e29098a915396234d  58607 B  795 lines  CR 0
+
+ALL CHECKS PASSED  (0 failed checks)

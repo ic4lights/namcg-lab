@@ -1,0 +1,19 @@
+CONTROL: overfull positive control (300-char unbreakable inline math)
+PRE  f0d6b98e7e0618f5b42179f0f29d88ea112405c5  1379493 B  CRLF=7045
+PAY  2bd040599f49960d0e157ae40d1840c9fd97caba  5449 B  CRLF=27
+POST 98b90a8b638a66208bf47ba4f2b353ab1a7b1d3f  1384942 B  CRLF=7072  (pure insertion, +5449 B, +27 lines)
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg243cert-o1vfhuz6
+compile certificate (cert243r2ctrl): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+98b90a8b638a66208bf47ba4f2b353ab1a7b1d3f chapters/appH-microscopic-proofs.tex (1384942 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 1, max 1469.141pt
+Output written: 585 pages, 4154264 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT FAIL
+scratch removed: True
+overfull scan: total 1, >2pt 1, max 1469.141pt -> CERT FAIL
+CTRL-overfull-scan: FIRED

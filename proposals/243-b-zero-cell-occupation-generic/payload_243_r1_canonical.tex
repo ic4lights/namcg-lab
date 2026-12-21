@@ -1,0 +1,25 @@
+\paragraph{The apex monodromy trace on the vanishing-jump class and the extent of the zero-cell criterion (bounded; not closure).}
+Keep the setting of the paragraphs on the per-ray transmission data and on the apex radial contribution: the flat cone of angle \(2\pi n\), the scalar field without matrix fibre, the Wronskian-conserving jumps with \(\tau_j\neq0\) and \(\sigma_j\) real at the \(2n\) rays \(\chi_j=j\pi\), and the monodromy \(M(\mu)=(PJ_{2n-1})\cdots(PJ_0)\) of the per-ray class. Write \(T=\prod_j\tau_j\) and \(\ell=\pi\). When every \(\sigma_j\) vanishes the arc transfer at the apex is the shear \(P(0)\) with entries \(1,\ell,0,1\) and each jump matrix is \(\operatorname{diag}(\tau_j,\tau_j^{-1})\), so \(M(0)\) is a product of upper-triangular matrices and is upper triangular, with diagonal \((T,T^{-1})\). Hence
+\begin{equation}
+  \operatorname{tr}M(0)=T+T^{-1},
+\end{equation}
+which, when every \(\tau_j\) is positive, is at least \(2\), with equality exactly when \(T=1\). The identity involves no \(\sigma_j\) and no ray ordering, so on this sub-class the trace at the apex is the single number \(T+T^{-1}\), and the scenario in which the certified roots carry no channel at the bottom of the spectrum because that trace falls below \(2\) is not available to them.
+At \(n=1\) the trace condition is solved completely on this sub-class. For \(\tau_0,\tau_1>0\) the trace is
+\begin{equation}
+  \operatorname{tr}M(\mu)=\Bigl(T+T^{-1}\Bigr)\cos^2(\pi\mu)-\Bigl(\frac{\tau_0}{\tau_1}+\frac{\tau_1}{\tau_0}\Bigr)\sin^2(\pi\mu),
+\end{equation}
+whose second coefficient equals \((\tau_0^2+1)(\tau_1^2+1)/T\), so the trace decreases strictly on \([0,1/2]\), from \(2+(T-1)^2/T\) at \(\mu=0\) to \(-(\tau_0+\tau_1)^2/T\) at \(\mu=1/2\). There is exactly one certified root in \([0,1/2]\); it lies in the open zero cell exactly when \(T\neq1\), and it satisfies
+\begin{equation}
+  \cos(\pi\mu_1)=\frac{\tau_0+\tau_1}{\sqrt{(\tau_0^2+1)(\tau_1^2+1)}},
+  \qquad
+  \sin^2(\pi\mu_1)=\frac{(T-1)^2}{(\tau_0^2+1)(\tau_1^2+1)} .
+\end{equation}
+The zero-cell criterion of the preceding paragraph is therefore a theorem in both directions on this sub-class at \(n=1\), and the dilation sub-family \(\tau_{0,1}=1\pm d\) lies in it.
+The criterion does not extend beyond \(n=1\), even within that sub-class. For uniform data \(\tau_j=e^{\eta}\), \(\sigma_j=0\), the trace is \(2T_{2n}(\cosh\eta\,\cos(\pi\mu))\) with \(T_{2n}\) the Chebyshev polynomial of the first kind, so the certified roots solve \(\cosh\eta\,\cos(\pi\mu)=\cos(\pi k/n)\) and the smallest positive one satisfies
+\begin{equation}
+  \cos(\pi\mu_1)=\frac{1}{\cosh\eta},
+\end{equation}
+independently of \(n\), while \(T=e^{2n\eta}\) differs from \(1\) for every \(\eta\neq0\). The zero cell \((0,1/(2n))\) is occupied exactly when \(\cosh\eta\,\cos(\pi/(2n))<1\), so for every \(n\ge2\) an open interval of \(\eta\) has \(\operatorname{tr}M(0)>2\) with the zero cell empty. The threshold \(\eta^\ast(n)\) at which that equality holds satisfies \(\eta^\ast(n)=\pi/(2n)+\pi^3/(48n^3)+O(n^{-5})\), so \(T^\ast(n)=e^{2n\eta^\ast(n)}=e^{\pi}\bigl(1+\pi^3/(24n^2)+O(n^{-4})\bigr)\) approaches \(e^{\pi}\) as \(n\to\infty\); at every \(T>e^{\pi}\) the zero cell is therefore empty for all sufficiently large \(n\), although \(\operatorname{tr}M(0)=T+T^{-1}>2\). The seven-family agreement is therefore a measurement on a class and not a criterion: three of those seven are vanishing-jump members, and the counterexample is the constant-\(\tau\) vanishing-jump family, which those seven do not contain.
+The recorded transmission data lie on the vanishing-jump sub-class with \(T=1\): the scalar gluing has \(\tau_j=1\) and the connection-sector data \((\tau,\sigma)=(\lambda,0)\) have \(\tau_j=\lambda\) with \(2n\) even, so \(T=\lambda^{2n}=1\) on every eigencomponent. On every such datum \(\operatorname{tr}M(0)=2\) and \(M(0)\) is a non-trivial shear, so the root at the bottom of the spectrum is \(\mu=0\) itself with \(d=1\), the open zero cell is empty, and the uniform-cone channel that the per-ray obstruction identifies as missing is present.
+These statements are for the flat cone of angle \(2\pi n\), the scalar transmission data with the recorded gluings, and the monodromy of the per-ray class. They prove the apex trace identity, the complete \(n=1\) solution, the counterexample interval and the position of the recorded transmission data; they compute no area response, they evaluate the heat-trace constant on no counterexample data set, they supply no clause of the stationarity or of the map, and they add no closure to the missing step of Problem~B, which remains open.
+

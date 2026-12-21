@@ -1,0 +1,102 @@
+=== (0) pins and matcher control ===
+CTRL exactly-once matcher FIRED on both controls (doubled haystack, absent needle)
+proposal-r1.md  sha1 78a2563c4219f83b49570c68fcd144e350394933  41860 B   (round-1 pin CONFIRMED)
+review-r1.md    sha1 397b30128e92f9623d9e6db4efe99bb8189147d5  35344 B
+PRE chapters/appH-microscopic-proofs.tex     sha1 160d9fbb9f18f592a39de3f4d9dd7f572bae869e  1391233 B  (re-verified LIVE this round)
+
+=== (1) extract the round-1 payload block from proposal-r1.md ===
+fence at proposal-r1.md line 426 ; block = 71 lines, 4369 B, sha1 940314dc7951aa53c12a3d271a334518f8ebacf6
+line map: proposal-r1.md L426 = payload line 1  (offset 425)
+r1 CRLF payload (kit normalisation): sha1 8b788507a0972e3ffe1e85c0e85ec6b31853acfd  4443 B  CRLF=72
+R1 PIN REPRODUCED from the gatekeeper-certified r1 bytes (8b788507a0972e3ffe1e85c0e85ec6b31853acfd / 4443 B): the extraction below is byte-faithful.
+
+=== (2) extract the five corrected snippets from review-r1.md ===
+snippet 1 (F-A) : review-r1.md fence L94, 4 content lines, 323 B, sha1 a93e7c34c5464419253033a0ba741e790b1fb526
+snippet 2 (F-B) : review-r1.md fence L103, 8 content lines, 561 B, sha1 ff9c0f0a427d2b33a52732bf200417c6163c8997
+snippet 5 (F-G) : review-r1.md fence L120, 3 content lines, 187 B, sha1 bb264bf05a6fff202a4d3eb8f587f844a4251d30
+snippet 3 (F-D): 'nonempty and countable' -> 'nonempty and counted'
+snippet 4 (F-F): 'and the same collapse is recorded' -> 'and a parallel collapse is recorded'
+
+=== (3) locate the r1 spans the review names ===
+F-A old span: 3 lines, 180 B (unique in the r1 block)
+F-B old span: 5 lines, 333 B (unique in the r1 block)
+F-G old span: 3 lines, 114 B (unique in the r1 block)
+F-D target "countable" occurs once ; F-F target occurs once
+
+=== (4) apply the five edits ===
+  applied 1 (F-A)      180 B ->   323 B  (delta +143 ; backslashes +7)
+  applied 2 (F-B)      333 B ->   561 B  (delta +228 ; backslashes +13)
+  applied 3 (F-D)        9 B ->     7 B  (delta -2 ; backslashes +0)
+  applied 4 (F-F)       33 B ->    35 B  (delta +2 ; backslashes +0)
+  applied 5 (F-G)      114 B ->   187 B  (delta +73 ; backslashes +2)
+total byte delta +444 ; backslash delta +22
+
+=== (5) rendered equivalence: r2 == r1 + the five prescribed edits ===
+normalised round-2 == normalised round-1 with the five prescribed edits, once each
+F-D renders exactly as the review prescribes ("nonempty and counted")
+
+=== (6) content guards on the corrected block ===
+refs in the corrected block: ass:EE, def:allowed, eq:Smatrix, lem:arbitrary
+closing status sentence KEPT (gatekeeper endorsement); no new label; four refs unchanged
+
+=== (7) escape-eating accounting (item 144 memory note) ===
+backslash-command multiset differences r1 -> r2: {'\\mapsto': (0, 1), '\\delta': (14, 16), '\\operatorname': (4, 5), '\\rho': (9, 11)}
+expected (recomputed from the snippets): {'\\delta': 2, '\\operatorname': 1, '\\rho': 2, '\\mapsto': 1}
+ESCAPE ACCOUNTING OK: no backslash was eaten or invented between source and payload
+
+=== (8) right-margin discipline (per-snippet and whole block) ===
+  snippet 1 (F-A)  max inline math body = 29 B (guard 90)
+  snippet 2 (F-B)  max inline math body = 57 B (guard 90)
+  snippet 5 (F-G)  max inline math body = 12 B (guard 90)
+  whole block     max inline math body = 84 B (r1 was 84 B)
+  longest inline body: '\\partial_\\varepsilon S_D=\\operatorname{Tr}(G_1BG_1P)-\\tfrac12\\operatorname{Tr}(G_1B)'
+  snippet 1 (F-A)  longest source line 81 columns
+  snippet 2 (F-B)  longest source line 79 columns
+  snippet 5 (F-G)  longest source line 79 columns
+  longest source line, r1 block 124 ; r2 block 136 (the r1 maximum is the \paragraph title, already certified)
+no source line exceeds 100 columns; no inline body exceeds the 90 B guard; no trailing whitespace
+
+=== (9) kit guards + positive controls on the corrected CRLF payload ===
+r2 CRLF payload: sha1 399f85cad1eaccd6a487fa9a4499e18a9f9e28df  4891 B  CRLF=76
+closing status sentence byte-identical to r1: b'Problem~B remains open\r\nand PROGRAMME CONDITIONAL.'
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+
+=== (10) canonical splice, POST recomputed independently ===
+PRE   sha1 160d9fbb9f18f592a39de3f4d9dd7f572bae869e  1391233 B
+INS   sha1 399f85cad1eaccd6a487fa9a4499e18a9f9e28df  4891 B  CRLF=76
+POST  sha1 df10164ac15ceef5e7312fb83f1a888a0dc78a45  1396124 B
+anchor PRE line 2236, POST line 2312
+payload POST lines 2236-2311
+POST recomputed independently by slicing: sha1 df10164ac15ceef5e7312fb83f1a888a0dc78a45  1396124 B  (= PRE 1391233 B + payload 4891 B)
+
+=== (11) write payload_r2.tex (LF source, no CR, no trailing newline, no BOM) ===
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\246-b-tensor-block-stationarity\payload_r2.tex
+
+ROUND-2 PINS
+  payload_r2.tex source (LF) : sha1 17840ee15869c2f9f2175209431e4f0ac3112f08 / 4813 B / 75 lines
+  spliced CRLF payload       : sha1 399f85cad1eaccd6a487fa9a4499e18a9f9e28df / 4891 B
+  PRE  appH                  : 160d9fbb9f18f592a39de3f4d9dd7f572bae869e / 1391233 B
+  POST spliced appH          : df10164ac15ceef5e7312fb83f1a888a0dc78a45 / 1396124 B
+BUILD OK

@@ -1,0 +1,24 @@
+\paragraph{Analytic structure of the pair-sum correction (conditional; not closure).}
+The pair-sum \(S(a,x)\) is exactly evaluable at the two endpoints of the offset interval. At
+\(a=0\) the offset lattice is the even orders with the positive ones doubled, so
+\(S(0,x)=\mathrm e^{-x}\cosh x\), and at \(a=1\) the odd orders, each twice, so
+\(S(1,x)=\mathrm e^{-x}\sinh x\); the Bessel generating function
+\(e^{x\cos\theta}=\sum_{n\in\mathbb{Z}}I_n(x)e^{in\theta}\) at \(\theta=0,\pi\) yields
+\begin{equation}
+  S(0,x)=\tfrac12+\tfrac12\,\mathrm e^{-2x},
+  \qquad
+  S(1,x)=\tfrac12-\tfrac12\,\mathrm e^{-2x}.
+\end{equation}
+For interior \(a\in(0,1)\) the numerics resolve the same rate \(\mathrm e^{-2x}\), but the
+measured coefficient \((S-\tfrac12)\mathrm e^{2x}\) drifts with \(x\), and it is not
+\(\tfrac12\cos(\pi a)\), which vanishes at \(a=\tfrac12\) while the measured coefficient does
+not. The leading half agrees with the continuum density
+\(\int_0^\infty \mathrm e^{-x}I_\nu(x)\,d\nu\), which the numerics likewise resolve without an
+algebraic tail, whereas the integer-order one-sided lattice does carry one,
+\(\mathrm e^{-x}I_0(x)\sim(2\pi x)^{-1/2}\), from the order \(\nu=0\). A two-sided folding
+route is not available: for non-integer \(a\) the reflected orders \(a+2j\), \(j\to-\infty\),
+bring in \(K_\nu(x)\sim\tfrac12\Gamma(\nu)(x/2)^{-\nu}\), which grows for large order, so the
+signed two-sided Bessel sum diverges and the one-sided structure is essential. An analytic proof for
+interior \(a\) remains open; this paragraph supplies no clause of the stationarity, the area
+response or the map of the Problem~B missing step, and the pair-sum lemma remains a
+numerically-resolved input there.

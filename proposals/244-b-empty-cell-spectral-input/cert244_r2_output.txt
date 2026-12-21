@@ -1,0 +1,20 @@
+  PRE 364b0faf9b23d14f 1384625 B   payload a9d39b03dbeb4df0 4871 B   POST a88867eebc603ea5 1389496 B
+compile certificate (c244r2real): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+a88867eebc603ea5aae7cb15f3d041946d1433a6 chapters/appH-microscopic-proofs.tex (1389496 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 587 pages, 4163329 bytes
+probe 'The spectral input on per-ray data with an empty zero cell': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+[real] CERT PASS   overfull lines: 1   max overfull 0.000 pt
+    Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+    Output written: 587 pages, 4163329 bytes
+[real] scratch removed: True
+  expectation: CERT PASS, no Overfull \hbox above 2pt, probe found
+
+CERT-SUMMARY  BOTH AS EXPECTED

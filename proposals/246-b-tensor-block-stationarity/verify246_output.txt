@@ -1,0 +1,79 @@
+=== T1/T2 conical-contact replica response, exact and numeric ===
+T1/T2 exact  N=3 seed=1
+  ok   T1 d_n c_n|_1 == -Tr(G1 P G1 B)  (analytic resolvent rule)
+  ok   T1 closed form  dS = Tr(G1 B G1 P) - 1/2 Tr(G1 B)
+  ok   T2 b'(1) == -Tr(G1 P G1 B) and b_1 = 0
+  ok   CTRL T1 fires: dS != 0 for a generic traceless B
+T1/T2 exact  N=4 seed=2
+  ok   T1 d_n c_n|_1 == -Tr(G1 P G1 B)  (analytic resolvent rule)
+  ok   T1 closed form  dS = Tr(G1 B G1 P) - 1/2 Tr(G1 B)
+  ok   T2 b'(1) == -Tr(G1 P G1 B) and b_1 = 0
+  ok   CTRL T1 fires: dS != 0 for a generic traceless B
+T1/T2 numeric N=4 seed=2  dS_closed=-0.176395618696 dS_num=-0.176395618482
+  ok   T1 numeric closed form (4th-order stencil, N=4)
+T1/T2 numeric N=6 seed=3  dS_closed=-0.0745952285232 dS_num=-0.0745952281547
+  ok   T1 numeric closed form (4th-order stencil, N=6)
+T1/T2 numeric N=8 seed=4  dS_closed=-0.832918463101 dS_num=-0.832918456936
+  ok   T1 numeric closed form (4th-order stencil, N=8)
+
+=== T3 tip-operator criterion ===
+T3  N=3 seed=11
+  ok   T3 (=>) Y scalar-mod-scalars <=> every traceless pairing vanishes
+  ok   T3 (<=) constructed P = A1(1+lam A1)/2 gives Y = lam*1
+  ok   T3 constructed Y has vanishing traceless part
+  ok   T3 constructed Y pairs to zero on every traceless basis element
+     constructed P2 eigenvalues (informational): min=5.35857
+  ok   T3 constructed P2 is symmetric
+  ok   CTRL T3 fires: generic Y has a nonzero traceless pairing
+     traceless-symmetric dimension d-1 = 5 ; independent conditions on (G1,P) = 5
+  ok   T3 condition count = dim(traceless symmetric) = N(N+1)/2 - 1
+T3  N=4 seed=12
+  ok   T3 (=>) Y scalar-mod-scalars <=> every traceless pairing vanishes
+  ok   T3 (<=) constructed P = A1(1+lam A1)/2 gives Y = lam*1
+  ok   T3 constructed Y has vanishing traceless part
+  ok   T3 constructed Y pairs to zero on every traceless basis element
+     constructed P2 eigenvalues (informational): min=0.104855
+  ok   T3 constructed P2 is symmetric
+  ok   CTRL T3 fires: generic Y has a nonzero traceless pairing
+     traceless-symmetric dimension d-1 = 9 ; independent conditions on (G1,P) = 9
+  ok   T3 condition count = dim(traceless symmetric) = N(N+1)/2 - 1
+T3  N=5 seed=13
+  ok   T3 (=>) Y scalar-mod-scalars <=> every traceless pairing vanishes
+  ok   T3 (<=) constructed P = A1(1+lam A1)/2 gives Y = lam*1
+  ok   T3 constructed Y has vanishing traceless part
+  ok   T3 constructed Y pairs to zero on every traceless basis element
+     constructed P2 eigenvalues (informational): min=1.18024
+  ok   T3 constructed P2 is symmetric
+  ok   CTRL T3 fires: generic Y has a nonzero traceless pairing
+     traceless-symmetric dimension d-1 = 14 ; independent conditions on (G1,P) = 14
+  ok   T3 condition count = dim(traceless symmetric) = N(N+1)/2 - 1
+
+=== T4 linear rigidity of the first law ===
+T4  N=3 seed=21
+  ok   T4 Tr(drho H)=0 on all traceless drho  <=>  H scalar
+  ok   CTRL T4 fires: non-scalar H has a nonzero traceless pairing
+T4  N=4 seed=22
+  ok   T4 Tr(drho H)=0 on all traceless drho  <=>  H scalar
+  ok   CTRL T4 fires: non-scalar H has a nonzero traceless pairing
+
+T5  relative-entropy identity (N=4)
+  ok   T5 Sigma(0) = 0 (reference state)
+  ok   T5 Sigma'(0) = 0 automatically (first law is not a stationarity input)
+  ok   T5 first law  dS/de|_0 = Tr(sigma H^(0))
+  ok   CTRL T5 fires: Sigma''(0) generally nonzero
+  ok   CTRL T5 fires: Sigma(e) >= 0 near 0 (relative entropy positivity)
+
+T6  rotation-invariant traceless deformation of the 4d metric
+  ok   T6 trace vanishes identically in (a, b, r2, x1sq)
+  ok   CTRL T6 fires: an unconstrained 34-block is not traceless
+  ok   T6 the fixed-volume channel is nonempty (free profiles a, b)
+
+T7  transversality of the rotation-invariant traceless deformation
+  ok   T7 divergence in the 34 directions vanishes identically
+  ok   T7 the two 12 divergences carry the same profile factor
+  ok   T7 common factor == 2 a' + 2 b' r^2 + 3 b
+  ok   T7 the condition is the first integral 2 (a + r^2 b)' + b = 0
+  ok   CTRL T7 fires: a constant 34-block profile is not transverse
+  ok   T7 the integrated family solves the condition for arbitrary B
+
+checks run: 50 ; failures: 0 []
