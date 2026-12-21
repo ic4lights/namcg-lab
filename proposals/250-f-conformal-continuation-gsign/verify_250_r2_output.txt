@@ -1,0 +1,62 @@
+=== Part A: Euclidean baseline  g = Omega^2 delta,  R = -6 Lap(Omega)/Omega^3 ===
+  [CHECK] A1 symbolic sigma=a x1^2+b x1x2: R == -6 Lap Om/Om^3             PASS
+  [CTRL ] A1-ctrl wrong Omega power (Om^2) detected                        FIRED
+=== Part B: Euclidean density/integral identities ===
+  [CHECK] B1 sqrt(g) R == -6 Omega Lap Om                                  PASS
+  [CHECK] B2 -6 Omega Lap Om == 6(dOm)^2 - 3 Lap(Om^2)                     PASS
+  [CHECK] B3 6(dOmega)^2 == (6/v^2)(dsigma)^2 (integral identity, up to div) PASS
+=== Part E: curvature-convention anchor (unit 2-sphere R = +2) ===
+  [CHECK] E1 unit 2-sphere: R == +2 (R>0 on spheres convention)            PASS
+  [CHECK] E2 2-sphere matches the 2D conformal formula                     PASS
+  [CTRL ] E2-ctrl wrong 2D formula coefficient detected                    FIRED
+=== Part L: Lorentzian  g = Omega^2 eta_L,  R_L = -6 Box_L Omega/Omega^3 ===
+  [CHECK] L1 symbolic sigma=a t^2+b t x: R_L == -6 Box_L Om/Om^3           PASS
+  [CTRL ] L1-ctrl Euclidean Laplacian on the RHS detected                  FIRED
+  [CTRL ] L1b-ctrl wrong coefficient (-3) detected                         FIRED
+        L2a de Sitter conformal Om=-1/(H t)          identity: True  and R == 12*H**2: True
+        L2b sigma=t^2-x^2-y^2-z^2                    identity: True: True
+        L2c sigma=t x y z                            identity: True: True
+        L2d sigma=x^3 (t-independent)                identity: True: True
+  [CHECK] L2 concrete Lorentzian set: identity (and de Sitter R=12H^2) hold PASS
+  [CHECK] L3 det(Om^2 eta_L) == -Om^8, so sqrt|g_L| == Omega^4 (Omega>0)   PASS
+  [CHECK] L4 sqrt|g_L| R_L == -6 Omega Box_L Omega                         PASS
+  [CHECK] L5 -6 Om Box_L Om == 6(d_L Om)^2 - 3 Box_L(Om^2) (total derivative) PASS
+  [CTRL ] L5-ctrl dropped total derivative detected                        FIRED
+=== Part K: continuation  S_L|_cont = i S_E  (substitutions t=-i tau, d/dt->i d/dtau, d^4x->-i d^4x_E) ===
+  [CHECK] K0 substitution (d_L sigma)^2 -> (d_E sigma)^2 under d/dt -> i d/dtau PASS
+  [CHECK] K1 kinetic term: -N(d_L sigma)^2 continues to +i N int (d_E sigma)^2 = i S_E,k PASS
+  [CHECK] K1b Z_E of the continued microscopic kinetic term == 2N (eq:Z-sigma convention) PASS
+  [CTRL ] K1-ctrl flipped correspondence e^{iS_L}=e^{+S_E} fails on kinetic term FIRED
+        K2 solved: C_R^L = [-C_R^E]
+  [CHECK] K2 curvature term forces C_R^L == -C_R^E                         PASS
+        K2-ctrl solved (flipped rule): C_R^L = [C_R^E]
+  [CTRL ] K2-ctrl flipped rule gives C_R^L=+C_R^E (different answer)       FIRED
+  [CHECK] K3 single rule S_L|_cont = i S_E holds for kinetic+curvature jointly PASS
+  [CHECK] K4 Box_L -> Delta_E under the continuation                       PASS
+=== Part S: G_eff = 12 pi/(N0 LUV^2),  G_eff > 0 <=> N0 > 0,  Z_ind < 0 in both signatures ===
+  [CHECK] S1 Euclidean induced coefficient C_R^E == -N0 LUV^2/(192 pi^2) matches appH L5507 (6/v^2)*C_R^E == -N0 LUV^2/(32 pi^2 v^2) PASS
+  [CHECK] S2 C_R^L == -C_R^E == +N0 LUV^2/(192 pi^2)                       PASS
+  [CHECK] S3 Lorentzian matching C_R^L == 1/(16 pi G_eff) gives G_eff == 12 pi/(N0 LUV^2) PASS
+  [CHECK] S4a N0 > 0, LUV^2 > 0  =>  G_eff > 0                             PASS
+  [CHECK] S4b N0 < 0  =>  G_eff < 0 (sign follows the weighted sector trace) PASS
+  [CHECK] S4c N0 = 32 (appH L5492-5495): G_eff == 3 pi/(8 LUV^2) > 0       PASS
+  [CHECK] S3b thm:Geff with mu retained (LUV^2 = mu^2 + delta, delta > 0): C_R^E == -N0 delta/(192 pi^2) and G_eff == 12 pi/(N0 delta) > 0 PASS
+  [CHECK] S5a the no-flip rule C_R^L = +C_R^E gives G_eff == -12 pi/(N0 LUV^2) PASS
+  [CTRL ] S4-ctrl "G_eff > 0 independent of the sign of N0" falsified: N0 < 0 gives G_eff < 0 FIRED
+  [CTRL ] S5-ctrl no-flip rule C_R^L=+C_R^E gives G_eff < 0 (the sign follows the correspondence rule) FIRED
+  [CHECK] S5b reproduces the integrated identification appH L5509: 1/(16 pi G_eff) == N0 LUV^2/(192 pi^2) PASS
+  [CHECK] S9 the two displayed conventions are the forced pair: C_R^E == -1/(16 pi G_eff) (appH L5295) and C_R^L == +1/(16 pi G_eff) (eq:W-EH) PASS
+  [CHECK] S6a Z_ind is the same in both signatures: Z_L == Z_E             PASS
+  [CHECK] S6b Z_ind == -3/(4 pi G_eff v^2) (eq:Z-sigma)                    PASS
+  [CHECK] S6c Z_ind == -N0 LUV^2/(16 pi^2 v^2) < 0 (conformal-factor sign) PASS
+  [CHECK] S7 full Z of eq:Z-sigma: 2N - 3/(4 pi G_eff v^2) == 2N(1 - 3 M_P^2/(N v^2)) PASS
+  [CHECK] S8 ch17 L233 cross-check: (1/(16 pi G_eff)) (6/v^2) == 3/(8 pi G_eff v^2) PASS
+
+Derived results printed for the record:
+  C_R^L = [-C_R^E]   (forced by S_L|_cont = i S_E)
+  G_eff = 12*pi/(LUV**2*N0)
+  Z_ind = -LUV**2*N0/(16*pi**2*v**2)
+
+SUMMARY: 32 checks, 32 PASS, 0 FAIL
+CONTROLS: 9 fired, 0 NOT-FIRED
+ALL CHECKS PASS; ALL CONTROLS FIRE

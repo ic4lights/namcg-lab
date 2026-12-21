@@ -1,0 +1,17 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+fc20cb3a9474460171788328fc63ee75102df0d5 chapters/appH-microscopic-proofs.tex (1403744 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 591 pages, 4188150 bytes
+probe 'codimension-one': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+Re-run command (scratch dir must be outside the repository; deleted afterwards):
+  python scripts/payload_kit.py cert "C:/Users/redgi/namcg-cert-251" chapters/appH-microscopic-proofs.tex=proposals/251-b-stationarity-allowed-class/appH-spliced.tex --probe "codimension-one"
+Expected invariants: CERT PASS; rc=[0,0,0,0]; Overfull hbox >2.0pt count 0; probe 'codimension-one' >= 1;
+  throwaway git diff --check rc=0 with injected-trailing-space control FIRED.

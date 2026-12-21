@@ -1,0 +1,46 @@
+=== Part A: 4D conformal identity  R[Omega^2 eta] = -6 Lap(Omega)/Omega^3 ===
+  [CHECK] A1 symbolic sigma=a x1^2+b x1x2: R == -6 Lap Om/Om^3         PASS
+  [CTRL ] A1-ctrl wrong Omega power (Om^2) detected                    FIRED
+  [CTRL ] A1b-ctrl wrong coefficient (-3) detected                     FIRED
+        A2a harmonic x1^2+2x2x3-x4^2               R==formula: True
+        A2b x1^2+x2^2 (Lap=4)                      R==formula: True
+        A2c x1^3 (Lap=6x1)                         R==formula: True
+        A2d harmonic x1x2x3x4                      R==formula: True
+        A2e r^2 (Lap=8)                            R==formula: True
+  [CHECK] A2 concrete sigma set: all satisfy R == -6 Lap Om/Om^3       PASS
+=== Part B: density identity  sqrt(g) R = -6 Omega Lap Om = 6(dOm)^2 - 3 Lap(Om^2) ===
+  [CHECK] B1 sqrt(g) R == -6 Omega Lap Om                              PASS
+  [CHECK] B2 -6 Omega Lap Om == 6(dOm)^2 - 3 Lap(Om^2)                 PASS
+  [CTRL ] B2-ctrl dropping -3 Lap(Om^2) detected                       FIRED
+=== Part C: integral identity  int sqrt(g) R = (6/v^2) int (dsigma)^2 ===
+  [CHECK] C1 sqrt(g)R - 6(dOm)^2 == -3 Lap(Om^2) (pure divergence)     PASS
+  [CHECK] C2 6(dOmega)^2 == (6/v^2)(dsigma)^2                          PASS
+  [CTRL ] C2-ctrl wrong v power detected                               FIRED
+=== Part D: linearized cross-check ===
+  [CHECK] D1 trace h_{mu nu} = 8 sigma/v (four diagonal 2 sigma/v)     PASS
+  [CTRL ] D1-ctrl trace h = 4 sigma/v slip detected                    FIRED
+  [CHECK] D2 R^(1) = 2 Lap(sigma/v) - Lap(8 sigma/v) == -(6/v) Lap(sigma) PASS
+=== Part E: conformal-law cross-checks (curvature convention) ===
+  [CHECK] E1 unit 2-sphere: R == +2 (R>0 on spheres convention)        PASS
+  [CHECK] E2 2-sphere matches 2D conformal formula                     PASS
+  [CTRL ] E2-ctrl wrong (d-1)(d-2) factor detected                     FIRED
+=== Part F: coefficient matching (N0 = 32) ===
+  [CHECK] F1 tr[(1/6) R 1_32] coefficient == 16/3                      PASS
+  [CHECK] F2 (16/3)*6 == 32 == N0                                      PASS
+  [CHECK] F3 assembled R[g] piece prefactor == -1 (x LUV^2 (dsigma)^2/(pi^2 v^2)) PASS
+  [CHECK] F3b -N0/(32) == -1 (N0=32)                                   PASS
+  [CTRL ] F2-ctrl wrong N0=16 detected                                 FIRED
+=== Part G: G_eff matching ===
+  [CHECK] G1 1/(16 pi G_eff) == N0 LUV^2/(192 pi^2)                    PASS
+  [CHECK] G2 1/G_eff == N0 LUV^2/(12 pi)                               PASS
+  [CHECK] G3 1/(16 pi G_eff) == LUV^2/(6 pi^2)                         PASS
+  [CHECK] G4 -3/(4 pi G_eff) == -N0 LUV^2/(16 pi^2)                    PASS
+  [CHECK] G5 A == 1/(12 pi)                                            PASS
+  [CTRL ] G3-ctrl sign-flip detected                                   FIRED
+=== Part H: scaffold contrast ===
+  [CHECK] H1 R[eta] == 0 (flat scaffold has no curvature)              PASS
+  [CHECK] H2 trE(sigma) contains no derivative of sigma (no (dsigma)^2) PASS
+
+SUMMARY: 21 checks, 21 PASS, 0 FAIL
+CONTROLS: 8 fired, 0 NOT-FIRED
+ALL CHECKS PASS; ALL CONTROLS FIRE

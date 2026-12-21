@@ -2247,7 +2247,7 @@ condition \(\delta\langle H_D^{(0)}\rangle=0\). \(\delta S_D=0\) cannot hold on 
 \(\operatorname{Tr}(\delta\rho\,H_D^{(0)})=0\) for every traceless symmetric
 \(\delta\rho\) if and only if \(H_D^{(0)}\) is a multiple of the identity.
 Conditional on Assumption~\ref{ass:EE} and on \(H_D^{(0)}\) not being a scalar,
-the allowed class is then a proper subspace on which the linear functional
+the allowed class is then a codimension-one subspace of dimension \(N(N+1)/2-2\) on which the linear functional
 \(\delta\rho\mapsto\operatorname{Tr}(\delta\rho\,H_D^{(0)})\) vanishes; the
 non-scalar-ness of \(H_D^{(0)}\) is not derived here.
 
@@ -5100,9 +5100,11 @@ anti-Hermitian. A direct expansion gives \(V^{(1)}=0\) and
 cross term. The \(H\)--\(H\) block therefore has the Lorentzian field
 equation \((\Box-\lambda v^2)H=0\) with the kinetic sign of~\eqref{eq:Smicro},
 that is, the Euclidean operator \(-\nabla_E^2+\lambda v^2\) after Wick
-rotation. This is the \(\Phi\)--\(\Phi\) block at fixed \(A_\mu=0\);
+rotation. This is the \(\Phi\)--\(\Phi\) block at fixed \(A_\mu=0\). The
 quadratic mixing of \(A_\mu\) with \(\Phi\) through the covariant
-derivative is not evaluated, and no gauge-fixed coupled Hessian is given.
+derivative is evaluated below, in the paragraph on the compact gauge-fixed
+Hermitian block; it is not evaluated here for the
+\(\mathrm{SO}(3,1)\)-compatible construction.
 No identification of \(H\) with the \(\psi\) and \(T_{\mu\nu}\) of
 Chapter~\ref{ch:lorentz-decomposition} is made here, since that split uses
 \(\eta_{\mu\nu}\) and the vacuum identification of
@@ -5324,6 +5326,53 @@ potential choices of Problem~D), the diffeomorphism and local-Lorentz
 ghost operators and weights, the per-sector limits, the thresholds,
 and the continuation convention. Problems~B, C, D, F and~G remain open.
 
+\paragraph{Continuation sign rule for the induced curvature coefficient (conditional; not closure).}
+The convention assumed above is checked here against the continuation of
+Appendix~\ref{app:seeley-dewitt}, which adopts \(S_E=-iS_L\) under
+\(t=-i\tau\); hence \(S_L=iS_E\), \(e^{iS_L}=e^{-S_E}\),
+\(\mathrm{d}^4x\to-i\,\mathrm{d}^4x_E\) and
+\(\partial_t\to i\,\partial_\tau\). Applied term by term to the quadratic
+density the rule is not free. On the microscopic kinetic term
+\(-\mathcal N(\partial_L\sigma)^2\) of Lemma~\ref{lem:msigma} it returns
+\(+i\,\mathcal N\int\mathrm{d}^4x_E(\partial_E\sigma)^2\), the
+positive-definite Euclidean term, which pins the correspondence; the
+opposite rule \(e^{iS_L}=e^{+S_E}\) would return its negative. On the
+curvature term \(C_R^L\int\mathrm{d}^4x\sqrt{-g}\,R_L\), with
+\(\sqrt{-g}\,R_L=6(\partial_L\Omega)^2\) up to the total derivative
+\(-3\,\Box_L(\Omega^2)\), dropped under the boundary condition that
+\(\sigma\) and its derivatives have compact support in the spacetime
+integration region, the same rule returns
+\(-i\,C_R^L(6/v^2)\int(\partial_E\sigma)^2\) and therefore forces
+\[
+  C_R^L=-C_R^E .
+\]
+With the universal \(a_1\) piece~\eqref{eq:universal-R} at the common
+limit pair fixed above, \(C_R^E=-\mathcal N_0(\LUV^2-\mu^2)/(192\pi^2)\)
+for the weighted trace \(\mathcal N_0\) of the included sectors, so the
+Euclidean convention assumed above and the Lorentzian
+matching~\eqref{eq:W-EH} are the pair \(C_R^L=-C_R^E\) rather than an
+independent choice, and
+\[
+  \frac{1}{16\pi G_{\mathrm{eff}}}=\frac{\mathcal N_0(\LUV^2-\mu^2)}{192\pi^2},
+  \qquad
+  G_{\mathrm{eff}}=\frac{12\pi}{\mathcal N_0(\LUV^2-\mu^2)} ,
+\]
+in agreement with the bound above. Hence
+\(\operatorname{sign}G_{\mathrm{eff}}=\operatorname{sign}\mathcal N_0\) in
+this truncation: positive for \(\mathcal N_0>0\) and \(\mu<\LUV\),
+negative for \(\mathcal N_0<0\). The sign of \(G_{\mathrm{eff}}\) is
+therefore a consequence of the sign of the weighted trace together with
+the continuation rule, not an additional declaration. The induced
+coefficient \(Z_{\mathrm{ind}}=-3/(4\pi G_{\mathrm{eff}}v^2)\) of~\eqref{eq:Z-sigma}
+is the same in both signatures, so the conformal-factor sign relative to
+Lemma~\ref{lem:msigma} belongs to the induced term and is not an artefact
+of the rotation. Scope: the rule is established for the local \(a_1\)
+coefficient only. It does not compute the weighted sector sum or
+\(\mathcal N_0\) for the full field content, does not fix the
+finite-counterterm scheme \(c_R(\mathcal S)\), does not discharge
+Assumption~\ref{ass:emergent-op}, and retains the Lorentzian signature of
+Assumption~\ref{ass:lorentzian}. Problem~F remains open and PROGRAMME CONDITIONAL.
+
 \paragraph{Conditional gauge-fixed Hermitian block in the compact
 \(U(4)\) branch (not closure).}
 This calculation concerns only the separate compact \(U(4)\) model
@@ -5346,7 +5395,19 @@ order the displayed action gives
    \right)-\lambda v^2H^2\right].
 \]
 Thus the derivative mixing is between \(Y\) and \(A_\mu\), not \(H\)
-and \(A_\mu\). Choose the linearized unitary gauge \(Y/v=0\); \(Y\)
+and \(A_\mu\). The identity is pointwise in \(x\). Its inputs are that \(A_\mu\) is
+Hermitian, that Equation~\eqref{eq:Smicro} displays no
+\(F_{\mu\nu}F^{\mu\nu}\) term, and that the contracted metric is
+symmetric; none of the three refers to the branch being compact, to the
+locked block being \(4\times4\), or to the scaffold being Euclidean. The
+\(H\) block therefore decouples from \(Y\) and \(A_\mu\) exactly, and the
+first variation of the density vanishes at \(\Phi=v\mathbb I\),
+\(A_\mu=0\) for arbitrary first derivatives of the fluctuation. What the
+compact branch supplies and the \(\mathrm{SO}(3,1)\)-compatible
+construction does not is the flat-direction count: under boosts the
+generators are Hermitian and lie in \(H\), while Equation~\eqref{eq:V} is
+not boost invariant.
+Choose the linearized unitary gauge \(Y/v=0\); \(Y\)
 is eliminated by this gauge condition and is not integrated as a
 fluctuation in this gauge. For
 \(\Phi\mapsto e^{i\alpha}\Phi\), one has \(\delta Y=v\alpha\) at the

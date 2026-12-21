@@ -1,0 +1,71 @@
+==========================================================================
+PART 1: Gaussian conical-contact response family  Y = 2 G_1 P G_1 - G_1
+==========================================================================
+[PASS] N=2 lam=-0.852  family => Y=lam I  (max|Y-lam I|=1.1e-16)
+[PASS] N=2 lam=+0.229  family => Y=lam I  (max|Y-lam I|=5.6e-17)
+[PASS] N=2 lam=+0.000  family => Y=lam I  (max|Y-lam I|=2.8e-17)
+[PASS] N=2 lam=+1.700  family => Y=lam I  (max|Y-lam I|=4.4e-16)
+[PASS] N=2 converse: solved P gives Y=mu I  (max|Y-mu I|=2.5e-16)
+[PASS] N=2 converse: solved P is family member (lam=mu)  (max|P_conv-P_fam|=1.1e-16)
+[PASS] N=2 traceless condition count = N(N+1)/2-1  (sym dim=3)
+[PASS] N=2 CTRL perturbed P => Y non-scalar  (||Y_bad - c0 I||=4.145e-01)
+[PASS] N=3 lam=+0.469  family => Y=lam I  (max|Y-lam I|=1.6e-15)
+[PASS] N=3 lam=-0.588  family => Y=lam I  (max|Y-lam I|=3.4e-15)
+[PASS] N=3 lam=+0.000  family => Y=lam I  (max|Y-lam I|=1.1e-15)
+[PASS] N=3 lam=+1.700  family => Y=lam I  (max|Y-lam I|=7.5e-15)
+[PASS] N=3 converse: solved P gives Y=mu I  (max|Y-mu I|=9.3e-15)
+[PASS] N=3 converse: solved P is family member (lam=mu)  (max|P_conv-P_fam|=8.9e-16)
+[PASS] N=3 traceless condition count = N(N+1)/2-1  (sym dim=6)
+[PASS] N=3 CTRL perturbed P => Y non-scalar  (||Y_bad - c0 I||=1.183e+01)
+[PASS] N=4 lam=-0.188  family => Y=lam I  (max|Y-lam I|=1.7e-16)
+[PASS] N=4 lam=-0.925  family => Y=lam I  (max|Y-lam I|=7.8e-16)
+[PASS] N=4 lam=+0.000  family => Y=lam I  (max|Y-lam I|=1.4e-16)
+[PASS] N=4 lam=+1.700  family => Y=lam I  (max|Y-lam I|=8.7e-15)
+[PASS] N=4 converse: solved P gives Y=mu I  (max|Y-mu I|=2.1e-15)
+[PASS] N=4 converse: solved P is family member (lam=mu)  (max|P_conv-P_fam|=3.6e-15)
+[PASS] N=4 traceless condition count = N(N+1)/2-1  (sym dim=10)
+[PASS] N=4 CTRL perturbed P => Y non-scalar  (||Y_bad - c0 I||=5.864e-01)
+[PASS] N=5 lam=+0.475  family => Y=lam I  (max|Y-lam I|=2.9e-15)
+[PASS] N=5 lam=+1.553  family => Y=lam I  (max|Y-lam I|=7.8e-15)
+[PASS] N=5 lam=+0.000  family => Y=lam I  (max|Y-lam I|=6.7e-16)
+[PASS] N=5 lam=+1.700  family => Y=lam I  (max|Y-lam I|=1.4e-14)
+[PASS] N=5 converse: solved P gives Y=mu I  (max|Y-mu I|=7.8e-15)
+[PASS] N=5 converse: solved P is family member (lam=mu)  (max|P_conv-P_fam|=7.1e-15)
+[PASS] N=5 traceless condition count = N(N+1)/2-1  (sym dim=15)
+[PASS] N=5 CTRL perturbed P => Y non-scalar  (||Y_bad - c0 I||=2.241e-01)
+[PASS] N=7 lam=-0.333  family => Y=lam I  (max|Y-lam I|=1.7e-16)
+[PASS] N=7 lam=+0.055  family => Y=lam I  (max|Y-lam I|=1.5e-16)
+[PASS] N=7 lam=+0.000  family => Y=lam I  (max|Y-lam I|=5.6e-17)
+[PASS] N=7 lam=+1.700  family => Y=lam I  (max|Y-lam I|=9.7e-16)
+[PASS] N=7 converse: solved P gives Y=mu I  (max|Y-mu I|=1.1e-15)
+[PASS] N=7 converse: solved P is family member (lam=mu)  (max|P_conv-P_fam|=3.6e-15)
+[PASS] N=7 traceless condition count = N(N+1)/2-1  (sym dim=28)
+[PASS] N=7 CTRL perturbed P => Y non-scalar  (||Y_bad - c0 I||=5.633e-02)
+
+==========================================================================
+PART 2: Allowed-class dimension  dim{delta rho in sector : Tr(delta rho H)=0}
+==========================================================================
+[PASS] N=2 non-scalar H => kernel dim N(N+1)/2-2  (got 1, expect 1, rank=1)
+[PASS] N=2 null-space kernel basis in sector & pairs to 0
+[PASS] N=2 null-space kernel dim = N(N+1)/2-2  (got 1, expect 1)
+[PASS] N=2 CTRL scalar H => full sector N(N+1)/2-1  (got 2, expect 2, rank=0)
+[PASS] N=3 non-scalar H => kernel dim N(N+1)/2-2  (got 4, expect 4, rank=1)
+[PASS] N=3 null-space kernel basis in sector & pairs to 0
+[PASS] N=3 null-space kernel dim = N(N+1)/2-2  (got 4, expect 4)
+[PASS] N=3 CTRL scalar H => full sector N(N+1)/2-1  (got 5, expect 5, rank=0)
+[PASS] N=4 non-scalar H => kernel dim N(N+1)/2-2  (got 8, expect 8, rank=1)
+[PASS] N=4 null-space kernel basis in sector & pairs to 0
+[PASS] N=4 null-space kernel dim = N(N+1)/2-2  (got 8, expect 8)
+[PASS] N=4 CTRL scalar H => full sector N(N+1)/2-1  (got 9, expect 9, rank=0)
+[PASS] N=5 non-scalar H => kernel dim N(N+1)/2-2  (got 13, expect 13, rank=1)
+[PASS] N=5 null-space kernel basis in sector & pairs to 0
+[PASS] N=5 null-space kernel dim = N(N+1)/2-2  (got 13, expect 13)
+[PASS] N=5 CTRL scalar H => full sector N(N+1)/2-1  (got 14, expect 14, rank=0)
+[PASS] N=7 non-scalar H => kernel dim N(N+1)/2-2  (got 26, expect 26, rank=1)
+[PASS] N=7 null-space kernel basis in sector & pairs to 0
+[PASS] N=7 null-space kernel dim = N(N+1)/2-2  (got 26, expect 26)
+[PASS] N=7 CTRL scalar H => full sector N(N+1)/2-1  (got 27, expect 27, rank=0)
+
+==========================================================================
+TOTAL: 60 checks, 0 failures, 0.04 s
+ALL CHECKS PASS

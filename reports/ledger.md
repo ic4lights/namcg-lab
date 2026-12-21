@@ -8772,3 +8772,299 @@ Integrator dispatched for ordinal 51 on exact payload e0b8d6b31cad/5442: context
   4: relax rotation-invariance; 5: relax the fixed-volume functional).
 - No status/priority/completion label changed. Problem B remains Status: OPEN.
   Priority: CRITICAL PATH. Completion: PROGRAMME CONDITIONAL.
+## 248 - F.coupled-phi-a-hessian (Problem F) - 2026-12-21
+- Item: proposals/248-f-coupled-phi-a-hessian/ (round 1): the coupled Phi-A
+  quadratic Hessian the researcher derived is ALREADY integrated in the compact
+  U(4) branch paragraph (appH L5327-5361, same sec:status-F section), so the
+  merged gap sentence at appH L5103-5105 ("...quadratic mixing of A_mu with Phi
+  through the covariant derivative is not evaluated, and no gauge-fixed coupled
+  Hessian is given") is materially false about its own section. The package
+  verifies the integrated identity exactly over Q(i) for a wider hypothesis class
+  (n in {2,3,4,5}, arbitrary Hermitian A_mu, either signature, negative v and
+  lambda, exact H-block decoupling, no tadpole, gauge law with closed remainder)
+  and corrects the record.
+- Result: two in-line corrections, no closure, no label change. (a) EDIT A retires
+  the false absence claim (202 B -> 305 B at L5103), keeping the true scope
+  ("not evaluated here for the SO(3,1)-compatible construction"). (b) EDIT B
+  (784 B pure insertion) records the identity's three actual inputs (A Hermitian;
+  no F^2 term in eq:Smicro; sigma symmetric), the exact H-block decoupling, and
+  relocates the SO(3,1) obstruction from "no Hessian" to the flat-direction count
+  (the three boost generators are real symmetric hence in the Hermitian block H,
+  while eq:V is not boost-invariant - grounded in the verified boost paragraph
+  appH L5257-5284). Gatekeeper independent re-derivation (own sympy, non-default
+  point n=3, v=-5/2, lambda=3/7, three sigma choices incl. general non-diagonal
+  symmetric): deg=4, c0=c1=0, c2 == formula == expanded; the W->Q+vA control
+  BREAKS the identity in all three cases; density-level mixed second difference
+  {H,P} vs {Q,A} = 0 exactly; fake H-A cross-term control nonzero. Reproduction
+  pack re-run byte-identical: verify_248.py 119 checks / 11 controls ALL PASS;
+  payload_kit selftest PASS. Classification: C1-C8 established identities within
+  the stated class; C9 conditional (obstruction = flat-direction count); C10
+  input (flat scaffold conformal relation g = (1+sigma/v)^2 eta,
+  eq:repairII-trace); C11 conjecture (Weyl-rescaling computation supplies the
+  (dsigma)^2-induced term without ass:emergent-op; unworked); C12 explicitly
+  false and not claimed (F's missing step is NOT discharged by this package).
+- Disposition: gatekeeper r1 ACCEPT (MILESTONE M3, FLAGS PRIOR-CLAIM-ERROR,
+  PROGRESS first, OPEN 0/0). review-r1.md (17,541 B) extracted verbatim from the
+  subagent transcript (extract_gatekeeper_review.py; entity-drift and
+  verdict-field guards passed; agent .output empty as usual). M3 trigger 3: an
+  already-merged claim is wrong. Gatekeeper borderline reasoning recorded: the
+  sentence was true when introduced and became stale when the compact-branch
+  paragraph merged later; orchestrator/author MAY downgrade M3 if staleness is
+  judged mitigating (carried to the author in the run digest). Finding 2
+  (procedural): the combined full line-by-line scan (rule 3(a) ordinal-163
+  cadence + full rule 3(b) M3 semantic; 30 files / ~1.82 MB) EXCEEDED the
+  gatekeeper's context; it rigorously discharged the specific 3(b) error-class
+  question by manuscript-wide signature scan instead - no surviving instance of
+  the item-247 error class ((C,0,-C) occurs only in the two corrected conditional
+  forms at appH L2295/L2353). A dedicated scan-only pass is due BEFORE the
+  milestone digest is recorded; the orchestrator dispatches it next (serial cap).
+- Routing: edge F.coupled-phi-a-hessian NOT consumed - Problem F's missing step
+  (appH L5083-5090: gauge-fixed fluctuation/Goldstone/diffeomorphism-ghost/
+  local-Lorentz-ghost operators and weights, per-sector proper-time limits,
+  threshold functions, continuation, finite-counterterm scheme, weighted a_1 and
+  curvature-linear a_2) is unchanged and remains OPEN. This is a record
+  correction protecting the critical path (it retires a false absence claim that
+  misdirected effort), not a derivation of the missing step. No
+  BREAKTHROUGH/LABEL-CHANGE flags; no blind second gatekeeper (M3 is not a
+  step-c'-trigger under the run-cycle protocol).
+- Bookkeeping: accepted counter 20 -> 21 (ordinal 163); this-run accepted 5 -> 6
+  (ordinals 158-163: items 243, 244, 245, 246, 247, 248); stalled_in_a_row = 0.
+  Author committed mid-run at HEAD 58e69ae (tree was clean at integration except
+  the new review file). No erratum needed: no prior ledger record carries the
+  false gap claim (0 occurrences of "coupled Hessian" in the ledger before this
+  block).
+- Splice/POST: PRE 0658413f502579940f39d536d4abae9e960cf059 / 1,400,059 B /
+  7,296 CRLF -> POST 13063fed2770c2fb4d1c0144194d463a05bfb258 / 1,400,946 B /
+  7,310 CRLF / 0 bare LF / 0 bare CR / no BOM. Byte accounting 1,400,059 - 202
+  + 305 + 784 = 1,400,946 (+14 lines). Integrator verified byte-identity with
+  the gatekeeper's appH-spliced-r1.tex by full byte comparison; orchestrator
+  re-verified the installed file. Build PASS: 589 pages, 0 undefined /
+  multiply-defined refs, 0 Overfull \hbox (max 0.00pt), git diff --check clean.
+  ch17 untouched (76e2d8bf.../39,763 B). Diff: 1 file, +17/-3. Left uncommitted.
+  Integrator deviations (accepted): backup and splice script outside the repo
+  under %TEMP% (orchestrator briefing forbade scratch/ and proposals/ writes;
+  guard hook enforced); no integrator ledger work, per briefing.
+- Follow-up leads: avenue ranking (researcher JOURNAL section 6; gatekeeper
+  agrees): (1) Weyl rescaling g^(0) -> g replacement (appH L5440-5497,
+  ass:emergent-op assumed; C10/C11; the upstream gating step for Problem B;
+  note ch17: a derivation of B invoking ass:dictionary is DERIVED only after
+  Problem A); (2) boost-invariant potential resolving the SO(3,1) flat-direction
+  count (C9; open content of Problem D; eta-contracted candidate recorded at
+  appH L5276-5277); (3) further hypothesis-class extensions (C6; established,
+  lower marginal value). Pathfinder frontier diff-update for items 247+248 still
+  deferred (serial cap).
+- No status/priority/completion label changed. Problem F remains Status: OPEN.
+  Priority: CRITICAL PATH. Completion: PROGRAMME CONDITIONAL.
+## 249 - B.weyl-rescaling (Problem B) - 2026-12-21
+- Item: proposals/249-b-weyl-rescaling/ (rounds 1-2): the Weyl-rescaling
+  substitution g^(0)=eta -> g=(1+sigma/v)^2 eta carried out explicitly in d=4
+  Euclidean with Omega=1+sigma/v and fed into the Lambda_UV^2 curvature term
+  of the scaffold one-loop action (appH L5478-5486) with the operator built
+  on g (ass:emergent-op). Chain: R[g]=-6 dOmega/Omega^3; sqrt(g) R =
+  6 (dOmega)^2 - 3 Laplacian(Omega^2); integral = (6/v^2) integral (dsigma)^2
+  up to a total derivative; tr[(1/6) R 1_32]=(16/3) R and (16/3)*6=32=N_0
+  give the conformal-sector (dsigma)^2 coefficient -N_0 Lambda_UV^2/
+  (32 pi^2 v^2) and, through the Z-convention route (Step 5, rewritten in r2
+  per review-r1), the identifications 1/(16 pi G_eff)=N_0 Lambda_UV^2/
+  (192 pi^2), 1/G_eff=N_0 Lambda_UV^2/(12 pi), A=1/(12 pi),
+  Z_ind=-3/(4 pi G_eff v^2). These match the integrated text term by term
+  (appH L5497-5511; rem:ch8-scaffold-vs-emergent ch08 L296-315; ch17
+  identification paragraph L226-253).
+- Result: conditional derivation + bounded negative; NO manuscript change
+  (D4: the integrated text is already accurate; smallest-text rule). Scoping:
+  (a) the STRONG reading of item-248 conjecture C11 is REFUTED within its
+  exact class (flat scaffold, conformal sector, one-loop, a_1 heat-kernel
+  truncation): the substitution g^(0)->g IS the content of ass:emergent-op,
+  and R[g^(0)]=0 on the flat scaffold while trE(sigma)=16 lambda
+  (v^2+4 v sigma+2 sigma^2) carries no (dsigma)^2 term, so the computation
+  cannot supply the term "without" the assumption; the weak reading (term
+  supplied conditionally on ass:emergent-op) holds. (b) For Problem B the
+  package supplies only a candidate conformal-sector map for criterion
+  clause (ii) - the "scaffold map g^(0) -> emergent metric" avenue ranked by
+  item 247; B remains OPEN per ch17 L131-137 (a conformal-only derivation is
+  a sub-case and leaves B OPEN). Hypothesis class H1-H7: ass:emergent-op;
+  ass:dictionary via the heat-kernel contingency (ch03 L366-370; Problem A
+  author-parked); eq:repairII-trace; ass:aux-metric; one-loop truncation;
+  conformal sector at A-bar=0; declared G_eff>0 (H7, Problem F).
+  Classification: PROGRAMME CONDITIONAL, not DERIVED (ch17 L674-676: a
+  B-derivation invoking ass:dictionary is DERIVED only after Problem A).
+  The Euclidean-vs-Lorentzian sign reconciliation (ghost sign +
+  continuation) is a declared condition, not a derived result.
+- Disposition: gatekeeper r1 ACCEPT WITH REQUIRED REVISIONS (MILESTONE none,
+  FLAGS RESEARCHER-DECISION, PROGRESS first, OPEN 0/1): MAJOR-1 Step 5 sign
+  error (the Euclidean R[g] coefficient is negative, -Lambda_UV^2/(6 pi^2))
+  + eq:W-EH misquotation (Lorentzian after-continuation; supplies no
+  physical value or sign until the sector data, thresholds, counterterms and
+  continuation are specified, ch08) + "established" overclaim; MINOR-1
+  "a_2" -> "a_1" per the ch08 convention (the Lambda_UV^2 curvature term is
+  a_1; a_2 multiplies ln(Lambda^2/mu^2)); MINOR-2/O1: the appH L5497
+  ambiguity judged BENIGN, no action. Researcher r2: route (a) Z-convention
+  chosen and recorded as D7; Step 5 rewritten; a_1 fixed at 3 sites (the two
+  flagged plus one identical-slip site at H2); diff audited at 108 changed
+  lines, minimal; verify_249.py untouched (sha1 1d03f611...), re-run EXIT=0
+  byte-identical (21/21 checks, 8/8 controls fire). Gatekeeper r2 ACCEPT
+  (MILESTONE none, FLAGS none, PROGRESS improving, OPEN 0/0): both findings
+  closed; independent gated re-derivation with the gatekeeper's own Ricci
+  routine (2-sphere R=+2 and flat R=0 ground-truth gates, off-default sigma
+  choices, exact-rational coefficient chain) confirms the identities and the
+  Z-convention arithmetic; zero new findings; 3 cosmetic notes, no action.
+  No blind second gatekeeper (step c' not triggered: FLAGS none). No
+  PRIOR-CLAIM-ERROR: C11 was correctly tagged "conjecture / mechanism -
+  unworked" in the item-248 proposal and ledger, so refuting its strong
+  reading corrects no merged claim; no erratum.
+- Routing: NO integrator dispatch - LEDGER-ONLY record (first LEDGER-ONLY
+  ACCEPT of this run; the no-integration bookkeeping convention goes to the
+  author in the run digest). The B missing-step edge is NOT consumed: the
+  candidate map is conformal-sector only (H6), the fixed-volume tensor-block
+  stationarity clause is untouched, and ass:emergent-op is not discharged.
+  No status/priority/completion label changed. Problem B remains Status:
+  OPEN. Priority: CRITICAL PATH. Completion: PROGRAMME CONDITIONAL.
+- Bookkeeping: accepted counter 21 -> 22 (ordinal 164); this-run accepted
+  6 -> 7 (ordinals 158-164: items 243, 244, 245, 246, 247, 248, 249);
+  stalled_in_a_row = 0. Reviews persisted verbatim from subagent transcripts
+  (scratch/extract_gatekeeper_review.py; review-r1.md 15,249 B, review-r2.md
+  15,652 B; entity-drift and verdict-field guards passed; agent .output
+  files empty as usual). The orchestrator independently re-ran verify_249.py
+  before the r1 review (EXIT=0, byte-identical output). No manuscript file
+  touched; appH stays at 13063fed.../1,400,946 B (item-248 POST, left
+  uncommitted); the ledger grows by this block only.
+- Follow-up leads (gatekeeper r2 ranking, consistent with JOURNAL section
+  7.9): (1) derive the fixed-volume tensor-block (non-conformal)
+  stationarity delta S_D=0 from the microscopic action - the primary B
+  missing step and the most direct advance on B itself; (2) specify the full
+  g^(0)->g map beyond the conformal sector (relaxes H6, completes B criterion
+  clause (ii)); (3) discharge ass:emergent-op (Problem F; upstream for any
+  DERIVED label); (4) derive the G_eff sign and the continuation at the
+  matching site (Problem F: "G_eff is not an input", ch17 L723-725; relaxes
+  H7); (5) derive ass:dictionary (Problem A, author-parked; gates the
+  DERIVED label for any B chain invoking it). Queued scan corrections (NOT
+  bundled here): the product-rule identity at appH L1514-1520 (MAJOR,
+  Problem A Fock structure; false for n>=3, holds only at n=2) and the
+  forward-reference wording at appH L4104/L4193 (MINOR; "the preceding
+  Hessian paragraph" should point at the Problem F paragraph). Pathfinder
+  frontier diff-update for items 247+248+249 still deferred; SME scout due.
+
+## 250 - f.conformal-continuation-gsign (Problem F) - 2026-12-21
+- Item: proposals/250-f-conformal-continuation-gsign/ (rounds 1-2): the
+  continuation-convention clause of Problem F's missing-data list (appH
+  PRE L5322-5327, item 5 of 5) carried out term by term under the
+  manuscript convention S_E=-iS_L, t=-i tau (app:seeley-dewitt), with the
+  correspondence pinned by the microscopic kinetic term of lem:msigma:
+  the flip rule e^{iS_L}=e^{+S_E} returns its own negative and is
+  excluded because it makes the Euclidean kinetic term negative-definite.
+  Claims C1-C5: the curvature term then forces C_R^L=-C_R^E,
+  normalization-independent (the -i resides solely in the measure
+  d^4x -> -i d^4x_E; an arbitrary density factor cancels in the ratio);
+  with eq:universal-R C_R^E=-N_0(Lambda_UV^2-mu^2)/(192 pi^2) and the
+  Lorentzian matching eq:W-EH C_R^L=+1/(16 pi G_eff), giving
+  G_eff=12 pi/(N_0(Lambda_UV^2-mu^2)) and sign G_eff = sign N_0 for
+  Lambda_UV^2>mu^2; Z_ind=-3/(4 pi G_eff v^2) signature-independent
+  (eq:Z-sigma); performs the check the manuscript requests at appH PRE
+  L5292-5293. Replaces item 249's declared H7 (G_eff>0) with the
+  conditional sign G_eff = sign N_0. Does NOT compute N_0, does NOT fix
+  the counterterm scheme, does NOT discharge ass:emergent-op, retains
+  ass:lorentzian. Scope: exactly one clause of the five-item
+  missing-step list plus its requested check.
+- Result: INTEGRATED. chapters/appH-microscopic-proofs.tex POST
+  ed05c448cbe81952e2105e6a27f358747f6a4420 / 1,403,707 B: single
+  47-line insertion at PRE L5329 (payload occupies POST L5329-5375,
+  anchor moves to L5376), byte-exact reproduction of the
+  gatekeeper-verified splice; PRE pin 13063fed.../1,400,946 B
+  re-verified live. Classification PROGRAMME CONDITIONAL, not DERIVED
+  (ch17 L671-676 gate: the derivation invokes ass:dictionary). Zero
+  label change: integrator whole-file deltas for Status: OPEN, Priority:
+  CRITICAL PATH and Completion are all zero; the single
+  PROGRAMME CONDITIONAL +1 is the payload's own scoped closer. Labels
+  17 -> 17; the 7 referenced labels all pre-existed. Problems F and B
+  remain OPEN.
+- Disposition: gatekeeper r1 ACCEPT WITH REQUIRED REVISIONS (MILESTONE
+  none, FLAGS none, PROGRESS first; ordinal 165): F1 required - the
+  total-derivative drop was mislocated on the proper-time window
+  eq:s-limits (an s-interval, not the spacetime region); corrected to
+  compact support in the spacetime integration region, the eqref
+  dropped per decision D10, H9 re-worded; F2 required - extra /v^2 in
+  the displayed identity sqrt(-g) R_L = 6 (partial_L Omega)^2, with v^2
+  supplied once in the sigma-form; F3/F4 optional metadata applied.
+  Researcher r2: proposal-r2.md full self-contained package (33,486 B)
+  + revision note; pinned-bytes supersession preserved
+  (payload_src_r1_pre_f1f2.tex 2,728 B == r1 pin 13b61f4d...;
+  payload_src_r1.tex now 2,712 B sha1 21fd9fa4...); verify stdout
+  byte-identical r1==r2 (corrections payload-only); 32/32 checks + 9
+  controls; INS 2,761 B CRLF sha1 7527059210...; POST recomputed by
+  independent slicing 1,403,707 = 1,400,946 + 2,761. Gatekeeper r2
+  ACCEPT (MILESTONE none, FLAGS none, PROGRESS improving, OPEN 0/0):
+  own FD-Ricci pipeline off-default (R_fd matches analytic to 1.9e-6;
+  dS and 2-sphere gates pass), explicit-factor continuation algebra
+  (flipped-rule and measure-only counterexamples both give +C_R^E and
+  are excluded by kinetic positivity), 7-triple off-default sign chain,
+  byte-exact splice reproduction, cert re-run CERT PASS (591 pp, 0
+  overfull, two probes incl. the F1 phrase), kit selftest 23 controls,
+  supersession bytes confirmed. Finding 1 (minor metadata, inherited
+  from review-r1's own text): triple (-7,4,4,3) degenerate
+  (Lambda_UV=mu, delta=0, G_eff pole); corrected chain (-7,3,4,3) plus
+  four more triples supplied in the review; proposal-prose fix at
+  convenience only, NO further round. Blind second gatekeeper NOT
+  triggered (FLAGS none). No PRIOR-CLAIM-ERROR: item 249's H7 was
+  declared, not derived; replacing it with the conditional corrects no
+  merged claim.
+- Routing: integrator (sonnet) ran alone; gen_payload_250.py re-run
+  reproduced every recorded invariant (PRE pin, anchor unique at PRE
+  L5329, backslash-survival control FIRED, 22 CTRL-FIRED, no DEAD);
+  build_check.py PASS (591 pages, 0 undefined citations/references, 0
+  overfull total, git diff --check clean, PDF restored); diff fully
+  attributed: item-248 pre-existing 17/3 + insertion +47/0 = 64/3 vs
+  HEAD; ch17 and bib untouched; left UNCOMMITTED (HEAD 58e69ae, branch
+  local/gpu). All appH line citations in this block are PRE; text
+  downstream of L5329 shifts +47.
+- Bookkeeping: accepted counter 22 -> 23 (ordinal 165); this-run
+  accepted 7 -> 8 (ordinals 158-165: items 243-250);
+  stalled_in_a_row = 0. Reviews persisted verbatim from subagent
+  transcripts (review-r1.md 14,949 B, review-r2.md 17,005 B;
+  extractors scratch/extract_gk250_r1.py and _r2.py; verdict-line,
+  section, entity and tail guards passed; agent .output files empty as
+  usual). Round-1 researcher died twice with the tool-echo failure;
+  recovered via fresh dispatch with grounded state
+  (scratch/state-250-intended-edits.py). Digest refreshed
+  post-integration (compact). Integrator backup at
+  scratch/integrator-backup/250-f-conformal-continuation-gsign/ holds
+  the PRE pin (not needed).
+- Follow-up leads (gatekeeper r1 ranking, carried forward): (1)
+  evaluate the weighted sector trace N_0 from the D1-specified
+  operators - most promising; turns sign G_eff = sign N_0 into a
+  derived sign and feeds the F coefficient computation (upstream
+  gating D1 -> C -> F); (2) compute the specified heat-kernel
+  coefficients for the retained a_1 piece (the trigger-1 example for
+  F; tests the window bound 0 < N_0 Lambda_UV^2/v^2 < 96 pi^2); (3)
+  supply the missing ghost/diffeomorphism-operator data (items 1-2 of
+  the missing-step list; gated on Problem D's G_int and potential
+  choices); (4) derive the continuation convention without invoking
+  ass:dictionary (decouples this clause from the DERIVED gate on
+  Problem A). CONSUMED: item 249 lead (4) (continuation at the
+  matching site; H7 relaxed to the conditional sign rule). Queued scan
+  corrections NOT bundled (line numbers unchanged - all upstream of the
+  insertion): product-rule identity appH L1514-1520 (MAJOR; NOTE
+  unadjudicated source conflict: review-188-r1 finding m1 vs
+  scan-attestation-1-of-4.md - routed to the author) and
+  forward-reference wording appH L4104/L4193 (MINOR). Pathfinder
+  frontier diff-update for item 250 dispatched post-integration; next
+  SME scout due at the fifth integration after 20261221-1140.
+
+## 251 - b.stationarity-allowed-class (Problem B) - 2026-12-21
+
+Item: proposals/251-b-stationarity-allowed-class/, round 1. Target: chain-3 head B.missing-step-tensor-block-stationarity (Problem B), the single serial dispatch named by the frontier's byte-intact recommended_next_target_post249. Researcher step (a) confirmed against current sources: ledger ## 250 lead (1) (evaluate N_0 from D1-specified operators) is D1-blocked / author-parked (no data) and not dispatchable now; both queued scan corrections remain non-dispatchable (product-rule identity appH L1514-1520 = AUTHOR-DECISION ONLY with the unadjudicated source conflict; forward-reference wording appH L4104/L4193 = wording-only).
+
+Result: codimension sub-lemma for the Problem-B stationarity allowed class. For a non-scalar modular Hamiltonian H_D^(0) (not a multiple of the identity), A = {delta-rho traceless real-symmetric : Tr(delta-rho H_D^(0)) = 0} has dim A = N(N+1)/2 - 2, codimension one within the traceless sector; for scalar H_D^(0) the functional vanishes identically and A is the full sector, dim N(N+1)/2 - 1. Conditional on ass:EE and on non-scalar-ness of H_D^(0); neither is derived. Classification: PROGRAMME CONDITIONAL (structural sub-lemma, not a DERIVED step). Problem B remains OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL; no status, priority or completion label touched.
+
+Disposition: gatekeeper r1 (agent a4f8c1deb69aec7ff, opus) VERDICT: ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS: first | OPEN: 0/0; disposition integrate-as-is; one minor finding, action NONE (the explicit dimension is a derived quantity; "smallest text" is a documented editorial style choice). Independent re-derivation by hyperplane-kernel construction (deliberately not the researcher's SVD-rank method): kernel dims 1, 4, 8, 13, 19, 26, 34 for N=2..8 (off-default N=6,8 beyond the researcher's set); counterexample teeth (almost-scalar H still codim 1 -> only non-scalar-ness needed; diagonal traceless H codim 1; scalar control full sector); P-family supporting claim and its converse re-verified (lambda = mu, not mu-1); verify_251.py re-run 60/0; gen_payload_251.py re-run deterministic (POST slice-recompute MATCH); compile certificate re-run CERT PASS (0 Overfull, 591 pp, probe codimension-one=1, injected control FIRED); anchor unique in PRE and the NEW phrase new in POST (not redundant); consistent with the existing codimension-one statement at appH L3087. Derivation-first classification (task 6, directive 2026-11-20): minor structural sub-lemma - NOT derivation-grade input for the B missing step (delta-S_D=0 from dynamics still requires the scout R1 Ward-flow / Schwinger-Dyson derivation), and NOT a no-data statistic; does not change the B priority calculus. Blind second gatekeeper NOT triggered (FLAGS none). Full scan not due (next at ordinal 168).
+
+Integration: integrator (agent acd92197c16e836a2, sonnet, ran alone) applied the payload byte-exact. PRE sha1 ed05c448cbe81952e2105e6a27f358747f6a4420 / 1,403,707 B -> POST sha1 fc20cb3a9474460171788328fc63ee75102df0d5 / 1,403,744 B (+37 B). One line refined at appH L2250: "proper subspace" -> "codimension-one subspace of dimension N(N+1)/2-2", retaining the vanishing-functional clause and the not-derived-here caveat. build_check PASS: 591 pages, 0 undefined citations/references, 0 multiply-defined, Overfull total 0 / >2pt 0 / max 0.00pt, PDF restored (working-tree sha1 f7c396e53d1e1294069416102427ee331a6c2d26 = HEAD), git diff --check clean. Diff fully attributed: measured against the pre-integration tree the delta is exactly 2 changed lines; the item-248 block and the item-250 47-line insertion remain byte-identical. Labels 17->17 identical in order; Status/Priority/Completion counts unchanged; ch17-agenda.tex and bib/ untouched; nothing committed (HEAD 58e69ae).
+
+Routing: review-r1.md persisted VERBATIM (11,883 B, sha1 45afd4f3f67363d61c001e0763ac11a3d4176374; extractor scratch/extract_gk251_r1.py with guards incl. the verbatim Problem B status line and tail). Integrator-flagged deviation, recorded for the author: proceeded despite dirty reports/ files (frontier.yaml, ledger.md, sme-scout report) rather than hard-abort; judged reasonable given the dispatch text (orchestrator-owned report files); nothing touched. No new citations, so citecheck not run (none needed).
+
+Bookkeeping: accepted 23->24 (ordinal 166); accepted this run 8->9 (ordinals 158-166: items 243-251); stalled_in_a_row 0. Digest refreshed post-integration (compact, 7,386 lines, 28,596 bytes). AUTHOR INSTRUCTION ~15:15 (2026-12-21): stop after this integration round and await further instructions; loop heartbeat stopped; no item 252 dispatched; pathfinder frontier diff-update for item 251 OWED.
+
+Follow-up leads:
+(1) Scout R1 Ward-flow / Schwinger-Dyson derivation of delta-S_D=0 for Problem B (gatekeeper-ranked next avenue; full derivation; would consume the kernel-dimension fact once H_D^(0) of the locked vacuum is identified). Upstream gating sub-step: identification of H_D^(0) for the locked vacuum.
+(2) Pathfinder frontier diff-update for item 251 (owed; not dispatched per the author stop instruction).
+(3) Queued scan corrections still awaiting the author: product-rule identity appH L1514-1520 (MAJOR; unadjudicated source conflict review-188-r1 m1 vs scan-attestation-1-of-4.md - AUTHOR-DECISION ONLY) and forward-reference wording appH L4104/L4193 (MINOR, wording-only).
+(4) SME scout due at the FIFTH integration after 20261221-1140 (item 251 was the second; counter continues).

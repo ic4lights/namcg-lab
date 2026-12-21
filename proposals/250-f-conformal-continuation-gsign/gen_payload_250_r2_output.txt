@@ -1,0 +1,34 @@
+PRE   pinned: sha1 13063fed2770c2fb4d1c0144194d463a05bfb258  1400946 B
+GUARD backslash-survival: CLEAN
+CTRL-backslash-survival FIRED (['\\paragraph'])
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+PRE   sha1 13063fed2770c2fb4d1c0144194d463a05bfb258  1400946 B
+INS   sha1 7527059210efb5f5af738a30efd5d090a80dbfd9  2761 B  CRLF=47
+POST  sha1 ed05c448cbe81952e2105e6a27f358747f6a4420  1403707 B
+anchor PRE line 5329, POST line 5376
+payload POST lines 5329-5375
+POST  recomputed by slicing: 1403707 B = 1400946 B + 2761 B
+wrote proposals\250-f-conformal-continuation-gsign\appH-spliced.tex (1403707 B, sha1 ed05c448cbe81952e2105e6a27f358747f6a4420)
+PAYLOAD OK
