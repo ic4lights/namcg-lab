@@ -1,0 +1,2 @@
+Q (i in [0,6)): 225 quadratic polarization directions checked, nonzero residuals: 0  (88s)
+bad=0

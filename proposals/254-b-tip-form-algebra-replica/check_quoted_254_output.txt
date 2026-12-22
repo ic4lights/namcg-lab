@@ -1,0 +1,13 @@
+quotes checked: 8 bad: []
+parameter tokens pinned: |l|<=200, K<=1600, t=320, t=5,20,80, a=1/4,1/2,3/4
+CTRL perturbed slope FIRED
+CTRL perturbed quote FIRED
+CTRL unpinned number FIRED
+CTRL bound violation FIRED
+verify254.py             1fe292af9b6e98db4ff6ed85b84dbf7f501c8f8e 17664 B
+verify254_output.txt     e63a21c9583a9cd10a4fe0f6a8b1eb0807d3fa98 6167 B
+payload_src_r1.tex       f70234286e6c0ce6ff84781fea997cb5146ed6d5 6783 B
+payload_r1_crlf.tex      85cdb1e309260bf5d6a1081df4b9d73b8d0b2dd5 6860 B
+gen_payload_254.py       27abed2fe5d91dacf9544ff9a249b35965759c9d 6146 B
+appH-spliced-r1.tex      ac54feea789265920bf6e9b4b663c8174f3dfb75 1422464 B
+QUOTE CHECK PASS

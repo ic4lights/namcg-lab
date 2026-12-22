@@ -1,0 +1,69 @@
+PRE   sha1 880697581c5247a78c67c0dae838c3fc061cb2df  1432597 B
+anchor unique at PRE L2705; directly preceded by the item-255 paragraph (PRE L2603)
+BIB PRE sha1 998b517f4569af2a6923c067ed5ec48f603ab4f3  42597 B
+[E2] kit bib guards
+bib guards: CLEAN
+BCTRL-FIRED bib-non-ascii
+BCTRL-FIRED bib-bare-lf
+BCTRL-FIRED bib-trailing-ws
+BCTRL-FIRED bib-end
+BCTRL-FIRED bib-key
+BCTRL-FIRED bib-brace
+BIB POST recomputed independently by concatenation: equal; keys = PRE + {Rivelles2003}; CRLF clean
+BIB INS sha1 dec755b26ebed004196d22130f75776744345dca  325 B  11 CRLF
+BIB POST sha1 79a2d7dcac7824fde02fadbddb06d0afc9c9e68c  42924 B
+labels verified: ass:EE ass:dictionary ass:emergent-op ass:lorentzian eq:Smatrix
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL backslash-survival FIRED (\rho -> CR+ho corruption detected)
+CTRL backslash-survival FIRED (\theta -> TAB+heta corruption detected)
+CTRL backslash-survival FIRED (\varpi -> VT+arpi corruption detected)
+CTRL backslash-survival FIRED (\bar -> BS+ar corruption detected)
+CTRL label-words FIRED on injected "Status: OPEN"
+CTRL single-PROGRAMME FIRED on injected duplicate
+CTRL single-cite FIRED on injected second \cite{Steinacker2010} and on removed \cite{Rivelles2003}
+CTRL no-Yang/no-Steinacker FIRED on injected "H.~S.~Yang" and "Steinacker" (Yang--Mills exempt)
+CTRL display-balance FIRED on injected unclosed \[ (4 displays)
+CTRL inline-split FIRED on injected line break inside \(...\)
+CTRL source-line-length FIRED on injected 130-byte line; longest body line = 117
+CTRL scope-forbidden FIRED on injected ' stationarity is derived'
+CTRL scope-forbidden FIRED on injected ' this derives Assumption~X'
+CTRL scope-forbidden FIRED on injected ' selects the fixed-volume class'
+CTRL scope-forbidden FIRED on injected ' Problem~B is closed'
+CTRL scope-forbidden FIRED on injected ' as in Jacobson'
+CTRL scope-forbidden FIRED on injected ' the emergent metric is G'
+CTRL required-scope FIRED on altered "it is not derived here"; 8 required phrases present
+CTRL review-wording FIRED on each altered F-phrase (5) and each re-injected replaced phrase (5)
+POST recomputed independently by slicing: equal; blank-line joins on both sides verified
+PAYLOAD sha1 84ed845dd5a2cbe615b9640f237eddc69e9bc080  9110 B  101 CRLF
+POST  sha1 9cc220aa4c961c1c066ee8fdd0978850ecbeb43c  1441707 B
+INS   at PRE L2705 (anchor moves to POST L2806)
+PRE   sha1 880697581c5247a78c67c0dae838c3fc061cb2df  1432597 B
+INS   sha1 84ed845dd5a2cbe615b9640f237eddc69e9bc080  9110 B  CRLF=101
+POST  sha1 9cc220aa4c961c1c066ee8fdd0978850ecbeb43c  1441707 B
+anchor PRE line 2705, POST line 2806
+payload POST lines 2705-2805
+['PRE   sha1 880697581c5247a78c67c0dae838c3fc061cb2df  1432597 B', 'INS   sha1 84ed845dd5a2cbe615b9640f237eddc69e9bc080  9110 B  CRLF=101', 'POST  sha1 9cc220aa4c961c1c066ee8fdd0978850ecbeb43c  1441707 B', 'anchor PRE line 2705, POST line 2806', 'payload POST lines 2705-2805']

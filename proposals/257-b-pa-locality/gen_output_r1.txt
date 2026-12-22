@@ -1,0 +1,41 @@
+PRE   sha1 9cc220aa4c961c1c066ee8fdd0978850ecbeb43c  1441707 B
+anchor unique at PRE L2806; directly preceded by the item-256 paragraph (PRE L2705)
+labels verified: ass:EE ass:dictionary ass:emergent-op ass:lorentzian eq:LUV-def; cite key verified: Solodukhin2011
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+extra guards: CLEAN
+XCTRL-FIRED backslash-survival
+XCTRL-FIRED quoted-decimals
+XCTRL-FIRED missing:\frac1{12}\Bigl(\frac1n-n\Bigr)\frac{A_G(\partial D)}{4\pi s}
+XCTRL-FIRED forbidden:(?i)\bP_A\b
+POST recomputed independently by slicing: equal
+labels / Status / Priority / Completion counts unchanged: 17 / 11 / 11 / 11
+PRE   sha1 9cc220aa4c961c1c066ee8fdd0978850ecbeb43c  1441707 B
+INS   sha1 6d8bc053a4b6d96048d65077f5453efbd948e0ac  9007 B  CRLF=99
+POST  sha1 94a5260cd306c006fb66c98dc545cea67a3f4239  1450714 B
+anchor PRE line 2806, POST line 2905
+payload POST lines 2806-2904
+wrote payload_r1_crlf.tex, appH-spliced-r1.tex

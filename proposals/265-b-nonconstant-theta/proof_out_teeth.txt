@@ -1,0 +1,3 @@
+TEETH T1 weight 1/3: nonzero entries 2 | omega-dJ weight +1: nonzero entries 2
+  sample residual (T1 1/3): -1/6
+bad=0

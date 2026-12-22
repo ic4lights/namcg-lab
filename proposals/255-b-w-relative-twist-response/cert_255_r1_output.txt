@@ -1,0 +1,14 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+1665c867f838f5074dd79fc10fc691703b892fba chapters/appH-microscopic-proofs.tex (1432104 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 599 pages, 4237345 bytes
+probe 'flux of': 17
+probe 'conservation of the symplectic flux': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+rc=0

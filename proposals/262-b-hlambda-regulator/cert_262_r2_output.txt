@@ -1,0 +1,13 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+a373d096cac373a8f8bcaadccb796261187f07da chapters/appH-microscopic-proofs.tex (1494580 B)
+4f0008831b07f7c1277f0dd8a5c8a44b17698ada bib/namcg.bib (44044 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 615 pages, 4344506 bytes
+probe 'takes the place of the hypothesis on the proper-time': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS

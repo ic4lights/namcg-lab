@@ -1,0 +1,43 @@
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED html-entity
+backslash survival: CLEAN; CTRL-FIRED backslash-survival
+quoted numbers: ['0', '1', '15', '2', '4', '40', '5', '6', '69', '73', '780', '80'] all sourced; CTRL-FIRED unsourced-number
+PRE   sha1 54c307bed6c549dda45b5718a149a777c1bd5cb4  1511349 B
+INS   sha1 ee503efa6606295e675bd313c415d79859615a13  8442 B  CRLF=92
+POST  sha1 e76438b84d650b9806678cb03739fe6baff5fd30  1519791 B
+anchor PRE line 3561, POST line 3653
+payload POST lines 3561-3652
+bib guards: CLEAN
+BCTRL-FIRED bib-non-ascii
+BCTRL-FIRED bib-bare-lf
+BCTRL-FIRED bib-trailing-ws
+BCTRL-FIRED bib-end
+BCTRL-FIRED bib-key
+BCTRL-FIRED bib-brace
+BIB PRE  sha1 750790b3ac8285856d8625a875338139dc0f3a64  44451 B
+BIB INS  sha1 7624cb67612750c009a202488bdcd1dcb3239f39  413 B
+BIB POST sha1 f41cd0c0461d0c7574b3d0dd38da216a6cd87629  44866 B
+written: payload_r1_crlf.tex, bib_payload_r1_crlf.bib, appH-spliced-r1.tex, namcg-spliced-r1.bib

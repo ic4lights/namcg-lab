@@ -1,0 +1,4 @@
+on-shell background Einstein tensor nonzero: min over jets of max|Ein| = 1.017e+01
+max rel |Ein - S| over 12 on-shell jets: 3.89e-11
+TOOTH1 (coefficient 1 on G box ln rho): median rel residual 1.14e-01, max 5.08e-01
+TOOTH2 (coefficient 1 on G tr Tq): median rel residual 4.91e-01, max 7.26e-01

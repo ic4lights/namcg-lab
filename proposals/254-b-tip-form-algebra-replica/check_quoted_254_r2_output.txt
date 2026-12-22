@@ -1,0 +1,18 @@
+verify254.py and verify254_output.txt unchanged since r1 (sha1 pinned)
+(1) decimals checked: 8 bad: []
+CTRL (1) perturbed decimal FIRED
+(2) exact coefficients checked: 8 bad: []
+verify254_r2 summary line: SUMMARY: 21 PASS, 0 FAIL, 4 controls fired
+CTRL (2) failed F2 line FIRED
+CTRL (2) wrong coefficient FIRED
+(3) POST recomputed: sha1 4346586cce850c3db2e9ca5bae728066a064f5ce 1423305 B (= PRE 1415604 + INS 7701)
+CTRL (3) truncated payload splice differs FIRED
+verify254_r2.py            ff63e5699999da3851ebaa55d264ad3c29eb6fcd 7885 B
+verify254_r2_output.txt    f650ce184d1c14d724cc386535f7d70556d76f8e 3382 B
+make_src_r2.py             414c7f63c2919b81a2d0ca17b42d61b8368432e5 3789 B
+reflow_src_r2.py           707d1caf15100f5f22c6d3f2f14bc3fd2041accf 1894 B
+payload_src_r2.tex         a43551d3d11cac237349bafa5d32d8c67f07425d 7617 B
+payload_r2_crlf.tex        ed87450577353fb71a2095f1475f620072acddea 7701 B
+gen_payload_254_r2.py      7f861505524cf2ab35d6ee806eadb993cf4f8988 10147 B
+appH-spliced-r2.tex        4346586cce850c3db2e9ca5bae728066a064f5ce 1423305 B
+QUOTE CHECK r2 PASS

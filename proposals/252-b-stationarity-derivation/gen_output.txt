@@ -1,0 +1,31 @@
+PRE   sha1 fc20cb3a9474460171788328fc63ee75102df0d5  1403744 B
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL backslash-survival FIRED (\rho -> CR+ho corruption detected)
+CTRL attribution guard FIRED
+ANCHOR unique at PRE line 2370
+INS   sha1 f6383f678c7eaa2692e27ca652bd8475c6417bef  5330 B  71 CRLF
+POST  sha1 0391f63d259e2de800bea24c8eac30fcee4c1f3c  1409074 B  (= PRE + INS: True)
+POST payload lines 2370-2440, anchor moves to 2441
+GEN OK

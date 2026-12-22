@@ -1,0 +1,93 @@
+\paragraph{The relative heat trace for data perturbed at first order about the constant block (derivation within the class; not closure).}
+The paragraph on small balls in a reflection plane varies the \(\LUV^2\) term at first order about the constant block,
+and the paragraph on locality of the \(\LUV^2\) term for bounded regions of the slice supplies that term from a local
+expansion which the preceding paragraph derives at the constant block only. Keep the setting of the preceding
+paragraph and perturb the data at first order in \(\varepsilon\): \(G=\bar G+\varepsilon g\), the weight \(\rho\), the
+fibre connection and the endomorphism, smooth near \(\bar D\). After the conjugation of the paragraph on locality of
+the \(\LUV^2\) term each sector acts as \(-\nabla_G^2+E\) with a traceless fibre connection on an internal fibre glued
+without rotation, and \(E\) and the connection are of first order. The cover \(M_n\) carries the data of the reading
+of \(\rho_D\) in that paragraph: for the transition matrix of \(\Psi_-\) and \(\Psi_+\) the data themselves, smooth
+across \(\Pi\); for the readings with the doubled data of one half-space the doubled data, which in coordinates normal
+to \(\Pi\) are continuous, smooth across \(\Pi\) when the data are invariant under \(P\) at first order, and otherwise
+kinked as in the preceding paragraph.
+
+\emph{First-order trace.} Let \(k_n\) be the heat kernel of the Laplacian of \(\bar G\) on \(M_n\), \(R=k_n-k_1\) on
+the diagonal and \(D_{ij}=\partial_i\partial'_j(k_n-k_1)\) at coincident points, with \(k_1\) pulled back. With
+\(h^{ij}=-\bar G^{ik}\bar G^{jl}g_{kl}\) the change of \(G^{ij}\) and \(w=\tfrac12\bar G^{ij}g_{ij}\) that of
+\(\ln\sqrt G\), the first variation of the quadratic form and of the norm gives, for each sector,
+\[
+  \frac{\mathrm dT_n}{\mathrm d\varepsilon}
+  =-s\int_{M_n}\Bigl(\operatorname{tr}\mathbb I\,\bigl((h^{ij}+w\bar G^{ij})D_{ij}+w\,\partial_sR\bigr)
+  +\operatorname{tr}E\,R\Bigr)\,\mathrm dV_{\bar G}
+\]
+(exact, for Lipschitz coefficients as well). The connection does not enter, since the operator at the constant block
+is a multiple of the identity on the fibre and the connection is traceless.
+
+\emph{Order \(s^{-1}\).} In the coordinates \((y,u)\) of the preceding paragraph, with \(a,b\) along \(\partial D\)
+and \(\mu,\nu\) normal to it, the frozen model at \(y\) gives, per unit area,
+\[
+  \int R\,\mathrm d^2u=\frac{m_0}{4\pi s},\qquad
+  \int D_{ab}\,\mathrm d^2u=\frac{m_0\,\mathfrak h_{ab}}{8\pi s^2},\qquad
+  \int D_{\mu\nu}\,\mathrm d^2u=0,\qquad D_{\mu a}=0,
+\]
+with \(m_0=\tfrac1{12}(\tfrac1n-n)\). The third holds because the cone is invariant under rotations and
+\(\int D_{\mu\mu}\,\mathrm d^2u=-\partial_s\int R\,\mathrm d^2u=0\), the sum of
+\(e^{-s\lambda}\lvert\nabla\phi\rvert^2\) over the eigenfunctions of the cone being that of
+\(\lambda e^{-s\lambda}\lvert\phi\rvert^2\). The normal components of \(g\) therefore drop out, and the coefficient of
+\(s^{-1}\) is \(\operatorname{tr}\mathbb I\,m_0\,\delta A_G(\partial D)/4\pi\), with
+\(\delta A_G(\partial D)=\tfrac12\int_{\partial D}\mathfrak h^{ab}g_{ab}\,\mathrm dA\) the first-order change of the
+area. The weight and \(E\) do not enter this coefficient; for data smooth across \(\Pi\) they enter at order \(s^0\),
+\(E\) through the term recorded for a constant endomorphism in the paragraph on locality of the coupling on the
+replica cover. Since the doubled metric is continuous at \(\partial D\), the coefficient of \(s^{-1}\) is the same for
+every reading.
+
+\emph{Order \(s^{-1/2}\).} Its coefficient pairs the terms linear in \(u\) of the coefficients with the frozen
+densities, and the values of the coefficients at \(u=0\) with the part of the densities linear in \(K\). The rotation
+by \(\pi\) about \(\partial D\), an isometry of the frozen model for every \(n\), maps \(u\) to \(-u\); the frozen
+densities are invariant under it and the terms in \(K\) of the operator are odd, so both pairings vanish, except for
+\(D_{\mu a}\), whose part linear in \(K\) is zero since the frozen model with the terms in \(K\) is invariant under
+the translations along \(\partial D\) and under \(y\mapsto-y\). For data smooth across \(\Pi\) there is therefore no
+term in \(s^{-1/2}\),
+\[
+  \frac{\mathrm dT_n}{\mathrm d\varepsilon}
+  =\operatorname{tr}\mathbb I\,\frac1{12}\Bigl(\frac1n-n\Bigr)\frac{\delta A_G(\partial D)}{4\pi s}+\dotsb ,
+\]
+the remaining terms coming from data of dimension at least two. For kinked doubled data the term in
+\(\lvert u^1\rvert\) does not vanish, and the term in \(s^{-1/2}\) is that of the preceding paragraph. Where \(\rho\)
+is constant, so that \(\sqrt G=\rho^2\) is constant as well, \(E=0\) and the scalar and ghost operators are the
+Laplacian of \(G\). For such \(G\), of any amplitude, with data on the cover smooth across \(\Pi\), the torus branched
+along \(\partial D\) with a smooth metric equal to \(G\) near \(\bar D\) is again a compact space with a simple edge
+and an asymptotically admissible edge metric, so the expansion of the preceding paragraph exists
+by~\cite{MazzeoVertman2012}, and the frozen model and the rotation by \(\pi\), the terms of dimension one in
+coordinates adapted to \(\partial D\) being odd under \(u\mapsto-u\) or under \(y\mapsto-y\), give
+\(C_0=\tfrac1{12}(\tfrac1n-n)A_G(\partial D)/4\pi\), \(G_0=0\) and \(C_1=0\).
+
+A finite-element evaluation on the cover of \(\mathbb R^4\) branched along a sphere in \(\Pi\), reduced by its
+rotation symmetry, with a metric and a weight that vary in both normal directions without any symmetry and change its
+area, gives a leading term with the changed area and a deviation from it of relative order \(s\), with no term in
+\(s^{-1/2}\), also for data odd under \(P\). A kink in the weight, in the metric of the sphere or in the metric along
+\(\nu\) gives a term in \(s^{-1/2}\) with the sign and, within the lattice error, the size of the preceding paragraph,
+and a kink in the metric along the normal of \(\Pi\) gives none. With constant proper-time limits the first-order
+change of the \(\LUV^2\) term of the replica entropy is therefore, for every reading and every smooth bounded \(D\),
+\[
+  \delta S_D\big|_{\LUV^2}=\frac{\delta A_G(\partial D)}{48\pi}\sum_sw_s\operatorname{tr}\mathbb I_s\,\Lambda_{\mathrm{UV},s}^2 .
+\]
+At first order about the constant block the coefficients of the local expansion assumed in the paragraph on locality
+of the \(\LUV^2\) term are thus obtained through the order \(s^{-1/2}\), and of the two hypotheses under which that
+paragraph gives the fixed-volume stationarity of the \(\LUV^2\) term on small balls, only the proper-time limits
+remain once the remainder of the parametrix is bounded.
+
+These statements are for the setting of the preceding paragraph at first order about the constant block and, for the
+scalar and ghost operators, for \(G\) with constant \(\rho\) and data on the cover smooth across \(\Pi\), with the
+values of the coefficients obtained, as there, from the localisation of the trace at \(\partial D\) and the parametrix
+about the frozen model at zeroth and first order, here applied to the densities paired with the coefficients; a bound
+on the remainder of that parametrix is not given here, and the existence of the expansion beyond first order is taken
+from~\cite{MazzeoVertman2012} for those operators only. They do not compute the terms of order \(s^0\), the connection
+sector beyond first order, Dirac fields or Moyal corrections, and they do not derive the proper-time limits or the
+value of the coefficient, which depends on Problem~F. The region is a region of the chart of the Poisson limit, which
+uses Assumption~\ref{ass:dictionary}, the Jordan cut not being constructed away from the constant block; its
+identification with a diamond of Assumption~\ref{ass:EE}, like that of \(G\) with the emergent metric, uses
+Assumption~\ref{ass:emergent-op}, and the reading of \(\Pi\) as a time slice uses Assumption~\ref{ass:lorentzian}.
+They do not identify this replica entropy with the entropy of Assumption~\ref{ass:EE} and do not establish
+fixed-volume stationarity of the tensor block. Problem~B remains open and PROGRAMME CONDITIONAL.
+

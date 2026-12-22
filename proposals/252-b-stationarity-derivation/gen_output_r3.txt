@@ -1,0 +1,94 @@
+PRE   sha1 fc20cb3a9474460171788328fc63ee75102df0d5  1403744 B
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+[E2] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL backslash-survival E1 FIRED (\rho -> CR+ho corruption detected)
+CTRL backslash-survival E2 FIRED (\rho -> CR+ho corruption detected)
+CTRL F1b attribution guard FIRED (3 mutations)
+CTRL F2 site-support guard FIRED
+CTRL F3 conditional-flow guard FIRED
+CTRL F4 continuation-premise guard FIRED (2 mutations)
+ANCHOR E1 unique at PRE line 2370
+OLD    E2 unique at PRE line 3087 (count 1)
+CTRL F1a artefact-removal guard FIRED
+POST independent slice == kit splice/replace (both orders): True
+INS   sha1 bfe536d2c45b7df3f1730f864162690f22a21664  5883 B  76 CRLF
+OLD   sha1 52dc2a194d54fc888c4cfc7da7fddf506bf6a9f7  255 B
+NEW   sha1 2eff445623a43aa0edfd0f11389e2784b0be2db4  641 B  (delta +386 B)
+POST  sha1 b8cb58d9611f27dad9e7e7f7bd95c41a0bec1fae  1410013 B  (= PRE + INS + NEW - OLD: True)
+POST E1 payload lines 2370-2445, anchor moves to 2446
+POST E2 corrected line 3163 (PRE line 3087)
+E1/E2 byte-identical to r2 (INS, OLD, NEW and r2 POST sha1 pinned): True
+[N1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL N1 count-1 guard FIRED (duplicate and absent mutations)
+OLD    N1 unique at PRE line 2255 (count 1 in PRE, 1 in post-E1/E2)
+CTRL backslash-survival N1 FIRED (\rho -> CR+ho corruption detected)
+CTRL N1 qualifier guard FIRED; "below" targets at POST lines 2372 (normalisation) and 3154 (SD) after N1 line 2255
+POST independent 3-offset slice == kit edits in all 6 orders: True
+OLD1  sha1 294193bacce1f1a9c74cb32af8b8cd1f37535ce0  50 B
+NEW1  sha1 e2f782b422e0c5038768d4f4a9bfef508e421e44  227 B  3 CRLF  (delta +177 B, +2 lines)
+POST3 sha1 0dc6d437120c7cfbb92c6105a7d52646d00b4443  1410190 B  (= PRE + INS + NEW - OLD + NEW1 - OLD1: True)
+POST3 N1 lines 2255-2257; E1 payload lines 2372-2447; E2 corrected line 3165
+GEN OK

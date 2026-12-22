@@ -1,0 +1,66 @@
+\paragraph{The remainder of the first-order relative heat trace (derivation within the class; not closure).}
+The preceding paragraph obtains the coefficients of \(s^{-1}\) and \(s^{-1/2}\) in
+\(\mathrm dT_n/\mathrm d\varepsilon\) from the parametrix about the frozen model and leaves its remainder unbounded.
+Its first-variation formula pairs the first-order data, cut off away from \(\bar D\) at a cost of order
+\(s^\infty\), with \(R\), \(\partial_sR\) and \(D_{ij}\), which belong to the constant block alone, on the branched
+torus of the paragraph on the relative heat trace at the constant block. By the structure theorem for the heat
+kernel of the Friedrichs extension in~\cite{MazzeoVertman2012}, that heat kernel lifts to the parabolic heat space
+as a polyhomogeneous function whose expansion at the front face proceeds in integer powers of \(\sqrt s\), without
+logarithms, and begins with the heat kernel of the frozen model, and whose expansion at the temporal diagonal is the
+local one. The cover and the base are flat, so these local expansions coincide, and \(R\) and \(D_{ij}\), whose
+derivatives act near the front face as \(s^{-1/2}\) times derivatives in the scaled variables, vanish to infinite
+order at the temporal diagonal. With \(r=\lvert u\rvert\), \(\chi\) the angle of the cone and
+\(\varsigma=r/\sqrt s\),
+\[
+  R=s^{-2}\hat R\bigl(\sqrt s,\varsigma,y,\chi\bigr),\qquad
+  D_{ij}=s^{-3}\hat D_{ij}\bigl(\sqrt s,\varsigma,y,\chi\bigr),
+\]
+where \(\hat R\) and \(\hat D_{ij}\) are smooth in \(\sqrt s\) up to \(0\), decrease with their derivatives in
+\(\sqrt s\) faster than any power of \(\varsigma\), and are integrable against \(\varsigma\,\mathrm d\varsigma\) at
+\(\varsigma=0\). Let \(c\) be \(r^k\), \(k\ge-1\), times a function smooth in \((y,r)\) up to \(r=0\) with bounds
+uniform in \(\chi\), and bounded in \(\chi\) or, for \(k=-1\), a finite sum of point masses in \(\chi\). Then, with
+\(\Phi\) smooth on \([0,s_0^{1/2})\),
+\[
+  \int_{M_n}c\,R\,\mathrm dV=s^{(k-2)/2}\,\Phi\bigl(\sqrt s\bigr),
+\]
+and \(s\int c^{ij}D_{ij}\,\mathrm dV\) and \(s\int c\,\partial_sR\,\mathrm dV\) have the same form for \(k\ge0\).
+The coefficients of the first-order data are of this form: smooth for data smooth across \(\Pi\); for kinked doubled
+data smooth functions of \(\lvert u^1\rvert\), which is \(r\) times a bounded function of \(\chi\), and of the other
+coordinates, the kink of the weight entering \(E\) through the measure of \(\Pi\), with \(k=-1\) and point masses on
+its rays. In the case \(k=0\), \(\Phi(0)\) pairs the value of \(c\) at \(r=0\) with the frozen model and gives the
+coefficient of \(s^{-1}\) of the preceding paragraph; \(\Phi'(0)\) pairs the term of \(c\) linear in \(r\) with the
+frozen model and the value of \(c\) at \(r=0\) with the coefficient of order \(\sqrt s\) at the front face. At
+\(y_0\in\partial D\) that coefficient solves the heat equation of the frozen model with zero initial data and with
+source the terms of the operator of dimension one applied to the frozen heat kernel, so by uniqueness for the
+self-adjoint Friedrichs extension of the frozen model it is the first-order Duhamel term of the parametrix. In the
+coordinates \((u,y-y_0)\) each term of dimension one carries one derivative more than coordinate factors, so it is
+odd under \((u,y-y_0)\mapsto-(u,y-y_0)\), which lifts to an isometry of the frozen model for every \(n\), the
+rotation by \(\pi\) of the cone times the reflection of the tangent plane. The Duhamel term is therefore odd, and
+its pairing with a value at \(r=0\) invariant under \(\chi\mapsto\chi+\pi\) vanishes; the first-order part of the
+measure is odd as well. Hence, for every sector and every reading at first order about the constant block,
+\[
+  \frac{\mathrm dT_n}{\mathrm d\varepsilon}
+  =\operatorname{tr}\mathbb I\,\frac1{12}\Bigl(\frac1n-n\Bigr)\frac{\delta A_G(\partial D)}{4\pi s}
+  +\frac{c_{-1/2}}{\sqrt s}+O(1),
+\]
+with \(c_{-1/2}=0\) for data smooth across \(\Pi\) and, for kinked doubled data, \(c_{-1/2}\) the coefficient of the
+term in \(s^{-1/2}\) of the paragraph on the relative heat trace at the constant block. With \(c=1\) the same
+argument applies to the Laplacian of \(G\) with constant \(\rho\) and data on the cover smooth across \(\Pi\), the
+cover being locally isometric to the base, and gives the expansions of \(T_n\) of the two preceding paragraphs with
+remainder \(O(1)\) and no term in \(s^{-1}\ln s\). A finite-element evaluation of the weighted traces on the cover
+of \(\mathbb R^4\) branched along a sphere in \(\Pi\) gives remainders that stay bounded as \(s\) decreases, for
+smooth and for kinked coefficients, and kink coefficients equal to those of the frozen model within the lattice
+error. At first order about the constant block the remainder of the parametrix of the preceding paragraph is thus
+bounded, and of the two hypotheses under which the paragraph on locality of the \(\LUV^2\) term gives the
+fixed-volume stationarity of the \(\LUV^2\) term on small balls, only the proper-time limits remain at that order.
+
+These statements use the structure theorem of~\cite{MazzeoVertman2012} for the Laplacian, which the operators at the
+constant block are on each component of the fibre, and they are for the setting and readings of the preceding
+paragraph at first order about the constant block and, with \(c=1\), for its class of \(G\) with constant \(\rho\).
+They do not compute the terms of order \(s^0\), do not treat second order, the weight, \(E\) or the connection
+sector beyond first order, Dirac fields or Moyal corrections, and do not derive the proper-time limits or the value
+of the coefficient, which depends on Problem~F. The region, the identification of \(G\) with the emergent metric and
+the reading of \(\Pi\) as a time slice use Assumptions~\ref{ass:dictionary}, \ref{ass:emergent-op}
+and~\ref{ass:lorentzian} as in the preceding paragraph, and these statements do not identify this replica entropy
+with the entropy of Assumption~\ref{ass:EE}. Problem~B remains open and PROGRAMME CONDITIONAL.
+

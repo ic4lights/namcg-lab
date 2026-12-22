@@ -1,0 +1,19 @@
+== Part E: Poisson limit about the constant block (theta1, theta2): area density, flux, Stokes
+PASS E0 background omega_12 = -1/theta1, omega_34 = -1/theta2, Pf = 1/(theta1 theta2) = rho 
+PASS E1 generic first-order deformation: d/deps sqrt(det G_Sigma) = -2 delta omega_34/theta2 (other five components drop out) dens1 = -2*w34/theta2
+CTRL E1 teeth: the mixed components of G^{-1} on Sigma are first order nonzero for generic delta omega FIRED 
+PASS E2 first-order density: d/deps Pf(omega) = -(theta1 dw12 + theta2 dw34)/(theta1 theta2) dPf = -w12/theta2 - w34/theta1
+PASS E3 example: theta1 dw12 + theta2 dw34 = 0 identically (delta rho = 0) 
+PASS E3 example: delta omega_34 on Sigma equals k = (1 - 2 x3^2) e^{-q} (nonconstant) (1 - 2*x3**2)*exp(-x3**2 - x4**2)
+PASS E3 example: flux of delta omega through Sigma = 0, hence delta A_G(Sigma) = 0 0
+PASS E3 example: delta omega_12 integrates to 0 over each (x1,x2) plane 0
+PASS E3 example: A, B depend on (x1,x2) through r^2 only 
+PASS E4 generic Schwartz varpi (coeffs [-2, 2, 3, 0, 1, 2, 2, 1, -3, 1, -3, 1]): flux of delta omega through {x1,x2}=(0, 0) is 0 0
+PASS E4 generic Schwartz varpi (coeffs [-2, 2, 3, 0, 1, 2, 2, 1, -3, 1, -3, 1]): flux of delta omega through {x1,x2}=(1/2, -1) is 0 0
+PASS E5 generic Schwartz varpi: the integral of the first-order density change over R^4 vanishes 0
+   E4 local value of delta omega_34 at the origin of Sigma: -1
+CTRL E-T1 teeth: constant relative rescaling carries flux c pi R^2 through a disc of Sigma FIRED pi*R**2*c
+CTRL E-T2 teeth: a restriction of varpi decaying like 1/R carries flux 2 pi through Sigma FIRED dw34 = 2/(x3**2 + x4**2 + 1)**2, flux = 2*pi
+runtime 10 s
+SUMMARY part E: 11 PASS, 0 FAIL, 3 controls fired
+ALL 255 PART E CHECKS PASSED

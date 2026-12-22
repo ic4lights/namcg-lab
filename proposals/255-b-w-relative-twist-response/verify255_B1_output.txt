@@ -1,0 +1,24 @@
+== Part B1: pull-back g_B = (x+1) e^{-x/8} on every twisted block, n = 2,3,4, sectors l = 0,-1 (M=200000)
+PASS B n=2 (0,1) l=0 |L|=0.500 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[0.0014 0.0005 0.0001] ratio 0.3041 pred 0.3162 t^|L|R(3e3,3e4)=0.0251,0.0241
+PASS B n=2 (0,1) l=-1 |L|=0.500 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[-0.0257 -0.0085 -0.0027] ratio 0.3180 pred 0.3162 t^|L|R(3e3,3e4)=-0.4673,-0.4700
+PASS B n=3 (0,1) l=0 |L|=0.333 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[-0.001  -0.0004 -0.0002] ratio 0.5298 pred 0.4642 t^|L|R(3e3,3e4)=-0.0057,-0.0065
+PASS B n=3 (0,1) l=-1 |L|=0.667 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[-0.0123 -0.0028 -0.0006] ratio 0.2175 pred 0.2154 t^|L|R(3e3,3e4)=-0.5901,-0.5959
+PASS B n=3 (0,2) l=0 |L|=0.667 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[0.0033 0.0007 0.0002] ratio 0.2117 pred 0.2154 t^|L|R(3e3,3e4)=0.1487,0.1462
+PASS B n=3 (0,2) l=-1 |L|=0.333 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[-0.0427 -0.0194 -0.0088] ratio 0.4526 pred 0.4642 t^|L|R(3e3,3e4)=-0.2803,-0.2733
+PASS B n=3 (1,2) l=0 |L|=0.333 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[0.003  0.0019 0.0009] ratio 0.4904 pred 0.4642 t^|L|R(3e3,3e4)=0.0274,0.0290
+PASS B n=3 (1,2) l=-1 |L|=0.667 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[-0.0136 -0.0031 -0.0007] ratio 0.2179 pred 0.2154 t^|L|R(3e3,3e4)=-0.6524,-0.6600
+PASS B n=4 (0,1) l=0 |L|=0.250 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[-0.0018 -0.0008 -0.0005] ratio 0.6421 pred 0.5623 t^|L|R(3e3,3e4)=-0.0060,-0.0068
+PASS B n=4 (0,1) l=-1 |L|=0.750 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[-0.0076 -0.0014 -0.0003] ratio 0.1795 pred 0.1778 t^|L|R(3e3,3e4)=-0.5858,-0.5913
+PASS B n=4 (0,2) l=0 |L|=0.500 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[0.0014 0.0005 0.0001] ratio 0.3041 pred 0.3162 t^|L|R(3e3,3e4)=0.0251,0.0241
+PASS B n=4 (0,2) l=-1 |L|=0.500 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[-0.0257 -0.0085 -0.0027] ratio 0.3180 pred 0.3162 t^|L|R(3e3,3e4)=-0.4673,-0.4700
+PASS B n=4 (0,3) l=0 |L|=0.750 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[0.0039 0.0007 0.0001] ratio 0.1756 pred 0.1778 t^|L|R(3e3,3e4)=0.2778,0.2743
+PASS B n=4 (0,3) l=-1 |L|=0.250 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[-0.0509 -0.0263 -0.0138] ratio 0.5257 pred 0.5623 t^|L|R(3e3,3e4)=-0.1944,-0.1817
+PASS B n=4 (1,2) l=0 |L|=0.250 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[0.0007 0.0009 0.0006] ratio 0.6147 pred 0.5623 t^|L|R(3e3,3e4)=0.0069,0.0075
+PASS B n=4 (1,2) l=-1 |L|=0.750 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[-0.0085 -0.0016 -0.0003] ratio 0.1798 pred 0.1778 t^|L|R(3e3,3e4)=-0.6578,-0.6649
+PASS B n=4 (1,3) l=0 |L|=0.500 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[0.0047 0.0016 0.0005] ratio 0.3156 pred 0.3162 t^|L|R(3e3,3e4)=0.0899,0.0897
+PASS B n=4 (1,3) l=-1 |L|=0.500 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[-0.0264 -0.0087 -0.0028] ratio 0.3179 pred 0.3162 t^|L|R(3e3,3e4)=-0.4786,-0.4812
+PASS B n=4 (2,3) l=0 |L|=0.250 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[0.0025 0.0023 0.0014] ratio 0.6280 pred 0.5623 t^|L|R(3e3,3e4)=0.0167,0.0186
+PASS B n=4 (2,3) l=-1 |L|=0.750 gB: R(3e4)/R(3e3) = 10^-|L| within 25% (decay, no constant) R=[-0.0092 -0.0018 -0.0003] ratio 0.1800 pred 0.1778 t^|L|R(3e3,3e4)=-0.7165,-0.7253
+runtime 108 s
+SUMMARY part B1: 20 PASS, 0 FAIL, 0 controls fired
+ALL 255 PART B1 CHECKS PASSED

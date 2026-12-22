@@ -1,0 +1,40 @@
+PRE   sha1 0dc6d437120c7cfbb92c6105a7d52646d00b4443  1410190 B
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL backslash-survival FIRED (\rho -> CR+ho corruption detected)
+CTRL backslash-survival FIRED (\langle -> TAB+langle corruption detected)
+CTRL label-words FIRED on injected "Status: OPEN"
+CTRL single-PROGRAMME FIRED on injected duplicate
+CTRL no-label/no-cite FIRED on injected \label{x}
+CTRL display-balance FIRED on injected unclosed \[
+CTRL source-line-length FIRED on injected 130-byte line; longest source line = 112
+PRE   sha1 0dc6d437120c7cfbb92c6105a7d52646d00b4443  1410190 B
+INS   sha1 91c0f2693a23c197aec37123278a41f35dcb2a26  4230 B  CRLF=58
+POST  sha1 9bf2fa4464db7913c8cb034eefdff1b442f4e624  1414420 B
+anchor PRE line 2448, POST line 2506
+payload POST lines 2448-2505
+POST independently recomputed by slicing: MATCH
+wrote payload_r1_crlf.tex sha1 91c0f2693a23c197aec37123278a41f35dcb2a26  4230 B
+wrote appH-spliced-r1.tex sha1 9bf2fa4464db7913c8cb034eefdff1b442f4e624  1414420 B

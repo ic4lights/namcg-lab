@@ -1,0 +1,7 @@
+theta: (Fraction(3, 2), Fraction(7, 4))
+rank: 33
+nullity: 103
+nonzero_constraints: 0
+dRpi: 0  (~0)
+dEin_nn: 0  (~0)
+gauss_check: True

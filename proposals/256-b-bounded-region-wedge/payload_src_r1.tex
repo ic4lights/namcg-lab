@@ -1,0 +1,94 @@
+\paragraph{Small balls in a reflection plane: the fixed-volume area change and the linearised tree-level equation (derivation within the class; not closure).}
+The preceding paragraph finds the first-order area of the whole plane \(\Sigma\) stationary by conservation of the
+symplectic flux, without dynamical content. Keep the Poisson limit and first order in \(\varepsilon\) about the
+constant block \(\bar\Theta\), with \(\omega=\bar\omega+\varepsilon F\), \(F=\mathrm d\varpi\) for an arbitrary
+one-form \(\varpi\), and \(G^{-1}=\Theta\Theta^{\mathrm T}\), so that \(\delta G=-(F\bar\omega+\bar\omega F)\).
+Repeated indices are summed with \(\delta\), as for the matrix index, and
+\(\tau=\bar\Theta^{\alpha\beta}F_{\alpha\beta}=-2\delta\rho/\bar\rho\). The linearisation of the tree-level equation
+\(\mathfrak J^\nu=\rho^{-1}\partial_\mu(\rho G^{\mu\nu})=0\) of the paragraph on Moser variables is
+\(\mathfrak J^\nu_{(1)}=\bar\Theta^{\mu\alpha}\partial_\alpha\delta\Theta^{\mu\nu}\), the linearised equation of the
+Yang--Mills term of Equation~\eqref{eq:Smatrix}. With \(J_\nu=\bar\omega_{\alpha\nu}\mathfrak J^\alpha_{(1)}\), the
+linearised Ricci tensor of \(G\) is, for every \(\varpi\) (exact),
+\[
+  R^{(1)}_{\mu\nu}=\tfrac12\,\partial_\mu\partial_\nu\tau
+  -\tfrac12\bigl(\bar\omega_{\mu\alpha}\partial_\alpha J_\nu+\bar\omega_{\nu\alpha}\partial_\alpha J_\mu\bigr),
+  \qquad R^{(1)}=\Box_{\bar G}\,\tau .
+\]
+On the directions with \(\delta\rho=0\) the linearised Einstein tensor of \(G\) is therefore the symmetrised
+derivative of \(J\), and it vanishes wherever the linearised tree-level equation holds. Conversely, since
+\(u_\mu J_\nu+u_\nu J_\mu=0\) with \(u\neq0\) forces \(J=0\) and \(\bar\omega\) is invertible, Fourier transformation
+shows that \(R^{(1)}_{\mu\nu}=0\) on \(\mathbb R^4\) with \(\delta\rho=0\) forces \(\mathfrak J_{(1)}=0\) whenever
+\(\mathfrak J_{(1)}\) vanishes at infinity. At the constant block the Yang--Mills part of the equation of motion
+vanishes identically. Only the totally antisymmetric part \(\epsilon_{\mu\nu\lambda\sigma}v^\sigma\) of a constant
+\(C_{\mu\nu\lambda}\) among the four coordinate matrices enters Equation~\eqref{eq:Smatrix}, and the cubic part of
+the equation is then proportional to \(\epsilon_{\mu\nu\lambda\sigma}\bar\Theta^{\mu\nu}v^\sigma\), whose matrix in
+\((\lambda,\sigma)\) has determinant \(16\theta_1^2\theta_2^2\neq0\). The constant block therefore solves the
+tree-level equation only if that part vanishes, and the tree-level equation about it is that of the Yang--Mills term.
+
+\emph{Balls.} Let \(\Pi\) be the plane \(x^2=0\), the slice of the half-space state, with unit normal
+\(n=\theta_1\partial_2\) for \(\bar G\), and let \(D\) be a ball of radius \(\ell\) about \(p\in\Pi\): either the
+geodesic ball of the metric that \(G\) induces on \(\Pi\), which is defined by the configuration, or a ball of
+\(\bar G\) fixed in the chart. For a first-order perturbation of a flat three-metric the change of the area of
+\(\partial D\) at fixed volume of \(D\) is
+\[
+  \delta A_G(\partial D)\big|_V
+  =-\frac{2\pi}{15}\,\ell^4R^{(1)}_\Pi(p)-\frac{\pi}{105}\,\ell^6\,\Delta R^{(1)}_\Pi(p)+O(\ell^8),
+\]
+with \(R_\Pi\) the scalar curvature of the induced metric, for both definitions. The sphere of \(\bar G\) is
+critical for the area at fixed volume, so the first-order displacement of \(\partial D\) that separates the two
+balls does not contribute (checked for generic perturbations of degree four, and zero for a perturbation generated
+by a vector field).
+By the linearised Gauss equation \(R^{(1)}_\Pi=R^{(1)}-2R^{(1)}(n,n)\), hence
+\[
+  R^{(1)}_\Pi=\Box_{\bar G}\tau-\theta_1^2\,\partial_2^2\tau-2\,\partial_1\mathfrak J^1_{(1)},
+\]
+exact and checked directly on the induced metric. On the directions with \(\delta\rho=0\),
+\[
+  \delta A_G(\partial D)\big|_V=\frac{4\pi}{15}\,\ell^4\,\partial_1\mathfrak J^1_{(1)}(p)+O(\ell^6),
+\]
+which vanishes through order \(\ell^6\) wherever \(\mathfrak J_{(1)}=0\) near \(p\), and is not zero for directions
+with \(\delta\rho=0\) that violate the linearised equation. Directions with \(\delta\rho=0\),
+\(\mathfrak J_{(1)}=0\) and a nonzero linearised Weyl tensor exist. For such \(\varpi\), polynomial of degree five,
+at three pairs \((\theta_1,\theta_2)\) and two points, the area and the volume of the geodesic balls and the
+fixed-volume combination for both definitions are unchanged at every \(\ell\). For polynomial \(\varpi\) of degree
+four with \(\delta\rho=0\) alone, at five pairs including \(\theta_1=-1\), the coefficient of \(\ell^4\) equals the
+displayed value and is not zero (exact arithmetic). With \(\delta\rho\neq0\) the terms in \(\tau\) remain, and
+directions with \(\mathfrak J_{(1)}=0\) and \(R^{(1)}_\Pi\neq0\) exist.
+
+\emph{All reflection planes.} At the constant block the scalar, connection and ghost operators act as \(\Box\) on
+every component, as recorded in the paragraph on the R\'enyi trace of the constant-\(\Theta\) state, so every
+hyperplane through \(p\) is a reflection plane of the Gaussian operators. For the hyperplane with unit normal \(n\)
+the same expansion holds with \(R^{(1)}_\Pi=R^{(1)}-2R^{(1)}(n,n)\). On \(\delta\rho=0\), where \(R^{(1)}=0\), the
+fixed-volume area changes at order \(\ell^4\) of small balls in all hyperplanes through all points therefore vanish
+if and only if \(R^{(1)}_{\mu\nu}=0\), that is, for \(\mathfrak J_{(1)}\) vanishing at infinity, if and only if
+\(\mathfrak J_{(1)}=0\).
+
+\emph{Entropy.} Take as premise that the \(\LUV^2\) term of \(S_D\) for a smooth bounded region of a reflection plane
+is the flat-cone coefficient of the paragraph on the replica cone coefficient times \(A_G(\partial D)\). This is the
+extension to bounded regions of the area formula of the paragraph on the Dirichlet-to-Neumann data, and it is not
+derived here. Then \(\delta S_D\big|_{\LUV^2}\) at fixed volume of \(D\) is that coefficient times the area change
+above. Under this premise, at first order about the constant block and on \(\delta\rho=0\), the fixed-volume
+stationarity of the \(\LUV^2\) term on small balls follows from the linearised tree-level equation, and over all
+reflection planes and points, for \(\mathfrak J_{(1)}\) vanishing at infinity, it implies that equation.
+For geodesic balls the vanishing does not use the fixed-volume
+condition, since their area and volume are both unchanged where \(\mathfrak J_{(1)}=0\); for balls fixed in the chart
+the fixed-volume combination removes the displacement of \(\partial D\). Unlike the whole plane, a closed surface
+carries no flux term: \(\int_{\partial D}\iota^*\delta\omega=0\) identically, so the boundary term of the preceding
+paragraph is absent. The area change is not a flux either, since an element of surface spanned by \(\partial_1\) and
+\(\partial_3\) has relative first-order area change \(\theta_1\theta_2\,\delta\rho\), which is zero on
+\(\delta\rho=0\) whatever \(F_{13}\). Where the tree-level equation carries a source, as for the one-loop equation of
+the paragraph on the response with the tip carried by a displacement of the background, the area term at fixed volume
+is proportional to the derivative of the source. Stationarity of \(\delta S_D\) then requires a compensating
+first-order change of the state, which is not computed here.
+
+These statements are for the Poisson limit, the Euclidean section, first order about the constant block,
+\(G^{-1}=\Theta\Theta^{\mathrm T}\) or, on \(\delta\rho=0\), a prefactor depending on \(\rho\), the Yang--Mills term
+for the tree-level equation, balls in reflection planes to the orders in \(\ell\) stated, and, for the entropy, the
+premise stated. The balls are regions of the chart of the Poisson limit, which uses Assumption~\ref{ass:dictionary};
+their identification with the diamonds of Assumption~\ref{ass:EE}, like that of \(G\) with the emergent metric, uses
+Assumption~\ref{ass:emergent-op}, and the reading of \(\Pi\) as a time slice uses Assumption~\ref{ass:lorentzian}.
+They do not derive the area premise for bounded regions or its coefficient, which depends on Problem~F. They do not
+compute edge or corner contributions of a cut of the matrix algebra, the modular Hamiltonian of a ball, the
+logarithmic and finite terms, second order, nonconstant backgrounds, Moyal corrections or the one-loop balance, and
+they do not derive Assumption~\ref{ass:EE}. Problem~B remains open and PROGRAMME CONDITIONAL.
+

@@ -1,0 +1,74 @@
+seed=5 iso=False s=0.00 k=0: dRpi=-2.664535e-14 -2dEin_nn=-2.258610e-14 rel=1.5e-01 cres=2.3e-14
+seed=5 iso=False s=0.00 k=1: dRpi=-2.176037e-14 -2dEin_nn=-2.361653e-14 rel=8.5e-02 cres=1.1e-14
+seed=5 iso=False s=0.00 k=2: dRpi=-3.019807e-14 -2dEin_nn=-3.577520e-14 rel=1.8e-01 cres=1.4e-14
+seed=5 iso=False s=0.10 k=0: dRpi=-1.178619e+01 -2dEin_nn=-1.178619e+01 rel=6.6e-15 cres=2.9e-14
+seed=5 iso=False s=0.10 k=1: dRpi= 7.027850e+01 -2dEin_nn= 7.027850e+01 rel=2.0e-16 cres=3.6e-14
+seed=5 iso=False s=0.10 k=2: dRpi=-5.183040e+01 -2dEin_nn=-5.183040e+01 rel=4.1e-16 cres=3.6e-14
+seed=5 iso=False s=0.50 k=0: dRpi=-7.636431e+01 -2dEin_nn=-7.636431e+01 rel=2.0e-15 cres=2.6e-13
+seed=5 iso=False s=0.50 k=1: dRpi= 1.398583e+02 -2dEin_nn= 1.398583e+02 rel=1.6e-15 cres=2.6e-13
+seed=5 iso=False s=0.50 k=2: dRpi=-1.133853e+02 -2dEin_nn=-1.133853e+02 rel=7.5e-16 cres=3.3e-13
+seed=5 iso=False s=1.00 k=0: dRpi=-9.223544e+01 -2dEin_nn=-9.223544e+01 rel=7.7e-16 cres=1.6e-12
+seed=5 iso=False s=1.00 k=1: dRpi= 1.495262e+02 -2dEin_nn= 1.495262e+02 rel=5.7e-16 cres=1.3e-12
+seed=5 iso=False s=1.00 k=2: dRpi=-1.182313e+02 -2dEin_nn=-1.182313e+02 rel=9.6e-16 cres=1.5e-12
+seed=5 iso=True s=0.00 k=0: dRpi=-7.105427e-15 -2dEin_nn=-5.495604e-15 rel=2.3e-01 cres=1.8e-14
+seed=5 iso=True s=0.00 k=1: dRpi= 2.664535e-15 -2dEin_nn= 1.623701e-15 rel=3.9e-01 cres=7.1e-15
+seed=5 iso=True s=0.00 k=2: dRpi=-6.217249e-15 -2dEin_nn=-5.870304e-15 rel=5.6e-02 cres=8.9e-15
+seed=5 iso=True s=0.10 k=0: dRpi= 4.059220e+01 -2dEin_nn= 4.059220e+01 rel=0.0e+00 cres=2.7e-14
+seed=5 iso=True s=0.10 k=1: dRpi= 3.775973e+00 -2dEin_nn= 3.775973e+00 rel=6.8e-15 cres=1.3e-14
+seed=5 iso=True s=0.10 k=2: dRpi=-1.484422e-01 -2dEin_nn=-1.484422e-01 rel=1.2e-14 cres=2.5e-14
+seed=5 iso=True s=0.50 k=0: dRpi= 5.148752e+01 -2dEin_nn= 5.148752e+01 rel=0.0e+00 cres=2.6e-13
+seed=5 iso=True s=0.50 k=1: dRpi=-3.526429e+01 -2dEin_nn=-3.526429e+01 rel=6.0e-16 cres=1.4e-13
+seed=5 iso=True s=0.50 k=2: dRpi= 8.139614e+01 -2dEin_nn= 8.139614e+01 rel=1.7e-16 cres=1.2e-13
+seed=5 iso=True s=1.00 k=0: dRpi= 3.484940e+01 -2dEin_nn= 3.484940e+01 rel=2.0e-16 cres=9.1e-13
+seed=5 iso=True s=1.00 k=1: dRpi=-8.378749e+01 -2dEin_nn=-8.378749e+01 rel=0.0e+00 cres=5.6e-13
+seed=5 iso=True s=1.00 k=2: dRpi= 1.543645e+02 -2dEin_nn= 1.543645e+02 rel=0.0e+00 cres=6.3e-13
+seed=8 iso=False s=0.00 k=0: dRpi= 3.463896e-14 -2dEin_nn= 3.009051e-14 rel=1.3e-01 cres=1.1e-14
+seed=8 iso=False s=0.00 k=1: dRpi= 1.820766e-14 -2dEin_nn= 1.433575e-14 rel=2.1e-01 cres=1.1e-14
+seed=8 iso=False s=0.00 k=2: dRpi= 0.000000e+00 -2dEin_nn= 2.553513e-15 rel=2.6e+285 cres=1.2e-14
+seed=8 iso=False s=0.10 k=0: dRpi= 6.375710e+01 -2dEin_nn= 6.375710e+01 rel=4.5e-16 cres=7.5e-14
+seed=8 iso=False s=0.10 k=1: dRpi=-5.675445e+01 -2dEin_nn=-5.675445e+01 rel=5.0e-16 cres=8.0e-14
+seed=8 iso=False s=0.10 k=2: dRpi=-6.477915e+01 -2dEin_nn=-6.477915e+01 rel=6.6e-16 cres=6.0e-14
+seed=8 iso=False s=0.50 k=0: dRpi= 1.686937e+01 -2dEin_nn= 1.686937e+01 rel=1.9e-15 cres=5.1e-13
+seed=8 iso=False s=0.50 k=1: dRpi= 5.616708e+01 -2dEin_nn= 5.616708e+01 rel=8.9e-16 cres=7.5e-13
+seed=8 iso=False s=0.50 k=2: dRpi=-1.065520e+02 -2dEin_nn=-1.065520e+02 rel=4.0e-16 cres=8.4e-13
+seed=8 iso=False s=1.00 k=0: dRpi= 5.383020e+01 -2dEin_nn= 5.383020e+01 rel=0.0e+00 cres=4.4e-12
+seed=8 iso=False s=1.00 k=1: dRpi= 6.923170e+01 -2dEin_nn= 6.923170e+01 rel=4.1e-16 cres=3.1e-12
+seed=8 iso=False s=1.00 k=2: dRpi=-1.008917e+02 -2dEin_nn=-1.008917e+02 rel=2.8e-16 cres=2.5e-12
+seed=8 iso=True s=0.00 k=0: dRpi= 6.883383e-15 -2dEin_nn= 6.418477e-15 rel=6.8e-02 cres=1.6e-14
+seed=8 iso=True s=0.00 k=1: dRpi=-7.605028e-15 -2dEin_nn=-7.676151e-15 rel=9.4e-03 cres=1.1e-14
+seed=8 iso=True s=0.00 k=2: dRpi= 6.661338e-15 -2dEin_nn= 6.245005e-15 rel=6.2e-02 cres=7.5e-15
+seed=8 iso=True s=0.10 k=0: dRpi= 6.972233e-01 -2dEin_nn= 6.972233e-01 rel=3.3e-15 cres=1.5e-14
+seed=8 iso=True s=0.10 k=1: dRpi=-2.192013e+01 -2dEin_nn=-2.192013e+01 rel=3.2e-16 cres=1.1e-14
+seed=8 iso=True s=0.10 k=2: dRpi=-1.203231e+01 -2dEin_nn=-1.203231e+01 rel=8.9e-16 cres=1.5e-14
+seed=8 iso=True s=0.50 k=0: dRpi= 3.320905e+01 -2dEin_nn= 3.320905e+01 rel=2.1e-16 cres=5.5e-14
+seed=8 iso=True s=0.50 k=1: dRpi=-2.753222e+01 -2dEin_nn=-2.753222e+01 rel=9.0e-16 cres=1.6e-13
+seed=8 iso=True s=0.50 k=2: dRpi=-6.231128e+01 -2dEin_nn=-6.231128e+01 rel=6.8e-16 cres=8.4e-14
+seed=8 iso=True s=1.00 k=0: dRpi= 7.416626e+01 -2dEin_nn= 7.416626e+01 rel=7.7e-16 cres=2.8e-13
+seed=8 iso=True s=1.00 k=1: dRpi=-5.831323e+01 -2dEin_nn=-5.831323e+01 rel=3.7e-16 cres=2.7e-13
+seed=8 iso=True s=1.00 k=2: dRpi=-6.073138e+01 -2dEin_nn=-6.073138e+01 rel=0.0e+00 cres=5.1e-13
+seed=21 iso=False s=0.00 k=0: dRpi=-2.930989e-14 -2dEin_nn=-2.842171e-14 rel=3.0e-02 cres=1.1e-14
+seed=21 iso=False s=0.00 k=1: dRpi= 1.776357e-15 -2dEin_nn= 2.220446e-15 rel=2.5e-01 cres=1.4e-14
+seed=21 iso=False s=0.00 k=2: dRpi=-2.042810e-14 -2dEin_nn=-2.053913e-14 rel=5.4e-03 cres=1.6e-14
+seed=21 iso=False s=0.10 k=0: dRpi= 1.250539e+02 -2dEin_nn= 1.250539e+02 rel=0.0e+00 cres=3.7e-13
+seed=21 iso=False s=0.10 k=1: dRpi=-6.785421e+01 -2dEin_nn=-6.785421e+01 rel=4.2e-16 cres=3.3e-13
+seed=21 iso=False s=0.10 k=2: dRpi=-7.777794e+01 -2dEin_nn=-7.777794e+01 rel=1.8e-16 cres=1.1e-13
+seed=21 iso=False s=0.50 k=0: dRpi= 1.444716e+02 -2dEin_nn= 1.444716e+02 rel=0.0e+00 cres=1.6e-12
+seed=21 iso=False s=0.50 k=1: dRpi=-6.885532e+01 -2dEin_nn=-6.885532e+01 rel=4.1e-16 cres=2.0e-12
+seed=21 iso=False s=0.50 k=2: dRpi=-7.522206e+01 -2dEin_nn=-7.522206e+01 rel=0.0e+00 cres=2.5e-12
+seed=21 iso=False s=1.00 k=0: dRpi= 1.409129e+02 -2dEin_nn= 1.409129e+02 rel=4.0e-16 cres=9.6e-12
+seed=21 iso=False s=1.00 k=1: dRpi=-6.057390e+01 -2dEin_nn=-6.057390e+01 rel=0.0e+00 cres=1.4e-11
+seed=21 iso=False s=1.00 k=2: dRpi=-7.021629e+01 -2dEin_nn=-7.021629e+01 rel=2.0e-16 cres=4.1e-12
+seed=21 iso=True s=0.00 k=0: dRpi=-1.332268e-15 -2dEin_nn=-1.332268e-15 rel=0.0e+00 cres=2.7e-15
+seed=21 iso=True s=0.00 k=1: dRpi=-1.776357e-15 -2dEin_nn=-2.220446e-15 rel=2.5e-01 cres=3.6e-15
+seed=21 iso=True s=0.00 k=2: dRpi=-1.776357e-15 -2dEin_nn=-1.776357e-15 rel=0.0e+00 cres=3.1e-15
+seed=21 iso=True s=0.10 k=0: dRpi= 9.393029e+00 -2dEin_nn= 9.393029e+00 rel=7.6e-16 cres=1.0e-14
+seed=21 iso=True s=0.10 k=1: dRpi= 5.379989e+00 -2dEin_nn= 5.379989e+00 rel=3.3e-16 cres=4.0e-15
+seed=21 iso=True s=0.10 k=2: dRpi=-6.075178e+00 -2dEin_nn=-6.075178e+00 rel=1.5e-16 cres=4.7e-15
+seed=21 iso=True s=0.50 k=0: dRpi= 2.016829e+01 -2dEin_nn= 2.016829e+01 rel=1.8e-16 cres=1.7e-14
+seed=21 iso=True s=0.50 k=1: dRpi= 3.134432e+01 -2dEin_nn= 3.134432e+01 rel=4.5e-16 cres=4.5e-14
+seed=21 iso=True s=0.50 k=2: dRpi=-2.116033e+01 -2dEin_nn=-2.116033e+01 rel=0.0e+00 cres=4.8e-14
+seed=21 iso=True s=1.00 k=0: dRpi= 1.073951e+01 -2dEin_nn= 1.073951e+01 rel=8.3e-16 cres=1.8e-13
+seed=21 iso=True s=1.00 k=1: dRpi= 2.446471e+01 -2dEin_nn= 2.446471e+01 rel=8.7e-16 cres=1.4e-13
+seed=21 iso=True s=1.00 k=2: dRpi=-2.461764e+01 -2dEin_nn=-2.461764e+01 rel=2.9e-16 cres=1.1e-13
+SUMMARY nonconstant cases: 54, min|dRpi| = 1.484e-01, max Gauss rel = 1.2e-14
+SUMMARY constant-block controls: 18, max|dRpi| = 3.5e-14

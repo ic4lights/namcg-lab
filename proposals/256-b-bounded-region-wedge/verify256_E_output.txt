@@ -1,0 +1,44 @@
+== Part E
+PASS E1 theta=(1,1): off-shell example has drho = 0 identically (class dim 245)
+PASS E1 theta=(1,1) p=(0, 0, 0, 0): dA|_V ell^4 coeff = -(2pi/15)*2 th1 d1 J2(p) = -64*pi/45
+PASS E1 theta=(1,1) p=(1/2, -1/3, 1, 2/5): dA|_V ell^4 coeff = -(2pi/15)*2 th1 d1 J2(p) = -1291*pi/225
+PASS E1 tooth theta=(1,1): off-shell drho=0 direction with nonzero fixed-volume area change
+PASS E1 theta=(1,2): off-shell example has drho = 0 identically (class dim 245)
+PASS E1 theta=(1,2) p=(0, 0, 0, 0): dA|_V ell^4 coeff = -(2pi/15)*2 th1 d1 J2(p) = -112*pi/45
+PASS E1 theta=(1,2) p=(1/2, -1/3, 1, 2/5): dA|_V ell^4 coeff = -(2pi/15)*2 th1 d1 J2(p) = -4622*pi/225
+PASS E1 tooth theta=(1,2): off-shell drho=0 direction with nonzero fixed-volume area change
+PASS E1 theta=(2/3,5/2): off-shell example has drho = 0 identically (class dim 245)
+PASS E1 theta=(2/3,5/2) p=(0, 0, 0, 0): dA|_V ell^4 coeff = -(2pi/15)*2 th1 d1 J2(p) = -28*pi/27
+PASS E1 theta=(2/3,5/2) p=(1/2, -1/3, 1, 2/5): dA|_V ell^4 coeff = -(2pi/15)*2 th1 d1 J2(p) = -8192*pi/405
+PASS E1 tooth theta=(2/3,5/2): off-shell drho=0 direction with nonzero fixed-volume area change
+PASS E1 theta=(3,1/7): off-shell example has drho = 0 identically (class dim 245)
+PASS E1 theta=(3,1/7) p=(0, 0, 0, 0): dA|_V ell^4 coeff = -(2pi/15)*2 th1 d1 J2(p) = -1504*pi/735
+PASS E1 theta=(3,1/7) p=(1/2, -1/3, 1, 2/5): dA|_V ell^4 coeff = -(2pi/15)*2 th1 d1 J2(p) = -2237*pi/1225
+PASS E1 tooth theta=(3,1/7): off-shell drho=0 direction with nonzero fixed-volume area change
+PASS E1 theta=(-1,2): off-shell example has drho = 0 identically (class dim 245)
+PASS E1 theta=(-1,2) p=(0, 0, 0, 0): dA|_V ell^4 coeff = -(2pi/15)*2 th1 d1 J2(p) = -176*pi/45
+PASS E1 theta=(-1,2) p=(1/2, -1/3, 1, 2/5): dA|_V ell^4 coeff = -(2pi/15)*2 th1 d1 J2(p) = 3538*pi/225
+PASS E1 tooth theta=(-1,2): off-shell drho=0 direction with nonzero fixed-volume area change
+PASS E2 theta=(1,1): on-shell (J=0) drho=0 polynomial class, dim 324
+PASS E2 linearised Ricci of G vanishes on this element
+PASS E2 element has nonzero linearised Riemann (= Weyl): not pure gauge, not conformal
+PASS E2 theta=(1,1) p=(0, 0, 0, 0): dA|_V, dA_geo, dV_geo vanish identically in ell (exact polynomial, degree-4 h)
+PASS E2 tooth theta=(1,1) p=(0, 0, 0, 0): the chart-ball area alone does change (gauge part)
+PASS E2 theta=(1,1) p=(1/2, -1/3, 1, 2/5): dA|_V, dA_geo, dV_geo vanish identically in ell (exact polynomial, degree-4 h)
+PASS E2 tooth theta=(1,1) p=(1/2, -1/3, 1, 2/5): the chart-ball area alone does change (gauge part)
+PASS E2 theta=(1,2): on-shell (J=0) drho=0 polynomial class, dim 324
+PASS E2 linearised Ricci of G vanishes on this element
+PASS E2 element has nonzero linearised Riemann (= Weyl): not pure gauge, not conformal
+PASS E2 theta=(1,2) p=(0, 0, 0, 0): dA|_V, dA_geo, dV_geo vanish identically in ell (exact polynomial, degree-4 h)
+PASS E2 tooth theta=(1,2) p=(0, 0, 0, 0): the chart-ball area alone does change (gauge part)
+PASS E2 theta=(1,2) p=(1/2, -1/3, 1, 2/5): dA|_V, dA_geo, dV_geo vanish identically in ell (exact polynomial, degree-4 h)
+PASS E2 tooth theta=(1,2) p=(1/2, -1/3, 1, 2/5): the chart-ball area alone does change (gauge part)
+PASS E2 theta=(2/3,5/2): on-shell (J=0) drho=0 polynomial class, dim 324
+PASS E2 linearised Ricci of G vanishes on this element
+PASS E2 element has nonzero linearised Riemann (= Weyl): not pure gauge, not conformal
+PASS E2 theta=(2/3,5/2) p=(0, 0, 0, 0): dA|_V, dA_geo, dV_geo vanish identically in ell (exact polynomial, degree-4 h)
+PASS E2 tooth theta=(2/3,5/2) p=(0, 0, 0, 0): the chart-ball area alone does change (gauge part)
+PASS E2 theta=(2/3,5/2) p=(1/2, -1/3, 1, 2/5): dA|_V, dA_geo, dV_geo vanish identically in ell (exact polynomial, degree-4 h)
+PASS E2 tooth theta=(2/3,5/2) p=(1/2, -1/3, 1, 2/5): the chart-ball area alone does change (gauge part)
+PASS E3 tooth: J = 0 with drho != 0 admits R3 = box tau - th1^2 d2^2 tau != 0 (the drho = 0 hypothesis is needed)
+ALL REQUESTED PARTS PASS

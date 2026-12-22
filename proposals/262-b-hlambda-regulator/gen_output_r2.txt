@@ -1,0 +1,65 @@
+PRE   appH sha1 d640b42b36822b3ae781e6cddc87a0b2e0d53c1e  1485028 B
+PRE   bib  sha1 184f5bf78fc2629cce5652ed874ceb6d59ee7423  43674 B
+anchor unique at PRE L3285, preceded by the item-261 paragraph (PRE L3219)
+[E2] bib guards
+bib guards: CLEAN
+BCTRL-FIRED bib-non-ascii
+BCTRL-FIRED bib-bare-lf
+BCTRL-FIRED bib-trailing-ws
+BCTRL-FIRED bib-end
+BCTRL-FIRED bib-key
+BCTRL-FIRED bib-brace
+BIB   PRE sha1 184f5bf78fc2629cce5652ed874ceb6d59ee7423 43674 B -> POST sha1 4f0008831b07f7c1277f0dd8a5c8a44b17698ada 44044 B
+labels verified: eq:LUV-def eq:s-limits ass:EE ass:emergent-op ass:lorentzian ass:dictionary
+derived quotes: {'NUMRATIO': '0.4594', 'NUMPRED': '0.4624', 'NUMAREA': '0.7225', 'NUMEPCT': '1', 'NUMSPCT': '39', 'NUMI8': '0.12', 'NUMI16': '0.04', 'NUMMPCT': '4'}
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+extra guards: CLEAN
+XCTRL-FIRED backslash-survival
+XCTRL-FIRED quoted-decimals
+XCTRL-FIRED missing
+XCTRL-FIRED forbidden
+XCTRL-FIRED env-balance
+XCTRL-FIRED display-balance
+XCTRL-FIRED doubled-backslash
+XCTRL-FIRED status-count
+XCTRL-FIRED label-text
+XCTRL-FIRED ws-missing
+XCTRL-FIRED kappa-bare
+XCTRL-FIRED kappa-count
+XCTRL-FIRED ws-withdrawn#r1
+XCTRL-FIRED ws-missing#a
+XCTRL-FIRED ws-withdrawn
+POST recomputed independently by slicing: equal
+BIB POST recomputed independently: equal
+labels / Status / Priority / Completion counts unchanged: 17 / 11 / 11 / 11
+PRE   sha1 d640b42b36822b3ae781e6cddc87a0b2e0d53c1e  1485028 B
+INS   sha1 11c59211aac5b90e10d5b20b72597bddde21f379  9552 B  CRLF=101
+POST  sha1 a373d096cac373a8f8bcaadccb796261187f07da  1494580 B
+anchor PRE line 3285, POST line 3386
+payload POST lines 3285-3385
+APPH  PRE sha1 d640b42b36822b3ae781e6cddc87a0b2e0d53c1e 1485028 B -> POST sha1 a373d096cac373a8f8bcaadccb796261187f07da 1494580 B
+wrote payload_r2_crlf.tex, appH-spliced-r2.tex, namcg-spliced-r2.bib

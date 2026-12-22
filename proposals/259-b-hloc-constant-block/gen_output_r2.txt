@@ -1,0 +1,80 @@
+PRE   appH sha1 d7bb58c25fa587bd7c9a46f5735d19cff76e58ee  1460721 B
+PRE   bib  sha1 512f1c1d1c5cf7470142920e3db3db9e0f2f9619  43314 B
+anchor unique at PRE L3015, preceded by the item-258 paragraph (PRE L2912); FU-1 sentence unique at PRE L3948
+bib guards: CLEAN
+BCTRL-FIRED bib-non-ascii
+BCTRL-FIRED bib-bare-lf
+BCTRL-FIRED bib-trailing-ws
+BCTRL-FIRED bib-end
+BCTRL-FIRED bib-key
+BCTRL-FIRED bib-brace
+cite keys verified: MazzeoVertman2012 (new), Solodukhin2011 (existing)
+labels verified: ass:EE ass:emergent-op ass:lorentzian
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+[E2] kit guards on the FU-1 replacement sentence (no start/closer)
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+XCTRL-FIRED fu1-r1-wording (E2 guard rejects the r1 sentence)
+extra guards: CLEAN
+XCTRL-FIRED backslash-survival
+XCTRL-FIRED quoted-decimals
+XCTRL-FIRED missing
+XCTRL-FIRED forbidden
+XCTRL-FIRED env-balance
+XCTRL-FIRED doubled-backslash
+XCTRL-FIRED r2need
+XCTRL-FIRED r2forbid
+POST recomputed independently by slicing: equal
+labels / Status / Priority / Completion counts unchanged: 17 / 11 / 11 / 11
+PRE   sha1 b4b1625ba7786c8de0058937b6c90564cfe1c864  1461050 B
+INS   sha1 954b1e500e191e70a82f5a111e970f8da3f23eb8  9590 B  CRLF=111
+POST  sha1 dbfa6d127e668d5bc656860e80401b7c79dd1d72  1470640 B
+anchor PRE line 3015, POST line 3126
+payload POST lines 3015-3125
+FU-1: OLD 153 B -> NEW 482 B (delta +329 B); POST line 4059
+APPH  PRE sha1 d7bb58c25fa587bd7c9a46f5735d19cff76e58ee 1460721 B -> POST sha1 dbfa6d127e668d5bc656860e80401b7c79dd1d72 1470640 B
+BIB INS sha1 bc3e87c4ab468701cd6821d657f971ea6a94ae87 358 B ; BIB POST sha1 184f5bf78fc2629cce5652ed874ceb6d59ee7423 43674 B
+wrote payload_r2_crlf.tex, appH-spliced-r2.tex, namcg-spliced-r2.bib

@@ -1,0 +1,7 @@
+checked 30 quotes, 2 bounds, 10 stale tokens, 2 summary lines, 12 hashed files
+CTRL-FIRED perturbed quote  (quote missing: -22.649)
+CTRL-FIRED stale r2 figure  (stale r2 figure present: -0.8957)
+CTRL-FIRED wrong hash  (hash/size mismatch: verify253_r3.py)
+CTRL-FIRED r2 value swapped in  (quote missing: 9.78)
+CTRL-FIRED quoted value off by 1e-2 (value comparison)  (quote -22.66 != stored -22.649)
+ALL QUOTES MATCH STORED OUTPUT; controls fired (perturbed quote, stale r2 figure, wrong hash)

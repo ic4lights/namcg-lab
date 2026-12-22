@@ -1,0 +1,98 @@
+\paragraph{Locality of the \(\LUV^2\) term for bounded regions of the slice and the area premise for small balls (derivation within the class; not closure).}
+The preceding paragraph takes as premise that the \(\LUV^2\) term of \(S_D\) for a smooth bounded region of a
+reflection plane is the flat-cone coefficient times \(A_G(\partial D)\). Keep the Poisson limit, the Euclidean section,
+the Gaussian order, one loop, the bosonic sectors with \(n_D=0\), \(\alpha=1\), and the reduced density matrix of the
+paragraph on the Dirichlet-to-Neumann data, with a bounded region \(D\) of the slice \(\Pi\) with smooth boundary in
+place of the wedge: the integral over the half-space \(x^2<0\) glued to its image under \(P\), or under the reflection
+of the chart alone, or the transition matrix of \(\Psi_-\) and \(\Psi_+\). Since the Gaussian action is local in the
+chart, \(\operatorname{Tr}\rho_D^n\) is the integral over the \(n\)-sheeted cover of the doubled chart, glued
+cyclically across \(D\) and identically across the rest of \(\Pi\), branched along \(\partial D\), with every background
+field pulled back. No rotation about \(\partial D\) and no modular flow is used.
+
+\emph{Weight.} For the scalar operator \(\mathcal O_s=-\rho^{-1}\partial_\mu(\rho K^{\mu\nu}\partial_\nu\,\cdot\,)\) put
+\(\sigma=\ln(\rho/\sqrt G)\), which is \(-\ln\rho\) since \(\sqrt G=\rho^2\). Multiplication by \(e^{\sigma/2}\) is
+unitary from \(L^2(\rho\,\mathrm d^4x)\) to \(L^2(\sqrt G\,\mathrm d^4x)\), and
+\[
+  e^{\sigma/2}\,\mathcal O_s\,e^{-\sigma/2}=-\nabla_G^2+E,\qquad
+  E=\tfrac12\nabla_G^2\sigma+\tfrac14\lvert\mathrm d\sigma\rvert_G^2
+\]
+(exact): the conjugation removes the connection \(\omega=\tfrac12\mathrm d\sigma\) of the paragraph on Presentation~A
+in the Poisson limit, whose curvature vanishes, and \(E\) is the endomorphism recorded there. On the cover \(\sigma\) is
+a pulled-back function, single-valued and smooth where \(\rho\) is regular, so the conjugation acts on every cover, and
+\(\mathcal O_s\) and \(-\nabla_G^2+E\) have the same heat trace for every \(n\): the weight enters only through \(E\).
+The ghost operator is \(-\mathcal O_s\), and the connection operator has the same principal part, with its fibre
+connection and endomorphism, on an internal fibre glued without rotation.
+
+\emph{Frozen tangent cone.} Assume that the relative heat trace
+\(\operatorname{Tr}e^{-s\mathcal O}|_n-n\operatorname{Tr}e^{-s\mathcal O}|_1\) of each sector on this cover has an
+asymptotic expansion in powers of \(s^{1/2}\) from \(s^{-1}\), with coefficients that are integrals over
+\(\partial D\) of local expressions in the jets of the data at \(\partial D\), the structure of the expansion of the
+entropy for a smooth closed entangling surface in Equations~(48)--(49) of~\cite{Solodukhin2011}. Under
+\(x\mapsto\lambda x\), \(s\mapsto\lambda^2s\) the coefficient of \(s^{-1+j/2}\) is built from data of total dimension
+\(j\). At \(j=0\) the only datum is the value of \(G\) on \(\partial D\), which the doubling leaves continuous. At
+\(y\in\partial D\) the frozen model is the \(n\)-sheeted cover of \(\mathbb R^4\) with the constant metric \(G(y)\),
+branched over the tangent plane of \(\partial D\), and a linear map carries it to the flat cone of angle \(2\pi n\)
+times a plane, with area element \(\mathrm dA_G(y)\). Hence, for every smooth bounded \(D\) and every regular background,
+\[
+  \operatorname{Tr}e^{-s\mathcal O}\big|_n-n\operatorname{Tr}e^{-s\mathcal O}\big|_1
+  =\operatorname{tr}\mathbb I\;\frac1{12}\Bigl(\frac1n-n\Bigr)\frac{A_G(\partial D)}{4\pi s}+O(s^{-1/2}),
+\]
+and with one constant proper-time limit per sector
+\[
+  S_D\big|_{\LUV^2}=\frac{A_G(\partial D)}{48\pi}\sum_sw_s\operatorname{tr}\mathbb I_s\,\Lambda_{\mathrm{UV},s}^2 ,
+\]
+the coefficient of the paragraph on the replica cone coefficient. The connections, \(E\), the gradients of \(\rho\), the
+extrinsic curvature of \(\partial D\), the curvature of \(G\) and any lack of symmetry of the background about
+\(\partial D\) are data of dimension at least one and do not enter this term. For data smooth across \(\Pi\) there is no
+scalar of dimension one, the extrinsic curvature entering only through even powers, so the term in \(s^{-1/2}\) is
+absent. A part of the data odd under the reflection gives the doubled data a kink on \(\Pi\), whose normal is a
+preferred direction; a term in \(s^{-1/2}\), of order \(\LUV\) in \(S_D\) and supported on \(\partial D\), is then
+not excluded, and it is not computed here. A finite-element evaluation on the cover of a disc, for \(n=2,3\) and for
+\(\rho\) and \(G\) without any symmetry about the branch point, gives a relative trace that tends to its frozen value
+with a remainder of order \(s\); a kink \(\lvert x^2\rvert\) in the data leaves a remainder of order \(s^{1/2}\),
+linear in its strength; and the weight \(\rho=r\), singular at the branch point, gives the value \(-0.0108\) at
+\(n=2\) in place of \(-\tfrac18\), so the regularity of \(\rho\) at \(\partial D\) is used.
+
+\emph{Gauge sector.} For the region \(D\) the Gauss generator of the paragraph on locality of the coupling on the
+replica cover has a boundary term on \(\partial D\) that depends on \(\lambda|_{\partial D}\) only. If the algebra is
+taken with the electric centre, the edge sector of that paragraph contributes its unit \(-1\) through an edge operator
+with the principal symbol of the Laplacian of \(G\) restricted to \(\partial D\), whose heat trace on the closed
+surface \(\partial D\) begins with \(A_G(\partial D)/(4\pi s)\); a contact term \(Q_sR_G\) continued with its conical
+delta adds \(-(1-n)\operatorname{tr}Q_s\,A_G(\partial D)/(4\pi s)\). Each reading changes the constant that multiplies
+\(A_G(\partial D)\), not the form of the term.
+
+\emph{Proper-time limits.} If the limits depend on the configuration, the frozen model at \(y\) carries their values at
+\(y\), and the \(\LUV^2\) term is
+\[
+  \frac1{48\pi}\sum_sw_s\operatorname{tr}\mathbb I_s\int_{\partial D}\Lambda_{\mathrm{UV},s}^2\,\mathrm dA_G .
+\]
+On a ball of radius \(\ell\) about \(p\) its first variation contains
+\[
+  \tfrac{\ell^2}{12}\sum_sw_s\operatorname{tr}\mathbb I_s\,\delta\Lambda_{\mathrm{UV},s}^2(p)+O(\ell^4),
+\]
+of lower order in \(\ell\) than the area change of the preceding paragraph. The \(G\)-volume per matrix state, \((2\pi)^2\rho\), depends
+on \(\rho\) alone, and a limit that depends on \(\rho\) alone does not vary on \(\delta\rho=0\). The magnitude of
+Equation~\eqref{eq:LUV-def} depends on \(\Theta\) otherwise: with indices contracted by \(\delta\), its square changes
+at first order on \(\delta\rho=0\) about the constant block by \(2\varepsilon\,\theta_1F_{12}(\theta_1^2-\theta_2^2)\),
+and along the constant relative rescaling \(\theta_1\mapsto\theta_1(1+\varepsilon)\),
+\(\theta_2\mapsto\theta_2(1-\varepsilon)\), which keeps \(\rho\) at first order, by
+\(2\varepsilon(\theta_1^2-\theta_2^2)\). Off the isotropic locus, a limit that depends on that magnitude at fixed \(\rho\) therefore makes the
+\(\LUV^2\) term vary along a direction that solves the linearised tree-level equation and leaves the area at fixed
+volume unchanged.
+
+Under these hypotheses, with constant proper-time limits or limits that depend on \(\rho\) alone, the premise of the
+preceding paragraph holds for the replica entropy of this reduced density matrix at order \(\LUV^2\), with the local
+expansion assumed above in its place. On \(\delta\rho=0\) at first order about the constant block, the fixed-volume
+stationarity of that term on small balls of reflection planes then follows from the linearised tree-level equation and,
+over all reflection planes and points and for \(\mathfrak J_{(1)}\) vanishing at infinity, implies it. These statements
+are for the Poisson limit, the Euclidean section, the Gaussian order, one loop, the bosonic sectors with \(n_D=0\),
+\(\alpha=1\), regular backgrounds, the doubled reduced density matrix, integer \(n\) with the continuation used for the
+commutative cone, and the \(\LUV^2\) term. The region is a region of the chart of the Poisson limit, which uses
+Assumption~\ref{ass:dictionary}; its identification with a diamond of Assumption~\ref{ass:EE}, like that of \(G\) with
+the emergent metric, uses Assumption~\ref{ass:emergent-op}, and the reading of \(\Pi\) as a time slice uses
+Assumption~\ref{ass:lorentzian}. They do not prove the local expansion, do not identify this replica entropy with the
+entropy of Assumption~\ref{ass:EE}, do not construct a bounded-region subsystem of the matrix algebra, and do not
+derive the electric centre, the proper-time limits or the value of the coefficient, which depends on Problem~F. They do
+not treat Moyal corrections at the cutoff, the order-\(\LUV\) term of the odd part, the logarithmic and finite terms,
+Dirac fields or second order, and they do not derive Assumption~\ref{ass:EE}.
+Problem~B remains open and PROGRAMME CONDITIONAL.

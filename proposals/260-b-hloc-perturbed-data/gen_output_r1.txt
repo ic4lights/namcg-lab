@@ -1,0 +1,49 @@
+PRE   appH sha1 dbfa6d127e668d5bc656860e80401b7c79dd1d72  1470640 B
+PRE   bib  sha1 184f5bf78fc2629cce5652ed874ceb6d59ee7423  43674 B (unchanged by this package)
+anchor unique at PRE L3126, preceded by the item-259 paragraph (PRE L3015)
+cite key verified in live bib: MazzeoVertman2012
+labels verified: ass:EE ass:emergent-op ass:lorentzian
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+extra guards: CLEAN
+XCTRL-FIRED backslash-survival
+XCTRL-FIRED quoted-decimals
+XCTRL-FIRED missing
+XCTRL-FIRED forbidden
+XCTRL-FIRED env-balance
+XCTRL-FIRED display-balance
+XCTRL-FIRED doubled-backslash
+XCTRL-FIRED status-count
+XCTRL-FIRED label-text
+POST recomputed independently by slicing: equal
+labels / Status / Priority / Completion counts unchanged: 17 / 11 / 11 / 11
+PRE   sha1 dbfa6d127e668d5bc656860e80401b7c79dd1d72  1470640 B
+INS   sha1 698686f821c9ecfabb920515227150a5e7c31581  7902 B  CRLF=90
+POST  sha1 39470856f5f03f48e7b662c14c43e3024a45956b  1478542 B
+anchor PRE line 3126, POST line 3216
+payload POST lines 3126-3215
+APPH  PRE sha1 dbfa6d127e668d5bc656860e80401b7c79dd1d72 1470640 B -> POST sha1 39470856f5f03f48e7b662c14c43e3024a45956b 1478542 B
+wrote payload_r1_crlf.tex, appH-spliced-r1.tex

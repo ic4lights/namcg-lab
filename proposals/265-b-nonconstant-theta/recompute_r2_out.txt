@@ -1,0 +1,6 @@
+PRE  54c307bed6c549dda45b5718a149a777c1bd5cb4 1511349
+INS  480e3cbf4808454777adaead689c788f3c87f702 9219 CRLF 102 bareLF 0 CR 0 ascii True ends b'L.\r\n\r\n'
+POST 6f43d09160d8c32a2de68688978f2a1cd94162cc 1520568 == spliced file True
+BIB POST f41cd0c0461d0c7574b3d0dd38da216a6cd87629 44866 == spliced True
+src_r2 bytes 9116 CRLF 0 LF-only lines 101
+O2: payload_src_r1 == payload_r1_crlf: True CRLF 92

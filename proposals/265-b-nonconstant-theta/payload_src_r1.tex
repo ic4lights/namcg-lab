@@ -1,0 +1,92 @@
+\paragraph{The fixed-volume area change about nonconstant backgrounds: the Einstein tensor of \(G\) and the torsion source (derivation within the class; bounded obstruction; not closure).}
+The small-ball statements of the paragraphs on small balls in a reflection plane and on locality of the \(\LUV^2\)
+term are first order about the constant block. Keep the Poisson limit, the Euclidean section with \(\eta=\delta\), four
+matrix coordinates, a closed nondegenerate \(\omega=\Theta^{-1}\), \(G=\omega^{\mathrm T}\omega\), so that
+\(G^{-1}=\Theta\Theta^{\mathrm T}\), \(\rho=\lvert\operatorname{Pf}\omega\rvert\), \(V_\mu=\partial_\mu\ln\rho\), the
+tree-level current \(\mathfrak J^\nu=\rho^{-1}\partial_\mu(\rho G^{\mu\nu})\) of the paragraph on Moser variables below, and
+the coframe \(e^A{}_\mu=\omega_{\mu A}\) with the torsion \(T_{\lambda\mu\nu}\) of the paragraph on the
+connection-sector term \(X\) as a torsion invariant in Section~\ref{sec:status-F}, for which \(T^A{}_{\mu\nu}=-\partial_A\omega_{\mu\nu}\) since
+\(\omega\) is closed. Indices of \(T\) are raised with \(G\), and the repeated index \(\alpha\) in
+\(\omega_{\mu\alpha}\partial_\alpha\) is summed with \(\delta\), as for the matrix index. For every such \(\omega\), at
+every point and with no field equation imposed, the Ricci tensor of \(G\) is the symmetric part of
+\[
+  -\nabla_\mu\nabla_\nu\ln\rho+\mathfrak T_{\mu\nu}+T_{\mu\nu\lambda}\mathfrak J^\lambda
+  -\omega_{\mu\alpha}\,\partial_\alpha\bigl(\omega_{\beta\nu}\mathfrak J^\beta\bigr),
+\]
+where \(\mathfrak T_{\mu\nu}\) is the symmetric part of
+\[
+  \tfrac14T_{\mu\alpha\beta}T_\nu{}^{\alpha\beta}-\tfrac12T_{\alpha\beta\mu}T^{\alpha\beta}{}_\nu
+  -\tfrac12T_{\alpha\mu\beta}T^{\beta}{}_\nu{}^{\alpha}-T_\mu{}^{\alpha\beta}T_{\alpha\nu\beta} .
+\]
+At a point both sides are affine in the second derivatives of \(\omega\) and quadratic in its first derivatives, with
+coefficients rational in the value of \(\omega\). Every term is covariant under a constant rotation of
+\(\mathrm O(4)\) that acts on the chart and the matrix index together, and invariant under \(\omega\mapsto c\,\omega\)
+for a constant \(c\), so the value of \(\omega\) may be taken in block form with \(\theta_2=1\). In exact arithmetic
+over the rational functions of \(\theta_1\) the identity then holds on 80 directions that span the second
+derivatives, on 40 directions that span the first derivatives and on the 780 sums of two of them, which proves it
+(computer algebra); with \(\tfrac13\) in place of \(\tfrac14\), or with the sign of the last term reversed, it fails.
+About the constant block \(T\) and \(\mathfrak J\) are of first order, so \(\mathfrak T\) and the term in
+\(T\mathfrak J\) are of second order, \(-\nabla_\mu\nabla_\nu\ln\rho\) becomes
+\(\tfrac12\partial_\mu\partial_\nu\tau\), and the identity reduces to the linearised Ricci tensor of the paragraph on
+small balls in a reflection plane. For the frame of the IKKT model on a cosmological quantum space-time, an analogous
+expression of the Ricci tensor through the torsion on the shell, written as Einstein equations with an
+energy-momentum tensor quadratic in the torsion, is Equations~(5.69)--(5.73) of~\cite{Steinacker2020torsion}; the
+identity above is for the Poisson limit of the coordinate matrices of Equation~\eqref{eq:Smatrix} and holds off the
+shell.
+
+\emph{Einstein form.} Where \(\mathfrak J=0\) on an open set, the identity and its trace give
+\[
+  R_{\mu\nu}-\tfrac12G_{\mu\nu}R=\mathfrak S_{\mu\nu},\qquad
+  \mathfrak S_{\mu\nu}=-\nabla_\mu\nabla_\nu\ln\rho+\tfrac12G_{\mu\nu}\Box_G\ln\rho+\mathfrak T_{\mu\nu}
+  -\tfrac12G_{\mu\nu}G^{\alpha\beta}\mathfrak T_{\alpha\beta},
+\]
+and \(\nabla^\mu\mathfrak S_{\mu\nu}=0\) there by the contracted Bianchi identity. The tree-level equation of the
+Yang--Mills term is therefore the Einstein equation of \(G\) with the source \(\mathfrak S\), built from \(\rho\) and
+the torsion. It gives Ricci flatness to first order about the constant block on \(\delta\rho=0\), where
+\(\mathfrak S\) has no first-order part, and not in general: at random two-jets with
+\(\mathfrak J=\partial\mathfrak J=0\) at a point, \(\mathfrak S\) does not vanish there.
+
+\emph{Small balls.} Let \(\bar\omega\) solve the tree-level equation near \(p\), let \(\Pi\) be a hypersurface through
+\(p\) whose extrinsic curvature for \(\bar G\) vanishes at \(p\), for example the one swept by the geodesics of
+\(\bar G\) tangent to it at \(p\), with unit normal \(n\), and let \(D\subset\Pi\) be a geodesic ball of radius \(\ell\)
+about \(p\). The expansions of the volume and the area of small geodesic balls of a three-metric hold about every smooth
+background, so at first order the area change at fixed volume is
+\(-\tfrac{2\pi}{15}\ell^4\delta R_\Pi(p)+O(\ell^6)\), and by the Gauss equation, whose extrinsic terms are quadratic and
+have no first-order part at \(p\),
+\[
+  \delta A_G(\partial D)\big|_V=\frac{4\pi}{15}\,\ell^4\,
+  \delta\bigl[(R_{\mu\nu}-\tfrac12G_{\mu\nu}R)\,n^\mu n^\nu\bigr](p)+O(\ell^6).
+\]
+On the directions with \(\delta\rho=0\) that solve the linearised tree-level equation near \(p\) the bracket is
+\(\delta[\mathfrak S_{\mu\nu}n^\mu n^\nu](p)\). There \(\delta(\nabla_\mu\nabla_\nu\ln\rho)\) is
+\(-\delta\Gamma^\lambda_{\mu\nu}V_\lambda\), so every term of the change carries a factor \(V\), \(\nabla V\) or
+\(T\) of the background: it vanishes at the constant block, where the statement of the paragraph on small balls in a
+reflection plane is recovered, and it does not vanish in general. At exact rational two-jets of \(\bar\omega\) with
+\(\mathfrak J=\partial\mathfrak J=0\) at \(p\) and with zero extrinsic curvature of the slice \(x^2=0\) at \(p\), on
+first-order directions computed in floating point with \(\delta\rho\) vanishing to second order and \(\delta\mathfrak J\) to first order at
+\(p\), the curvature \(\delta R_\Pi(p)\) of the slice equals \(-2\,\delta[\mathfrak S_{\mu\nu}n^\mu n^\nu](p)\) and
+is not zero, while it vanishes for the constant block. Over all such hypersurfaces through all points, the
+fixed-volume area changes at order \(\ell^4\) therefore vanish on these directions if and only if
+\(\delta\mathfrak S=0\), which the linearised tree-level equation does not imply.
+
+\emph{Entropy.} With the local expansion of the paragraph on locality of the \(\LUV^2\) term for this background and
+constant proper-time limits, the \(\LUV^2\) term of \(S_D\) is the coefficient of \(A_G(\partial D)\) recorded there
+times \(A_G(\partial D)\), and its first-order change at fixed volume on these balls is that coefficient times
+\(\tfrac{4\pi}{15}\ell^4\,\delta[\mathfrak S_{\mu\nu}n^\mu n^\nu](p)\). About a nonconstant solution of the tree-level
+equation the \(\LUV^2\) term is therefore not stationary on the directions with \(\delta\rho=0\) that solve the
+linearised equation. Its change has the form of a first-order energy density at \(p\) weighted by
+\(\tfrac{4\pi}{15}\ell^4\), the integral of \((\ell^2-r^2)/(2\ell)\) over a flat ball of radius \(\ell\).
+Stationarity of \(\delta S_D\) on these directions requires the other terms of \(\delta S_D\) to supply minus that
+change at order \(\ell^4\); no such term is computed here.
+
+These statements are for the Poisson limit, the Euclidean section with \(\eta=\delta\), four matrix coordinates, the
+Yang--Mills term for the tree-level equation, backgrounds that solve it near \(p\), first order about them, geodesic
+balls in hypersurfaces with vanishing extrinsic curvature at \(p\) to order \(\ell^4\), and, for the entropy, the local
+expansion and the proper-time limits stated. The balls are regions of the chart of the Poisson limit, which uses
+Assumption~\ref{ass:dictionary}; their identification with the diamonds of Assumption~\ref{ass:EE}, like that of \(G\)
+with the emergent metric, uses Assumption~\ref{ass:emergent-op}, and the reading of \(\Pi\) as a time slice uses
+Assumption~\ref{ass:lorentzian}. They do not prove the local expansion about nonconstant backgrounds, do not compute a
+term of the state, the cover \(w\) for nonconstant \(\Theta\) or a bounded-region subsystem of the matrix algebra for
+nonconstant \(\Theta\), and do not treat the Lorentzian signature, the order-\(\LUV\), logarithmic and finite terms or
+second order; they do not derive Assumption~\ref{ass:EE}. Problem~B remains open and PROGRAMME CONDITIONAL.
+

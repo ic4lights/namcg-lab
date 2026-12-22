@@ -1,0 +1,20 @@
+== Part C: all sectors |l| <= 40 at moderate t; K-independence; n=1 block; scale deformation
+PASS C1 gA n=1 block (M=3000): first-order response vanishes, |.| < 1e-9 at t<=80 and < 1e-6 at t=320 (truncation edge) [ 4.03e-16  3.80e-16  8.88e-16 -1.93e-16]
+CTRL C1 teeth gA: individual sectors of the n=1 block respond (|l=0 part| > 1e-3 at t=5) FIRED -0.0371
+PASS C1 gB n=1 block (M=3000): first-order response vanishes, |.| < 1e-9 at t<=80 and < 1e-6 at t=320 (truncation edge) [-5.30e-11  8.58e-15  1.55e-14 -1.61e-14]
+CTRL C1 teeth gB: individual sectors of the n=1 block respond (|l=0 part| > 1e-3 at t=5) FIRED -0.2850
+PASS C2 n=2 (0,1) gB: |l|<=40 response independent of the sites kept (1500 vs 3000): change < 1e-9 at t<=80, < 1e-6 at t=320; no ln K tot(3000)=[ 0.05001 -0.01278 -0.02517 -0.02034] |diff|=[1.88e-15 1.23e-14 2.00e-14 6.15e-08]
+PASS C3 n=2 (0,1) gB: sectors 4<=|l|<=40 contribute < 2e-3 at t>=80 and decrease high=[5.68521e-01 4.16877e-02 9.59221e-04 1.07446e-05]
+PASS C2 n=3 (0,1) gB: |l|<=40 response independent of the sites kept (1500 vs 3000): change < 1e-9 at t<=80, < 1e-6 at t=320; no ln K tot(3000)=[ 0.03698 -0.00606 -0.01303 -0.00962] |diff|=[4.02e-15 6.98e-15 9.51e-15 8.27e-08]
+PASS C3 n=3 (0,1) gB: sectors 4<=|l|<=40 contribute < 2e-3 at t>=80 and decrease high=[5.71146e-01 3.99261e-02 7.88009e-04 6.92691e-06]
+PASS C2 n=3 (1,2) gB: |l|<=40 response independent of the sites kept (1500 vs 3000): change < 1e-9 at t<=80, < 1e-6 at t=320; no ln K tot(3000)=[ 0.10562  0.00322 -0.01099 -0.00699] |diff|=[6.22e-15 4.04e-15 1.76e-14 7.56e-08]
+PASS C3 n=3 (1,2) gB: sectors 4<=|l|<=40 contribute < 2e-3 at t>=80 and decrease high=[5.70370e-01 3.98982e-02 7.87801e-04 6.92564e-06]
+PASS C4 n=2 per-column first-order response decreases in magnitude from t=80 to 320 [ 0.10513 -0.00752 -0.02657 -0.02103]
+PASS C4 n=3 per-column first-order response decreases in magnitude from t=80 to 320 [ 0.2082  -0.00777 -0.04411 -0.03573]
+PASS C5 n=2 (0,1) pull-back of the rescaling g = Phi_0 gives dK = K exactly (response = t d/dt H) 
+PASS C5 n=3 (1,2) pull-back of the rescaling g = Phi_0 gives dK = K exactly (response = t d/dt H) 
+CTRL C5 teeth: rescaling one side only is not proportional to K FIRED 
+runtime 244 s
+SUMMARY part C: 12 PASS, 0 FAIL, 3 controls fired
+ALL 255 PART C CHECKS PASSED
+rc=0

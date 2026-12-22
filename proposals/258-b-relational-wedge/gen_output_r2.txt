@@ -1,0 +1,56 @@
+PRE   appH sha1 b06c801a20df0400a88c6faff418020fa58f65dc  1451393 B
+PRE   bib  sha1 79a2d7dcac7824fde02fadbddb06d0afc9c9e68c  42924 B
+anchor unique at PRE L2912; directly preceded by the item-257 paragraph (PRE L2806)
+bib guards: CLEAN
+BCTRL-FIRED bib-non-ascii
+BCTRL-FIRED bib-bare-lf
+BCTRL-FIRED bib-trailing-ws
+BCTRL-FIRED bib-end
+BCTRL-FIRED bib-key
+BCTRL-FIRED bib-brace
+cite keys verified: FlissFrenkelHartnollSoni2025 (existing), KarczmarekSabellaGarnier2014 (new)
+labels verified: ass:EE ass:dictionary ass:emergent-op ass:lorentzian eq:LUV-def sec:ch6-modular sec:status-A
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+extra guards: CLEAN
+XCTRL-FIRED backslash-survival
+XCTRL-FIRED quoted-decimals
+XCTRL-FIRED missing
+XCTRL-FIRED forbidden
+XCTRL-FIRED stale
+XCTRL-FIRED stale-realises
+XCTRL-FIRED r2need
+XCTRL-FIRED env-balance
+POST recomputed independently by slicing: equal
+labels / Status / Priority / Completion counts unchanged: 17 / 11 / 11 / 11
+PRE   sha1 b06c801a20df0400a88c6faff418020fa58f65dc  1451393 B
+INS   sha1 246e163bff785f33fe6067e80aa449ccfbce0586  9328 B  CRLF=103
+POST  sha1 d7bb58c25fa587bd7c9a46f5735d19cff76e58ee  1460721 B
+anchor PRE line 2912, POST line 3015
+payload POST lines 2912-3014
+BIB POST equals the review-r1-accepted value
+BIB INS sha1 60ecc30853f7f0026807b06093b13915ae5b7e6b 388 B ; BIB POST sha1 512f1c1d1c5cf7470142920e3db3db9e0f2f9619 43314 B
+wrote payload_r2_crlf.tex, appH-spliced-r2.tex, bib-insert-r2-crlf.bib, namcg-spliced-r2.bib

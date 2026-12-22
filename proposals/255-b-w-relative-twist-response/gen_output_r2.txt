@@ -1,0 +1,52 @@
+PRE   sha1 4346586cce850c3db2e9ca5bae728066a064f5ce  1423305 B
+anchor unique at PRE L2603; directly preceded by the item-254 paragraph (PRE L2519)
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL backslash-survival FIRED (\rho -> CR+ho corruption detected)
+CTRL backslash-survival FIRED (\theta -> TAB+heta corruption detected)
+CTRL backslash-survival FIRED (\varpi -> VT+arpi corruption detected)
+CTRL label-words FIRED on injected "Status: OPEN"
+CTRL single-PROGRAMME FIRED on injected duplicate
+CTRL no-label/no-cite FIRED on injected \label{x}
+CTRL display-balance FIRED on injected unclosed \[ (3 displays)
+CTRL inline-split FIRED on injected line break inside \(...\)
+CTRL source-line-length FIRED on injected 130-byte line; longest body line = 120
+CTRL scope-forbidden FIRED on injected ' stationarity is derived'
+CTRL scope-forbidden FIRED on injected ' this derives Assumption~X'
+CTRL scope-forbidden FIRED on injected ' selects the fixed-volume class'
+CTRL scope-forbidden FIRED on injected ' so it realises \\(\\operatorname{Tr}\\rho_D^n\\) of the deformed state'
+CTRL required-scope FIRED on altered "selects no fixed-volume class"; 7 required phrases present
+CTRL review-wording FIRED on deletion of each of the 15 F1-F5 phrases
+CTRL review-wording FIRED on re-injection of each of the 10 replaced r1 phrases
+quoted numeric tokens in payload: 1500 20 2\times10^5 320 3\times10^3 3\times10^4 40
+CTRL decimal guard FIRED on injected 0.5
+CTRL numeric-token pin FIRED on injected t<=640
+PRE   sha1 4346586cce850c3db2e9ca5bae728066a064f5ce  1423305 B
+INS   sha1 5f8280b28e1b14d3881bf60638f3fa0582e7014b  9292 B  CRLF=102
+POST  sha1 880697581c5247a78c67c0dae838c3fc061cb2df  1432597 B
+anchor PRE line 2603, POST line 2705
+payload POST lines 2603-2704
+payload starts at POST L2603; anchor moves to POST L2705
+GENERATOR DONE

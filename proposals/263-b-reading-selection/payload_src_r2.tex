@@ -1,0 +1,95 @@
+\paragraph{The transition-matrix reading at first order: genuine states with its replica data, and selection by the rotation that exchanges the half-spaces (derivation within the class; not closure).}
+The paragraph on locality of the \(\LUV^2\) term for bounded regions of the slice defines \(\rho_D\) in three
+readings, and the paragraph on the relative heat trace at the constant block finds, at first order, an order-\(\LUV\)
+term on small balls for the two readings with the doubled data of one half-space that changes sign when \(H_-\) is
+replaced by \(H_+\), and none for the mean of the two states or for the transition matrix of \(\Psi_-\) and
+\(\Psi_+\); the paragraph on the reduced density matrix along directions that break the reflection of the slice below
+records the same mean on radial block backgrounds. Which reading is the entropy of a state is not decided there.
+Keep the constant block and first order about it, the Gaussian order, one loop, the bosonic sectors with \(n_D=0\),
+\(\alpha=1\), the Euclidean section, the slice \(\Pi=\{x^2=0\}\) and integer \(n\) with the continuation used for the
+commutative cone. With \(\Psi_\mp\) the Gaussian integrals over \(H_\mp\), as functionals of the fields on \(\Pi\),
+the transition matrix is
+\[
+  \tau_D=\frac{\operatorname{Tr}_{\bar D}\lvert\Psi_-\rangle\langle\Psi_+\rvert}{\langle\Psi_+|\Psi_-\rangle},
+\]
+and its replica quantity at \(n=1\) is the pseudo-entropy of~\cite{Mollabashi2021}.
+
+\emph{First order.} Write \(\Psi_\mp=\Psi_0+\varepsilon\dot\Psi_\mp+O(\varepsilon^2)\), with \(\Psi_0\) normalised,
+\(\rho_0=\operatorname{Tr}_{\bar D}\lvert\Psi_0\rangle\langle\Psi_0\rvert\) faithful, \(\rho_\mp\) the normalised
+reduced states of \(\Psi_\mp\), \(A_n=n\bigl(\rho_0^{\,n-1}/\operatorname{Tr}\rho_0^{\,n}-1\bigr)\otimes\mathbb I\) for
+\(n\ge2\) and \(A_1=\bigl(-\ln\rho_0-S(\rho_0)\bigr)\otimes\mathbb I\) for the entropy. Since \(\tau_D\) has unit trace,
+\(\partial_\varepsilon S(\tau_D)=-\operatorname{Tr}(\partial_\varepsilon\tau_D\ln\rho_0)\), and at \(\varepsilon=0\)
+\[
+  \partial_\varepsilon\mathcal R_n(\tau_D)
+  =\langle\Psi_0|A_n|\dot\Psi_-\rangle+\langle\dot\Psi_+|A_n|\Psi_0\rangle,\qquad
+  \partial_\varepsilon\mathcal R_n(\rho_\mp)=2\operatorname{Re}\langle\Psi_0|A_n|\dot\Psi_\mp\rangle
+\]
+(exact), with \(\mathcal R_n=\ln\operatorname{Tr}(\cdot)^n\) for \(n\ge2\) and \(\mathcal R_1=S\). The transition
+matrix therefore carries the mean of the two states plus
+\[
+  \mathrm i\,\operatorname{Im}\bigl(\langle\Psi_0|A_n|\dot\Psi_-\rangle-\langle\Psi_0|A_n|\dot\Psi_+\rangle\bigr),
+\]
+the first-law-like relation of~\cite{Mollabashi2021} with its imaginary part. On the Euclidean section the Gaussian action
+is real, so in the field representation \(\Psi_\mp\), \(\dot\Psi_\mp\) and the kernel of \(\rho_0\) are real and that
+part vanishes. The mean is also the first-order data of two density matrices: the reduced state of the superposition
+\((\Psi_-+\Psi_+)/\lVert\Psi_-+\Psi_+\rVert\) and the mixture \(\tfrac12(\rho_-+\rho_+)\). In the scalar sectors,
+where \(P\) and the reflection of the chart act trivially on the fields at \(\Pi\), \(\dot\Psi_+\) for the data \(c\)
+is \(\dot\Psi_-\) for the reflected data, so \(\tfrac12(\dot\Psi_-+\dot\Psi_+)\) is \(\dot\Psi_-\) for the part
+\(c_{\mathrm{even}}\) of \(c\) even under the reflection: at first order the replica data of \(\tau_D\), at every \(n\)
+and every order in the cutoff, are those of the reduced density matrix of the state prepared by either half-space for
+\(c_{\mathrm{even}}\), whose action is invariant under the reflection. In the connection sector the equality with the
+mean is that of the cover isometry recorded above, and that the doubled integrals are density matrices is the input
+of the paragraph on the conjugate of the half-space state below.
+
+\emph{Selection.} For \(p\in\Pi\) let \(R\) be the rotation by \(\pi\) of the \((x^1,x^2)\) plane about the plane
+through \(p\) orthogonal to it, acting on the chart and on the matrix index together. It preserves \(\Theta^{12}\),
+\(\Theta^{34}\) and the orientation, so, unlike the reflections of the slice excluded in the paragraph on the
+conjugate of the half-space state, it is induced by an automorphism of the Weyl algebra, and it is a symmetry of the
+Gaussian operators of the Yang--Mills term of Equation~\eqref{eq:Smatrix}, to which the action reduces at the
+constant block. It maps \(\Pi\) to itself, exchanges \(H_-\) and \(H_+\), commutes with \(P\), \(P_\ast\) and the
+reflection of the chart, and maps \(1_D(J_1,J_3,J_4)\) to \(1_{RD}(J_1,J_3,J_4)\). For a pairing \(r\) among these
+three let \(F_{r,\mp}[c,D]\) be the first-order replica data of the reading doubled from \(H_\mp\) with \(r\), and
+\(F_\tau[c,D]\) those of \(\tau_D\). Then
+\[
+  F_{r,+}[c,D]=F_{r,-}[Rc,RD],\qquad F_\tau[Rc,RD]=F_\tau[c,D],\qquad F_{r,-}+F_{r,+}=2F_\tau .
+\]
+Call an assignment \((c,D)\mapsto\rho_D[c]\) covariant if the state for \((Rc,RD)\) is the image under \(R\) of the
+state for \((c,D)\); this holds for every assignment defined by a rule invariant under \(R\), and fails for a fixed
+choice of one half-space. Let a covariant assignment have first-order replica data
+\(\sum_r(w_{r,-}F_{r,-}+w_{r,+}F_{r,+})\), with weights that depend neither on \(c\) nor on \(D\) and sum to \(1\).
+The difference
+\(\Omega=\sum_r(w_{r,-}-w_{r,+})(F_{r,-}-F_\tau)\) from \(F_\tau\) obeys \(\Omega[Rc,RD]=-\Omega[c,D]\), and
+covariance gives \(\Omega[Rc,RD]=\Omega[c,D]\), so \(\Omega=0\): the data are those of \(\tau_D\).
+For weights that depend on \(D\) the same argument applies to regions with \(RD=D\), such as balls about \(p\).
+A reading with the doubled data of one half-space has \(\Omega=F_{r,-}-F_\tau\),
+which on a ball about \(p\), with the constant proper-time limits used there, contains the order-\(\LUV\) term recorded above
+and is not zero along the directions recorded there, so no covariant assignment has its data.
+The superposition, the mixture and, in the scalar sectors, the state for \(c_{\mathrm{even}}\) are covariant and have
+the data of \(\tau_D\). For these data the first-order variation on small balls has no term of order \(\LUV\), and its
+\(\LUV^2\) term is that of the paragraph on locality of the \(\LUV^2\) term.
+
+\emph{Beyond first order.} \(\tau_D\) is not shown to be a positive operator, and a transition matrix of this kind
+need not be one. For two Gaussian modes, one in \(D\) and one outside, with \(\Psi_+\) obtained from \(\Psi_-\) by
+reversing the sign of the outer mode, the kernel of the transition matrix is
+\(\exp\bigl(-\tfrac12q(x^2+x'^2)-bxx'\bigr)\) with \(b>0\) of second order in the coupling of the two modes, so it
+has negative eigenvalues and a non-real pseudo-entropy. The difference between the pseudo-entropy and the
+mean is of second order and its sign is not fixed in general~\cite{Mollabashi2021}. Arguments that use positivity
+beyond first order, such as the nonnegativity of the relative entropy in the paragraph on stationarity of the tensor
+block, apply to the covariant density matrices above and not to \(\tau_D\). The first-order identities and the
+covariance relations were checked on a two-dimensional Euclidean lattice for a real scalar with data without
+reflection symmetry, and the first-order formula, with its imaginary part, on random finite-dimensional states.
+
+These statements are for the constant block and first order about it, the Gaussian order, one loop, the bosonic
+sectors with \(n_D=0\), \(\alpha=1\), the Euclidean section, the slice \(x^2=0\) and the three readings; the formula
+of the first order is exact for finite-dimensional regularisations and is used for the replica data. Covariance is a
+condition on the assignment, not derived from Equation~\eqref{eq:Smatrix}, and the selection is among assignments
+whose first-order data are combinations of the readings with fixed weights. It uses that the Euclidean section
+carries no orientation of the normal of \(\Pi\); a state prepared by the data of the past of \(\Pi\) in a reading
+under Assumption~\ref{ass:lorentzian} is not covered and belongs to Problem~E. The region is a region of the joint
+spectrum of the \(J_\mu\), and its identification with a diamond of Assumption~\ref{ass:EE}, like that of \(G\)
+with the emergent metric, uses Assumption~\ref{ass:emergent-op}. These statements do not show that the vacuum of
+Assumption~\ref{ass:EE} is one of the states above, do not remove the order-\(\LUV\) term from the readings with the
+doubled data of one half-space, do not treat second order, Dirac fields, nonconstant backgrounds, Moyal corrections or
+the proper-time limits, and do not establish fixed-volume stationarity of the tensor block or derive
+Assumption~\ref{ass:EE}. Problem~B remains open and PROGRAMME CONDITIONAL.
+

@@ -1,0 +1,22 @@
+== Part A: exact Laguerre anchors for the threshold mechanism
+PASS A1 alpha=0.00 tip potential: response = -t (1+t)^(-1-alpha) exactly num [-0.909091 -0.990099 -0.999001] exact [-0.909091 -0.990099 -0.999001]
+CTRL A1 teeth: alpha=0 (untwisted, l=0) tip potential leaves a constant: |R(1000)| > 0.99 FIRED -0.99900
+PASS A1 alpha=0.25 tip potential: response = -t (1+t)^(-1-alpha) exactly num [-0.499182 -0.312319 -0.177606] exact [-0.499182 -0.312319 -0.177606]
+PASS A1 alpha=0.25 decays as t^-alpha: t^alpha R(t) -> -1 (t=1000 within 1%) -0.99875
+PASS A1 alpha=0.50 tip potential: response = -t (1+t)^(-1-alpha) exactly num [-0.274101 -0.098519 -0.031575] exact [-0.274101 -0.098519 -0.031575]
+PASS A1 alpha=0.50 decays as t^-alpha: t^alpha R(t) -> -1 (t=1000 within 1%) -0.99850
+PASS A1 alpha=0.75 tip potential: response = -t (1+t)^(-1-alpha) exactly num [-0.150509 -0.031077 -0.005614] exact [-0.150509 -0.031077 -0.005614]
+PASS A1 alpha=0.75 decays as t^-alpha: t^alpha R(t) -> -1 (t=1000 within 1%) -0.99825
+PASS A2 conductance perturbation annihilates the constant vector (V 1 = 0) 
+PASS A2 alpha=0 adjoint perturbation: response = -2 t/(1+t)^3 exactly (no constant) num [-1.50262950e-02 -1.94118030e-04 -1.99401198e-06] exact [-1.50262960e-02 -1.94118030e-04 -1.99401198e-06]
+PASS A3 n=2 s=1 block (0,s) l=0 = Laguerre(a) - (a/2)|0><0| (a=0.500) 
+PASS A3 n=3 s=1 block (0,s) l=0 = Laguerre(a) - (a/2)|0><0| (a=0.333) 
+PASS A3 n=3 s=2 block (0,s) l=0 = Laguerre(a) - (a/2)|0><0| (a=0.667) 
+PASS A3 n=4 s=1 block (0,s) l=0 = Laguerre(a) - (a/2)|0><0| (a=0.250) 
+PASS A3 n=4 s=3 block (0,s) l=0 = Laguerre(a) - (a/2)|0><0| (a=0.750) 
+PASS A4 a=0.250 Laguerre minus a/2 at tip: |t^a R + 4| shrinks per decade by 10^-a within 20% (subleading lambda^2a) t^a R = -2.9694, -3.3809; deviation ratio 0.6007 vs 0.5623
+PASS A4 a=0.500 Laguerre minus a/2 at tip: t^a R(t) -> -4 (t=1e4 within 3%; moving towards -4) t^a R = -3.9521, -3.9951
+PASS A4 a=0.667 Laguerre minus a/2 at tip: t^a R(t) -> -4 (t=1e4 within 3%; moving towards -4) t^a R = -4.0914, -4.0257
+runtime 12 s
+SUMMARY part A: 17 PASS, 0 FAIL, 1 controls fired
+ALL 255 PART A CHECKS PASSED

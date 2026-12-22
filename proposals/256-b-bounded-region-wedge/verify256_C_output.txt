@@ -1,0 +1,7 @@
+== Part C
+PASS C1 u(x)J + J(x)u = 0 with u_1 = 1 forces J = 0
+PASS C1 u(x)J + J(x)u = 0 with u_2 = 1 forces J = 0
+PASS C1 u(x)J + J(x)u = 0 with u_3 = 1 forces J = 0
+PASS C1 u(x)J + J(x)u = 0 with u_4 = 1 forces J = 0
+PASS C2 det wbar = 1/(theta1 theta2)^2 != 0, so u = wbar k != 0 for k != 0
+ALL REQUESTED PARTS PASS

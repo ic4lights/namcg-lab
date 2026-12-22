@@ -1,0 +1,42 @@
+PRE   sha1 0dc6d437120c7cfbb92c6105a7d52646d00b4443  1410190 B
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL backslash-survival FIRED (\rho -> CR+ho corruption detected)
+CTRL backslash-survival FIRED (\langle -> TAB+langle corruption detected)
+CTRL label-words FIRED on injected "Status: OPEN"
+CTRL single-PROGRAMME FIRED on injected duplicate
+CTRL no-label/no-cite FIRED on injected \label{x}
+CTRL display-balance FIRED on injected unclosed \[
+CTRL source-line-length FIRED on injected 130-byte line; longest source line = 118
+CTRL review-wording FIRED (removed "positive weights"; injected "bosonic action"; r1 payload fails 12+5)
+CTRL N2-parenthetical FIRED (r2 payload lacks it); r3 == r2 + parenthetical (whitespace-normalised); diff control FIRED
+PRE   sha1 0dc6d437120c7cfbb92c6105a7d52646d00b4443  1410190 B
+INS   sha1 6125e7caa1088b94cba0eed78e48172d5894b2de  5414 B  CRLF=71
+POST  sha1 7aaf68cbafba727cf8f28688b60cfb18a9e159e7  1415604 B
+anchor PRE line 2448, POST line 2519
+payload POST lines 2448-2518
+POST independently recomputed by slicing: MATCH
+wrote payload_r3_crlf.tex sha1 6125e7caa1088b94cba0eed78e48172d5894b2de  5414 B
+wrote appH-spliced-r3.tex sha1 7aaf68cbafba727cf8f28688b60cfb18a9e159e7  1415604 B

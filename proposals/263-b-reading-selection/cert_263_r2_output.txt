@@ -1,0 +1,13 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+f06410d59e7a2ee322bcc07f466f1604a77b7076 chapters/appH-microscopic-proofs.tex (1503454 B)
+750790b3ac8285856d8625a875338139dc0f3a64 bib/namcg.bib (44451 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 619 pages, 4360881 bytes
+probe 'The transition-matrix reading at first order': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS

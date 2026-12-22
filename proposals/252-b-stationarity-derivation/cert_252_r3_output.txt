@@ -1,0 +1,16 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+0dc6d437120c7cfbb92c6105a7d52646d00b4443 chapters/appH-microscopic-proofs.tex (1410190 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 593 pages, 4199737 bytes
+probe 'Normalisation of the conical-contact class': 1
+probe 'tip functional': 1
+probe 'spanned by sites of the': 1
+probe 'not normalised as a replica': 3
+probe 'insertion below, as written there': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS

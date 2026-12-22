@@ -1,0 +1,49 @@
+PRE   sha1 7aaf68cbafba727cf8f28688b60cfb18a9e159e7  1415604 B
+anchor unique at PRE L2519; directly preceded by the item-253 paragraph (PRE L2448)
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL backslash-survival FIRED (\rho -> CR+ho corruption detected)
+CTRL backslash-survival FIRED (\theta -> TAB+heta corruption detected)
+CTRL label-words FIRED on injected "Status: OPEN"
+CTRL single-PROGRAMME FIRED on injected duplicate
+CTRL no-label/no-cite FIRED on injected \label{x}
+CTRL display-balance FIRED on injected unclosed \[ (3 displays)
+CTRL inline-split FIRED on injected line break inside \(...\)
+CTRL source-line-length FIRED on injected 130-byte line; longest body line = 116
+CTRL scope-forbidden FIRED on injected "is of the transported form"
+CTRL scope-forbidden FIRED on injected "derives Assumption" (negated form in the scope sentence is allowed)
+review wording guard: 14 required phrases present (S1-S8, F8), 10 replaced phrases absent
+CTRL review-wording FIRED on removed S7 phrase
+CTRL review-wording FIRED on re-injected replaced r1 phrase
+quoted decimals in payload: -0.0156 -0.0157 -0.0625 -0.0636 -0.297 -0.701 -1.292 0.004
+PRE   sha1 7aaf68cbafba727cf8f28688b60cfb18a9e159e7  1415604 B
+INS   sha1 ed87450577353fb71a2095f1475f620072acddea  7701 B  CRLF=84
+POST  sha1 4346586cce850c3db2e9ca5bae728066a064f5ce  1423305 B
+anchor PRE line 2519, POST line 2603
+payload POST lines 2519-2602
+['PRE   sha1 7aaf68cbafba727cf8f28688b60cfb18a9e159e7  1415604 B', 'INS   sha1 ed87450577353fb71a2095f1475f620072acddea  7701 B  CRLF=84', 'POST  sha1 4346586cce850c3db2e9ca5bae728066a064f5ce  1423305 B', 'anchor PRE line 2519, POST line 2603', 'payload POST lines 2519-2602']
+INS   sha1 ed87450577353fb71a2095f1475f620072acddea  7701 B  84 CRLF
+POST  sha1 4346586cce850c3db2e9ca5bae728066a064f5ce  1423305 B
+payload starts at POST L2519; anchor moves to POST L2603

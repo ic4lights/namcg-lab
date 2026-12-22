@@ -1,0 +1,101 @@
+\paragraph{The response of the cover \(w\) at finite twist under the pull-back of radial profiles, and the flux of \(\delta\omega\) through \(\Sigma\) (derivation within the class; not closure).}
+Keep the setting of the preceding paragraph and take \(2\theta=1\). For a rotation-invariant configuration with
+\(XX^\dagger=\Phi(N)\) at \(n=1\), let the cover carry \(ww^\dagger=\Phi(J)\), that is \(\mu_{np+r}^2=\Phi(p+r/n)\).
+For \(\Phi(x)=x+1\) this is the coordinate matrix \(w\) of the paragraph on the R\'enyi trace. In the Poisson limit,
+where \(XX^\dagger\) is \(r^2\) and \(N\) counts the enclosed symplectic area, it is the pull-back of the radial
+profile to the \(n\)-sheeted cover, which at a given \(J\) encloses \(n\) times the area enclosed at \(N=J\); whether
+it realises \(\operatorname{Tr}\rho_D^n\) of the deformed state is not shown here. Let \(\Phi(x)=x+1+\varepsilon g(x)\).
+In the block \((r,s)\) and the sector \(\ell\), with \(L=\ell+(s-r)/n\), the chain \(K\) of the paragraph on the
+R\'enyi trace then changes at first order in \(\varepsilon\), exactly in the twist, by a symmetric Jacobi matrix \(V\),
+and its heat trace changes by
+\[
+  -t\operatorname{Tr}\bigl(Ve^{-tK}\bigr)=-t\int_0^\infty e^{-t\lambda}\rho_V(\lambda)\,\mathrm d\lambda ,
+\]
+where \(\rho_V\) is the density of the measure \(\operatorname{Tr}(V E_K(\cdot))\) and \(E_K\) is the spectral measure
+of \(K\). If \(\rho_V\) is continuous at \(0\), this tends to \(-\rho_V(0^+)\) as \(t\to\infty\). No expansion in the
+displacement \(\Delta_n\) of the preceding paragraph is made.
+
+\emph{Threshold.} For the Laguerre Jacobi matrix of index \(\alpha\), with diagonal \(2m+1+\alpha\) and off-diagonal
+\(-\sqrt{(m+1)(m+1+\alpha)}\), the spectral measure of the tip site is
+\(\lambda^\alpha e^{-\lambda}\,\mathrm d\lambda/\Gamma(1+\alpha)\), so a potential \(v\) at the tip site gives exactly
+\(-vt(1+t)^{-1-\alpha}\): a constant \(-v\) for \(\alpha=0\) and decay as \(t^{-\alpha}\) for \(\alpha>0\). The chain of
+the block \((0,s)\) with \(\ell=0\) is this matrix with \(\alpha=a=s/n\) minus \(a/2\) at the tip site. Since
+\(1-\tfrac a2\cdot\tfrac1a=\tfrac12\), as in the paragraph on the R\'enyi trace, its spectral density at the tip site is
+\(4\lambda^a/\Gamma(1+a)\) to leading order, and its generalised eigenvectors stay finite on each site as
+\(\lambda\to0\). Hence \(\rho_V(\lambda)=O(\lambda^a)\) for every \(V\) of finite support, and the response decays as
+\(t^{-a}\). In an untwisted sector with \(\ell=0\) the generalised eigenvector at \(\lambda=0\) is the constant
+sequence, the coefficients of the identity, which every operator \(\Box\) annihilates. A deformation of a diagonal block
+therefore has \(V\) annihilating it, and since \(V\) is symmetric, \(\rho_V(\lambda)=O(\lambda^2)\) for \(V\) of
+finite support wherever the spectral density at the tip site is bounded, as for \(\alpha=0\) above.
+
+The chains of the cover were evaluated with up to \(2\times10^5\) sites, for every block with \(r<s\) and the sectors
+\(\ell=0,-1\), for \(n=2,3,4\) with \(g=(x+1)e^{-x/8}\), and for \(n=3\) with \(g\) of finite support, a bump at
+\(x=20\) and \(g=(x+1)^{-3/2}\). In each case the response decays as \(t^{-\lvert L\rvert}\) between \(t=3\times10^3\)
+and \(3\times10^4\), and for \(g=(x+1)e^{-x/8}\) the diagonal blocks decay as \(t^{-2}\). Summed over
+\(\lvert\ell\rvert\le40\) at \(t\le320\), the response to \(g=(x+1)e^{-x/8}\) does not change when the number of sites
+kept is doubled from \(1500\). For \(g\) of finite support the block with \(r=s=0\), the configuration at \(n=1\), has
+no first-order response at any \(t\), as the statement of the preceding paragraph on displacements of finite support
+requires, and for \(g=(x+1)e^{-x/8}\) it vanishes within these checks. For \(g=x+1\) the change of each chain is the
+chain itself, so the response is \(t\,\partial_t\) of the heat trace and has no constant. A common shift \(g=1\) leaves
+\(L\) unchanged, and for \(n=2,3\) its responses decay. The same shift applied
+to the classes \(s\) alone changes \(L\) and leaves a constant.
+
+\emph{Entropy.} Take \(g=\alpha(x+1)+\beta+h\), with \(\alpha\) and \(\beta\) constant and \(h\) as above. Then no
+block of the cover acquires a constant in its first-order response for \(n=2,3,4\) within the checks above, and for
+\(\beta=0\) none does at any \(n\) when \(h=0\), or, when \(h\) has finite support, for the blocks \((0,s)\) with
+\(\ell=0\). If this holds at every integer \(n\), the twist factor is unchanged with the continuation used for the
+commutative cone. That factor is the column sum
+\(\tfrac1{12}(\tfrac1n-n)\), which gives \(\tfrac16\) per component. Since \(\Theta^{34}\) is constant, the operator of
+each component is the sum of an \((x^1,x^2)\) part and an \((x^3,x^4)\) part. The \(\LUV^2\) term of the entropy is
+therefore the twist factor times the factor of the transverse plane, which these deformations leave unchanged.
+Under that premise \(\delta S_D\big|_{\LUV^2}=0\) along them for each of the scalar, ghost, \(a^3\) and \(a^4\)
+components separately, and so for any weighting of these components, the ghost weight included.
+Computed at finite twist, the response is finite
+as \(K\to\infty\), unlike its expansion in \(\Delta_n\). These deformations change \(\rho\). Within the block class
+with constant \(\Theta^{34}\) the only direction with \(\delta\rho=0\) is the constant relative rescaling of the two
+blocks, along which the twist factor is unchanged and the response is the area term alone.
+
+\emph{Flux through \(\Sigma\).} Keep the Poisson limit, the constant block \(\bar\Theta\) and
+\(\omega=\bar\omega+\varepsilon\,\mathrm d\varpi\) of the paragraph on rotation-covariant directions, but with
+\(\varpi\) arbitrary, and take \(G^{-1}=\Theta\Theta^{\mathrm T}\), the form that gives the block metric of the
+paragraph on the modular flow of the block class. The mixed components of \(G^{-1}\) on \(\Sigma\) are then of first
+order, but they do not enter the induced metric at first order. For every \(\varpi\),
+\[
+  \delta A_G(\Sigma)=-\frac2{\theta_2}\int_\Sigma\iota^*\delta\omega
+  =-\frac2{\theta_2}\lim_{R\to\infty}\oint_{\lvert y\rvert=R}\iota^*\varpi ,
+\]
+with \(\iota\) the inclusion of \(\Sigma\) and \(y=(x^3,x^4)\). This is \(-2/\theta_2\) times the flux of
+\(\delta\omega\) through \(\Sigma\), while \(\delta\rho\) is proportional to
+\(\theta_1\delta\omega_{12}+\theta_2\delta\omega_{34}\). A prefactor of \(G^{-1}\) that is a function of \(\rho\) would
+add a multiple of \(\delta\rho\). The flux vanishes whenever \(\iota^*\varpi\) decays faster than \(1/R\), in particular
+whenever \(\delta\omega\) has compact support, since a closed two-form of compact support on \(\mathbb R^4\) is the
+exterior derivative of a one-form of compact support. With the area formula of the paragraph on the
+Dirichlet-to-Neumann data, \(\delta S_D\big|_{\LUV^2}=0\) on every rotation-invariant direction with \(\delta\rho=0\)
+and no flux through \(\Sigma\). Such directions with nonconstant area density exist. With \(q=(x^3)^2+(x^4)^2\) and
+\(k=(1-2(x^3)^2)e^{-q}\), the choice
+\[
+  A=-\frac{\theta_2}{2\theta_1}\,e^{-r^2}k,\qquad
+  B_4=(1-r^2)\,e^{-r^2}x^3e^{-q},\qquad
+  B_3=C=0
+\]
+has \(\delta\rho=0\), \(\delta\omega_{34}|_\Sigma=k\) and \(\int_\Sigma k\,\mathrm d^2x=0\). The constant relative
+rescaling carries the flux \(\delta\omega_{34}\) per unit coordinate area, and a restriction \(\iota^*\varpi\) that
+decays as \(1/R\) carries a finite flux.
+
+The vanishing of \(\delta A_G(\Sigma)\) uses neither \(\delta\rho=0\) nor the field equations, and
+\(\int\delta\rho\,\mathrm d^4x\) also vanishes for \(\delta\omega\) of compact support. At first order about the
+constant block, on the directions to which the area formula applies, the \(\LUV^2\) term of the entropy of the whole
+plane \(\Sigma\) is therefore stationary whenever the flux vanishes, by conservation of the symplectic flux, and its
+stationarity selects no fixed-volume class. For a bounded region \(D\subset\Sigma\) the change of \(A_G(D)\) is
+\(-(2/\theta_2)\oint_{\partial D}\iota^*\varpi\), which does not vanish in general.
+
+These statements are for infinite matrix size with \(K\) Fock states kept, the constant-\(\Theta\) block background,
+the cover \(w\) with the rule \(ww^\dagger=\Phi(J)\), the components that \(w\) realises and the Gaussian order. They
+are first order in \(\varepsilon\) and of all orders in the twist, and they use heat traces at proper times large
+compared with the tip cell and the continuation used for the commutative cone. For the flux they use the Poisson
+limit, first order about the constant block, \(G^{-1}=\Theta\Theta^{\mathrm T}\), and the area formula with fixed
+proper-time limits under the premises of the paragraph on the Dirichlet-to-Neumann data. They do not show that the
+cover with \(\Phi\neq x+1\) realises \(\operatorname{Tr}\rho_D^n\) of the deformed state. They do not treat the
+components \(a^1\pm\mathrm ia^2\), the logarithmic and finite terms, second order, bounded regions, nonconstant
+backgrounds, Moyal corrections or edge modes, and they do not derive Assumption~\ref{ass:EE}. Problem~B remains open
+and PROGRAMME CONDITIONAL.

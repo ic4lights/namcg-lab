@@ -1,0 +1,58 @@
+\paragraph{The response with the tip carried by a displacement of the background, and its vanishing on the one-loop shell (derivation within the class; not closure).}
+Keep the normalised class of the preceding paragraph at finite \(N\), with the Gaussian order taken
+about a configuration \(X=(\hat X^\mu)\) of the bosonic part of Equation~\eqref{eq:Smatrix}, background
+gauge fixing, and a constant regulator where one is needed for each fluctuation operator \(A(X)\) to be
+invertible. The bosonic action is a polynomial of degree four in the matrices, so the operators of the
+scalar, connection and ghost sectors are polynomials of degree at most two in \(X\); the cubic term
+contributes a part linear in \(X\). Write \(S\) for the bosonic action,
+\(\Gamma_1(X)=\tfrac12\ln\det A(X)\) for one sector and \(D\) for the derivative along a displacement
+of \(X\), and let the tip operator be carried by a fixed displacement \(u\) of the background,
+\[
+  P(X)=DA(X)[u] ,
+\]
+so that \(P\) changes with the background. This relaxes the hypothesis of the preceding paragraph that
+\(P\) is independent of \(\varepsilon\). Then \(S_D=-\operatorname{Tr}(G_1P)=-2\,D\Gamma_1(X)[u]\), and for
+\(X\mapsto X+\varepsilon\,\delta X\), with \(B=DA(X)[\delta X]\),
+\[
+  \partial_\varepsilon S_D
+  =\operatorname{Tr}(G_1BG_1P)-\operatorname{Tr}\bigl(G_1\,D^2A[\delta X,u]\bigr)
+  =-2\,D^2\Gamma_1(X)[\delta X,u]
+\]
+exactly, where \(D^2A\) does not depend on \(X\). The response is therefore minus twice the
+linearisation at \(\delta X\) of the one-loop term \(D\Gamma_1\) of the field equation, paired with
+the displacement that carries the tip.
+It vanishes for every such \(u\) if and only if \(\delta X\) lies in the kernel of the Hessian of
+\(\Gamma_1\). Every \(X\) solves the one-loop equation \(D(S+\Gamma_1)(X)=J\) for one source \(J\);
+if \(\delta X\) solves the linearised equation with source \(\delta J\), then
+\[
+  \partial_\varepsilon S_D=2\,D^2S(X)[\delta X,u]-2\langle\delta J,u\rangle .
+\]
+On the sourceless shell the response is \(2\langle\delta X,D^2S(X)\,u\rangle\), which vanishes for
+every such \(\delta X\) whenever \(u\) is a zero mode of the tree-level Hessian. The term in
+\(D^2S\) is absent for a cover whose action also carries \(u\) at order \(\tfrac1n-n\), that is
+\(nS(X)+(\tfrac1n-n)\,DS(X)[u]\). There \(\partial_\varepsilon S_D=-2\langle\delta J,u\rangle\), but
+also \(S_D=-2\langle J,u\rangle\), which vanishes at every sourceless solution, so at finite \(N\)
+that cover carries no entropy there.
+
+With \(P\) held fixed at its value at \(\varepsilon=0\), the response is
+\[
+  \operatorname{Tr}(G_1BG_1P)=-2\,D^2\Gamma_1(X)[\delta X,u]+\operatorname{Tr}\bigl(G_1\,D^2A[\delta X,u]\bigr).
+\]
+In the variables \(\xi=(X,X\otimes X)\), in which \(A\) is affine, it is \(-2\) times the mixed Hessian
+of \(\Gamma_1\) in \(\xi\), and that Hessian takes the value \(-\tfrac12\operatorname{Tr}(G_1BG_1B)<0\)
+on the direction of every deformation with \(B\neq0\). With \(P\) fixed, the shell of \(\Gamma_1\) in
+the variables \(\xi\) therefore contains no deformation with \(B\neq0\), and on the shell in \(X\) the
+response is the expression above for \(\partial_\varepsilon S_D\) plus the term
+\(\operatorname{Tr}(G_1\,D^2A[\delta X,u])\), which the tip that moves with the background removes.
+The identities were checked numerically at \(N=2,3,4\) for the scalar and connection
+sectors with the cubic term, and on the one-loop shell at \(N=2,3\).
+
+These statements are for finite \(N\), the Gaussian order of the bosonic action with background gauge
+fixing, first order in \(\varepsilon\), one sector or a sum of sectors with \(\Gamma_1\) and \(S_D\)
+weighted alike, a tip of the stated form and the continuation in \(n\) of the paragraph on the replica
+insertion identity. They do not show that the cover of \(\operatorname{Tr}\rho_D^n\) has a tip of this
+form, do not identify \(u\) or show that it is a zero mode of the tree-level Hessian, and do not use or
+identify the fixed-volume class. They do not treat ghost-weighted sums as entropies or the Poisson
+limit, and they do not derive Assumption~\ref{ass:EE}. Problem~B remains open and PROGRAMME
+CONDITIONAL.
+

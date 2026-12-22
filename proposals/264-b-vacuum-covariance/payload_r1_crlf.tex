@@ -1,0 +1,71 @@
+\paragraph{The cut of the full Gaussian measure: covariance under the rotation that exchanges the half-spaces, and its first-order state (derivation within the class; not closure).}
+The preceding paragraph takes covariance under \(R\) as a condition on the assignment. Keep its setting. The Gaussian
+integral over the whole chart with the first-order data \(c\), cut along \(D\), that is with the fields at \(x^2=0\) in
+the range of \(1_D(J_1,J_3,J_4)\) taken independently on the two sides of \(\Pi\) and identified elsewhere, defines a
+kernel on the fields of \(D\). Since the Gaussian action is local in the chart, the integral splits at \(\Pi\) into the
+integrals over \(H_-\) and \(H_+\), and the kernel normalised by the uncut integral is \(\tau_D\). The cut uses the
+measure, the action at \(c\) and \(D\), and no pairing and no choice of a half-space. A reading with the doubled data
+of one half-space is the same cut taken at another configuration, the data of that half-space and their image on the
+other, which is \(c\) only for data invariant under the pairing; it uses a reflection of the slice, which by the
+paragraph on the conjugate of the half-space state below is not induced by the matrix algebra.
+
+\emph{Covariance.} On configurations, \(R\) acts by \(X^\mu\mapsto\Lambda^\mu{}_\nu X^\nu+2p^1\delta^\mu_1\), with
+\(\Lambda=\operatorname{diag}(-1,-1,1,1)\in SO(4)\). This map has unit Jacobian, preserves the Yang--Mills term of
+Equation~\eqref{eq:Smatrix} for every configuration, and preserves the cubic term if and only if the components of
+\(C_{\mu\nu\lambda}\) with an odd number of indices in \(\{1,2\}\) vanish; at the constant block that term is absent,
+by the paragraph on small balls in a reflection plane. It maps the background gauge function
+\(\sum_\mu[\bar X_\mu,a^\mu]\) and the ghost operator covariantly. Composed with the unitary that implements the Weyl
+automorphism \(R\), it fixes the background and acts on the fluctuations orthogonally. Let \(U\) be the induced map
+\(\phi\mapsto\phi\circ R\) on the fields at \(\Pi\), with \(\Lambda\) on the index. Since \(R\) exchanges the two
+sides of the cut, the change of variables gives
+\[
+  \tau_{RD}[Rc]=U\,\tau_D[c]^{\mathrm T}\,U^{-1},\qquad Z[Rc]=Z[c],
+\]
+for every \(c\) for which the integrals are defined, with the ghost factors invariant. The kernels are real on the
+Euclidean section, so \(\tau^{\mathrm T}=\tau^\dagger\), and the relation reads
+\(\tau_{RD}[Rc]=\Theta_R\,\tau_D[c]^\dagger\,\Theta_R^{-1}\). Here \(\Theta_R\) is \(U\) composed with the complex
+conjugation of the field representation, the antilinear map that \(R\) induces on the fields and momenta at \(\Pi\),
+the momenta changing sign. On density matrices it acts as \(\rho\mapsto\Theta_R\rho\,\Theta_R^{-1}\), which for the
+real kernels of the Euclidean section is conjugation by \(U\). The assignment \((c,D)\mapsto\tau_D[c]\) is therefore
+covariant, and its replica data obey \(F_\tau[Rc,RD]=F_\tau[c,D]\). A datum of the action not transported by \(R\),
+such as components of \(C_{\mu\nu\lambda}\) with an odd number of indices in \(\{1,2\}\), would break this.
+
+\emph{First-order state.} With \(\dot\Psi_{\mathrm m}=\tfrac12(\dot\Psi_-+\dot\Psi_+)\) and
+\(\dot\Psi_{\mathrm d}=\dot\Psi_--\dot\Psi_+\), let \(\rho_{\mathrm m}\) be the reduced state of the normalised
+\(\Psi_0+\varepsilon\dot\Psi_{\mathrm m}\). Then
+\[
+  \tau_D=\rho_{\mathrm m}+\varepsilon\,a+O(\varepsilon^2),\qquad
+  a=\tfrac12\operatorname{Tr}_{\bar D}\bigl(\lvert\dot\Psi_{\mathrm d}\rangle\langle\Psi_0\rvert
+  -\lvert\Psi_0\rangle\langle\dot\Psi_{\mathrm d}\rvert\bigr)
+  -\mathrm i\operatorname{Im}\langle\Psi_0|\dot\Psi_{\mathrm d}\rangle\,\rho_0
+\]
+(exact). Here \(a\) is anti-Hermitian, and \(\operatorname{Tr}(a\,f(\rho_0))\) is imaginary for every function \(f\);
+for the functions of \(\rho_0\) that give the replica data it is the imaginary part of the first-order formula of the
+preceding paragraph, which vanishes on the Euclidean section, while \(a\) vanishes for data invariant under the pairing and is
+not zero in general. At first order the Hermitian part of \(\tau_D\) is therefore, as an operator and not only through
+its replica data, the reduced state of the superposition, that of the mixture and, in the scalar sectors, the state
+for \(c_{\mathrm{even}}\). These three coincide at first order and differ at second order. Since the Hermitian part
+commutes with \(X\mapsto\Theta_RX^\dagger\Theta_R^{-1}\), \(\rho_{\mathrm m}\) is covariant at first order. The first
+variation of the state assigned by the cut, \(\delta\rho_D=\tfrac12(\delta\tau_D+\delta\tau_D^\dagger)\), is thus a
+Hermitian traceless variation of a genuine state, covariant under \(R\), and every first-order replica quantity of
+\(\tau_D\) is that of \(\rho_{\mathrm m}\). On balls about \(p\), with the constant proper-time limits used above, it
+has no term of order \(\LUV\), and its \(\LUV^2\) term is that of the paragraph on locality of the \(\LUV^2\) term. These statements need no covariance condition. On a two-dimensional Euclidean lattice for a real
+scalar with data without symmetry, the cut equals the glued half-space integrals, the displayed relation holds exactly
+and fails when a mass field not transported by \(R\) is added, and the first-order exponent of the Hermitian part is
+that of the mean preparation and of the reflection-even data. The operator identity was checked on random finite-dimensional states, and the action of \(R\) on random
+Hermitian matrices.
+
+These statements are for the constant block and first order about it, the Gaussian order, one loop, the bosonic
+sectors with \(n_D=0\), \(\alpha=1\), the Euclidean section and the slice \(x^2=0\). The invariance of the measure
+and of the Yang--Mills term holds for the matrix integral at every \(N\), but the cut uses the slice of the Jordan cut
+and the locality of the Gaussian action across \(\Pi\). Beyond the Gaussian order the star product couples \(x^2\)
+to \(x^1\) through \(\Theta^{12}\), and a cut of the full matrix integral is not constructed. \(\tau_D\) is Hermitian
+when the data are invariant under the pairing, and it is then a density matrix under the input of the paragraph on
+the conjugate of the half-space state; otherwise it is not shown to be positive beyond first order. That the vacuum
+of Assumption~\ref{ass:EE} is the state prepared by the cut of the full measure is an input, now without a pairing or
+a choice of half-space. The region is a region of the joint spectrum of the \(J_\mu\), and its identification with a
+diamond of Assumption~\ref{ass:EE} uses Assumption~\ref{ass:emergent-op}. These statements do not treat second
+order, Dirac fields, nonconstant backgrounds, Moyal corrections or the proper-time limits, and they do not establish
+fixed-volume stationarity of the tensor block or derive Assumption~\ref{ass:EE}. Problem~B remains open and
+PROGRAMME CONDITIONAL.
+

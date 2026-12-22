@@ -1,0 +1,2 @@
+$ python scripts/citecheck.py proposals/256-b-bounded-region-wedge/bib-spliced-r2.bib Rivelles2003   (exit 0)
+Rivelles2003                 VERIFIED       doi ok; arxiv ok

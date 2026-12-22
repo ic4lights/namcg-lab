@@ -1,0 +1,46 @@
+PRE   sha1 9cc220aa4c961c1c066ee8fdd0978850ecbeb43c  1441707 B
+anchor unique at PRE L2806; directly preceded by the item-256 paragraph (PRE L2705)
+labels verified: ass:EE ass:dictionary ass:emergent-op ass:lorentzian eq:LUV-def; cite key verified: Solodukhin2011
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+extra guards: CLEAN
+XCTRL-FIRED backslash-survival
+XCTRL-FIRED quoted-decimals
+XCTRL-FIRED missing:\frac1{12}\Bigl(\frac1n-n\Bigr)\frac{A_G(\partial D)}{4\pi s}
+XCTRL-FIRED forbidden:(?i)\bP_A\b
+XCTRL-FIRED missing:alone at first order on \(\delta\rho=0\) about the constant block, the local expansion assumed
+above takes the place of the premise of the preceding paragraph
+XCTRL-FIRED quoted-decimals 
+XCTRL-FIRED forbidden:which the doubling leaves continuous
+XCTRL-FIRED forbidden:in its place
+POST recomputed independently by slicing: equal
+labels / Status / Priority / Completion counts unchanged: 17 / 11 / 11 / 11
+PRE   sha1 9cc220aa4c961c1c066ee8fdd0978850ecbeb43c  1441707 B
+INS   sha1 4a8784a47d7b2d2b26bcfbeaab72ce87189175ba  9686 B  CRLF=106
+POST  sha1 b06c801a20df0400a88c6faff418020fa58f65dc  1451393 B
+anchor PRE line 2806, POST line 2912
+payload POST lines 2806-2911
+wrote payload_r2_crlf.tex, appH-spliced-r2.tex

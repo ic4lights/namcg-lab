@@ -1,0 +1,6 @@
+claims checked: 24, numeric tokens pinned: 7
+CTRL wrong-number FIRED
+CTRL missing-PASS-line FIRED
+CTRL FAIL-line FIRED
+CTRL unpinned-token FIRED
+QUOTE CHECK PASS

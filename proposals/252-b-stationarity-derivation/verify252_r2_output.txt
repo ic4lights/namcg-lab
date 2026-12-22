@@ -1,0 +1,324 @@
+--- T1 fixed-space class (appH record) ---
+PASS T1 N=2 t=0 fixed-space response = Tr(GBGP)-1/2Tr(GB) (fd 0.257617 an 0.25761)
+PASS T1 N=2 t=1 fixed-space response = Tr(GBGP)-1/2Tr(GB) (fd -0.523213 an -0.523214)
+PASS T1 N=2 t=2 fixed-space response = Tr(GBGP)-1/2Tr(GB) (fd -1.08443 an -1.08443)
+PASS T1 N=3 t=0 fixed-space response = Tr(GBGP)-1/2Tr(GB) (fd -0.272218 an -0.272215)
+PASS T1 N=3 t=1 fixed-space response = Tr(GBGP)-1/2Tr(GB) (fd -0.0180246 an -0.0180153)
+PASS T1 N=3 t=2 fixed-space response = Tr(GBGP)-1/2Tr(GB) (fd 1.24762 an 1.24761)
+PASS T1 N=5 t=0 fixed-space response = Tr(GBGP)-1/2Tr(GB) (fd 0.109295 an 0.10929)
+PASS T1 N=5 t=1 fixed-space response = Tr(GBGP)-1/2Tr(GB) (fd 0.573795 an 0.573781)
+PASS T1 N=5 t=2 fixed-space response = Tr(GBGP)-1/2Tr(GB) (fd 0.0379096 an 0.037909)
+PASS T1 N=8 t=0 fixed-space response = Tr(GBGP)-1/2Tr(GB) (fd 0.662091 an 0.66209)
+PASS T1 N=8 t=1 fixed-space response = Tr(GBGP)-1/2Tr(GB) (fd 0.528798 an 0.528817)
+PASS T1 N=8 t=2 fixed-space response = Tr(GBGP)-1/2Tr(GB) (fd 0.780646 an 0.780656)
+CTRL-FIRED T1 fixed-space class assigns nonzero response at P=0 (value 0.1202)
+--- T2 normalised cover: n coupled copies ---
+PASS T2 N=2 n=2 h=1 closed form = explicit integer cover (0.03337421 vs 0.03337421)
+PASS T2 N=2 n=2 h=n^2 closed form = explicit integer cover (0.10499697 vs 0.10499697)
+PASS T2 N=2 n=2 h=exp(n) closed form = explicit integer cover (0.22030664 vs 0.22030664)
+PASS T2 N=2 n=3 h=1 closed form = explicit integer cover (0.09754770 vs 0.09754770)
+PASS T2 N=2 n=3 h=n^2 closed form = explicit integer cover (2.34354158 vs 2.34354158)
+PASS T2 N=2 n=3 h=exp(n) closed form = explicit integer cover (-0.60428613 vs -0.60428613)
+PASS T2 N=2 n=4 h=1 closed form = explicit integer cover (0.19482735 vs 0.19482735)
+PASS T2 N=2 n=4 h=n^2 closed form = explicit integer cover (-1.29729776 vs -1.29729776)
+PASS T2 N=2 n=4 h=exp(n) closed form = explicit integer cover (-4.90234640 vs -4.90234640)
+PASS T2 N=2 h=1 normalised response = Tr(G B G P), P = Pa (fd -0.0079603 an -0.00796071)
+CTRL-FIRED T2 N=2 h=1 fixed-space formula disagrees with normalised cover
+PASS T2 N=2 h=n^2 normalised response = Tr(G B G P), P = Pa (fd -0.0079603 an -0.00796071)
+CTRL-FIRED T2 N=2 h=n^2 fixed-space formula disagrees with normalised cover
+PASS T2 N=2 h=exp(n) normalised response = Tr(G B G P), P = Pa (fd -0.0079603 an -0.00796071)
+CTRL-FIRED T2 N=2 h=exp(n) fixed-space formula disagrees with normalised cover
+PASS T2 N=2 W_n = 0 at P=0 for n in {2,3,4,1.5}
+PASS T2 N=2 S_D = -Tr(G1 P)
+PASS T2 N=3 n=2 h=1 closed form = explicit integer cover (0.01647350 vs 0.01647350)
+PASS T2 N=3 n=2 h=n^2 closed form = explicit integer cover (0.07058586 vs 0.07058586)
+PASS T2 N=3 n=2 h=exp(n) closed form = explicit integer cover (0.13919147 vs 0.13919147)
+PASS T2 N=3 n=3 h=1 closed form = explicit integer cover (0.06118857 vs 0.06118857)
+PASS T2 N=3 n=3 h=n^2 closed form = explicit integer cover (0.73743757 vs 0.73743757)
+PASS T2 N=3 n=3 h=exp(n) closed form = explicit integer cover (2.12345028 vs 2.12345028)
+PASS T2 N=3 n=4 h=1 closed form = explicit integer cover (0.13178557 vs 0.13178557)
+PASS T2 N=3 n=4 h=n^2 closed form = explicit integer cover (2.13804016 vs 2.13804016)
+PASS T2 N=3 n=4 h=exp(n) closed form = explicit integer cover (-0.40282264 vs -0.40282264)
+PASS T2 N=3 h=1 normalised response = Tr(G B G P), P = Pa (fd -0.00182909 an -0.00183072)
+CTRL-FIRED T2 N=3 h=1 fixed-space formula disagrees with normalised cover
+PASS T2 N=3 h=n^2 normalised response = Tr(G B G P), P = Pa (fd -0.00182909 an -0.00183072)
+CTRL-FIRED T2 N=3 h=n^2 fixed-space formula disagrees with normalised cover
+PASS T2 N=3 h=exp(n) normalised response = Tr(G B G P), P = Pa (fd -0.00182909 an -0.00183072)
+CTRL-FIRED T2 N=3 h=exp(n) fixed-space formula disagrees with normalised cover
+PASS T2 N=3 W_n = 0 at P=0 for n in {2,3,4,1.5}
+PASS T2 N=3 S_D = -Tr(G1 P)
+PASS T2 N=5 n=2 h=1 closed form = explicit integer cover (0.01666571 vs 0.01666571)
+PASS T2 N=5 n=2 h=n^2 closed form = explicit integer cover (0.09972649 vs 0.09972649)
+PASS T2 N=5 n=2 h=exp(n) closed form = explicit integer cover (0.24515439 vs 0.24515439)
+PASS T2 N=5 n=3 h=1 closed form = explicit integer cover (0.07259863 vs 0.07259863)
+PASS T2 N=5 n=3 h=n^2 closed form = explicit integer cover (3.70041215 vs 3.70041215)
+PASS T2 N=5 n=3 h=exp(n) closed form = explicit integer cover (0.13570942 vs 0.13570942)
+PASS T2 N=5 n=4 h=1 closed form = explicit integer cover (0.16862904 vs 0.16862904)
+PASS T2 N=5 n=4 h=n^2 closed form = explicit integer cover (-1.16895783 vs -1.16895783)
+PASS T2 N=5 n=4 h=exp(n) closed form = explicit integer cover (-10.05048642 vs -10.05048642)
+PASS T2 N=5 h=1 normalised response = Tr(G B G P), P = Pa (fd -0.0126094 an -0.0126116)
+CTRL-FIRED T2 N=5 h=1 fixed-space formula disagrees with normalised cover
+PASS T2 N=5 h=n^2 normalised response = Tr(G B G P), P = Pa (fd -0.0126094 an -0.0126116)
+CTRL-FIRED T2 N=5 h=n^2 fixed-space formula disagrees with normalised cover
+PASS T2 N=5 h=exp(n) normalised response = Tr(G B G P), P = Pa (fd -0.0126094 an -0.0126116)
+CTRL-FIRED T2 N=5 h=exp(n) fixed-space formula disagrees with normalised cover
+PASS T2 N=5 W_n = 0 at P=0 for n in {2,3,4,1.5}
+PASS T2 N=5 S_D = -Tr(G1 P)
+--- T3 P=0 consistency on an exact quantum Gaussian state ---
+PASS T3 N=2 k=1 t=0 decoupled vacuum: exact dS_D/de = 0 (-7.76e-10)
+CTRL-FIRED T3 N=2 k=1 t=0 fixed-space P=0 prediction -1/2Tr(GB) nonzero (-0.554)
+PASS T3 N=2 k=1 t=1 decoupled vacuum: exact dS_D/de = 0 (-3.29e-10)
+CTRL-FIRED T3 N=2 k=1 t=1 fixed-space P=0 prediction -1/2Tr(GB) nonzero (-0.143)
+PASS T3 N=2 k=1 t=2 decoupled vacuum: exact dS_D/de = 0 (6.68e-10)
+CTRL-FIRED T3 N=2 k=1 t=2 fixed-space P=0 prediction -1/2Tr(GB) nonzero (0.492)
+PASS T3 N=4 k=2 t=0 decoupled vacuum: exact dS_D/de = 0 (1.03e-09)
+CTRL-FIRED T3 N=4 k=2 t=0 fixed-space P=0 prediction -1/2Tr(GB) nonzero (0.233)
+PASS T3 N=4 k=2 t=1 decoupled vacuum: exact dS_D/de = 0 (2.75e-09)
+CTRL-FIRED T3 N=4 k=2 t=1 fixed-space P=0 prediction -1/2Tr(GB) nonzero (0.157)
+PASS T3 N=4 k=2 t=2 decoupled vacuum: exact dS_D/de = 0 (-1.91e-10)
+CTRL-FIRED T3 N=4 k=2 t=2 fixed-space P=0 prediction -1/2Tr(GB) nonzero (-0.469)
+PASS T3 N=6 k=3 t=0 decoupled vacuum: exact dS_D/de = 0 (1.15e-09)
+CTRL-FIRED T3 N=6 k=3 t=0 fixed-space P=0 prediction -1/2Tr(GB) nonzero (-0.161)
+PASS T3 N=6 k=3 t=1 decoupled vacuum: exact dS_D/de = 0 (-1.40e-09)
+CTRL-FIRED T3 N=6 k=3 t=1 fixed-space P=0 prediction -1/2Tr(GB) nonzero (-0.187)
+PASS T3 N=6 k=3 t=2 decoupled vacuum: exact dS_D/de = 0 (4.42e-10)
+CTRL-FIRED T3 N=6 k=3 t=2 fixed-space P=0 prediction -1/2Tr(GB) nonzero (0.328)
+CTRL-FIRED T3 coupled vacuum has nonzero dS_D/de (0.00111)
+--- T4 all-B criteria in the normalised class ---
+PASS T4 N=2 independent conditions N(N+1)/2-1 = 2 (rank 2)
+PASS T4 N=2 P = mu A1^2 is stationary on every traceless B (max 1.3e-15)
+PASS T4 N=2 P = mu A1 is stationary on every B with Tr(G1 B)=0 (max 4.4e-16)
+CTRL-FIRED T4 N=2 P = mu A1 fails on traceless B
+CTRL-FIRED T4 N=2 P = mu A1^2 fails on Tr(G1 B)=0 class
+PASS T4 N=2 map P -> G P G injective on Sym(N) (all-B criterion forces P=0)
+PASS T4 N=3 independent conditions N(N+1)/2-1 = 5 (rank 5)
+PASS T4 N=3 P = mu A1^2 is stationary on every traceless B (max 4.4e-15)
+PASS T4 N=3 P = mu A1 is stationary on every B with Tr(G1 B)=0 (max 6.7e-16)
+CTRL-FIRED T4 N=3 P = mu A1 fails on traceless B
+CTRL-FIRED T4 N=3 P = mu A1^2 fails on Tr(G1 B)=0 class
+PASS T4 N=3 map P -> G P G injective on Sym(N) (all-B criterion forces P=0)
+PASS T4 N=4 independent conditions N(N+1)/2-1 = 9 (rank 9)
+PASS T4 N=4 P = mu A1^2 is stationary on every traceless B (max 6.7e-16)
+PASS T4 N=4 P = mu A1 is stationary on every B with Tr(G1 B)=0 (max 3.3e-16)
+CTRL-FIRED T4 N=4 P = mu A1 fails on traceless B
+CTRL-FIRED T4 N=4 P = mu A1^2 fails on Tr(G1 B)=0 class
+PASS T4 N=4 map P -> G P G injective on Sym(N) (all-B criterion forces P=0)
+PASS T4 N=6 independent conditions N(N+1)/2-1 = 20 (rank 20)
+PASS T4 N=6 P = mu A1^2 is stationary on every traceless B (max 6.3e-16)
+PASS T4 N=6 P = mu A1 is stationary on every B with Tr(G1 B)=0 (max 1.4e-16)
+CTRL-FIRED T4 N=6 P = mu A1 fails on traceless B
+CTRL-FIRED T4 N=6 P = mu A1^2 fails on Tr(G1 B)=0 class
+PASS T4 N=6 map P -> G P G injective on Sym(N) (all-B criterion forces P=0)
+PASS T4 N=8 independent conditions N(N+1)/2-1 = 35 (rank 35)
+PASS T4 N=8 P = mu A1^2 is stationary on every traceless B (max 2.7e-15)
+PASS T4 N=8 P = mu A1 is stationary on every B with Tr(G1 B)=0 (max 3.3e-16)
+CTRL-FIRED T4 N=8 P = mu A1 fails on traceless B
+CTRL-FIRED T4 N=8 P = mu A1^2 fails on Tr(G1 B)=0 class
+PASS T4 N=8 map P -> G P G injective on Sym(N) (all-B criterion forces P=0)
+--- T5 shape fork ---
+PASS T5a N=3 k=1 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=3 k=1 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.171 > 0
+PASS T5a N=3 k=2 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=3 k=2 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.375 > 0
+PASS T5b N=3 A1 = A_bb (+) kappa I_c: P_lambda supported on b (||Pi_c P||=0.0e+00)
+PASS T5b N=3 A1 = A_bb (+) kappa I_c: Y = lambda I with lambda = -1/kappa
+PASS T5b N=3 branch-supported member is nonzero when A_bb != kappa I
+CTRL-FIRED T5b N=3 invariant but non-scalar complement fails (res 0.186)
+CTRL-FIRED T5b N=3 scalar but coupled complement fails (res 0.320)
+PASS T5a N=5 k=1 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=5 k=1 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.220 > 0
+PASS T5a N=5 k=2 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=5 k=2 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.192 > 0
+PASS T5a N=5 k=3 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=5 k=3 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.196 > 0
+PASS T5a N=5 k=4 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=5 k=4 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.130 > 0
+PASS T5b N=5 A1 = A_bb (+) kappa I_c: P_lambda supported on b (||Pi_c P||=0.0e+00)
+PASS T5b N=5 A1 = A_bb (+) kappa I_c: Y = lambda I with lambda = -1/kappa
+PASS T5b N=5 branch-supported member is nonzero when A_bb != kappa I
+CTRL-FIRED T5b N=5 invariant but non-scalar complement fails (res 0.245)
+CTRL-FIRED T5b N=5 scalar but coupled complement fails (res 0.653)
+PASS T5a N=8 k=1 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=8 k=1 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.307 > 0
+PASS T5a N=8 k=2 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=8 k=2 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.247 > 0
+PASS T5a N=8 k=3 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=8 k=3 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.290 > 0
+PASS T5a N=8 k=4 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=8 k=4 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.304 > 0
+PASS T5a N=8 k=5 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=8 k=5 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.231 > 0
+PASS T5a N=8 k=6 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=8 k=6 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.322 > 0
+PASS T5a N=8 k=7 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=8 k=7 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.215 > 0
+PASS T5b N=8 A1 = A_bb (+) kappa I_c: P_lambda supported on b (||Pi_c P||=3.3e-16)
+PASS T5b N=8 A1 = A_bb (+) kappa I_c: Y = lambda I with lambda = -1/kappa
+PASS T5b N=8 branch-supported member is nonzero when A_bb != kappa I
+CTRL-FIRED T5b N=8 invariant but non-scalar complement fails (res 0.312)
+CTRL-FIRED T5b N=8 scalar but coupled complement fails (res 0.040)
+PASS T5a N=12 k=1 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=12 k=1 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.340 > 0
+PASS T5a N=12 k=2 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=12 k=2 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.236 > 0
+PASS T5a N=12 k=3 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=12 k=3 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.282 > 0
+PASS T5a N=12 k=4 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=12 k=4 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.311 > 0
+PASS T5a N=12 k=5 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=12 k=5 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.369 > 0
+PASS T5a N=12 k=6 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=12 k=6 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.234 > 0
+PASS T5a N=12 k=7 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=12 k=7 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.253 > 0
+PASS T5a N=12 k=8 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=12 k=8 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.441 > 0
+PASS T5a N=12 k=9 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=12 k=9 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.201 > 0
+PASS T5a N=12 k=10 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=12 k=10 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.373 > 0
+PASS T5a N=12 k=11 Pi_c A1^2 != 0 and Pi_c A1 != 0 (no nonzero branch-supported solution)
+PASS T5b N=12 k=11 generic A1: min_lambda ||Pi_c P_lambda|| / ||Pi_c A1|| = 0.288 > 0
+PASS T5b N=12 A1 = A_bb (+) kappa I_c: P_lambda supported on b (||Pi_c P||=0.0e+00)
+PASS T5b N=12 A1 = A_bb (+) kappa I_c: Y = lambda I with lambda = -1/kappa
+PASS T5b N=12 branch-supported member is nonzero when A_bb != kappa I
+CTRL-FIRED T5b N=12 invariant but non-scalar complement fails (res 0.188)
+CTRL-FIRED T5b N=12 scalar but coupled complement fails (res 0.146)
+PASS T5b Jacobi l=0 M=10 tip k=1: no branch-supported member (res 0.301)
+PASS T5b Jacobi l=0 M=10 tip k=2: no branch-supported member (res 0.294)
+PASS T5b Jacobi l=0 M=10 tip k=3: no branch-supported member (res 0.281)
+PASS T5b Jacobi l=0 M=30 tip k=1: no branch-supported member (res 0.319)
+PASS T5b Jacobi l=0 M=30 tip k=2: no branch-supported member (res 0.319)
+PASS T5b Jacobi l=0 M=30 tip k=3: no branch-supported member (res 0.318)
+PASS T5b Jacobi l=1 M=10 tip k=1: no branch-supported member (res 0.301)
+PASS T5b Jacobi l=1 M=10 tip k=2: no branch-supported member (res 0.292)
+PASS T5b Jacobi l=1 M=10 tip k=3: no branch-supported member (res 0.277)
+PASS T5b Jacobi l=1 M=30 tip k=1: no branch-supported member (res 0.319)
+PASS T5b Jacobi l=1 M=30 tip k=2: no branch-supported member (res 0.319)
+PASS T5b Jacobi l=1 M=30 tip k=3: no branch-supported member (res 0.318)
+PASS T5b Jacobi l=2 M=10 tip k=1: no branch-supported member (res 0.300)
+PASS T5b Jacobi l=2 M=10 tip k=2: no branch-supported member (res 0.289)
+PASS T5b Jacobi l=2 M=10 tip k=3: no branch-supported member (res 0.274)
+PASS T5b Jacobi l=2 M=30 tip k=1: no branch-supported member (res 0.319)
+PASS T5b Jacobi l=2 M=30 tip k=2: no branch-supported member (res 0.319)
+PASS T5b Jacobi l=2 M=30 tip k=3: no branch-supported member (res 0.317)
+--- T6 capacity: Var(H) = d2/dn2 ln Tr rho^n at n=1 ---
+PASS T6 d=2 t=0 Var(H) = W''(1) (0.128051 vs 0.128051)
+PASS T6 d=2 t=0 non-maximally-mixed rho has Var(H) > 0
+PASS T6 d=2 t=1 Var(H) = W''(1) (0.005596 vs 0.005596)
+PASS T6 d=2 t=1 non-maximally-mixed rho has Var(H) > 0
+PASS T6 d=2 t=2 Var(H) = W''(1) (0.386975 vs 0.386975)
+PASS T6 d=2 t=2 non-maximally-mixed rho has Var(H) > 0
+PASS T6 d=2 maximally mixed: Var(H) = 0 and ln Tr rho^n affine in n
+PASS T6 d=3 t=0 Var(H) = W''(1) (0.298534 vs 0.298534)
+PASS T6 d=3 t=0 non-maximally-mixed rho has Var(H) > 0
+PASS T6 d=3 t=1 Var(H) = W''(1) (0.057935 vs 0.057935)
+PASS T6 d=3 t=1 non-maximally-mixed rho has Var(H) > 0
+PASS T6 d=3 t=2 Var(H) = W''(1) (0.223810 vs 0.223810)
+PASS T6 d=3 t=2 non-maximally-mixed rho has Var(H) > 0
+PASS T6 d=3 maximally mixed: Var(H) = 0 and ln Tr rho^n affine in n
+PASS T6 d=5 t=0 Var(H) = W''(1) (0.338635 vs 0.338635)
+PASS T6 d=5 t=0 non-maximally-mixed rho has Var(H) > 0
+PASS T6 d=5 t=1 Var(H) = W''(1) (0.440227 vs 0.440227)
+PASS T6 d=5 t=1 non-maximally-mixed rho has Var(H) > 0
+PASS T6 d=5 t=2 Var(H) = W''(1) (0.629623 vs 0.629623)
+PASS T6 d=5 t=2 non-maximally-mixed rho has Var(H) > 0
+PASS T6 d=5 maximally mixed: Var(H) = 0 and ln Tr rho^n affine in n
+PASS T6 d=10 t=0 Var(H) = W''(1) (0.688956 vs 0.688956)
+PASS T6 d=10 t=0 non-maximally-mixed rho has Var(H) > 0
+PASS T6 d=10 t=1 Var(H) = W''(1) (0.341058 vs 0.341058)
+PASS T6 d=10 t=1 non-maximally-mixed rho has Var(H) > 0
+PASS T6 d=10 t=2 Var(H) = W''(1) (0.615033 vs 0.615033)
+PASS T6 d=10 t=2 non-maximally-mixed rho has Var(H) > 0
+PASS T6 d=10 maximally mixed: Var(H) = 0 and ln Tr rho^n affine in n
+PASS T6 cone kappa=0.05: S = Var = 2 kappa (S 0.100000 Var 0.100000)
+CTRL-FIRED T6 cone kappa=0.05: ln Tr rho^n not affine (third difference != 0)
+PASS T6 cone kappa=0.30: S = Var = 2 kappa (S 0.600000 Var 0.600000)
+CTRL-FIRED T6 cone kappa=0.30: ln Tr rho^n not affine (third difference != 0)
+PASS T6 cone kappa=1.70: S = Var = 2 kappa (S 3.400000 Var 3.400000)
+CTRL-FIRED T6 cone kappa=1.70: ln Tr rho^n not affine (third difference != 0)
+PASS T6 bosonic mode nu=0.6: Var(H) = eps^2 q/(1-q)^2 > 0 (0.63249 vs 0.63249)
+PASS T6 bosonic mode nu=1.0: Var(H) = eps^2 q/(1-q)^2 > 0 (0.90521 vs 0.90521)
+PASS T6 bosonic mode nu=3.0: Var(H) = eps^2 q/(1-q)^2 > 0 (0.99062 vs 0.99062)
+--- T7 codimension once H is non-scalar (item 251 consistency) ---
+PASS T7 N=2 non-scalar H: kernel dim = N(N+1)/2 - 2 = 1
+CTRL-FIRED T7 N=2 scalar H: kernel is the full traceless sector
+PASS T7 N=3 non-scalar H: kernel dim = N(N+1)/2 - 2 = 4
+CTRL-FIRED T7 N=3 scalar H: kernel is the full traceless sector
+PASS T7 N=5 non-scalar H: kernel dim = N(N+1)/2 - 2 = 13
+CTRL-FIRED T7 N=5 scalar H: kernel is the full traceless sector
+PASS T7 N=7 non-scalar H: kernel dim = N(N+1)/2 - 2 = 26
+CTRL-FIRED T7 N=7 scalar H: kernel is the full traceless sector
+--- T8 Gaussian modular Hamiltonian of a coupled chain is non-scalar ---
+PASS T8 chain N=4 k=2: modular energies finite, Var(H_D) = 0.3621 > 0
+PASS T8 chain N=8 k=3: modular energies finite, Var(H_D) = 0.4029 > 0
+PASS T8 chain N=12 k=6: modular energies finite, Var(H_D) = 0.4139 > 0
+--- T9 site-spanned versus eigenvector supports of the Jacobi chains (F2) ---
+PASS T9 Jacobi l=0 M=10 eigvec 0: support non-coordinate (10 sites), uncoupled (||Pi_b A Pi_c||=3.8e-15)
+PASS T9 Jacobi l=0 M=10 eigvec 0: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=7.1e-17)
+PASS T9 Jacobi l=0 M=10 eigvec 0: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=0 M=10 eigvec 5: support non-coordinate (10 sites), uncoupled (||Pi_b A Pi_c||=1.3e-14)
+PASS T9 Jacobi l=0 M=10 eigvec 5: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=7.8e-17)
+PASS T9 Jacobi l=0 M=10 eigvec 5: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=0 M=10 eigvec 9: support non-coordinate (10 sites), uncoupled (||Pi_b A Pi_c||=2.7e-14)
+PASS T9 Jacobi l=0 M=10 eigvec 9: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=7.5e-16)
+PASS T9 Jacobi l=0 M=10 eigvec 9: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=0 M=10: all 1022 site-spanned proper supports coupled, min residual 0.175 > 0
+PASS T9 Jacobi l=0 M=30 eigvec 0: support non-coordinate (30 sites), uncoupled (||Pi_b A Pi_c||=1.4e-14)
+PASS T9 Jacobi l=0 M=30 eigvec 0: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=2.5e-17)
+PASS T9 Jacobi l=0 M=30 eigvec 0: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=0 M=30 eigvec 15: support non-coordinate (30 sites), uncoupled (||Pi_b A Pi_c||=3.8e-14)
+PASS T9 Jacobi l=0 M=30 eigvec 15: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=7.4e-17)
+PASS T9 Jacobi l=0 M=30 eigvec 15: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=0 M=30 eigvec 29: support non-coordinate (18 sites), uncoupled (||Pi_b A Pi_c||=4.0e-14)
+PASS T9 Jacobi l=0 M=30 eigvec 29: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=1.7e-16)
+PASS T9 Jacobi l=0 M=30 eigvec 29: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=0 M=30: all 200 site-spanned proper supports coupled, min residual 0.213 > 0
+CTRL-FIRED T9 l=0 cut chain: the coupling guard detects an uncoupled site support
+CTRL-FIRED T9 l=0 random rank-1 support: class-as-written member fails (res 0.276)
+PASS T9 Jacobi l=1 M=10 eigvec 0: support non-coordinate (10 sites), uncoupled (||Pi_b A Pi_c||=6.0e-15)
+PASS T9 Jacobi l=1 M=10 eigvec 0: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=4.3e-17)
+PASS T9 Jacobi l=1 M=10 eigvec 0: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=1 M=10 eigvec 5: support non-coordinate (10 sites), uncoupled (||Pi_b A Pi_c||=1.3e-14)
+PASS T9 Jacobi l=1 M=10 eigvec 5: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=1.0e-16)
+PASS T9 Jacobi l=1 M=10 eigvec 5: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=1 M=10 eigvec 9: support non-coordinate (10 sites), uncoupled (||Pi_b A Pi_c||=4.4e-14)
+PASS T9 Jacobi l=1 M=10 eigvec 9: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=8.2e-16)
+PASS T9 Jacobi l=1 M=10 eigvec 9: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=1 M=10: all 1022 site-spanned proper supports coupled, min residual 0.176 > 0
+PASS T9 Jacobi l=1 M=30 eigvec 0: support non-coordinate (30 sites), uncoupled (||Pi_b A Pi_c||=1.2e-14)
+PASS T9 Jacobi l=1 M=30 eigvec 0: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=2.2e-17)
+PASS T9 Jacobi l=1 M=30 eigvec 0: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=1 M=30 eigvec 15: support non-coordinate (30 sites), uncoupled (||Pi_b A Pi_c||=3.0e-14)
+PASS T9 Jacobi l=1 M=30 eigvec 15: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=9.2e-17)
+PASS T9 Jacobi l=1 M=30 eigvec 15: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=1 M=30 eigvec 29: support non-coordinate (19 sites), uncoupled (||Pi_b A Pi_c||=1.2e-13)
+PASS T9 Jacobi l=1 M=30 eigvec 29: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=3.8e-16)
+PASS T9 Jacobi l=1 M=30 eigvec 29: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=1 M=30: all 200 site-spanned proper supports coupled, min residual 0.180 > 0
+CTRL-FIRED T9 l=1 cut chain: the coupling guard detects an uncoupled site support
+CTRL-FIRED T9 l=1 random rank-1 support: class-as-written member fails (res 0.326)
+PASS T9 Jacobi l=2 M=10 eigvec 0: support non-coordinate (10 sites), uncoupled (||Pi_b A Pi_c||=4.2e-15)
+PASS T9 Jacobi l=2 M=10 eigvec 0: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=6.3e-17)
+PASS T9 Jacobi l=2 M=10 eigvec 0: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=2 M=10 eigvec 5: support non-coordinate (10 sites), uncoupled (||Pi_b A Pi_c||=7.6e-15)
+PASS T9 Jacobi l=2 M=10 eigvec 5: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=9.5e-17)
+PASS T9 Jacobi l=2 M=10 eigvec 5: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=2 M=10 eigvec 9: support non-coordinate (10 sites), uncoupled (||Pi_b A Pi_c||=1.0e-14)
+PASS T9 Jacobi l=2 M=10 eigvec 9: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=1.0e-16)
+PASS T9 Jacobi l=2 M=10 eigvec 9: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=2 M=10: all 1022 site-spanned proper supports coupled, min residual 0.176 > 0
+PASS T9 Jacobi l=2 M=30 eigvec 0: support non-coordinate (30 sites), uncoupled (||Pi_b A Pi_c||=2.3e-14)
+PASS T9 Jacobi l=2 M=30 eigvec 0: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=2.6e-17)
+PASS T9 Jacobi l=2 M=30 eigvec 0: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=2 M=30 eigvec 15: support non-coordinate (30 sites), uncoupled (||Pi_b A Pi_c||=3.3e-14)
+PASS T9 Jacobi l=2 M=30 eigvec 15: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=6.0e-17)
+PASS T9 Jacobi l=2 M=30 eigvec 15: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=2 M=30 eigvec 29: support non-coordinate (19 sites), uncoupled (||Pi_b A Pi_c||=1.3e-13)
+PASS T9 Jacobi l=2 M=30 eigvec 29: class-as-written member is branch-supported and nonzero (||Pi_c P||/||P||=2.4e-16)
+PASS T9 Jacobi l=2 M=30 eigvec 29: normalised negative holds (Pi_c A, Pi_c A^2 != 0)
+PASS T9 Jacobi l=2 M=30: all 200 site-spanned proper supports coupled, min residual 0.180 > 0
+CTRL-FIRED T9 l=2 cut chain: the coupling guard detects an uncoupled site support
+CTRL-FIRED T9 l=2 random rank-1 support: class-as-written member fails (res 0.157)
+====
+checks 262, controls 51, failures 0

@@ -1,0 +1,7 @@
+== Part D
+PASS D1 control: the cubic trace is nonzero for generic C, X (check is not vacuous)
+PASS D1 control: a C symmetric in its first pair gives zero
+PASS D1 Tr(C_{mnl}[X^m,X^n]X^l) depends only on the totally antisymmetric part of C (numeric, N=5)
+PASS D2 det(eps_{mnls} Thetabar^{mn}) = 16 theta1^2 theta2^2 != 0
+PASS D2 constant block solves the tree eom of YM+cubic only if the antisymmetric C vanishes
+ALL REQUESTED PARTS PASS

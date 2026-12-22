@@ -1,0 +1,127 @@
+PASS T1 third difference of A_scalar(X+tV) vanishes N=2  max|D3|=1.07e-14
+PASS T1 second difference nonzero (genuinely quadratic) A_scalar N=2  max|D2|=3.85e+01
+PASS T1 third difference of A_conn(X+tV) vanishes N=2  max|D3|=2.31e-14
+PASS T1 second difference nonzero (genuinely quadratic) A_conn N=2  max|D2|=3.85e+01
+CTRL-FIRED T1 tooth: ln det A is not quadratic in X
+PASS T1 A_conn(no gf) is the Hessian of S_tree (YM+C) N=2  188.655867 vs 188.655969
+PASS T1 third difference of A_scalar(X+tV) vanishes N=3  max|D3|=1.03e-13
+PASS T1 second difference nonzero (genuinely quadratic) A_scalar N=3  max|D2|=6.60e+01
+PASS T1 third difference of A_conn(X+tV) vanishes N=3  max|D3|=1.03e-13
+PASS T1 second difference nonzero (genuinely quadratic) A_conn N=3  max|D2|=6.60e+01
+CTRL-FIRED T1 tooth: ln det A is not quadratic in X
+PASS T1 A_conn(no gf) is the Hessian of S_tree (YM+C) N=3  405.872179 vs 405.872374
+PASS T2 closed form = integer cover n=2 (case1)
+PASS T2 closed form = integer cover n=2 (case2)
+PASS T2 closed form = integer cover n=3 (case1)
+PASS T2 closed form = integer cover n=3 (case2)
+PASS T2 S_D=(1-n d_n)W|_1 = -Tr(G P) [case1]  5.94251751 vs 5.94251750
+PASS T2 S_D=(1-n d_n)W|_1 = -Tr(G P) [case2]  5.94251751 vs 5.94251750
+PASS T2 S_D = -2 D Gamma_1(X)[u] (transported tip)
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (analytic) N=2 s=0.4 scalar  resp=-8.752952e+00 -2H=-8.752952e+00
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (fd ln det) N=2 s=0.4 scalar  -2H_fd=-8.752952e+00
+PASS T3 dS_D = Tr(GBGP) - Tr(G dP) N=2 s=0.4 scalar
+CTRL-FIRED T3 tooth: fixed-P response != transported response N=2 s=0.4 scalar  Tr(G dP)=1.044e+01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (analytic) N=2 s=0.4 conn  resp=-5.472753e+00 -2H=-5.472753e+00
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (fd ln det) N=2 s=0.4 conn  -2H_fd=-5.472747e+00
+PASS T3 dS_D = Tr(GBGP) - Tr(G dP) N=2 s=0.4 conn
+CTRL-FIRED T3 tooth: fixed-P response != transported response N=2 s=0.4 conn  Tr(G dP)=7.246e+01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (analytic) N=2 s=1.0 scalar  resp=-1.159613e+00 -2H=-1.159613e+00
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (fd ln det) N=2 s=1.0 scalar  -2H_fd=-1.159613e+00
+PASS T3 dS_D = Tr(GBGP) - Tr(G dP) N=2 s=1.0 scalar
+CTRL-FIRED T3 tooth: fixed-P response != transported response N=2 s=1.0 scalar  Tr(G dP)=1.513e+00
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (analytic) N=2 s=1.0 conn  resp=3.506122e+01 -2H=3.506122e+01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (fd ln det) N=2 s=1.0 conn  -2H_fd=3.506125e+01
+PASS T3 dS_D = Tr(GBGP) - Tr(G dP) N=2 s=1.0 conn
+CTRL-FIRED T3 tooth: fixed-P response != transported response N=2 s=1.0 conn  Tr(G dP)=1.529e+01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (analytic) N=3 s=0.4 scalar  resp=5.664403e+00 -2H=5.664403e+00
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (fd ln det) N=3 s=0.4 scalar  -2H_fd=5.664403e+00
+PASS T3 dS_D = Tr(GBGP) - Tr(G dP) N=3 s=0.4 scalar
+CTRL-FIRED T3 tooth: fixed-P response != transported response N=3 s=0.4 scalar  Tr(G dP)=-7.374e+00
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (analytic) N=3 s=0.4 conn  resp=-7.377490e+00 -2H=-7.377490e+00
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (fd ln det) N=3 s=0.4 conn  -2H_fd=-7.377494e+00
+PASS T3 dS_D = Tr(GBGP) - Tr(G dP) N=3 s=0.4 conn
+CTRL-FIRED T3 tooth: fixed-P response != transported response N=3 s=0.4 conn  Tr(G dP)=-4.445e+01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (analytic) N=3 s=1.0 scalar  resp=-9.746705e-01 -2H=-9.746705e-01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (fd ln det) N=3 s=1.0 scalar  -2H_fd=-9.746705e-01
+PASS T3 dS_D = Tr(GBGP) - Tr(G dP) N=3 s=1.0 scalar
+CTRL-FIRED T3 tooth: fixed-P response != transported response N=3 s=1.0 scalar  Tr(G dP)=9.587e-01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (analytic) N=3 s=1.0 conn  resp=9.656195e+01 -2H=9.656195e+01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (fd ln det) N=3 s=1.0 conn  -2H_fd=9.656239e+01
+PASS T3 dS_D = Tr(GBGP) - Tr(G dP) N=3 s=1.0 conn
+CTRL-FIRED T3 tooth: fixed-P response != transported response N=3 s=1.0 conn  Tr(G dP)=1.041e+01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (analytic) N=4 s=0.4 scalar  resp=-1.782925e+01 -2H=-1.782925e+01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (fd ln det) N=4 s=0.4 scalar  -2H_fd=-1.782925e+01
+PASS T3 dS_D = Tr(GBGP) - Tr(G dP) N=4 s=0.4 scalar
+CTRL-FIRED T3 tooth: fixed-P response != transported response N=4 s=0.4 scalar  Tr(G dP)=1.964e+01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (analytic) N=4 s=0.4 conn  resp=-8.406392e+01 -2H=-8.406392e+01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (fd ln det) N=4 s=0.4 conn  -2H_fd=-8.406391e+01
+PASS T3 dS_D = Tr(GBGP) - Tr(G dP) N=4 s=0.4 conn
+CTRL-FIRED T3 tooth: fixed-P response != transported response N=4 s=0.4 conn  Tr(G dP)=8.716e+01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (analytic) N=4 s=1.0 scalar  resp=-1.184012e+00 -2H=-1.184012e+00
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (fd ln det) N=4 s=1.0 scalar  -2H_fd=-1.184013e+00
+PASS T3 dS_D = Tr(GBGP) - Tr(G dP) N=4 s=1.0 scalar
+CTRL-FIRED T3 tooth: fixed-P response != transported response N=4 s=1.0 scalar  Tr(G dP)=1.803e+00
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (analytic) N=4 s=1.0 conn  resp=-3.537586e+01 -2H=-3.537586e+01
+PASS T3 dS_D = -2 Hess_X Gamma1[dX,u] (fd ln det) N=4 s=1.0 conn  -2H_fd=-3.537587e+01
+PASS T3 dS_D = Tr(GBGP) - Tr(G dP) N=4 s=1.0 conn
+CTRL-FIRED T3 tooth: fixed-P response != transported response N=4 s=1.0 conn  Tr(G dP)=2.523e+01
+CTRL-FIRED T3 tooth: generic symmetric P is not DA(X)[u] for any u (range deficiency)  rank DA=12 of 136 sym dims, rel resid=0.979
+PASS T4 -2 d2/ds2 (1/2)ln det(A+sB) = Tr(GBGB) [scalar]
+PASS T4 Tr(GBGB)/Tr(BB) > 0 on 20 random B in Ran DA [scalar]  min ratio=8.362e-04
+PASS T4 -2 d2/ds2 (1/2)ln det(A+sB) = Tr(GBGB) [conn]
+PASS T4 Tr(GBGB)/Tr(BB) > 0 on 20 random B in Ran DA [conn]  min ratio=2.394e-03
+INFO T4 conn+ghost(-2) weighted Fisher form at 40 samples: #pos=40 #neg=0 (no claim made)
+PASS T5 translations are exact zero modes of HS and HessGamma1 N=2
+PASS T5 summed-sector response = -2 dX.HessGamma1.u N=2  4.718916e+01 vs 4.718916e+01
+PASS T5 HS = Hessian of S_tree (exact stencil) N=2
+PASS T5 dXs solves the linearised one-loop equation with source dJ N=2 g2=0.5  cond=1.1e+01 |dJ|=7.512e+00
+PASS T5 on shell, tree not carried: dS = 2 D2S[dX,u] - 2<dJ,u>  N=2 g2=0.5  4.437793e+00 vs 4.437793e+00
+PASS T5 nonvacuous: |dS| and |2<dJ,u>| both O(1e-2) or larger N=2 g2=0.5  |dS|=4.438e+00 |2dJu|=1.905e+00
+PASS T5 on shell, tree carried: dS = -2<dJ,u>  N=2 g2=0.5  1.904917e+00 vs 1.904917e+00
+CTRL-FIRED T5 tooth: off-shell dX gives dS != -2<dJ,u> (tree carried) N=2 g2=0.5  4.320e+00 vs 1.905e+00
+PASS T5 dXs solves the linearised one-loop equation with source dJ N=2 g2=2.0  cond=2.8e+02 |dJ|=2.690e-01
+PASS T5 on shell, tree not carried: dS = 2 D2S[dX,u] - 2<dJ,u>  N=2 g2=2.0  -3.756807e+00 vs -3.756807e+00
+PASS T5 nonvacuous: |dS| and |2<dJ,u>| both O(1e-2) or larger N=2 g2=2.0  |dS|=3.757e+00 |2dJu|=5.118e-02
+PASS T5 on shell, tree carried: dS = -2<dJ,u>  N=2 g2=2.0  5.118390e-02 vs 5.118390e-02
+CTRL-FIRED T5 tooth: off-shell dX gives dS != -2<dJ,u> (tree carried) N=2 g2=2.0  3.175e+01 vs 5.118e-02
+PASS T5 constructed tree zero mode u0 N=2
+PASS T5 found coupling with a sourceless one-loop shell direction N=2
+PASS T5 dX0 is on the sourceless shell N=2  lambda=1.48e-15
+PASS T5 dX0 is not a trivial direction (B != 0) N=2  max|B|=1.959e+00
+PASS T5 sourceless shell + tree-zero-mode tip => dS_D = 0 (fd response) N=2  dS=-5.89e-10
+CTRL-FIRED T5 tooth: same dX0, generic tip u => dS_D != 0 N=2  dS=8.555e-01
+CTRL-FIRED T5 tooth: off-shell dX, tree-zero-mode tip => dS_D != 0 N=2  dS=-8.332e+00
+PASS T5 translations are exact zero modes of HS and HessGamma1 N=3
+PASS T5 summed-sector response = -2 dX.HessGamma1.u N=3  3.644291e-01 vs 3.644290e-01
+PASS T5 HS = Hessian of S_tree (exact stencil) N=3
+PASS T5 dXs solves the linearised one-loop equation with source dJ N=3 g2=0.5  cond=1.2e+02 |dJ|=2.605e+00
+PASS T5 on shell, tree not carried: dS = 2 D2S[dX,u] - 2<dJ,u>  N=3 g2=0.5  2.465512e+01 vs 2.465512e+01
+PASS T5 nonvacuous: |dS| and |2<dJ,u>| both O(1e-2) or larger N=3 g2=0.5  |dS|=2.466e+01 |2dJu|=4.124e+00
+PASS T5 on shell, tree carried: dS = -2<dJ,u>  N=3 g2=0.5  -4.124385e+00 vs -4.124385e+00
+CTRL-FIRED T5 tooth: off-shell dX gives dS != -2<dJ,u> (tree carried) N=3 g2=0.5  3.158e+01 vs -4.124e+00
+PASS T5 dXs solves the linearised one-loop equation with source dJ N=3 g2=2.0  cond=2.7e+01 |dJ|=1.363e+00
+PASS T5 on shell, tree not carried: dS = 2 D2S[dX,u] - 2<dJ,u>  N=3 g2=2.0  6.361933e+00 vs 6.361933e+00
+PASS T5 nonvacuous: |dS| and |2<dJ,u>| both O(1e-2) or larger N=3 g2=2.0  |dS|=6.362e+00 |2dJu|=1.641e+00
+PASS T5 on shell, tree carried: dS = -2<dJ,u>  N=3 g2=2.0  -1.641270e+00 vs -1.641270e+00
+CTRL-FIRED T5 tooth: off-shell dX gives dS != -2<dJ,u> (tree carried) N=3 g2=2.0  8.868e+00 vs -1.641e+00
+PASS T5 constructed tree zero mode u0 N=3
+PASS T5 found coupling with a sourceless one-loop shell direction N=3
+PASS T5 dX0 is on the sourceless shell N=3  lambda=9.23e-16
+PASS T5 dX0 is not a trivial direction (B != 0) N=3  max|B|=2.082e+00
+PASS T5 sourceless shell + tree-zero-mode tip => dS_D = 0 (fd response) N=3  dS=-1.17e-10
+CTRL-FIRED T5 tooth: same dX0, generic tip u => dS_D != 0 N=3  dS=7.078e-01
+CTRL-FIRED T5 tooth: off-shell dX, tree-zero-mode tip => dS_D != 0 N=3  dS=-7.516e-01
+PASS T6 gauge-orbit tip gives S_D = 0 N=2 scalar  S_D=-1.39e-16
+CTRL-FIRED T6 tooth: fixed u = [L,X] (not transported along the orbit) gives -2Hess != 0 N=2 scalar  -2H=-2.761e+00
+PASS T6 -2Hess[dX,u] - 2 DGamma1[Du dX] = 0 along the orbit N=2 scalar  sum=0.00e+00
+PASS T6 gauge-orbit tip gives S_D = 0 N=2 conn  S_D=2.22e-16
+CTRL-FIRED T6 tooth: fixed u = [L,X] (not transported along the orbit) gives -2Hess != 0 N=2 conn  -2H=-7.106e-01
+PASS T6 -2Hess[dX,u] - 2 DGamma1[Du dX] = 0 along the orbit N=2 conn  sum=9.33e-15
+PASS T6 gauge-orbit tip gives S_D = 0 N=3 scalar  S_D=-1.72e-15
+CTRL-FIRED T6 tooth: fixed u = [L,X] (not transported along the orbit) gives -2Hess != 0 N=3 scalar  -2H=6.112e+00
+PASS T6 -2Hess[dX,u] - 2 DGamma1[Du dX] = 0 along the orbit N=3 scalar  sum=-4.44e-15
+PASS T6 gauge-orbit tip gives S_D = 0 N=3 conn  S_D=-3.46e-14
+CTRL-FIRED T6 tooth: fixed u = [L,X] (not transported along the orbit) gives -2Hess != 0 N=3 conn  -2H=1.241e+00
+PASS T6 -2Hess[dX,u] - 2 DGamma1[Du dX] = 0 along the orbit N=3 conn  sum=-1.54e-13
+
+ALL CHECKS PASSED (97 checks, 27 controls fired)

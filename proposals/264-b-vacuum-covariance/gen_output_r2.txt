@@ -1,0 +1,66 @@
+PRE   appH sha1 f06410d59e7a2ee322bcc07f466f1604a77b7076  1503454 B
+anchor unique at PRE L3481, preceded by the item-263 paragraph (PRE L3386)
+title present once (PRE L2806): Locality of the \(\LUV^2\) term for bounded regions of the sl
+title present once (PRE L2705): Small balls in a reflection plane: the fixed-volume area chan
+title present once (PRE L2912): A bounded-region subsystem built from the coordinate matrices
+title present once (PRE L4629): The conjugate of the half-space state and the matrix gauge tr
+item-263 objects present in the preceding paragraph: tau_D, F_tau relation, c_even, covariance, Im part
+small-balls paragraph records the cubic term at the constant block
+labels verified: eq:Smatrix ass:EE ass:emergent-op
+verification outputs: all PASS (default and off-default)
+quote-check: 20/20 quoted strings present in their output files
+QCTRL-FIRED wrong-number
+quote-check: all 6 r2-quoted strings (connection check) also appear verbatim in proposal-r2.md
+QCTRL-FIRED md-wrong-number
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+review-r1 corrected snippets extracted: 2
+extra guards: CLEAN
+XCTRL-FIRED backslash-survival
+XCTRL-FIRED quoted-decimals
+XCTRL-FIRED html-entity
+XCTRL-FIRED forbidden
+XCTRL-FIRED env-balance
+XCTRL-FIRED display-balance
+XCTRL-FIRED doubled-backslash
+XCTRL-FIRED status-count
+XCTRL-FIRED label-text
+XCTRL-FIRED ws-missing
+XCTRL-FIRED ws-withdrawn
+XCTRL-FIRED cite-count
+XCTRL-FIRED closer
+XCTRL-FIRED snippet-verbatim
+XCTRL-FIRED ws-withdrawn#r1
+POST recomputed independently by slicing: equal
+labels / Status / Priority / Completion counts unchanged: 17 / 11 / 11 / 11
+PRE   sha1 f06410d59e7a2ee322bcc07f466f1604a77b7076  1503454 B
+INS   sha1 a174e40d0b6c2e704d92684e22290dbd62496545  7895 B  CRLF=80
+POST  sha1 54c307bed6c549dda45b5718a149a777c1bd5cb4  1511349 B
+anchor PRE line 3481, POST line 3561
+payload POST lines 3481-3560
+APPH  PRE sha1 f06410d59e7a2ee322bcc07f466f1604a77b7076 1503454 B -> POST sha1 54c307bed6c549dda45b5718a149a777c1bd5cb4 1511349 B
+INS   sha1 a174e40d0b6c2e704d92684e22290dbd62496545 7895 B, 80 CRLF
+wrote payload_r2_crlf.tex, appH-spliced-r2.tex

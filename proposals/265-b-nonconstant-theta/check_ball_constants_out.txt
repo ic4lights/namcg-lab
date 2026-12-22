@@ -1,0 +1,4 @@
+fixed-volume area coefficient of l^4: -4*pi/(5*a**2) ; equals -(2pi/15) R: True
+TOOTH -(pi/15) R rejected: True
+-(2pi/15) * (-2) = 4*pi/15
+int_ball (l^2-r^2)/(2l) d^3x = 4*pi*ell**4/15 ; equals 4 pi l^4/15: True

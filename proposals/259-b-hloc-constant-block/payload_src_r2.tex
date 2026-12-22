@@ -1,0 +1,111 @@
+\paragraph{The relative heat trace at the constant block for a closed entangling surface, and the order-\(\LUV\) term of kinked doubled data (derivation within the class; not closure).}
+The paragraph on locality of the \(\LUV^2\) term for bounded regions of the slice assumes a local expansion of the
+relative heat trace on the cover branched along \(\partial D\), and the preceding paragraph uses it at the constant
+block. There the scalar, connection and ghost operators act as \(\Box\) on every component of a fibre glued without
+rotation, and a linear map carries \(G\) to the Euclidean metric and \(\Pi\) to a hyperplane. Let \(M_n\) be the
+\(n\)-sheeted cover of \(\mathbb R^4\) branched along the smooth closed surface \(\Sigma=\partial D\subset\Pi\),
+\(\Delta_n\) the Friedrichs extension of the Laplacian on \(M_n\), \(\pi\) the projection, and
+\[
+  T_n(s)=\int_{M_n}\bigl(e^{-s\Delta_n}(x,x)-e^{-s\Delta_1}(\pi x,\pi x)\bigr)\,\mathrm dx ,
+\]
+whose integrand is exponentially small in \(d^2/s\) at distance \(d\) from \(\Sigma\), by finite propagation speed.
+
+\emph{Expansion.} Place \(D\) in a flat four-torus and branch the torus along \(\Sigma\). With \(y\) on \(\Sigma\) and
+coordinates \(u\) of its normal plane, \(u^1\) along the normal of \(\Pi\) and \(u^2\) along the normal \(\nu\) of
+\(\Sigma\) in \(\Pi\), the flat metric is
+\[
+  \mathrm du^2+\bigl(\mathfrak h-2u^2K+(u^2)^2K\mathfrak h^{-1}K\bigr)_{ab}\,\mathrm dy^a\mathrm dy^b ,
+\]
+with \(\mathfrak h\) the induced metric and \(K\) the second fundamental form of \(\Sigma\) in \(\Pi\); the normal of
+\(\Pi\) is parallel, so there are no mixed terms. On the cover \(u\) ranges over the cone of angle \(2\pi n\), so the
+branched torus is a compact space with the simple edge \(\Sigma\), fibre a circle, and a metric that differs from the
+product edge metric by a term of order \(\lvert u\rvert\), an asymptotically admissible edge metric
+in the sense of~\cite{MazzeoVertman2012}. Their heat-trace theorem for the Friedrichs extension gives an expansion in
+powers \(s^{\ell-2}\) and \(s^{(\ell-2)/2}\), with terms \(s^{(\ell-2)/2}\ln s\) for even \(\ell\). The interior terms
+cancel in \(T_n\), since the cover is flat with \(n\) times the volume, and the torus changes \(T_n\) by an
+exponentially small amount. Hence
+\[
+  T_n(s)=C_0\,s^{-1}+G_0\,s^{-1}\ln s+C_1\,s^{-1/2}+O(\lvert\ln s\rvert).
+\]
+
+\emph{Coefficients.} A dilation by \(\lambda\) carries the cover of \(\Sigma\) to that of \(\lambda\Sigma\) and \(s\) to
+\(\lambda^2s\). The only datum of dimension zero at \(y\in\Sigma\) is the metric, and the frozen model there is the cone
+of angle \(2\pi n\) times the tangent plane, whose relative trace per unit area is
+\(\tfrac1{12}(\tfrac1n-n)/(4\pi s)\), the flat-cone term of the paragraph on the replica cone
+coefficient. Hence \(C_0=\tfrac1{12}(\tfrac1n-n)A_G(\Sigma)/4\pi\), and \(G_0=0\), since \(C_0\) and \(G_0\), integrals of data
+of dimension zero, both scale as the area, while \(\ln s\) shifts by \(2\ln\lambda\). The only datum of dimension one is \(K\), and \(C_1\) is the term
+linear in \(K\), the first-order term of the parametrix about the frozen model. In the coordinates above the Laplacian
+is that of the frozen model plus \(-\operatorname{tr}K\,\partial_{u^2}\) and \(2u^2K^{ab}\partial_a\partial_b\), and the
+measure carries the factor \(1-u^2\operatorname{tr}K\), up to data of dimension at least two. All of these are odd
+under \(u\mapsto-u\), which lifts to the rotation by \(\pi\) of the cone, an isometry of the frozen model for every
+\(n\), so their first-order contribution vanishes and \(C_1=0\):
+\[
+  T_n(s)=\frac1{12}\Bigl(\frac1n-n\Bigr)\frac{A_G(\partial D)}{4\pi s}+O(\lvert\ln s\rvert).
+\]
+The data of order \(s^0\) are quadratic in \(K\), the intrinsic curvature \((\operatorname{tr}K)^2-\operatorname{tr}K^2\)
+of \(\Sigma\) among them, and their coefficients are not computed here. On the cover of \(\mathbb R^3\) branched along
+a circle, reduced by its rotation symmetry to modes in a plane through the axis, a finite-element evaluation gives a
+relative trace whose deviation from the value for a straight line with the same mode sum is of relative order \(s\),
+with no term of order \(s^0\) from the curvature. At the constant block the local expansion assumed in the paragraph
+on locality of the \(\LUV^2\) term for bounded regions of the slice is therefore derived through the order
+\(s^{-1/2}\) for every smooth bounded \(D\), and of the hypotheses under which the preceding paragraph gives the
+\(\LUV^2\) term of the replica entropy of \(\mathcal A^J_D\), only the proper-time limits remain.
+
+\emph{Kinked doubled data.} At first order about the constant block the doubled data need not be smooth across
+\(\Pi\). Write the doubled metric in coordinates normal to \(\Pi\) as \(G_{ij}+2\lvert u^1\rvert k_{ij}\) up to terms
+of order \((u^1)^2\), with \(i,j\) along \(\Pi\), so that \(k\) is minus the extrinsic curvature of \(\Pi\) in \(H_-\)
+for the normal pointing into \(H_+\), the extrinsic curvature being half the normal derivative of the induced metric,
+and let \(\kappa_\sigma\) be the coefficient of \(\lvert u^1\rvert\) in \(\sigma=\ln(\rho/\sqrt G)\). Both vanish when
+the coefficient data are invariant under \(P\). The first-order change of the relative trace is computed on the cone
+of angle \(2\pi n\), whose relative heat kernel has the diagonal moments
+\[
+  m_p(n)=-\frac{\Gamma(1+p/2)}{4\pi}\int_0^\infty
+  \frac{\sin(\pi/n)\,\cosh^{-2-p}(t/2)}{\cosh(t/n)-\cos(\pi/n)}\,\mathrm dt ,
+\]
+with \(m_0=\tfrac1{12}(\tfrac1n-n)\), and \(m_1=-1/(6\sqrt\pi)\), \(m_{-1}=-1/(2\sqrt\pi)\) at \(n=2\). Its term in
+\(s^{-1/2}\) is
+\[
+  \frac{s^{-1/2}}{4\pi^2}\int_{\partial D}\bigl(-m_{-1}\kappa_\sigma+(2m_1-m_{-1})\operatorname{tr}k_\parallel
+  -2m_1k_{\nu\nu}\bigr)\,\mathrm dA_G ,
+\]
+with \(k_\parallel\) the restriction of \(k\) to the tangent planes of \(\partial D\) and \(k_{\nu\nu}=k(\nu,\nu)\). The
+scalar and ghost operators have this form, and the connection operator has the same principal part, a traceless
+first-order fibre connection and \(\operatorname{tr}E_v=4E_s\) at first order, so each component carries the same
+term. A finite-element evaluation on the cover of a disc at \(n=2\) agrees with these coefficients within the
+lattice error. With constant proper-time limits and the continuation used for the commutative cone, for which
+\(\partial_nm_p(1)=-\tfrac14\Gamma(1+p/2)\int_0^\infty\cosh^{-4-p}t\,\mathrm dt\),
+\[
+  S_D\big|_{\LUV}=-\frac1{256\sqrt\pi}\sum_sw_s\operatorname{tr}\mathbb I_s\,\Lambda_{\mathrm{UV},s}
+  \int_{\partial D}\bigl(4\kappa_\sigma+\operatorname{tr}k_\parallel+3k_{\nu\nu}\bigr)\,\mathrm dA_G .
+\]
+For a ball of radius \(\ell\) about \(p\in\Pi\) this is
+\[
+  -\frac{\sqrt\pi}{16}\,\ell^2\sum_sw_s\operatorname{tr}\mathbb I_s\,\Lambda_{\mathrm{UV},s}
+  \Bigl(\kappa_\sigma+\frac5{12}\operatorname{tr}k\Bigr)(p)+O(\ell^4),
+\]
+of lower order in \(\ell\) than the area change of the paragraph on small balls. Since \(\sqrt G=\rho^2\),
+\(\sigma=-\ln\rho\) and \(\kappa_\sigma=0\) on the directions with \(\delta\rho=0\), where \(\operatorname{tr}k\) is
+minus the first-order mean curvature of \(\Pi\). On the polynomial directions of degree at most three with
+\(\delta\rho=0\) and \(\mathfrak J_{(1)}=0\) that mean curvature does not vanish identically on \(\Pi\), and it vanishes
+when the coefficient data are invariant under \(P\) (exact arithmetic). Along such directions the order-\(\LUV\) term of
+the replica entropy of small balls, for the readings of the paragraph on locality of the \(\LUV^2\) term with the
+doubled data of one half-space, is therefore stationary at fixed volume only where the first-order mean curvature of
+\(\Pi\) vanishes; the linearised tree-level equation does not imply it. The term changes sign when \(H_-\) is replaced
+by \(H_+\), so it is absent from the mean over the two states. At first order this mean is also the replica of the
+transition matrix of \(\Psi_-\) and \(\Psi_+\) of that paragraph: its data differ from the mean by a part that is
+odd under \(P\) and smooth across \(\Pi\), whose first-order contribution vanishes since \(P\) lifts to an isometry
+of the cover at the constant block.
+
+These statements are for the constant block, the Gaussian order, one loop, the bosonic sectors with \(n_D=0\),
+\(\alpha=1\), smooth closed \(\partial D\), integer \(n\) with the continuation used for the commutative cone, and,
+for the kinked data, first order about the constant block. The existence of the expansion is taken
+from~\cite{MazzeoVertman2012}; the values of \(C_0\), \(G_0\) and \(C_1\), and the reduction of the term in
+\(s^{-1/2}\) of the kinked data to the cone, use the localisation of the trace at \(\partial D\) and the parametrix
+about the frozen model at zeroth and first order. They do not compute the coefficients of order \(s^0\), the
+order-\(\LUV\) term beyond first order, Dirac fields, nonconstant backgrounds or Moyal corrections, and they do not
+derive the proper-time limits or the value of the coefficient, which depends on Problem~F. The region is a region of
+the joint spectrum of the \(J_\mu\) of the preceding paragraph; its identification with a diamond of
+Assumption~\ref{ass:EE} uses Assumption~\ref{ass:emergent-op}, and the reading of \(\Pi\) as a time slice uses
+Assumption~\ref{ass:lorentzian}. They do not identify this replica entropy with the entropy of
+Assumption~\ref{ass:EE}. Problem~B remains open and PROGRAMME CONDITIONAL.
+

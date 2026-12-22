@@ -1,0 +1,30 @@
+== Part A
+PASS A0 background Theta^{12}=theta1, Theta^{34}=theta2
+PASS A0 Gbar = diag(th1^-2,th1^-2,th2^-2,th2^-2)
+PASS I1 dG = -(F wbar + wbar F) for G^{-1}=Theta Theta^T (generic varpi)
+PASS I1 rhobar = 1/(theta1 theta2)
+PASS I1 tau := Thetabar^{de}F_{de} = -2 drho/rhobar
+PASS I1 Gbar-trace of dG = 4 drho/rhobar (sqrt G = rho^2)
+PASS I1 sqrt det Gbar = rhobar^2
+PASS I1 drho = -(theta1 F12 + theta2 F34)/(theta1 theta2)
+PASS I2 Ric1 = (1/2) dd tau + (1/2)(K^T wbar - wbar K), K_ab = d_a J_b (generic varpi, symbolic theta)
+PASS I3 R1 = box tau = -2 box(drho/rhobar)
+PASS I3 Thetabar^{ab} d_a J_b = -(1/2) box tau (vanishes identically on drho = 0)
+PASS I3 Gbar^{ab} d_a J_b = 0 (current conserved)
+PASS I3 R3(slice x2=const) = box tau - th1^2 d2^2 tau + 2 th1 d1 J2 (direct 3d computation)
+PASS I3 linearised Gauss: R3 = R1 - 2 Ric1(n,n), n = theta1 d_2
+PASS I3 linearised Gauss on slice x1 = const
+PASS I3 linearised Gauss on slice x3 = const
+PASS I3 linearised Gauss on slice x4 = const
+PASS I3 -2 Ric(n,n)|_{tau-part removed} = 2 n^a wbar_ac d_c (n.J), n ~ e1
+PASS I3 -2 Ric(n,n)|_{tau-part removed} = 2 n^a wbar_ac d_c (n.J), n ~ e2
+PASS I3 -2 Ric(n,n)|_{tau-part removed} = 2 n^a wbar_ac d_c (n.J), n ~ e3
+PASS I3 -2 Ric(n,n)|_{tau-part removed} = 2 n^a wbar_ac d_c (n.J), n ~ e4
+PASS I5 plane element spanned by d1,d3: first-order relative area change = theta1 theta2 drho (zero on drho=0, whatever F13)
+PASS I5 tooth: the flux F13 through that element is not constrained (generic varpi)
+PASS I5 plane element spanned by d3,d4 (Sigma): relative area change = -2 theta2 F34 = -(2/theta2) F34 per coordinate area x theta2^2
+PASS I4 linearised YM eom E^mu = J_b Thetabar^{b mu} (so E=0 <=> J=0)
+PASS I4 E^1 = -theta1 J_2, hence on drho=0: R3(x2 slice) = -2 d_1 E^1
+PASS I4 R3(x2 slice) = box tau - th1^2 d2^2 tau - 2 d_1 E^1 (exact, off-shell)
+PASS I4 d_mu E^mu = (1/2) box tau (identity; zero on drho=0)
+ALL REQUESTED PARTS PASS

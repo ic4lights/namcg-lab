@@ -1,0 +1,4 @@
+PRE sha1 dbfa6d127e668d5bc656860e80401b7c79dd1d72 1470640 anchor count 1
+INS sha1 9f35d138f1047579a7e900541e88ce900fbbd4a7 8271 B CRLF 93 bareLF 0 bareCR 0 nonascii 0 BOM False backslashes 391 ends CRLF CRLF True
+POST (independent slice) sha1 4da99e2b7bcf311439c8d0853b28e1a3f3f15f12 1478911 == spliced file: True == PRE+INS bytes: True
+src->payload: LF->CRLF only: True

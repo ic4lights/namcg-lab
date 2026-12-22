@@ -1,0 +1,45 @@
+PRE   sha1 7aaf68cbafba727cf8f28688b60cfb18a9e159e7  1415604 B
+anchor unique at PRE L2519; directly preceded by the item-253 paragraph (PRE L2448)
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL backslash-survival FIRED (\rho -> CR+ho corruption detected)
+CTRL backslash-survival FIRED (\theta -> TAB+heta corruption detected)
+CTRL label-words FIRED on injected "Status: OPEN"
+CTRL single-PROGRAMME FIRED on injected duplicate
+CTRL no-label/no-cite FIRED on injected \label{x}
+CTRL display-balance FIRED on injected unclosed \[ (3 displays)
+CTRL inline-split FIRED on injected line break inside \(...\)
+CTRL source-line-length FIRED on injected 130-byte line; longest body line = 117
+CTRL scope-forbidden FIRED on injected "is of the transported form"
+quoted decimals in payload: -0.0156 -0.0157 -0.0625 -0.0636 -0.297 -0.701 -1.292 0.004
+PRE   sha1 7aaf68cbafba727cf8f28688b60cfb18a9e159e7  1415604 B
+INS   sha1 85cdb1e309260bf5d6a1081df4b9d73b8d0b2dd5  6860 B  CRLF=77
+POST  sha1 ac54feea789265920bf6e9b4b663c8174f3dfb75  1422464 B
+anchor PRE line 2519, POST line 2596
+payload POST lines 2519-2595
+['PRE   sha1 7aaf68cbafba727cf8f28688b60cfb18a9e159e7  1415604 B', 'INS   sha1 85cdb1e309260bf5d6a1081df4b9d73b8d0b2dd5  6860 B  CRLF=77', 'POST  sha1 ac54feea789265920bf6e9b4b663c8174f3dfb75  1422464 B', 'anchor PRE line 2519, POST line 2596', 'payload POST lines 2519-2595']
+INS   sha1 85cdb1e309260bf5d6a1081df4b9d73b8d0b2dd5  6860 B  77 CRLF
+POST  sha1 ac54feea789265920bf6e9b4b663c8174f3dfb75  1422464 B
+payload starts at POST L2519; anchor moves to POST L2596

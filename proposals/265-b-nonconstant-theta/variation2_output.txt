@@ -1,0 +1,12 @@
+background with K(p)=0 for the slice x^1=0: False
+  s=0.000: dRpi=8.882e-15  -2dEin_nn=1.067e-14  constraint_res=1.1e-14  |d_1 G_ij|(p)=0.00e+00
+  s=0.010: dRpi=-2.828e-02  -2dEin_nn=-1.294e-01  constraint_res=2.5e-14  |d_1 G_ij|(p)=4.08e-02 dRpi/s=-2.827865  -2dEin/s=-12.943915
+  s=0.050: dRpi=9.402e+00  -2dEin_nn=5.193e+00  constraint_res=2.1e-14  |d_1 G_ij|(p)=2.04e-01 dRpi/s=188.032998  -2dEin/s=103.865964
+  s=0.100: dRpi=2.428e+01  -2dEin_nn=1.329e+01  constraint_res=3.7e-14  |d_1 G_ij|(p)=4.08e-01 dRpi/s=242.814955  -2dEin/s=132.939223
+  s=0.200: dRpi=5.686e+01  -2dEin_nn=4.602e+01  constraint_res=3.9e-14  |d_1 G_ij|(p)=8.17e-01 dRpi/s=284.317809  -2dEin/s=230.104255
+background with K(p)=0 for the slice x^1=0: True
+  s=0.000: dRpi=8.882e-15  -2dEin_nn=1.067e-14  constraint_res=1.1e-14  |d_1 G_ij|(p)=0.00e+00
+  s=0.010: dRpi=1.901e+00  -2dEin_nn=1.901e+00  constraint_res=1.7e-14  |d_1 G_ij|(p)=3.65e-02 dRpi/s=190.144276  -2dEin/s=190.144276
+  s=0.050: dRpi=5.757e+00  -2dEin_nn=5.757e+00  constraint_res=1.8e-14  |d_1 G_ij|(p)=1.82e-01 dRpi/s=115.148827  -2dEin/s=115.148827
+  s=0.100: dRpi=-3.152e-03  -2dEin_nn=-3.152e-03  constraint_res=5.0e-14  |d_1 G_ij|(p)=3.65e-01 dRpi/s=-0.031525  -2dEin/s=-0.031525
+  s=0.200: dRpi=-4.933e+00  -2dEin_nn=-4.933e+00  constraint_res=1.2e-13  |d_1 G_ij|(p)=7.30e-01 dRpi/s=-24.663503  -2dEin/s=-24.663503

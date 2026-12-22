@@ -1,0 +1,4 @@
+PASS linearised frakJ^nu = +1 * E^nu identically (generic varpi, symbolic theta)
+PASS J_nu = wbar_{alpha nu} frakJ^alpha_(1)
+PASS R1_{mu nu} = 1/2 d_mu d_nu tau - 1/2 (wbar_{mu a} d_a J_nu + wbar_{nu a} d_a J_mu) (generic varpi)
+PASS tooth: the opposite sign of the J term is rejected

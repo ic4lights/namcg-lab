@@ -1,0 +1,66 @@
+PRE   appH sha1 a373d096cac373a8f8bcaadccb796261187f07da  1494580 B
+PRE   bib  sha1 4f0008831b07f7c1277f0dd8a5c8a44b17698ada  44044 B
+anchor unique at PRE L3386, preceded by the item-262 paragraph (PRE L3285)
+title present once (PRE L2806): Locality of the \(\LUV^2\) term for bounded regions of the 
+title present once (PRE L3015): The relative heat trace at the constant block for a closed 
+title present once (PRE L4497): The reduced density matrix along directions that break the 
+title present once (PRE L4534): The conjugate of the half-space state and the matrix gauge 
+title present once (PRE L2236): Stationarity of the tensor block: an exact criterion
+[E2] bib guards
+bib guards: CLEAN
+BCTRL-FIRED bib-non-ascii
+BCTRL-FIRED bib-bare-lf
+BCTRL-FIRED bib-trailing-ws
+BCTRL-FIRED bib-end
+BCTRL-FIRED bib-key
+BCTRL-FIRED bib-brace
+labels verified: eq:Smatrix ass:EE ass:emergent-op ass:lorentzian
+verification outputs: all PASS
+[E1] kit guards
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+extra guards: CLEAN
+XCTRL-FIRED backslash-survival
+XCTRL-FIRED quoted-decimals
+XCTRL-FIRED forbidden
+XCTRL-FIRED env-balance
+XCTRL-FIRED display-balance
+XCTRL-FIRED doubled-backslash
+XCTRL-FIRED status-count
+XCTRL-FIRED label-text
+XCTRL-FIRED ws-missing
+XCTRL-FIRED ws-withdrawn
+XCTRL-FIRED cite-count
+POST recomputed independently by slicing: equal
+BIB POST recomputed independently: equal
+labels / Status / Priority / Completion counts unchanged: 17 / 11 / 11 / 11
+PRE   sha1 a373d096cac373a8f8bcaadccb796261187f07da  1494580 B
+INS   sha1 35b4ba38d8f8f8b0ace76888180dcb670c274c05  8640 B  CRLF=91
+POST  sha1 c556e8a00f5d6b31ba9961e6757fbb54a3878a35  1503220 B
+anchor PRE line 3386, POST line 3477
+payload POST lines 3386-3476
+APPH  PRE sha1 a373d096cac373a8f8bcaadccb796261187f07da 1494580 B -> POST sha1 c556e8a00f5d6b31ba9961e6757fbb54a3878a35 1503220 B
+BIB   PRE sha1 4f0008831b07f7c1277f0dd8a5c8a44b17698ada 44044 B -> POST sha1 750790b3ac8285856d8625a875338139dc0f3a64 44451 B
+wrote payload_r1_crlf.tex, appH-spliced-r1.tex, namcg-spliced-r1.bib

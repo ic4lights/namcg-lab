@@ -1,0 +1,15 @@
+== Part B
+PASS B1 dA|_V: no ell^2, ell^3, ell^5 terms (generic degree-4 h)
+PASS B1 dA|_V ell^4 coefficient = -(2 pi/15) R3(p)
+PASS B1 tooth: -(4pi/18) R3 (area-alone coefficient) is NOT the fixed-volume coefficient
+PASS B2 dA|_V ell^6 coefficient = kappa6 * Lap R3(p), kappa6 = -pi/105
+PASS B2 ell^6 identity holds for generic degree-4 h (kappa6=-pi/105)
+PASS B3 geodesic ball dA = -(2 pi/9) ell^4 R3 + ... (i.e. 4 pi ell^2 (1 - R ell^2/18))
+PASS B3 geodesic ball dV = -(2 pi/45) ell^5 R3 + ... (i.e. (4pi/3) ell^3 (1 - R ell^2/30))
+PASS B3 geodesic-ball dA, dV contain no constant/linear-gauge terms (diffeo invariance)
+PASS B3 geodesic ball dA_geo: ell^6 coefficient = -pi/75 * Lap R3(p) (generic degree-4 h)
+PASS B3 geodesic ball dV_geo: ell^7 coefficient = -pi/525 * Lap R3(p) (generic degree-4 h)
+PASS B4 dA|_V identical for chart (Gbar) balls and geodesic balls
+PASS B4 tooth: chart-ball dA alone carries a gauge-dependent ell^2 term (fixed-volume combination needed)
+PASS B5 pure-gauge h = L_xi delta: dA|_V = dA_geo = dV_geo = 0 exactly (all ell)
+ALL REQUESTED PARTS PASS

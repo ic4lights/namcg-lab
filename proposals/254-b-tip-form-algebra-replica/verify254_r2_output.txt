@@ -1,0 +1,35 @@
+== Part F: continuation of the ln K coefficient
+PASS F1 per column (1/n) sum_{r,s} -((s-r)/n)^2/4 = (1/24)(1/n - n) got -(n - 1)*(n + 1)/(24*n)
+PASS F2 (1 - n d_n) at n=1 of (1/24)(1/n - n) = +1/12 1/12
+PASS F3 integrated column sum (1/12)(1/n - n) -(n - 1)*(n + 1)/(12*n)
+PASS F4 (1 - n d_n) at n=1 of the column sum = 1/6 (finite, per component) 1/6
+PASS F5 value of (1/24)(1/n - n) at n=1 is 0 (only the n-derivative survives) 
+PASS F6 single-twist blocks alone give the same (1 - n d_n) value +1/12 (Faulhaber lemma) f_single=-(n - 1)*(2*n - 1)/(12*n**2)
+PASS F7 the two agree only at O(n-1): f_two - f_single is O((n-1)^2) 
+PASS F8 direct finite sums at n=2..6 equal (1/24)(1/n - n) 
+PASS F9 the 1/n column normalisation does not change the O(n-1) value (f(1)=0): (1 - n d_n)(n f) = +1/12 
+CTRL F teeth: counting only one side of the single-twist blocks (s=0 only) gives 1/24, not 1/12 FIRED
+CTRL F teeth: a linear-in-twist coefficient -(s-r)/(4n) gives a different value (cancels by antisymmetry) FIRED
+== Part T: two-sided blocks (2 theta = 1)
+T offsets (1+0.25,1+0.75) t=8 D1 at K=500,1000,2000: -0.4547 -0.4989 -0.5429 ; slope per ln K: -0.06379 -0.06348 ; predicted -(c_s-c_r)^2/4=-0.06250 ; exact D: -0.1030 -0.1015 -0.1004
+PASS T (0.25,0.75) last-doubling slope within 4% of -(c_s-c_r)^2/4 ratio 1.0157
+PASS T (0.25,0.75) exact difference converges in K (changes shrink, last < 0.003) changes 0.00155 0.00103
+T offsets (1+0.75,1+0.25) t=8 D1 at K=500,1000,2000: -0.4547 -0.4989 -0.5429 ; slope per ln K: -0.06379 -0.06348 ; predicted -(c_s-c_r)^2/4=-0.06250 ; exact D: -0.1030 -0.1015 -0.1004
+PASS T (0.75,0.25) last-doubling slope within 4% of -(c_s-c_r)^2/4 ratio 1.0157
+PASS T (0.75,0.25) exact difference converges in K (changes shrink, last < 0.003) changes 0.00155 0.00103
+T offsets (1+0.10,1+0.60) t=8 D1 at K=500,1000,2000: -0.4384 -0.4829 -0.5272 ; slope per ln K: -0.06427 -0.06382 ; predicted -(c_s-c_r)^2/4=-0.06250 ; exact D: -0.0867 -0.0855 -0.0847
+PASS T (0.10,0.60) last-doubling slope within 4% of -(c_s-c_r)^2/4 ratio 1.0211
+PASS T (0.10,0.60) exact difference converges in K (changes shrink, last < 0.003) changes 0.00122 0.00080
+T offsets (1+0.60,1+0.60) t=8 D1 at K=500,1000,2000: -0.0962 -0.0949 -0.0940 ; slope per ln K: 0.00188 0.00134 ; predicted -(c_s-c_r)^2/4=-0.00000 ; exact D: -0.0734 -0.0721 -0.0712
+PASS T (0.60,0.60) adjoint block: |last-doubling slope| < 0.003 (no ln K) 0.00134
+PASS T (0.60,0.60) exact difference converges in K (changes shrink, last < 0.003) changes 0.00133 0.00094
+T offsets (1+0.00,1+0.50) t=8 D1 at K=500,1000,2000: -0.4293 -0.4740 -0.5184 ; slope per ln K: -0.06459 -0.06405 ; predicted -(c_s-c_r)^2/4=-0.06250 ; exact D: -0.0757 -0.0747 -0.0740
+PASS T (0.00,0.50) last-doubling slope within 4% of -(c_s-c_r)^2/4 ratio 1.0248
+PASS T (0.00,0.50) exact difference converges in K (changes shrink, last < 0.003) changes 0.00100 0.00064
+PASS T transpose symmetry: (0.25,0.75) and (0.75,0.25) give equal D1 at K=2000 
+PASS T the slope depends on c_s - c_r only: (0.10,0.60) vs (0.00,0.50) within 3%% ratio 0.9964
+CTRL T teeth: the two-sided slope (0.25,0.75) is NOT -(c_s^2 + c_r^2)/4 (sum-of-squares alternative rejected) FIRED
+CTRL T teeth: the adjoint block (0.60,0.60) is NOT -c^2/4 per side FIRED
+runtime 223 s
+SUMMARY: 21 PASS, 0 FAIL, 4 controls fired
+ALL 254 r2 CHECKS PASSED

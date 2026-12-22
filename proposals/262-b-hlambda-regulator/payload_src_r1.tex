@@ -1,0 +1,93 @@
+\paragraph{The mutual information of the Jordan cut at a fixed \(G\)-separation: the area term without proper-time limits (derivation within the class; not closure).}
+Of the hypotheses under which the paragraph on locality of the \(\LUV^2\) term gives the fixed-volume stationarity of
+that term on small balls, only the proper-time limits remain at first order about the constant block, and limits that
+depend on the magnitude in Equation~\eqref{eq:LUV-def} violate it off the isotropic locus. Keep the constant block, the
+Gaussian order, one loop, the bosonic sectors with \(n_D=0\), \(\alpha=1\) and the Jordan cut \(\mathcal A^J_D\) of the
+paragraph on the bounded-region subsystem. The metric \(G\), with \(G^{-1}=\Theta\Theta^{\mathrm T}\) and
+\(C^{\mu\nu}=\mathrm i\Theta^{\mu\nu}\), is fixed by the commutators of the coordinate matrices. For a smooth bounded
+\(D\subset\Pi\) and \(\delta>0\) small compared with the size of \(D\), let \(D_-\) and \(D_+\) be the sets of points of
+\(D\) and of its complement at distance more than \(\delta/2\) from \(\partial D\) in the metric that \(G\) induces on
+\(\Pi\). Both are regions of the joint spectrum of the \(J_\mu\), defined by the coordinate matrices alone. Let
+\(I_\delta(D)\) be the mutual information of \(\mathcal A^J_{D_-}\) and \(\mathcal A^J_{D_+}\) in the vacuum, summed over
+the components with the weights \(w_s\). Each of the three entropies in it obeys the fixed-algebra first law of this
+section, so \(I_\delta\) obeys it with the combination of the three modular Hamiltonians, and \(\tfrac12I_\delta\) is the
+geometric regularisation of the entropy at the separation \(\delta\) of~\cite{CasiniMazzitelliTeste2015}.
+
+\emph{No proper-time limits.} With \(T^X_n\) the relative heat trace of the cover glued cyclically across \(X\), the
+R\'enyi mutual information is
+\[
+  I_{n,\delta}(D)=\frac1{2(1-n)}\int_0^\infty\frac{\mathrm ds}{s}\,
+  \bigl(T^{D_-}_n+T^{D_+}_n-T^{D_-\cup D_+}_n\bigr)(s),
+\]
+summed over the sectors. Near \(\partial D_-\) the covers of \(D_-\cup D_+\) and of \(D_-\) agree on balls of radius
+\(\delta/2\), and likewise near \(\partial D_+\), so by finite propagation speed the integrand is exponentially small in
+\(\delta^2/s\), and the integral converges at \(s=0\). \(I_\delta\) therefore does not depend on the lower proper-time
+limits, constant or depending on the configuration, the magnitude in Equation~\eqref{eq:LUV-def} included, up to terms
+exponentially small in \(\delta^2\LUV^2\), and no lower limit is needed to define it. An infrared mass \(\mu\), as in
+the upper limit of Equation~\eqref{eq:s-limits}, changes the planar coefficient below only at relative order
+\((\mu\delta)^2\ln(\mu\delta)\)~\cite{CasiniMazzitelliTeste2015}.
+
+\emph{Coefficient.} For two parallel planes at \(G\)-distance \(\delta\) a linear map carries \(G\) to the Euclidean
+metric and a dilation fixes the dependence on \(\delta\): per unit \(G\)-area the integrand is \((4\pi s)^{-1}\) times a
+function of \(s/\delta^2\), the relative trace of the cover of a plane branched at two points, and the mutual
+information is \(\kappa/\delta^2\), with \(\kappa\) a number fixed by the field content. For the closed surface
+\(\partial D\) the boundaries of \(D_\pm\) are the surfaces \(u^2=\pm\delta/2\) of the coordinates of the paragraph on
+the relative heat trace at the constant block, and the frozen model at \(y\in\partial D\) is the planar one. The terms
+of dimension one are odd under the rotation by \(\pi\) of the normal plane about \(y\), which, with the sheets
+relabelled \(k\mapsto-k\), exchanges the covers of \(D_-\) and \(D_+\) and preserves that of \(D_-\cup D_+\). Hence
+\[
+  I_\delta(D)=\kappa\,\frac{A_G(\partial D)}{\delta^2}+\dotsb,
+\]
+with no term in \(\delta^{-1}\), the remaining terms coming from data of dimension two.
+
+\emph{First order.} Perturb the data at first order about the constant block as in the paragraph on the relative heat
+trace for perturbed data and keep the shell of constant \(G\)-width \(\delta\). For every reading the coefficient of
+\(\delta^{-2}\) involves only the values of \(G\) on \(\partial D\). At first order a constant metric in the frozen
+model is the image of \(\bar G\) under an infinitesimal linear map; the maps that fix \(\Pi\) pointwise and the shears
+of \(\Pi\) along \(\partial D\) preserve the covers, so only the components tangential to \(\partial D\), through
+\(A_G\), and the component normal to \(\partial D\) within \(\Pi\), through the \(G\)-width, enter. The weight, the
+endomorphism and the fibre connection enter, after the conjugation of the paragraph on locality of the \(\LUV^2\)
+term, only through data of dimension at least one, and not this coefficient. Hence
+\[
+  \delta I_\delta(D)=\kappa\,\frac{\delta A_G(\partial D)}{\delta^2}+\dotsb,
+\]
+whereas a shell of fixed chart width adds \(-2\kappa A_G(\partial D)\,\delta(\delta_G)/\delta^3\) through the change
+\(\delta(\delta_G)\) of its \(G\)-width, and a width proportional to \(\LUV^{-1}\) of
+Equation~\eqref{eq:LUV-def} adds a term along the constant relative rescaling of the blocks. On small balls, on
+\(\delta\rho=0\), the fixed-volume first variation of the coefficient of \(\delta^{-2}\) is therefore
+\(\kappa\,\delta A_G(\partial D)|_V\): it vanishes by the linearised tree-level equation and, over all reflection
+planes and points and for \(\mathfrak J_{(1)}\) vanishing at infinity, implies it, with no hypothesis on proper-time
+limits. For data on the covers smooth across \(\Pi\) there is again no term in \(\delta^{-1}\); for kinked doubled
+data the kink is even under the rotation by \(\pi\), and a term in \(\delta^{-1}\) is not excluded.
+
+\emph{Mode cutoffs.} At the constant block no spectral projection of the Laplacian of \(G\) with a finite cutoff
+commutes with \(1_D(J)\) for bounded \(D\) with interior points, since the Weyl map carries it to a Fourier multiplier
+and a function supported in a bounded set with bounded spectrum vanishes. A mode-cutoff entropy of
+\(\mathcal A^J_D\) therefore depends on the order in which cutoff and cut are composed; \(I_\delta\) uses neither.
+
+\emph{Numerical checks.} On a radial lattice for a static slice metric whose radial and angular scale factors
+differ at the shell, the mutual information at fixed chart width is 0.4594 times its flat value at the smallest
+width, against 0.4624 for \(A_G/\delta_G^2\), 0.7225 for the area alone and \(1\) for the chart width; a localised
+endomorphism changes the coefficient of \(\delta^{-2}\) by less than 1~per~cent, and a term in \(R/\delta\) for a ball
+of radius \(R\) is absent for the symmetric shell and present for a shell displaced by \(\delta/2\). For a planar shell
+two different lattice regulators give half-space entropies per unit area that differ by 39~per~cent and mutual
+informations that differ by 0.12~per~cent and 0.04~per~cent at widths of \(8\) and \(16\) lattice spacings. On the plane
+of \(X^3,X^4\), with only the matrix basis as cutoff, the mutual information of the blocks \(Q\phi Q\) of a disc and
+\(\bar Q'\phi\bar Q'\) of the complement of a larger disc, at fixed separation \(\delta\), grows like the radius,
+whereas the entropy of \(Q\phi Q\) grows like the area, and it lies within 4~per~cent of the commutative value at
+\(\theta_2/\delta^2=1/18\).
+
+These statements are for the constant block and first order about it, the Gaussian order, one loop, the bosonic
+sectors with \(n_D=0\), \(\alpha=1\), the vacuum and readings with data on the covers smooth across \(\Pi\), integer
+\(n\) with the continuation used for the commutative cone, and \(\delta\) small compared with \(D\) and with the scale
+of the data; the coefficients are obtained from the localisation at \(\partial D\) and the frozen model, and a bound
+on the remainder, uniform as the two branch surfaces approach, is not given here. The sum over the sectors with the
+weights \(w_s\) is the one-loop combination, not the mutual information of a state, and the gauge sector and its
+centre are not treated. The value of \(\kappa\) is not the heat-kernel coefficient of the paragraph on locality of the
+\(\LUV^2\) term~\cite{CasiniMazzitelliTeste2015}, and its relation to \(G_{\mathrm{eff}}\) depends on Problem~F. Moyal
+corrections at \(\delta\) of the order of \(\Theta^{1/2}\), the term in \(\delta^{-1}\) of kinked data, the terms of
+dimension two and second order are not computed. Away from the constant block the region is a region of the chart,
+which uses Assumption~\ref{ass:dictionary}; the identification of \(G\) with the emergent metric and the reading of
+\(\Pi\) as a time slice use Assumptions~\ref{ass:emergent-op} and~\ref{ass:lorentzian}. These statements do not
+identify \(\tfrac12I_\delta\) with the entropy of Assumption~\ref{ass:EE} and do not establish fixed-volume
+stationarity of the tensor block. Problem~B remains open and PROGRAMME CONDITIONAL.

@@ -1,0 +1,75 @@
+== Part A: exact algebra of the twisted cover
+PASS A1 n=2 A(w)=A(I(x)X)+DA[Delta]+1/2 D2A[Delta,Delta] max|diff|=1.8e-15
+PASS A2 n=2 equal offsets give n^2 copies of A(X) 
+PASS A3 n=2 A(w) preserves every block (r,s) max off-block=0.0e+00
+PASS A4 n=2 Tr_sh DA(I(x)X)[Delta] = n sum_r DA(X)[Delta_r] 
+PASS A5 n=2 Tr_sh 1/2 D2A[Delta,Delta] = n sum_r (one-sided) - cross(sum Delta) 
+CTRL A5 n=2 cross-term sign FIRED
+PASS A1 n=3 A(w)=A(I(x)X)+DA[Delta]+1/2 D2A[Delta,Delta] max|diff|=3.6e-15
+PASS A2 n=3 equal offsets give n^2 copies of A(X) 
+PASS A3 n=3 A(w) preserves every block (r,s) max off-block=0.0e+00
+PASS A4 n=3 Tr_sh DA(I(x)X)[Delta] = n sum_r DA(X)[Delta_r] 
+PASS A5 n=3 Tr_sh 1/2 D2A[Delta,Delta] = n sum_r (one-sided) - cross(sum Delta) 
+CTRL A5 n=3 cross-term sign FIRED
+CTRL A1 injected non-polynomial term FIRED
+PASS A6 d/dn [n^{-i-j} S_i S_j]_{n=1} = 0 for i,j>=1 (i,j<=4) 
+PASS A7 d/dn [n^{1-j} S_j]_{n=1} = B_j(1): j=1..4 -> 1/2,1/6,0,-1/30 [1/2, 1/6, 0, -1/30]
+PASS A8 sum_k -(k/2n)(1-k/n) = (1/n - n)/12 -(n - 1)*(n + 1)/(12*n)
+PASS A9 split of d/dn at n=1: linear -1/4, quadratic +1/12, total -1/6 (-1/4, 1/12)
+== Part B: tree-level Hessian of rotation-covariant displacements
+PASS B1 u = d/dc X^{(c)} at c=1 equals 1/2 (N+1)^{-1} X 
+PASS B2 u X^+ = theta I and [u,X^+] = theta |0><0| (away from the edge) 
+PASS B3 EOM of X^{(c)} = -2 theta (c-1) mu_0 |0><1|, c=1.0 
+PASS B3 EOM of X^{(c)} = -2 theta (c-1) mu_0 |0><1|, c=1.3 
+PASS B3 EOM of X^{(c)} = -2 theta (c-1) mu_0 |0><1|, c=0.6 
+PASS B4 H_S u = -2 theta mu_0 |0><1| (tip only, nonzero) H_S u[0,1]=-0.636572
+PASS B5 symmetry/zero mode dilation X: H_S = 0 6.0e-08
+PASS B5 symmetry/zero mode rotation iX: H_S = 0 1.4e-14
+PASS B5 symmetry/zero mode gauge i[Lam,X]: H_S = 0 7.5e-09
+PASS B5 symmetry/zero mode translation I: H_S = 0 0.0e+00
+CTRL B5 teeth: anti-Hermitian [Lam,X] (not a real gauge direction) is not a zero mode FIRED
+CTRL B5 teeth: generic finitely supported rotation-covariant displacement is not a zero mode FIRED
+PASS B6 real rotation-covariant tree zero modes (K0=8 sites, symbolic theta) = span(dilation) nullity=1
+CTRL B6 teeth: offset generator u is not in the null space FIRED
+PASS B8 imaginary rotation-covariant displacement = i[Phi,X] with Phi diagonal, and H_S = 0 
+PASS B7 algebra-replica generator changes [X,X^+] nonuniformly at every site (not a tree zero mode) second differences -1.3863 -0.5232 -0.3398 -0.2527 -0.2014
+== Part C: heat traces of the single-twist block (2 theta = 1)
+C1 a=0.25 transported DA(X)[Delta_a] response t=5,20,80,320: -0.0518 -0.0133 -0.0035 -0.0010 ; one-sided: -0.0259 -0.0067 -0.0018 -0.0005
+PASS C1 a=0.25 transported response decreases by >3 per x4 in t 
+PASS C1 a=0.25 one-sided linear = half the both-sided (transpose symmetry) 
+PASS C1 a=0.25 |transported response| at t=320 below 0.004 -0.0010
+C1 a=0.50 transported DA(X)[Delta_a] response t=5,20,80,320: -0.1035 -0.0266 -0.0071 -0.0020 ; one-sided: -0.0518 -0.0133 -0.0035 -0.0010
+PASS C1 a=0.50 transported response decreases by >3 per x4 in t 
+PASS C1 a=0.50 one-sided linear = half the both-sided (transpose symmetry) 
+PASS C1 a=0.50 |transported response| at t=320 below 0.004 -0.0020
+C1 a=0.75 transported DA(X)[Delta_a] response t=5,20,80,320: -0.1553 -0.0399 -0.0106 -0.0030 ; one-sided: -0.0776 -0.0200 -0.0053 -0.0015
+PASS C1 a=0.75 transported response decreases by >3 per x4 in t 
+PASS C1 a=0.75 one-sided linear = half the both-sided (transpose symmetry) 
+PASS C1 a=0.75 |transported response| at t=320 below 0.004 -0.0030
+C2 a=0.25 first-order-in-T D1 at M=400,800,1600 (t=5): -0.1245 -0.1354 -0.1462 ; slope per ln M: -0.01570 -0.01570 ; predicted -a^2/4=-0.01562
+C2 a=0.25                                       (t=20): -0.1037 -0.1151 -0.1264 ; slope per ln M: -0.01651 -0.01630
+PASS C2 a=0.25 D1 slope per ln M (last doubling) within 2.5% of -a^2/4 at t=5 and within 6% at t=20 1.0045 1.0433
+PASS C2 a=0.25 at t=20 the slope approaches -a^2/4 (last doubling closer than first) 
+PASS C3 a=0.25 the one-sided second-order (X-independent) part carries the growth 1.0311 1.0556
+C4 a=0.25 exact D at M=400,800,1600 (t=5): -0.0352 -0.0347 -0.0344 ; (t=20): -0.0266 -0.0262 -0.0259
+PASS C4 a=0.25 exact difference converges in M (successive changes shrink, last < 0.002) changes 0.00052 0.00036
+CTRL C4 a=0.25 teeth: first-order-in-T changes by more than 5x the exact change per doubling FIRED
+C2 a=0.50 first-order-in-T D1 at M=400,800,1600 (t=5): -0.4356 -0.4799 -0.5240 ; slope per ln M: -0.06398 -0.06361 ; predicted -a^2/4=-0.06250
+C2 a=0.50                                       (t=20): -0.3913 -0.4375 -0.4830 ; slope per ln M: -0.06658 -0.06558
+PASS C2 a=0.50 D1 slope per ln M (last doubling) within 2.5% of -a^2/4 at t=5 and within 6% at t=20 1.0177 1.0493
+PASS C2 a=0.50 at t=20 the slope approaches -a^2/4 (last doubling closer than first) 
+PASS C3 a=0.50 the one-sided second-order (X-independent) part carries the growth 1.0310 1.0555
+C4 a=0.50 exact D at M=400,800,1600 (t=5): -0.0854 -0.0841 -0.0833 ; (t=20): -0.0789 -0.0774 -0.0766
+PASS C4 a=0.50 exact difference converges in M (successive changes shrink, last < 0.002) changes 0.00149 0.00085
+CTRL C4 a=0.50 teeth: first-order-in-T changes by more than 5x the exact change per doubling FIRED
+C5 second a-derivative of the exact difference at a=0, t=5,20,80: -0.297 -0.701 -1.292 ; first derivative: -0.1039 -0.0268 -0.0071
+PASS C5 |d2 D/da2| grows monotonically with t (no saturation over t=5..80) 
+PASS C5 first a-derivative at a=0 decays (|d1(80)| < |d1(5)|/10) 
+PASS C6 finitely supported rotation-covariant displacement: first-order heat-trace response = 0 (t=5,20,80) 6.8e-16 7.6e-16 6.6e-16
+PASS C7 t=1 generic displacement supported at the origin: |response| < 1e-3 7.82e-06
+CTRL C7 t=1 teeth: same displacement at the truncation edge has |response| > 0.1 FIRED
+PASS C7 t=2 generic displacement supported at the origin: |response| < 1e-3 1.78e-09
+CTRL C7 t=2 teeth: same displacement at the truncation edge has |response| > 0.1 FIRED
+runtime 167 s
+SUMMARY: 49 PASS, 0 FAIL, 10 controls fired
+ALL 254 CHECKS PASSED

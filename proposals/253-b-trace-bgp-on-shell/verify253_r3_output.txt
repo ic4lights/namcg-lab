@@ -1,0 +1,35 @@
+PASS R3 rotation mode is diagonal, traceless and a tree zero mode N=2 kappa=0  |HS u|=0.0e+00 |u|=3.71e+00
+PASS R3 rotation mode gives S_D = 0 N=2 kappa=0 scalar  S_D=6.5e-16
+PASS R3 rotation mode gives S_D = 0 N=2 kappa=0 conn  S_D=2.6e-15
+PASS R3 rotation mode gives S_D = 0 N=2 kappa=0 ghost  S_D=6.5e-16
+CTRL-FIRED R3 tooth (i): generic traceless diagonal u gives S_D != 0 N=2 kappa=0 scalar  S_D=1.3396e+00
+CTRL-FIRED R3 tooth (iii): symmetric omega gives S_D != 0 N=2 kappa=0 scalar  S_D=1.8587e+00
+PASS R3 rotation mode is diagonal, traceless and a tree zero mode N=2 kappa=generic  |HS u|=0.0e+00 |u|=1.10e+00
+PASS R3 scalar sector (blind to C): rotation mode gives S_D = 0 N=2 kappa=generic  S_D=1.9e-16
+CTRL-FIRED R3 tooth (ii): generic cubic term breaks the rotation, conn S_D != 0 N=2 kappa=generic  S_D=5.1382e-02
+PASS R3 Lorentzian scalar operator, boost mode gives S_D = 0 N=2  S_D=-0.0e+00 spec in [0.50, 14.94]
+CTRL-FIRED R3 tooth: Euclidean (0,1) rotation is not a symmetry of the Lorentzian operator, S_D != 0 N=2  S_D=-1.9604e-01
+PASS R3 rotation mode is diagonal, traceless and a tree zero mode N=3 kappa=0  |HS u|=0.0e+00 |u|=1.82e+00
+PASS R3 rotation mode gives S_D = 0 N=3 kappa=0 scalar  S_D=-1.5e-15
+PASS R3 rotation mode gives S_D = 0 N=3 kappa=0 conn  S_D=-5.9e-15
+PASS R3 rotation mode gives S_D = 0 N=3 kappa=0 ghost  S_D=-1.5e-15
+CTRL-FIRED R3 tooth (i): generic traceless diagonal u gives S_D != 0 N=3 kappa=0 scalar  S_D=1.9937e+00
+CTRL-FIRED R3 tooth (iii): symmetric omega gives S_D != 0 N=3 kappa=0 scalar  S_D=-2.7247e+00
+PASS R3 rotation mode is diagonal, traceless and a tree zero mode N=3 kappa=generic  |HS u|=0.0e+00 |u|=3.34e+00
+PASS R3 scalar sector (blind to C): rotation mode gives S_D = 0 N=3 kappa=generic  S_D=4.4e-15
+CTRL-FIRED R3 tooth (ii): generic cubic term breaks the rotation, conn S_D != 0 N=3 kappa=generic  S_D=4.1609e-01
+PASS R3 Lorentzian scalar operator, boost mode gives S_D = 0 N=3  S_D=-0.0e+00 spec in [0.50, 7.97]
+CTRL-FIRED R3 tooth: Euclidean (0,1) rotation is not a symmetry of the Lorentzian operator, S_D != 0 N=3  S_D=-1.5949e+01
+PASS R3 rotation mode is diagonal, traceless and a tree zero mode N=4 kappa=0  |HS u|=0.0e+00 |u|=6.87e+00
+PASS R3 rotation mode gives S_D = 0 N=4 kappa=0 scalar  S_D=1.1e-15
+PASS R3 rotation mode gives S_D = 0 N=4 kappa=0 conn  S_D=4.5e-15
+PASS R3 rotation mode gives S_D = 0 N=4 kappa=0 ghost  S_D=1.1e-15
+CTRL-FIRED R3 tooth (i): generic traceless diagonal u gives S_D != 0 N=4 kappa=0 scalar  S_D=-5.6022e+00
+CTRL-FIRED R3 tooth (iii): symmetric omega gives S_D != 0 N=4 kappa=0 scalar  S_D=-9.9234e+00
+PASS R3 rotation mode is diagonal, traceless and a tree zero mode N=4 kappa=generic  |HS u|=0.0e+00 |u|=8.78e+00
+PASS R3 scalar sector (blind to C): rotation mode gives S_D = 0 N=4 kappa=generic  S_D=4.6e-15
+CTRL-FIRED R3 tooth (ii): generic cubic term breaks the rotation, conn S_D != 0 N=4 kappa=generic  S_D=-2.0299e-01
+PASS R3 Lorentzian scalar operator, boost mode gives S_D = 0 N=4  S_D=-1.4e-15 spec in [-11.20, 7.28]
+CTRL-FIRED R3 tooth: Euclidean (0,1) rotation is not a symmetry of the Lorentzian operator, S_D != 0 N=4  S_D=7.5700e+00
+
+ALL R3 CHECKS PASSED (21 checks, 12 controls fired)
