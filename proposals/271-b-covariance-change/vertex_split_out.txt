@@ -1,0 +1,17 @@
+V1 Gaussian lattice N=20, region = first 7 sites
+  g= 0.70 lam= 0.00  dS_D (fd) = -3.8625520833e-01   (1/2)Tr(h dGamma_vertex) = -3.8625520874e-01   rel = 1.1e-09
+  g= 0.00 lam= 0.90  dS_D (fd) = -1.7753401649e-01   (1/2)Tr(h dGamma_vertex) = -1.7753401695e-01   rel = 2.6e-09
+  g= 0.45 lam=-0.30  dS_D (fd) =  4.1396132644e-01   (1/2)Tr(h dGamma_vertex) =  4.1396132674e-01   rel = 7.3e-10
+  g= 1.30 lam= 0.60  dS_D (fd) =  9.3688191138e-02   (1/2)Tr(h dGamma_vertex) =  9.3688190885e-02   rel = 2.7e-09
+  CONTROL g=lam=0: S_D along finite shifts spread = 0.0e+00 (exact 0)
+  TOOTH g=0.7: S_D spread = 1.795e-01 (nonzero)
+V2 exact two anharmonic oscillators (w=1, k=0.3), background family J about J0 = 0.6
+  n=30 CONTROL lam=0: dS_A/dJ =  4.441e-12, first-law term =  2.629e-13 (exact 0: vacuum family = displacement)
+  n=38 CONTROL lam=0: dS_A/dJ =  3.539e-12, first-law term =  1.135e-12 (exact 0: vacuum family = displacement)
+  lam=0.004  exact dS_A/dJ: n=30  2.07963018e-03, n=38  2.07963018e-03 | first law (n=38)  2.07962993e-03 | one-loop vertex pred  2.11053579e-03 | rel(exact-1loop) = 1.486e-02
+  lam=0.008  exact dS_A/dJ: n=30  4.09733005e-03, n=38  4.09733006e-03 | first law (n=38)  4.09732955e-03 | one-loop vertex pred  4.21919800e-03 | rel(exact-1loop) = 2.974e-02
+  lam=0.016  exact dS_A/dJ: n=30  7.95570791e-03, n=38  7.95570790e-03 | first law (n=38)  7.95570687e-03 | one-loop vertex pred  8.42983195e-03 | rel(exact-1loop) = 5.960e-02
+  lam=0.032  exact dS_A/dJ: n=30  1.50198638e-02, n=38  1.50198638e-02 | first law (n=38)  1.50198619e-02 | one-loop vertex pred  1.68179386e-02 | rel(exact-1loop) = 1.197e-01
+  dS_A/dJ / lam = [0.519908 0.512166 0.497232 0.469371]  (finite limit as lam->0: the vacuum-family entropy change is carried by the vertex)
+  log-log slope of rel(exact - one-loop) vs lam = 1.003 (expect ~1: higher-loop terms are O(lam) relative)
+ALL V1/V2 CHECKS PASSED

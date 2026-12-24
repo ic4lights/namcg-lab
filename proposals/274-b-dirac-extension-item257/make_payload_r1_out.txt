@@ -1,0 +1,54 @@
+PRE appH 163a735e3a604543311711d5e061d22176ccdb0b 1538056 anchor line 3857
+PRE bib  2773ecfe179dcf7de3884ed17a9f6cba53962bec 45195
+cross-referenced paragraphs present exactly once: 6
+SRC f5e582c8c2d7f4ccd4aa91ec9233b55e4002dcb8 9828
+bib guards: CLEAN
+BCTRL-FIRED bib-non-ascii
+BCTRL-FIRED bib-bare-lf
+BCTRL-FIRED bib-trailing-ws
+BCTRL-FIRED bib-end
+BCTRL-FIRED bib-key
+BCTRL-FIRED bib-brace
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED html-entity (own guard)
+CTRL-FIRED replica-index-clash (own guard)
+backslash survival: OK 185 commands
+CTRL-FIRED backslash-survival (\rho -> CR)
+CTRL-FIRED backslash-survival (\frac -> form feed)
+quote-check: 19 quotes present and backed
+CTRL-FIRED quote-check (altered output loses its backing)
+CTRL-FIRED quote-check (absent variant)
+PRE   sha1 163a735e3a604543311711d5e061d22176ccdb0b  1538056 B
+INS   sha1 daa5a88df4d47d3f9441bbd577efe730b17d099f  9929 B  CRLF=100
+POST  sha1 83af61009ff99e84158e30d4dd3dbb8699d368fc  1547985 B
+anchor PRE line 3857, POST line 3957
+payload POST lines 3857-3956
+POST recomputed by slicing: OK 83af61009ff99e84158e30d4dd3dbb8699d368fc 1547985
+BIB INS  sha1 3ddd7083c01acdc8cc17e7f8aa272464f7efa587 290 B ; BIB POST sha1 e134875d6763a715437e8ddef2952e465db67559 45487 B
+INS CRLF count 100
+labels referenced: ass:EE, ass:dictionary, ass:emergent-op, ass:lorentzian
+cites: Donnelly1976fixed, MazzeoVertman2012
+DONE

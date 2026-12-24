@@ -1,0 +1,16 @@
+N=4, lift M=diag(i,1), continuum leading value trM/2 = (0.5+0.5j)
+flat lattice F(s): [0.5+0.5j 0.5+0.5j 0.5+0.5j 0.5+0.5j 0.5+0.5j 0.5+0.5j]  (lattice artefact O(1/s) only)
+ell=10.0  F_var-F_flat: [0.00264-0.00645j 0.00373-0.00996j 0.0047 -0.01361j 0.00583-0.0186j
+ 0.00685-0.02365j 0.00826-0.03118j]
+          linear fit: intercept 1.21e-03+1.16e-03i  slope*ell^2 0.056-0.248i
+ell=15.0  F_var-F_flat: [0.00126-0.00276j 0.00184-0.00421j 0.00239-0.00569j 0.00307-0.00773j
+ 0.0037 -0.00983j 0.00456-0.01306j]
+          linear fit: intercept 3.54e-04+4.28e-04i  slope*ell^2 0.074-0.232i
+remainder ratio at s=3 (ell 10 vs 15): 2.30  (expected about 2.25)
+tooth (i) spike lambda=0.3: F_spike-F_flat: [-0.02153-0.02153j -0.02167-0.02167j -0.02169-0.02169j -0.02167-0.02167j
+ -0.02163-0.02163j -0.02157-0.02157j]  first-order target -lambda trM/4pi = (-0.02387-0.02387j)
+tooth (ii) flat lattice value (0.5+0.5j) matches trM/(4 sin^2(pi/4)) and excludes trM/4: True
+CHECK intercept |.|<0.01 for ell=10,15: True
+CHECK remainder scales like 1/ell^2: True
+CHECK spike shifts the leading term (tooth fires): True
+ALL PASS

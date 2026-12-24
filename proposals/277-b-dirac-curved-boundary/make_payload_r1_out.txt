@@ -1,0 +1,38 @@
+PRE appH 0c4fe5b56f89299d0db2ec70bf1366f1cf1bf086 1558052 anchor line 4063
+preceding paragraph is the item-275 paragraph (curved-boundary exclusion sentence present): OK
+referenced paragraphs present exactly once: 3
+SRC r1 347b4a30e622b544de9290d54b0517a4ee46b017 9436
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+own guard html-entity: CLEAN; CTRL-FIRED html-entity
+backslash survival: OK 259 commands; CTRL-FIRED backslash-survival (\rVert -> CR); CTRL-FIRED (\frac -> form feed); CTRL-FIRED (\rho -> CR, synthetic)
+quote-check: 8 quotes present and backed; CTRL-FIRED quote-check (altered relative bound has no backing)
+PRE   sha1 0c4fe5b56f89299d0db2ec70bf1366f1cf1bf086  1558052 B
+INS   sha1 45e4b1b4be31f31aa857b976afe55a9edb02b428  9542 B  CRLF=105
+POST  sha1 0b817bab2a20e9890cd7a8ee68b052d98a7b6703  1567594 B
+anchor PRE line 4063, POST line 4168
+payload POST lines 4063-4167
+POST recomputed by slicing: OK 0b817bab2a20e9890cd7a8ee68b052d98a7b6703 1567594
+cites: none; bib unchanged

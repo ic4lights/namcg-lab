@@ -1,0 +1,7 @@
+seed 1: W1 area residual = 0, W1 volume residual = 0
+seed 2: W1 area residual = 0, W1 volume residual = 0
+seed 7: W1 area residual = 0, W1 volume residual = 0
+W2 fixed-volume residual = 0
+C3 conformal residual (seed 1) = 0; TOOTH (coefficient 2 in place of 4) = 131/42 (must be nonzero)
+C3 conformal residual (seed 2) = 0; TOOTH (coefficient 2 in place of 4) = -7169/1680 (must be nonzero)
+TOOTH W1 residual with wrong area element = -5*pi*r**4/8 (must be nonzero)

@@ -1,0 +1,164 @@
+@@@ FILE chapters/ch06-entanglement-equilibrium.tex
+@@@ OLD
+   +H_{\mathrm{area}}
+   +O(\ell^3).
+@@@ NEW
+   +H_{\mathrm{area}}
+   +O(\ell^6).
+@@@ END
+@@@ FILE chapters/ch06-entanglement-equilibrium.tex
+@@@ OLD
+expansion on the diamond. Higher terms are absorbed into the
+\(O(\ell^3)\) remainder and into the definition of \(H_{\mathrm{area}}\).
+@@@ NEW
+expansion on the diamond. Higher terms are absorbed into the
+remainder, whose order is stated after~\eqref{eq:first-law}, and into
+the definition of \(H_{\mathrm{area}}\).
+@@@ END
+@@@ FILE chapters/ch06-entanglement-equilibrium.tex
+@@@ OLD
+   +\frac{\delta A}{4\Geff}
+   +O(\ell^3).
+@@@ NEW
+   +\frac{\delta A}{4\Geff}
+   +O(\ell^6).
+@@@ END
+@@@ FILE chapters/ch06-entanglement-equilibrium.tex
+@@@ OLD
+\(1/(4\Geff)\) is a name for the coefficient of \(\delta A\).
+
+Assumption~\ref{ass:EE} now reads
+@@@ NEW
+\(1/(4\Geff)\) is a name for the coefficient of \(\delta A\).
+
+Orders in \(\ell\) in~\eqref{eq:first-law},
+\eqref{eq:first-law-zero} and the first variation
+of~\eqref{eq:HD-boost} are absolute at fixed variation, as
+in~\eqref{eq:vol-exp}. Since \(\xi^\mu\) is of order \(\kappa\ell\)
+by~\eqref{eq:xi-RNC} and the slice has volume of order \(\ell^3\),
+both displayed terms of~\eqref{eq:first-law} are of order \(\ell^4\).
+For first-order variations about Minkowski spacetime, take a diamond
+centered at \(p\) with unit timelike axis \(u^\mu\), on whose maximal
+slice, with \(r\) the distance from \(p\),
+\(\xi^\mu=\kappa(\ell^2-r^2)u^\mu/(2\ell)\) and
+\(\mathrm{d}\Sigma^\mu=u^\mu\,\mathrm{d}V\). Every smooth symmetric
+tensor \(X_{\mu\nu}\) obeys
+\begin{equation}
+  \label{eq:ball-moment}
+  \int_{\Sigma\cap D}
+  \mathrm{d}\Sigma^\mu\,\xi^\nu X_{\mu\nu}
+  =\frac{4\pi\kappa}{15}\,\ell^4\,X_{\mu\nu}(p)\,u^\mu u^\nu
+   +O(\ell^6),
+\end{equation}
+because the terms of odd degree in the normal coordinates about \(p\)
+integrate to zero over the ball. For the same reason the change of
+\(A\) at fixed volume under a smooth first-order metric variation is
+\begin{equation*}
+  \delta A\big|_V
+  =-\frac{4\pi}{15}\,\ell^4\,\delta G_{\mu\nu}(p)\,u^\mu u^\nu
+   +O(\ell^6),
+\end{equation*}
+whose leading term is that of~\cite{Jacobson2016}. For conformal
+matter, whose entanglement variation has the displayed form, the
+corrections from expanding the variation about \(p\) are therefore of
+order \(\ell^6\), a factor \(\ell^2/L^2\) below the displayed terms,
+with \(L\) the length over which the variation changes; this is the
+remainder in~\eqref{eq:HD-boost}, \eqref{eq:first-law}
+and~\eqref{eq:first-law-zero}. Entropy terms of other forms are not
+counted in it, and about a curved background its order is not derived
+here. For non-conformal matter the entanglement variation is
+conjectured to carry an additional scalar term at order \(\ell^4\),
+which may depend on \(\ell\) and can dominate at small
+\(\ell\)~\cite{Jacobson2016}. There the remainder is not of this
+form, and~\eqref{eq:first-law} is the conjecture recorded in
+Section~\ref{sec:ch6-role}. For the tensor block, which is not
+conformal, this remainder is therefore not derived: there the first
+law~\eqref{eq:first-law} with an \(O(\ell^6)\) remainder is part of
+what Assumption~\ref{ass:EE}, in the form of
+Proposition~\ref{prop:ward}, posits.
+
+Assumption~\ref{ass:EE} now reads
+@@@ END
+@@@ FILE chapters/ch06-entanglement-equilibrium.tex
+@@@ OLD
+up to \(O(\ell^3)\), for every small diamond and every allowed
+@@@ NEW
+up to \(O(\ell^6)\), for every small diamond and every allowed
+@@@ END
+@@@ FILE chapters/ch06-entanglement-equilibrium.tex
+@@@ OLD
+  to first order in \(\ell\), at fixed \(V(D)\). The operator
+@@@ NEW
+  up to the \(O(\ell^6)\) remainder of~\eqref{eq:first-law}, at
+  fixed \(V(D)\). The operator
+@@@ END
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+   \,\mathcal{E}_{\mu\nu}[T]
+   +O(\ell^3).
+@@@ NEW
+   \,\mathcal{E}_{\mu\nu}[T]
+   +O(\ell^6).
+@@@ END
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+coordinates to the order kept in~\eqref{eq:RNC}, fixed volume, and
+@@@ NEW
+coordinates of a smooth metric, with leading terms~\eqref{eq:RNC},
+fixed volume, and
+@@@ END
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+  \bigl(-m_T^2 T_{\mu\nu}\bigr)
+  +O(\ell^3)
+  =0.
+@@@ NEW
+  \bigl(-m_T^2 T_{\mu\nu}\bigr)
+  +O(\ell^6)
+  =0.
+@@@ END
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+  Suppose \(m_T^2 T_{\mu\nu}\) is not identically zero. Then there
+  is an event \(x_0\) and a pair of indices at which the tensor
+  is nonzero. Choose a diamond centered at \(x_0\) with \(\ell\)
+  small enough that \(T_{\mu\nu}\) does not change sign in the
+  relevant component on \(\Sigma\cap D\), and choose the time
+  orientation so that \(\xi^\nu\) has a nonvanishing contraction
+  with that component. The integrand of~\eqref{eq:mass-identity} is
+  then of definite sign on a set of positive measure, and the
+  \(O(\ell^3)\) remainder cannot cancel it as \(\ell\to 0\).
+@@@ NEW
+  Suppose \(m_T^2 T_{\mu\nu}\) is not identically zero, and let
+  \(x_0\) be an event at which it is nonzero. A symmetric tensor
+  whose contraction with every unit timelike vector vanishes is
+  zero, so there is a unit timelike \(u^\mu\) with
+  \(m_T^2T_{\mu\nu}(x_0)u^\mu u^\nu\neq0\). For diamonds centered at
+  \(x_0\) with axis \(u^\mu\), Equation~\eqref{eq:ball-moment} gives
+  the left-hand side of~\eqref{eq:mass-identity} as
+  \[
+    -\frac{4\pi\kappa}{15}\,\ell^4\,m_T^2T_{\mu\nu}(x_0)u^\mu u^\nu
+    +O(\ell^6).
+  \]
+  Dividing by \(\ell^4\) and letting \(\ell\to 0\) contradicts
+  \eqref{eq:mass-identity}. If the left-hand side carries in addition
+  a term independent of the axis, as for the scalar term conjectured
+  for non-conformal matter in Section~\ref{sec:ch6-first-law}, while
+  the other terms keep an \(O(\ell^6)\) remainder, the difference of~\eqref{eq:mass-identity} for two axes at \(x_0\)
+  removes it, and the same limit shows that
+  \(m_T^2T_{\mu\nu}(x_0)u^\mu u^\nu\) does not depend on \(u^\mu\).
+  Then \(m_T^2T_{\mu\nu}(x_0)\) is a multiple of \(\eta_{\mu\nu}\),
+  which is zero because \(T_{\mu\nu}\) is traceless.
+@@@ END
+@@@ FILE chapters/appB-modular.tex
+@@@ OLD
+\(\delta A/(4\Geff)\) after Chapter~8 has named \(\Geff\). The
+error is \(O(\ell^3)\) in the diamond radius, which is the order
+dropped in Proposition~\ref{prop:ward}.
+@@@ NEW
+\(\delta A/(4\Geff)\) after Chapter~8 has named \(\Geff\). Both
+terms of its first variation are of order \(\ell^4\) in the diamond
+radius, and the error is of the order stated
+after~\eqref{eq:first-law}, which is the order dropped in
+Proposition~\ref{prop:ward}.
+@@@ END

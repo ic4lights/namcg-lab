@@ -1,0 +1,34 @@
+PRE 85ed18dc29cb0a38d499d0f9831d4d2f8344acca 1524996 anchor line 3715
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED html-entity (own guard)
+backslash survival: OK 128 commands
+CTRL-FIRED backslash-survival
+CTRL-FIRED backslash-survival (\rho -> CR)
+quote-check: CLEAN 7 quotes; RES_full range 0.244 0.708 ; RES_dilaton min 0.0901 ; PC max 8.8e-16
+CTRL-FIRED quote-check (0.42 injected)
+source lines <= 120 B (header exempt): OK
+INS d2a985fbab4a1fc89f3cc3f35402529cf12b3887 4433 B CRLF 53 bare LF 0 bare CR 0 ASCII True BOM False
+POST 8e54463e7ecf2d0028470e71d5d0aee2a44918d1 1529429 B; anchor now line 3768 ; payload lines 3715 - 3767
+POST independent sha1 8e54463e7ecf2d0028470e71d5d0aee2a44918d1 len 1529429

@@ -1,0 +1,26 @@
+PASS C1 ||gamma.eta|| = |eta| (2000 random eta) max err 1.8e-15
+PASS C1 kd=0.0500 symbol norm <= |xi|/(1-kd): max ratio*(1-kd) = 0.990048; attained = 1.000000
+PASS C1 kd=0.2000 symbol norm <= |xi|/(1-kd): max ratio*(1-kd) = 0.950487; attained = 1.000000
+PASS C1 kd=0.4142 symbol norm <= |xi|/(1-kd): max ratio*(1-kd) = 0.873475; attained = 1.000000
+PASS C2 sqrt2 kd/(1-kd) = 1 at kd = [-1 + sqrt(2)]
+PASS C2 ||(1-K_prod)w|| <= b ||(1-K_tau)w|| with b = (1+C0)/(1-alpha) (400 random skew models)
+PASS C3 sphere: x sum(2l+1)e^{-l(l+1)x} <= 1 + x on grid max excess -6.67e-07
+PASS C3b proved bound (l(l+1) >= l^2, 2l+1 <= 3l, sum l e^{-l^2 x} <= 1/(2x) + (2ex)^{-1/2}): x sum <= 3(1+x) max excess -2.00e+00
+PASS C3-tooth the sharper 1 + x/3 fails excess 32.33
+    C4 example kd=0.2, C0=0.1, L=8: I1=26.2363 I2=2.0000 v=1.2500 alpha=0.3536 b=1.7016 m_*=29.4784 N_3<=3099553.97
+PASS C4 m_* and N_3 finite, uniform over a in [0,1/2]
+PASS C4-tooth rho_- >= 1 (curvature not small in rescaled units) makes the t-integral diverge 5.35e+45
+PASS C5 p=0 sum (1+d)^p e^{-d^2/64}: D=1e2 7.589815404  D=1e4 7.589815404 (converged)
+PASS C5 p=1 sum (1+d)^p e^{-d^2/64}: D=1e2 39.50635137  D=1e4 39.50635137 (converged)
+PASS C5 p=2 sum (1+d)^p e^{-d^2/64}: D=1e2 298.2969803  D=1e4 298.2969803 (converged)
+PASS C5 p=3 sum (1+d)^p e^{-d^2/64}: D=1e2 2831.970098  D=1e4 2831.970098 (converged)
+PASS C5 p=4 sum (1+d)^p e^{-d^2/64}: D=1e2 31468.44702  D=1e4 31468.44702 (converged)
+PASS C5 p=5 sum (1+d)^p e^{-d^2/64}: D=1e2 393959.5579  D=1e4 393959.5579 (converged)
+PASS C5-tooth power-law weight: sum 1/(1+d) grows by ln(100) per factor 100 in D ['5.1973', '9.7877', '14.3927']
+PASS C6 W_even principal, first order = A*kappa**2 : O(s^0) or smaller
+PASS C6 W_even order zero, first order = A*kappa*nabla_k*sqrt(s) : O(s^0) or smaller
+PASS C6 second order, principal x principal = A*kappa**2 : O(s^0) or smaller
+PASS C6 second order, principal x order zero = A*kappa*nabla_k*sqrt(s) : O(s^0) or smaller
+PASS C6 second order, order zero x order zero = A*nabla_k**2*s : O(s^0) or smaller
+PASS C6-tooth first-order W_odd (removed by T) = A*kappa/sqrt(s) ~ s^{-1/2}
+ALL PASS

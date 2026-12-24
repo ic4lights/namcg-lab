@@ -1,0 +1,19 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+e835a0e380c3bd32bc587565329d56d622b1cbd3 chapters/appH-microscopic-proofs.tex (1537936 B)
+2773ecfe179dcf7de3884ed17a9f6cba53962bec bib/namcg.bib (45195 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 629 pages, 4447950 bytes
+probe 'Adler': 3
+probe 'induced Newton': 1
+probe 'Solodukhin': 2
+probe 'in the presentation above': 1
+probe 'total area coefficient zero': 1
+probe '780': 3
+probe 'antiperiodic Dirac gluing in': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS

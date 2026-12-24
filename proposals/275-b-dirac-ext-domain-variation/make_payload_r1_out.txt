@@ -1,0 +1,38 @@
+PRE appH 9338f06baeb6d5819aa03a6d4628c3eaa7c6d6e5 1549001 anchor line 3969
+preceding paragraph is the item-274 Dirac paragraph (covariant extension sentence present): OK
+referenced paragraphs present exactly once: 2
+SRC r1 cb32c55650b1f56ca54a63e3e408b0e8d9546978 8844
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+own guard html-entity: CLEAN; CTRL-FIRED html-entity
+backslash survival: OK 199 commands; CTRL-FIRED backslash-survival (\rho or \rvert -> CR); CTRL-FIRED (\frac -> form feed)
+quote-check: 8 quotes present and backed (N1 max deviation 6.6e-14 < 1e-9); CTRL-FIRED quote-check (altered 10^{-9} absent)
+PRE   sha1 9338f06baeb6d5819aa03a6d4628c3eaa7c6d6e5  1549001 B
+INS   sha1 9ce8ad03c9d63219ec922260ce3e38f991e27edf  8939 B  CRLF=94
+POST  sha1 70babee6fd28fcf71c0a9a5c120b25894546cc88  1557940 B
+anchor PRE line 3969, POST line 4063
+payload POST lines 3969-4062
+POST recomputed by slicing: OK 70babee6fd28fcf71c0a9a5c120b25894546cc88 1557940
+cites: none; bib unchanged

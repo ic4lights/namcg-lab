@@ -1,0 +1,114 @@
+edit A: OLD count in PRE = 1
+edit A: OLD at PRE line 4336
+edit A: escape-survival NEW OK
+CTRL-FIRED escape-survival-A
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED html-entity-A
+CTRL-FIRED old-exactly-once-A
+edit A: OLD 291 B sha1 1e4a282fe37a7222247eac821f4528c2b2888669 | NEW 530 B sha1 3e93c5ceec0718b413e90d092d0b5de6e95d0af3
+edit B: OLD count in PRE = 1
+edit B: OLD at PRE line 4345
+edit B: escape-survival NEW OK
+CTRL-FIRED escape-survival-B
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED html-entity-B
+CTRL-FIRED old-exactly-once-B
+edit B: OLD 198 B sha1 00ece1d480f557f75d3929a5226b52439e39b78f | NEW 282 B sha1 1f432f75666d685c2a920b85f8db01d11616a67b
+edit C: OLD count in PRE = 1
+edit C: OLD at PRE line 4365
+edit C: escape-survival NEW OK
+CTRL-FIRED escape-survival-C
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED html-entity-C
+CTRL-FIRED old-exactly-once-C
+edit C: OLD 161 B sha1 49c91f2186f0dc3c00562d615e8c48642639c830 | NEW 366 B sha1 fc30a891542b21407934ce05270285c2426c6ea5
+edit D: OLD count in PRE = 1
+edit D: OLD at PRE line 6622
+edit D: escape-survival NEW OK
+CTRL-FIRED escape-survival-D
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\mathbb
+CTRL-FIRED html-entity-D
+CTRL-FIRED old-exactly-once-D
+edit D: OLD 306 B sha1 4f9ea3458cccae6bb1fef2e8c524bb0cc3de637d | NEW 579 B sha1 4f6cda565bfba65d64fdb6abc3b9392e5ac7c4b1
+PRE lines 9267, POST lines 9274 (delta +7)
+PRE   sha1 dc4dce85d140b6cbee2a3178dbc3cf8fd592332a  1576724 B
+POST  sha1 a4900ec71f1a20d9a126c807bb86fe6356aa33e9  1577525 B  (delta +801 B)
+POST(independent slice) sha1 a4900ec71f1a20d9a126c807bb86fe6356aa33e9
+ALL GENERATOR CHECKS PASS

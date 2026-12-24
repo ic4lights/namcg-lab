@@ -1,0 +1,27 @@
+PASS N1 S(z) <= 1 on grid (diamagnetic) max 1.000000000000
+PASS N1-tooth S + E_a > 1 near the axis (critical term needs its own bound) value 15.637
+PASS N2 a=0.050 sup z^a E_a = 0.846438 <= 2^a/Gamma(1-a) = 1.003695
+PASS N2 a=0.200 sup z^a E_a = 0.986061 <= 2^a/Gamma(1-a) = 0.986660
+PASS N2 a=0.333 sup z^a E_a = 0.930433 <= 2^a/Gamma(1-a) = 0.930437
+PASS N2 a=0.450 sup z^a E_a = 0.845257 <= 2^a/Gamma(1-a) = 0.845257
+PASS N2 a=0.490 sup z^a E_a = 0.807888 <= 2^a/Gamma(1-a) = 0.807888
+PASS N2 a=0.499 sup z^a E_a = 0.798897 <= 2^a/Gamma(1-a) = 0.798897
+PASS N2 c_E := max_[0,1/2] 2^a/Gamma(1-a) = 1.003957 (at a=0.0670) <= 1.005
+PASS N2-tooth 2^a/Gamma(1-a) <= 1 is false (the constant is not 1)
+PASS N2-tooth z^{a/2} E_a grows as z -> 0 (exponent a is sharp) ['3.76', '15', '59.8']
+PASS N3 a=0.0500 relative trace per block = 0.0025000000 vs a^2 = 0.0025000000
+PASS N3 a=0.2000 relative trace per block = 0.0400000000 vs a^2 = 0.0400000000
+PASS N3 a=0.3333 relative trace per block = 0.1111111111 vs a^2 = 0.1111111111
+PASS N3 a=0.4500 relative trace per block = 0.2025000000 vs a^2 = 0.2025000000
+    a=0.300  abs moments k=0,1,2: 0.090000 0.027601 0.013650
+    a=0.450  abs moments k=0,1,2: 0.202500 0.056381 0.026916
+    a=0.490  abs moments k=0,1,2: 0.240100 0.064488 0.030409
+    a=0.499  abs moments k=0,1,2: 0.249001 0.066291 0.031167
+PASS N4 abs moments k=0,1,2 <= 1/4, 1/10, 1/20 for a <= 0.499 and nearly constant between a=0.49 and 0.499 ratio(0.499/0.49) [1.0371 1.028  1.0249]
+PASS N4 relative density is nonnegative: abs moment k=0 equals a^2
+    a=0.300  int r^{-2a-1} e^{-r^2} r dr = 2.2954 ; times (1-2a) = 0.9182
+    a=0.450  int r^{-2a-1} e^{-r^2} r dr = 9.7350 ; times (1-2a) = 0.9735
+    a=0.490  int r^{-2a-1} e^{-r^2} r dr = 49.7163 ; times (1-2a) = 0.9943
+    a=0.499  int r^{-2a-1} e^{-r^2} r dr = 499.7119 ; times (1-2a) = 0.9994
+PASS N4-tooth one-derivative O(1)-coefficient moment blows up like 1/(1-2a) a=0.499: 499.7
+ALL PASS

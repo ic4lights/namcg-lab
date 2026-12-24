@@ -1,0 +1,11 @@
+columns: dR_Pi, -2 dEin_nn, d(Lap_Pi) ln rho, d(g^ij) V_i V_j, dS^rho_nn, dS_nn(=dEin_nn on shell)
+seed=5 iso=False s=0.00 nullity=103 cres=8.0e-15  CONTROL |dR_Pi|max=1.1e-14 |dS_nn|max=5.4e-15 rank(domega(p))=5
+seed=5 iso=False s=0.10 nullity=102 cres=1.7e-14 gauss=7.2e-16 rank(domega(p))=5 |dR|=4.012e+01 RES_full=0.5342 (alpha,beta)=(-1.738,+0.918) RES_dilaton=0.4240 RES_torsion=0.7081 PC=4.0e-16 coef=(1.700,-0.400) TOOTH=0.983
+seed=5 iso=False s=0.50 nullity=102 cres=2.0e-13 gauss=7.0e-16 rank(domega(p))=5 |dR|=7.069e+01 RES_full=0.5403 (alpha,beta)=(-1.619,+0.698) RES_dilaton=0.5295 RES_torsion=0.7345 PC=1.7e-16 coef=(1.700,-0.400) TOOTH=0.997
+seed=5 iso=False s=1.00 nullity=102 cres=8.3e-13 gauss=7.1e-16 rank(domega(p))=5 |dR|=7.565e+01 RES_full=0.5481 (alpha,beta)=(-1.539,+0.538) RES_dilaton=0.5118 RES_torsion=0.7939 PC=8.7e-17 coef=(1.700,-0.400) TOOTH=0.971
+seed=5 iso=True s=0.00 nullity=103 cres=5.3e-15  CONTROL |dR_Pi|max=6.2e-15 |dS_nn|max=2.6e-15 rank(domega(p))=5
+seed=5 iso=True s=0.10 nullity=102 cres=1.0e-14 gauss=5.2e-16 rank(domega(p))=5 |dR|=3.142e+01 RES_full=0.4948 (alpha,beta)=(-2.694,-0.536) RES_dilaton=0.2893 RES_torsion=0.9078 PC=3.2e-16 coef=(1.700,-0.400) TOOTH=0.977
+seed=5 iso=True s=0.50 nullity=102 cres=1.0e-13 gauss=5.9e-16 rank(domega(p))=5 |dR|=4.872e+01 RES_full=0.7080 (alpha,beta)=(-2.786,+1.119) RES_dilaton=0.5053 RES_torsion=0.9468 PC=1.5e-16 coef=(1.700,-0.400) TOOTH=0.998
+seed=5 iso=True s=1.00 nullity=102 cres=2.2e-13 gauss=6.2e-16 rank(domega(p))=5 |dR|=6.169e+01 RES_full=0.6820 (alpha,beta)=(-3.296,+1.714) RES_dilaton=0.4626 RES_torsion=0.8895 PC=1.2e-16 coef=(1.700,-0.400) TOOTH=0.995
+SUMMARY nonconstant cases 6: min RES_full=0.4948, min RES_dilaton=0.2893, min RES_torsion=0.7081, max PC=4.0e-16, min TOOTH=0.971, max gauss=7.2e-16, rank(domega(p)) set=[np.int64(5)]
+SUMMARY constant-block controls 2: max|dR_Pi|=1.1e-14

@@ -1,0 +1,387 @@
+# Proposal 273-b-adler-zee-defect-split, round 2
+
+## Result
+
+Round 2 applies the gatekeeper's review-r1 findings F1-F8 **verbatim** (byte equality with the review's "Corrected snippet" section, enforced mechanically by the generator) and the optional O1 re-wrap. No mathematics changes. The record is corrected in three places (§5 sentence, C6, C10/C11 scope note).
+
+**Positive, exact (unchanged from r1; gatekeeper re-derived by an independent method).** For every closed nondegenerate omega (Poisson limit, eta = delta, four matrix coordinates), at every point and off shell:
+
+- (I1) `Box_G ln rho - |V|_G^2 - Y = - d_nu J^nu`;
+- (I2) `X = -4 R_G + 6 |V|_G^2 - 10 Box_G ln rho - 2 d_nu J^nu`.
+
+Proved in exact arithmetic over Q(theta1): 80 second-jet directions, 40 first-jet directions and their 780 pair sums (corrected count wording, F7). The Moser paragraph's X-relation (on J = dJ = 0 jets) is the special case; its ϑ-relation stays numerical.
+
+**Conditional consequences (unchanged in content, scope sharpened):**
+
+- The order-Lambda^2 density equals `sqrt G (c_T R_G + b|V|^2) + 4 kappa_X rho^2 V.J` up to a divergence; c_T = N_tot/6 - 4 kappa_X is the unique R_G coefficient within presentations by R_G, |V|^2, divergences and multiples of V.J.
+- `c_T = c_A + Delta`, `Delta = n_D - 4`; in the presentation above, `Delta = -4 kappa_X - n_D`, where `-n_D` is the excess of the antiperiodic Dirac gluing in c_A (F6).
+- The item-266 defect splits as `c_A dA|_V = c_T dA|_V + (c_A - c_T) dA|_V`. The first term is the Wald variation of the induced density **in the presentation above** (F2). The second is `-Delta dA|_V`, which is the G_T/G_A gap.
+- An entropy term of coefficient Delta cancels the defect iff c_T = 0 (N_s = 22 - 8 n_D). Otherwise it leaves c_T dA|_V, and **a further area term cancels this remainder only by making the total area coefficient zero** (F1; the r1 wording "which no term of this kind cancels" was false under its natural reading and is withdrawn).
+- For n_D > 0, including (6,2), all of this **additionally assumes** that the item-257 bounded-region local expansion, recorded for the bosonic sectors, holds for the Dirac sectors with the antiperiodic gluing. That extension is not derived (F3).
+- The compensator **can be written as** (a) an entropy term of coefficient Delta plus, for c_T != 0 and **with the stress taken from the induced action**, (b) a xi-term with c_T Lambda^2 S/16pi^2 (F5). Neither is supplied.
+
+Problem B remains OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL.
+
+## Target and status
+
+Unchanged from r1, and re-confirmed against the live tree:
+
+- **Problem B.** appH L2203-2205, verbatim: "Status: OPEN. Priority: CRITICAL PATH. Completion: PROGRAMME CONDITIONAL. The first-law identity is established, but the stationarity condition for the tensor block is not derived."
+- **ch17 L122-123**: "*CRITICAL PATH; OPEN.* The fixed-algebra first-law identity is established, but not the required stationarity." The two sources agree.
+- **Critical-path set** (re-derived): A, B, C, D1, E, F, G-derived, N. H, I and J are optional.
+- **Original target.** δS_D = 0 for fixed-volume variations of the non-conformal tensor block, from the microscopic action, with a specified map g^(0) -> g, no pre-existing metric, and no import of Jacobson's hypothesis.
+- **Dependencies.** As in r1, plus the explicit dependency added by F3: the item-257 locality paragraph (appH L2806-2812, "the bosonic sectors with \(n_D=0\)", L2809) and its Dirac extension, which is **not derived** (ledger `## 266`: "c_A = 2 at (6,2), pending Dirac extension of item 257").
+- **Package class.** PROGRAMME-CONDITIONAL. (I1) and (I2) are DERIVED. Closes nothing.
+
+## Source reading
+
+**Digest + targeted reads. Not a full scan.** (The literal ordinal-187 full scan is run separately by the gatekeeper after this math round.)
+
+- **Pins re-hashed live (r2):** appH `79a3a97e6f377cb7890072627b5efd96d2cb9369` / 1,529,941 B; bib `f41cd0c0461d0c7574b3d0dd38da216a6cd87629` / 44,866 B. Both match the dispatch and the review.
+- **Read for r2:**
+  - review-r1.md in full;
+  - proposal-r1.md, payload_src_r1.tex, make_payload_r1.py and its output;
+  - appH L2809 and the other "bosonic sectors with \(n_D=0\)" scope lines (grep: L2809, L2900, L3113, L3289, L3393, L4459, L4525, L4578, L4604, L4607), confirming that the item-257 local expansion and its successors are scoped to n_D = 0;
+  - ledger `## 266` (L224 and L9352/L9358: "pending Dirac extension of item 257").
+- Everything else is as read in r1 (listed there); nothing in it changed in the live tree, since the appH pin is identical.
+- **Unreadable files:** none.
+
+## Research and reasoning
+
+The mathematics of r1 §§1-4 and §6 is unchanged and was independently re-derived by the gatekeeper (review-r1 "Checks performed": an explicit ω = ω̄ + dA test at five seeds; c_T, b, Δ, per-sector values, the α family and the units chain re-derived by hand). This section records only what r2 changes and why.
+
+### F1: the remainder sentence (major)
+
+- **r1 claim.** Payload: "which no term of this kind cancels"; proposal §5: "No constant-coefficient area term … cancels that remainder".
+- **Why it is false as naturally read.** After "Every area term with a constant coefficient contributes a multiple of the same change", "of this kind" reads as "constant-coefficient area term". A term of coefficient -c_T contributes -c_T dA|_V and cancels c_T dA|_V. What r1 meant is that cancellation requires the *total* area coefficient (c_A + Δ + k) to vanish. That is the item-270 isotropic class statement, and it is a condition on the coefficient, not an impossibility.
+- **Correct statement (F1 verbatim).** "a further area term cancels this remainder only by making the total area coefficient zero."
+- **Proof.** All constant isotropic area terms change by k·dA|_V. With dA|_V ≠ 0 on the item-265 directions, (c_T + k)·dA|_V = 0 iff c_T + k = 0.
+
+**Corrected record of r1 §5, last bullet.** It now reads: "Every constant-coefficient area term (Wald charge in any presentation, E_delta / holonomy / Kabat-DW contact, edge) contributes a multiple of dA|_V. When c_T != 0, an additional such term cancels c_T dA|_V only if its coefficient is -c_T, i.e. only by making the total area coefficient zero. This is item 270's isotropic class at constant coefficient, not a new no-go." The r1 Result bullet "No constant-coefficient area term (contact or edge) cancels that remainder" is withdrawn in the same sense.
+
+### F2: Wald coefficient is presentation-dependent (major)
+
+L4400/L4404 record that the density fixes no value of r. The Wald/Noether coefficient c_W(r) moves with the presentation, and it equals c_T only in the (I2) presentation by R_G, |V|^2, divergences and V.J. The r1 payload already said this in the Adler-Zee sub-block; F2 adds the qualifier at the Wald sentence. Agreed.
+
+### F3: Dirac extension of the item-257 local expansion (major, scope)
+
+c = c_A Λ²/8π on nonconstant backgrounds rests on the locality paragraph, whose local expansion for bounded regions is stated for n_D = 0 (L2809). For n_D > 0, the defect split, the statement that the defect is "the shared term alone", and the (6,2) clause all use that expansion for the Dirac sectors with antiperiodic gluing. That is not derived. r1 recorded this need only in §7 and "Remaining open step", not in the payload. F3 inserts the qualifier immediately after "so the defect is the shared term alone." Agreed: the (6,2) pointer is conditional on it.
+
+### F4, F5, F6, F7, F8 (minor)
+
+- **F4.** Solodukhin's "entanglement entropy" is defined by his §7.1 prescription, which drops the conical delta of the curvature coupling. "as defined there" scopes the claim and removes the tension with the Gauss-law −1 that Donnelly–Wall identify with the Kabat term (L4713).
+- **F5.** −c_A δA = Δ δA − c_T δA is one member of a one-parameter family of rewritings, −c_A = (Δ + t) − (c_T + t). The choice t = 0 is singled out only by taking the stress from the induced action (coefficient c_T). Hence "can therefore be written as the sum of" and "with the stress taken from the induced action".
+- **F6.** In Δ = −4κ_X − n_D the gluing enters with a minus sign: c_A = N_tot/6 + n_D, so the gluing raises c_A by n_D (L4270, L4274). The generator checks c_A − N_tot/6 = n_D and −4κ_X − n_D = n_D − 4 on a grid of 30×6 contents (quote-check entry 5).
+- **F7.** The count is 40 directions plus 780 = 40·39/2 pair sums, i.e. 820 polarisation evaluations. This matches item 265's own wording. The quote-check asserts nQ = 40 + 780 = 820 from the saved chunk outputs.
+- **F8.** The R_G coefficient of the connection density alone is (α − 21)/6, while c_T(α) is the coefficient of the whole density (scalars and ghosts included). Hence "in the whole density".
+
+### O1 (optional, taken)
+
+r1 source line 64 is re-wrapped after "therefore". This is whitespace only; the generator asserts that the whitespace-flattened text is unchanged. Some verbatim snippets (F4, F6, F2, F5) produce source lines of 131-159 characters. They are left unwrapped so that each review snippet occurs byte-for-byte in the source. TeX reflows them, and the certificate shows 0 Overfull boxes.
+
+### The optional L4400 route (recorded, not in the payload)
+
+Gatekeeper observation: L4400 says that the r = −4 torsion remainder "vanishes on every such mode and not on pairs of modes with different wave vectors". By (I1) and (I2) that remainder equals 6|V|² − 2 Box ln ρ − 2∂J. Its plane-wave averages therefore vanish for every superposition of δρ = 0 modes, so the sentence is true only in a pointwise reading.
+
+- **Decision.** Not in this package. It is a tier/wording audit of an existing passage, it is disjoint from this payload's claims, and touching L4400 would turn a pure insertion into an edit of a merged passage.
+- **Routed** as (R-e) below. A follow-up package can propose "pointwise" or an equivalent qualifier at L4400, with (I1)/(I2) as the derivation.
+
+## Claim classification
+
+As in r1, with these changes:
+
+| # | Claim | Class |
+|---|---|---|
+| C1-C5, C7-C9 | unchanged from r1 | unchanged (C1, C2 established; the rest conditional as stated in r1) |
+| C6 | c_T(alpha) from (I2) on J = 0 backgrounds **equals** the recorded value, which was obtained from off-shell mode fits (L4260); Delta(alpha) = -4 there | conditional. **Corrected:** r1 said "now a derivation", which overstated this. What is established is an exact symbolic equality between the coefficient read off the recorded alpha-density via (I2) and the recorded off-shell-fit value. The alpha-density itself remains the recorded input, and c_A(alpha) keeps its domain choice. |
+| C10 | Defect coefficient c = c_A Lambda²/8π on nonconstant backgrounds | conditional (L4698 local-expansion assumption; item 265/266 class). **Added note:** for n_D > 0 this further requires the Dirac extension, with antiperiodic gluing, of the item-257 bounded-region local expansion (stated for n_D = 0, L2809). That extension is **not derived**. |
+| C11 | Defect split; "an entropy term of coefficient Delta cancels the defect iff c_T = 0"; the fraction -Delta/c_A; the remainder c_T dA\|_V is cancelled by a further area term only if the total area coefficient becomes zero | conditional (C8, C10). **Added note:** every n_D > 0 instance, **including (6,2)**, inherits C10's unproved Dirac extension. The r1 sentence "no constant-coefficient area term cancels that remainder" is **withdrawn** (F1). |
+| C12 | Compensator **can be written as** (a) entropy of coefficient Delta + (b) a xi-term at c_T, with the stress taken from the induced action | identification (rewriting, one member of a one-parameter family singled out by the stress choice; supplies nothing) |
+| C13 | (6,2): stationarity on the class ⇔ an entropy term of coefficient -c_A | conditional (C11 at c_T = 0, **and the Dirac extension of C10**); existence of the term **unresolved** |
+| C14, C15 | unchanged from r1 | unresolved / record only |
+| C16 | F4: the Solodukhin contact term is absent from the entanglement entropy *as defined there* (his §7.1 prescription) | literature, read from the arXiv v4 text by both the researcher and the gatekeeper |
+
+## Proposed changes
+
+### chapters/appH-microscopic-proofs.tex (pure insertion; same anchor as r1)
+
+- **Anchor.** `\paragraph{The interface-deformed cone operator (model classification; not closure).}`
+  - Occurs exactly once (generator assert) at PRE L3768, preceded by a CRLF blank line (kit assert).
+  - It follows the item-270 paragraph, which ends "Problem~B remains open and PROGRAMME CONDITIONAL."
+- **Insertion.** The block below goes immediately before the anchor, followed by one blank line. Nothing is replaced and all existing text is kept.
+- **Hashes.**
+  - PRE `79a3a97e6f377cb7890072627b5efd96d2cb9369` / 1,529,941 B.
+  - INS `7fd50a809865987f5e1f51e43c23db93cea8beee` / 7,995 B / 88 CRLF.
+  - POST `e835a0e380c3bd32bc587565329d56d622b1cbd3` / 1,537,936 B, recomputed by slicing in the generator and again in a separate one-liner.
+  - Payload POST lines 3768-3855; the anchor moves to L3856.
+- **Authoritative bytes.** `payload_src_r2.tex` (sha1 `dd0cb9a71803b57ee5768e5873bcfc7fae4d4450`, 7,906 B, LF) and the CRLF `payload_r2_crlf.tex`. The block below is inserted mechanically from that file, so it is identical.
+
+```latex
+\paragraph{The \(\LUV^2\) defect about nonconstant backgrounds and the Adler--Zee split of the induced coefficient (derivation within the class; identification; not closure).}
+Keep the setting, the balls and the directions of the preceding three paragraphs, the fixed-state replica with the
+antiperiodic Dirac gluing, \(N_{\mathrm{tot}}=N_s+2-4n_D\), \(\kappa_X=1-\tfrac12n_D\), and write
+\(X=T_{\lambda\mu\nu}T^{\lambda\mu\nu}\), \(Y=T_{\lambda\mu\nu}T^{\mu\lambda\nu}\) and \(V_\mu=\partial_\mu\ln\rho\). For
+every closed nondegenerate \(\omega\), at every point and with no field equation imposed,
+\[
+  \Box_G\ln\rho-\lvert V\rvert_G^2-Y=-\partial_\nu\mathfrak J^\nu,\qquad
+  X=-4R_G+6\lvert V\rvert_G^2-10\,\Box_G\ln\rho-2\,\partial_\nu\mathfrak J^\nu,
+\]
+with \(\partial_\nu\mathfrak J^\nu\) the divergence in the matrix chart. Both were proved in exact arithmetic over the
+rational functions of \(\theta_1\) by the reduction and polarisation used for the identity of the paragraph on the
+fixed-volume area change about nonconstant backgrounds (80 second-jet directions, 40 first-jet directions and their 780
+pair sums); they fail with \(4R_G\) replaced by \(3R_G\), without the term in \(\mathfrak J\), or with the weight of \(Y\)
+halved. Where \(\mathfrak J=\partial\mathfrak J=0\) the second is the relation between \(X\), \(R_G\),
+\(\lvert V\rvert_G^2\) and \(\Box_G\ln\rho\) recorded numerically in the paragraph on Moser variables below.
+
+\emph{The induced density.} With \(\rho R[g_\rho]=\sqrt G\,(R_G+3\Box_G\ln\rho-\tfrac32\lvert V\rvert_G^2)\) and
+\(\rho^2\partial_\nu\mathfrak J^\nu\) equal to \(\partial_\nu(\rho^2\mathfrak J^\nu)-2\rho^2V_\nu\mathfrak J^\nu\), the
+\(\LUV^2\) density \(\tfrac{N_{\mathrm{tot}}}6\rho R[g_\rho]+\kappa_X\rho^2X\) of the paragraph on the order
+\(\Lambda^2\) below equals, for every closed \(\omega\) and up to a divergence,
+\[
+  \sqrt G\,\bigl(c_T\,R_G+b\,\lvert V\rvert_G^2\bigr)+4\kappa_X\,\rho^2V_\nu\mathfrak J^\nu,\qquad
+  c_T=\frac{N_{\mathrm{tot}}}6-4\kappa_X,\qquad b=6\kappa_X-\frac{N_{\mathrm{tot}}}4 .
+\]
+On the two modes with \(\delta\rho=0\) about constant \(\bar\Theta\), \(\lvert V\rvert_G^2\) and \(V_\nu\mathfrak J^\nu\)
+are of third order or higher, divergences do not contribute, and \(\sqrt G\,R_G\) has the eigenvalue \(-\tfrac14\)
+recorded for \(\rho R[g_\rho]\). The coefficient \(c_T\) of the normalisation paragraph below, and the value \(1\) of
+\(\rho^2X\) on those modes recorded in the paragraph on Moser variables, therefore follow from the identity, and no
+other coefficient of \(R_G\) is compatible with a presentation by \(R_G\), \(\lvert V\rvert_G^2\), divergences and
+multiples of \(V_\nu\mathfrak J^\nu\). For \(n_D=0\), with the connection density
+\(\tfrac{3+\alpha}6\rho R[g_\rho]+\rho^2X\) of the paragraph on the gauge parameter on backgrounds with
+\(\mathfrak J=0\), the coefficient of \(R_G\) in the whole density is the value \(c_T(\alpha)\) recorded there, and
+\(c_T(\alpha)-c_A(\alpha)=-4\) as recorded there. The term in \(V_\nu\mathfrak J^\nu\) vanishes together with its
+first variation on the backgrounds and directions of the preceding paragraphs, where
+\(\mathfrak J=\delta\mathfrak J=0\); so does the term \(c'^2\rho^2\mathfrak J_\nu\mathfrak J_\nu\) that a gauge
+function \(D_\mu a^\mu+c'\mathfrak J_\mu a^\mu\) adds about constant \(\bar\Theta\), where it lowers \(c_T\).
+Whether such a gauge function adds other terms about nonconstant backgrounds is not examined.
+
+\emph{Adler--Zee split.} Write \(c_T=c_A+\Delta\) with \(c_A=N_{\mathrm{tot}}/6+n_D\), the area coefficient of the
+fixed-state replica. Then \(\Delta=n_D-4\): \(0\) for each scalar component and for the ghosts, \(-4\) for the
+connection sector and \(+1\) for each Dirac field. In the form of the Adler--Zee formula for the induced Newton
+constant~\cite{CasiniMazzitelliTeste2015}, \(c_A\) is the term shared with the area coefficient, and \(\Delta\)
+collects the curvature-coupling and contact terms; for gauge fields the contact term of~\cite{Solodukhin2015contact} is absent from the entanglement entropy as
+defined there. In the presentation above, \(\Delta\) is the coupling
+\(-4\kappa_X\) of \(\rho^2X\) to \(R_G\) together with \(-n_D\), the excess of the antiperiodic Dirac gluing in \(c_A\), and the remainder has no curvature
+coupling. Other presentations move parts of \(\Delta\) between the charge on \(\Sigma\) and the remainder, as
+recorded in the paragraphs on the order \(\Lambda^2\) and on Moser variables. The sum \(\Delta\) is fixed by \(c_A\)
+and \(c_T\).
+
+\emph{The defect.} By the paragraph on locality of the coupling on the replica cover below, under the local
+expansion assumed there, the coefficient \(c\) of the preceding paragraphs is \(c_A\LUV^2/8\pi\) on the nonconstant
+backgrounds of this class as well, so the defect is the shared term alone.
+For \(n_D>0\) this also takes the local expansion for bounded regions of the slice, recorded for the bosonic
+sectors, to hold for the Dirac sectors with the antiperiodic gluing, which is not derived here. With
+\[
+  \delta A_G(\partial D)\big|_V=\tfrac{4\pi}{15}\,\ell^4\,\delta\bigl[\mathfrak S_{\mu\nu}n^\mu n^\nu\bigr](p)+O(\ell^6)
+\]
+and the common factor \(\LUV^2/8\pi\),
+\[
+  c_A\,\delta A_G(\partial D)\big|_V=c_T\,\delta A_G(\partial D)\big|_V+(c_A-c_T)\,\delta A_G(\partial D)\big|_V .
+\]
+The first term is the fixed-volume first variation of the Wald functional \((c_T\LUV^2/8\pi)A_G\) of the induced
+density in the presentation above, whose terms in \(\lvert V\rvert_G^2\) and \(V_\nu\mathfrak J^\nu\) contain no curvature. The second is
+\(-\Delta\) times the area change, and \(-\Delta=4-n_D\) is the gap \(1/G_A-1/G_T\) of the normalisation paragraph
+and of the paragraph on the order \(\Lambda^2\), in units of \(\LUV^2/2\pi\). Every area term with a constant
+coefficient contributes a multiple of the same change. An entropy term with coefficient \(\Delta\) therefore
+cancels the defect if and only if \(c_T=0\), that is
+\(N_s=22-8n_D\), as at \((N_s,n_D)=(6,2)\), where \(c_A=2\) and \(\Delta=-2\). For other content with
+\(c_A\neq0\) it cancels the fraction \(-\Delta/c_A\) and leaves \(c_T\,\delta A_G(\partial D)|_V\); a further area
+term cancels this remainder only by making the total area coefficient zero.
+
+\emph{Identification.} The further contribution of the state required by the paragraph on the defect as a first-law
+term can therefore be written as the sum of an entropy term of area coefficient \(\Delta\), the gap of the normalisation paragraph,
+and, for \(c_T\neq0\), with the stress taken from the induced action, a term of the form of the \(\xi\)-term of Equation~\eqref{eq:first-law} with
+\(c_T\LUV^2\mathfrak S/16\pi^2\) in the place of the stress. The Gauss-law edge sector of the paragraph on locality
+of the coupling supplies \(-1\) of \(\Delta\), with the electric centre and its normalisation as inputs, and carries
+no weight \(\kappa_X\). No term of the matrix algebra with the remaining coefficient \(n_D-3\), and none of the second
+form, is derived here, and identifying the two terms does not supply them. Whether the Iyer--Wald identity of the
+paragraph on covariant variables supplies the second term on solutions of an order-\(\LUV^2\) background equation is
+not examined.
+
+These statements are for the hypotheses of the preceding three paragraphs, the Poisson-limit operators, one loop,
+the \(\LUV^2\) term with one proper-time limit, the fixed-state replica and, outside the stated \(\alpha\) family,
+\(\alpha=1\). The two identities hold for every closed \(\omega\). They do not treat Moyal corrections, the
+logarithmic and finite terms, the Lorentzian sign, presentations using the gradient of \(\vartheta\) beyond what
+is recorded, or the replica selected by the matrix state, and they do not derive Assumption~\ref{ass:EE} or a
+value of \(G_{\mathrm{eff}}\). Problem~B remains open and PROGRAMME CONDITIONAL.
+```
+
+### r1 -> r2 diff table
+
+| F | r1 text (source) | r2 text (verbatim from review-r1) | NEW sha1 |
+|---|---|---|---|
+| F7 | `(80 second-jet directions, 820 first-jet directions and pair` / `sums)` | `(80 second-jet directions, 40 first-jet directions and their 780` / `pair sums)` | 1d0490aa |
+| F8 | `the coefficient of \(R_G\) is the value \(c_T(\alpha)\) recorded there,` | `the coefficient of \(R_G\) in the whole density is the value \(c_T(\alpha)\) recorded there,` | e3aa9007 |
+| F4 | `for gauge fields the published contact term is absent from the` / `entanglement entropy~\cite{Solodukhin2015contact}.` | `for gauge fields the contact term of~\cite{Solodukhin2015contact} is absent from the entanglement entropy as` / `defined there.` | 3cf5a841 |
+| F6 | `together with the Dirac gluing term,` | `together with \(-n_D\), the excess of the antiperiodic Dirac gluing in \(c_A\),` | 3d72c61e |
+| F3 | (after) `…so the defect is the shared term alone.` | inserted: `For \(n_D>0\) this also takes the local expansion for bounded regions of the slice, recorded for the bosonic` / `sectors, to hold for the Dirac sectors with the antiperiodic gluing, which is not derived here.` | cb389392 |
+| F2 | `…of the induced` / `density,` | `…of the induced` / `density in the presentation above,` | 5374a483 |
+| F1 | `\(c_T\,\delta A_G(\partial D)\|_V\), which no term` / `of this kind cancels.` | `\(c_T\,\delta A_G(\partial D)\|_V\); a further area` / `term cancels this remainder only by making the total area coefficient zero.` | 16377844 |
+| F5a | `term therefore splits into an entropy term` | `term can therefore be written as the sum of an entropy term` | 150833a2 |
+| F5b | `and, for \(c_T\neq0\), a term of the form` | `and, for \(c_T\neq0\), with the stress taken from the induced action, a term of the form` | a65895b1 |
+| O1 | line 64 (165 chars) | same words, broken after "therefore" (whitespace only, asserted) | n/a |
+
+Size: SRC 7,473 -> 7,906 B (LF); INS 7,559 -> 7,995 B; CRLF 85 -> 88.
+
+### bib/namcg.bib (append one entry; unchanged from r1)
+
+- BIB PRE `f41cd0c0461d0c7574b3d0dd38da216a6cd87629` / 44,866 B.
+- INS `1719093c21aab81f96f7f5134b1c267a08cb94ed` / 327 B (identical to r1; asserted).
+- BIB POST `2773ecfe179dcf7de3884ed17a9f6cba53962bec` / 45,195 B.
+
+```bibtex
+@article{Solodukhin2015contact,
+  author  = {Solodukhin, Sergey N.},
+  title   = {Newton constant, contact terms and entropy},
+  journal = {Physical Review D},
+  volume  = {91},
+  pages   = {084028},
+  year    = {2015},
+  doi     = {10.1103/PhysRevD.91.084028},
+  eprint  = {1502.03758},
+  archivePrefix = {arXiv}
+}
+```
+
+citecheck (r1, unchanged entry, re-confirmed by the gatekeeper): `Solodukhin2015contact VERIFIED doi ok; arxiv ok`.
+
+### Stale passages elsewhere
+
+None. The review confirms that L4436, L4404 and L4472 stay true: the "(numerical, not proved)" at L4436 attaches to the ϑ-relation, which stays numerical. An optional forward pointer from the Moser paragraph and the L4400 pointwise-wording audit are routed to later packages ((R-c), (R-e)) and are not part of this payload.
+
+### Right-margin certificate (r2, out-of-repo; `cert_r2_out.txt`)
+
+- `sequence: pdflatex; bibtex; pdflatex; pdflatex rc=[0, 0, 0, 0]`
+- `undefined citations: 0, undefined references: 0, multiply defined: 0`; `bibtex Warning--: 0`
+- `Overfull hbox: total 0, > 2.0pt 0, max 0.000pt`; 629 pages
+- probes: `'Adler'` 3, `'induced Newton'` 1, `'Solodukhin'` 2, `'in the presentation above'` 1, `'total area coefficient zero'` 1, `'780'` 3, `'antiperiodic Dirac gluing in'` 1
+- `git diff --check rc=0`; trailing-space control FIRED; scratch trees removed
+- `CERT PASS`
+
+## Verification scripts
+
+New in r2 (r1 files untouched):
+
+| file | sha1 | role |
+|---|---|---|
+| `make_payload_r2.py` | `8126d76006d05139dcfb80445b69246e722fa46c` | extracts the F pairs from review-r1.md, applies them verbatim, runs O1, guards, controls, quote-check, splice, bib |
+| `make_payload_r2_out.txt` | | generator output |
+| `payload_src_r2.tex` | `dd0cb9a71803b57ee5768e5873bcfc7fae4d4450` | LF source (the generator writes it on first run, then asserts it is identical on later runs) |
+| `payload_r2_crlf.tex` | `7fd50a809865987f5e1f51e43c23db93cea8beee` | CRLF payload |
+| `appH-spliced-r2.tex` / `namcg-spliced-r2.bib` / `bib_entry_r2_crlf.bib` | `e835a0e3…` / `2773ecfe…` / `1719093c…` | spliced files |
+| `cert_r2_out.txt` | | compile certificate |
+
+Inputs pinned by the generator: `payload_src_r1.tex` `e2f2acca08af01be7c61f508494ae8375f542d93`; `review-r1.md` `179dd29005f4c39fd8b5b96db94ee804a877aef4` (sha1 printed). The mathematics scripts are unchanged from r1 (`prove_scalar_identities.py` c60a70ab…, `az_algebra.py` 037c9dd6…, `onshell_controls.py` 25dd86f3…, `scalars.py` 85c57f60…).
+
+**How the generator extracts and checks the review snippets.**
+
+- **Extraction.** It reads review-r1.md, takes the text between "## Corrected snippet" and "No integrator instructions", and splits it at `F<d> — ` headings. In each block it pairs every backticked OLD with the following ```` ```latex ```` NEW. It asserts that exactly 9 pairs are found, in the order F7 F8 F4 F6 F3 F2 F1 F5 F5.
+- **Line breaks in OLD.** The review writes source line breaks as a literal backslash-n, but LaTeX such as `\neq` (F5b) also contains that sequence. The generator therefore tries every reading of each backslash-n and requires exactly one reading to occur in the source, exactly once.
+- **Application and byte check.**
+  - `replace` pairs substitute NEW for OLD.
+  - The F3 `after` pair inserts OLD + LF + NEW.
+  - Each review NEW, and each full replacement, must then occur byte-for-byte exactly once in the r2 source.
+- **Drift controls (each must fire):**
+  - (a) Altering the review's F2 snippet makes the verbatim check fail at F2.
+  - (b) Altering the payload's `\(-n_D\)` makes it fail at F6.
+  - (c) An absent OLD is refused.
+- **r1-only wording absent.** 8 phrases are checked. Each is asserted present in r1, which is the positive control, and absent from r2.
+- **Literal `>` kept.** `\(n_D>0\)` must be present and `&gt;` absent. The own html-entity guard fires on an injected ` &gt; `.
+- **Backslash survival.** The guard runs on the payload, with controls `\ell` -> `ell`, `\rho` -> CR and `\neq` -> LF.
+- **Quote-check.** 11 quotes are asserted present in the payload and backed by the saved outputs. This includes the new F7 count (40 + 780 = 820) and the new F6 gluing excess (grid check). Two controls fire: an altered backing output, and absent variants including the r1 "820 first-jet" wording.
+
+### Reproduction pack
+
+All commands are run from the repo root with `python` (3.x). Each one is capped at 10 minutes.
+
+1. `python -B proposals/273-b-adler-zee-defect-split/make_payload_r2.py`. Expected:
+   - `extracted 9 OLD/NEW pairs from review-r1.md: F7 F8 F4 F6 F3 F2 F1 F5 F5`
+   - `VERBATIM: all 9 review NEW snippets present byte-for-byte, exactly once`, followed by the 9 per-pair lines whose NEW sha1 values match the diff table
+   - `CTRL-FIRED verbatim drift (review snippet altered -> F2 mismatch)`; `CTRL-FIRED verbatim drift (payload altered -> F6 mismatch)`; `CTRL-FIRED old-resolution (absent OLD refused)`
+   - `r1-only wording absent: 8 phrases (each CTRL-FIRED on r1)`; `literal ">" kept: \(n_D>0\)`
+   - `SRC r2 dd0cb9a71803b57ee5768e5873bcfc7fae4d4450 7906`
+   - `bib guards: CLEAN` with 6 `BCTRL-FIRED`; `payload guards: CLEAN` with 23 kit `CTRL-FIRED`
+   - `CTRL-FIRED html-entity (own guard, &gt;)`; `backslash survival: OK 232 commands` with 3 backslash controls fired
+   - `quote-check: 11 quotes present and backed`, with 2 quote controls fired
+   - `INS sha1 7fd50a809865987f5e1f51e43c23db93cea8beee 7995 B CRLF=88`
+   - `POST sha1 e835a0e380c3bd32bc587565329d56d622b1cbd3 1537936 B`
+   - `BIB POST sha1 2773ecfe179dcf7de3884ed17a9f6cba53962bec 45195 B`
+   - `DONE`
+   - In all, the output contains 32 `CTRL-FIRED` lines.
+2. Independent POST check: `pre[:i] + payload_r2_crlf + pre[i:]` at the anchor index -> `e835a0e3… 1537936`, equal to `appH-spliced-r2.tex`. `bib + CRLF + entry` -> `2773ecfe… 45195`.
+3. `python scripts/payload_kit.py cert <scratch-outside-repo> chapters/appH-microscopic-proofs.tex=proposals/273-b-adler-zee-defect-split/appH-spliced-r2.tex bib/namcg.bib=proposals/273-b-adler-zee-defect-split/namcg-spliced-r2.bib --probe "Adler" --probe "in the presentation above" --probe "total area coefficient zero" --probe "antiperiodic Dirac gluing in"` -> `CERT PASS`, 0 undefined, 0 Overfull > 2pt.
+4. Mathematics (unchanged from r1; the gatekeeper already ran it): reproduction pack items 1-3 of proposal-r1.md, with the expected outputs given there (L 80 / Q 820, 0/0; teeth True; `ALL ASSERTIONS PASSED`).
+
+## Decisions Taken
+
+- **F1-F8 adopted verbatim** with no counter-argument. Each finding is mathematically correct: F1 is a true error in r1, F2 and F3 are missing qualifiers, and F4-F8 are precision fixes. Verbatim adoption is enforced by mechanical byte equality against the review file.
+- **O1 taken**, with whitespace only. The long lines that the verbatim snippets introduce are not re-wrapped, because re-wrapping would break byte equality with the review. TeX output is unaffected (0 Overfull).
+- **Record corrections.**
+  - The §5 sentence is restated (see F1 above), and the r1 Result bullet is withdrawn.
+  - C6 is softened to an equality with the recorded off-shell-fit value.
+  - C10, C11 and C13 now carry the Dirac-extension dependency.
+- **L4400 tier/wording route.** It is not bundled, because it would be a non-insertion edit of a merged passage on a disjoint claim. It is routed as (R-e). It is derivation-backed: (I1) and (I2) give the remainder as 6|V|² − 2 Box ln ρ − 2∂J.
+- **Bib unchanged.** The same entry and the same INS/POST as r1.
+- **No RESEARCHER-DECISION findings** in review-r1.
+
+## Milestone assessment
+
+**Routine.** This agrees with review-r1:
+
+- M1 does not fire: neither stationarity nor ass:EE is derived.
+- M2 does not fire: after F1 the only negative content lies inside the item-266/270 classes.
+- M3 does not fire: no merged claim is wrong. The L4400 observation is a wording audit, not a finding against merged mathematics.
+
+## Status-label recommendation
+
+The critical-path set is A, B, C, D1, E, F, G-derived and N. Problem B stays OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL. **No label change.** The payload contains no Status/Priority/Completion line.
+
+## Author decision needed
+
+None.
+
+## Remaining open step
+
+Ranked derivation-first, adopting the gatekeeper's ranking:
+
+1. **Dirac extension of the item-257 bounded-region local expansion with antiperiodic gluing.** This is within the core and derivation-grade. It gates every n_D > 0 statement of this package, including (6,2) and c_A = 2 there; it is also the ledger `## 266` pending item. **Transfers:** if it holds, C10, C11 and C13 lose their extra hypothesis at (6,2).
+2. **At (6,2), an entropy term of coefficient −1 after the Gauss edge**, from a second or non-singlet U(N) edge sector (scout R6; Fliss–Frenkel not independently verified). Gated on 1 for the replica side.
+3. **H4: the Iyer–Wald identity of the (I2) form** √G(c_T R + b|V|²) + 4κ_X ρ² V·J on an order-Λ² background. F-gated. V·J enters at first order there, since J = O(Λ²).
+4. **Replica selection.** c_A^sm = 0 = c_T at (6,2). This is an equality of vanishing coefficients; the replica the matrix state selects is not derived.
+5. **Orientation-dependent or non-pointwise area densities** (item 270 relaxation 3).
+6. **Lorentzian sign** (E-gated). It does not affect the split.
+
+The rest of the Problem B target is unchanged from r1:
+
+- the entropy term (a) and the xi-term (b) from the matrix theory;
+- the Lorentzian section;
+- Moyal corrections;
+- G as the emergent metric (ass:emergent-op);
+- the bounded-region subsystem for nonconstant Θ (A);
+- fixed-volume stationarity from the microscopic action;
+- the map g^(0) -> g.
+
+**Routed items (for the frontier):**
+
+- (R-a) Dirac extension of item 257 (rank 1).
+- (R-b) (6,2) second-edge-unit entropy (rank 2).
+- (R-c) H4 Iyer–Wald of the (I2) density.
+- (R-d) Optional Moser-paragraph forward pointer.
+- (R-e) L4400 "vanishes on every such mode and not on pairs of modes with different wave vectors": a pointwise-reading tier/wording audit, using (I1) and (I2).
+- (R-f) Record only: the W2 Moser relation is exact at 4 jets; no off-shell form has been found.
+
+## Special instructions for the gatekeeper
+
+- **Re-run the generator.** Confirm that the 9 extracted pairs are exactly your snippets, including the F3 insertion point and the `\neq` / backslash-n disambiguation in F5b.
+- **Confirm the hashes.**
+  - The review-r1.md sha1 `179dd290…` matches your file.
+  - The 9 NEW sha1 values match the diff table.
+- **Confirm the sentence joins.** Check that the joins read correctly:
+  - F3: "…alone.\nFor \(n_D>0\) … not derived here. With";
+  - F5: "…as a first-law term can therefore be written as the sum of an entropy term …, and, for \(c_T\neq0\), with the stress taken from the induced action, a term of the form …".
+- **Do not let the payload be read as:**
+  - deriving stationarity, ass:EE, G_T = G_A or G_eff;
+  - stating that a contact term is an entropy;
+  - stating that any edge sector supplies Δ;
+  - making any n_D > 0 statement without the Dirac-extension qualifier.
+- **Ordinal 187.** The literal full scan is still owed by the separate gatekeeper passes.

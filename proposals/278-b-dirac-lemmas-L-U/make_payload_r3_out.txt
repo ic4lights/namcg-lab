@@ -1,0 +1,43 @@
+review-r2.md sha1 e1624e87d3dffc1c477ee7909f150302c5ca26a3: 2 fenced blocks (OLD 184 B, NEW 215 B, two lines each)
+SRC3 bdcbdad41e19a9b43fce9e7f56f9b15c5e9fbcf4 8751 max line 133 | OLD once in src2 (line 80), NEW verbatim once in src3, prefix/suffix identical, delta +31 B
+r2-only wording "The first variation at \(\tau=0\)" absent from src3: OK
+CTRL-FIRED review-r2 sha drift; CTRL-FIRED NEW-fence drift (NEW not byte-equal); CTRL-FIRED src2 drift (OLD not found); CTRL-FIRED r2-wording absent-control (revert reintroduces it)
+PRE appH c2bc9e9f45bbe4480d0aa74c5e59d8960c5b0ca5 1567674 | item-277 paragraph line 4063 | anchor line 4169
+OLD1 line 4116, OLD2 line 4160, each exactly once inside the item-277 paragraph (spans unchanged from r2)
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+in-line blocks NEW1/NEW2: ASCII, CRLF only, no double space, lines <= 124
+own guard html-entity: CLEAN; CTRL-FIRED html-entity
+backslash survival: OK 276 commands; CTRL-FIRED (\rVert -> CR); CTRL-FIRED (\frac -> FF); CTRL-FIRED (\Gamma -> lost backslash); CTRL-FIRED (\tau -> TAB); CTRL-FIRED (\rho -> CR, synthetic); CTRL-FIRED (NEW \(T_n lost); CTRL-FIRED (NEW2 \(W)
+own guard "sketched": exactly once in the file, inside NEW2 of the item-277 paragraph: CLEAN; CTRL-FIRED (extra); CTRL-FIRED (removed)
+quote-check: 12 quotes present and backed; CTRL-FIRED quote-check (c_E<1 has a refuting tooth)
+PRE   sha1 4d484cfd386f29a5553b9b67c296fdec52b909c7  1567864 B
+INS   sha1 f9ed76d47f4403f9271c79b87f9276eba485d9dd  8860 B  CRLF=108
+POST  sha1 dc4dce85d140b6cbee2a3178dbc3cf8fd592332a  1576724 B
+anchor PRE line 4171, POST line 4279
+payload POST lines 4171-4278
+DELTA OLD1->NEW1 +9 B, OLD2->NEW2 +181 B, INS 8860 B
+POST recomputed by slicing: OK dc4dce85d140b6cbee2a3178dbc3cf8fd592332a 1576724
+cites: none; labels: none added; bib unchanged

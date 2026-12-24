@@ -1,0 +1,11 @@
+E1 Euler residual (sum w dPf/dw - 2Pf) = 0
+E2 residual (|grad Pf|^2 - |w|^2) = 0
+TOOTH E1 with factor 1: residual = w01*w23 - w02*w13 + w03*w12 (nonzero: FIRED)
+seed=1 Pf(omega0)=25/8 rank dPf=1 dim ker dPf=5 drho on ker=[0] max|J| on ker=0 annihilator dim=1 rank[ann,dPf]=1 drho(omega0 direction)=25/4
+seed=2 Pf(omega0)=35/3 rank dPf=1 dim ker dPf=5 drho on ker=[0] max|J| on ker=0 annihilator dim=1 rank[ann,dPf]=1 drho(omega0 direction)=70/3
+seed=3 Pf(omega0)=349/50 rank dPf=1 dim ker dPf=5 drho on ker=[0] max|J| on ker=0 annihilator dim=1 rank[ann,dPf]=1 drho(omega0 direction)=349/25
+seed=5 Pf(omega0)=3 rank dPf=1 dim ker dPf=5 drho on ker=[0] max|J| on ker=0 annihilator dim=1 rank[ann,dPf]=1 drho(omega0 direction)=6
+seed=8 Pf(omega0)=58/5 rank dPf=1 dim ker dPf=5 drho on ker=[0] max|J| on ker=0 annihilator dim=1 rank[ann,dPf]=1 drho(omega0 direction)=116/5
+seed=21 Pf(omega0)=7/6 rank dPf=1 dim ker dPf=5 drho on ker=[0] max|J| on ker=0 annihilator dim=1 rank[ann,dPf]=1 drho(omega0 direction)=7/3
+TOOTH omega0=0: dim ker dPf = 6 (6, not 5: FIRED)
+SUMMARY exact: about every nondegenerate constant block the constant directions with dPf.domega=0 are closed, have drho=0 and J=0, and fill the 5-dimensional tangent space of the level set of Pf; a linear form vanishing there is proportional to dPf (hence to drho)

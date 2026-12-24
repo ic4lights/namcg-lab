@@ -1,0 +1,16 @@
+trial 0: Hilbert-stress formula matches finite variation; trace = 0
+trial 1: Hilbert-stress formula matches finite variation; trace = 0
+trial 2: Hilbert-stress formula matches finite variation; trace = 0
+T1+T2 PASS
+Weyl invariance L(cG)=L(G): True
+TOOTH exponent 1/2: Weyl invariance False
+anisotropic block (T_nn at n=(1,2,-1,1): 39/46):
+    rescaling n=[1, 0, 0, 0]: dPf=0 dT_nn=45/8
+    rescaling n=[1, 2, -1, 1]: dPf=0 dT_nn=-26415/4232
+    random n=[1, 0, 0, 0]: dPf=0 dT_nn=-5/2
+    random n=[1, 2, -1, 1]: dPf=0 dT_nn=21001/4232
+isotropic block (T_nn at n=(1,2,-1,1): 0):
+    rescaling n=[1, 0, 0, 0]: dPf=0 dT_nn=4
+    rescaling n=[1, 2, -1, 1]: dPf=0 dT_nn=12/7
+    random n=[1, 0, 0, 0]: dPf=0 dT_nn=-16/3
+    random n=[1, 2, -1, 1]: dPf=0 dT_nn=12/7

@@ -1,0 +1,41 @@
+PRE 85ed18dc29cb0a38d499d0f9831d4d2f8344acca 1524996 anchor line 3715
+SRC r2 9c119bb4a46893f4e220ce2d3d121dfbbde9f5d1 4204 -> r3 6a9f637436e7d668912e3bfbf5d7af66e2408dbe 4385 ; snippet bytes 514 byte-equal to review-r2.md: True; lines 21-23 (r2) -> 21-25 (r3); all other lines identical
+CTRL-FIRED snippet-drift
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED html-entity (own guard)
+backslash survival: OK 130 commands
+CTRL-FIRED backslash-survival
+CTRL-FIRED backslash-survival (\rho -> CR)
+r1-only wording: ABSENT 3 phrases
+CTRL-FIRED r1-only wording (r1 payload: 3/3)
+r2-only wording: ABSENT 2 phrases
+CTRL-FIRED r2-only wording (r2 payload: 2/2)
+quote-check: CLEAN 8 quotes; RES_full range 0.244 0.708 ; RES_dilaton min 0.0901 ; PC max 8.8e-16 ; exact order-l^2 statement backed by exact_tangent_r3_out.txt: True
+CTRL-FIRED quote-check (0.42 injected)
+CTRL-FIRED quote-check (four-dimensional injected)
+source lines <= 120 B (header exempt): OK
+INS 251eca5e2ea5082b38f052bd0785995fdd7c571e 4439 B CRLF 53 bare LF 0 bare CR 0 ASCII True BOM False
+POST c1a420e0758fbd852f11d827b71462e728be3045 1529435 B; anchor now line 3768 ; payload lines 3715 - 3767
+POST independent sha1 c1a420e0758fbd852f11d827b71462e728be3045 len 1529435

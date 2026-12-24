@@ -1,0 +1,94 @@
+\paragraph{The Dirac relative heat trace at first order about the frozen model: covariant domain and first variation (derivation within the class; not closure).}
+The preceding paragraph takes the less singular extension covariantly and obtains the coefficient of \(s^{-1}\) for
+the Dirac sectors under the local expansion. Its domain is not kept by the linear maps of the normal plane that are
+not conformal, so the first-variation formula on a fixed domain does not apply to it. Take its frozen model: the flat
+Dirac field on the \(n\)-sheeted cover of \(\mathbb R^4\) branched over a plane \(\Sigma\), with monodromy
+\((-1)^{n+1}\), the twists \(a_k\) and the less singular extension, \(K_0=\gamma^a\partial_a\) in coordinates
+\((u,y)\) with \(u\) normal to \(\Sigma\), \(r=\lvert u\rvert\) and \(K_N=\gamma^1\partial_{u^1}+\gamma^2\partial_{u^2}\).
+Perturb at first order in \(\varepsilon\) the frame, the weight and the connection of the first-order operator
+\(K_\varepsilon\) whose square is \(-\mathcal O_f\), with data smooth on the base, with bounded derivatives and supported
+near a bounded part of \(\Sigma\), \(K_\varepsilon\) being skew-symmetric for a smooth positive density as in the setting;
+\(\Sigma\) then need not be totally geodesic for \(G\).
+
+\emph{Straightening.} Rotate the spinors by the lift of the rotation that carries the frame to one whose first two
+vectors are normal to \(\Sigma\) for \(G\) at \(u=0\), write the normal block of these vectors at \(u=0\) as
+\(\lambda R_\varphi(1+\mathfrak s)\), with \(R_\varphi\) a rotation and \(\mathfrak s\) symmetric and trace-free, put
+\(u=(1+\mathfrak s(y))u'\) near \(\Sigma\), and include the square root of the change of the density. This is a
+unitary map \(U_\varepsilon\), and
+\[
+  U_\varepsilon K_\varepsilon U_\varepsilon^{-1}=K_0+\varepsilon\hat V+O(\varepsilon^2),
+\]
+where the coefficients of the normal derivatives in \(\hat V\) vanish at \(u=0\) except in \(\lambda K_N\) and
+\(\varphi\gamma^1\gamma^2K_N\), and the other terms are tangential derivatives and bounded terms of order zero. For
+constant data the map intertwines exactly: \(\gamma^i\mathfrak s_{ij}\partial_{u^j}=[Z,K_0]\) with
+\(Z=-(\mathfrak su)\cdot\nabla_u\), and this is the term that carries the singular function of the critical mode to
+order \(r^{-\lvert a\rvert-1}\), while \(\lambda K_N\) and \(\gamma^1\gamma^2K_N\) annihilate it; a tangential frame
+vector with a normal component, which does the same, is removed by the rotation of the spinors. The covariant
+extension is defined as \(U_\varepsilon^{-1}\) applied to the domain of \(K_0\). At each point of \(\Sigma\) it is the
+less singular extension of the frozen model of \(G\) there, and other choices differ by rotations of the normal and
+tangent planes and by maps equal to the identity at \(u=0\), which keep it.
+
+\emph{Existence.} Since \(K_N\) anticommutes with \(\gamma^3\partial_3+\gamma^4\partial_4\) and the tangential
+\(\gamma^\mu\) keep the less singular functions,
+\(\lVert K_0w\rVert^2=\lVert K_Nw\rVert^2+\lVert\partial_yw\rVert^2\) on the domain of \(K_0\). On the minimal domain
+\(\lVert\nabla_uw\rVert=\lVert K_Nw\rVert\), and at each tangential momentum the rest is spanned by singular functions
+of order \(r^{-\lvert a\rvert}\), \(\lvert a\rvert<\tfrac12\), on which \(r\nabla_u\) is square integrable. Hence
+\(\lVert\chi r\nabla_uw\rVert\le C(\lVert K_0w\rVert+\lVert w\rVert)\) for a cut-off \(\chi\), and \(\hat V\) is
+bounded relative to \(K_0\). The functions of that domain are of order at most \(r^{-\lvert a\rvert}\) at
+\(\Sigma\), so the boundary form of the straightened operator, of order \(r^{1-2\lvert a\rvert}\), vanishes. By the Kato--Rellich theorem the straightened operator
+is skew-adjoint on the domain of \(K_0\) for data of small amplitude and small first derivatives: the covariant less
+singular extension exists for these data, at finite amplitude and not only at first order.
+
+\emph{First variation.} The form domain is then fixed, and the Duhamel formula, summed over the twists, gives
+\[
+  \frac{\mathrm dT_n}{\mathrm d\varepsilon}=2s\operatorname{Tr}_{\mathrm{rel}}\bigl(\hat VK_0e^{-s\mathcal O_0}\bigr)
+  =2s\operatorname{Tr}_{\mathrm{rel}}\bigl(\delta K\,K_0e^{-s\mathcal O_0}\bigr)
+  -2s\operatorname{Tr}_{\mathrm{rel}}\bigl([Z,K_0]K_0e^{-s\mathcal O_0}\bigr),
+\]
+with \(T_n=\operatorname{Tr}e^{-s\mathcal O_f}|_n-n\operatorname{Tr}e^{-s\mathcal O_f}|_1\), \(\mathcal O_0=-K_0^2\) and
+\(Z\) the generator of \(U_\varepsilon\). The last term is the variation of the domain. For the constant shear the two
+terms on the right are equal, and each is an integral of densities of order \(r^{-2\lvert a\rvert-2}\), which are not
+absolutely integrable and vanish only after the integration over the angle; the left side converges absolutely. The
+model is invariant under translations along \(\Sigma\) and under dilations, so each term of \(\hat V\) with
+coefficient \(c(y,u)\) contributes \(2s\int c(y,u)\,s^{-p}\hat d(u/\sqrt s)\,\mathrm d^2u\,\mathrm d^2y\), with
+\(p=3\) or \(\tfrac52\) and \(\hat d\) a relative density of the frozen model. These densities are of order
+\(r^{-2\lvert a\rvert-2}\) with two normal derivatives, \(r^{-2\lvert a\rvert}\) for \(K_N^2\), whose leading
+singular term is harmonic, and \(r^{-2\lvert a\rvert-1}\) with one, and they decrease as \(e^{-r^2/s}\). They are
+integrable wherever they meet a coefficient, against \(\lvert u\rvert\) and \(\lvert u\rvert^2\) as needed below.
+
+\emph{Order \(s^{-1}\).} Only the values at \(u=0\) of the coefficients of the terms with two derivatives enter. The
+tangential block \(c_\mu{}^\nu\gamma^\mu\partial_\nu\) gives \(-c_\mu{}^\mu C_N/4\pi s\) per unit area, with
+\(C_N=\sum_k2a_k^2=(n^2-1)/(6n)\) the relative constant of the normal plane, and \(-c_\mu{}^\mu\) is the change of
+the area element of \(\Sigma\). The mixed terms are odd in the tangential momentum or have vanishing spinor trace. The
+terms \(\lambda K_N\) and \(\varphi\gamma^1\gamma^2K_N\) give \(s\)-derivatives of the relative traces of
+\(e^{-s\mathcal O_N}\) and \(\gamma^1\gamma^2e^{-s\mathcal O_N}\) over the normal plane, which do not depend on \(s\)
+by dilations. The shear \(\mathfrak s\) enters only through \(U_\varepsilon\), and contributes nothing.
+
+\emph{Order \(s^{-1/2}\).} The terms of the coefficients linear in \(u\) and the terms of order zero at \(u=0\)
+are odd under \((u,y-y_0)\mapsto-(u,y-y_0)\) about any \(y_0\in\Sigma\), lifted by \(\gamma^1\gamma^2\gamma^3\gamma^4\), which commutes
+with \(\gamma^1\gamma^2\) and so keeps the gluing and the extension, since every term of \(K_\varepsilon\) has odd
+degree in the \(\gamma^a\). For data smooth on the base, which include the transition matrix, therefore
+\[
+  \frac{\mathrm dT_n}{\mathrm d\varepsilon}=\frac{n^2-1}{6n}\,\frac{\delta A_G(\Sigma)}{4\pi s}+O(1),
+\]
+and for principal coefficients that are only Lipschitz, with bounded terms of order zero, as for the doubled data with
+\(L=1-2\hat N\hat N^{\mathrm T}\), the same holds with remainder \(O(s^{-1/2})\). This is the value of the preceding
+paragraph at first order about the frozen model, without the local expansion and with the extension constructed: the
+normal-plane shear, the normal and mixed components of \(G\), the bending of \(\Sigma\), the weight and the
+connection do not enter the coefficient of \(s^{-1}\). The relative densities were evaluated from the Bessel series of
+the twisted blocks: their integrals equal \(a^2\) per block for six twists to \(10^{-9}\), against
+\(a^2-\lvert a\rvert\) for the componentwise-regular domain; the heat equation holds on the diagonal; the exponents at
+\(r=0\) are those stated, and the moments used are finite.
+
+These statements are for the frozen model of the preceding paragraph with first-order data, the antiperiodic gluing
+with its twists, and its pairing for the doubled data. They do not treat a surface \(\partial D\) curved at the constant
+block, such as the boundaries of the balls of the paragraph on the Adler--Zee split, for which the extension and the
+structure of the heat kernel at the constant block are not established here and the formula above would act on the
+densities of that operator; nor second order, the terms of order \(s^0\), the term in \(s^{-1/2}\) of the doubled
+data, the reflection \(P\) or \(L_0\) with a jump, fermion edge modes or Moyal corrections. For \(n_D>0\) they supply
+at first order about the frozen model the value that the paragraph on the Adler--Zee split takes, and do not show that
+the matrix state selects this replica, this pairing or this extension. They use Assumptions~\ref{ass:dictionary},
+\ref{ass:emergent-op} and~\ref{ass:lorentzian} as the preceding paragraph does, give no value or sign of
+\(G_{\mathrm{eff}}\), and do not derive Assumption~\ref{ass:EE}.
+Problem~B remains open and PROGRAMME CONDITIONAL.
+

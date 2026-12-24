@@ -1,0 +1,4 @@
+n=8 pure: S_D = 1.573703841367; after displacement 1.573703841367 (|diff| = 6.7e-16); TOOTH beam splitter 1.543349100608 (|diff| = 3.04e-02)
+n=8 mixed: S_D = 1.924786417225; after displacement 1.924786417225 (|diff| = 6.7e-16); TOOTH beam splitter 1.951720851613 (|diff| = 2.69e-02)
+n=14 pure: S_D = 2.081585253646; after displacement 2.081585253646 (|diff| = 4.4e-16); TOOTH beam splitter 2.157749773147 (|diff| = 7.62e-02)
+n=14 mixed: S_D = 2.491891138457; after displacement 2.491891138457 (|diff| = 0.0e+00); TOOTH beam splitter 2.470872819554 (|diff| = 2.10e-02)

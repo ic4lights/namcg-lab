@@ -1,0 +1,42 @@
+PRE appH 0c4fe5b56f89299d0db2ec70bf1366f1cf1bf086 1558052 anchor line 4063
+preceding paragraph is the item-275 paragraph (curved-boundary exclusion sentence present): OK
+referenced paragraphs present exactly once: 3
+review snippets extracted: 3 fenced + 3 inline; sha1 3c839e4196ce d3ea918b8043 e240c3e12731 89569e2902aa e10a2521469a
+snippets byte-equal in r2 source: 3 new present once, r1 olds absent; CTRL-FIRED snippet-drift x3
+SRC r2 b2280088b5a18e6fedc948d60122c0d13b524fb7 9515
+max source line length 162
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+own guard html-entity: CLEAN (literal '<' present); CTRL-FIRED html-entity
+own guard r1-only wording absent: CLEAN; CTRL-FIRED r1-wording x4
+backslash survival: OK 269 commands; CTRL-FIRED (\rVert -> CR); CTRL-FIRED (\frac -> form feed); CTRL-FIRED (\sqrt -> lost backslash); CTRL-FIRED (\rho -> CR, synthetic)
+quote-check: 10 quotes present and backed; CTRL-FIRED quote-check (r1 threshold restored has no backing)
+PRE   sha1 0c4fe5b56f89299d0db2ec70bf1366f1cf1bf086  1558052 B
+INS   sha1 b6f4ef57502ae95c2f5eda62e949638b3702f94c  9622 B  CRLF=106
+POST  sha1 c2bc9e9f45bbe4480d0aa74c5e59d8960c5b0ca5  1567674 B
+anchor PRE line 4063, POST line 4169
+payload POST lines 4063-4168
+POST recomputed by slicing: OK c2bc9e9f45bbe4480d0aa74c5e59d8960c5b0ca5 1567674
+cites: none; bib unchanged

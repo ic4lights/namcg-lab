@@ -1,0 +1,43 @@
+review-r1.md sha1 0cb0ae671b97ad7848789eeab6d7a388b79dbfc6: 5 fenced snippets, 14 inline spans parsed
+OLD spans I0,I3,I4,I6,I8 and I5 prefix/suffix each exactly once in payload_src_r1.tex
+SRC2 d2ff7fc00579608425069b78089b3c36acd2bb27 8720 max line 133 | F2,F3,F4,I7,I9 verbatim once; I0,I3,I4,I5,I6,I8 absent; rebuild == disk
+CTRL-FIRED review-sha drift; CTRL-FIRED snippet drift (rebuild != disk); CTRL-FIRED old-span drift
+PRE appH c2bc9e9f45bbe4480d0aa74c5e59d8960c5b0ca5 1567674 | item-277 paragraph line 4063 | anchor line 4169
+OLD1 line 4116, OLD2 line 4160, each exactly once inside the item-277 paragraph
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+in-line blocks NEW1/NEW2: ASCII, CRLF only, no double space, lines <= 124
+own guard html-entity: CLEAN; CTRL-FIRED html-entity
+backslash survival: OK 274 commands; CTRL-FIRED (\rVert -> CR); CTRL-FIRED (\frac -> FF); CTRL-FIRED (\Gamma -> lost backslash); CTRL-FIRED (\rho -> CR, synthetic); CTRL-FIRED (NEW2 \(W)
+own guard "sketched": exactly once in the file, inside NEW2 of the item-277 paragraph: CLEAN; CTRL-FIRED (extra); CTRL-FIRED (removed)
+quote-check: 12 quotes present and backed; CTRL-FIRED quote-check (c_E<1 has a refuting tooth)
+PRE   sha1 4d484cfd386f29a5553b9b67c296fdec52b909c7  1567864 B
+INS   sha1 665e0c118732e4cf7b2acf0d72cc280b171b2fe6  8829 B  CRLF=108
+POST  sha1 d94d0047a7ad9ea40e956a4e220cb3002593679b  1576693 B
+anchor PRE line 4171, POST line 4279
+payload POST lines 4171-4278
+DELTA OLD1->NEW1 +9 B, OLD2->NEW2 +181 B, INS 8829 B
+POST recomputed by slicing: OK d94d0047a7ad9ea40e956a4e220cb3002593679b 1576693
+cites: none; labels: none added; bib unchanged

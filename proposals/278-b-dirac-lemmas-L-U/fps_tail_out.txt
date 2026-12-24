@@ -1,0 +1,19 @@
+smoothstep S: degree 27, S(1)=1, S^(i)(0)=S^(i)(1)=0 for i=1..13 (exact, sympy)
+PASS T1 R=3.0 theta=1.00 j=0: direct sup (1+l^2)^3|g_R| = 9.624e+03 <= B = 6.076e+04
+PASS T1 R=4.0 theta=0.50 j=1: direct sup (1+l^2)^3|g_R| = 6.121e+02 <= B = 3.126e+03
+PASS T1 R=2.0 theta=0.25 j=2: direct sup (1+l^2)^3|g_R| = 1.109e+05 <= B = 2.594e+06
+    C_{M,j,theta} table (sup over R in [1,60]):
+      M=3 j=0 : 2.400e+03 1.807e+04 1.182e+05 7.199e+05
+PASS T2 M=3 j=0 C finite and the ratio decreases at large R
+      M=3 j=1 : 1.276e+03 6.840e+03 3.176e+04 1.370e+05
+PASS T2 M=3 j=1 C finite and the ratio decreases at large R
+      M=3 j=2 : 4.164e+02 9.673e+02 7.406e+03 6.610e+04
+PASS T2 M=3 j=2 C finite and the ratio decreases at large R
+      M=6 j=0 : 1.406e+10 8.138e+11 4.204e+13 2.038e+15
+PASS T2 M=6 j=0 C finite and the ratio decreases at large R
+      M=6 j=1 : 7.379e+09 3.087e+11 1.141e+13 3.932e+14
+PASS T2 M=6 j=1 C finite and the ratio decreases at large R
+      M=6 j=2 : 2.622e+09 6.584e+10 3.005e+12 1.914e+14
+PASS T2 M=6 j=2 C finite and the ratio decreases at large R
+PASS T2-tooth faster rate exp(-R^2/8) gives an unbounded ratio ['5.32e-04', '1.69e-02', '1.76e+07']
+ALL PASS

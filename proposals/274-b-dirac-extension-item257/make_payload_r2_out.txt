@@ -1,0 +1,59 @@
+PRE appH 163a735e3a604543311711d5e061d22176ccdb0b 1538056 anchor line 3857
+PRE bib  2773ecfe179dcf7de3884ed17a9f6cba53962bec 45195 (read-only; no bib change in r2)
+cross-referenced paragraphs present exactly once: 6
+preceding paragraph carries the item-273 n_D>0 qualifier: OK
+review snippets extracted: R1+m3 1390 B, m1-old 98 B, m1-new 174 B, m2 206 B
+SRC r2 c4d1831d8fee9d11ba9b84e5ea3b77d8d49c4914 10832
+snippet byte equality (LF source and CRLF payload): R1+m3, m1, m2 OK
+CTRL-FIRED snippet-drift R1+m3
+CTRL-FIRED snippet-drift m1
+CTRL-FIRED snippet-drift m2
+m1-old text absent from r2 source: OK
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED html-entity (own guard)
+CTRL-FIRED html-entity (m2 literal > replaced by &gt;)
+CTRL-FIRED replica-index-clash (own guard)
+CTRL-FIRED donnelly (own guard)
+CTRL-FIRED cite:Donnelly1976fixed (key absent from the unchanged bib)
+CTRL-FIRED r1-only-wording (on the r1 payload: 4 hits)
+CTRL-FIRED r1-only-wording (each r1 phrase injected)
+backslash survival: OK 197 commands
+CTRL-FIRED backslash-survival (\rho -> CR)
+CTRL-FIRED backslash-survival (\frac -> form feed)
+quote-check: 22 quotes present and backed
+CTRL-FIRED quote-check (altered parametrix output loses its backing)
+CTRL-FIRED quote-check (absent variant)
+PRE   sha1 163a735e3a604543311711d5e061d22176ccdb0b  1538056 B
+INS   sha1 a4e0c7a0ab2d8f8afeaed66a7471f1306dedb88f  10945 B  CRLF=112
+POST  sha1 9338f06baeb6d5819aa03a6d4628c3eaa7c6d6e5  1549001 B
+anchor PRE line 3857, POST line 3969
+payload POST lines 3857-3968
+POST recomputed by slicing: OK 9338f06baeb6d5819aa03a6d4628c3eaa7c6d6e5 1549001
+bib unchanged: no BIB INS/POST in r2
+INS CRLF count 112
+labels referenced: ass:EE, ass:dictionary, ass:emergent-op, ass:lorentzian
+cites: MazzeoVertman2012
+DONE

@@ -1,0 +1,16 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+c1a420e0758fbd852f11d827b71462e728be3045 chapters/appH-microscopic-proofs.tex (1529435 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 627 pages, 4431718 bytes
+probe 'Configuration-dependent area coefficients': 1
+probe 'PROGRAMME CONDITIONAL': 100
+probe 'Hence no such coefficient': 1
+probe 'is a constant block, so on these directions': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+rc=0

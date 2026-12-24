@@ -1,0 +1,11 @@
+PASS K1 a=0.200 mixed condition, t->0: Tr = 0.199101 -> a
+PASS K2 a=0.200 homogeneous less singular minus regular = 0.20000000 = a, for every t (dilations)
+PASS K1 a=0.333 mixed condition, t->0: Tr = 0.333294 -> a
+PASS K2 a=0.333 homogeneous less singular minus regular = 0.33333333 = a, for every t (dilations)
+PASS K1 a=0.450 mixed condition, t->0: Tr = 0.449998 -> a
+PASS K2 a=0.450 homogeneous less singular minus regular = 0.45000000 = a, for every t (dilations)
+    mixed (theta=1, L=1), a=1/3: t = 1e-06 1e-04 1e-02 1e+00 1e+02
+                                Tr = 0.32947 0.31603 0.26472 0.14663 0.04551
+PASS K2-tooth mixed condition: relative trace varies with t (no scale invariance)
+PASS K2-tooth a - Tr ~ t^{a} at small t: fitted exponent 0.3122 vs a = 0.3333
+ALL PASS

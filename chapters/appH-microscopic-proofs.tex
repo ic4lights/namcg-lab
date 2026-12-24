@@ -1541,7 +1541,7 @@ The transfer identity of the charge paragraph then holds as stated for every rev
 \]
 since \(\mathcal Y\) is unitary.
 The second reading of the input list, the one-particle reading of the trace, remains an input, as do the order weight, the normalization, the class of \(H_{\mathrm{quad}}\) and the vacuum.
-The calculus does not follow from the transport as a homomorphism, and the bounded negative of the preceding paragraph stands within its class: for the multiplication operator \(M_g\) with \(g(\zeta)=\zeta_1^2\), the transported commutator of \(M_g\) has kernel multiplier \(g((1+\mathsf q)u)-g(\mathsf q u)=u_1^2(1+2\mathsf q_1)\), not \(g(u)=u_1^2\), so \(\mathcal Y^{-1}\mathrm{ad}_{M_g}\mathcal Y\neq M_g\otimes1\); the map agrees with the transport relation on the span of \(X_2\) and \(X_3\) and is a construction on \(\mathcal H\otimes\mathfrak K\) independent of the transport.
+The calculus does not follow from the transport as a homomorphism, and the bounded negative of the preceding paragraph stands within its class: for the multiplication operator \(M_g\) with \(g(\zeta)=\zeta_1^2\), the transported commutator of \(M_g\) has kernel multiplier \(g((1+\mathsf q)u)-g(\mathsf q u)=u_1^2(1+2\mathsf q_1)-2\mathsf q_2u_1u_2\), with \(u=\zeta-\zeta'=u_1+\mathrm iu_2\) and \(\mathsf q=\mathsf q_1+\mathrm i\mathsf q_2\), not \(g(u)=u_1^2\), so \(\mathcal Y^{-1}\mathrm{ad}_{M_g}\mathcal Y\neq M_g\otimes1\); the map agrees with the transport relation on the span of \(X_2\) and \(X_3\) and is a construction on \(\mathcal H\otimes\mathfrak K\) independent of the transport.
 These are a construction of the factorwise joint functional calculus from the tensor-product structure of the two \(L^2\) factors, the transfer of the inverse identity by the product rule, and exact symbolic and numerical checks.
 They do not derive the content of the one-particle operator, select \(\mathsf o\) or the vacuum, treat a regulated trace, interactions or symbols of higher degree, identify \(-\mathrm iK_0\) or \(\mathrm d\Gamma_{\mathrm F}(k)\) with \(H_D\) of Definition~\ref{def:rhoD} or with \(U_{\mathrm{ent}}\) of Definition~\ref{def:Uent}, derive the dictionary assumption, and close nothing in Problem~A.
 
@@ -3660,6 +3660,622 @@ term of the state, the cover \(w\) for nonconstant \(\Theta\) or a bounded-regio
 nonconstant \(\Theta\), and do not treat the Lorentzian signature, the order-\(\LUV\), logarithmic and finite terms or
 second order; they do not derive Assumption~\ref{ass:EE}. Problem~B remains open and PROGRAMME CONDITIONAL.
 
+\paragraph{The \(\LUV^2\) defect about nonconstant backgrounds as a first-law term, and three terms that do not balance it (derivation within the class; bounded obstruction; not closure).}
+Keep the setting, the small balls and the directions of the preceding paragraph, and write \(c\) for the
+coefficient of \(A_G(\partial D)\) in the \(\LUV^2\) term. With \(r\) the geodesic distance from \(p\) in \(\Pi\) and
+\(\zeta=(\ell^2-r^2)/(2\ell)\), the time component on the maximal slice of the conformal Killing vector of the flat
+diamond of radius \(\ell\) normalised to \(\kappa=1\), every smooth function \(X\) on \(\Pi\) obeys
+\[
+  \int_D\zeta\,X\,\mathrm dV=\frac{4\pi}{15}\,\ell^4X(p)+O(\ell^6)
+\]
+for geodesic balls of a smooth three-metric (Riemann normal coordinates; the terms of odd degree in these coordinates
+integrate to zero, and the curvature of the volume element and the second derivatives of \(X\) enter at order
+\(\ell^6\)). The first-order change of the \(\LUV^2\) term at fixed volume found there is therefore
+\[
+  \delta\bigl(c\,A_G(\partial D)\bigr)\big|_V
+  =2\pi\int_D\zeta\,\delta\Bigl[\frac{c}{2\pi}\,\mathfrak S_{\mu\nu}n^\mu n^\nu\Bigr]\mathrm dV+O(\ell^6),
+\]
+an integral of the form of the term with \(\xi^\nu\) in Equation~\eqref{eq:first-law}, with \(c\,\mathfrak S/(2\pi)\),
+which is conserved where \(\mathfrak J=0\), in the place of the stress tensor; the sign relating this Euclidean form
+to that term is fixed by the Lorentzian reading and is not treated here. Under Assumption~\ref{ass:EE}, stationarity
+on these balls at this order therefore requires a further first-order contribution of the state to \(\delta S_D\)
+that cancels this integral for every \(p\) and \(n\). On the directions with
+\(\delta[\mathfrak S_{\mu\nu}n^\mu n^\nu](p)=0\) none is needed. Three candidates do not supply it.
+
+\emph{The fluctuation vacuum of the background.} If the local expansion holds for every background of the family and
+every ball, the \(\LUV^2\) part of \(S_D\) is \(c\,A_G(\partial D)\) as a function of the background and of the ball,
+and its first-order change is \(c\,\delta A_G(\partial D)\). The first-law term
+\(\delta\langle H_D^{(0)}\rangle\) of the fixed-algebra identity of the ledger is part of this change, not an addition
+to it, so the reduced states of these vacua contain no further term of order \(\LUV^2\).
+
+\emph{Classical configurations.} The entropy of a Gaussian state depends on its covariance alone. A shift of the mean
+of the fluctuations at fixed covariance therefore leaves \(S_D\) unchanged for every region and to all orders in the
+shift, whereas about a nonzero mean the expectation of a quadratic local energy changes at first order in it (checked
+on a finite harmonic lattice). Where \(\rho\) and the torsion are carried as a classical configuration of the
+fluctuations, their first-order change therefore contributes nothing to \(\delta S_D\), although their local energy
+changes; a balancing contribution requires a change of the covariance.
+
+\emph{The tree density.} Since \(\sqrt G=\rho^2\), the density \(\rho\,G^{\mu\nu}\eta_{\mu\nu}\) of the first term of
+Equation~\eqref{eq:Smatrix} is \((\det G)^{1/4}G^{\mu\nu}\eta_{\mu\nu}\), and its metric stress as a function of
+\(G\) alone, defined as for \(T^{\mathrm{op}}_{\mu\nu}\) in Proposition~\ref{prop:ward}, is
+\[
+  -\frac{2}{\sqrt G}\,\frac{\partial\bigl((\det G)^{1/4}G^{\alpha\beta}\eta_{\alpha\beta}\bigr)}{\partial G^{\mu\nu}}
+  =-\frac{2}{\rho}\Bigl(\eta_{\mu\nu}-\tfrac14G_{\mu\nu}G^{\alpha\beta}\eta_{\alpha\beta}\Bigr),
+\]
+traceless and free of derivatives (exact). At a constant block it changes at first order along constant directions
+with \(\delta\rho=0\), on which the area change vanishes (exact rational examples), so it is not the required term.
+
+These statements are for the setting and hypotheses of the preceding paragraph, with, for the first candidate, the
+local expansion for every background of the family and every ball. They do not compute an excited state or a change of
+covariance with the required moment, do not identify \(T^{\mathrm{op}}_{\mu\nu}\) with \(c\,\mathfrak S/(2\pi)\), do
+not treat terms of order \(\LUV^2\) in the one-loop action or the equation it modifies, and do not derive
+Assumption~\ref{ass:EE} or the coefficient \(c\), whose value depends on Problem~F.
+Problem~B remains open and PROGRAMME CONDITIONAL.
+
+\paragraph{Configuration-dependent area coefficients and the \(\LUV^2\) defect (derivation within the class; bounded obstruction; not closure).}
+The preceding paragraph takes the coefficient \(c\) of \(A_G(\partial D)\) constant. A subsystem regulated by the
+matrix algebra need not give a constant coefficient: the \(G\)-volume per matrix state, \((2\pi)^2\rho\), varies
+about nonconstant backgrounds, and the paragraph on locality of the \(\LUV^2\) term records the form
+\(\int_{\partial D}c\,\mathrm dA_G\) for proper-time limits that enter pointwise. Keep the setting, the balls and the
+directions of the preceding two paragraphs, and let \(c\) be a smooth function of the value of \(\omega\) that does
+not depend on the normal of \(\partial D\). For geodesic balls of a smooth three-metric and every smooth \(c\),
+\[
+  \int_{\partial D}c\,\mathrm dA=4\pi\ell^2c(p)
+  +\ell^4\Bigl(\frac{2\pi}{3}\,\Delta c-\frac{2\pi}{9}\,c\,R\Bigr)(p)+O(\ell^6)
+\]
+(Riemann normal coordinates), so that at fixed volume, along a direction for which \(c\) is unchanged to second order
+at \(p\),
+\[
+  \delta\int_{\partial D}c\,\mathrm dA_G\Big|_V
+  =-\frac{2\pi}{15}\,\ell^4c(p)\,\delta R_\Pi(p)+\frac{2\pi}{3}\,\ell^4\,(\delta\Delta)c\,(p)+O(\ell^6),
+\]
+with \(\delta\Delta\) the first-order change of the Laplace--Beltrami operator of the metric induced on \(\Pi\).
+If \(c\) changes at \(p\), the term \(4\pi\ell^2\delta c(p)\), of lower order in \(\ell\), is added.
+
+\emph{Order \(\ell^2\).} About a constant block every constant \(\delta\omega\) that leaves \(\operatorname{Pf}\omega\)
+unchanged to first order is one of the directions of the preceding paragraph, and every nondegenerate value of
+\(\omega\) is a constant block, so on these directions the values \(\delta\omega(p)\) fill the five-dimensional
+tangent space at \(\omega(p)\) of the level set of \(\operatorname{Pf}\omega\). The term of order \(\ell^2\)
+therefore vanishes on all these directions if and only if the
+differential of \(c\) at \(\omega(p)\) is proportional to that of \(\rho\). Among coefficients that depend on the
+value of \(\omega\) alone, only functions of \(\rho\) pass, as for the proper-time limits of the paragraph on
+locality of the \(\LUV^2\) term.
+
+\emph{Order \(\ell^4\).} Let \(c=c_0e^{F(\ln\rho)}\) with \(c_0\neq0\), and let the balls and their volume be taken
+in a metric \(e^{2\psi(\ln\rho)}G\), which includes \(G\). With \(V=\mathrm d\ln\rho\), the formulas above and the
+scalar curvature \(e^{-2\varphi}(R-4\Delta\varphi-2\lvert\mathrm d\varphi\rvert^2)\) of the three-metric
+\(e^{2\varphi}h\) show that the fixed-volume first variation is a nonzero multiple of
+\[
+  \delta R_\Pi(p)-a\,(\delta\Delta)\ln\rho\,(p)-b\,\delta\bigl(G_\Pi^{ij}\bigr)V_iV_j(p)+O(\ell^2),
+\]
+with constants \(a\) and \(b\) fixed by the first two derivatives of \(F\) and \(\psi\) at \(\ln\rho(p)\).
+Stationarity therefore requires \(\delta R_\Pi(p)\), as a linear function of the direction, to lie in the span of
+the other two. At exact rational two-jets of \(\bar\omega\) with \(\mathfrak J=\partial\mathfrak J=0\) at \(p\) and the
+slice \(x^2=0\) totally geodesic at \(p\), anisotropic and isotropic, at three gradient scales, on the whole space of
+about one hundred directions computed in floating point, the relative distance of \(\delta R_\Pi(p)\) from that span
+lies between \(0.24\) and \(0.71\), and the part of \(\delta R_\Pi(p)\) carried by \(\rho\) alone, \(-2\) times the
+first-order change of \(-\nabla_n\nabla_n\ln\rho+\tfrac12\Box_G\ln\rho\), is not in the span either. At the
+constant block both functionals vanish together with \(\delta R_\Pi(p)\). Hence no such coefficient,
+with balls of any metric \(e^{2\psi(\ln\rho)}G\), supplies the term required by the preceding paragraph.
+
+These statements are for the setting of the preceding two paragraphs, coefficients that are local functions of the
+value of \(\omega\), the prescriptions stated and the two-jets tested. A coefficient that depends on the normal of
+\(\partial D\), a Noether-charge density of the action at \(\partial D\), a change of the covariance of the state and
+terms of other orders in \(\LUV\) are not covered. They do not compute a coefficient from the matrix algebra, do not
+construct a bounded-region subsystem for nonconstant \(\Theta\), and do not derive Assumption~\ref{ass:EE}.
+Problem~B remains open and PROGRAMME CONDITIONAL.
+
+\paragraph{The \(\LUV^2\) defect about nonconstant backgrounds and the Adler--Zee split of the induced coefficient (derivation within the class; identification; not closure).}
+Keep the setting, the balls and the directions of the preceding three paragraphs, the fixed-state replica with the
+antiperiodic Dirac gluing, \(N_{\mathrm{tot}}=N_s+2-4n_D\), \(\kappa_X=1-\tfrac12n_D\), and write
+\(X=T_{\lambda\mu\nu}T^{\lambda\mu\nu}\), \(Y=T_{\lambda\mu\nu}T^{\mu\lambda\nu}\) and \(V_\mu=\partial_\mu\ln\rho\). For
+every closed nondegenerate \(\omega\), at every point and with no field equation imposed,
+\[
+  \Box_G\ln\rho-\lvert V\rvert_G^2-Y=-\partial_\nu\mathfrak J^\nu,\qquad
+  X=-4R_G+6\lvert V\rvert_G^2-10\,\Box_G\ln\rho-2\,\partial_\nu\mathfrak J^\nu,
+\]
+with \(\partial_\nu\mathfrak J^\nu\) the divergence in the matrix chart. Both were proved in exact arithmetic over the
+rational functions of \(\theta_1\) by the reduction and polarisation used for the identity of the paragraph on the
+fixed-volume area change about nonconstant backgrounds (80 second-jet directions, 40 first-jet directions and their 780
+pair sums); they fail with \(4R_G\) replaced by \(3R_G\), without the term in \(\mathfrak J\), or with the weight of \(Y\)
+halved. Where \(\mathfrak J=\partial\mathfrak J=0\) the second is the relation between \(X\), \(R_G\),
+\(\lvert V\rvert_G^2\) and \(\Box_G\ln\rho\) recorded numerically in the paragraph on Moser variables below.
+
+\emph{The induced density.} With \(\rho R[g_\rho]=\sqrt G\,(R_G+3\Box_G\ln\rho-\tfrac32\lvert V\rvert_G^2)\) and
+\(\rho^2\partial_\nu\mathfrak J^\nu\) equal to \(\partial_\nu(\rho^2\mathfrak J^\nu)-2\rho^2V_\nu\mathfrak J^\nu\), the
+\(\LUV^2\) density \(\tfrac{N_{\mathrm{tot}}}6\rho R[g_\rho]+\kappa_X\rho^2X\) of the paragraph on the order
+\(\Lambda^2\) below equals, for every closed \(\omega\) and up to a divergence,
+\[
+  \sqrt G\,\bigl(c_T\,R_G+b\,\lvert V\rvert_G^2\bigr)+4\kappa_X\,\rho^2V_\nu\mathfrak J^\nu,\qquad
+  c_T=\frac{N_{\mathrm{tot}}}6-4\kappa_X,\qquad b=6\kappa_X-\frac{N_{\mathrm{tot}}}4 .
+\]
+On the two modes with \(\delta\rho=0\) about constant \(\bar\Theta\), \(\lvert V\rvert_G^2\) and \(V_\nu\mathfrak J^\nu\)
+are of third order or higher, divergences do not contribute, and \(\sqrt G\,R_G\) has the eigenvalue \(-\tfrac14\)
+recorded for \(\rho R[g_\rho]\). The coefficient \(c_T\) of the normalisation paragraph below, and the value \(1\) of
+\(\rho^2X\) on those modes recorded in the paragraph on Moser variables, therefore follow from the identity, and no
+other coefficient of \(R_G\) is compatible with a presentation by \(R_G\), \(\lvert V\rvert_G^2\), divergences and
+multiples of \(V_\nu\mathfrak J^\nu\). For \(n_D=0\), with the connection density
+\(\tfrac{3+\alpha}6\rho R[g_\rho]+\rho^2X\) of the paragraph on the gauge parameter on backgrounds with
+\(\mathfrak J=0\), the coefficient of \(R_G\) in the whole density is the value \(c_T(\alpha)\) recorded there, and
+\(c_T(\alpha)-c_A(\alpha)=-4\) as recorded there. The term in \(V_\nu\mathfrak J^\nu\) vanishes together with its
+first variation on the backgrounds and directions of the preceding paragraphs, where
+\(\mathfrak J=\delta\mathfrak J=0\); so does the term \(c'^2\rho^2\mathfrak J_\nu\mathfrak J_\nu\) that a gauge
+function \(D_\mu a^\mu+c'\mathfrak J_\mu a^\mu\) adds about constant \(\bar\Theta\), where it lowers \(c_T\).
+Whether such a gauge function adds other terms about nonconstant backgrounds is not examined.
+
+\emph{Adler--Zee split.} Write \(c_T=c_A+\Delta\) with \(c_A=N_{\mathrm{tot}}/6+n_D\), the area coefficient of the
+fixed-state replica. Then \(\Delta=n_D-4\): \(0\) for each scalar component and for the ghosts, \(-4\) for the
+connection sector and \(+1\) for each Dirac field. In the form of the Adler--Zee formula for the induced Newton
+constant~\cite{CasiniMazzitelliTeste2015}, \(c_A\) is the term shared with the area coefficient, and \(\Delta\)
+collects the curvature-coupling and contact terms; for gauge fields the contact term of~\cite{Solodukhin2015contact} is absent from the entanglement entropy as
+defined there. In the presentation above, \(\Delta\) is the coupling
+\(-4\kappa_X\) of \(\rho^2X\) to \(R_G\) together with \(-n_D\), the excess of the antiperiodic Dirac gluing in \(c_A\), and the remainder has no curvature
+coupling. Other presentations move parts of \(\Delta\) between the charge on \(\Sigma\) and the remainder, as
+recorded in the paragraphs on the order \(\Lambda^2\) and on Moser variables. The sum \(\Delta\) is fixed by \(c_A\)
+and \(c_T\).
+
+\emph{The defect.} By the paragraph on locality of the coupling on the replica cover below, under the local
+expansion assumed there, the coefficient \(c\) of the preceding paragraphs is \(c_A\LUV^2/8\pi\) on the nonconstant
+backgrounds of this class as well, so the defect is the shared term alone.
+For \(n_D>0\) this also takes the local expansion for bounded regions of the slice, recorded for the bosonic
+sectors, to hold for the Dirac sectors with the antiperiodic gluing, which is not derived here. With
+\[
+  \delta A_G(\partial D)\big|_V=\tfrac{4\pi}{15}\,\ell^4\,\delta\bigl[\mathfrak S_{\mu\nu}n^\mu n^\nu\bigr](p)+O(\ell^6)
+\]
+and the common factor \(\LUV^2/8\pi\),
+\[
+  c_A\,\delta A_G(\partial D)\big|_V=c_T\,\delta A_G(\partial D)\big|_V+(c_A-c_T)\,\delta A_G(\partial D)\big|_V .
+\]
+The first term is the fixed-volume first variation of the Wald functional \((c_T\LUV^2/8\pi)A_G\) of the induced
+density in the presentation above, whose terms in \(\lvert V\rvert_G^2\) and \(V_\nu\mathfrak J^\nu\) contain no curvature. The second is
+\(-\Delta\) times the area change, and \(-\Delta=4-n_D\) is the gap \(1/G_A-1/G_T\) of the normalisation paragraph
+and of the paragraph on the order \(\Lambda^2\), in units of \(\LUV^2/2\pi\). Every area term with a constant
+coefficient contributes a multiple of the same change. An entropy term with coefficient \(\Delta\) therefore
+cancels the defect if and only if \(c_T=0\), that is
+\(N_s=22-8n_D\), as at \((N_s,n_D)=(6,2)\), where \(c_A=2\) and \(\Delta=-2\). For other content with
+\(c_A\neq0\) it cancels the fraction \(-\Delta/c_A\) and leaves \(c_T\,\delta A_G(\partial D)|_V\); a further area
+term cancels this remainder only by making the total area coefficient zero.
+
+\emph{Identification.} The further contribution of the state required by the paragraph on the defect as a first-law
+term can therefore be written as the sum of an entropy term of area coefficient \(\Delta\), minus the gap of the normalisation paragraph,
+and, for \(c_T\neq0\), with the stress taken from the induced action and with the sign that the field equation of the block
+assigns to its sources, as in the normalisation paragraph, a term of the form of the \(\xi\)-term of Equation~\eqref{eq:first-law} with
+\(c_T\LUV^2\mathfrak S/16\pi^2\) in the place of the stress. The Gauss-law edge sector of the paragraph on locality
+of the coupling supplies \(-1\) of \(\Delta\), with the electric centre and its normalisation as inputs, and carries
+no weight \(\kappa_X\). No term of the matrix algebra with the remaining coefficient \(n_D-3\), and none of the second
+form, is derived here, and identifying the two terms does not supply them. Whether the Iyer--Wald identity of the
+paragraph on covariant variables supplies the second term on solutions of an order-\(\LUV^2\) background equation is
+not examined.
+
+These statements are for the hypotheses of the preceding three paragraphs, the Poisson-limit operators, one loop,
+the \(\LUV^2\) term with one proper-time limit, the fixed-state replica and, outside the stated \(\alpha\) family,
+\(\alpha=1\). The two identities hold for every closed \(\omega\). They do not treat Moyal corrections, the
+logarithmic and finite terms, the Lorentzian sign, presentations using the gradient of \(\vartheta\) beyond what
+is recorded, or the replica selected by the matrix state, and they do not derive Assumption~\ref{ass:EE} or a
+value of \(G_{\mathrm{eff}}\). Problem~B remains open and PROGRAMME CONDITIONAL.
+
+\paragraph{The local expansion for bounded regions of the slice with the Dirac sectors (derivation within the class; bounded obstruction; not closure).}
+Keep the setting and the local expansion of the paragraph on locality of the \(\LUV^2\) term for bounded regions of
+the slice, and add the \(n_D\) Dirac fields of the paragraph on fermionic content with the kernel \(\rho K\),
+\(K=\gamma^a\Theta^{a\nu}\partial_\nu\), and \(\mathcal O_f=-K^2\), the Yukawa couplings dropped, the antiperiodic
+gluing and the less singular extension of the paragraph on fermion replica gluing: the fixed-state replica of the
+preceding paragraph. The frame \(E_a=\Theta^{a\nu}\partial_\nu\) is orthonormal for \(G\), since
+\(G^{-1}=\Theta\Theta^{\mathrm T}\); for a conormal \(N\) of \(\Pi\) write
+\(\hat N_a=\Theta^{a\nu}N_\nu/\lvert N\rvert_G\) for the frame components of its unit normal.
+
+\emph{Gluing and weight.} At integer \(n\) the Cartesian-frame monodromy \(-e^{2\pi\mathrm in\sigma}\),
+\(\sigma=\pm\tfrac12\), is \((-1)^{n+1}\) times the identity. The gluing is therefore the cyclic gluing of the
+paragraph on locality of the \(\LUV^2\) term with the factor \((-1)^{n+1}\) on one crossing of \(D\). It needs no
+frame along \(\partial D\), so it exists for every closed \(\partial D\) and every background, and it commutes with
+the Clifford algebra, the fibre connection and the endomorphism. Diagonalising the cyclic shift writes
+\(\operatorname{Tr}\rho_D^n\), for every \(D\), as a product over single copies with holonomy \(e^{2\pi\mathrm ia_k}\)
+about \(\partial D\), \(a_k=k/n\), \(\lvert a_k\rvert<\tfrac12\). Multiplication by \(\rho^{-1/2}\)
+commutes with the gluing and with the \(\gamma^a\), keeps the singular behaviour at \(\partial D\) where \(\rho\) is
+regular, and removes the term \(-\tfrac12\partial\ln\rho\) of the connection of \(\mathcal O_f\), as for the scalar
+operator; the remaining connection is traceless and bounded.
+
+\emph{Doubled Dirac data.} For the readings with the doubled data, give the reflected copy the kernel
+\(\pm S^{-1}KS\), with \(S^{-1}\gamma^aS=\pm L_{ab}\gamma^b\) and \(L\) orthogonal. Its principal symbol equals
+that of the background at a point of \(\Pi\) if and only if \(L=1-2\hat N\hat N^{\mathrm T}\) there. The lifts are the
+multiples of \(\hat N_a\gamma^a\) (sign \(-\)) and of \(\gamma_5\hat N_a\gamma^a\) (sign \(+\)), which give the same data
+since the coefficients of \(K\) have Clifford rank one. On the radial block class with \(\Pi=\{x^2=0\}\),
+\(\hat N=\pm e_1\) and \(L\) is the reflection \(X_1\mapsto-X_1\) of the pairing \(P_\ast\) of the paragraph on Dirac
+fields and the reflection of the slice below; along \(\Pi\) the map \(L\) varies with the background in general, and
+its derivatives along \(\Pi\) give the reflected copy a connection, data of dimension one. For
+\(\Pi=\{x^2=0\}\) one has \(\hat N_2=\Theta^{22}/\lvert N\rvert_G=0\) for every \(\Theta\), so the reflection \(P\), with
+\(L=1-2e_2e_2^{\mathrm T}\), leaves on all of \(\Pi\) a jump of the principal symbol by the rotation by \(\pi\) in the
+plane of \(e_2\) and \(\hat N\): the statement of that paragraph for \(P\) holds on every background. About the constant
+block the constant map \(L_0=1-2\hat N_0\hat N_0^{\mathrm T}\) with the reflection of the chart is a symmetry of
+the background for every reflection plane, and at first order in \(\varepsilon\) it leaves the jump by the rotation
+by \(2\varepsilon\lvert\delta\hat N_\perp\rvert\) in the plane of \(\hat N_0\) and \(\delta\hat N_\perp\), the part of
+the change of \(\hat N\) orthogonal to \(\hat N_0\), which is tangent to \(\Pi\).
+
+\emph{Frozen model.} At \(y\in\partial D\) a linear map that carries \(G(y)\) to \(\delta\), with a constant spinor
+map that carries the frame to an orthonormal one, takes the frozen model of the doubled data with
+\(L=1-2\hat N\hat N^{\mathrm T}\), or of the data themselves for the transition matrix, to the flat Dirac field on the
+\(n\)-sheeted cover of \(\mathbb R^4\) branched over the tangent plane of \(\partial D\), with monodromy
+\((-1)^{n+1}\) and the less singular extension. The relative heat-trace constant of that model is
+\((n^2-1)/(12n)\) per two-component block, \(-\tfrac12\) times the scalar value per component. Under the local
+expansion, with the extension taken at each \(y\) as the less singular one of the frozen model, an edge condition
+fixed by \(G(y)\) and invariant under dilations, the coefficient of \(s^{-1}\) is therefore, for every smooth bounded
+\(D\) and every regular background,
+\[
+  \operatorname{Tr}e^{-s\mathcal O_f}\big|_n-n\operatorname{Tr}e^{-s\mathcal O_f}\big|_1
+  =\frac{n^2-1}{6n}\,\frac{A_G(\partial D)}{4\pi s}+O(s^{-1/2}),
+\]
+and with weight \(-1\) and one constant proper-time limit \(\Lambda_{\mathrm{UV},f}\) a Dirac field adds
+\(2\Lambda_{\mathrm{UV},f}^2A_G(\partial D)/48\pi\) to the \(\LUV^2\) term of \(S_D\): the antiperiodic value
+\(+\tfrac13\) in units of \(\LUV^2A_G/8\pi\), which contains the excess \(+1\) over its coefficient \(-\tfrac23\) of
+\(\rho R[g_\rho]\). With constant proper-time limits the fixed-state area coefficient is thus
+\(c_A=N_{\mathrm{tot}}/6+n_D\) on these backgrounds, \(2\) at \((N_s,n_D)=(6,2)\).
+For \(n_D>0\) this is the value of the Dirac sectors that the preceding paragraph takes, here under the local
+expansion and the stated extension and pairing; with the reflection \(P\) it is not established.
+With \(L_0\) about the constant
+block, the rotation by \(\pi\) about \(\partial D\) and the reflection of one tangent direction of \(\partial D\)
+are isometries of the frozen model for every \(n\); their lifts commute with the gluing and with the generator of the
+rotations of the normal plane of \(\partial D\) on the spinors, so they keep the extension. The first exchanges the
+two sides of \(\Pi\) and carries the model with a jump \(J\) in the plane of \(\hat N_0\) and the normal of
+\(\partial D\) in \(\Pi\) to the model with the jump \(J^{-1}\); the second does so for a jump in the plane of
+\(\hat N_0\) and a tangent of \(\partial D\). Where the coefficient of \(s^{-1}\) of the frozen model with
+a jump, its extension fixed by the same condition on the spin of the normal plane, is differentiable in the jump, the first-order jump of \(L_0\) therefore does not change it, and the value
+above holds at first order with \(L_0\) as well. These statements were checked in exact and floating arithmetic:
+the central monodromy for \(n\le40\), the twists, the sums \(\sum_ka_k^2=(n^2-1)/(12n)\), the conditions on \(L\) for
+two hundred random \(\Theta\) and conormals, the first-order jump and the two reversals.
+
+\emph{The extension.} The domain of the less singular extension, unlike that of the Friedrichs extension, is not
+kept by linear maps of the normal plane that are not conformal: \(\sigma_1\partial_x+\sigma_2\partial_y\) annihilates
+the singular function \((0,(x-\mathrm iy)^{-a})\) of the critical mode, and maps its image under \(x\mapsto\lambda x\)
+to a function of degree \(-a-1\) with coefficient \(a(1-\lambda)\), not square integrable at the tip. The extension
+is therefore taken covariantly, as above. The first-variation formula of the paragraph on the relative heat trace
+for data perturbed at first order about the constant block uses a fixed domain and the structure theorem
+of~\cite{MazzeoVertman2012} for the Friedrichs extension, and neither applies to \(\mathcal O_f\) along directions
+that change the shape of the normal planes of \(\partial D\).
+
+\emph{Orbifold values.} For odd \(N\), let the data be invariant under an isometry \(g\) of order \(N\) whose fixed
+set is \(\partial D\) and which rotates its normal planes by \(2\pi/N\), lifted to the spinors by
+\(M=-e^{2\pi\mathrm i\sigma/N}\), so that \(M^N=1\), and let them have bounded geometry. The heat trace of the
+quotient is the mean of \(\operatorname{Tr}(g^ke^{-s\mathcal O_f})\) over \(k\), and on the flat model its relative
+part is the continuation of the value of the cover to \(n=1/N\). For \(k\neq0\) the off-diagonal Gaussian decay of
+the heat kernel of the smooth operator localises the equivariant trace at \(\partial D\), up to terms of order
+\(s^\infty\), and the leading term of its parametrix, integrated over the normal planes with
+\[
+  \int_{\mathbb R^2}e^{-\lvert(1-R)y\rvert^2/4s}\,\frac{\mathrm d^2y}{4\pi s}=\frac1{\det(1-R)}
+\]
+for the rotation \(R\) by \(2\pi k/N\), gives \(\operatorname{tr}M^k/(4\sin^2(\pi k/N))\) times
+\(A_G(\partial D)/4\pi s\); data of dimension one enter only through odd moments of the Gaussian or through linear
+forms on the normal plane invariant under \(R\), which vanish, so the connection, the endomorphism and the weight
+enter at relative order \(s\). This is the standard parametrix argument, not carried beyond the leading term here,
+and the leading term depends only on \(M\) and on the area element at the fixed surface.
+For every such background, its connection, endomorphism and weight included, the coefficient of \(s^{-1}\)
+of the quotient is therefore the value above at \(n=1/N\), the excess included, without the local expansion; the
+image sums equal \((n^2-1)/(12n)\) at \(n=1/N\) for odd \(N\le41\) to fifty digits. On a square lattice with the
+rotation by \(\pi/2\), a lift with \(M^4=1\) that is not a multiple of the identity, and a conformal factor, a fibre
+connection and an endomorphism that vary at the fixed point, the equivariant trace differs from that of the flat
+operator by a remainder linear in \(s\) and of order \(s/\ell^2\), \(\ell\) the scale of the data, while a potential
+concentrated at the fixed point shifts the leading term. Even \(N\) and integer \(n\) are not reached this way.
+
+These statements are for the setting of the paragraph on locality of the \(\LUV^2\) term with its local expansion,
+the Dirac fields without Yukawa couplings, the antiperiodic gluing at integer \(n\) with the continuation through the
+twists, the less singular extension taken at the frozen model, the pairing \(L=1-2\hat N\hat N^{\mathrm T}\), the constant
+pairing \(L_0\) at first order about the constant block under the differentiability stated, or the transition
+matrix, and constant proper-time limits. They do not prove the local expansion or the existence of the
+extension on a nonconstant background, do not compute the frozen model with the jump of \(P\), the terms of
+order \(\LUV\) from the connection of the reflected copy, the logarithmic and finite terms, fermion edge modes or
+Moyal corrections, and do not show that the matrix state selects this replica, this pairing or this extension. They
+use Assumptions~\ref{ass:dictionary}, \ref{ass:emergent-op} and~\ref{ass:lorentzian} as that paragraph does, give no
+value or sign of \(G_{\mathrm{eff}}\), and do not derive Assumption~\ref{ass:EE}.
+Problem~B remains open and PROGRAMME CONDITIONAL.
+
+\paragraph{The Dirac relative heat trace at first order about the frozen model: covariant domain and first variation (derivation within the class; not closure).}
+The preceding paragraph takes the less singular extension covariantly and obtains the coefficient of \(s^{-1}\) for
+the Dirac sectors under the local expansion. Its domain is not kept by the linear maps of the normal plane that are
+not conformal, so the first-variation formula on a fixed domain does not apply to it. Take its frozen model: the flat
+Dirac field on the \(n\)-sheeted cover of \(\mathbb R^4\) branched over a plane \(\Sigma\), with monodromy
+\((-1)^{n+1}\), the twists \(a_k\) and the less singular extension, \(K_0=\gamma^a\partial_a\) in coordinates
+\((u,y)\) with \(u\) normal to \(\Sigma\), \(r=\lvert u\rvert\) and \(K_N=\gamma^1\partial_{u^1}+\gamma^2\partial_{u^2}\).
+Perturb at first order in \(\varepsilon\) the frame, the weight and the connection of the first-order operator
+\(K_\varepsilon\) whose square is \(-\mathcal O_f\), with data smooth on the base, with bounded derivatives and supported
+near a bounded part of \(\Sigma\), \(K_\varepsilon\) being skew-symmetric for a smooth positive density as in the setting;
+\(\Sigma\) then need not be totally geodesic for \(G\).
+
+\emph{Straightening.} Rotate the spinors by the lift of the rotation that carries the frame to one whose first two
+vectors are normal to \(\Sigma\) for \(G\) at \(u=0\), write the normal block of these vectors at \(u=0\) as
+\(\lambda R_\varphi(1+\mathfrak s)\), with \(R_\varphi\) a rotation and \(\mathfrak s\) symmetric and trace-free, put
+\(u=(1+\mathfrak s(y))u'\) near \(\Sigma\), and include the square root of the change of the density. This is a
+unitary map \(U_\varepsilon\), and
+\[
+  U_\varepsilon K_\varepsilon U_\varepsilon^{-1}=K_0+\varepsilon\hat V+O(\varepsilon^2),
+\]
+where the coefficients of the normal derivatives in \(\hat V\) vanish at \(u=0\) except in \(\lambda K_N\) and
+\(\varphi\gamma^1\gamma^2K_N\), and the other terms are tangential derivatives and bounded terms of order zero. For
+constant data the map intertwines exactly: \(\gamma^i\mathfrak s_{ij}\partial_{u^j}=[Z,K_0]\) with
+\(Z=-(\mathfrak su)\cdot\nabla_u\), and this is the term that carries the singular function of the critical mode to
+order \(r^{-\lvert a\rvert-1}\), while \(\lambda K_N\) and \(\gamma^1\gamma^2K_N\) annihilate it; a tangential frame
+vector with a normal component, which does the same, is removed by the rotation of the spinors. The covariant
+extension is defined as \(U_\varepsilon^{-1}\) applied to the domain of \(K_0\). At each point of \(\Sigma\) it is the
+less singular extension of the frozen model of \(G\) there, and other choices differ by rotations of the normal and
+tangent planes and by maps equal to the identity at \(u=0\), which keep it.
+
+\emph{Existence.} Since \(K_N\) anticommutes with \(\gamma^3\partial_3+\gamma^4\partial_4\) and the tangential
+\(\gamma^\mu\) keep the less singular functions,
+\(\lVert K_0w\rVert^2=\lVert K_Nw\rVert^2+\lVert\partial_yw\rVert^2\) on the domain of \(K_0\). On the minimal domain
+\(\lVert\nabla_uw\rVert=\lVert K_Nw\rVert\), and at each tangential momentum the rest is spanned by singular functions
+of order \(r^{-\lvert a\rvert}\), \(\lvert a\rvert<\tfrac12\), on which \(r\nabla_u\) is square integrable. Hence
+\(\lVert\chi r\nabla_uw\rVert\le C(\lVert K_0w\rVert+\lVert w\rVert)\) for a cut-off \(\chi\), and \(\hat V\) is
+bounded relative to \(K_0\). The functions of that domain are of order at most \(r^{-\lvert a\rvert}\) at
+\(\Sigma\), so the boundary form of the straightened operator, of order \(r^{1-2\lvert a\rvert}\), vanishes. By the Kato--Rellich theorem the straightened operator
+is skew-adjoint on the domain of \(K_0\) for data of small amplitude and small first derivatives: the covariant less
+singular extension exists for these data, at finite amplitude and not only at first order.
+
+\emph{First variation.} The form domain is then fixed, and the Duhamel formula, summed over the twists, gives
+\[
+  \frac{\mathrm dT_n}{\mathrm d\varepsilon}=2s\operatorname{Tr}_{\mathrm{rel}}\bigl(\hat VK_0e^{-s\mathcal O_0}\bigr)
+  =2s\operatorname{Tr}_{\mathrm{rel}}\bigl(\delta K\,K_0e^{-s\mathcal O_0}\bigr)
+  -2s\operatorname{Tr}_{\mathrm{rel}}\bigl([Z,K_0]K_0e^{-s\mathcal O_0}\bigr),
+\]
+with \(T_n=\operatorname{Tr}e^{-s\mathcal O_f}|_n-n\operatorname{Tr}e^{-s\mathcal O_f}|_1\), \(\mathcal O_0=-K_0^2\) and
+\(Z\) the generator of \(U_\varepsilon\). The last term is the variation of the domain. For the constant shear the two
+terms on the right are equal, and each is an integral of densities of order \(r^{-2\lvert a\rvert-2}\), which are not
+absolutely integrable and vanish only after the integration over the angle; the left side converges absolutely. The
+model is invariant under translations along \(\Sigma\) and under dilations, so each term of \(\hat V\) with
+coefficient \(c(y,u)\) contributes \(2s\int c(y,u)\,s^{-p}\hat d(u/\sqrt s)\,\mathrm d^2u\,\mathrm d^2y\), with
+\(p=3\) or \(\tfrac52\) and \(\hat d\) a relative density of the frozen model. These densities are of order
+\(r^{-2\lvert a\rvert-2}\) with two normal derivatives, \(r^{-2\lvert a\rvert}\) for \(K_N^2\), whose leading
+singular term is harmonic, and \(r^{-2\lvert a\rvert-1}\) with one, and they decrease as \(e^{-r^2/s}\). They are
+integrable wherever they meet a coefficient, against \(\lvert u\rvert\) and \(\lvert u\rvert^2\) as needed below.
+
+\emph{Order \(s^{-1}\).} Only the values at \(u=0\) of the coefficients of the terms with two derivatives enter. The
+tangential block \(c_\mu{}^\nu\gamma^\mu\partial_\nu\) gives \(-c_\mu{}^\mu C_N/4\pi s\) per unit area, with
+\(C_N=\sum_k2a_k^2=(n^2-1)/(6n)\) the relative constant of the normal plane, and \(-c_\mu{}^\mu\) is the change of
+the area element of \(\Sigma\). The mixed terms are odd in the tangential momentum or have vanishing spinor trace. The
+terms \(\lambda K_N\) and \(\varphi\gamma^1\gamma^2K_N\) give \(s\)-derivatives of the relative traces of
+\(e^{-s\mathcal O_N}\) and \(\gamma^1\gamma^2e^{-s\mathcal O_N}\) over the normal plane, which do not depend on \(s\)
+by dilations. The shear \(\mathfrak s\) enters only through \(U_\varepsilon\), and contributes nothing.
+
+\emph{Order \(s^{-1/2}\).} The terms of the coefficients linear in \(u\) and the terms of order zero at \(u=0\)
+are odd under \((u,y-y_0)\mapsto-(u,y-y_0)\) about any \(y_0\in\Sigma\), lifted by \(\gamma^1\gamma^2\gamma^3\gamma^4\), which commutes
+with \(\gamma^1\gamma^2\) and so keeps the gluing and the extension, since every term of \(K_\varepsilon\) has odd
+degree in the \(\gamma^a\). For data smooth on the base, which include the transition matrix, therefore
+\[
+  \frac{\mathrm dT_n}{\mathrm d\varepsilon}=\frac{n^2-1}{6n}\,\frac{\delta A_G(\Sigma)}{4\pi s}+O(1),
+\]
+and for principal coefficients that are only Lipschitz, with bounded terms of order zero, as for the doubled data with
+\(L=1-2\hat N\hat N^{\mathrm T}\), the same holds with remainder \(O(s^{-1/2})\). This is the value of the preceding
+paragraph at first order about the frozen model, without the local expansion and with the extension constructed: the
+normal-plane shear, the normal and mixed components of \(G\), the bending of \(\Sigma\), the weight and the
+connection do not enter the coefficient of \(s^{-1}\). The relative densities were evaluated from the Bessel series of
+the twisted blocks: their integrals equal \(a^2\) per block for six twists to \(10^{-9}\), against
+\(a^2-\lvert a\rvert\) for the componentwise-regular domain; the heat equation holds on the diagonal; the exponents at
+\(r=0\) are those stated, and the moments used are finite.
+
+These statements are for the frozen model of the preceding paragraph with first-order data, the antiperiodic gluing
+with its twists, and its pairing for the doubled data. They do not treat a surface \(\partial D\) curved at the constant
+block, such as the boundaries of the balls of the paragraph on the Adler--Zee split, for which the extension and the
+structure of the heat kernel at the constant block are not established here and the formula above would act on the
+densities of that operator; nor second order, the terms of order \(s^0\), the term in \(s^{-1/2}\) of the doubled
+data, the reflection \(P\) or \(L_0\) with a jump, fermion edge modes or Moyal corrections. For \(n_D>0\) they supply
+at first order about the frozen model the value that the paragraph on the Adler--Zee split takes, and do not show that
+the matrix state selects this replica, this pairing or this extension. They use Assumptions~\ref{ass:dictionary},
+\ref{ass:emergent-op} and~\ref{ass:lorentzian} as the preceding paragraph does, give no value or sign of
+\(G_{\mathrm{eff}}\), and do not derive Assumption~\ref{ass:EE}.
+Problem~B remains open and PROGRAMME CONDITIONAL.
+
+\paragraph{The Dirac relative heat trace for a curved closed boundary at the constant block, and its first variation (derivation within the class; not closure).}
+The preceding paragraph does not treat a surface \(\partial D\) curved at the constant block, such as the boundaries of
+the balls of the paragraph on the Adler--Zee split. At the constant block a linear map carries \(G\) to the Euclidean
+metric and \(\Pi\) to a hyperplane, and the Dirac fields of the paragraph on the local expansion with the Dirac sectors
+act as \(K=\gamma^a\partial_a\) on the copies with holonomy \(e^{2\pi\mathrm ia_k}\) about \(\Sigma=\partial D\), a
+smooth closed surface in \(\Pi\). Let \(e_\perp\) be the unit normal of \(\Pi\), \(\nu\) that of \(\Sigma\) in \(\Pi\),
+\(\mathfrak h\) the induced metric and \(\mathfrak k\) the shape operator of \(\Sigma\), with
+\(\lvert\mathfrak k\rvert\le\kappa\), and let \(\delta\) be less than the normal injectivity radius of \(\Sigma\).
+
+\emph{Fermi tube.} The map \((y,u)\mapsto y+u^1e_\perp+u^2\nu(y)\) is a chart of the tube \(\lvert u\rvert<\delta\), with
+the metric \(\mathrm du^2+\mathfrak h(\mathcal L\,\cdot\,,\mathcal L\,\cdot\,)\), \(\mathcal L=1-u^2\mathfrak k\), the form of the
+paragraph on the relative heat trace at the constant block, and the frame \((e_\perp,\nu,e_3,e_4)\), with \(e_3,e_4\)
+orthonormal along \(\Sigma\), is constant along each normal plane. Rotating the spinors to this frame and including the
+square root of \(J=\det(1-u^2\mathfrak k)\) is a unitary map onto spinors on \(\{\lvert u\rvert<\delta\}\times\Sigma\) with
+the measure \(\mathrm d^2u\,\mathrm dA_{\mathfrak h}\), under which
+\[
+  K=K_N+K_\Sigma+W,\qquad
+  W=\gamma^\alpha\bigl[u^2\mathfrak k(1-u^2\mathfrak k)^{-1}\bigr]_\alpha{}^\beta\nabla_\beta
+  -\tfrac12\gamma^\alpha\bigl[(1-u^2\mathfrak k)^{-1}\bigr]_\alpha{}^\beta\partial_\beta\ln J ,
+\]
+with \(K_N=\gamma^1\partial_{u^1}+\gamma^2\partial_{u^2}\), \(\alpha,\beta\in\{3,4\}\), \(\nabla\) the spin connection of
+\((\Sigma,\mathfrak h)\) and \(K_\Sigma=\gamma^\alpha\nabla_\alpha\). The coefficients of the normal derivatives are
+exactly \(\gamma^1\) and \(\gamma^2\): the term of the spin connection in the mean curvature cancels against the
+half-density, so there is no shear of the normal plane to straighten. \(W\) is skew-symmetric, has no normal
+derivative, and its coefficients vanish at \(u=0\). Every coefficient matrix of \(K_\Sigma\) and \(W\) commutes with
+\(\gamma^1\gamma^2\), which anticommutes with \(\gamma^1\) and \(\gamma^2\), so under \(u\mapsto-u\), lifted by
+\(\gamma^1\gamma^2\), \(K_N+K_\Sigma\) is invariant and the part of \(W\) odd in \(u^2\) is odd. These statements were
+checked in exact arithmetic on surfaces of revolution with an arbitrary profile.
+
+\emph{The extension.} On \(\mathbb R^2\times\Sigma\), with the holonomy about \(u=0\), \(K_N\) anticommutes with
+\(K_\Sigma\), and \(K_{\mathrm{prod}}=K_N+K_\Sigma\), with the less singular extension of \(K_N\) on each eigenspace of
+\(K_\Sigma^2\), is skew-adjoint, with \(\lVert K_{\mathrm{prod}}w\rVert^2=\lVert K_Nw\rVert^2+\lVert K_\Sigma w\rVert^2\);
+its heat operator is the product of those of the normal plane and of \(\Sigma\), and its domain is kept by
+multiplication by functions smooth on \(\mathbb R^2\times\Sigma\). By the Lichnerowicz formula on \(\Sigma\),
+\(\lVert\nabla w\rVert\le\lVert K_\Sigma w\rVert+c_\Sigma\lVert w\rVert\), and
+\(\lvert\gamma^\alpha X_\alpha\rvert\le\sqrt2\,\lvert X\rvert\) pointwise, so for a cut-off \(\chi(\lvert u\rvert)\)
+supported in the tube
+\[
+  \lVert\chi Ww\rVert\le\frac{\sqrt2\,\kappa\delta}{1-\kappa\delta}\,\lVert K_{\mathrm{prod}}w\rVert+C\lVert w\rVert .
+\]
+For \(\kappa\delta<\sqrt2-1\) the relative bound is less than one, and by the Kato--Rellich theorem
+\(K_{\mathrm{prod}}+\chi W\) is skew-adjoint on the domain of \(K_{\mathrm{prod}}\), with an equivalent graph norm.
+Define the extension of \(K\) by this domain near \(\Sigma\), through the unitary map, and by \(H^1\) away from
+\(\Sigma\). Since both local domains are kept by multiplication by smooth functions, with the Clifford multiplication
+by the gradient as commutator, the operator so defined is skew-adjoint, does not depend on the cut-off or on
+\(\delta\), and propagates with unit speed by the energy estimate. At each point of \(\Sigma\) its domain is the less
+singular extension of the frozen model there: the normal coordinates are orthonormal for \(G\), so the maps of the
+normal plane that are not conformal, which move that domain, do not occur. The covariant less singular extension
+therefore exists at the constant block for every smooth closed \(\partial D\), without the straightening of the
+preceding paragraph.
+
+\emph{Coefficient of \(s^{-1}\).} Finite propagation speed localises \(e^{-s\mathcal O_f}\) on the tube, up to terms of
+order \(e^{-\delta^2/Cs}\) in trace norm, and identifies the copies with and without holonomy away from \(\Sigma\) up to a
+phase; the trace-norm estimates, from finite propagation speed and the local trace ideals of the resolvent, are
+given in the next paragraph. On the product operator the relative trace of the normal plane is \(a_k^2\) per two-component
+block, as in the preceding paragraph, and on the tangential spinors
+\(\operatorname{Tr}e^{sK_\Sigma^2}=2A_G(\partial D)/(4\pi s)+O(1)\), so
+\[
+  T_n^{\mathrm{prod}}=\sum_ka_k^2\operatorname{Tr}e^{sK_\Sigma^2}=\frac{n^2-1}{6n}\,\frac{A_G(\partial D)}{4\pi s}+O(1).
+\]
+Along \(K_{\mathrm{prod}}+\tau\chi W\) the Duhamel formula gives the derivative
+\(2s\operatorname{Tr}_{\mathrm{rel}}(\chi WK_\tau e^{sK_\tau^2})\). At \(\tau=0\) the odd part of \(W\) does not contribute, since \(u\mapsto-u\) keeps the gluing
+and the extension, the singular functions being eigenvectors of the rotations of the normal plane; the even part
+has coefficients of order \(\kappa^2\lvert u\rvert^2\) on the tangential derivatives and of order
+\(\kappa\lvert\nabla\mathfrak k\rvert\lvert u\rvert^2\) on the terms of order zero, and the remainder is of second order in
+\(W\). In units with \(s=1\) the curvature is \(\kappa\sqrt s\) and the area is \(A_G/s\), and these terms are of order
+\(\kappa^2A_G\) or smaller, so
+\[
+  \operatorname{Tr}e^{-s\mathcal O_f}\big|_n-n\operatorname{Tr}e^{-s\mathcal O_f}\big|_1
+  =\frac{n^2-1}{6n}\,\frac{A_G(\partial D)}{4\pi s}+O(1),
+\]
+the value that the paragraph on the local expansion with the Dirac sectors obtains under that expansion, here at the
+constant block for every smooth closed \(\partial D\), with the extension constructed, without a term in \(s^{-1/2}\) or
+in \(s^{-1}\ln s\).
+
+\emph{First variation.} Perturb the frame, the weight and the connection at first order as in the preceding paragraph,
+with data smooth near \(\bar D\), build its straightening \(U_\varepsilon\) in the coordinates above, cut off on the
+tube, and take the covariant extension as \(U_\varepsilon^{-1}\) applied to the domain above. The edge
+estimate of the preceding paragraph holds for \(K_{\mathrm{prod}}\) on each eigenspace of \(K_\Sigma^2\), hence for the
+extension above by the equivalence of graph norms, so the perturbation is bounded relative to the operator above, the
+Kato--Rellich theorem gives the extension at small amplitude, and the Duhamel formula gives
+\(\mathrm dT_n/\mathrm d\varepsilon\) as \(2s\operatorname{Tr}_{\mathrm{rel}}(\hat VKe^{-s\mathcal O_f})\). On the product
+operator each pairing is the product of a normal factor, that of the frozen model, and of a value on the diagonal of
+\(e^{sK_\Sigma^2}\), of \(K_\Sigma e^{sK_\Sigma^2}\) or of their derivatives, whose expansions in integer powers of \(s\)
+begin with the values for the plane; the pairings are therefore those of the preceding paragraph, with the data at
+the point of \(\Sigma\), up to a relative order \(s\). The odd part of \(W\) does not pair with the terms of \(\hat V\)
+with two derivatives, which are even, and the other terms with \(W\) carry \(\kappa^2\), \(\lvert\nabla\mathfrak k\rvert\)
+or a datum of dimension one of \(\hat V\). Hence, for data smooth on the base,
+\[
+  \frac{\mathrm dT_n}{\mathrm d\varepsilon}=\frac{n^2-1}{6n}\,\frac{\delta A_G(\partial D)}{4\pi s}+O(1),
+\]
+and, for the doubled data with \(L=1-2\hat N\hat N^{\mathrm T}\), the same with remainder \(O(s^{-1/2})\). For the balls
+of the paragraph on the Adler--Zee split, at first order about the constant block, this is the value that paragraph
+takes for \(n_D>0\), here with the extension constructed and without the local expansion.
+
+These statements are for the constant block and first order about it, a smooth closed \(\partial D\subset\Pi\), the
+Dirac fields without Yukawa couplings, the antiperiodic gluing at integer \(n\) with its twists, the less singular
+extension, the pairing \(L=1-2\hat N\hat N^{\mathrm T}\) or the transition matrix, and constant proper-time limits; the
+trace-norm estimates of the localisation and of the remainders of the Duhamel expansion are those of the next
+paragraph, with the inputs stated there, except the bound of the remainder of second order in \(W\) of the first
+variation for data smooth on the base, which is sketched, not written out.
+They do not treat second order, the terms of order \(s^0\), the term in \(s^{-1/2}\) of the doubled data, the reflection
+\(P\) or \(L_0\) with a jump, fermion edge modes or Moyal corrections, and do not show that the matrix state selects
+this replica, this pairing or this extension. They use Assumptions~\ref{ass:dictionary}, \ref{ass:emergent-op}
+and~\ref{ass:lorentzian} as the preceding paragraph does, give no value or sign of \(G_{\mathrm{eff}}\), and do not
+derive Assumption~\ref{ass:EE}.
+Problem~B remains open and PROGRAMME CONDITIONAL.
+
+\paragraph{The trace-norm estimates for the curved closed boundary (derivation within the class; not closure).}
+The estimates used in the preceding paragraph are the following. In units with \(s=1\) the surface is
+\(\Sigma/\sqrt s\), with curvature \(\varepsilon=\kappa\sqrt s\), area \(A_G/s\) and tube radius \(\delta/\sqrt s\); the
+coefficients of \(W\) are at most \(\varepsilon\lvert u\rvert/(1-\kappa\delta)\) on the tangential derivatives and of order
+\(s\lvert\nabla\mathfrak k\rvert\lvert u\rvert\) in order zero. Let \(K\) be \(K_{\mathrm{prod}}+\tau\chi W\),
+\(0\le\tau\le1\), for a twist \(a\), \(\lvert a\rvert<\tfrac12\), or the extension of the preceding paragraph, and
+\(A=\mathrm iK\).
+
+\emph{Constants.} The principal symbol of \(K\) is \(\gamma\cdot(\xi_N,(1+\tau M)\xi_T)\), with
+\(M=u^2\mathfrak k(1-u^2\mathfrak k)^{-1}\), and \(\lvert\gamma\cdot\eta\rvert=\lvert\eta\rvert\), so \(K\) propagates with
+speed at most \(v=1/(1-\kappa\delta)\) in the product metric. With \(\alpha=\sqrt2\,\kappa\delta/(1-\kappa\delta)<1\) and
+\(C_0\) the constant of the relative bound, \(\lVert(1-K_{\mathrm{prod}})w\rVert\le b\lVert(1-K)w\rVert\) with
+\(b=(1+C_0)/(1-\alpha)\). Hence \(1-K^2\ge b^{-2}(1-K_{\mathrm{prod}}^2)\) as forms on the common domain, and
+\((1-K^2)^{-1}\le b^2(1-K_{\mathrm{prod}}^2)^{-1}\).
+
+\emph{Local trace ideals.} On a two-component block of the normal plane, with \(z=\lvert u\rvert^2/2t\), the diagonal of
+\(e^{tK_N^2}\) is at most \((4\pi t)^{-1}(2+c_Ez^{-\lvert a\rvert})\). The regular Bessel orders give at most the free
+value, by the diamagnetic inequality, and the reversed order adds
+\(\tfrac2\pi\sin(\pi\lvert a\rvert)\,e^{-z}K_{\lvert a\rvert}(z)\le c_Ez^{-\lvert a\rvert}\), with
+\(c_E=\max_{0\le x\le1/2}2^x/\Gamma(1-x)<1.005\). For \(\varphi\) supported in a cell of unit size, the inequality above,
+the Araki--Lieb--Thirring inequality and the product heat kernel give
+\[
+  \lVert\varphi(1-K)^{-1}\rVert_6^6\le b^6\int\varphi^6(x)\,\frac12\int_0^\infty t^2e^{-t}
+  \operatorname{tr}e^{tK_{\mathrm{prod}}^2}(x,x)\,\mathrm dt\,\mathrm dx=:m_*^6 .
+\]
+This is finite and uniform in \(\lvert a\rvert\le\tfrac12\), in \(\tau\) and in \(s\le s_0\), given a bound on the heat
+kernel of \(\Sigma/\sqrt s\) that is uniform in \(s\); on a sphere of radius \(\rho\), \(4\pi t\,k_t\le3(1+t/\rho^2)\).
+For the operator of the preceding paragraph the same holds with a factor from a quadratic partition of unity
+\(\sum_i\zeta_i^2=1\), since \(\sum_i\lVert K\zeta_iw\rVert^2=\lVert Kw\rVert^2+\sum_i\lVert c(\mathrm d\zeta_i)w\rVert^2\),
+and with the flat bound away from \(\Sigma\). Commuting cut-offs through the resolvent,
+\([(1-K)^{-1},\varphi]=(1-K)^{-1}c(\mathrm d\varphi)(1-K)^{-1}\), gives
+\(\lVert\varphi(1-K)^{-3}\rVert_2\le(1+vL)^2m_*^3\) for nested cut-offs with gradients at most \(L\).
+
+\emph{Localisation.} Write \(f(A)=(2\pi)^{-1}\int\hat f(t)e^{\mathrm itA}\,\mathrm dt\) for
+\(f(\lambda)=\lambda^je^{-\theta\lambda^2}\), \(j\le2\), \(\theta\le1\), and let \(f_R\) have \(\hat f\) cut off smoothly
+at \(\lvert t\rvert=R\ge1\). Suppose \(K_1\) and \(K_2\) agree up to a local unitary \(\Phi\), a gauge phase or the map
+of the Fermi tube, on the \(vR\)-neighbourhood of the supports of \(\varphi\) and \(\varphi'\). By finite propagation
+speed the parts \(f_R\) then agree, and
+\[
+  \lVert\varphi[f(A_1)\Phi-\Phi f(A_2)]\varphi'\rVert_1
+  \le2(1+vL)^4m_*^6\,C_{j,\theta}(1+R)^{12+j}e^{-R^2/16\theta},
+\]
+where \(\sup_\lambda(1+\lambda^2)^6\lvert f-f_R\rvert\le C_{j,\theta}(1+R)^{12+j}e^{-R^2/16\theta}\) follows from the
+\(L^1\) norms of the derivatives of the cut transform up to order \(12\), and \(m_*\) is the larger of the two
+constants. Summed over cells, this replaces the
+operator of the preceding paragraph by the tube operator up to \(O(s^{-1}e^{-\delta^2/Cs})\). On a cell at distance
+\(d\) from \(\Sigma\) it identifies the copy with holonomy with the copy without, through the gauge phase, up to
+\(O(e^{-cd^2})\).
+
+\emph{Insertions.} Let \(B\) be bounded relative to \(K\) on each cell \(Q\), with weight \(w_B(Q)\):
+\[
+  \lVert\varphi_QBw\rVert\le w_B(Q)\bigl(\lVert K\tilde\varphi_Qw\rVert+\lVert\tilde\varphi_Qw\rVert\bigr),
+\]
+where \(\tilde\varphi_Q=1\) near the support of \(\varphi_Q\). This covers the tangential terms of \(W\) and \(\hat V\), by the
+Lichnerowicz bound; the normal terms whose coefficients vanish at \(u=0\), by the edge estimate; \(\lambda K_N\) and
+\(\varphi\gamma^1\gamma^2K_N\); and the terms of order zero. Each trace is split over cells and factorised into two
+Hilbert--Schmidt factors \(\varphi_Qe^{\theta K^2}\) and bounded factors. Each insertion is taken together with an
+adjacent heat factor, on the left or, through its adjoint, on the right. A difference \(g(A_\tau)-g(A_0)\) is written as
+\[
+  \frac{\mathrm i}{2\pi}\int\hat g(t)\int_0^te^{\mathrm i(t-\sigma)A_\tau}(A_\tau-A_0)
+  e^{\mathrm i\sigma A_0}\,\mathrm d\sigma\,\mathrm dt ,
+\]
+which holds weakly on the common domain. In each term of first order \(B\) and the insertion are each adjacent to a
+heat factor, so no insertion acts on the range of another, and no time integral is singular.
+With the gauge phases, and with \(F(\lambda)=-\mathrm i\lambda e^{-\lambda^2}\),
+\[
+  \lvert\operatorname{Tr}_{\mathrm{rel}}(BKe^{K^2})\rvert\le C\sum_Qw_B(Q)e^{-cd_Q^2},
+\]
+\[
+  \lvert\operatorname{Tr}_{\mathrm{rel}}(B[F(A_\tau)-F(A_0)])\rvert
+  \le C\tau\sum_{Q,Q'}w_B(Q)w_W(Q')e^{-c(d_Q^2+d(Q,Q')^2)}.
+\]
+Here \(C\) and \(c\) depend only on \(\kappa\delta\), \(C_0\), \(m_*\) and
+the cut-offs, and not on \(a\), \(\tau\), \(s\le s_0\) or \(\delta/\sqrt s\).
+
+\emph{Remainders.} The weights grow at most polynomially in \(d_Q\), and at most \(C(1+d)A_G/s\) cells lie at distance
+between \(d\) and \(d+1\) from \(\Sigma\). The sums are therefore at most \(CA_G/s\) times
+\(\sum_d(1+d)^pe^{-cd^2}\), which does not depend on \(\delta/\sqrt s\). For \(W\) the weights are of order
+\(\varepsilon^2(1+d_Q)^2\) for the even part and \(\varepsilon(1+d_Q)\) for the odd part, whose first order vanishes by
+the reflection \(u\mapsto-u\). For \(T_n\) the derivative in \(\tau\) at \(\tau=0\) and the remainder of second order in
+\(\tau\) are therefore \(O(\kappa^2A_G)+O(\sqrt s)\), the \(O(1)\) of the preceding paragraph.
+For \(\hat V\) the product pairings and the terms of first order in \(W\) are bounded in the same way, the
+dimension-one data and the Taylor remainders of the coefficients carrying a factor \(\sqrt s\) or \(s\); the
+remainder of second order in \(W\) places two insertions next to each other, and these estimates bound it only by
+\(O(s^{-1/2})\).
+These bounds exclude a term in \(s^{-1}\ln s\). Such a term would arise from a relative density decaying like the
+inverse square of the distance from \(\Sigma\), cut off at the tube radius, which the Gaussian factor excludes, or from
+a density not integrable at \(\Sigma\), which does not arise, since no density is integrated pointwise and the bounds
+are uniform as \(\lvert a\rvert\to\tfrac12\). A density of order \(r^{-2\lvert a\rvert-1}\) with a coefficient that does not
+vanish at \(\Sigma\), whose absolute integral grows like \(1/(1-2\lvert a\rvert)\), comes only from a normal derivative
+not of Dirac form. Such a term is not bounded relative to \(K\) on the less singular domain and does not occur here.
+
+\emph{Scale invariance.} The bounds use that the domain condition at each point of \(\Sigma\) is invariant under the
+dilations of the normal plane. The less singular extension keeps the singular function \(r^{-\lvert a\rvert}\) and no
+other, so the rescaled operators carry no length besides \(\varepsilon\) and \(\Sigma/\sqrt s\), and the relative trace
+of the normal plane is exactly \(a^2\) for every \(s\). An extension that fixes a ratio of the coefficients of the two
+singular solutions carries a length \(L\). Its relative trace of the normal plane is then a nonconstant function of
+\(s/L^2\), with a term of order \((s/L^2)^{\lvert a\rvert}\), and the expansion above would contain powers
+\(s^{-1+\lvert a_k\rvert}\) (checked from the phase shift of the critical channel).
+
+These estimates are for the setting of the preceding paragraph. They take as inputs the Araki--Lieb--Thirring
+inequality, the operator monotonicity of the inverse, the diamagnetic inequality and a heat-kernel bound on
+\(\Sigma/\sqrt s\) uniform in \(s\), stated above for the sphere.
+They do not bound the remainder of second order in \(W\) of the first variation by \(O(1)\), and do not treat nonconstant backgrounds
+at finite amplitude, second order in the variation or the terms of order \(s^0\), and do not show that the matrix state
+selects this replica, this pairing or this extension.
+Problem~B remains open and PROGRAMME CONDITIONAL.
+
 \paragraph{The interface-deformed cone operator (model classification; not closure).}
 Keep the setting of the paragraph on directions with \(c_{--}\neq 0\): the Poisson limit,
 the Gaussian order, one loop, \(\alpha=1\), radial block backgrounds and the bosonic
@@ -3717,9 +4333,12 @@ Keep the setting of the paragraph on the interface-deformed cone operator. The d
 identifies the field across the slice by the recorded pairing, with the fibre glued without
 rotation, and doubles the coefficient fields. On the replica cover this is an identification of
 the field by the pairing, not a point interaction at the rays: the field is a section of the cover,
-continuous across each ray, and the doubled coefficients enter as a bounded jumping potential. The
-one-loop operator is the Friedrichs extension of the doubled-coefficient form, so the normal
-derivative is completed continuously. In the dictionary of the interface-deformed cone operator
+continuous across each ray, and the doubled coefficients enter as a bounded jumping potential. In
+the scalar sector the one-loop operator is the Friedrichs extension of the doubled-coefficient
+form, so the normal derivative is completed continuously. The Dirac operator is of first order,
+and at the apex \(r=0\) it is the less singular extension of the paragraph on fermion replica
+gluing, whose domain differs from the componentwise-regular one for nonzero twist. In the
+dictionary of the interface-deformed cone operator
 the transmission data are therefore \(\tau=1\) and \(\sigma=0\) at every ray, the unique member of
 the uniform family with trivial jump matrix, with the cyclic monodromy as the sector condition and,
 for the Dirac fields, the recorded monodromy \((-1)^{n+1}\), which the matrix algebra forces. The
@@ -3727,7 +4346,8 @@ attractive uniform data with \(\tau=1\) and \(\sigma<0\), for which the radial f
 below, are therefore not the data of the doubling gluing; the angular spectrum is the free cone
 lattice \(\mu^2=(k/n)^2\), non-negative, and the radial form is bounded below. These statements are
 for the flat cone of angle \(2\pi n\), the scalar and Dirac sectors with the recorded gluings, the
-uniform transmission data, and the Friedrichs extension of the doubled-coefficient form. They do
+uniform transmission data, the Friedrichs extension of the doubled-coefficient form in the scalar
+sector, and the less singular extension at the apex in the Dirac sectors. They do
 not treat the connection sector's index-dependent transmission data, the non-radial backgrounds,
 the matrix-fibre lift, the Dirac half of the locality assumption, or the polyhomogeneous expansion,
 and they do not establish fixed-volume stationarity of the tensor block. Problem~B remains open
@@ -3746,8 +4366,11 @@ since a jump would contribute a surface delta that is not square-integrable. The
 regular domain at the rays is therefore selected by the one-loop quadratic form,
 and the transmission data are the unique member \(\tau=1\), \(\sigma=0\) of the
 uniform family. These statements are for the one-loop Gaussian order, the
-recorded doubling structure, the bounded jumping coefficient, and the scalar and
-Dirac sectors' transmission data with the recorded gluings. They do not treat
+recorded doubling structure, the bounded jumping coefficient, and the scalar
+sector's transmission data with the recorded gluings. The Dirac operator is of
+first order and takes at the apex the less singular extension of the paragraph
+on fermion replica gluing, which is not the Friedrichs extension, so the
+argument above does not select it. They do not treat
 the finite-matrix continuum limit, which is gated on Problem~A, the connection
 sector's index-dependent data, per-ray data, the matrix-fibre lift, the Dirac
 half of the locality assumption (the monodromy statement), or the
@@ -4141,7 +4764,7 @@ total & \(N_{\mathrm{tot}}/6\) & \(-N_{\mathrm{tot}}/12\)\\
 \emph{Which geometry carries the cone.} The first column is the replica entropy above, \(S=(\LUV^2A_G/8\pi)\,c\), with \(\rho\) regular. The cone on \(G\) can instead be carried by the Poisson structure: for \(\Theta^{12}=1/f(x^1,x^2)\), \(\Theta^{34}=1\), one has \(G_\perp=f^2\delta\) and \(\rho=f\), and \(f=|z|^{n-1}\) makes \(G\) conical of angle \(2\pi n\) with \(\rho\propto r^{n-1}\) singular, \(g_\rho\) singular, and torsion unbounded, \(|T|^2\propto(n-1)^2/u^2\) at proper distance \(u\) from \(\Sigma\). Then \(E_s\) contains \(-\tfrac12\Box_G\ln\rho=\pi(1-n)\delta_\Sigma\), a contact term with \(Q=\tfrac14\), and \(\mathcal O_s\) reduces to a Bessel problem of index \(\sqrt{m^2+((n-1)/2)^2}/n\). With the branch regular at \(m=0\), the first-order coefficient is that of the second column, for the scalar and ghost and for the components of \(a^\mu\) in this block class (a statement conditional on that branch and not used below; the factor \(-\tfrac12\) is also what the local \(a_1\) coefficient with the delta function, \(Q=\tfrac14\), gives). The two choices differ by the factor \(-\tfrac12\) in every sector (for the branch stated). The first is the replica of the same state, since \(\operatorname{Tr}\rho_D^n\) is built on the cover of the same background; the second changes the background with \(n\) and corresponds to a smooth-coframe reading of the induced action. Only the first is used in the identification above.
 
 \paragraph{Normalisation of the tensor kinetic term against the area coefficient (conditional; not closure).}
-Assume Equation~\eqref{eq:first-law-zero} for every small diamond, every unit timelike direction of \(\xi\) and the fixed-volume variations of the tensor block, with the geometry of Equation~\eqref{eq:deltaA-G} in the form of~\cite{Jacobson2016}, in which \(\delta A|_V\) is proportional to \(G^{(1)}_{00}[h]\), and write \(1/(4G_A)\) for the coefficient of \(\delta A\). A symmetric tensor whose contraction with every timelike unit vector vanishes is zero, so the condition is the tensor equation \(G^{(1)}_{\mu\nu}[h]=8\pi G_A\,\delta\langle T^{\mathrm{op}}_{\mu\nu}\rangle[h]\) up to a term proportional to \(\eta_{\mu\nu}\). For a tensor block with the Fierz--Pauli structure of Equation~\eqref{eq:Top-improved} this requires both \(m_T=0\) and \(G_T=G_A\), where \(1/(16\pi G_T)\) is the coefficient with which the quadratic action whose metric response defines \(T^{\mathrm{op}}\) carries the linearised Einstein form. The second condition is not implied by the first, by the identification of the area prefactor with the coefficient of Theorem~\ref{thm:Geff}, or by Proposition~\ref{prop:ward}: it equates the coefficient of the quadratic term of the block with the coefficient of the area term.
+Assume Equation~\eqref{eq:first-law-zero} for every small diamond, every unit timelike direction of \(\xi\) and the fixed-volume variations of the tensor block, with the geometry of Equation~\eqref{eq:deltaA-G} in the form of~\cite{Jacobson2016}, in which \(\delta A|_V\) is proportional to \(G^{(1)}_{00}[h]\), and write \(1/(4G_A)\) for the coefficient of \(\delta A\). A symmetric tensor whose contraction with every timelike unit vector vanishes is zero, so the condition is the tensor equation \(G^{(1)}_{\mu\nu}[h]=8\pi G_A\,\delta\langle T^{\mathrm{op}}_{\mu\nu}\rangle[h]\) up to a term proportional to \(\eta_{\mu\nu}\). For a tensor block with the Fierz--Pauli structure of Equation~\eqref{eq:Top-improved} this requires both \(m_T=0\) and \(G_T=G_A\), where \(1/(16\pi G_T)\) is the coefficient with which the quadratic action whose metric response defines \(T^{\mathrm{op}}\) carries the linearised Einstein form. The second condition is not implied by the first, by the identification of the area prefactor with the coefficient of Theorem~\ref{thm:Geff}, or by Proposition~\ref{prop:ward}: it equates the coefficient of the quadratic term of the block with the coefficient of the area term. Here \(\delta\langle T^{\mathrm{op}}_{\mu\nu}\rangle\) is taken with the sign of the stress that the field equation of the block assigns to its sources, \(\lambda=-2/c\) in the remark that follows Theorem~\ref{thm:mT}, with \(c\) as in Section~\ref{sec:ch7-area}. With the sign of Equation~\eqref{eq:T-def}, applied through \(h_{\mu\nu}=cT_{\mu\nu}\), the response is \(-G^{(1)}_{\mu\nu}[h]/(8\pi G_T)\) and the requirement reads \(G_T=-G_A\), which has no solution with \(G_T\) and \(G_A\) both positive.
 
 In the class of the Poisson-limit paragraphs, about a constant \(\bar\Theta\), the induced \(\LUV^2\) quadratic form on the two modes with \(\delta\rho=0\) is \(-\tfrac{\LUV^2}{32\pi^2}\bar\rho^{2}p_\eta^2\,(1-N_{\mathrm{tot}}/24)\,\mathcal M\), with \(\mathcal M\) the tree-level kernel of Remark~\ref{rem:ch3-trace-quadratic}. A term \(c\,\rho R[g_\rho]\) has eigenvalue \(-c/4\) on these modes, so the form is that of an Einstein term with \(c_T=N_{\mathrm{tot}}/6-4\), whereas the area coefficient above, for the replica of the first paragraph, is \(c_A=N_{\mathrm{tot}}/6\). With a common cutoff \(1/G_T=(N_{\mathrm{tot}}-24)\LUV^2/(12\pi)\) and \(1/G_A=N_{\mathrm{tot}}\LUV^2/(12\pi)\); with the connection sector at its own limit \(\Lambda_{\mathrm{UV},v}\), \(1/G_A-1/G_T=2\Lambda_{\mathrm{UV},v}^2/\pi\), independent of \(N_s\). The difference is the term \(\rho^2X\) of the connection sector, which is bounded on the replica cover and contributes no entropy but contributes to the quadratic form; for scalar content alone \(G_T=G_A\). In this class (Poisson limit, Euclidean section, background Feynman gauge, one loop, \(\LUV^2\) term, the two modes with \(\delta\rho=0\)) and for the replica of the first paragraph, the induced term therefore has the Einstein structure but not the coefficient that \(G_T=G_A\) requires, for every \(N_s\) and every \(\Lambda_{\mathrm{UV},v}>0\).
 
@@ -6003,7 +6626,7 @@ The same relation holds for the real Lorentzian fibre of the preceding paragraph
 These statements are for Equation~\eqref{eq:Smatrix} with \(C_{\mu\nu\lambda}=0\) and no matter term, the commuting and left-invariant backgrounds named, formal adjoints with domains and infrared volumes untreated, one common regulator, and tree level except for the first part, where the content is supplied. They do not derive that the matrix integral selects this class, its frame or its non-degeneracy, the Euclidean or the Lorentzian contraction, the weight \(w\) or the quenching, so Assumptions~\ref{ass:frame-lock}, \ref{ass:nondeg}, \ref{ass:lorentzian} and~\ref{ass:local-lorentz} are not discharged. The modes with odd labels have simple zeros at fixed label and for a Gaussian weight the form is diagonal in the label, so the sign above concerns the field content and is not a statement on an Ostrogradsky ghost in the graviton two-point function of Section~\ref{sec:status-N}; Assumption~\ref{ass:EFT-a2} is not discharged. Terms of fourth and higher order, loops beyond the first, a value or sign of \(G_{\mathrm{eff}}\) and the identification of the frame with the emergent metric of Chapter~\ref{ch:vierbein-emergence} are not treated. Problems~D, E, F and~N remain open and PROGRAMME CONDITIONAL.
 
 \paragraph{A finite-\(N\) matrix toy for the class relations.}
-On the model space of the class above, take the base to be the unit two-sphere with coframe \(\theta^1=\mathrm d\theta\), \(\theta^2=\sin\theta\,\mathrm d\varphi\), orthonormal frame \(e_1=\partial_\theta\), \(e_2=(\sin\theta)^{-1}\partial_\varphi\), and the circle group as structure group, with the Levi-Civita connection \(\omega^{12}=-\cos\theta\,\mathrm d\varphi\). The class data of this connection are \(\mathsf T_{12}{}^2=\cot\theta\), from \([e_1,e_2]=-\cot\theta\,e_2\), and \(\mathsf R_{12}{}^{12}=-1\) with \(\mathcal S_{12}\) the fundamental vertical field \(\xi\) (the curvature two-form \(\mathrm d\omega^{12}\) evaluates to \(+1\) on \((e_1,e_2)\)), with \(\mathsf F=0\). The horizontal lifts \(\mathbb D_a=e_a-\omega_a\xi\) satisfy exactly \([\mathbb D_1,\mathbb D_2]=-\cot\theta\,\mathbb D_2-\xi\) and \([\lambda\xi,\mathbb D_a]=-(\mathbb D_a\lambda)\xi\) for every real \(\lambda\) on the base: the vertical part of \([\mathbb D_1,\mathbb D_2]\) alone is \(-\csc^2\theta\,\xi\neq0\), so the commutator of two first-order operators is not itself first-order when the curvature is nonzero, and the zeroth-order slot \(\tfrac12\mathsf R_{ab}{}^{cd}\mathcal S_{cd}\) of the class relation is not optional. At finite \(N\) the derivation part of the same structure is carried by matrices: with spin-\(j\) generators \(J_i\), \(N=2j+1\), radius-one coordinates \(X_i=J_i/\sqrt{j(j+1)}\), so that \([X_i,X_j]=\mathrm i\hbar_{\mathrm{eff}}\varepsilon_{ijk}X_k\) with \(\hbar_{\mathrm{eff}}=1/\sqrt{j(j+1)}\), the inner derivations \(\mathcal L_a=\hbar_{\mathrm{eff}}^{-1}\operatorname{ad}_{X_a}\) obey the Leibniz rule and close the rotation algebra exactly, \([\mathcal L_i,\mathcal L_j]=\mathrm i\varepsilon_{ijk}\mathcal L_k\) and \(\mathcal L_i(X_j)=\mathrm i\varepsilon_{ijk}X_k\), for every \(N\); moving coefficient functions across the noncommutative product errs from the Poisson bracket at order \(O(\hbar_{\mathrm{eff}})\), and the frame redundancy \(\sum_i x_i\rho_i=0\) of the sphere frame is violated at the same order. The ghost operator \(\sum_i\operatorname{ad}_{X_i}^2/\hbar_{\mathrm{eff}}^2\), with the Euclidean contraction, has, on \(\operatorname{End}(\mathbb C^N)\), the spectrum \(\{l(l+1):0\le l\le N-1\}\) with multiplicity \(2l+1\) exactly, so it reproduces the Laplace--Beltrami spectrum of the sphere up to the removal of the modes \(l>N-1\). This is the finite-size regularization of curved-geometry matrix configurations of \cite{HattoriSekoTsuchiya2026}, read on the class of this section. The toy is compact in base and fibre, Abelian in fibre, torsion-free and two-dimensional: it retains neither \(\mathrm{SO}(3,1)\) nor the noncompact fibre nor the \((7,3)\) kinetic signature nor the selection of the class by the matrix equation, and it discharges neither Assumption~\ref{ass:frame-lock} nor Assumption~\ref{ass:nondeg} nor Assumption~\ref{ass:local-lorentz}. Against the criterion of Chapter~\ref{ch:agenda} this is a conditional sub-lemma on a compact toy, and the status recorded for Problem~D above is unchanged.
+On the model space of the class above, take the base to be the unit two-sphere with coframe \(\theta^1=\mathrm d\theta\), \(\theta^2=\sin\theta\,\mathrm d\varphi\), orthonormal frame \(e_1=\partial_\theta\), \(e_2=(\sin\theta)^{-1}\partial_\varphi\), and the circle group as structure group, with the Levi-Civita connection \(\omega^{12}=-\cos\theta\,\mathrm d\varphi\). The class data of this connection are \(\mathsf T_{12}{}^2=\cot\theta\), from \([e_1,e_2]=-\cot\theta\,e_2\), and \(\mathsf R_{12}{}^{12}=-1\) with \(\mathcal S_{12}\) the fundamental vertical field \(\xi\) (the curvature two-form \(\mathrm d\omega^{12}\) evaluates to \(+1\) on \((e_1,e_2)\)), with \(\mathsf F=0\). The horizontal lifts \(\mathbb D_a=e_a-\omega_a\xi\) satisfy exactly \([\mathbb D_1,\mathbb D_2]=-\cot\theta\,\mathbb D_2-\xi\) and \([\lambda\xi,\mathbb D_a]=-(\mathbb D_a\lambda)\xi\) for every real \(\lambda\) on the base: in the coordinates the \(\xi\)-component of \([\mathbb D_1,\mathbb D_2]\) is \(-\csc^2\theta\), of which \(-\cot^2\theta\) is carried by \(-\cot\theta\,\mathbb D_2\), and the remainder \(-\xi\neq0\) is vertical while the \(\mathbb D_a\) are horizontal, so the commutator of two horizontal lifts is not a combination of the \(\mathbb D_a\) with coefficients in \(\mathcal A\) when the curvature is nonzero, and the slot \(\tfrac12\mathsf R_{ab}{}^{cd}\mathcal S_{cd}\) of the class relation, a vertical derivation of first order and not an operator of order zero, is not optional. At finite \(N\) the derivation part of the same structure is carried by matrices: with spin-\(j\) generators \(J_i\), \(N=2j+1\), radius-one coordinates \(X_i=J_i/\sqrt{j(j+1)}\), so that \([X_i,X_j]=\mathrm i\hbar_{\mathrm{eff}}\varepsilon_{ijk}X_k\) with \(\hbar_{\mathrm{eff}}=1/\sqrt{j(j+1)}\), the inner derivations \(\mathcal L_a=\hbar_{\mathrm{eff}}^{-1}\operatorname{ad}_{X_a}\) obey the Leibniz rule and close the rotation algebra exactly, \([\mathcal L_i,\mathcal L_j]=\mathrm i\varepsilon_{ijk}\mathcal L_k\) and \(\mathcal L_i(X_j)=\mathrm i\varepsilon_{ijk}X_k\), for every \(N\); moving coefficient functions across the noncommutative product errs from the Poisson bracket at order \(O(\hbar_{\mathrm{eff}})\), and the frame redundancy \(\sum_i x_i\rho_i=0\) of the sphere frame is violated at the same order. The ghost operator \(\sum_i\operatorname{ad}_{X_i}^2/\hbar_{\mathrm{eff}}^2\), with the Euclidean contraction, has, on \(\operatorname{End}(\mathbb C^N)\), the spectrum \(\{l(l+1):0\le l\le N-1\}\) with multiplicity \(2l+1\) exactly, so it reproduces the Laplace--Beltrami spectrum of the sphere up to the removal of the modes \(l>N-1\). This is the finite-size regularization of curved-geometry matrix configurations of \cite{HattoriSekoTsuchiya2026}, read on the class of this section. The toy is compact in base and fibre, Abelian in fibre, torsion-free and two-dimensional: it retains neither \(\mathrm{SO}(3,1)\) nor the noncompact fibre nor the \((7,3)\) kinetic signature nor the selection of the class by the matrix equation, and it discharges neither Assumption~\ref{ass:frame-lock} nor Assumption~\ref{ass:nondeg} nor Assumption~\ref{ass:local-lorentz}. Against the criterion of Chapter~\ref{ch:agenda} this is a conditional sub-lemma on a compact toy, and the status recorded for Problem~D above is unchanged.
 
 \paragraph{The locked frame as a gauge-invariant composite.}
 Elitzur's theorem \cite{Elitzur1975} rules out a nonzero expectation value of a gauge-variant local field for a compact structure group, and Fradkin and Shenker \cite{FradkinShenker1979} showed that the Higgs and confinement regimes of such theories are analytically connected without any local order parameter. Both statements are established for compact gauge groups on the lattice; their extension to the noncompact frame group is not established. The expectation value of Equation~\eqref{eq:VEV} is gauge-covariant under Equation~\eqref{eq:Phi-transform}, so on the gauge-invariant reading adopted here the locking of Assumption~\ref{ass:frame-lock} is to be represented not by the nonzero expectation value itself but by composites that are bilocal in the base, in the spirit of the bilocal fields of \cite{HoKawaiSteinacker2025}, with parallel transporters built from the connection of the class above relating the two points, and the composite metric of Equation~\eqref{eq:g-from-e} is invariant under tangent-space rotations. On this reading Assumption~\ref{ass:nondeg} becomes a non-degeneracy statement about the two-point composite rather than a consequence of a broken symmetry, and the locking is recorded as a complementarity of regimes rather than a local spontaneous breaking. The construction presupposes the connection content that the closure of Problem~D1 in Chapter~\ref{ch:agenda} requires to be specified, and is recorded as a mechanism whose selection by the matrix dynamics is open, with no change to the status of Problem~D above.

@@ -39,10 +39,17 @@ and, in a gauge where the conformal piece is held fixed by the
 fixed-volume constraint of Assumption~\ref{ass:EE}, through
 \(T_{\mu\nu}\) alone. The modular side,
 \(\delta\langle T_{\mu\nu}^{\mathrm{op}}\rangle\), is the metric
-stress of the quadratic tensor action. If that action contains a
-mass term, the modular side contains a piece proportional to
-\(m_T^2 T_{\mu\nu}\). The geometric side does not. Compatibility for
-arbitrary compactly supported \(T_{\mu\nu}\) forces \(m_T^2=0\).
+stress of the quadratic tensor action, read through
+\(h_{\mu\nu}=cT_{\mu\nu}\) as in Section~\ref{sec:ch7-stress}. If
+that action contains a mass term, the modular side contains a piece
+proportional to
+\(m_T^2 T_{\mu\nu}\). The geometric side does not. If the
+Einstein-operator terms of the two sides cancel, compatibility for
+arbitrary compactly supported \(T_{\mu\nu}\) forces \(m_T^2=0\). For
+the metric stress they do not cancel; the cancellation is the
+normalisation~\eqref{eq:Top-norm} posited in Theorem~\ref{thm:mT}.
+For variations that solve~\eqref{eq:FP-eom} near the diamond no
+normalisation is needed (Proposition~\ref{prop:mT-onshell}).
 
 That is the argument. The rest of the chapter writes it so that each
 step can be rejected independently.
@@ -140,24 +147,33 @@ is not established here for the NAMCG tensor block.
 
 The operator \(T_{\mu\nu}^{\mathrm{op}}\) in
 Proposition~\ref{prop:ward} is defined by the same rule
-as~\eqref{eq:T-def}, applied to the full Fierz--Pauli action treated
-as a matter action on the background metric that defines the diamond.
-The following relation holds for that full theory; it is not
-established here for the NAMCG tensor block. To first order about
-Minkowski spacetime, evaluated on the full-theory constraint surface,
+as~\eqref{eq:T-def}. For the tensor block that rule has two readings.
+Applied to the full Fierz--Pauli action treated as a matter action on
+the background metric that defines the diamond, with \(T_{\mu\nu}\)
+held fixed, it gives a stress quadratic in \(T_{\mu\nu}\), as for the
+tensor stress of Chapter~\ref{ch:conservation}; its first-order
+variation about \(T_{\mu\nu}=0\) vanishes. Applied to the block through
+the metric perturbation \(h_{\mu\nu}=cT_{\mu\nu}\) of
+Section~\ref{sec:ch7-area}, it gives \(2/c\) times the Euler--Lagrange
+expression of the full Fierz--Pauli action at vanishing trace, the
+left-hand side of~\eqref{eq:FP-eom}. The first-order response
 \begin{equation}
   \label{eq:Top-FP}
   \delta\langle T_{\mu\nu}^{\mathrm{op}}\rangle
   =\mathcal{E}_{\mu\nu}[T]-m_T^2 T_{\mu\nu}
-   +\partial^\rho\Sigma_{\rho\mu\nu},
+   +\partial^\rho\Sigma_{\rho\mu\nu}
 \end{equation}
-where \(\Sigma_{\rho\mu\nu}\) is a total-derivative superpotential
-coming from the fact that the canonical and metric stress tensors
-differ by an improvement. On a diamond the superpotential
-contributes only at the edge \(\mathcal{B}\). That edge contribution
-is absorbed into the area term of the first law, which is already
-present in~\eqref{eq:ward}. What remains in the bulk integral is
-the improved stress
+is therefore not a consequence of~\eqref{eq:T-def} for the full
+theory, except for \(\Sigma_{\rho\mu\nu}=0\) in the second reading
+with \(c=2\). It is a posited form: the Euler--Lagrange expression with unit
+coefficient, plus the divergence of a superpotential
+\(\Sigma_{\rho\mu\nu}\) that is linear in \(\partial T\), antisymmetric
+in \((\rho,\mu)\) and has a symmetric divergence. On traceless
+\(T_{\mu\nu}\) that divergence is a constant multiple of
+\(\mathcal{E}_{\mu\nu}[T]\) (Section~\ref{sec:status-B}). It is not
+confined to the edge \(\mathcal{B}\), where \(\xi^\nu\) vanishes; it
+changes the coefficient of \(\mathcal{E}_{\mu\nu}[T]\) relative to that
+of \(m_T^2T_{\mu\nu}\). The case \(\Sigma_{\rho\mu\nu}=0\) is the bulk response
 \begin{equation}
   \label{eq:Top-improved}
   \delta\langle T_{\mu\nu}^{\mathrm{op}}\rangle_{\mathrm{bulk}}
@@ -179,42 +195,65 @@ metric perturbation \(h_{\mu\nu}=T_{\mu\nu}\) changes that area by
    +O(\ell^3\|T\|,\ell\|T\|^2),
 \end{equation}
 where \(\sigma^{\mu\nu}\) is the induced metric on \(\mathcal{B}\).
-Jacobson's geometric identity converts the same variation, after
-integration against the conformal Killing vector and use of the
-fixed-volume constraint, into
+At fixed volume the same variation is given by the display that
+follows~\eqref{eq:ball-moment}, whose leading term is proportional to
+\(\delta G_{\mu\nu}(p)u^\mu u^\nu\). For a variation supported on the
+tensor block, \(\delta\psi=0\) and \(h_{\mu\nu}=c\,T_{\mu\nu}\), where
+the constant \(c\) normalises \(T_{\mu\nu}\) relative to the metric
+(\(c=1\) in~\eqref{eq:h-is-T}). On traceless tensors the linearized
+Einstein tensor is
+\(\delta G_{\mu\nu}=-\tfrac{c}{2}\,\mathcal{E}_{\mu\nu}[T]\), so
+\eqref{eq:ball-moment} gives
 \begin{equation}
   \label{eq:deltaA-G}
   \frac{\kappa}{8\pi\Geff}\,\delta A
   =
-  -\int_{\Sigma\cap D}
+  \frac{c}{16\pi\Geff}
+  \int_{\Sigma\cap D}
    \mathrm{d}\Sigma^\mu\,\xi^\nu
    \,\mathcal{E}_{\mu\nu}[T]
-   +O(\ell^3).
+   +O(\ell^6).
 \end{equation}
 The right-hand side contains the Einstein operator and does
 \emph{not} contain \(m_T\). The area of an emergent 2-surface knows
 about the metric perturbation. It does not know about a potential
 term in the fluctuation action.
 
-Equation~\eqref{eq:deltaA-G} is imported from the geometry of small
-diamonds, not re-derived here. Its hypotheses are: Riemann normal
-coordinates to the order kept in~\eqref{eq:RNC}, fixed volume, and
-the identification of the area prefactor with \(\Geff\). The latter
+Equation~\eqref{eq:deltaA-G} is geometry of small diamonds, with the
+leading term of~\cite{Jacobson2016}; it is derived here only for
+first-order variations about Minkowski spacetime. Its hypotheses are:
+Riemann normal coordinates of a smooth metric, with leading
+terms~\eqref{eq:RNC}, fixed volume, the normalisation \(c\), and the
+identification of the area prefactor with \(\Geff\). The latter
 remains conditional on the specified sector calculation in Problem~F;
-Chapter~8 gives only the truncated heat-kernel identity.
+Chapter~8 gives only the truncated heat-kernel identity. The sign and
+the coefficient \(c/(16\pi\Geff)\) are fixed by the geometry once
+\(c\) is given.
 
 \section{Substitution into the Ward identity}
 \label{sec:ch7-substitution}
 
-Insert~\eqref{eq:Top-improved} and~\eqref{eq:deltaA-G} into
-\eqref{eq:ward}. The Einstein-operator terms cancel, and what
-remains is
+Write the bulk stress response in~\eqref{eq:ward} as
+\(\lambda(\mathcal{E}_{\mu\nu}[T]-m_T^2T_{\mu\nu})\), where the
+constant \(\lambda\) depends on the definition of
+\(T_{\mu\nu}^{\mathrm{op}}\) and on the normalisation of
+\(T_{\mu\nu}\); \eqref{eq:Top-improved} is the case \(\lambda=1\).
+Inserted with~\eqref{eq:deltaA-G} into~\eqref{eq:ward}, this response
+gives the coefficient \(\lambda+c/(16\pi\Geff)\) of
+\(\mathcal{E}_{\mu\nu}[T]\). The Einstein-operator terms therefore
+cancel if and only if
+\begin{equation}
+  \label{eq:Top-norm}
+  \lambda=-\frac{c}{16\pi\Geff}.
+\end{equation}
+For \(\lambda=1\) and \(c>0\) they add. With~\eqref{eq:Top-norm},
+what remains, divided by \(-c/(16\pi\Geff)\), is
 \begin{equation}
   \label{eq:mass-identity}
   \int_{\Sigma\cap D}
   \mathrm{d}\Sigma^\mu\,\xi^\nu
   \bigl(-m_T^2 T_{\mu\nu}\bigr)
-  +O(\ell^3)
+  +O(\ell^6)
   =0.
 \end{equation}
 The conformal Killing vector \(\xi^\nu\) of a small diamond is
@@ -258,15 +297,26 @@ expression in Riemann normal coordinates is
 \end{lemma}
 
 \begin{proof}
-  Suppose \(m_T^2 T_{\mu\nu}\) is not identically zero. Then there
-  is an event \(x_0\) and a pair of indices at which the tensor
-  is nonzero. Choose a diamond centered at \(x_0\) with \(\ell\)
-  small enough that \(T_{\mu\nu}\) does not change sign in the
-  relevant component on \(\Sigma\cap D\), and choose the time
-  orientation so that \(\xi^\nu\) has a nonvanishing contraction
-  with that component. The integrand of~\eqref{eq:mass-identity} is
-  then of definite sign on a set of positive measure, and the
-  \(O(\ell^3)\) remainder cannot cancel it as \(\ell\to 0\).
+  Suppose \(m_T^2 T_{\mu\nu}\) is not identically zero, and let
+  \(x_0\) be an event at which it is nonzero. A symmetric tensor
+  whose contraction with every unit timelike vector vanishes is
+  zero, so there is a unit timelike \(u^\mu\) with
+  \(m_T^2T_{\mu\nu}(x_0)u^\mu u^\nu\neq0\). For diamonds centered at
+  \(x_0\) with axis \(u^\mu\), Equation~\eqref{eq:ball-moment} gives
+  the left-hand side of~\eqref{eq:mass-identity} as
+  \[
+    -\frac{4\pi\kappa}{15}\,\ell^4\,m_T^2T_{\mu\nu}(x_0)u^\mu u^\nu
+    +O(\ell^6).
+  \]
+  Dividing by \(\ell^4\) and letting \(\ell\to 0\) contradicts
+  \eqref{eq:mass-identity}. If the left-hand side carries in addition
+  a term independent of the axis, as for the scalar term conjectured
+  for non-conformal matter in Section~\ref{sec:ch6-first-law}, while
+  the other terms keep an \(O(\ell^6)\) remainder, the difference of~\eqref{eq:mass-identity} for two axes at \(x_0\)
+  removes it, and the same limit shows that
+  \(m_T^2T_{\mu\nu}(x_0)u^\mu u^\nu\) does not depend on \(u^\mu\).
+  Then \(m_T^2T_{\mu\nu}(x_0)\) is a multiple of \(\eta_{\mu\nu}\),
+  which is zero because \(T_{\mu\nu}\) is traceless.
 \end{proof}
 
 \section{The vanishing theorem}
@@ -287,7 +337,9 @@ expression in Riemann normal coordinates is
     \item the Fierz--Pauli quadratic action~\eqref{eq:FP} as the
           two-derivative tensor block;
     \item the geometric identity~\eqref{eq:deltaA-G} for small
-          diamonds.
+          diamonds, and, in place of the rule~\eqref{eq:T-def}, the
+          normalisation~\eqref{eq:Top-norm} of the stress response
+          in~\eqref{eq:ward}.
   \end{enumerate}
   Then \(m_T^2=0\) throughout the condensed phase. The quadratic
   tensor action reduces to the linearized Einstein--Hilbert action
@@ -316,19 +368,115 @@ expression in Riemann normal coordinates is
   Hypothesis~4 is the physical input of NAMCG. Hypothesis~5 excludes
   non-Fierz--Pauli two-derivative structures and higher-derivative
   quadratic terms; the latter return in Chapter~9. Hypothesis~6
-  borrows a geometric identity used in Jacobson's argument. The cancellation of the Einstein-operator terms
-in~\eqref{eq:mass-identity} also uses that the coefficient of
-\(\mathcal E_{\mu\nu}\) in the stress response~\eqref{eq:Top-improved}
-equals the coefficient of \(\mathcal E_{\mu\nu}\) in the area
-term~\eqref{eq:deltaA-G}. This equality is part of the content of
-Hypotheses~5 and~6 as written; it is not supplied by Hypothesis~4 or by the
-identification of the area prefactor with \(\Geff\)
-(Section~\ref{sec:status-B}). The
+  has two parts. The identity~\eqref{eq:deltaA-G} is the geometry of
+  Jacobson's argument. The normalisation~\eqref{eq:Top-norm}, on which
+  the cancellation of the Einstein-operator terms
+  before~\eqref{eq:mass-identity} rests, is posited. The
+  rule~\eqref{eq:T-def}, applied to the block through
+  \(h_{\mu\nu}=cT_{\mu\nu}\), gives \(\lambda=2/c\), for which the two
+  terms add; Hypothesis~6 therefore replaces that rule, used for
+  \(T_{\mu\nu}^{\mathrm{op}}\) in Proposition~\ref{prop:ward} and
+  Section~\ref{sec:ch7-stress}, by the posited normalisation. The
+  opposite sign, \(\lambda=-2/c\), is the stress that
+  the field equation of the block assigns to its sources when its
+  action is read as the gravitational action. It
+  satisfies~\eqref{eq:Top-norm} if and only if \(c^2=32\pi\Geff\), that
+  is, if the Newton constant \(c^2/32\pi\) of the linearized Einstein
+  form of the block equals \(\Geff\) (Section~\ref{sec:status-B}).
+  Neither this sign nor this coefficient is supplied by Hypothesis~4 or
+  by the identification of the area prefactor with \(\Geff\). The
   theorem is therefore a compatibility statement: a Fierz--Pauli
-  tensor block cannot sit in an entanglement-stationary condensate
-  unless it is massless. It is not a derivation of
+  tensor block whose stress response is normalised
+  by~\eqref{eq:Top-norm} cannot sit in an entanglement-stationary
+  condensate unless it is massless. It is not a derivation of
   Assumption~\ref{ass:EE} from the path integral.
 \end{remark}
+
+\begin{proposition}[On-shell form of Theorem~\ref{thm:mT}]
+  \label{prop:mT-onshell}
+  Assume Hypotheses~1--3 and~5 of Theorem~\ref{thm:mT} and the
+  identity~\eqref{eq:deltaA-G} with \(c\neq0\), but neither the
+  normalisation~\eqref{eq:Top-norm} nor~\eqref{eq:ward} for all allowed
+  variations. Let the bulk stress response in~\eqref{eq:ward} be
+  \(\lambda(\mathcal{E}_{\mu\nu}[T]-m_T^2T_{\mu\nu})\), up to a multiple
+  of \(\eta_{\mu\nu}\), for some constant \(\lambda\), which may be
+  zero. Let \(T_{\mu\nu}\) be an allowed tensor variation that
+  solves~\eqref{eq:FP-eom}, or its traceless projection, on a
+  neighbourhood \(N\) of an event \(p\), with \(T_{\mu\nu}(p)\neq0\).
+  If~\eqref{eq:ward} holds for this variation on every small diamond
+  centred at \(p\), up to its \(O(\ell^6)\) remainder and a term
+  independent of the axis, then \(m_T^2=0\). Such a variation exists
+  for every real value of \(m_T^2\).
+\end{proposition}
+
+\begin{proof}
+  On \(N\) the tensor \(\mathcal{E}_{\mu\nu}[T]-m_T^2T_{\mu\nu}\) is a
+  multiple of \(\eta_{\mu\nu}\), so for every \(\lambda\) the stress
+  response is a multiple of \(\eta_{\mu\nu}\) there. By~\eqref{eq:ball-moment}
+  a term \(f\eta_{\mu\nu}\) contributes
+  \(-\tfrac{4\pi\kappa}{15}\ell^4f(p)+O(\ell^6)\), which does not depend
+  on the axis \(u^\mu\). With~\eqref{eq:deltaA-G}
+  and~\eqref{eq:ball-moment}, \eqref{eq:ward} for diamonds centred at
+  \(p\) inside \(N\) reads
+  \[
+    \frac{c}{16\pi\Geff}\,\frac{4\pi\kappa}{15}\,\ell^4\,
+    \mathcal{E}_{\mu\nu}[T](p)\,u^\mu u^\nu
+    +s(p,\ell)
+    =O(\ell^6),
+  \]
+  with \(s\) independent of \(u^\mu\). The difference for two axes,
+  divided by \(\ell^4\), gives in the limit \(\ell\to0\) that
+  \(\mathcal{E}_{\mu\nu}[T](p)u^\mu u^\nu\) does not depend on
+  \(u^\mu\), so \(\mathcal{E}_{\mu\nu}[T](p)=a\,\eta_{\mu\nu}\) for some
+  \(a\), as in the proof of Lemma~\ref{lem:point}. On \(N\) the tensor
+  \(\mathcal{E}_{\mu\nu}[T]-m_T^2T_{\mu\nu}\) is a multiple of
+  \(\eta_{\mu\nu}\), so \(m_T^2T_{\mu\nu}(p)=b\,\eta_{\mu\nu}\) for some
+  \(b\). Its trace gives \(b=0\), because \(T_{\mu\nu}\) is traceless.
+  Hence \(m_T^2T_{\mu\nu}(p)=0\), and \(T_{\mu\nu}(p)\neq0\) gives
+  \(m_T^2=0\).
+
+  For existence, take a nonzero real \(k^\mu\) with
+  \(k_\mu k^\mu=-m_T^2\) and a nonzero real constant symmetric
+  \(\epsilon_{\mu\nu}\) with \(\epsilon^\mu{}_\mu=0\) and
+  \(k^\mu\epsilon_{\mu\nu}=0\); after a rotation \(k^\mu\) lies in the
+  \((t,z)\)-plane, and \(\epsilon_{12}=\epsilon_{21}=1\), all other
+  components zero, is such a tensor. Then
+  \(T^0_{\mu\nu}=\epsilon_{\mu\nu}\cos(k\cdot x)\) has
+  \(\partial^\mu T^0_{\mu\nu}=0\) and
+  \(\mathcal{E}_{\mu\nu}[T^0]=\square T^0_{\mu\nu}\), which equals
+  \(m_T^2T^0_{\mu\nu}\),
+  so it solves~\eqref{eq:FP-eom} and its traceless projection, and
+  \(T^0_{\mu\nu}(0)=\epsilon_{\mu\nu}\). Let \(\chi\) be smooth with
+  compact support and equal to one on a neighbourhood of \(p=0\). Then
+  \(\chi T^0_{\mu\nu}\) is allowed by Lemma~\ref{lem:arbitrary} and has
+  the stated properties.
+\end{proof}
+
+The proof uses the stress response only on a solution, where it
+vanishes up to a multiple of \(\eta_{\mu\nu}\) for every \(\lambda\);
+this is why neither~\eqref{eq:Top-norm} nor the coefficient \(\lambda\)
+enters. For \(m_T=0\) a transverse traceless variation, for which
+\(\mathcal{E}_{\mu\nu}[T]=0\) near \(p\), meets the conditions placed
+on the variation, \eqref{eq:ward} included; for \(m_T\neq0\) no
+variation meets them. The variation
+\(\chi T^0_{\mu\nu}\) of the proof has \(\partial^\mu T^0_{\mu\nu}=0\)
+near \(p\), so the proof uses neither the Fierz--Pauli constraints
+nor the five-polarization count,
+which are not established for the NAMCG tensor block. A local
+Lorentz-covariant bilinear coupling of a traceless symmetric tensor to
+a scalar or a vector sources that field only through
+\(\partial^\mu T_{\mu\nu}\), so near \(p\) that variation sources
+neither \(\psi\) nor \(A_\mu\); a coupling to \(\omega_\mu\) is
+excluded only by the gauge fixing in the proof of
+Lemma~\ref{lem:arbitrary}. If the dynamics of the block near the diamond is the quadratic
+action~\eqref{eq:FP}, expectation values of the block in a state solve
+the traceless projection of~\eqref{eq:FP-eom} there, so first-order
+variations of the state give variations of the kind used here;
+Definition~\ref{def:allowed} does not impose this restriction. Proposition~\ref{prop:mT-onshell}
+does not derive that Assumption~\ref{ass:EE} applies to such
+variations, or the first law with an \(O(\ell^6)\) remainder for the
+non-conformal tensor block, and Problem~B
+(Section~\ref{sec:status-B}) remains open.
 
 \section{Two transverse-traceless polarizations}
 \label{sec:ch7-TT}
@@ -438,11 +586,14 @@ falsifier, not as a detail.
     Insert~\eqref{eq:TT-wave} into~\eqref{eq:einstein-op} and
     recover \(k^2=0\).
   \item \textbf{Sign in the Ward identity.}
-    Track the sign from~\eqref{eq:Top-improved} through
-    \eqref{eq:deltaA-G} to~\eqref{eq:mass-identity}. A sign error
-    here would force \(m_T^2=0\) by the same logic but would
-    mismatch the Einstein equation in Chapter~11. Fix the sign
-    against Jacobson's first law for ordinary matter.
+    Derive~\eqref{eq:deltaA-G} from the fixed-volume area variation of
+    Section~\ref{sec:ch6-first-law} and~\eqref{eq:ball-moment}. Check
+    that for ordinary matter the same signs in~\eqref{eq:ward} give
+    \(\delta G_{\mu\nu}=8\pi\Geff\,\delta\langle T_{\mu\nu}\rangle\).
+    Show that the rule~\eqref{eq:T-def} applied through
+    \(h_{\mu\nu}=cT_{\mu\nu}\) gives \(\lambda=2/c\), for which the
+    Einstein-operator terms add, and that \(\lambda=-2/c\)
+    satisfies~\eqref{eq:Top-norm} only for \(c^2=32\pi\Geff\).
   \item \textbf{Why compact support.}
     Suppose \(T_{\mu\nu}\) is a plane wave, not compactly supported.
     Where does the proof of Lemma~\ref{lem:point} fail, and how

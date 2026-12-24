@@ -1,0 +1,42 @@
+PRE 6f43d09160d8c32a2de68688978f2a1cd94162cc 1520568 anchor line 3663
+review-r1 Corrected snippet: F1a F1b F2 F3 old/new strings found verbatim (count 1 each)
+r1 contains every replaced snippet and every forbidden phrase: OK
+snippet-check: CLEAN (F1a F1b F2 F3 present verbatim, r1 wording absent; F7 clause present; 7 forbidden phrases absent)
+CTRL-FIRED snippet F2 (r1 wording restored)
+CTRL-FIRED snippet F1a (r1 wording restored)
+CTRL-FIRED snippet F1b (r1 wording restored)
+CTRL-FIRED snippet F3 (r1 wording restored)
+CTRL-FIRED forbidden-phrase x 7
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED html-entity (own guard)
+backslash survival: OK 125 commands
+CTRL-FIRED backslash-survival
+CTRL-FIRED backslash-survival (\rho -> CR)
+quote-check: CLEAN 6 quotes
+CTRL-FIRED quote-check (8pi/15 injected)
+source lines <= 120 B (header exempt): OK
+INS 8f0855bd1a2ca672bbb9d6e94569fb4435da3586 4428 B CRLF 52 bare LF 0 bare CR 0 ASCII True BOM False
+POST 85ed18dc29cb0a38d499d0f9831d4d2f8344acca 1524996 B; anchor now line 3715 ; payload lines 3663 - 3714
+POST independent sha1 85ed18dc29cb0a38d499d0f9831d4d2f8344acca len 1524996

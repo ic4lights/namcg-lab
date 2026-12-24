@@ -1,0 +1,3 @@
+TEETH (I1) Y weight -1/2 residual nonzero: True | (I2) 4R->3R nonzero: True | (I2) without 2 dJ nonzero: True | controls (true weights) zero: True
+  sample tooth residual (I2, 3R): -2*theta1**4 - 52*theta1**3 + 121*theta1**2/2 + 6*theta1 - 351/2
+bad1=0 bad2=0

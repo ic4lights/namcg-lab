@@ -1,0 +1,14 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+83af61009ff99e84158e30d4dd3dbb8699d368fc chapters/appH-microscopic-proofs.tex (1547985 B)
+e134875d6763a715437e8ddef2952e465db67559 bib/namcg.bib (45487 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 633 pages, 4465426 bytes
+probe 'with the Dirac sectors': 1
+probe 'Orbifold values': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS

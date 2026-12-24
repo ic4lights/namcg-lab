@@ -1,0 +1,2 @@
+Q (i in [6,13)): 217 polarization directions; nonzero (I1) 0, nonzero (I2) 0  (103s)
+bad1=0 bad2=0

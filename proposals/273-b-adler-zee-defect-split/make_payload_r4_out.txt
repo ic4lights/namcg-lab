@@ -1,0 +1,65 @@
+PRE appH 79a3a97e6f377cb7890072627b5efd96d2cb9369 1529941 anchor line 3768
+PRE bib  f41cd0c0461d0c7574b3d0dd38da216a6cd87629 44866
+SRC r3 ebd7ac1e185959388c9c27672c9647b9cd0dd863 7912
+review-r3.md sha1 0434af0e5a3d38db5f13659da0aa55e63d8ddbdd 15021
+extracted N2 OLD 146 B -> NEW 259 B  sha1(NEW) 89b2f9ea6f726b4fc9fccd79cfd3ed130a4840eb
+VERBATIM: review N2 NEW present byte-for-byte exactly once; OLD absent; +113 B
+CTRL-FIRED verbatim drift (review snippet altered -> mismatch)
+CTRL-FIRED verbatim drift (payload altered -> mismatch)
+CTRL-FIRED old-resolution (absent OLD refused)
+r3-only wording absent: 1 phrase (CTRL-FIRED on r3)
+r2-only wording still absent: 1 phrase
+r1-only wording still absent: 8 phrases
+gap sign consistent: -Delta is the gap (two sites)
+literal ">" kept: \(n_D>0\)
+SRC r4 1801fb2f30c0702526b58a971a8ec7d453a51ad7 8025
+bib guards: CLEAN
+BCTRL-FIRED bib-non-ascii
+BCTRL-FIRED bib-bare-lf
+BCTRL-FIRED bib-trailing-ws
+BCTRL-FIRED bib-end
+BCTRL-FIRED bib-key
+BCTRL-FIRED bib-brace
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED html-entity (own guard, &gt;)
+backslash survival: OK 232 commands
+CTRL-FIRED backslash-survival
+CTRL-FIRED backslash-survival (\rho -> CR)
+CTRL-FIRED backslash-survival (\neq -> LF)
+quote-check: 11 quotes present and backed
+CTRL-FIRED quote-check (altered output loses its backing)
+CTRL-FIRED quote-check (absent variants)
+PRE   sha1 79a3a97e6f377cb7890072627b5efd96d2cb9369  1529941 B
+INS   sha1 0f3872046591f8a26b2dfd49eff6e2938d56ee04  8115 B  CRLF=89
+POST  sha1 163a735e3a604543311711d5e061d22176ccdb0b  1538056 B
+anchor PRE line 3768, POST line 3857
+payload POST lines 3768-3856
+POST recomputed by slicing: OK 163a735e3a604543311711d5e061d22176ccdb0b 1538056
+BIB INS  sha1 1719093c21aab81f96f7f5134b1c267a08cb94ed 327 B ; BIB POST sha1 2773ecfe179dcf7de3884ed17a9f6cba53962bec 45195 B
+INS CRLF count 89
+EXPECTED (gatekeeper-computed) INS/POST/BIB POST: MATCH
+labels referenced: ass:EE, eq:first-law (exist: checked by kit label guard)
+DONE

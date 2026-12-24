@@ -1,0 +1,108 @@
+\paragraph{The trace-norm estimates for the curved closed boundary (derivation within the class; not closure).}
+The estimates used in the preceding paragraph are the following. In units with \(s=1\) the surface is
+\(\Sigma/\sqrt s\), with curvature \(\varepsilon=\kappa\sqrt s\), area \(A_G/s\) and tube radius \(\delta/\sqrt s\); the
+coefficients of \(W\) are at most \(\varepsilon\lvert u\rvert/(1-\kappa\delta)\) on the tangential derivatives and of order
+\(s\lvert\nabla\mathfrak k\rvert\lvert u\rvert\) in order zero. Let \(K\) be \(K_{\mathrm{prod}}+\tau\chi W\),
+\(0\le\tau\le1\), for a twist \(a\), \(\lvert a\rvert<\tfrac12\), or the extension of the preceding paragraph, and
+\(A=\mathrm iK\).
+
+\emph{Constants.} The principal symbol of \(K\) is \(\gamma\cdot(\xi_N,(1+\tau M)\xi_T)\), with
+\(M=u^2\mathfrak k(1-u^2\mathfrak k)^{-1}\), and \(\lvert\gamma\cdot\eta\rvert=\lvert\eta\rvert\), so \(K\) propagates with
+speed at most \(v=1/(1-\kappa\delta)\) in the product metric. With \(\alpha=\sqrt2\,\kappa\delta/(1-\kappa\delta)<1\) and
+\(C_0\) the constant of the relative bound, \(\lVert(1-K_{\mathrm{prod}})w\rVert\le b\lVert(1-K)w\rVert\) with
+\(b=(1+C_0)/(1-\alpha)\). Hence \(1-K^2\ge b^{-2}(1-K_{\mathrm{prod}}^2)\) as forms on the common domain, and
+\((1-K^2)^{-1}\le b^2(1-K_{\mathrm{prod}}^2)^{-1}\).
+
+\emph{Local trace ideals.} On a two-component block of the normal plane, with \(z=\lvert u\rvert^2/2t\), the diagonal of
+\(e^{tK_N^2}\) is at most \((4\pi t)^{-1}(2+c_Ez^{-\lvert a\rvert})\). The regular Bessel orders give at most the free
+value, by the diamagnetic inequality, and the reversed order adds
+\(\tfrac2\pi\sin(\pi\lvert a\rvert)\,e^{-z}K_{\lvert a\rvert}(z)\le c_Ez^{-\lvert a\rvert}\), with
+\(c_E=\max_{0\le x\le1/2}2^x/\Gamma(1-x)<1.005\). For \(\varphi\) supported in a cell of unit size, the inequality above,
+the Araki--Lieb--Thirring inequality and the product heat kernel give
+\[
+  \lVert\varphi(1-K)^{-1}\rVert_6^6\le b^6\int\varphi^6(x)\,\frac12\int_0^\infty t^2e^{-t}
+  \operatorname{tr}e^{tK_{\mathrm{prod}}^2}(x,x)\,\mathrm dt\,\mathrm dx=:m_*^6 .
+\]
+This is finite and uniform in \(\lvert a\rvert\le\tfrac12\), in \(\tau\) and in \(s\le s_0\), given a bound on the heat
+kernel of \(\Sigma/\sqrt s\) that is uniform in \(s\); on a sphere of radius \(\rho\), \(4\pi t\,k_t\le3(1+t/\rho^2)\).
+For the operator of the preceding paragraph the same holds with a factor from a quadratic partition of unity
+\(\sum_i\zeta_i^2=1\), since \(\sum_i\lVert K\zeta_iw\rVert^2=\lVert Kw\rVert^2+\sum_i\lVert c(\mathrm d\zeta_i)w\rVert^2\),
+and with the flat bound away from \(\Sigma\). Commuting cut-offs through the resolvent,
+\([(1-K)^{-1},\varphi]=(1-K)^{-1}c(\mathrm d\varphi)(1-K)^{-1}\), gives
+\(\lVert\varphi(1-K)^{-3}\rVert_2\le(1+vL)^2m_*^3\) for nested cut-offs with gradients at most \(L\).
+
+\emph{Localisation.} Write \(f(A)=(2\pi)^{-1}\int\hat f(t)e^{\mathrm itA}\,\mathrm dt\) for
+\(f(\lambda)=\lambda^je^{-\theta\lambda^2}\), \(j\le2\), \(\theta\le1\), and let \(f_R\) have \(\hat f\) cut off smoothly
+at \(\lvert t\rvert=R\ge1\). Suppose \(K_1\) and \(K_2\) agree up to a local unitary \(\Phi\), a gauge phase or the map
+of the Fermi tube, on the \(vR\)-neighbourhood of the supports of \(\varphi\) and \(\varphi'\). By finite propagation
+speed the parts \(f_R\) then agree, and
+\[
+  \lVert\varphi[f(A_1)\Phi-\Phi f(A_2)]\varphi'\rVert_1
+  \le2(1+vL)^4m_*^6\,C_{j,\theta}(1+R)^{12+j}e^{-R^2/16\theta},
+\]
+where \(\sup_\lambda(1+\lambda^2)^6\lvert f-f_R\rvert\le C_{j,\theta}(1+R)^{12+j}e^{-R^2/16\theta}\) follows from the
+\(L^1\) norms of the derivatives of the cut transform up to order \(12\), and \(m_*\) is the larger of the two
+constants. Summed over cells, this replaces the
+operator of the preceding paragraph by the tube operator up to \(O(s^{-1}e^{-\delta^2/Cs})\). On a cell at distance
+\(d\) from \(\Sigma\) it identifies the copy with holonomy with the copy without, through the gauge phase, up to
+\(O(e^{-cd^2})\).
+
+\emph{Insertions.} Let \(B\) be bounded relative to \(K\) on each cell \(Q\), with weight \(w_B(Q)\):
+\[
+  \lVert\varphi_QBw\rVert\le w_B(Q)\bigl(\lVert K\tilde\varphi_Qw\rVert+\lVert\tilde\varphi_Qw\rVert\bigr),
+\]
+where \(\tilde\varphi_Q=1\) near the support of \(\varphi_Q\). This covers the tangential terms of \(W\) and \(\hat V\), by the
+Lichnerowicz bound; the normal terms whose coefficients vanish at \(u=0\), by the edge estimate; \(\lambda K_N\) and
+\(\varphi\gamma^1\gamma^2K_N\); and the terms of order zero. Each trace is split over cells and factorised into two
+Hilbert--Schmidt factors \(\varphi_Qe^{\theta K^2}\) and bounded factors. Each insertion is taken together with an
+adjacent heat factor, on the left or, through its adjoint, on the right. A difference \(g(A_\tau)-g(A_0)\) is written as
+\[
+  \frac{\mathrm i}{2\pi}\int\hat g(t)\int_0^te^{\mathrm i(t-\sigma)A_\tau}(A_\tau-A_0)
+  e^{\mathrm i\sigma A_0}\,\mathrm d\sigma\,\mathrm dt ,
+\]
+which holds weakly on the common domain. In each term of first order \(B\) and the insertion are each adjacent to a
+heat factor, so no insertion acts on the range of another, and no time integral is singular.
+With the gauge phases, and with \(F(\lambda)=-\mathrm i\lambda e^{-\lambda^2}\),
+\[
+  \lvert\operatorname{Tr}_{\mathrm{rel}}(BKe^{K^2})\rvert\le C\sum_Qw_B(Q)e^{-cd_Q^2},
+\]
+\[
+  \lvert\operatorname{Tr}_{\mathrm{rel}}(B[F(A_\tau)-F(A_0)])\rvert
+  \le C\tau\sum_{Q,Q'}w_B(Q)w_W(Q')e^{-c(d_Q^2+d(Q,Q')^2)}.
+\]
+Here \(C\) and \(c\) depend only on \(\kappa\delta\), \(C_0\), \(m_*\) and
+the cut-offs, and not on \(a\), \(\tau\), \(s\le s_0\) or \(\delta/\sqrt s\).
+
+\emph{Remainders.} The weights grow at most polynomially in \(d_Q\), and at most \(C(1+d)A_G/s\) cells lie at distance
+between \(d\) and \(d+1\) from \(\Sigma\). The sums are therefore at most \(CA_G/s\) times
+\(\sum_d(1+d)^pe^{-cd^2}\), which does not depend on \(\delta/\sqrt s\). For \(W\) the weights are of order
+\(\varepsilon^2(1+d_Q)^2\) for the even part and \(\varepsilon(1+d_Q)\) for the odd part, whose first order vanishes by
+the reflection \(u\mapsto-u\). For \(T_n\) the derivative in \(\tau\) at \(\tau=0\) and the remainder of second order in
+\(\tau\) are therefore \(O(\kappa^2A_G)+O(\sqrt s)\), the \(O(1)\) of the preceding paragraph.
+For \(\hat V\) the product pairings and the terms of first order in \(W\) are bounded in the same way, the
+dimension-one data and the Taylor remainders of the coefficients carrying a factor \(\sqrt s\) or \(s\); the
+remainder of second order in \(W\) places two insertions next to each other, and these estimates bound it only by
+\(O(s^{-1/2})\).
+These bounds exclude a term in \(s^{-1}\ln s\). Such a term would arise from a relative density decaying like the
+inverse square of the distance from \(\Sigma\), cut off at the tube radius, which the Gaussian factor excludes, or from
+a density not integrable at \(\Sigma\), which does not arise, since no density is integrated pointwise and the bounds
+are uniform as \(\lvert a\rvert\to\tfrac12\). A density of order \(r^{-2\lvert a\rvert-1}\) with a coefficient that does not
+vanish at \(\Sigma\), whose absolute integral grows like \(1/(1-2\lvert a\rvert)\), comes only from a normal derivative
+not of Dirac form. Such a term is not bounded relative to \(K\) on the less singular domain and does not occur here.
+
+\emph{Scale invariance.} The bounds use that the domain condition at each point of \(\Sigma\) is invariant under the
+dilations of the normal plane. The less singular extension keeps the singular function \(r^{-\lvert a\rvert}\) and no
+other, so the rescaled operators carry no length besides \(\varepsilon\) and \(\Sigma/\sqrt s\), and the relative trace
+of the normal plane is exactly \(a^2\) for every \(s\). An extension that fixes a ratio of the coefficients of the two
+singular solutions carries a length \(L\). Its relative trace of the normal plane is then a nonconstant function of
+\(s/L^2\), with a term of order \((s/L^2)^{\lvert a\rvert}\), and the expansion above would contain powers
+\(s^{-1+\lvert a_k\rvert}\) (checked from the phase shift of the critical channel).
+
+These estimates are for the setting of the preceding paragraph. They take as inputs the Araki--Lieb--Thirring
+inequality, the operator monotonicity of the inverse, the diamagnetic inequality and a heat-kernel bound on
+\(\Sigma/\sqrt s\) uniform in \(s\), stated above for the sphere.
+They do not bound the remainder of second order in \(W\) of the first variation by \(O(1)\), and do not treat nonconstant backgrounds
+at finite amplitude, second order in the variation or the terms of order \(s^0\), and do not show that the matrix state
+selects this replica, this pairing or this extension.
+Problem~B remains open and PROGRAMME CONDITIONAL.
+

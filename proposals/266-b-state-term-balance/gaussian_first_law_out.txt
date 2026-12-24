@@ -1,0 +1,5 @@
+G1 Hessian family (beta=2.0): S_D = 2.6572478755; dS/de (finite diff) = 1.31397577e-01; (1/2)Tr(h dGamma) = 1.31397577e-01; rel diff = 1.5e-09
+G1 TOOTH (kernel doubled): rel diff = 1.0e+00
+G2 vacuum reference (mean 0): dS_D/ds = 0.0e+00 (exact 0: Gamma unchanged); dE_D/ds = 0.000000e+00
+G2 coherent reference (mean rbar): dS_D/ds = 0.0e+00 (exact 0: Gamma unchanged); dE_D/ds = -2.342117e+00
+G3 TOOTH squeeze: dS_D/de = 1.472636e-01 (nonzero)

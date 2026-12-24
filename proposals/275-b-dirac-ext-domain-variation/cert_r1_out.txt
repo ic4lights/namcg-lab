@@ -1,0 +1,14 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+70babee6fd28fcf71c0a9a5c120b25894546cc88 chapters/appH-microscopic-proofs.tex (1557940 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 635 pages, 4480525 bytes
+probe 'straightened operator': 2
+probe 'covariant less': 1
+probe 'first order about the frozen model': 3
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS

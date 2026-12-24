@@ -1,0 +1,30 @@
+PASS C1a Clifford {g^a,g^b}=2 delta
+PASS C1b K_N^2 = (d1^2+d2^2) componentwise
+PASS C1c {K_N, K_T} = 0
+PASS C2a K_N Phi = 0 (general a)
+PASS C2b gamma^3 Phi, gamma^4 Phi keep the lower-normal profile
+PASS C2c gamma^1 gamma^2 Phi = -i Phi (normal-spin eigenfunction)
+PASS C3a trace-free shear on Phi has tip order -a-1 = -4/3 (not L^2 in 2D)
+PASS C3b conformal part annihilates Phi
+PASS C3c rotation part annihilates Phi
+PASS C3d general trace-free S gives a nonzero term
+PASS C4a pulled-back principal normal block = identity (all orders)
+PASS C4b delta K = [X, K0] with X = -(S x).grad  (Vhat = 0)
+PASS C4c X maps Phi out of the less singular span: K0(X Phi) has tip order -a-1
+PASS C5a adapted spinor rotation: first-order mixed term becomes c gamma^1 d_3 (harmless)
+PASS C5b the mixed term gamma^3 d_1 on Phi has tip order -a-1 (harmful before the rotation)
+PASS C6a Gamma gamma^a Gamma^-1 = -gamma^a
+PASS C6b Gamma commutes with gamma^1 gamma^2 (keeps the less singular extension)
+PASS C6c Gamma commutes with the even Clifford elements gamma^a gamma^b
+PASS C6d parity table: dimension-one terms odd, K0 and dimension-two terms even
+PASS C7a tr(g^mu g^lam X) = delta^{mu lam} tr X for X in the normal Clifford algebra
+PASS C7b tr(g^i g^lam X) = 0 (i normal, lam tangential)
+PASS C7c tangential moments: int p1^2 e^{-sp^2} = 1/(8 pi s^2), int e^{-sp^2} = 1/(4 pi s)
+PASS C7d tangential block: dT/deps = C_N dA/(4 pi s) (antisymmetric part drops)
+PASS C8a spin lift rotates (g1,g2) as a vector (exact half-angle identity, checked at 7 angles to 1e-40)
+PASS C8b spin lift commutes with gamma^3, gamma^4 and g1g2
+PASS C8c invariant 2-tensor contracted with symmetric trace-free S vanishes
+PASS C8d ... but not with the trace part (tooth)
+PASS T1a the componentwise-regular r^a e^{ia theta} of the same twist is not annihilated by K_N
+PASS T1b power count is not vacuous: zero normal block gives no term
+ALL PASS

@@ -1,0 +1,4 @@
+PRE sha1 85ed18dc29cb0a38d499d0f9831d4d2f8344acca 1524996
+payload sha1 251eca5e2ea5082b38f052bd0785995fdd7c571e 4439 equal to payload_r3_crlf.tex: True
+POST sha1 c1a420e0758fbd852f11d827b71462e728be3045 1529435 equal to appH-spliced-r3.tex: True
+anchor line in POST 3768

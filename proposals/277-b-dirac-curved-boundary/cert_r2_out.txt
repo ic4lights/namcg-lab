@@ -1,0 +1,15 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+c2bc9e9f45bbe4480d0aa74c5e59d8960c5b0ca5 chapters/appH-microscopic-proofs.tex (1567674 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 637 pages, 4496387 bytes
+probe 'are only sketched here': 1
+probe 'pointwise, so for a cut-off': 1
+probe 'are sketched, not written out': 1
+probe 'the relative bound is less than one, and by the Kato': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS

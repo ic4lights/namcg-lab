@@ -1,0 +1,8 @@
+M1 coefficient of l^4: 4*pi*X0/15   expected 4*pi*X0/15: True
+M1 remainder lowest power of l: 6 (must be 6)
+TOOTH weight (l^2-r^2)/l gives 8*pi*X0/15 (must differ from 4pi/15)
+M2 coefficient of l^4 in W - f(p)A: 2*pi*(f00 + f11 + f22)/3   equals (2pi/3) Lap f: True
+M2 lower powers absent: True
+TOOTH (no 1/2 in Hessian term): 4*pi*(f00 + f11 + f22)/3 (must be 4pi/3 Lap f)
+ratio (2pi/3)/(4pi/15) = 5/2
+M3 balance identity holds: True

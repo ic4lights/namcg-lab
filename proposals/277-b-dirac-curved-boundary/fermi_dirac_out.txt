@@ -1,0 +1,23 @@
+PASS F0 Clifford relations
+   spin lift generator signs (p, beta): -1 -1 (the other three sign choices fail: CTRL-FIRED lift)
+PASS F1a frame columns (e_perp, nu, e_t, e_p), det R = 1, spin lift S^{-1} Gamma^A S = R_AB gamma^B
+PASS F1b Jacobian = R diag(1, 1, f_t, f_p) (inverse verified exactly); diag = [1, 1, -b1*u2 + 1, (r*v**4 + 2*r*v**2 + r + 4*u2*v**3 - 4*u2*v)/(v**2 + 1)**2]
+PASS F2 normal block of L' is exactly gamma^1 d_u1 + gamma^2 d_u2 (u-independent, no shear)
+PASS F3 C^t = gamma^3/(1 - u2 k_t), C^p = gamma^4/(rho(1 - u2 k_p)), J = (1 - u2 k_t)(1 - u2 k_p); k_t = beta', k_p = sin(beta)/rho
+PASS F4 L' formally skew on L^2(rho dt dp du1 du2) (exact)
+order-zero part of L' in the Clifford basis (0..3 = gamma^1..4):
+    (2,) (-b1*u2*v**4 + 6*b1*u2*v**2 - b1*u2 + b2*r*u2*v**4 + 2*b2*r*u2*v**2 + b2*r*u2 + v**4 - 6*v**2 + 1)/(2*r*(v**2 + 1)**2*(b1*u2 - 1)**2)
+PASS F5 no gamma^2 (mean-curvature) term; only odd Clifford degree
+PASS F6 L' independent of u1; W has no normal derivative; all coefficients of W vanish at u2 = 0
+PASS F9 B = sum_tangential C^m(u) (omega^int_m - (1/2) d_m ln J), omega^int u-independent; the extrinsic spin
+        connection cancels -(1/2) gamma^2 d_u2 ln J exactly; so W = gamma^a[(1-u2 k)^{-1} - 1] nabla - (1/2) gamma^a (1-u2 k)^{-1} d ln J
+   order-zero part of W: {(2,): u2*(-b1**2*u2*v**4 + 6*b1**2*u2*v**2 - b1**2*u2 + b1*v**4 - 6*b1*v**2 + b1 + b2*r*v**4 + 2*b2*r*v**2 + b2*r)/(2*r*(v**2 + 1)**2*(b1*u2 - 1)**2)}
+PASS F7 tangential and order-zero coefficient matrices commute with gamma^1 gamma^2, gamma^{1,2} anticommute
+   W_t entry series in u2 (odd powers T-odd, even powers O(u2^2)): b1*u2*(b1**2*u2**2 + b1*u2 + 1)
+PASS F8 sphere: L' = K_N + f(u2) L'_tan|_{u2=0}, f = 1/(1 - u2/ell) ; W = (f - 1) x tangential part, no other term
+PASS F8b sup_{|u|<delta}|f - 1| = kappa delta/(1 - kappa delta) < 1 iff kappa delta < 1/2: [1/(2*kappa)]
+CTRL-FIRED F4 half-density exponent 1/4: not skew
+CTRL-FIRED F4 without the spin connection: not skew
+CTRL-FIRED F2 sheared normal coordinate u2 -> (1+sigma) u2: C^{u2} = 1/(sigma + 1) x gamma^2, not gamma^2
+ALL PASS
+rc=0

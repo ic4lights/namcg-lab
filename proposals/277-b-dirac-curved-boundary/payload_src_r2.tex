@@ -1,0 +1,105 @@
+\paragraph{The Dirac relative heat trace for a curved closed boundary at the constant block, and its first variation (derivation within the class; not closure).}
+The preceding paragraph does not treat a surface \(\partial D\) curved at the constant block, such as the boundaries of
+the balls of the paragraph on the Adler--Zee split. At the constant block a linear map carries \(G\) to the Euclidean
+metric and \(\Pi\) to a hyperplane, and the Dirac fields of the paragraph on the local expansion with the Dirac sectors
+act as \(K=\gamma^a\partial_a\) on the copies with holonomy \(e^{2\pi\mathrm ia_k}\) about \(\Sigma=\partial D\), a
+smooth closed surface in \(\Pi\). Let \(e_\perp\) be the unit normal of \(\Pi\), \(\nu\) that of \(\Sigma\) in \(\Pi\),
+\(\mathfrak h\) the induced metric and \(\mathfrak k\) the shape operator of \(\Sigma\), with
+\(\lvert\mathfrak k\rvert\le\kappa\), and let \(\delta\) be less than the normal injectivity radius of \(\Sigma\).
+
+\emph{Fermi tube.} The map \((y,u)\mapsto y+u^1e_\perp+u^2\nu(y)\) is a chart of the tube \(\lvert u\rvert<\delta\), with
+the metric \(\mathrm du^2+\mathfrak h(\mathcal L\,\cdot\,,\mathcal L\,\cdot\,)\), \(\mathcal L=1-u^2\mathfrak k\), the form of the
+paragraph on the relative heat trace at the constant block, and the frame \((e_\perp,\nu,e_3,e_4)\), with \(e_3,e_4\)
+orthonormal along \(\Sigma\), is constant along each normal plane. Rotating the spinors to this frame and including the
+square root of \(J=\det(1-u^2\mathfrak k)\) is a unitary map onto spinors on \(\{\lvert u\rvert<\delta\}\times\Sigma\) with
+the measure \(\mathrm d^2u\,\mathrm dA_{\mathfrak h}\), under which
+\[
+  K=K_N+K_\Sigma+W,\qquad
+  W=\gamma^\alpha\bigl[u^2\mathfrak k(1-u^2\mathfrak k)^{-1}\bigr]_\alpha{}^\beta\nabla_\beta
+  -\tfrac12\gamma^\alpha\bigl[(1-u^2\mathfrak k)^{-1}\bigr]_\alpha{}^\beta\partial_\beta\ln J ,
+\]
+with \(K_N=\gamma^1\partial_{u^1}+\gamma^2\partial_{u^2}\), \(\alpha,\beta\in\{3,4\}\), \(\nabla\) the spin connection of
+\((\Sigma,\mathfrak h)\) and \(K_\Sigma=\gamma^\alpha\nabla_\alpha\). The coefficients of the normal derivatives are
+exactly \(\gamma^1\) and \(\gamma^2\): the term of the spin connection in the mean curvature cancels against the
+half-density, so there is no shear of the normal plane to straighten. \(W\) is skew-symmetric, has no normal
+derivative, and its coefficients vanish at \(u=0\). Every coefficient matrix of \(K_\Sigma\) and \(W\) commutes with
+\(\gamma^1\gamma^2\), which anticommutes with \(\gamma^1\) and \(\gamma^2\), so under \(u\mapsto-u\), lifted by
+\(\gamma^1\gamma^2\), \(K_N+K_\Sigma\) is invariant and the part of \(W\) odd in \(u^2\) is odd. These statements were
+checked in exact arithmetic on surfaces of revolution with an arbitrary profile.
+
+\emph{The extension.} On \(\mathbb R^2\times\Sigma\), with the holonomy about \(u=0\), \(K_N\) anticommutes with
+\(K_\Sigma\), and \(K_{\mathrm{prod}}=K_N+K_\Sigma\), with the less singular extension of \(K_N\) on each eigenspace of
+\(K_\Sigma^2\), is skew-adjoint, with \(\lVert K_{\mathrm{prod}}w\rVert^2=\lVert K_Nw\rVert^2+\lVert K_\Sigma w\rVert^2\);
+its heat operator is the product of those of the normal plane and of \(\Sigma\), and its domain is kept by
+multiplication by functions smooth on \(\mathbb R^2\times\Sigma\). By the Lichnerowicz formula on \(\Sigma\),
+\(\lVert\nabla w\rVert\le\lVert K_\Sigma w\rVert+c_\Sigma\lVert w\rVert\), and
+\(\lvert\gamma^\alpha X_\alpha\rvert\le\sqrt2\,\lvert X\rvert\) pointwise, so for a cut-off \(\chi(\lvert u\rvert)\)
+supported in the tube
+\[
+  \lVert\chi Ww\rVert\le\frac{\sqrt2\,\kappa\delta}{1-\kappa\delta}\,\lVert K_{\mathrm{prod}}w\rVert+C\lVert w\rVert .
+\]
+For \(\kappa\delta<\sqrt2-1\) the relative bound is less than one, and by the Kato--Rellich theorem
+\(K_{\mathrm{prod}}+\chi W\) is skew-adjoint on the domain of \(K_{\mathrm{prod}}\), with an equivalent graph norm.
+Define the extension of \(K\) by this domain near \(\Sigma\), through the unitary map, and by \(H^1\) away from
+\(\Sigma\). Since both local domains are kept by multiplication by smooth functions, with the Clifford multiplication
+by the gradient as commutator, the operator so defined is skew-adjoint, does not depend on the cut-off or on
+\(\delta\), and propagates with unit speed by the energy estimate. At each point of \(\Sigma\) its domain is the less
+singular extension of the frozen model there: the normal coordinates are orthonormal for \(G\), so the maps of the
+normal plane that are not conformal, which move that domain, do not occur. The covariant less singular extension
+therefore exists at the constant block for every smooth closed \(\partial D\), without the straightening of the
+preceding paragraph.
+
+\emph{Coefficient of \(s^{-1}\).} Finite propagation speed localises \(e^{-s\mathcal O_f}\) on the tube, up to terms of
+order \(e^{-\delta^2/Cs}\) in trace norm, and identifies the copies with and without holonomy away from \(\Sigma\) up to a
+phase; the trace-norm estimates, from finite propagation speed and the local trace ideals of the resolvent, are only
+sketched here. On the product operator the relative trace of the normal plane is \(a_k^2\) per two-component
+block, as in the preceding paragraph, and on the tangential spinors
+\(\operatorname{Tr}e^{sK_\Sigma^2}=2A_G(\partial D)/(4\pi s)+O(1)\), so
+\[
+  T_n^{\mathrm{prod}}=\sum_ka_k^2\operatorname{Tr}e^{sK_\Sigma^2}=\frac{n^2-1}{6n}\,\frac{A_G(\partial D)}{4\pi s}+O(1).
+\]
+Along \(K_{\mathrm{prod}}+\tau\chi W\) the Duhamel formula gives the derivative
+\(2s\operatorname{Tr}_{\mathrm{rel}}(\chi WK_\tau e^{sK_\tau^2})\). At \(\tau=0\) the odd part of \(W\) does not contribute, since \(u\mapsto-u\) keeps the gluing
+and the extension, the singular functions being eigenvectors of the rotations of the normal plane; the even part
+has coefficients of order \(\kappa^2\lvert u\rvert^2\) on the tangential derivatives and of order
+\(\kappa\lvert\nabla\mathfrak k\rvert\lvert u\rvert^2\) on the terms of order zero, and the remainder is of second order in
+\(W\). In units with \(s=1\) the curvature is \(\kappa\sqrt s\) and the area is \(A_G/s\), and these terms are of order
+\(\kappa^2A_G\) or smaller, so
+\[
+  \operatorname{Tr}e^{-s\mathcal O_f}\big|_n-n\operatorname{Tr}e^{-s\mathcal O_f}\big|_1
+  =\frac{n^2-1}{6n}\,\frac{A_G(\partial D)}{4\pi s}+O(1),
+\]
+the value that the paragraph on the local expansion with the Dirac sectors obtains under that expansion, here at the
+constant block for every smooth closed \(\partial D\), with the extension constructed, without a term in \(s^{-1/2}\) or
+in \(s^{-1}\ln s\).
+
+\emph{First variation.} Perturb the frame, the weight and the connection at first order as in the preceding paragraph,
+with data smooth near \(\bar D\), build its straightening \(U_\varepsilon\) in the coordinates above, cut off on the
+tube, and take the covariant extension as \(U_\varepsilon^{-1}\) applied to the domain above. The edge
+estimate of the preceding paragraph holds for \(K_{\mathrm{prod}}\) on each eigenspace of \(K_\Sigma^2\), hence for the
+extension above by the equivalence of graph norms, so the perturbation is bounded relative to the operator above, the
+Kato--Rellich theorem gives the extension at small amplitude, and the Duhamel formula gives
+\(\mathrm dT_n/\mathrm d\varepsilon\) as \(2s\operatorname{Tr}_{\mathrm{rel}}(\hat VKe^{-s\mathcal O_f})\). On the product
+operator each pairing is the product of a normal factor, that of the frozen model, and of a value on the diagonal of
+\(e^{sK_\Sigma^2}\), of \(K_\Sigma e^{sK_\Sigma^2}\) or of their derivatives, whose expansions in integer powers of \(s\)
+begin with the values for the plane; the pairings are therefore those of the preceding paragraph, with the data at
+the point of \(\Sigma\), up to a relative order \(s\). The odd part of \(W\) does not pair with the terms of \(\hat V\)
+with two derivatives, which are even, and the other terms with \(W\) carry \(\kappa^2\), \(\lvert\nabla\mathfrak k\rvert\)
+or a datum of dimension one of \(\hat V\). Hence, for data smooth on the base,
+\[
+  \frac{\mathrm dT_n}{\mathrm d\varepsilon}=\frac{n^2-1}{6n}\,\frac{\delta A_G(\partial D)}{4\pi s}+O(1),
+\]
+and, for the doubled data with \(L=1-2\hat N\hat N^{\mathrm T}\), the same with remainder \(O(s^{-1/2})\). For the balls
+of the paragraph on the Adler--Zee split, at first order about the constant block, this is the value that paragraph
+takes for \(n_D>0\), here with the extension constructed and without the local expansion.
+
+These statements are for the constant block and first order about it, a smooth closed \(\partial D\subset\Pi\), the
+Dirac fields without Yukawa couplings, the antiperiodic gluing at integer \(n\) with its twists, the less singular
+extension, the pairing \(L=1-2\hat N\hat N^{\mathrm T}\) or the transition matrix, and constant proper-time limits; the
+trace-norm estimates of the localisation and of the remainders of the Duhamel expansion are sketched, not written out.
+They do not treat second order, the terms of order \(s^0\), the term in \(s^{-1/2}\) of the doubled data, the reflection
+\(P\) or \(L_0\) with a jump, fermion edge modes or Moyal corrections, and do not show that the matrix state selects
+this replica, this pairing or this extension. They use Assumptions~\ref{ass:dictionary}, \ref{ass:emergent-op}
+and~\ref{ass:lorentzian} as the preceding paragraph does, give no value or sign of \(G_{\mathrm{eff}}\), and do not
+derive Assumption~\ref{ass:EE}.
+Problem~B remains open and PROGRAMME CONDITIONAL.

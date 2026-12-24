@@ -1,0 +1,2 @@
+L: 80 linear directions; nonzero (I1) 0, nonzero (I2) 0  (28s)
+bad1=0 bad2=0

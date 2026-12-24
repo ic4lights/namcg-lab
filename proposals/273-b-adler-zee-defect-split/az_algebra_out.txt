@@ -1,0 +1,33 @@
+[d2] rho R[g_rho] / sqrt(G) = R + 3 Box ln rho - 3/2 |V|^2   (4d conformal rule): OK
+coefficient of R_G   : N_s/6 + 4*n_D/3 - 11/3   == c_T (manuscript N_tot/6 - 4 kappa_X): True
+coefficient of |V|^2 : b = -N_s/4 - 2*n_D + 11/2   == 6 kappa_X - N_tot/4: True
+coefficient of Box ln rho (a divergence after sqrt G): N_s/2 + 3*n_D - 9
+coefficient of d.J   : n_D - 2  -> rho^2 d.J = d(rho^2 J) - 2 rho^2 V.J : term 4 - 2*n_D * rho^2 V.J
+divergence identity rho^2 dJ = d(rho^2 J) - 2 rho^2 V.J : OK (one-variable symbolic check)
+
+Per-sector table (fixed-state replica, antiperiodic Dirac gluing, alpha = 1):
+ sector            weight   c_A (i)    c_T      Delta = c_T - c_A
+ scalar component      1    1/6      1/6      0
+ ghost (scalar op)    -2    -1/3     -1/3     0
+ connection (4)        1    2/3      -10/3    -4
+ Dirac field                1/3      4/3      1
+total: c_A = N_s/6 + n_D/3 + 1/3 ; c_T = N_s/6 + 4*n_D/3 - 11/3 ; Delta = n_D - 4
+sector sums reproduce c_A and c_T: OK ; Delta = n_D - 4 (manuscript c_A - c_T = 4 - n_D): OK
+with the Gauss-law edge sector (c_A -> c_A - 1): Delta_edge = n_D - 3
+
+alpha family: c_T(alpha) from (I2) = N_s/6 + alpha/6 - 23/6 ; recorded fit N_s/6 + alpha/6 - 23/6 ; equal: True
+Delta(alpha) = c_T(alpha) - c_A(alpha) = -4
+
+c_T = 0  <=>  N_s = 22 - 8*n_D
+ content     c_A    c_T   Delta   -Delta/c_A (fraction of the defect that is -(ii)-(iii))
+ ( 0,0)     1/3    -11/3  -4     12
+ ( 6,0)     4/3    -8/3   -4     3
+ (22,0)     4      0      -4     1
+ ( 6,2)     2      0      -2     1
+ (14,1)     3      0      -3     1
+ ( 6,1)     5/3    -4/3   -3     9/5
+ (10,0)     2      -2     -4     2
+
+1/G_A - 1/G_T = Lambda**2*(4 - n_D)/(2*pi)  ; at n_D = 0: 2*Lambda**2/pi (manuscript 2 Lambda_v^2/pi)
+CONTROL r=-2 presentation gives coefficient of R N_s/6 + n_D/3 - 5/3 != c_T: True
+ALL ASSERTIONS PASSED

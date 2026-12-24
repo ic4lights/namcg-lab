@@ -1,0 +1,11 @@
+PASS G0 Clifford relations, gamma^a hermitian (same matrices as fermi_dirac.py)
+PASS G1 Gam Gam^dag = 2 I: |gamma^alpha X_alpha| <= sqrt2 |X| pointwise, operator norm exactly sqrt2
+PASS G2 attained: b = gamma^4 gamma^3 a gives |gamma^3 a + gamma^4 b|^2 = 2 (|a|^2 + |b|^2)
+PASS G3 |u2 k (1 - u2 k)^{-1}| <= kappa delta/(1 - kappa delta) on |u2| < delta; sup|f - 1| = delta*kappa/(-delta*kappa + 1)
+PASS G4 sqrt2 kappa delta/(1 - kappa delta) < 1 on [0,1) iff kappa delta in Interval.Ropen(0, -1 + sqrt(2)) (sqrt2 - 1 = 0.414213562373 )
+PASS G5 umbilic (F8: W = (f - 1) x tangential part): kappa delta/(1 - kappa delta) < 1 iff kappa delta in Interval.Ropen(0, 1/2) ; sharper constant for umbilic Sigma incl. the balls (proposal only)
+PASS G6 400 random non-umbilic k, spinors: max |gamma^a M_a^b Y_b| / (|Y| kd/(1-kd)) = 0.894828764163 <= sqrt2
+CTRL-FIRED T1 the pointwise chain through |grad w| with constant kappa delta/(1 - kappa delta) (no sqrt2) is exceeded by factor sqrt2 on the G2 vector; the umbilic constant of G5 does not use this chain (it bounds (f - 1) K_Sigma w by sup|f - 1| ||K_Sigma w||, f depending on u only)
+CTRL-FIRED T2 r1 threshold: kappa delta = 0.45 < 1/2 but sqrt2 kd/(1 - kd) = 1.1570838 > 1
+CTRL-FIRED T3 non-unitary gamma^4 breaks Gam Gam^dag = 2 I
+ALL PASS

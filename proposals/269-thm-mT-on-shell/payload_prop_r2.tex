@@ -1,0 +1,85 @@
+\begin{proposition}[On-shell form of Theorem~\ref{thm:mT}]
+  \label{prop:mT-onshell}
+  Assume Hypotheses~1--3 and~5 of Theorem~\ref{thm:mT} and the
+  identity~\eqref{eq:deltaA-G} with \(c\neq0\), but neither the
+  normalisation~\eqref{eq:Top-norm} nor~\eqref{eq:ward} for all allowed
+  variations. Let the bulk stress response in~\eqref{eq:ward} be
+  \(\lambda(\mathcal{E}_{\mu\nu}[T]-m_T^2T_{\mu\nu})\), up to a multiple
+  of \(\eta_{\mu\nu}\), for some constant \(\lambda\), which may be
+  zero. Let \(T_{\mu\nu}\) be an allowed tensor variation that
+  solves~\eqref{eq:FP-eom}, or its traceless projection, on a
+  neighbourhood \(N\) of an event \(p\), with \(T_{\mu\nu}(p)\neq0\).
+  If~\eqref{eq:ward} holds for this variation on every small diamond
+  centred at \(p\), up to its \(O(\ell^6)\) remainder and a term
+  independent of the axis, then \(m_T^2=0\). Such a variation exists
+  for every real value of \(m_T^2\).
+\end{proposition}
+
+\begin{proof}
+  On \(N\) the tensor \(\mathcal{E}_{\mu\nu}[T]-m_T^2T_{\mu\nu}\) is a
+  multiple of \(\eta_{\mu\nu}\), so for every \(\lambda\) the stress
+  response is a multiple of \(\eta_{\mu\nu}\) there. By~\eqref{eq:ball-moment}
+  a term \(f\eta_{\mu\nu}\) contributes
+  \(-\tfrac{4\pi\kappa}{15}\ell^4f(p)+O(\ell^6)\), which does not depend
+  on the axis \(u^\mu\). With~\eqref{eq:deltaA-G}
+  and~\eqref{eq:ball-moment}, \eqref{eq:ward} for diamonds centred at
+  \(p\) inside \(N\) reads
+  \[
+    \frac{c}{16\pi\Geff}\,\frac{4\pi\kappa}{15}\,\ell^4\,
+    \mathcal{E}_{\mu\nu}[T](p)\,u^\mu u^\nu
+    +s(p,\ell)
+    =O(\ell^6),
+  \]
+  with \(s\) independent of \(u^\mu\). The difference for two axes,
+  divided by \(\ell^4\), gives in the limit \(\ell\to0\) that
+  \(\mathcal{E}_{\mu\nu}[T](p)u^\mu u^\nu\) does not depend on
+  \(u^\mu\), so \(\mathcal{E}_{\mu\nu}[T](p)=a\,\eta_{\mu\nu}\) for some
+  \(a\), as in the proof of Lemma~\ref{lem:point}. On \(N\) the tensor
+  \(\mathcal{E}_{\mu\nu}[T]-m_T^2T_{\mu\nu}\) is a multiple of
+  \(\eta_{\mu\nu}\), so \(m_T^2T_{\mu\nu}(p)=b\,\eta_{\mu\nu}\) for some
+  \(b\). Its trace gives \(b=0\), because \(T_{\mu\nu}\) is traceless.
+  Hence \(m_T^2T_{\mu\nu}(p)=0\), and \(T_{\mu\nu}(p)\neq0\) gives
+  \(m_T^2=0\).
+
+  For existence, take a nonzero real \(k^\mu\) with
+  \(k_\mu k^\mu=-m_T^2\) and a nonzero real constant symmetric
+  \(\epsilon_{\mu\nu}\) with \(\epsilon^\mu{}_\mu=0\) and
+  \(k^\mu\epsilon_{\mu\nu}=0\); after a rotation \(k^\mu\) lies in the
+  \((t,z)\)-plane, and \(\epsilon_{12}=\epsilon_{21}=1\), all other
+  components zero, is such a tensor. Then
+  \(T^0_{\mu\nu}=\epsilon_{\mu\nu}\cos(k\cdot x)\) has
+  \(\partial^\mu T^0_{\mu\nu}=0\) and
+  \(\mathcal{E}_{\mu\nu}[T^0]=\square T^0_{\mu\nu}\), which equals
+  \(m_T^2T^0_{\mu\nu}\),
+  so it solves~\eqref{eq:FP-eom} and its traceless projection, and
+  \(T^0_{\mu\nu}(0)=\epsilon_{\mu\nu}\). Let \(\chi\) be smooth with
+  compact support and equal to one on a neighbourhood of \(p=0\). Then
+  \(\chi T^0_{\mu\nu}\) is allowed by Lemma~\ref{lem:arbitrary} and has
+  the stated properties.
+\end{proof}
+
+The proof uses the stress response only on a solution, where it
+vanishes up to a multiple of \(\eta_{\mu\nu}\) for every \(\lambda\);
+this is why neither~\eqref{eq:Top-norm} nor the coefficient \(\lambda\)
+enters. For \(m_T=0\) a transverse traceless variation, for which
+\(\mathcal{E}_{\mu\nu}[T]=0\) near \(p\), meets the conditions placed
+on the variation, \eqref{eq:ward} included; for \(m_T\neq0\) no
+variation meets them. The variation
+\(\chi T^0_{\mu\nu}\) of the proof has \(\partial^\mu T^0_{\mu\nu}=0\)
+near \(p\), so the proof uses neither the Fierz--Pauli constraints
+nor the five-polarization count,
+which are not established for the NAMCG tensor block. A local
+Lorentz-covariant bilinear coupling of a traceless symmetric tensor to
+a scalar or a vector sources that field only through
+\(\partial^\mu T_{\mu\nu}\), so near \(p\) that variation sources
+neither \(\psi\) nor \(A_\mu\); a coupling to \(\omega_\mu\) is
+excluded only by the gauge fixing in the proof of
+Lemma~\ref{lem:arbitrary}. If the dynamics of the block near the diamond is the quadratic
+action~\eqref{eq:FP}, expectation values of the block in a state solve
+the traceless projection of~\eqref{eq:FP-eom} there, so first-order
+variations of the state give variations of the kind used here;
+Definition~\ref{def:allowed} does not impose this restriction. Proposition~\ref{prop:mT-onshell}
+does not derive that Assumption~\ref{ass:EE} applies to such
+variations, or the first law with an \(O(\ell^6)\) remainder for the
+non-conformal tensor block, and Problem~B
+(Section~\ref{sec:status-B}) remains open.

@@ -1,0 +1,160 @@
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+Jacobson's geometric identity converts the same variation, after
+integration against the conformal Killing vector and use of the
+fixed-volume constraint, into
+\begin{equation}
+  \label{eq:deltaA-G}
+  \frac{\kappa}{8\pi\Geff}\,\delta A
+  =
+  -\int_{\Sigma\cap D}
+   \mathrm{d}\Sigma^\mu\,\xi^\nu
+   \,\mathcal{E}_{\mu\nu}[T]
+   +O(\ell^6).
+\end{equation}
+@@@ NEW
+At fixed volume the same variation is given by the display that
+follows~\eqref{eq:ball-moment}, whose leading term is proportional to
+\(\delta G_{\mu\nu}(p)u^\mu u^\nu\). For a variation supported on the
+tensor block, \(\delta\psi=0\) and \(h_{\mu\nu}=c\,T_{\mu\nu}\), where
+the constant \(c\) normalises \(T_{\mu\nu}\) relative to the metric
+(\(c=1\) in~\eqref{eq:h-is-T}). On traceless tensors the linearized
+Einstein tensor is
+\(\delta G_{\mu\nu}=-\tfrac{c}{2}\,\mathcal{E}_{\mu\nu}[T]\), so
+\eqref{eq:ball-moment} gives
+\begin{equation}
+  \label{eq:deltaA-G}
+  \frac{\kappa}{8\pi\Geff}\,\delta A
+  =
+  \frac{c}{16\pi\Geff}
+  \int_{\Sigma\cap D}
+   \mathrm{d}\Sigma^\mu\,\xi^\nu
+   \,\mathcal{E}_{\mu\nu}[T]
+   +O(\ell^6).
+\end{equation}
+@@@ END
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+Equation~\eqref{eq:deltaA-G} is imported from the geometry of small
+diamonds, not re-derived here. Its hypotheses are: Riemann normal
+coordinates of a smooth metric, with leading terms~\eqref{eq:RNC},
+fixed volume, and
+the identification of the area prefactor with \(\Geff\). The latter
+remains conditional on the specified sector calculation in Problem~F;
+Chapter~8 gives only the truncated heat-kernel identity.
+@@@ NEW
+Equation~\eqref{eq:deltaA-G} is geometry of small diamonds, with the
+leading term of~\cite{Jacobson2016}; it is derived here only for
+first-order variations about Minkowski spacetime. Its hypotheses are:
+Riemann normal coordinates of a smooth metric, with leading
+terms~\eqref{eq:RNC}, fixed volume, the normalisation \(c\), and the
+identification of the area prefactor with \(\Geff\). The latter
+remains conditional on the specified sector calculation in Problem~F;
+Chapter~8 gives only the truncated heat-kernel identity. The sign and
+the coefficient \(c/(16\pi\Geff)\) are fixed by the geometry once
+\(c\) is given.
+@@@ END
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+Insert~\eqref{eq:Top-improved} and~\eqref{eq:deltaA-G} into
+\eqref{eq:ward}. The Einstein-operator terms cancel, and what
+remains is
+@@@ NEW
+Write the bulk stress response in~\eqref{eq:ward} as
+\(\lambda(\mathcal{E}_{\mu\nu}[T]-m_T^2T_{\mu\nu})\), where the
+constant \(\lambda\) depends on the definition of
+\(T_{\mu\nu}^{\mathrm{op}}\) and on the normalisation of
+\(T_{\mu\nu}\); \eqref{eq:Top-improved} is the case \(\lambda=1\).
+Inserted with~\eqref{eq:deltaA-G} into~\eqref{eq:ward}, this response
+gives the coefficient \(\lambda+c/(16\pi\Geff)\) of
+\(\mathcal{E}_{\mu\nu}[T]\). The Einstein-operator terms therefore
+cancel if and only if
+\begin{equation}
+  \label{eq:Top-norm}
+  \lambda=-\frac{c}{16\pi\Geff}.
+\end{equation}
+For \(\lambda=1\) and \(c>0\) they add. With~\eqref{eq:Top-norm},
+what remains, divided by \(-c/(16\pi\Geff)\), is
+@@@ END
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+    \item the geometric identity~\eqref{eq:deltaA-G} for small
+          diamonds.
+@@@ NEW
+    \item the geometric identity~\eqref{eq:deltaA-G} for small
+          diamonds, and, in place of the rule~\eqref{eq:T-def}, the
+          normalisation~\eqref{eq:Top-norm} of the stress response
+          in~\eqref{eq:ward}.
+@@@ END
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+  quadratic terms; the latter return in Chapter~9. Hypothesis~6
+  borrows a geometric identity used in Jacobson's argument. The cancellation of the Einstein-operator terms
+in~\eqref{eq:mass-identity} also uses that the coefficient of
+\(\mathcal E_{\mu\nu}\) in the stress response~\eqref{eq:Top-improved}
+equals the coefficient of \(\mathcal E_{\mu\nu}\) in the area
+term~\eqref{eq:deltaA-G}. This equality is part of the content of
+Hypotheses~5 and~6 as written; it is not supplied by Hypothesis~4 or by the
+identification of the area prefactor with \(\Geff\)
+(Section~\ref{sec:status-B}). The
+@@@ NEW
+  quadratic terms; the latter return in Chapter~9. Hypothesis~6
+  has two parts. The identity~\eqref{eq:deltaA-G} is the geometry of
+  Jacobson's argument. The normalisation~\eqref{eq:Top-norm}, on which
+  the cancellation of the Einstein-operator terms
+  before~\eqref{eq:mass-identity} rests, is posited. The
+  rule~\eqref{eq:T-def}, applied to the block through
+  \(h_{\mu\nu}=cT_{\mu\nu}\), gives \(\lambda=2/c\), for which the two
+  terms add; Hypothesis~6 therefore replaces that rule, used for
+  \(T_{\mu\nu}^{\mathrm{op}}\) in Proposition~\ref{prop:ward} and
+  Section~\ref{sec:ch7-stress}, by the posited normalisation. The
+  opposite sign, \(\lambda=-2/c\), is the stress that
+  the field equation of the block assigns to its sources when its
+  action is read as the gravitational action. It
+  satisfies~\eqref{eq:Top-norm} if and only if \(c^2=32\pi\Geff\), that
+  is, if the Newton constant \(c^2/32\pi\) of the linearized Einstein
+  form of the block equals \(\Geff\) (Section~\ref{sec:status-B}).
+  Neither this sign nor this coefficient is supplied by Hypothesis~4 or
+  by the identification of the area prefactor with \(\Geff\). The
+@@@ END
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+  \item \textbf{Sign in the Ward identity.}
+    Track the sign from~\eqref{eq:Top-improved} through
+    \eqref{eq:deltaA-G} to~\eqref{eq:mass-identity}. A sign error
+    here would force \(m_T^2=0\) by the same logic but would
+    mismatch the Einstein equation in Chapter~11. Fix the sign
+    against Jacobson's first law for ordinary matter.
+@@@ NEW
+  \item \textbf{Sign in the Ward identity.}
+    Derive~\eqref{eq:deltaA-G} from the fixed-volume area variation of
+    Section~\ref{sec:ch6-first-law} and~\eqref{eq:ball-moment}. Check
+    that for ordinary matter the same signs in~\eqref{eq:ward} give
+    \(\delta G_{\mu\nu}=8\pi\Geff\,\delta\langle T_{\mu\nu}\rangle\).
+    Show that the rule~\eqref{eq:T-def} applied through
+    \(h_{\mu\nu}=cT_{\mu\nu}\) gives \(\lambda=2/c\), for which the
+    Einstein-operator terms add, and that \(\lambda=-2/c\)
+    satisfies~\eqref{eq:Top-norm} only for \(c^2=32\pi\Geff\).
+@@@ END
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+\(m_T^2 T_{\mu\nu}\). The geometric side does not. Compatibility for
+arbitrary compactly supported \(T_{\mu\nu}\) forces \(m_T^2=0\).
+@@@ NEW
+\(m_T^2 T_{\mu\nu}\). The geometric side does not. If the
+Einstein-operator terms of the two sides cancel, compatibility for
+arbitrary compactly supported \(T_{\mu\nu}\) forces \(m_T^2=0\). For
+the metric stress they do not cancel; the cancellation is the
+normalisation~\eqref{eq:Top-norm} posited in Theorem~\ref{thm:mT}.
+@@@ END
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+  theorem is therefore a compatibility statement: a Fierz--Pauli
+  tensor block cannot sit in an entanglement-stationary condensate
+  unless it is massless.
+@@@ NEW
+  theorem is therefore a compatibility statement: a Fierz--Pauli
+  tensor block whose stress response is normalised
+  by~\eqref{eq:Top-norm} cannot sit in an entanglement-stationary
+  condensate unless it is massless.
+@@@ END

@@ -1,0 +1,12 @@
+PASS P1 (1-R)^T(1-R) = 4 sin^2(theta/2) Id and det(1-R) = 4 sin^2(theta/2)
+PASS P2 Gaussian integral = 1/c = 1/det(1-R) (c = 4 sin^2(theta/2))
+   theta=2.0944 s=0.37  quad 0.3333333333  1/det 0.3333333333
+   theta=2.5133 s=1.90  quad 0.2763932023  1/det 0.2763932023
+   theta=0.8976 s=0.05  quad 1.3279852776  1/det 1.3279852776
+PASS P3 quadrature at off-default (theta, s) equals 1/det(1-R)
+PASS P4 odd Gaussian moments vanish (y1, y1^2 y2)
+PASS P5 odd N=3..41, k!=0: 1-R^T invertible, so an R-invariant linear form on the normal plane vanishes
+PASS P6 N=3: (1/N) sum_k tr M^k/(4 sin^2(pi k/N)) = -2/9 = (n^2-1)/(12n) at n=1/3
+PASS T1 tooth: theta=0 gives det(1-R)=0
+PASS T2 tooth: scalar lift M=Id gives 4/9 != -2/9
+ALL PASS

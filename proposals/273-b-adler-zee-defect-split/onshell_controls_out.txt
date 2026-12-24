@@ -1,0 +1,6 @@
+ONSHELL seed=1: J=True divJ=0 Moser=0 W2-(X/8-Y/4)=0 W2-(-R/2+V2-3/2box)=0 |X|=350 |R|=137
+ONSHELL seed=2: J=True divJ=0 Moser=0 W2-(X/8-Y/4)=0 W2-(-R/2+V2-3/2box)=0 |X|=4.24 |R|=5.12
+ONSHELL seed=3: J=True divJ=0 Moser=0 W2-(X/8-Y/4)=0 W2-(-R/2+V2-3/2box)=0 |X|=20.6 |R|=25.6
+ONSHELL seed=7: J=True divJ=0 Moser=0 W2-(X/8-Y/4)=0 W2-(-R/2+V2-3/2box)=0 |X|=42.2 |R|=18.5
+OFFSHELL seed=11: I1=0 I2=0 Moser-without-dJ nonzero=True (value -2605)
+OFFSHELL seed=12: I1=0 I2=0 Moser-without-dJ nonzero=True (value -72.42)

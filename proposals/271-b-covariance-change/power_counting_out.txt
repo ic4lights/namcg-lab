@@ -1,0 +1,9 @@
+CONTROL T-even squeeze at NR=6: first-order dS_D = 0.0e+00 (expect 0)
+NR= 6 (sites in D =   55): dS/dd (UV, stiffness) = -4.665905e-01   dS/deps (IR squeeze) = -1.403502e-01
+NR= 8 (sites in D =   97): dS/dd (UV, stiffness) = -6.211287e-01   dS/deps (IR squeeze) = -1.411018e-01
+NR=10 (sites in D =  159): dS/dd (UV, stiffness) = -7.867013e-01   dS/deps (IR squeeze) = -1.361997e-01
+NR=12 (sites in D =  221): dS/dd (UV, stiffness) = -9.610469e-01   dS/deps (IR squeeze) = -1.381379e-01
+NR=14 (sites in D =  303): dS/dd (UV, stiffness) = -1.116473e+00   dS/deps (IR squeeze) = -1.376808e-01
+fitted exponent of |dS_UV| in R*Lambda = 1.038 (area-law order in 2+1: expect ~1)
+fitted exponent of |dS_IR| in R*Lambda (last three) = 0.034 (Hadamard excitation: expect ~0)
+S-UV / S-IR scaling separation: PASS

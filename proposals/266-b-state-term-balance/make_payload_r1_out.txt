@@ -1,0 +1,32 @@
+PRE 6f43d09160d8c32a2de68688978f2a1cd94162cc 1520568 anchor line 3663
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED html-entity (own guard)
+backslash survival: OK 124 commands
+CTRL-FIRED backslash-survival
+quote-check: CLEAN 6 quotes
+CTRL-FIRED quote-check (8pi/15 injected)
+INS 63db5e4479404fa1fa672b34b2e1740571b03db9 4290 B CRLF 51
+POST 04a0ef2a28bc55611b080766d4ebd5024f08fcb8 1524858 B; anchor now line 3714 ; payload lines 3663 - 3713
+POST independent sha1 04a0ef2a28bc55611b080766d4ebd5024f08fcb8

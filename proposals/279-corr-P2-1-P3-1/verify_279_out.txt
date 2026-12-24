@@ -1,0 +1,45 @@
+PASS P3.1 [D1,D2] = -cot D2 - xi exactly
+PASS P3.2 xi-component of [D1,D2] is -csc^2
+PASS P3.3 split -csc^2 = -cot^2 (from -cot D2) + (-1) (from -xi)
+PASS P3.4 [D1,D2] obeys Leibniz (is first order) -> old sentence false as written
+PASS P3.5 xi = S_12 is a first-order derivation (Leibniz defect 0)
+PASS P3.T1 tooth: order-zero multiplication fails Leibniz
+PASS P3.6 det(D1,D2,xi) != 0 (frame of TZ), so -xi not in span of D_a
+PASS P3.7 [D1,D2] = a D1 + b D2 has no solution
+PASS P3.T2 tooth: with omega=0 the commutator lies in the span (a=0, b=-cot)
+PASS P3.T3 tooth: sign-flipped target rejected
+PASS P3.8 d omega^{12}(e1,e2) = +1, R_12^12 = -1 gives slot (1/2)R S = -xi
+PASS P3.9 [lam xi,D1] = -(D1 lam) xi
+PASS P3.9 [lam xi,D2] = -(D2 lam) xi
+PASS O1.a [xi,D1] = 0 for the toy fields
+PASS O1.b hence [S_12,D_1] = -D_2 fails for S_12 = +-xi
+PASS O1.c [xi,B1] = -B2, i.e. [S_12,B_1] = -B_2 with S_12 = xi
+PASS O1.c2 [xi,B2] = B1, i.e. [S_12,B_2] = +B_1
+PASS O1.T tooth: opposite rotation sense gives nonzero horizontal coefficients
+   [B1,B2] in frame (B1,B2,xi): [0, 0, -1]
+PASS O1.d [B1,B2] = -xi exactly: zero torsion coefficient, curvature slot only
+PASS P2.1 n=1: sum a_k^2 = (n^2-1)/(12n)
+PASS P2.2 n=1: componentwise-regular extra sum|a_k| = 0 (parity formula)
+PASS P2.1 n=2: sum a_k^2 = (n^2-1)/(12n)
+PASS P2.2 n=2: componentwise-regular extra sum|a_k| = 1/2 (parity formula)
+PASS P2.3 n=2: the two domains give different traces (sum|a_k| != 0)
+PASS P2.1 n=3: sum a_k^2 = (n^2-1)/(12n)
+PASS P2.2 n=3: componentwise-regular extra sum|a_k| = 2/3 (parity formula)
+PASS P2.3 n=3: the two domains give different traces (sum|a_k| != 0)
+PASS P2.1 n=4: sum a_k^2 = (n^2-1)/(12n)
+PASS P2.2 n=4: componentwise-regular extra sum|a_k| = 1 (parity formula)
+PASS P2.3 n=4: the two domains give different traces (sum|a_k| != 0)
+PASS P2.1 n=5: sum a_k^2 = (n^2-1)/(12n)
+PASS P2.2 n=5: componentwise-regular extra sum|a_k| = 6/5 (parity formula)
+PASS P2.3 n=5: the two domains give different traces (sum|a_k| != 0)
+PASS P2.1 n=6: sum a_k^2 = (n^2-1)/(12n)
+PASS P2.2 n=6: componentwise-regular extra sum|a_k| = 3/2 (parity formula)
+PASS P2.3 n=6: the two domains give different traces (sum|a_k| != 0)
+PASS P2.1 n=7: sum a_k^2 = (n^2-1)/(12n)
+PASS P2.2 n=7: componentwise-regular extra sum|a_k| = 12/7 (parity formula)
+PASS P2.3 n=7: the two domains give different traces (sum|a_k| != 0)
+PASS P2.1 n=8: sum a_k^2 = (n^2-1)/(12n)
+PASS P2.2 n=8: componentwise-regular extra sum|a_k| = 2 (parity formula)
+PASS P2.3 n=8: the two domains give different traces (sum|a_k| != 0)
+PASS P2.T1 tooth: equality of the extensions refuted at n=2
+ALL CHECKS PASS

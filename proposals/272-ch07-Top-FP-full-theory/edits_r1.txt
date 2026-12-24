@@ -1,0 +1,81 @@
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+\(\delta\langle T_{\mu\nu}^{\mathrm{op}}\rangle\), is the metric
+stress of the quadratic tensor action. If that action contains a
+mass term, the modular side contains a piece proportional to
+@@@ NEW
+\(\delta\langle T_{\mu\nu}^{\mathrm{op}}\rangle\), is the metric
+stress of the quadratic tensor action, read through
+\(h_{\mu\nu}=cT_{\mu\nu}\) as in Section~\ref{sec:ch7-stress}. If
+that action contains a mass term, the modular side contains a piece
+proportional to
+@@@ END
+@@@ FILE chapters/ch07-massless-tensor.tex
+@@@ OLD
+The operator \(T_{\mu\nu}^{\mathrm{op}}\) in
+Proposition~\ref{prop:ward} is defined by the same rule
+as~\eqref{eq:T-def}, applied to the full Fierz--Pauli action treated
+as a matter action on the background metric that defines the diamond.
+The following relation holds for that full theory; it is not
+established here for the NAMCG tensor block. To first order about
+Minkowski spacetime, evaluated on the full-theory constraint surface,
+\begin{equation}
+  \label{eq:Top-FP}
+  \delta\langle T_{\mu\nu}^{\mathrm{op}}\rangle
+  =\mathcal{E}_{\mu\nu}[T]-m_T^2 T_{\mu\nu}
+   +\partial^\rho\Sigma_{\rho\mu\nu},
+\end{equation}
+where \(\Sigma_{\rho\mu\nu}\) is a total-derivative superpotential
+coming from the fact that the canonical and metric stress tensors
+differ by an improvement. On a diamond the superpotential
+contributes only at the edge \(\mathcal{B}\). That edge contribution
+is absorbed into the area term of the first law, which is already
+present in~\eqref{eq:ward}. What remains in the bulk integral is
+the improved stress
+\begin{equation}
+  \label{eq:Top-improved}
+  \delta\langle T_{\mu\nu}^{\mathrm{op}}\rangle_{\mathrm{bulk}}
+  =\mathcal{E}_{\mu\nu}[T]-m_T^2 T_{\mu\nu}.
+\end{equation}
+@@@ NEW
+The operator \(T_{\mu\nu}^{\mathrm{op}}\) in
+Proposition~\ref{prop:ward} is defined by the same rule
+as~\eqref{eq:T-def}. For the tensor block that rule has two readings.
+Applied to the full Fierz--Pauli action treated as a matter action on
+the background metric that defines the diamond, with \(T_{\mu\nu}\)
+held fixed, it gives a stress quadratic in \(T_{\mu\nu}\), as for the
+tensor stress of Chapter~\ref{ch:conservation}; its first-order
+variation about \(T_{\mu\nu}=0\) vanishes. Applied to the block through
+the metric perturbation \(h_{\mu\nu}=cT_{\mu\nu}\) of
+Section~\ref{sec:ch7-area}, it gives \(2/c\) times the Euler--Lagrange
+expression of the full Fierz--Pauli action at vanishing trace, the
+left-hand side of~\eqref{eq:FP-eom}. The first-order response
+\begin{equation}
+  \label{eq:Top-FP}
+  \delta\langle T_{\mu\nu}^{\mathrm{op}}\rangle
+  =\mathcal{E}_{\mu\nu}[T]-m_T^2 T_{\mu\nu}
+   +\partial^\rho\Sigma_{\rho\mu\nu}
+\end{equation}
+is therefore not a consequence of~\eqref{eq:T-def} for the full
+theory. It is a posited form: the Euler--Lagrange expression with unit
+coefficient, plus the divergence of a superpotential
+\(\Sigma_{\rho\mu\nu}\) that is linear in \(\partial T\), antisymmetric
+in \((\rho,\mu)\) and has a symmetric divergence. On traceless
+\(T_{\mu\nu}\) that divergence is a constant multiple of
+\(\mathcal{E}_{\mu\nu}[T]\) (Section~\ref{sec:status-B}). It is not
+confined to the edge \(\mathcal{B}\), where \(\xi^\nu\) vanishes; it
+changes the coefficient of \(\mathcal{E}_{\mu\nu}[T]\) relative to that
+of \(m_T^2T_{\mu\nu}\). The case \(\Sigma_{\rho\mu\nu}=0\), which the
+second reading gives for \(c=2\), is the bulk response
+\begin{equation}
+  \label{eq:Top-improved}
+  \delta\langle T_{\mu\nu}^{\mathrm{op}}\rangle_{\mathrm{bulk}}
+  =\mathcal{E}_{\mu\nu}[T]-m_T^2 T_{\mu\nu}.
+\end{equation}
+@@@ END
+@@@ FILE chapters/appH-microscopic-proofs.tex
+@@@ OLD
+it equates the coefficient of the quadratic term of the block with the coefficient of the area term.
+@@@ NEW
+it equates the coefficient of the quadratic term of the block with the coefficient of the area term. Here \(\delta\langle T^{\mathrm{op}}_{\mu\nu}\rangle\) has the sign of the stress that the field equation of the block assigns to its sources, \(\lambda=-2/c\) in the remark that follows Theorem~\ref{thm:mT}. With the sign of Equation~\eqref{eq:T-def}, applied through \(h_{\mu\nu}=cT_{\mu\nu}\), the response is \(-G^{(1)}_{\mu\nu}[h]/(8\pi G_T)\) and the requirement reads \(G_T=-G_A\), which has no solution with \(G_T\) and \(G_A\) both positive.
+@@@ END

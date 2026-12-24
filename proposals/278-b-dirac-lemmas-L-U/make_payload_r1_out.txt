@@ -1,0 +1,40 @@
+PRE appH c2bc9e9f45bbe4480d0aa74c5e59d8960c5b0ca5 1567674 | item-277 paragraph line 4063 | anchor line 4169
+OLD1 line 4116, OLD2 line 4160, each exactly once inside the item-277 paragraph; "sketched" occurs only there (2)
+SRC c1b7b623f5ee00e4c375aaae5739cc70f18b40da 8397 max line 127
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED cite:NoSuchKeyKit1999
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+in-line blocks NEW1/NEW2: ASCII, CRLF only, no double space, lines <= 124
+own guard html-entity: CLEAN; CTRL-FIRED html-entity
+backslash survival: OK 274 commands; CTRL-FIRED (\rVert -> CR); CTRL-FIRED (\frac -> FF); CTRL-FIRED (\Gamma -> lost backslash); CTRL-FIRED (\rho -> CR, synthetic)
+own guard "sketched" removed from the item-277 paragraph and from the file: CLEAN; CTRL-FIRED sketched
+quote-check: 12 quotes present and backed; CTRL-FIRED quote-check (c_E<1 has a refuting tooth)
+PRE   sha1 895e5011348bca1a78d1e329bf277efe093d7898  1567722 B
+INS   sha1 4460d59241abcd402a6fe26891de4d693f0bf16c  8501 B  CRLF=103
+POST  sha1 b205f734c5a4603f3259b54cd26bc0c78122e87b  1576223 B
+anchor PRE line 4170, POST line 4273
+payload POST lines 4170-4272
+DELTA OLD1->NEW1 +15 B, OLD2->NEW2 +33 B, INS 8501 B
+POST recomputed by slicing: OK b205f734c5a4603f3259b54cd26bc0c78122e87b 1576223
+cites: none; labels: none added; bib unchanged

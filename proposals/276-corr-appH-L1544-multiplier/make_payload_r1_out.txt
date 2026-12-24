@@ -1,0 +1,35 @@
+OLD count in PRE: 1
+OLD at line 1544
+escape-survival NEW: OK
+CTRL-FIRED escape-survival
+CTRL-FIRED old-exactly-once
+changed lines: [1544]
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\mathsf
+CTRL-FIRED html-entity
+PRE   sha1 70babee6fd28fcf71c0a9a5c120b25894546cc88  1557940 B
+OLD   sha1 713c9175d4d382c2675c3123103d7b3383ec05c4  44 B
+NEW   sha1 07fdee7b5b7bb1e81d9e5c952d0543d6fdd9dc1a  156 B
+POST  sha1 0c4fe5b56f89299d0db2ec70bf1366f1cf1bf086  1558052 B  (delta +112 B)
+POST(independent slice) sha1 0c4fe5b56f89299d0db2ec70bf1366f1cf1bf086
+NEW LINE 1544 sha1 a671431058f62fd26bd458a4de8aeb1e3b715c4d  699 B
+ALL GENERATOR CHECKS PASS

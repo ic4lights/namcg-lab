@@ -1,0 +1,15 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+b205f734c5a4603f3259b54cd26bc0c78122e87b chapters/appH-microscopic-proofs.tex (1576223 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 641 pages, 4512716 bytes
+probe 'are written out in the next paragraph': 1
+probe 'with the inputs stated there': 1
+probe 'The trace-norm estimates for the curved closed boundary': 1
+probe 'whose absolute integral grows like': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS

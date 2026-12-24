@@ -1,0 +1,148 @@
+@@@ RESULT
+**Round 3 (review-r2 finding 1, P2-3).** The only change from r2 is that the review-r2 "Corrected snippet" is
+applied verbatim to the payload source. In the new paragraph, the two lines
+"… The first variation at \(\tau=0\) and the remainder of second order are therefore …" are replaced by
+"… For \(T_n\) the derivative in \(\tau\) at \(\tau=0\) and the remainder of second order in \(\tau\) are therefore …".
+This removes the naming clash with the closer, where "the first variation" means the ε-variation dT_n/dε of item 277.
+The mathematics, the claim, the two item-277 in-line replacements, the anchor and every other byte of the payload are
+unchanged from r2. The r2 text follows. Its statements about rounds 1–2 are kept as the record of those rounds.
+@@@ SOURCE
+- r3: live appH re-hashed `c2bc9e9f45bbe4480d0aa74c5e59d8960c5b0ca5`, 1,567,674 B (= PRE). `review-r2.md` read in
+  full from disk, sha1 `e1624e87d3dffc1c477ee7909f150302c5ca26a3`, 13,040 B. The r3 generator extracts both
+  fences of its "Corrected snippet" from this file.
+@@@ EDIT3
+In r3 the source is `payload_src_r2.tex` with the review-r2 fence OLD (two lines, source L80–81) replaced by the
+fence NEW, byte for byte. Nothing else differs (`diff payload_src_r2.tex payload_src_r3.tex` shows only L80–81).
+@@@ VERIF
+## Verification scripts
+
+All are in `C:\Users\redgi\Projects\namcg-lab@gpu\proposals\278-b-dirac-lemmas-L-U\`. Run them from the repository root,
+each capped at 10 min.
+- The r1 scripts (normal_model, fps_tail, klp_teeth, constants_cells) and their `*_out.txt` are unchanged.
+- All r1 and r2 files are untouched. This includes make_payload_r2.py, independent_post_r2.py, payload_src_r2.tex,
+  payload_r2_crlf.tex, appH-spliced-r2.tex and cert_r2_out.txt.
+- New in r3:
+  - make_payload_r3.py, payload_src_r3.tex, payload_r3_crlf.tex, appH-spliced-r3.tex;
+  - independent_post_r3.py, cert_r3_out.txt;
+  - assemble_proposal_r3.py with its input r3_sections.txt. It builds this file from proposal-r2.md (sha1 pinned) and
+    asserts that the Edit-3 fence equals payload_src_r3.tex byte for byte.
+
+| Command | Checks | Expected invariant output |
+|---|---|---|
+| `python proposals/278-b-dirac-lemmas-L-U/make_payload_r3.py` | review-r2 sha pin; extracts the 2 fences (OLD, NEW); OLD exactly once in payload_src_r2.tex (sha pinned); src3 = src2 with OLD→NEW and identical prefix/suffix; NEW byte-equal once; r2-only wording absent; drift controls; item-277 OLD1/OLD2 spans unchanged from r2 and once each; PRE pin; kit guards + 23 CTRL; own guards (html-entity; backslash survival \rVert/\frac/\Gamma/\tau/\rho-synthetic/NEW \(T_n/NEW2 \(W); "sketched" exactly once inside NEW2); quote-check 12; independent slicing POST | `review-r2.md sha1 e1624e87…: 2 fenced blocks (OLD 184 B, NEW 215 B, two lines each)`; `SRC3 bdcbdad41e19a9b43fce9e7f56f9b15c5e9fbcf4 8751 … delta +31 B`; `r2-only wording … absent from src3: OK`; `CTRL-FIRED review-r2 sha drift; CTRL-FIRED NEW-fence drift (NEW not byte-equal); CTRL-FIRED src2 drift (OLD not found); CTRL-FIRED r2-wording absent-control (revert reintroduces it)`; `payload guards: CLEAN` + 23 `CTRL-FIRED`; `POST recomputed by slicing: OK dc4dce85d140b6cbee2a3178dbc3cf8fd592332a 1576724` |
+| `python proposals/278-b-dirac-lemmas-L-U/independent_post_r3.py` | no kit and no generator. It rebuilds src3 from src2 and the review-r2 fences using a split parser, re-extracts NEW1/NEW2 from review-r1, splices by slicing and compares the result with appH-spliced-r3.tex | `src3 8751 B, new1 141 B, new2 333 B, payload 8860 B`; `INDEPENDENT POST dc4dce85d140b6cbee2a3178dbc3cf8fd592332a 1576724 == appH-spliced-r3.tex` |
+| `python scripts/payload_kit.py cert <scratch-outside-repo> chapters/appH-microscopic-proofs.tex=proposals/278-b-dirac-lemmas-L-U/appH-spliced-r3.tex --probe "are given in the next paragraph" --probe "which is sketched, not written out" --probe "these estimates bound it only by" --probe "stated above for the sphere" --probe "the remainder of second order in τ"` | out-of-repo compile | `rc=[0, 0, 0, 0]`; 0 undefined / 0 multiply defined; bibtex warnings 0; `Overfull hbox: total 0, > 2.0pt 0, max 0.000pt`; 641 pages; 5 probes = 1; diff --check control FIRED; `CERT PASS` |
+| `python proposals/278-b-dirac-lemmas-L-U/assemble_proposal_r3.py` | r2 sha pin; once-only replacements; Edit-3 fence == payload_src_r3.tex | `proposal-r3.md … | Edit-3 fence == payload_src_r3.tex; r2 wording absent; NEW once` |
+
+**Probe note.** The literal probe "For T_n the derivative in" cannot match:
+- pdftotext interleaves inline math with the surrounding text. The rendered line reads
+  "…by the reflection the remainder of second order in τ u ↦ −u. For are therefore OT(n…".
+- A first certificate run with that probe compiled cleanly, with rc [0,0,0,0], 0 undefined, 0 Overfull and the other
+  four probes at 1. It reported `CERT FAIL` only because that probe scored 0.
+- I then inspected a kept copy of the PDF text. In it, "the remainder of second order in τ" occurs exactly once, and
+  "The first variation at" occurs 0 times.
+- So the recorded certificate uses "the remainder of second order in τ" as the probe for the new sentence. It
+  appears only in NEW, since the closer has "in W".
+- The kept scratch tree was deleted.
+
+**Kit lines** (make_payload_r3_out.txt):
+- `payload guards: CLEAN`, then `CTRL-FIRED` for bom, bare-lf, bare-cr, control-byte, double-blank, trailing-ws,
+  label, display-balance, inline-balance, brace-balance, long-inline, non-ascii, start, closer, closer-count,
+  closure-claim, process-language, cite, new-label, escape-tail, inline-split, double-backslash-cmd and orphan-name
+  (23 in all).
+- The splice_report line `PRE` is the intermediate after Edits 1–2, unchanged from r2:
+  `4d484cfd386f29a5553b9b67c296fdec52b909c7`, 1,567,864 B.
+- `INS f9ed76d47f4403f9271c79b87f9276eba485d9dd 8860 B CRLF=108`.
+- `POST dc4dce85d140b6cbee2a3178dbc3cf8fd592332a 1576724 B`. The anchor moves from PRE L4171 to POST L4279. The
+  payload occupies POST L4171–4278.
+- `DELTA OLD1->NEW1 +9 B, OLD2->NEW2 +181 B, INS 8860 B`. Check: 1,567,674 + 9 + 181 + 8,860 = 1,576,724. Against r2,
+  +31 B = 215 − 184, which is len(NEW) − len(OLD).
+
+**Hashes (sha1).**
+
+| File | sha1 |
+|---|---|
+| make_payload_r3.py | `1ff70071f3128489bde483c84d18e2717fd161ad` |
+| independent_post_r3.py | `a2aef360777e8f050d6abd5438be6a9cec61ad01` |
+| payload_src_r3.tex | `bdcbdad41e19a9b43fce9e7f56f9b15c5e9fbcf4` |
+| payload_r3_crlf.tex | `f9ed76d47f4403f9271c79b87f9276eba485d9dd` |
+| appH-spliced-r3.tex | `dc4dce85d140b6cbee2a3178dbc3cf8fd592332a` |
+| review-r2.md | `e1624e87d3dffc1c477ee7909f150302c5ca26a3` |
+| review-r1.md | `0cb0ae671b97ad7848789eeab6d7a388b79dbfc6` |
+| payload_src_r2.tex | `d2ff7fc00579608425069b78089b3c36acd2bb27` (unchanged) |
+| proposal-r2.md | `53949ffa5af9799cb04c85e4623ce21439b26f2f` (unchanged) |
+
+**Development history (r3).** The first run of make_payload_r3.py stopped at its own backslash-count assertion,
+which I had wrongly pinned at 10. NEW has 20 backslashes and OLD has 12; the difference of 8 comes from the added
+\(T_n\), \(\tau\) and \(\tau\). I corrected the pin before the saved run. No pinned file was edited after its hash was
+recorded.
+@@@ DEC
+0. **r3, review-r2 finding 1 (minor, required).** I applied the corrected snippet verbatim, without even a
+   whitespace re-break, since its lines are ≤ 133 characters. I changed nothing else.
+   - The rejected alternative was renaming the closer's "first variation" instead. That would edit text the review
+     did not ask to change, and item 277 uses that name for dT_n/dε.
+   - Mathematical content of the fix: for T_n, the τ-remainder is Tr_rel(χW[F(A_τ) − F(A_0)]). It has one B and one
+     insertion and is covered by (U2). τ multiplies W, so second order in τ is second order in W for T_n. The O(1)
+     that is not bounded is the one for dT_n/dε, which is (U3) and needs V̂ plus two insertions.
+@@@ REMAIN
+## Remaining open step
+
+For the item-277 chain, ranked derivation-first. These are the avenues of review-r2, adopted:
+1. **The domain lemma (DL)** for the less-singular extension, uniform in τ, with cell-local bounds.
+   - It closes (U3) for all six second-order types and restores R4's O(1) for base-smooth data.
+   - It needs Dom(K_τ²) at u = 0, the angular-channel action of W's normal coefficients, and τ-uniformity.
+   - This is the positive-aimed next package.
+2. Finite-amplitude nonconstant backgrounds for the item-273 class. L and U transfer to K-bounded perturbations with
+   the same domain.
+3. c_{−1/2} for L = 1 − 2N̂N̂ᵀ.
+4. H_geo for general Σ (low value).
+
+For the original target, the Problem-B stationarity step δS_D = 0 from the microscopic dynamics is untouched. So is
+matrix-state selection, which is gated by A.
+
+**Routed list from review-r2.** These were recorded for the orchestrator. They are pre-existing, item 278 did not
+cause them, and none blocks it.
+- New at ordinal 192:
+  - pass-1 N1: hard-coded "Chapter~5" at appH L2230 and L2301; use `Chapter~\ref{ch:lorentz-decomposition}`.
+  - pass-1 N2: the appH section titles for A and B differ from the ch17 titles. This is naming only.
+  - pass-2 P2-1: at appH L4246–4248, restrict "Friedrichs, not one extension among many" for the Dirac sectors to
+    the rays, or note that the Dirac sectors take the less-singular extension at Σ.
+  - pass-2 P2-2 (optional): a local qualifier at the item-277 display O(1).
+  - pass-3 P3-1: appH L6512, "the commutator … is not itself first-order" is false read literally; apply the
+    attestation's smallest correction.
+  - pass-3 P3-2: blank-line cosmetics.
+  - pass-4 P4-1: stale ordinal back-references at appH L8352–8362 after item 102. Increment each by one, or name
+    the paragraph.
+  - pass-4 P4-2: blank-line cosmetics, and three consecutive closers at L8159–8163.
+  - pass-5 F5: ch18 L33–54 omits Problems E and N from "What has not been obtained".
+- Carried:
+  - pass-1 F1: the dΓ_F defect at L1514–1519 (author decision);
+  - pass-1 F2, F3, F5, F6;
+  - pass-3 F1, F2, F3, R-h;
+  - pass-4 F1 (G, R7) and F2 (H, R7), both author-only; F3; R-h;
+  - pass-5 F1–F4;
+  - gk267 F4–F6;
+  - C1, C3–C14.
+@@@ SPECIAL
+## Special instructions for the gatekeeper
+
+- r3 review scope: the review-r2 diff only. All 31 manifest hashes are unchanged in this round (live appH is
+  c2bc9e9f… / 1,567,674 B, and I wrote nothing outside the proposal folder), so the ordinal-192 full scan stays
+  valid.
+- Re-run `make_payload_r3.py`, `independent_post_r3.py` and `assemble_proposal_r3.py`. Then:
+  - check that `diff payload_src_r2.tex payload_src_r3.tex` shows only L80–81;
+  - check that POST is `dc4dce85d140b6cbee2a3178dbc3cf8fd592332a`, 1,576,724 B.
+- Certificate: the probe for the new sentence is "the remainder of second order in τ". The requested literal "For
+  T_n the derivative in" cannot match pdftotext output (see the probe note).
+- Integrator plan, unchanged from review-r2:
+  - single file, appH;
+  - OLD1→NEW1 and OLD2→NEW2, each span exactly once;
+  - insert payload_r3_crlf.tex immediately before the single anchor
+    `\paragraph{The interface-deformed cone operator (model classification; not closure).}`, keeping the
+    blank-line join.
+- Ledger and frontier wording must keep "at first order about the constant block" and must name (U3)/(DL) as the
+  remaining sketched item.
+- Must not be asserted:
+  - (U3), or that (DL) holds;
+  - R4's O(1) for base-smooth data;
+  - anything about nonconstant backgrounds or the stationarity step.

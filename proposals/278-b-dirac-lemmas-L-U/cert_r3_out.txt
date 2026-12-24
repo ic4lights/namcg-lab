@@ -1,0 +1,16 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+dc4dce85d140b6cbee2a3178dbc3cf8fd592332a chapters/appH-microscopic-proofs.tex (1576724 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 641 pages, 4513565 bytes
+probe 'are given in the next paragraph': 1
+probe 'which is sketched, not written out': 1
+probe 'these estimates bound it only by': 1
+probe 'stated above for the sphere': 1
+probe 'the remainder of second order in τ': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS

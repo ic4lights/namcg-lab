@@ -1,0 +1,52 @@
+\paragraph{Configuration-dependent area coefficients and the \(\LUV^2\) defect (derivation within the class; bounded obstruction; not closure).}
+The preceding paragraph takes the coefficient \(c\) of \(A_G(\partial D)\) constant. A subsystem regulated by the
+matrix algebra need not give a constant coefficient: the \(G\)-volume per matrix state, \((2\pi)^2\rho\), varies
+about nonconstant backgrounds, and the paragraph on locality of the \(\LUV^2\) term records the form
+\(\int_{\partial D}c\,\mathrm dA_G\) for proper-time limits that enter pointwise. Keep the setting, the balls and the
+directions of the preceding two paragraphs, and let \(c\) be a smooth function of the value of \(\omega\) that does
+not depend on the normal of \(\partial D\). For geodesic balls of a smooth three-metric and every smooth \(c\),
+\[
+  \int_{\partial D}c\,\mathrm dA=4\pi\ell^2c(p)
+  +\ell^4\Bigl(\frac{2\pi}{3}\,\Delta c-\frac{2\pi}{9}\,c\,R\Bigr)(p)+O(\ell^6)
+\]
+(Riemann normal coordinates), so that at fixed volume, along a direction for which \(c\) is unchanged to second order
+at \(p\),
+\[
+  \delta\int_{\partial D}c\,\mathrm dA_G\Big|_V
+  =-\frac{2\pi}{15}\,\ell^4c(p)\,\delta R_\Pi(p)+\frac{2\pi}{3}\,\ell^4\,(\delta\Delta)c\,(p)+O(\ell^6),
+\]
+with \(\delta\Delta\) the first-order change of the Laplace--Beltrami operator of the metric induced on \(\Pi\).
+If \(c\) changes at \(p\), the term \(4\pi\ell^2\delta c(p)\), of lower order in \(\ell\), is added.
+
+\emph{Order \(\ell^2\).} On the directions of the preceding paragraph the values \(\delta\omega(p)\) fill the
+five-dimensional tangent space at \(\omega(p)\) of the level set of \(\operatorname{Pf}\omega\) (checked at the
+backgrounds below). The term of order \(\ell^2\) therefore vanishes on all these directions if and only if the
+differential of \(c\) at \(\omega(p)\) is proportional to that of \(\rho\). Among coefficients that depend on the
+value of \(\omega\) alone, only functions of \(\rho\) pass, as for the proper-time limits of the paragraph on
+locality of the \(\LUV^2\) term.
+
+\emph{Order \(\ell^4\).} Let \(c=c_0e^{F(\ln\rho)}\) with \(c_0\neq0\), and let the balls and their volume be taken
+in a metric \(e^{2\psi(\ln\rho)}G\), which includes \(G\). With \(V=\mathrm d\ln\rho\), the formulas above and the
+scalar curvature \(e^{-2\varphi}(R-4\Delta\varphi-2\lvert\mathrm d\varphi\rvert^2)\) of the three-metric
+\(e^{2\varphi}h\) show that the fixed-volume first variation is a nonzero multiple of
+\[
+  \delta R_\Pi(p)-a\,(\delta\Delta)\ln\rho\,(p)-b\,\delta\bigl(G_\Pi^{ij}\bigr)V_iV_j(p)+O(\ell^2),
+\]
+with constants \(a\) and \(b\) fixed by the first two derivatives of \(F\) and \(\psi\) at \(\ln\rho(p)\).
+Stationarity therefore requires \(\delta R_\Pi(p)\), as a linear function of the direction, to lie in the span of
+the other two. At exact rational two-jets of \(\bar\omega\) with \(\mathfrak J=\partial\mathfrak J=0\) at \(p\) and the
+slice \(x^2=0\) totally geodesic at \(p\), anisotropic and isotropic, at three gradient scales, on the whole space of
+about one hundred directions computed in floating point, the relative distance of \(\delta R_\Pi(p)\) from that span
+lies between \(0.24\) and \(0.71\), and the part of \(\delta R_\Pi(p)\) carried by \(\rho\) alone, \(-2\) times the
+first-order change of \(-\nabla_n\nabla_n\ln\rho+\tfrac12\Box_G\ln\rho\), is not in the span either. At the
+constant block both functionals vanish together with \(\delta R_\Pi(p)\). Hence no coefficient that is a function of
+\(\rho\), with balls of any metric \(e^{2\psi(\ln\rho)}G\), supplies the term required by the preceding paragraph.
+The two functionals contain the direction and its first derivatives at \(p\) only, whereas \(\delta R_\Pi(p)\) also
+contains its second derivatives.
+
+These statements are for the setting of the preceding two paragraphs, coefficients that are local functions of the
+value of \(\omega\), the prescriptions stated and the two-jets tested. A coefficient that depends on the normal of
+\(\partial D\), a Noether-charge density of the action at \(\partial D\), a change of the covariance of the state and
+terms of other orders in \(\LUV\) are not covered. They do not compute a coefficient from the matrix algebra, do not
+construct a bounded-region subsystem for nonconstant \(\Theta\), and do not derive Assumption~\ref{ass:EE}.
+Problem~B remains open and PROGRAMME CONDITIONAL.
