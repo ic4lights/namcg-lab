@@ -1,0 +1,55 @@
+OLD count in PRE = 1
+OLD at PRE line 6629
+escape-survival NEW OK
+CTRL-FIRED escape-survival
+CTRL-FIRED backslash-count
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\mathbb
+CTRL-FIRED html-entity
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED old-exactly-once
+OLD 1122 B sha1 b7799dbdd8df92d095d51800c63230a5d86f95e0 | NEW 1964 B sha1 fe6f14378dee285b1be034e7f7bb47c483717758
+PRE lines 9274, POST lines 9278 (delta +4)
+PRE   sha1 a4900ec71f1a20d9a126c807bb86fe6356aa33e9  1577525 B
+POST  sha1 b498394c6f3d68a5495500220b8ecb01421519dd  1578367 B  (delta +842 B)
+POST(independent slice) sha1 b498394c6f3d68a5495500220b8ecb01421519dd
+ALL GENERATOR CHECKS PASS
+run_capped: rc=0 wall=0.2s

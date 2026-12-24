@@ -1,0 +1,33 @@
+PASS 0.1 [e1,e2] = -cot e2 (anholonomy of the fixed frame)
+PASS 0.2 [h1,h2] = -cot h2 - xi (merged equation, true for the h_a)
+PASS 0.3 xi-component of [h1,h2] is -csc^2
+PASS 0.4 [xi,h_a] = 0 for a = 1,2
+PASS 0.5 TOOTH-O1: h_a violate [S_12,h_1] = -h_2 (S_12 = +xi)
+PASS 0.6 TOOTH-O1: h_a violate it for S_12 = -xi as well
+PASS 0.7 h_1 not divergence-free (div = cot theta): fixed-frame lifts need t_a != 0
+PASS 1.1 u_f^g omega^c_g d/du_f^c = omega d/dpsi on SO(2) (vertical part of the coordinate form)
+NOTE 1.2 (inference from 1.1, not a check) D_a = u_a^b (e_b - omega_b xi): D1 = cos h1 - sin h2, D2 = sin h1 + cos h2
+PASS 2.1 first relation, all (c,d,a), S_12 = xi: [xi,D1] = -D2, [xi,D2] = D1
+PASS 2.2 TOOTH: S_12 = -xi fails
+PASS 2.T TOOTH non-equivariant variant fails first relation: opposite sense u(-psi)
+PASS 2.T TOOTH non-equivariant variant fails first relation: double angle u(2psi)
+PASS 2.T TOOTH non-equivariant variant fails first relation: constant rotation u(pi/5)
+PASS 3.1 [D1,D2] = -xi exactly
+NOTE 3.2 (reading of 3.1 against the second relation, not a check) T = 0, R_12^12 S_12 = -xi: R_12^12 = -1, F = 0
+PASS 3.3 TOOTH: [D1,D2] != -cot D2 - xi (the merged equation does not hold for the class operators)
+PASS 3.4 TOOTH: [D1,D2] != +xi
+PASS 3.5 d omega^{12}(e1,e2) = +1 (Gauss curvature 1)
+PASS 3.6 -xi is not in the span of D1, D2 (vertical vs horizontal)
+PASS 3.7 det(D1,D2,xi) = csc theta != 0: pointwise frame of the bundle
+PASS 3.8 [D1,D2] obeys Leibniz (first order)
+PASS 4.1 sum_a [D_a,[D_a,D_b]] = -D_b (R_ab^ae = -Ric_b^e, Ric_b^e = delta_b^e on the unit sphere)
+PASS 4.2 TOOTH: with the h_a the same sum is not -h_b
+PASS 5.1 [lam xi, D_a] = lam[xi,D_a] - (D_a lam) xi = lam^c_a D_c - (D_a lam) S_12
+PASS 5.2 explicitly [lam xi, D1] = -lam D2 - (D1 lam) xi
+PASS 5.3 TOOTH: merged form [lam xi, D_a] = -(D_a lam) xi fails for the class operators
+PASS 5.4 lambda^{12} = det(u) lam_hat^{12} = lam_hat: a base function for SO(2)
+PASS 6.1 div D1 = div D2 = div xi = 0 (t_a = T_ac^c/2 = 0 consistent)
+PASS 6.2 TOOTH: div h_2 = 0 but div h_1 = cot theta != 0
+PASS 7.1 sum ad_J^2 on End(C^N) has spectrum l(l+1), mult 2l+1, 0<=l<=N-1 (N=2..5; paragraph claim kept)
+ALL CHECKS PASS
+run_capped: rc=0 wall=6.3s
