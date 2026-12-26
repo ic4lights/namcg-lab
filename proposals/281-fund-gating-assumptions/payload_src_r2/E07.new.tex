@@ -1,0 +1,33 @@
+\begin{lemma}[Allowed tensor variations]
+  \label{lem:arbitrary}
+  Let the tensor block be quantised with the quadratic
+  action~\eqref{eq:FP}. A smooth symmetric \(T_{\mu\nu}\) with
+  \(T_{0\mu}=0\), \(\partial^iT_{ij}=0\), \(T^i{}_i=0\) and
+  \(\square T_{\mu\nu}=m_T^2T_{\mu\nu}\), whose data on each slice of
+  constant \(t\) decrease faster than any power at spatial infinity, is
+  allowed in the sense of Definition~\ref{def:allowed}.
+\end{lemma}
+
+\begin{proof}
+  Such a tensor has \(\partial^\mu T_{\mu\nu}=0\) and vanishing trace,
+  so \(\mathcal{E}_{\mu\nu}[T]=\square T_{\mu\nu}\) and it
+  solves~\eqref{eq:FP-eom} and its traceless projection. On the
+  spatial transverse traceless part of the block, the traceless
+  projection of~\eqref{eq:FP-eom} is \((\square-m_T^2)T_{ij}=0\),
+  decoupled from the other components. The Weyl operator \(W(T)\) of
+  the block built from the data of \(T_{ij}\) at \(t=0\) therefore
+  shifts the field operator \(\hat T_{\mu\nu}\) by \(T_{\mu\nu}\) at
+  every event. For every state \(\rho\) of the block in which the field
+  has an expectation value, \(\rho_s=W(sT)\rho\,W(sT)^*\) is a
+  differentiable family of states of the same dynamics along which
+  that expectation value changes by \(sT_{\mu\nu}\); this is
+  Condition~4. Conditions~1 and~2 hold by smoothness and decay. The
+  tensor block was split off algebraically in Chapter~5. Gauge fixing
+  of diffeomorphisms and local Lorentz transformations removes
+  \(\psi\)-mixing and \(\omega\)-mixing at this order, and fixed
+  volume constrains the trace sector, which has already been
+  projected out; this is Condition~3. For \(m_T^2<0\) the modes with
+  spatial wave number below \(|m_T|\) grow exponentially, so the block
+  then has no ground state and \(\rho\) is not one; the family exists
+  nonetheless.
+\end{proof}

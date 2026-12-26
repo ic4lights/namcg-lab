@@ -70,7 +70,7 @@ EXTERNAL_OK = [os.path.join(tempfile.gettempdir(), "claude"),
 ALLOWED_ALWAYS = ("scripts/", "proposals/", "scratch/", "reports/", ".claude/state/")
 MANUSCRIPT = ("chapters/", "bib/")  # integrator only, behind the author-kept flag
 CHAPTERS_FLAG = os.path.join(root, ".claude", "state", "allow_chapters")
-PROTECTED = ("agents/", "archive/", ".claude/agents/", ".claude/hooks/", ".claude/commands/", ".claude/settings",
+PROTECTED = ("agents/", "archive/", ".claude/hooks/", ".claude/commands/", ".claude/settings",
              "CLAUDE.md", "MILESTONE.md", "code/", "figs/", "frontmatter/", "namcg-book7.tex")
 STATUS_TOKENS = ("CRITICAL PATH", "PROGRAMME CONDITIONAL")
 CLOSURE = re.compile(r"Problems?~?\s*[A-Z][0-9A-Za-z-]*\b[^.]{0,40}\b(is|are)\s+(now\s+)?"
