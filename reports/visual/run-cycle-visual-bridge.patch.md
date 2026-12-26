@@ -3,7 +3,7 @@
 Insert after the "Pathfinder and adversary in the loop" paragraph of `.claude/commands/run-cycle.md`:
 
 **Visual bridge in the loop (author directive, 2026-12-26).** The advisory agent `visual-bridge` (definition in
-`.claude/agents/visual-bridge.md`) links the lab to the remote vision-only swarm at `C:\Users\redgi\Projects\visual\`,
+`.claude/agents/visual-bridge.md`) links the lab to the remote vision-only swarm at `../visual/`,
 using files only. It has the same containment as the other advisory agents:
 - it is not counted toward `--items` or `--rounds`;
 - it is skipped first under rate or budget pressure;
