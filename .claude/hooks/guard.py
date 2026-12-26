@@ -67,7 +67,7 @@ def flat(s):
 # Outside the repository: only Claude's session scratchpad and per-project memory/tool-results.
 EXTERNAL_OK = [os.path.join(tempfile.gettempdir(), "claude"),
                os.path.join(os.path.expanduser("~"), ".claude", "projects")]
-ALLOWED_ALWAYS = ("scripts/", "proposals/", "scratch/", "reports/", ".claude/state/")
+ALLOWED_ALWAYS = ("scripts/", "proposals/", "scratch/", "reports/", ".claude/state/", "../visual/swarm/mail/inbox/", "../visual/incoming/")
 MANUSCRIPT = ("chapters/", "bib/")  # integrator only, behind the author-kept flag
 CHAPTERS_FLAG = os.path.join(root, ".claude", "state", "allow_chapters")
 PROTECTED = ("agents/", "archive/", ".claude/hooks/", ".claude/commands/", ".claude/settings",

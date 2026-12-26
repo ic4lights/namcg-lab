@@ -1,0 +1,74 @@
+\paragraph{The Jordan cut on nonconstant backgrounds through a Darboux tuple (derivation within the class; not closure).}
+Keep the operators \(J_\mu\) and \(\mathrm{ad}_\mu\) of the paragraph on the Jordan cut in Section~\ref{sec:status-B}, written \(J^Y_\mu\) and \(\mathrm{ad}^Y_\mu\) when they are built from a tuple \(Y\) in place of the coordinate matrices.
+Call self-adjoint \(Y^\mu\) on \(\mathcal H\) a Darboux tuple if \([Y^\mu,Y^\nu]=\mathrm i\theta_0^{\mu\nu}\) with \(\theta_0\) constant and nondegenerate and the \(Y^\mu\) generate an irreducible regular representation of the Weyl relations, as the constant block does.
+(i) For a Darboux tuple the identities of that paragraph give \([J^Y_\mu,J^Y_\nu]=0\) and \([J^Y_\mu,\mathrm{ad}^Y_\nu]=\mathrm i\theta_0^{\mu\nu}\), so its constant-block construction applies with \(Y\) in place of the coordinate matrices.
+For a unitary \(U\) on \(\mathcal H\) let \(\mathrm{Ad}_U\phi=U\phi U^*\), a unitary of the Hilbert--Schmidt fluctuations that commutes with \(\phi\mapsto\phi^\dagger\).
+For every tuple \(Y\) and every Borel set \(R\subset\mathbb R^4\),
+\[
+  J^{UYU^*}_\mu=\mathrm{Ad}_U\,J^Y_\mu\,\mathrm{Ad}_U^{*},\qquad
+  \mathrm{ad}^{UYU^*}_\mu=\mathrm{Ad}_U\,\mathrm{ad}^Y_\mu\,\mathrm{Ad}_U^{*},
+\]
+and, when the \(J^Y_\mu\) commute,
+\[
+  1_R(J^{UYU^*})=\mathrm{Ad}_U\,1_R(J^Y)\,\mathrm{Ad}_U^{*}.
+\]
+By the Stone--von Neumann theorem two Darboux tuples with the same \(\theta_0\) are conjugate by a unitary that is unique up to phase.
+Every Jordan cut built from a Darboux tuple, with its slice and its statements on midpoint kernels, is therefore the image under one \(\mathrm{Ad}_U\) of the cut of the constant block with the same \(\theta_0\), and the only datum it adds to that cut is the unitary modulo phase.
+This holds for any Darboux tuple, including a canonical pair of the kind classified for the rank-\(4\) stationary point of this section, but (i) does not select one.
+
+(ii) \emph{Selection.} Let the coordinate matrices \(X^\mu\) have commutators \(C^{\mu\nu}\) with \(C^{\mu\nu}-\mathrm i\theta_0^{\mu\nu}\) Hilbert--Schmidt; this fixes \(\theta_0\), since a nonzero multiple of the identity is not Hilbert--Schmidt.
+The rank-\(4\) stationary point is outside this class, since its commutators are unbounded.
+Fix a positive-definite form \(h_{\mu\nu}\) on the index set, such as \(\delta_{\mu\nu}\) of the Euclidean section, and, on Darboux tuples \(Y\) with \(Y-X\) Hilbert--Schmidt, put
+\[
+  S_h[Y]=h_{\mu\nu}\operatorname{Tr}\bigl((Y^\mu-X^\mu)(Y^\nu-X^\nu)\bigr)\ \ge0 .
+\]
+By (i) the Darboux tuples with a given \(\theta_0\) form one orbit of the unitaries, with tangent directions \(\mathrm i[G,Y]\).
+Along \(Y\mapsto e^{\mathrm i\epsilon G}Ye^{-\mathrm i\epsilon G}\), for self-adjoint \(G\) of finite rank, the derivative of \(S_h\) at \(\epsilon=0\) is \(-2\mathrm i\,h_{\mu\nu}\operatorname{Tr}(G[Y^\mu,X^\nu])\), because \(h_{\mu\nu}[Y^\mu,Y^\nu]=0\) for symmetric \(h\).
+The critical points of \(S_h\) are therefore the Darboux tuples with
+\[
+  h_{\mu\nu}\,[Y^\mu,X^\nu-Y^\nu]=0 ,
+\]
+which is the background gauge condition, with weights \(h\), for the fluctuation \(X-Y\) about \(Y\).
+The functional and the condition are unchanged under \(X\mapsto UXU^*\), \(Y\mapsto UYU^*\).
+If the coordinate matrices form a Darboux tuple, \(Y=X\) is the unique minimiser, since \(S_h[Y]=0\) forces \(Y=X\) for positive-definite \(h\), and the selected cut is the constant-block cut.
+To first order, fix a Darboux tuple \(x\) with \(X-x\) Hilbert--Schmidt and write \(X^\mu=x^\mu+\theta_0^{\mu\alpha}A_\alpha\), with \(A_\alpha\) read through the Weyl map of \(x\) and \(F=\mathrm dA\).
+To first order in \(A\) and \(G\),
+\[
+  C^{\mu\nu}-\mathrm i\theta_0^{\mu\nu}=\mathrm i\theta_0^{\mu\alpha}\theta_0^{\nu\beta}F_{\alpha\beta},\qquad
+  e^{\mathrm iG}x^\mu e^{-\mathrm iG}=x^\mu+\theta_0^{\mu\alpha}\partial_\alpha G ,
+\]
+the second giving the Darboux tuples near \(x\), and, with \(K^{\alpha\beta}=\theta_0^{\mu\alpha}h_{\mu\nu}\theta_0^{\nu\beta}\) positive definite, \(S_h\) is a positive multiple of
+\[
+  \int\mathrm d^4x\,(\partial_\alpha G-A_\alpha)K^{\alpha\beta}(\partial_\beta G-A_\beta).
+\]
+For square-integrable \(A\) and \(\partial G\) its minimiser is unique, and
+\[
+  Y^\mu-X^\mu=-\theta_0^{\mu\alpha}(P_KA)_\alpha,\qquad
+  P_KA=A-\partial\,\Delta_K^{-1}\partial_\alpha\bigl(K^{\alpha\beta}A_\beta\bigr),\qquad
+  \Delta_K=K^{\alpha\beta}\partial_\alpha\partial_\beta ,
+\]
+where \(\Delta_K=-h_{\mu\nu}\mathrm{ad}^x_\mu\mathrm{ad}^x_\nu\) is the matrix Laplacian of \(x\).
+In Fourier variables
+\[
+  \widehat{P_KA}_\beta
+  =-\mathrm i\,\frac{K^{\alpha\gamma}k_\gamma\hat F_{\alpha\beta}}{k_\rho K^{\rho\sigma}k_\sigma},
+\]
+so to first order \(Y-X\) depends on \(A\) only through \(F\), hence only on \(C\); it is unchanged under \(A\mapsto A+\partial\lambda\) and vanishes when \(C\) is constant.
+The minimiser depends on \(h\): two positive-definite forms give different tuples in general.
+For the Lorentzian form \(\eta_{\mu\nu}\), \(K\) is indefinite, \(S_h\) is unbounded below along the \(\partial G\) whose Fourier support meets \(k_\alpha K^{\alpha\beta}k_\beta<0\), and the selection by a minimum fails.
+
+(iii) \emph{Dressing and gauge transformations.} Let \(\sigma^\mu\) be the symbol of \(X^\mu\) in the Weyl calculus of the selected \(Y\), so that \(J^Y_\mu\) acts as multiplication by the coordinate \(y^\mu\).
+Since \(\tfrac12(\sigma\star f+f\star\sigma)=\sigma f\) for affine \(f\), the operators \(J'_\mu=\sigma^\mu(J^Y)\) commute, \(J^X_\mu-J'_\mu\) annihilates the images of the affine functions, and for \(\sigma^\mu\) of degree at most \(2\)
+\[
+  J^X_\mu-J'_\mu=-\tfrac18\,\theta_0^{\alpha\beta}\theta_0^{\gamma\delta}\,(\partial_\alpha\partial_\gamma\sigma^\mu)\,\partial_\beta\partial_\delta
+\]
+exactly, while in general this is the first term of its Moyal expansion.
+The commutator \(\tfrac14\mathrm{ad}_{C^{\mu\nu}}\) of the \(J^X_\mu\) therefore comes from a part of second order in derivatives, and the \(J^X_\mu\) admit a commuting dressing with no obstruction at first order in the background gradient.
+Its joint projections are \(1_{\sigma^{-1}(R)}(J^Y)\), so it gives the cuts of \(Y\) with relabelled regions.
+In the same calculus \(\mathrm{ad}^X_\mu f=\sigma^\mu\star f-f\star\sigma^\mu\) is \(\mathrm i\theta_0^{\alpha\beta}\partial_\alpha\sigma^\mu\,\partial_\beta f\) exactly for \(\sigma^\mu\) of degree at most \(2\), and each term of its Moyal expansion is a differential operator in general.
+A linearised gauge transformation \(\delta a^\mu=\mathrm i[X^\mu,u]\) with \(u\) in the range of \(1_R(J^Y)\) therefore stays in that range, exactly for symbols of degree at most \(2\) and at each order of the Moyal expansion otherwise.
+Under \(X\mapsto UXU^*\) and \(\phi\mapsto U\phi U^*\) a unique selected tuple goes to \(UYU^*\) and the cut to its image under \(\mathrm{Ad}_U\).
+
+These are exact operator identities with the Stone--von Neumann theorem in (i), an exact first-variation formula and exact covariance and reduction statements in (ii), a first-order derivation for coordinate matrices within Hilbert--Schmidt distance of a Darboux tuple in (ii), and exact statements on polynomial symbols in (iii), with finite-matrix, exact symbolic and Fourier-grid computations.
+The positive-definite form \(h\) and the selection by \(S_h\) are inputs.
+They do not derive the selection from the matrix theory or its integral, prove existence or uniqueness of a minimiser beyond first order, treat the Lorentzian form, coordinate matrices outside the class of (ii), the canonical momenta and the state of the Gaussian action about \(X\), the replica entropy on such backgrounds, the electric centre of the connection sector or a gauge-invariant subalgebra, identify a region of the joint spectrum with a diamond without Assumption~\ref{ass:emergent-op}, identify any generator with \(H_D\) of Definition~\ref{def:rhoD}, derive the dictionary assumption, and close nothing in Problem~A.

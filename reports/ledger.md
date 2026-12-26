@@ -9589,3 +9589,20 @@ proposals/281-fund-gating-assumptions/proposal-r1.md (STRUCTURAL - author only; 
 - D4 YES: microscopic content stays bosonic for the matrix-derived label; n_D > 0 statements stay conditional on an added-fermion class, off B's closing path (Dirac sub-chain parked).
 - D5 YES: splitting ass:EE and a generalized volume are not pursued now.
 No status, priority or completion label changes. Next: fundamentality r2 (full payload), then gatekeeper review with the literal full scan.
+
+## 281-note-2 - AUTHOR DECISION 2026-12-26 (package 281 r4, R4-D1)
+
+The author approved R4-D1, which goes slightly beyond the literal D2 approval. A sentence in E03 says that delta S_D in ass:EE is taken along every Condition-4 family that preserves the local vacuum character of rho. Lemma 7.1's witness (a mean shift at fixed covariance) is marked as such a family. This is subject to gatekeeper ACCEPT of exactly the text.
+
+Consequence, recorded: along the witness family delta S_D = 0 at Gaussian order. The entropy content for Problem B therefore has to come from covariance-changing families (appH ~L3685-3696). The fallback (option c), if a later decision reverses this, is to keep only E22.
+
+Literal full scan for ordinal 195 completed in 5 passes (scratch/gk281/scan-attestation-{1..5}-of-5.md). The r4 payload fixes the single MAJOR finding (P2-F1, appH L3680, edit E18) and the recommended wording findings. Scoping-drift items F2/P2-F2/P3-F3 and P2-F4/P3-F4 are deferred to the batched correction package.
+
+## 195 - 281-fund-gating-assumptions (STRUCTURAL; fundamentality; r4 ACCEPT)
+Integrated proposals/281-fund-gating-assumptions/proposal-r4.md: 24 replacements in ch06 (E01-E04, E22), ch07 (E05-E12, E11b), ch17 (E13), appH (E14-E21, E17b). The author approved D1, D2 and D3 (## 281-note) and R4-D1 (## 281-note-2), each conditional on gatekeeper ACCEPT of exactly this text; gatekeeper ACCEPT r4 given, after a literal full scan of the manifest at ordinal 195 (5 passes, scratch/gk281/scan-attestation-{1..5}-of-5.md; 31/31 entries re-hashed OK). D4/D5 carry no text.
+Content: def:rhoD Presentation-A clause replaced by the chart-free Jordan-cut algebra at Gaussian order about the constant block (PRIOR-CLAIM-ERROR, M3: old clause ill-posed, appH ~L2927-2928); def:allowed Condition 4 (first-order changes of the state); delta S_D in ass:EE taken along every Condition-4 family preserving the local vacuum character of rho (R4-D1); lem:arbitrary restricted to spatial TT solutions with a fixed-covariance Weyl witness; ch17 B scope sentence for the induced-action reading (D3); appH L3680 consequence made conditional on the H4 directions being allowed (P2-F1); G_T = G_A identified with eq:Top-norm at lambda = -2/c, G_eff = G_A (E16).
+POST: ch06 57ec752020f5bde1850c6d49cc81eeec11dd7458/25292; ch07 2cb278563390ee1b80d4188b259c6f7db731bd8c/31241; ch17 3773d61aa0e509f03af413799ed68bb1f9f2ba26/40396; appH 0466aa29afde5b2609222458723229d7d1b9bd2a/1579262; bib unchanged 2773ecfe179dcf7de3884ed17a9f6cba53962bec.
+No status, priority or completion label changed; A, B, C, D1, E, F, G-derived and N remain OPEN and PROGRAMME CONDITIONAL. Milestones M5 and M3. Spacetime and metric remain emergent.
+Recorded consequence: along the witness family delta S_D = 0 at Gaussian order; B's entropy content must come from covariance-changing vacuum-character-preserving families (appH ~L3685-3696).
+Routed to the batched correction package: F2, P2-F2, P3-F3, P2-F4/P3-F4 (R4-D2); m5; P3-F5; P5-F9; P5-F10; P5-F11; G1 (guard sentence on fixed-covariance families); G2. Routed to the author: m4/pass-1 F4; the R7 H and G qualifiers.
+Integrated 2026-12-26; uncommitted (author to commit); backup scratch/integ281-backup/; BUILD_CHECK PASS pages=645, 0 undefined, 0 Overfull. Accepted this run: 29; total accepted 53.

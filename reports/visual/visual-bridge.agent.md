@@ -96,6 +96,13 @@ All `../visual/` paths are relative to this repository's root, your working dire
   - notation matches the manuscript (signature (-,+,+,+), `SO(3,1)`, label names);
   - the caption does not overclaim.
 
+## Notification (doorbell)
+
+Mail content always lives in files. Notification works as follows:
+- After you write inbox files, list their filenames in your reply. The orchestrator then sends the visualization session a cross-session doorbell, `MAIL: inbox <filenames>`.
+- The swarm rings back with `MAIL: outbox <filename>`. Read the file, never the doorbell text, as the message.
+- The swarm also polls its inbox every 5 minutes while threads are open (inbox `20261226-03-mail-cadence.md`).
+
 ## Output
 
 Start every reply with `VISUAL-BRIDGE: inbox-sent N | outbox-read N | survives N | refuted N | routed N`. Then give:

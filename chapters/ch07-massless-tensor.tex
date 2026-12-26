@@ -7,8 +7,9 @@ After this chapter the reader should be able to:
   \item write the Fierz--Pauli quadratic action for \(T_{\mu\nu}\)
         and the linearized Einstein operator that remains when
         \(m_T=0\);
-  \item substitute a compactly supported tensor variation into the
-        entanglement Ward identity and see where \(m_T^2\) appears;
+  \item substitute an allowed tensor variation, a first-order change
+        of the state, into the entanglement Ward identity and see
+        where \(m_T^2\) appears;
   \item state Theorem~\ref{thm:mT} with its hypotheses, and say which
         hypotheses are still assumptions of the framework;
   \item count the two remaining TT polarizations;
@@ -45,11 +46,14 @@ that action contains a mass term, the modular side contains a piece
 proportional to
 \(m_T^2 T_{\mu\nu}\). The geometric side does not. If the
 Einstein-operator terms of the two sides cancel, compatibility for
-arbitrary compactly supported \(T_{\mu\nu}\) forces \(m_T^2=0\). For
-the metric stress they do not cancel; the cancellation is the
+every allowed \(T_{\mu\nu}\) forces \(m_T^2=0\). For the metric
+stress they do not cancel; the cancellation is the
 normalisation~\eqref{eq:Top-norm} posited in Theorem~\ref{thm:mT}.
-For variations that solve~\eqref{eq:FP-eom} near the diamond no
-normalisation is needed (Proposition~\ref{prop:mT-onshell}).
+The allowed variations are first-order changes of the state
+(Definition~\ref{def:allowed}). Where the dynamics of the block
+is~\eqref{eq:FP} they solve the traceless projection
+of~\eqref{eq:FP-eom}, and for them no normalisation is needed
+(Proposition~\ref{prop:mT-onshell}).
 
 That is the argument. The rest of the chapter writes it so that each
 step can be rejected independently.
@@ -267,22 +271,43 @@ expression in Riemann normal coordinates is
    +O(R_{\alpha\beta\gamma\delta}\ell^3).
 \end{equation}
 
-\begin{lemma}[Arbitrary tensor sources]
+\begin{lemma}[Allowed tensor variations]
   \label{lem:arbitrary}
-  Compactly supported, smooth, traceless, symmetric variations
-  \(T_{\mu\nu}\) are allowed in the sense of
-  Definition~\ref{def:allowed}. In particular they may be chosen
-  independently in each small diamond, up to the fixed-volume
-  constraint already used.
+  Let the tensor block be quantised with the quadratic
+  action~\eqref{eq:FP}. A smooth symmetric \(T_{\mu\nu}\) with
+  \(T_{0\mu}=0\), \(\partial^iT_{ij}=0\), \(T^i{}_i=0\) and
+  \(\square T_{\mu\nu}=m_T^2T_{\mu\nu}\), whose data on each slice of
+  constant \(t\) decrease faster than any power at spatial infinity, is
+  allowed in the sense of Definition~\ref{def:allowed}.
 \end{lemma}
 
 \begin{proof}
-  The tensor block was split off algebraically in Chapter~5. Gauge
-  fixing of diffeomorphisms and local Lorentz transformations
-  removes \(\psi\)-mixing and \(\omega\)-mixing at this order but
-  does not constrain the nine components of \(T_{\mu\nu}\) beyond
-  smoothness and compact support. Fixed volume constrains the
-  trace sector, which has already been projected out.
+  Such a tensor has \(\partial^\mu T_{\mu\nu}=0\) and vanishing trace,
+  so \(\mathcal{E}_{\mu\nu}[T]=\square T_{\mu\nu}\) and it
+  solves~\eqref{eq:FP-eom} and its traceless projection. On the
+  spatial transverse traceless part of the block, the traceless
+  projection of~\eqref{eq:FP-eom} is \((\square-m_T^2)T_{ij}=0\),
+  decoupled from the other components in the action. The Weyl operator \(W(T)\) of
+  the block built from the data of \(T_{ij}\) at \(t=0\) therefore
+  shifts the field operator \(\hat T_{\mu\nu}\) by \(T_{\mu\nu}\) at
+  every event. For every state \(\rho\) of the block in which the field
+  has an expectation value, \(\rho_s=W(sT)\rho\,W(sT)^*\) is a
+  differentiable family of states of the same dynamics along which
+  that expectation value changes by \(sT_{\mu\nu}\); this is
+  Condition~4. Along the family only the mean of the field changes,
+  not its connected correlation functions, so for a Gaussian \(\rho\)
+  the entropy of every region is unchanged along it: the family
+  injects no excited-state entropy and preserves the local vacuum
+  character of \(\rho\) (Section~\ref{sec:ch6-allowed}). Conditions~1
+  and~2 hold by smoothness and decay. The
+  tensor block was split off algebraically in Chapter~5. Gauge fixing
+  of diffeomorphisms and local Lorentz transformations removes
+  \(\psi\)-mixing and \(\omega\)-mixing at this order, and fixed
+  volume constrains the trace sector, which has already been
+  projected out; this is Condition~3. For \(m_T^2<0\) the modes with
+  spatial wave number below \(|m_T|\) grow exponentially, so the block
+  then has no ground state and \(\rho\) is not one; the family exists
+  nonetheless.
 \end{proof}
 
 \begin{lemma}[Integral identity implies point identity]
@@ -355,9 +380,9 @@ expression in Riemann normal coordinates is
 
 \begin{proof}
   Lemma~\ref{lem:point} gives \(m_T^2 T_{\mu\nu}=0\) at every event.
-  The tensor block is not the zero field: linearized gravitational
-  waves, if they exist, are particular solutions for \(T_{\mu\nu}\).
-  Hence \(m_T^2=0\). Substituting into~\eqref{eq:FP} produces
+  By Lemma~\ref{lem:arbitrary} there are allowed \(T_{\mu\nu}\) that
+  are nonzero at an event, such as the variation \(T^0_{\mu\nu}\) in
+  the proof of Proposition~\ref{prop:mT-onshell}. Hence \(m_T^2=0\). Substituting into~\eqref{eq:FP} produces
   \eqref{eq:EH-lin} after an integration by parts, boundary terms
   being discarded for compactly supported variations. Gauge
   invariance~\eqref{eq:FP-gauge} is the standard invariance of the
@@ -435,21 +460,28 @@ expression in Riemann normal coordinates is
   Hence \(m_T^2T_{\mu\nu}(p)=0\), and \(T_{\mu\nu}(p)\neq0\) gives
   \(m_T^2=0\).
 
-  For existence, take a nonzero real \(k^\mu\) with
-  \(k_\mu k^\mu=-m_T^2\) and a nonzero real constant symmetric
-  \(\epsilon_{\mu\nu}\) with \(\epsilon^\mu{}_\mu=0\) and
-  \(k^\mu\epsilon_{\mu\nu}=0\); after a rotation \(k^\mu\) lies in the
-  \((t,z)\)-plane, and \(\epsilon_{12}=\epsilon_{21}=1\), all other
-  components zero, is such a tensor. Then
-  \(T^0_{\mu\nu}=\epsilon_{\mu\nu}\cos(k\cdot x)\) has
-  \(\partial^\mu T^0_{\mu\nu}=0\) and
-  \(\mathcal{E}_{\mu\nu}[T^0]=\square T^0_{\mu\nu}\), which equals
-  \(m_T^2T^0_{\mu\nu}\),
-  so it solves~\eqref{eq:FP-eom} and its traceless projection, and
-  \(T^0_{\mu\nu}(0)=\epsilon_{\mu\nu}\). Let \(\chi\) be smooth with
-  compact support and equal to one on a neighbourhood of \(p=0\). Then
-  \(\chi T^0_{\mu\nu}\) is allowed by Lemma~\ref{lem:arbitrary} and has
-  the stated properties.
+  For existence, let \(\epsilon^0_{12}=\epsilon^0_{21}=1\), all other
+  components zero, and for a spatial wave vector \(\mathbf k\) off the
+  negative \(z\)-axis let \(\epsilon(\mathbf k)\) be the image of
+  \(\epsilon^0\) under the rotation that takes the \(z\)-axis to
+  \(\mathbf k\) in the plane of the two. It is spatial, symmetric and
+  traceless, with \(k^i\epsilon_{ij}(\mathbf k)=0\). Take \(q>0\) with
+  \(q^2+m_T^2>0\), and a smooth real \(a\ge0\), not identically zero,
+  supported in a ball about \((0,0,q)\) of radius less than \(q\), on which
+  \(\omega^2=|\mathbf k|^2+m_T^2\) is positive and
+  \(\epsilon_{12}(\mathbf k)>\tfrac12\). Then, with \(\omega>0\),
+  \[
+    T^0_{\mu\nu}(x)
+    =\int\mathrm{d}^3k\,a(\mathbf k)\,\epsilon_{\mu\nu}(\mathbf k)
+     \cos\bigl(\mathbf k\cdot\mathbf x-\omega t\bigr)
+  \]
+  has \(T^0_{0\mu}=0\), \(\partial^iT^0_{ij}=0\), vanishing trace and
+  \(\square T^0_{\mu\nu}=m_T^2T^0_{\mu\nu}\), so it
+  solves~\eqref{eq:FP-eom} and its traceless projection, and
+  \(T^0_{12}(0)>0\). Its data on each slice decrease faster than any
+  power at spatial infinity, since \(a\) is smooth with compact
+  support. By Lemma~\ref{lem:arbitrary}, \(T^0_{\mu\nu}\) is allowed,
+  and it has the stated properties with \(p=0\).
 \end{proof}
 
 The proof uses the stress response only on a solution, where it
@@ -459,7 +491,7 @@ enters. For \(m_T=0\) a transverse traceless variation, for which
 \(\mathcal{E}_{\mu\nu}[T]=0\) near \(p\), meets the conditions placed
 on the variation, \eqref{eq:ward} included; for \(m_T\neq0\) no
 variation meets them. The variation
-\(\chi T^0_{\mu\nu}\) of the proof has \(\partial^\mu T^0_{\mu\nu}=0\)
+\(T^0_{\mu\nu}\) of the proof has \(\partial^\mu T^0_{\mu\nu}=0\)
 near \(p\), so the proof uses neither the Fierz--Pauli constraints
 nor the five-polarization count,
 which are not established for the NAMCG tensor block. A local
@@ -471,10 +503,16 @@ excluded only by the gauge fixing in the proof of
 Lemma~\ref{lem:arbitrary}. If the dynamics of the block near the diamond is the quadratic
 action~\eqref{eq:FP}, expectation values of the block in a state solve
 the traceless projection of~\eqref{eq:FP-eom} there, so first-order
-variations of the state give variations of the kind used here;
-Definition~\ref{def:allowed} does not impose this restriction. Proposition~\ref{prop:mT-onshell}
-does not derive that Assumption~\ref{ass:EE} applies to such
-variations, or the first law with an \(O(\ell^6)\) remainder for the
+variations of the state give variations of the kind used here,
+and Condition~4 of Definition~\ref{def:allowed} restricts the allowed
+variations to them. In the setting of
+Proposition~\ref{prop:mT-onshell}, \eqref{eq:ward} for every
+deformation not restricted by that condition holds if and only
+if~\eqref{eq:Top-norm} holds and \(m_T^2=0\): such deformations make
+\(\mathcal{E}_{\mu\nu}[T](p)\) and \(T_{\mu\nu}(p)\) independent, so
+\(\lambda+c/(16\pi\Geff)\) and \(\lambda m_T^2\) must vanish. Proposition~\ref{prop:mT-onshell}
+does not derive that Assumption~\ref{ass:EE} applies to variations
+of the state, or the first law with an \(O(\ell^6)\) remainder for the
 non-conformal tensor block, and Problem~B
 (Section~\ref{sec:status-B}) remains open.
 
@@ -594,10 +632,11 @@ falsifier, not as a detail.
     \(h_{\mu\nu}=cT_{\mu\nu}\) gives \(\lambda=2/c\), for which the
     Einstein-operator terms add, and that \(\lambda=-2/c\)
     satisfies~\eqref{eq:Top-norm} only for \(c^2=32\pi\Geff\).
-  \item \textbf{Why compact support.}
-    Suppose \(T_{\mu\nu}\) is a plane wave, not compactly supported.
-    Where does the proof of Lemma~\ref{lem:point} fail, and how
-    does one repair it by using wave packets?
+  \item \textbf{Why wave packets.}
+    Suppose \(T_{\mu\nu}\) is a plane wave, which does not decay at
+    spatial infinity. Which conditions of Definition~\ref{def:allowed}
+    fail, and how do the wave packets of the proof of
+    Proposition~\ref{prop:mT-onshell} repair it?
   \item \textbf{vDVZ.}
     Look up the linearized deflection angle for Fierz--Pauli
     gravity with mass \(m_T\) and take \(m_T\to 0\). Compare with

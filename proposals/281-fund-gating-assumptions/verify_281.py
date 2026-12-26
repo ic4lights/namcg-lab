@@ -175,6 +175,7 @@ teeth_m = [sp.simplify(e.subs({lam: 1, k: sp.Rational(1, 10), m2: 2})) for e in 
 check("T4f teeth: on-shell fails at m2 != 0", any(t != 0 for t in teeth_m))
 
 exec(open(__file__.replace("verify_281.py", "verify_281_r2_ext.py"), encoding="utf-8").read())
+exec(open(__file__.replace("verify_281.py", "verify_281_r4_ext.py"), encoding="utf-8").read())
 
 npass = sum(1 for _, ok in results if ok)
 print(f"\n{npass}/{len(results)} checks passed")

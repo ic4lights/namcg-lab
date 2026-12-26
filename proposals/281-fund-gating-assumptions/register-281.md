@@ -29,3 +29,20 @@ Flags.
 - Undocumented-in-core: the state-variation class (used by prop:mT-onshell's scoping paragraph and Jacobson's own
   hypothesis, arXiv:1505.04753 abstract: "first-order variations of the local vacuum state").
 - Mutually inconsistent: none found beyond the two stale items.
+
+## r4 delta (2026-12-26; after the literal 3(c) scan, attestations 1-5 of 5)
+
+Prior bytes preserved as `register-281-r1.md` (sha1 03124a1633436ee5fcf2ee0a01dedefd5875797e).
+
+| # | Aspect | file:line | r4 finding | Uses | r4 action | Class |
+|---|---|---|---|---|---|---|
+| 2a | def:allowed Condition 4 vs delta S_D | ch06 POST L341-345, E03 | Condition 4 fixes delta<Phi> only; delta S_D depends on the family (squeezing direction: delta<Phi> = 0, delta S_D != 0; coherent shift: delta<Phi> != 0, delta S_D = 0 at Gaussian order; verify T10) | ass:EE, eq:first-law-zero, thm:mT, lem:arbitrary, ch06 exercise 4 | E03 clause: delta S_D taken along every Condition-4 family that preserves the local vacuum character of rho (decision R4-D1, option (a)); E07 records that the witness family is a fixed-covariance shift; E22 rewords exercise 4 | EP |
+| 16 | H4 directions (items 265/266) as allowed variations | appH L3613-3683; dependents L3759, L3839-3840 | Not shown to be Condition-4 state families (equation near p only; jet extension not shown, L3632-3634; Euclidean; non-decaying curved directions; one-loop sourcelessness not addressed). r3 sweep row #065 ("realised at Gaussian order by state families") was unsupported and is withdrawn | ass:EE at L3680; "required" at L3759, L3839 | E18 (pass-2 text): the ass:EE consequence is conditional on the directions being allowed, "which is not shown here"; L3759 and L3839-3840 inherit it by reference | EP |
+| 17 | G_T = G_A after E15/E16 | appH L4767; c_A-vs-c_T sequence L4769-5452, L8097-8205 | Exactly eq:Top-norm with lambda = -2/c and G_eff = G_A (G_T = c^2/(32 pi); verify T11); on allowed variations only m_T = 0 is required | normalisation paragraph, the c_A/c_T sequence | E16 clause records the identity and its relation to the ch17 induced-action proviso (E13) | EP |
+
+Flags added in r4.
+- Load-bearing but undefined: ass:EE's "local vacuum character of rho" now carries the family choice (2a). Its
+  gloss is ch06 L326-329 ("do not inject an arbitrary excited-state entropy into D"); no further definition is
+  proposed. Which covariance-changing families qualify (appH L3685-3696) stays the operative open step for B.
+- Sufficiency drift, not false (routed, decision R4-D2): all-B / all-deformation criteria in appH L2236-2297,
+  L2362-2416, L2474, L4992-5016, L5095-5452, and the replica-source wording L4427-4430, L4724-4732.

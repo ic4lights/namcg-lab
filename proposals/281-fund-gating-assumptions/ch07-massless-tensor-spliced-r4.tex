@@ -1,0 +1,666 @@
+\chapter[The tensor mass gap]{Vanishing of the Tensor Mass Gap}
+\label{ch:massless-tensor}
+
+\paragraph{Learning outcomes.}
+After this chapter the reader should be able to:
+\begin{enumerate}
+  \item write the Fierz--Pauli quadratic action for \(T_{\mu\nu}\)
+        and the linearized Einstein operator that remains when
+        \(m_T=0\);
+  \item substitute an allowed tensor variation, a first-order change
+        of the state, into the entanglement Ward identity and see
+        where \(m_T^2\) appears;
+  \item state Theorem~\ref{thm:mT} with its hypotheses, and say which
+        hypotheses are still assumptions of the framework;
+  \item count the two remaining TT polarizations;
+  \item list what must still be done for the conformal and vector
+        blocks before the infrared theory is pure GR.
+\end{enumerate}
+
+The candidate graviton now has a name, a quadratic action, and a
+Ward identity. This chapter puts the last of those into the second
+and reads off \(m_T=0\).
+
+\section{Strategy}
+\label{sec:ch7-strategy}
+
+On a Minkowski condensate the tensor block is a linear field
+\(T_{\mu\nu}\) with the algebraic symmetries~\eqref{eq:STF}. Its
+quadratic action has the generic structure~\eqref{eq:ST-generic}.
+The entanglement Ward identity, Proposition~\ref{prop:ward}, must
+hold for every allowed variation supported on that block.
+
+The geometric side of the identity, \(\delta A\), depends on
+\(T_{\mu\nu}\) only through the linearized metric
+\begin{equation}
+  \label{eq:h-is-T}
+  h_{\mu\nu}=T_{\mu\nu}+\tfrac14\eta_{\mu\nu}\psi,
+\end{equation}
+and, in a gauge where the conformal piece is held fixed by the
+fixed-volume constraint of Assumption~\ref{ass:EE}, through
+\(T_{\mu\nu}\) alone. The modular side,
+\(\delta\langle T_{\mu\nu}^{\mathrm{op}}\rangle\), is the metric
+stress of the quadratic tensor action, read through
+\(h_{\mu\nu}=cT_{\mu\nu}\) as in Section~\ref{sec:ch7-stress}. If
+that action contains a mass term, the modular side contains a piece
+proportional to
+\(m_T^2 T_{\mu\nu}\). The geometric side does not. If the
+Einstein-operator terms of the two sides cancel, compatibility for
+every allowed \(T_{\mu\nu}\) forces \(m_T^2=0\). For the metric
+stress they do not cancel; the cancellation is the
+normalisation~\eqref{eq:Top-norm} posited in Theorem~\ref{thm:mT}.
+The allowed variations are first-order changes of the state
+(Definition~\ref{def:allowed}). Where the dynamics of the block
+is~\eqref{eq:FP} they solve the traceless projection
+of~\eqref{eq:FP-eom}, and for them no normalisation is needed
+(Proposition~\ref{prop:mT-onshell}).
+
+That is the argument. The rest of the chapter writes it so that each
+step can be rejected independently.
+
+\section{Fierz--Pauli action for the tensor block}
+\label{sec:ch7-FP}
+
+The unique two-derivative quadratic action for a massive symmetric
+tensor that is ghost-free about Minkowski spacetime is the
+Fierz--Pauli action. For a general symmetric \(h_{\mu\nu}\), in the
+signature \((-,+,+,+)\), the full action contains the following
+additional trace-dependent terms, where \(h=h^\mu{}_\mu\):
+\[
+  -\partial_\mu h^{\mu\nu}\partial_\nu h
+  +\tfrac12\partial_\rho h\,\partial^\rho h
+  +\tfrac12m_T^2h^2.
+\]
+On restriction to a traceless field \(T_{\mu\nu}\), it reduces to
+\begin{equation}
+  \label{eq:FP}
+  \begin{aligned}
+    S_{\mathrm{FP}}[T]
+    =\int\mathrm{d}^4x
+     \Bigl(
+       &-\tfrac12\partial_\rho T_{\mu\nu}\partial^\rho T^{\mu\nu}
+        +\partial^\rho T_{\rho\mu}\partial_\sigma T^{\sigma\mu}\\
+       &-\tfrac12 m_T^2 T_{\mu\nu}T^{\mu\nu}
+     \Bigr).
+  \end{aligned}
+\end{equation}
+In this signature the transverse-traceless spatial modes have kinetic
+term \(+\tfrac12\dot T_{ij}^{\,2}\).
+The derivative structure is required. A generic mass term
+\(m^2(T_{\mu\nu}T^{\mu\nu}-\alpha T^2)\) with \(\alpha\neq 1\)
+(before the trace projection) propagates a ghost. With the trace
+already zero the remaining danger is a wrong-sign kinetic term,
+which~\eqref{eq:FP} does not have.
+
+The unrestricted Euler--Lagrange equation of the full
+Fierz--Pauli action, evaluated at \(h_{\mu\nu}=T_{\mu\nu}\) with
+vanishing trace, is
+\begin{equation}
+  \label{eq:FP-eom}
+  \mathcal{E}_{\mu\nu}[T]-m_T^2 T_{\mu\nu}=0,
+\end{equation}
+where
+\begin{equation}
+  \label{eq:einstein-op}
+  \begin{aligned}
+    \mathcal{E}_{\mu\nu}[T]
+    &\equiv
+    \square T_{\mu\nu}
+    -\partial_\mu\partial^\rho T_{\rho\nu}
+    -\partial_\nu\partial^\rho T_{\rho\mu}\\
+    &\qquad
+    +\eta_{\mu\nu}\partial^\rho\partial^\sigma T_{\rho\sigma}
+  \end{aligned}
+\end{equation}
+is the linearized Einstein operator on a traceless tensor about
+Minkowski spacetime. (The linearized Einstein tensor on a general
+\(h_{\mu\nu}\) contains additional trace pieces; they are absent
+here because \(T^\mu{}_\mu=0\).)
+
+For \(m_T\neq0\), the divergence of the full equation gives
+\(\partial^\mu h_{\mu\nu}=\partial_\nu h\). Combining this with its
+trace gives \(h=0\); only then does the trace of the equation imply
+\(\partial^\rho\partial^\sigma T_{\rho\sigma}=0\), yielding five
+polarizations for the full Fierz--Pauli theory. Varying
+\eqref{eq:FP} with \(T^\mu{}_\mu=0\) imposed in the action instead
+gives the traceless projection, with
+\(\tfrac12\eta_{\mu\nu}\partial^\rho\partial^\sigma
+T_{\rho\sigma}\). Its divergences give
+\((\Box+2m_T^2)\partial^\rho\partial^\sigma T_{\rho\sigma}=0\),
+not the constraint. Thus the displayed trace-constrained action alone
+does not establish the Fierz--Pauli constraints or five-polarization
+count, and the NAMCG tensor block is not shown to have the full
+Fierz--Pauli trace sector and constraint structure. Whether and how
+the \(\psi\) sector supplies them is unresolved and is a dependency of
+Problem~C.
+
+When \(m_T=0\), \eqref{eq:FP} is invariant under
+\begin{equation}
+  \label{eq:FP-gauge}
+  \delta_\xi T_{\mu\nu}
+  =\partial_\mu\xi_\nu+\partial_\nu\xi_\mu
+   -\tfrac12\eta_{\mu\nu}\partial\cdot\xi
+\end{equation}
+with \(\partial\cdot\xi\) arranged so that the trace remains zero.
+For the full Fierz--Pauli theory, when \(m_T\neq0\) that invariance is
+absent and the on-shell count is five degrees of freedom; this count
+is not established here for the NAMCG tensor block.
+
+\section{Modular stress of the tensor block}
+\label{sec:ch7-stress}
+
+The operator \(T_{\mu\nu}^{\mathrm{op}}\) in
+Proposition~\ref{prop:ward} is defined by the same rule
+as~\eqref{eq:T-def}. For the tensor block that rule has two readings.
+Applied to the full Fierz--Pauli action treated as a matter action on
+the background metric that defines the diamond, with \(T_{\mu\nu}\)
+held fixed, it gives a stress quadratic in \(T_{\mu\nu}\), as for the
+tensor stress of Chapter~\ref{ch:conservation}; its first-order
+variation about \(T_{\mu\nu}=0\) vanishes. Applied to the block through
+the metric perturbation \(h_{\mu\nu}=cT_{\mu\nu}\) of
+Section~\ref{sec:ch7-area}, it gives \(2/c\) times the Euler--Lagrange
+expression of the full Fierz--Pauli action at vanishing trace, the
+left-hand side of~\eqref{eq:FP-eom}. The first-order response
+\begin{equation}
+  \label{eq:Top-FP}
+  \delta\langle T_{\mu\nu}^{\mathrm{op}}\rangle
+  =\mathcal{E}_{\mu\nu}[T]-m_T^2 T_{\mu\nu}
+   +\partial^\rho\Sigma_{\rho\mu\nu}
+\end{equation}
+is therefore not a consequence of~\eqref{eq:T-def} for the full
+theory, except for \(\Sigma_{\rho\mu\nu}=0\) in the second reading
+with \(c=2\). It is a posited form: the Euler--Lagrange expression with unit
+coefficient, plus the divergence of a superpotential
+\(\Sigma_{\rho\mu\nu}\) that is linear in \(\partial T\), antisymmetric
+in \((\rho,\mu)\) and has a symmetric divergence. On traceless
+\(T_{\mu\nu}\) that divergence is a constant multiple of
+\(\mathcal{E}_{\mu\nu}[T]\) (Section~\ref{sec:status-B}). It is not
+confined to the edge \(\mathcal{B}\), where \(\xi^\nu\) vanishes; it
+changes the coefficient of \(\mathcal{E}_{\mu\nu}[T]\) relative to that
+of \(m_T^2T_{\mu\nu}\). The case \(\Sigma_{\rho\mu\nu}=0\) is the bulk response
+\begin{equation}
+  \label{eq:Top-improved}
+  \delta\langle T_{\mu\nu}^{\mathrm{op}}\rangle_{\mathrm{bulk}}
+  =\mathcal{E}_{\mu\nu}[T]-m_T^2 T_{\mu\nu}.
+\end{equation}
+
+\section{Area variation induced by \(T_{\mu\nu}\)}
+\label{sec:ch7-area}
+
+The edge \(\mathcal{B}\) of a small diamond of radius \(\ell\) is a
+2-sphere of area \(4\pi\ell^2\) in the Minkowski background. A
+metric perturbation \(h_{\mu\nu}=T_{\mu\nu}\) changes that area by
+\begin{equation}
+  \label{eq:deltaA}
+  \delta A
+  =\int_{\mathcal{B}}
+   \mathrm{d}A\,
+   \tfrac12\sigma^{\mu\nu}T_{\mu\nu}
+   +O(\ell^3\|T\|,\ell\|T\|^2),
+\end{equation}
+where \(\sigma^{\mu\nu}\) is the induced metric on \(\mathcal{B}\).
+At fixed volume the same variation is given by the display that
+follows~\eqref{eq:ball-moment}, whose leading term is proportional to
+\(\delta G_{\mu\nu}(p)u^\mu u^\nu\). For a variation supported on the
+tensor block, \(\delta\psi=0\) and \(h_{\mu\nu}=c\,T_{\mu\nu}\), where
+the constant \(c\) normalises \(T_{\mu\nu}\) relative to the metric
+(\(c=1\) in~\eqref{eq:h-is-T}). On traceless tensors the linearized
+Einstein tensor is
+\(\delta G_{\mu\nu}=-\tfrac{c}{2}\,\mathcal{E}_{\mu\nu}[T]\), so
+\eqref{eq:ball-moment} gives
+\begin{equation}
+  \label{eq:deltaA-G}
+  \frac{\kappa}{8\pi\Geff}\,\delta A
+  =
+  \frac{c}{16\pi\Geff}
+  \int_{\Sigma\cap D}
+   \mathrm{d}\Sigma^\mu\,\xi^\nu
+   \,\mathcal{E}_{\mu\nu}[T]
+   +O(\ell^6).
+\end{equation}
+The right-hand side contains the Einstein operator and does
+\emph{not} contain \(m_T\). The area of an emergent 2-surface knows
+about the metric perturbation. It does not know about a potential
+term in the fluctuation action.
+
+Equation~\eqref{eq:deltaA-G} is geometry of small diamonds, with the
+leading term of~\cite{Jacobson2016}; it is derived here only for
+first-order variations about Minkowski spacetime. Its hypotheses are:
+Riemann normal coordinates of a smooth metric, with leading
+terms~\eqref{eq:RNC}, fixed volume, the normalisation \(c\), and the
+identification of the area prefactor with \(\Geff\). The latter
+remains conditional on the specified sector calculation in Problem~F;
+Chapter~8 gives only the truncated heat-kernel identity. The sign and
+the coefficient \(c/(16\pi\Geff)\) are fixed by the geometry once
+\(c\) is given.
+
+\section{Substitution into the Ward identity}
+\label{sec:ch7-substitution}
+
+Write the bulk stress response in~\eqref{eq:ward} as
+\(\lambda(\mathcal{E}_{\mu\nu}[T]-m_T^2T_{\mu\nu})\), where the
+constant \(\lambda\) depends on the definition of
+\(T_{\mu\nu}^{\mathrm{op}}\) and on the normalisation of
+\(T_{\mu\nu}\); \eqref{eq:Top-improved} is the case \(\lambda=1\).
+Inserted with~\eqref{eq:deltaA-G} into~\eqref{eq:ward}, this response
+gives the coefficient \(\lambda+c/(16\pi\Geff)\) of
+\(\mathcal{E}_{\mu\nu}[T]\). The Einstein-operator terms therefore
+cancel if and only if
+\begin{equation}
+  \label{eq:Top-norm}
+  \lambda=-\frac{c}{16\pi\Geff}.
+\end{equation}
+For \(\lambda=1\) and \(c>0\) they add. With~\eqref{eq:Top-norm},
+what remains, divided by \(-c/(16\pi\Geff)\), is
+\begin{equation}
+  \label{eq:mass-identity}
+  \int_{\Sigma\cap D}
+  \mathrm{d}\Sigma^\mu\,\xi^\nu
+  \bigl(-m_T^2 T_{\mu\nu}\bigr)
+  +O(\ell^6)
+  =0.
+\end{equation}
+The conformal Killing vector \(\xi^\nu\) of a small diamond is
+timelike in the interior and vanishes on the edge. Its leading
+expression in Riemann normal coordinates is
+\begin{equation}
+  \label{eq:xi-RNC}
+  \xi^\mu
+  =\frac{\kappa}{2\ell}
+   \bigl((\ell^2-t^2-r^2)\partial_t^\mu-2t\,x^i\delta^\mu_i\bigr)
+   +O(R_{\alpha\beta\gamma\delta}\ell^3).
+\end{equation}
+
+\begin{lemma}[Allowed tensor variations]
+  \label{lem:arbitrary}
+  Let the tensor block be quantised with the quadratic
+  action~\eqref{eq:FP}. A smooth symmetric \(T_{\mu\nu}\) with
+  \(T_{0\mu}=0\), \(\partial^iT_{ij}=0\), \(T^i{}_i=0\) and
+  \(\square T_{\mu\nu}=m_T^2T_{\mu\nu}\), whose data on each slice of
+  constant \(t\) decrease faster than any power at spatial infinity, is
+  allowed in the sense of Definition~\ref{def:allowed}.
+\end{lemma}
+
+\begin{proof}
+  Such a tensor has \(\partial^\mu T_{\mu\nu}=0\) and vanishing trace,
+  so \(\mathcal{E}_{\mu\nu}[T]=\square T_{\mu\nu}\) and it
+  solves~\eqref{eq:FP-eom} and its traceless projection. On the
+  spatial transverse traceless part of the block, the traceless
+  projection of~\eqref{eq:FP-eom} is \((\square-m_T^2)T_{ij}=0\),
+  decoupled from the other components in the action. The Weyl operator \(W(T)\) of
+  the block built from the data of \(T_{ij}\) at \(t=0\) therefore
+  shifts the field operator \(\hat T_{\mu\nu}\) by \(T_{\mu\nu}\) at
+  every event. For every state \(\rho\) of the block in which the field
+  has an expectation value, \(\rho_s=W(sT)\rho\,W(sT)^*\) is a
+  differentiable family of states of the same dynamics along which
+  that expectation value changes by \(sT_{\mu\nu}\); this is
+  Condition~4. Along the family only the mean of the field changes,
+  not its connected correlation functions, so for a Gaussian \(\rho\)
+  the entropy of every region is unchanged along it: the family
+  injects no excited-state entropy and preserves the local vacuum
+  character of \(\rho\) (Section~\ref{sec:ch6-allowed}). Conditions~1
+  and~2 hold by smoothness and decay. The
+  tensor block was split off algebraically in Chapter~5. Gauge fixing
+  of diffeomorphisms and local Lorentz transformations removes
+  \(\psi\)-mixing and \(\omega\)-mixing at this order, and fixed
+  volume constrains the trace sector, which has already been
+  projected out; this is Condition~3. For \(m_T^2<0\) the modes with
+  spatial wave number below \(|m_T|\) grow exponentially, so the block
+  then has no ground state and \(\rho\) is not one; the family exists
+  nonetheless.
+\end{proof}
+
+\begin{lemma}[Integral identity implies point identity]
+  \label{lem:point}
+  If~\eqref{eq:mass-identity} holds for every small diamond and
+  every allowed \(T_{\mu\nu}\), then
+  \begin{equation}
+    \label{eq:point}
+    m_T^2 T_{\mu\nu}(x)=0
+  \end{equation}
+  at every event \(x\) in the condensed phase.
+\end{lemma}
+
+\begin{proof}
+  Suppose \(m_T^2 T_{\mu\nu}\) is not identically zero, and let
+  \(x_0\) be an event at which it is nonzero. A symmetric tensor
+  whose contraction with every unit timelike vector vanishes is
+  zero, so there is a unit timelike \(u^\mu\) with
+  \(m_T^2T_{\mu\nu}(x_0)u^\mu u^\nu\neq0\). For diamonds centered at
+  \(x_0\) with axis \(u^\mu\), Equation~\eqref{eq:ball-moment} gives
+  the left-hand side of~\eqref{eq:mass-identity} as
+  \[
+    -\frac{4\pi\kappa}{15}\,\ell^4\,m_T^2T_{\mu\nu}(x_0)u^\mu u^\nu
+    +O(\ell^6).
+  \]
+  Dividing by \(\ell^4\) and letting \(\ell\to 0\) contradicts
+  \eqref{eq:mass-identity}. If the left-hand side carries in addition
+  a term independent of the axis, as for the scalar term conjectured
+  for non-conformal matter in Section~\ref{sec:ch6-first-law}, while
+  the other terms keep an \(O(\ell^6)\) remainder, the difference of~\eqref{eq:mass-identity} for two axes at \(x_0\)
+  removes it, and the same limit shows that
+  \(m_T^2T_{\mu\nu}(x_0)u^\mu u^\nu\) does not depend on \(u^\mu\).
+  Then \(m_T^2T_{\mu\nu}(x_0)\) is a multiple of \(\eta_{\mu\nu}\),
+  which is zero because \(T_{\mu\nu}\) is traceless.
+\end{proof}
+
+\section{The vanishing theorem}
+\label{sec:ch7-theorem}
+
+\begin{theorem}[Vanishing of the tensor mass gap]
+  \label{thm:mT}
+  Assume:
+  \begin{enumerate}
+    \item the microscopic setup of Chapter~3, including
+          Assumptions~\ref{ass:aux-metric}--\ref{ass:dictionary};
+    \item the condensed frame of Chapter~4, including
+          Assumptions~\ref{ass:nondeg} and~\ref{ass:lorentzian};
+    \item the algebraic split of Chapter~5 and
+          Assumption~\ref{ass:locked-block};
+    \item entanglement equilibrium, Assumption~\ref{ass:EE}, in the
+          form of Proposition~\ref{prop:ward};
+    \item the Fierz--Pauli quadratic action~\eqref{eq:FP} as the
+          two-derivative tensor block;
+    \item the geometric identity~\eqref{eq:deltaA-G} for small
+          diamonds, and, in place of the rule~\eqref{eq:T-def}, the
+          normalisation~\eqref{eq:Top-norm} of the stress response
+          in~\eqref{eq:ward}.
+  \end{enumerate}
+  Then \(m_T^2=0\) throughout the condensed phase. The quadratic
+  tensor action reduces to the linearized Einstein--Hilbert action
+  on traceless perturbations,
+  \begin{equation}
+    \label{eq:EH-lin}
+    S_{\mathrm{EH}}^{(2)}[T]
+    =\int\mathrm{d}^4x\,
+     \tfrac12 T^{\mu\nu}\mathcal{E}_{\mu\nu}[T],
+  \end{equation}
+  and is invariant under~\eqref{eq:FP-gauge}.
+\end{theorem}
+
+\begin{proof}
+  Lemma~\ref{lem:point} gives \(m_T^2 T_{\mu\nu}=0\) at every event.
+  By Lemma~\ref{lem:arbitrary} there are allowed \(T_{\mu\nu}\) that
+  are nonzero at an event, such as the variation \(T^0_{\mu\nu}\) in
+  the proof of Proposition~\ref{prop:mT-onshell}. Hence \(m_T^2=0\). Substituting into~\eqref{eq:FP} produces
+  \eqref{eq:EH-lin} after an integration by parts, boundary terms
+  being discarded for compactly supported variations. Gauge
+  invariance~\eqref{eq:FP-gauge} is the standard invariance of the
+  linearized Einstein operator on a traceless tensor.
+\end{proof}
+
+\begin{remark}[What the theorem does not hide]
+  Hypothesis~4 is the physical input of NAMCG. Hypothesis~5 excludes
+  non-Fierz--Pauli two-derivative structures and higher-derivative
+  quadratic terms; the latter return in Chapter~9. Hypothesis~6
+  has two parts. The identity~\eqref{eq:deltaA-G} is the geometry of
+  Jacobson's argument. The normalisation~\eqref{eq:Top-norm}, on which
+  the cancellation of the Einstein-operator terms
+  before~\eqref{eq:mass-identity} rests, is posited. The
+  rule~\eqref{eq:T-def}, applied to the block through
+  \(h_{\mu\nu}=cT_{\mu\nu}\), gives \(\lambda=2/c\), for which the two
+  terms add; Hypothesis~6 therefore replaces that rule, used for
+  \(T_{\mu\nu}^{\mathrm{op}}\) in Proposition~\ref{prop:ward} and
+  Section~\ref{sec:ch7-stress}, by the posited normalisation. The
+  opposite sign, \(\lambda=-2/c\), is the stress that
+  the field equation of the block assigns to its sources when its
+  action is read as the gravitational action. It
+  satisfies~\eqref{eq:Top-norm} if and only if \(c^2=32\pi\Geff\), that
+  is, if the Newton constant \(c^2/32\pi\) of the linearized Einstein
+  form of the block equals \(\Geff\) (Section~\ref{sec:status-B}).
+  Neither this sign nor this coefficient is supplied by Hypothesis~4 or
+  by the identification of the area prefactor with \(\Geff\). The
+  theorem is therefore a compatibility statement: a Fierz--Pauli
+  tensor block whose stress response is normalised
+  by~\eqref{eq:Top-norm} cannot sit in an entanglement-stationary
+  condensate unless it is massless. It is not a derivation of
+  Assumption~\ref{ass:EE} from the path integral.
+\end{remark}
+
+\begin{proposition}[On-shell form of Theorem~\ref{thm:mT}]
+  \label{prop:mT-onshell}
+  Assume Hypotheses~1--3 and~5 of Theorem~\ref{thm:mT} and the
+  identity~\eqref{eq:deltaA-G} with \(c\neq0\), but neither the
+  normalisation~\eqref{eq:Top-norm} nor~\eqref{eq:ward} for all allowed
+  variations. Let the bulk stress response in~\eqref{eq:ward} be
+  \(\lambda(\mathcal{E}_{\mu\nu}[T]-m_T^2T_{\mu\nu})\), up to a multiple
+  of \(\eta_{\mu\nu}\), for some constant \(\lambda\), which may be
+  zero. Let \(T_{\mu\nu}\) be an allowed tensor variation that
+  solves~\eqref{eq:FP-eom}, or its traceless projection, on a
+  neighbourhood \(N\) of an event \(p\), with \(T_{\mu\nu}(p)\neq0\).
+  If~\eqref{eq:ward} holds for this variation on every small diamond
+  centred at \(p\), up to its \(O(\ell^6)\) remainder and a term
+  independent of the axis, then \(m_T^2=0\). Such a variation exists
+  for every real value of \(m_T^2\).
+\end{proposition}
+
+\begin{proof}
+  On \(N\) the tensor \(\mathcal{E}_{\mu\nu}[T]-m_T^2T_{\mu\nu}\) is a
+  multiple of \(\eta_{\mu\nu}\), so for every \(\lambda\) the stress
+  response is a multiple of \(\eta_{\mu\nu}\) there. By~\eqref{eq:ball-moment}
+  a term \(f\eta_{\mu\nu}\) contributes
+  \(-\tfrac{4\pi\kappa}{15}\ell^4f(p)+O(\ell^6)\), which does not depend
+  on the axis \(u^\mu\). With~\eqref{eq:deltaA-G}
+  and~\eqref{eq:ball-moment}, \eqref{eq:ward} for diamonds centred at
+  \(p\) inside \(N\) reads
+  \[
+    \frac{c}{16\pi\Geff}\,\frac{4\pi\kappa}{15}\,\ell^4\,
+    \mathcal{E}_{\mu\nu}[T](p)\,u^\mu u^\nu
+    +s(p,\ell)
+    =O(\ell^6),
+  \]
+  with \(s\) independent of \(u^\mu\). The difference for two axes,
+  divided by \(\ell^4\), gives in the limit \(\ell\to0\) that
+  \(\mathcal{E}_{\mu\nu}[T](p)u^\mu u^\nu\) does not depend on
+  \(u^\mu\), so \(\mathcal{E}_{\mu\nu}[T](p)=a\,\eta_{\mu\nu}\) for some
+  \(a\), as in the proof of Lemma~\ref{lem:point}. On \(N\) the tensor
+  \(\mathcal{E}_{\mu\nu}[T]-m_T^2T_{\mu\nu}\) is a multiple of
+  \(\eta_{\mu\nu}\), so \(m_T^2T_{\mu\nu}(p)=b\,\eta_{\mu\nu}\) for some
+  \(b\). Its trace gives \(b=0\), because \(T_{\mu\nu}\) is traceless.
+  Hence \(m_T^2T_{\mu\nu}(p)=0\), and \(T_{\mu\nu}(p)\neq0\) gives
+  \(m_T^2=0\).
+
+  For existence, let \(\epsilon^0_{12}=\epsilon^0_{21}=1\), all other
+  components zero, and for a spatial wave vector \(\mathbf k\) off the
+  negative \(z\)-axis let \(\epsilon(\mathbf k)\) be the image of
+  \(\epsilon^0\) under the rotation that takes the \(z\)-axis to
+  \(\mathbf k\) in the plane of the two. It is spatial, symmetric and
+  traceless, with \(k^i\epsilon_{ij}(\mathbf k)=0\). Take \(q>0\) with
+  \(q^2+m_T^2>0\), and a smooth real \(a\ge0\), not identically zero,
+  supported in a ball about \((0,0,q)\) of radius less than \(q\), on which
+  \(\omega^2=|\mathbf k|^2+m_T^2\) is positive and
+  \(\epsilon_{12}(\mathbf k)>\tfrac12\). Then, with \(\omega>0\),
+  \[
+    T^0_{\mu\nu}(x)
+    =\int\mathrm{d}^3k\,a(\mathbf k)\,\epsilon_{\mu\nu}(\mathbf k)
+     \cos\bigl(\mathbf k\cdot\mathbf x-\omega t\bigr)
+  \]
+  has \(T^0_{0\mu}=0\), \(\partial^iT^0_{ij}=0\), vanishing trace and
+  \(\square T^0_{\mu\nu}=m_T^2T^0_{\mu\nu}\), so it
+  solves~\eqref{eq:FP-eom} and its traceless projection, and
+  \(T^0_{12}(0)>0\). Its data on each slice decrease faster than any
+  power at spatial infinity, since \(a\) is smooth with compact
+  support. By Lemma~\ref{lem:arbitrary}, \(T^0_{\mu\nu}\) is allowed,
+  and it has the stated properties with \(p=0\).
+\end{proof}
+
+The proof uses the stress response only on a solution, where it
+vanishes up to a multiple of \(\eta_{\mu\nu}\) for every \(\lambda\);
+this is why neither~\eqref{eq:Top-norm} nor the coefficient \(\lambda\)
+enters. For \(m_T=0\) a transverse traceless variation, for which
+\(\mathcal{E}_{\mu\nu}[T]=0\) near \(p\), meets the conditions placed
+on the variation, \eqref{eq:ward} included; for \(m_T\neq0\) no
+variation meets them. The variation
+\(T^0_{\mu\nu}\) of the proof has \(\partial^\mu T^0_{\mu\nu}=0\)
+near \(p\), so the proof uses neither the Fierz--Pauli constraints
+nor the five-polarization count,
+which are not established for the NAMCG tensor block. A local
+Lorentz-covariant bilinear coupling of a traceless symmetric tensor to
+a scalar or a vector sources that field only through
+\(\partial^\mu T_{\mu\nu}\), so near \(p\) that variation sources
+neither \(\psi\) nor \(A_\mu\); a coupling to \(\omega_\mu\) is
+excluded only by the gauge fixing in the proof of
+Lemma~\ref{lem:arbitrary}. If the dynamics of the block near the diamond is the quadratic
+action~\eqref{eq:FP}, expectation values of the block in a state solve
+the traceless projection of~\eqref{eq:FP-eom} there, so first-order
+variations of the state give variations of the kind used here,
+and Condition~4 of Definition~\ref{def:allowed} restricts the allowed
+variations to them. In the setting of
+Proposition~\ref{prop:mT-onshell}, \eqref{eq:ward} for every
+deformation not restricted by that condition holds if and only
+if~\eqref{eq:Top-norm} holds and \(m_T^2=0\): such deformations make
+\(\mathcal{E}_{\mu\nu}[T](p)\) and \(T_{\mu\nu}(p)\) independent, so
+\(\lambda+c/(16\pi\Geff)\) and \(\lambda m_T^2\) must vanish. Proposition~\ref{prop:mT-onshell}
+does not derive that Assumption~\ref{ass:EE} applies to variations
+of the state, or the first law with an \(O(\ell^6)\) remainder for the
+non-conformal tensor block, and Problem~B
+(Section~\ref{sec:status-B}) remains open.
+
+\section{Two transverse-traceless polarizations}
+\label{sec:ch7-TT}
+
+With \(m_T=0\), the equation \(\mathcal{E}_{\mu\nu}[T]=0\) plus the
+gauge invariance~\eqref{eq:FP-gauge} is linearized vacuum GR in the
+traceless sector. Choose the de Donder gauge
+\begin{equation}
+  \label{eq:dedonder}
+  \partial^\mu T_{\mu\nu}=0.
+\end{equation}
+Residual gauge transformations with \(\square\xi^\mu=0\) remain.
+They remove four more components. Together with the four conditions
+\eqref{eq:dedonder} and the four conditions implicit in taking the
+trace to vanish and staying in the symmetric sector after gauge
+fixing, one is left with two independent components. In a plane-
+wave basis they are the helicities \(\pm 2\),
+\begin{equation}
+  \label{eq:TT-wave}
+  T_{\mu\nu}(x)
+  =\mathrm{Re}\bigl(
+     \epsilon_{\mu\nu}^{\pm 2}\,
+     e^{ik\cdot x}
+   \bigr),
+  \qquad
+  k^2=0,
+  \quad
+  k^\mu\epsilon_{\mu\nu}=0,
+  \quad
+  \epsilon^\mu{}_\mu=0.
+\end{equation}
+
+This is the infrared graviton advertised in Chapter~1. It has been
+obtained as a fluctuation of the condensate, not as a fundamental
+metric field, contingent on Theorem~\ref{thm:mT}.
+
+\section{The van Dam--Veltman--Zakharov warning}
+\label{sec:ch7-vDVZ}
+
+A massive spin-2 field with \(m_T\) small but nonzero does not
+approach the massless theory smoothly in four dimensions. The
+discontinuity is visible in the linearized deflection of light and
+in the tensor-to-scalar ratio of a static source. Therefore it is
+not enough to argue that \(m_T\) is ``small compared with
+\(\LUV\).'' Entanglement equilibrium is being asked to set
+\(m_T\) identically to zero in the infrared, not to suppress it by
+a loop factor.
+
+If a later calculation produced \(m_T\sim v\,e^{-\LUV/v}\) or any
+other parametrically small but nonzero value, the theory would fail
+Solar-System tests unless an additional Vainshtein mechanism were
+demonstrated. No such mechanism is claimed here. Theorem~\ref{thm:mT}
+is an identity-zero statement.
+
+\section{Conformal and vector blocks}
+\label{sec:ch7-other}
+
+Theorem~\ref{thm:mT} is silent about \(\psi\) and \(A_\mu\).
+
+\paragraph{Vector block.}
+The internal gauge connection \(A_\mu\) is distinct from the
+independent Lorentz connection \(\omega_\mu\) and from their diagonal
+stabilizer combination. Its mass, if any, depends on kinetic
+normalizations and the residual internal symmetry, neither of which
+is specified here. If the internal gauge group has an unbroken
+subgroup, the corresponding field is massless. Neither case is
+claimed to produce a second graviton. Chapter~10 identifies the
+broken-direction combination and the unitary-gauge removal of the
+Goldstone orbit variables; it does not settle the diagonal
+connection's dynamics (Problem~D).
+
+\paragraph{Conformal block.}
+The scalar \(\psi\) is more dangerous. If it remains massless it
+is a Brans--Dicke field, and the infrared theory is scalar--tensor
+gravity. Entanglement equilibrium at fixed volume was designed to
+remove a conformal breathing from the comparison diamond; it does
+not, by itself, gap \(\psi\) as a propagating excitation.
+
+\begin{assumption}[Gapped conformal mode]
+  \label{ass:gap-psi}
+  The radial Higgs \(\sigma\) of the polar decomposition, and the
+  conformal metric mode \(\psi\) mixed with it, acquire a mass
+  \(m_\psi\sim\sqrt{\lambda}\,v\) from the potential~\eqref{eq:V}
+  and decouple from the infrared tensor sector.
+\end{assumption}
+
+Assumption~\ref{ass:gap-psi} is the scalar-tensor ceiling of
+Chapter~1, reappeared as a named hypothesis. If it fails, NAMCG
+predicts a light scalar and is constrained by Cassini-type bounds
+on \(\omega_{\mathrm{BD}}\). Chapter~17 records this as a
+falsifier, not as a detail.
+
+\section{Exercises}
+\label{sec:ch7-exercises}
+
+\begin{enumerate}
+  \item \textbf{Fierz--Pauli ghost.}
+    Restore a trace piece \(T^\mu{}_\mu=\psi\) and replace the mass
+    term by \(m^2(T_{\mu\nu}T^{\mu\nu}-\alpha\psi^2)\). Show that
+    \(\alpha\neq 1\) produces a sixth, ghostlike excitation.
+    This is why~\eqref{eq:FP} is not an arbitrary massive action.
+  \item \textbf{Gauge invariance at \(m_T=0\).}
+    Verify that~\eqref{eq:FP-gauge} leaves~\eqref{eq:EH-lin}
+    invariant. Show the mass term in~\eqref{eq:FP} is not
+    invariant.
+  \item \textbf{Einstein operator on a TT wave.}
+    Insert~\eqref{eq:TT-wave} into~\eqref{eq:einstein-op} and
+    recover \(k^2=0\).
+  \item \textbf{Sign in the Ward identity.}
+    Derive~\eqref{eq:deltaA-G} from the fixed-volume area variation of
+    Section~\ref{sec:ch6-first-law} and~\eqref{eq:ball-moment}. Check
+    that for ordinary matter the same signs in~\eqref{eq:ward} give
+    \(\delta G_{\mu\nu}=8\pi\Geff\,\delta\langle T_{\mu\nu}\rangle\).
+    Show that the rule~\eqref{eq:T-def} applied through
+    \(h_{\mu\nu}=cT_{\mu\nu}\) gives \(\lambda=2/c\), for which the
+    Einstein-operator terms add, and that \(\lambda=-2/c\)
+    satisfies~\eqref{eq:Top-norm} only for \(c^2=32\pi\Geff\).
+  \item \textbf{Why wave packets.}
+    Suppose \(T_{\mu\nu}\) is a plane wave, which does not decay at
+    spatial infinity. Which conditions of Definition~\ref{def:allowed}
+    fail, and how do the wave packets of the proof of
+    Proposition~\ref{prop:mT-onshell} repair it?
+  \item \textbf{vDVZ.}
+    Look up the linearized deflection angle for Fierz--Pauli
+    gravity with mass \(m_T\) and take \(m_T\to 0\). Compare with
+    the GR deflection. What numerical factor appears?
+  \item \textbf{Conformal leftover.}
+    Linearize a Brans--Dicke action about Minkowski spacetime and
+    identify the kinetic mixing of \(\psi\) with \(T_{\mu\nu}\).
+    What bound on \(m_\psi\) follows from requiring the mixing to
+    be negligible inside the Solar System?
+\end{enumerate}
+
+\section{Bridge to Chapter~8}
+\label{sec:ch8-bridge-from-7}
+
+The infrared tensor sector is now linearized general relativity,
+contingent on Theorem~\ref{thm:mT} and Assumption~\ref{ass:gap-psi}.
+The prefactor of that action is still a symbol, \(\Geff\). Chapter~8
+records a conditional truncated heat-kernel identity; the physical
+coefficient requires the specified sector calculation of Problem~F.
+The coefficient is not evaluated here:
+\begin{equation}
+  \label{eq:Geff-next}
+  C_R^L[\{\mathcal O_s,w_s,{\LUV}_s,\mu_s\},\mathcal S]
+  \quad\text{is not yet matched to }G_{\mathrm{eff}}.
+\end{equation}
+The same expansion produces a quartic term \(c_0\LUV^4\), which
+Chapter~8 will isolate and Chapter~12 will be required to tame.
