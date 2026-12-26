@@ -9606,3 +9606,26 @@ No status, priority or completion label changed; A, B, C, D1, E, F, G-derived an
 Recorded consequence: along the witness family delta S_D = 0 at Gaussian order; B's entropy content must come from covariance-changing vacuum-character-preserving families (appH ~L3685-3696).
 Routed to the batched correction package: F2, P2-F2, P3-F3, P2-F4/P3-F4 (R4-D2); m5; P3-F5; P5-F9; P5-F10; P5-F11; G1 (guard sentence on fixed-covariance families); G2. Routed to the author: m4/pass-1 F4; the R7 H and G qualifiers.
 Integrated 2026-12-26; uncommitted (author to commit); backup scratch/integ281-backup/; BUILD_CHECK PASS pages=645, 0 undefined, 0 Overfull. Accepted this run: 29; total accepted 53.
+
+## 196 - 282-a-nonconstant-jordan-cut (researcher; r1 ACCEPT)
+Date 2026-12-26. Problem A, open step (i). Verdict: ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS: first. Rounds: 1.
+196 | 282-a-nonconstant-jordan-cut r1 | ACCEPT | appH sec:status-A, new paragraph before Problem A's Missing step: Jordan cut on nonconstant backgrounds through a Darboux tuple. Exact commutation, Ad_U covariance and Stone-von Neumann orbit (one unitary mod phase); Hilbert-Schmidt selection S_h with positive-definite h (input) whose critical points are the background gauge condition, unique first-order minimiser Y-X = -theta_0 P_K A depending only on C, no minimum for Lorentzian eta, rank-4 point outside class; commuting dressing with exact second-order remainder for quadratic symbols; linearised gauge range preservation. PROGRAMME-CONDITIONAL; Problem A remains OPEN; no label change.
+Integrated uncommitted (author to commit); appH POST 3597d10035291fa224c7d302a8c02e3ead17b95a/1587347; backup scratch/integ282-backup/; BUILD_CHECK PASS pages=647, 0 undefined, 0 Overfull. Source reading: digest + targeted reads (not a scan item).
+Next for A (gatekeeper rank 1): derive the selection as the Faddeev-Popov background-gauge slice of the Gaussian integral about X with h fixed by the action. Routed (optional minors to batch): causal clause in (iii); "with this theta_0"; Laplacian sign name; pointer clauses at ch06 L143-146 and appH L8325-8327 (definition context, 3(c)).
+Accepted this run: 30; total accepted 54. Next ordinal 197 owes the 3(a) full scan.
+
+## 197 - 283-batch-corrections-post281 (r2) - integrated
+- Gatekeeper ACCEPT r2 after a literal 5-pass full scan at ordinal 197 (scratch/gk283, manifest 31/31 re-hashed).
+- 52 corrections in 10 files (appH 35, ch06 2, appG 3, ch16 3, appE 2, ch05 2, ch01 1, ch09 2, ch02 1, ch12 1); bib unchanged.
+- Scoping: ch06 and appH pointers to the Darboux-tuple paragraph now name a first-order commuting dressing of the Jordan operators and its joint projections, not the algebra; the G1 guard is restricted to a fixed region and fixed algebra; replica-source requirements stated as requirements only.
+- Tier corrections: appG Jacobson step (conformal matter; conjecture otherwise), ch02 delta S_D = 0 as Assumption ass:EE with derivation in Problem B, ch12 "conditional derivation", ch09 IR theory under ass:EFT-a2 and ass:ECG, appH numerically resolved pair sum and fermion monodromy premise.
+- Reference/label repairs: ass:aux-metric for g0 = eta, non-proportionality cited to sec:status-F four-coordinate and leaf-dimension statements, hard-coded Chapter/Appendix/Equation refs at the touched sites, process words removed.
+- No status, priority or completion label changed. A, B, C, D, E, F, G, N remain as recorded in the problem-ledger appendix.
+- Deferred: P3-F5/P4-F6 status-closer consolidation (author), P1-F6 citation, P1-F7/P3-F7 duplicates, Chapter~N sweep, m4 and R7 qualifiers (author).
+- Integrated 2026-12-26; uncommitted (author to commit); backup scratch/integ283-backup/; BUILD_CHECK PASS pages=647, 0 undefined, 0 Overfull; post_check --live PASS. Rounds 2; MILESTONE none. Accepted this run: 31; total accepted 55. Next 3(a) full scan owed at ordinal 202.
+
+## 198 - 284-a-selection-gauge-slice (researcher; r2 ACCEPT)
+Date 2026-12-26. Problem A. Rounds 2 (r1 AWRR: FP hypothesis missing, ghost sign, index, eps, "general backgrounds"). MILESTONE none.
+198 | 284-a-selection-gauge-slice r2 | ACCEPT | appH sec:status-A, new paragraph before Problem A's Missing step: dependence of the Darboux-tuple cut on the selection weights. Exact scale invariance; exact relabelling criterion (affine symplectic relative symbol, stated class); first order: cuts of Y_h, Y_h' relabelling-equivalent only if u.A^=0, for all A only if h' ~ h, explicit witness (eps A); dressings agree at leading derivative order; selection = FP background-gauge slice (Delta_K = minus ghost operator), weight independence (under gauge-invariant quadratic action) does not extend to the selection's h; entropies/replica traces not decided. PROGRAMME-CONDITIONAL; Problem A remains OPEN; no label change.
+Bounded negative answer to SME scout route A-1 (h is not gauge for the cut at first order). Next for A: weight-free selection from the action's own quadratic operator (H3).
+Integrated uncommitted (author to commit); appH POST 0c35d10d88c5e190873abade5bc910a733bcd4ea/1594128; backup scratch/integ284-backup/; BUILD_CHECK PASS pages=649. Accepted this run: 32; total accepted 56.
