@@ -1,0 +1,57 @@
+\paragraph{The points where \(b\) is tangent to \(\partial R\) in the first-order change of \(P_\omega\) (derivation within the class; not closure).}
+Keep the notation of the four preceding paragraphs, with one Fourier component, either tuple, \(b_J\neq0\) and any \(\zeta_J\), and let \(\mathcal T\) be the set of points of \(\partial R\) at which \(b_J\cdot n=0\).
+The crossing condition involves only \(y_J\) and \(b_J\), and \(\phi\), \(\psi\) enter through smooth functions on \(\mathbb R^4\), so the statements below hold for \(b_2=0\) and for \(b_2\neq0\); for \(b_J=0\), \(\kappa=0\) by item~(v) of the fourth preceding paragraph.
+
+(i) \emph{Transverse lines.} Put \(z=y+\tfrac b2\),
+\[
+  W(z)=\int_{-1/2}^{1/2}\omega(z_J+vb_J)\,\mathrm dv,\qquad
+  U(z)=\tfrac12\bigl(\omega(z_J+\tfrac12b_J)+\omega(z_J-\tfrac12b_J)\bigr).
+\]
+Then exactly \(\langle\zeta_J\cdot\partial\omega\rangle_y=\zeta_J\cdot\partial W(z)\) and \(\langle b_J\cdot\partial\omega\rangle_y=b_J\cdot\partial W(z)\), the pair crosses \(\partial R\) if and only if \(\lvert U-\tfrac12\rvert<\tfrac12\lvert b_J\cdot\partial W\rvert\), and, since \(q\cdot b=0\), on the crossing pairs
+\[
+  \kappa=\frac{\cos(q\cdot z)}2\,\frac{\zeta_J\cdot\partial W}{\lvert b_J\cdot\partial W\rvert}.
+\]
+Let \(\nu\) be a unit vector orthogonal to \(b_J\) with \(\nu\cdot n\neq0\) on the part of \(\partial R\) considered; near \(\mathcal T\) the normal is such a vector.
+On a line \(z+\mathbb R\nu\), with the coordinate \(v=U-\tfrac12\) and \(f=\hat b_J\cdot\partial W=\sum_kf_kv^k\), the crossing set near \(\partial R\) is the interval \(\lvert v\rvert<\varepsilon\lvert f\rvert\), \(\varepsilon=\tfrac12\lvert b_J\rvert\), and for smooth \(G=\sum_kG_kv^k\)
+\[
+  \int_{\lvert v\rvert<\varepsilon\lvert f\rvert}\frac G{\lvert f\rvert}\,\mathrm dv
+  =2\varepsilon G_0+\frac{2\varepsilon^3}3\bigl(f_0^2G_2+2f_0f_1G_1+2f_0f_2G_0+f_1^2G_0\bigr)+O(\varepsilon^4),
+\]
+with no inverse power of \(f_0\).
+Hence the integral of \(\kappa F\) along the line, for \(F\) smooth, is \(-\tfrac12\cos(q\cdot z)(\zeta\cdot n)F/\lvert\nu\cdot n\rvert\) at its intersection with \(\partial R\) up to \(O(\lvert b\rvert^2)\), uniformly as the line approaches \(\mathcal T\), where \(f_0\to0\).
+
+(ii) \emph{The size of \(\kappa\) near \(\mathcal T\).} At a point of \(\mathcal T\) where \(\zeta\cdot n\neq0\) and the normal curvature of \(\partial R\) along \(b_J\) does not vanish, \(f_0\) vanishes on the lines through the midpoints of the chords of \(\partial R\) parallel to \(b_J\) of length \(\lvert b_J\rvert\), which lie within a distance of order \(\lvert b\rvert^2\) of the point, and is proportional to the distance of the line from them, and by (i) \(\kappa\) is of order \(1/(\lvert b\rvert\lvert f_0\rvert)\) on an interval of length of order \(\lvert b\rvert\lvert f_0\rvert\).
+So for every \(b\) the function \(\kappa\) is unbounded near those midpoints, integrable there to every power below \(2\), and not square integrable.
+Each crossing pair near such a point crosses \(\partial R\) once, at \(z\) with fraction \(\tau\) as in the third preceding paragraph, but for \(z\) closer to \(\mathcal T\) along \(b_J\) than \(\tfrac12\lvert b_J\rvert\) only part of the range of \(\tau\) occurs, and the pair with \(\tau=\tfrac12\) only beyond \(\tfrac14\lvert b_J\rvert\), at leading order in \(\lvert b\rvert\) over the radius of curvature, and exactly for an ellipsoid; on those pairs \(\lvert\kappa\rvert\) reaches order \(\lvert b\rvert^{-2}\).
+In this window of width of order \(\lvert b\rvert\) the expansions in \(\tau\) about the tangent half-space at \(z\) do not apply, while the transverse lines of (i) cover it.
+
+(iii) \emph{The pairing without the support condition.} On a line of (i), \(f_0=0\) exactly when the line passes through the midpoint of a chord of \(\partial R\) parallel to \(b_J\) of length \(\lvert b_J\rvert\), and then no pair on it crosses \(\partial R\) there.
+If these lines form a set of measure zero, as when the normal curvature of \(\partial R\) along \(b_J\) does not vanish on \(\mathcal T\), then by (i), for all smooth \(\phi\), \(\psi\) with compact supports,
+\[
+  \langle\phi,\dot P_\omega\psi\rangle=-\int_{\partial R}\cos(q\cdot y)\,(\zeta\cdot n)\,\bar\phi\,\psi\,\mathrm d\sigma+O(\lvert b\rvert^2),
+\]
+uniformly, and the transverse lines through a \(\delta\)-neighbourhood of \(\mathcal T\) contribute the leading term over it up to \(O(\lvert b\rvert^2\delta)\), for every \(\delta\), also \(\delta<\lvert b\rvert\).
+The condition on the supports in item~(iv) of the fourth preceding paragraph is therefore not needed, and \(\omega\) enters at relative order \(\lvert b\rvert^2\) also at \(\mathcal T\).
+If \(\mathcal T\) contains an open part of \(\partial R\), such as a flat piece parallel to \(b_J\) on which \(\omega\) depends only on the normal coordinate, no pair crosses there and the formula fails at leading order.
+In quadrature computations on transverse lines for two ellipses and a disc, with \(b\) along an axis and oblique, three profiles \(\omega\) with the same \(R\), \(\zeta\) oblique, normal and parallel to \(b\), and an ellipsoid, with \(\phi\), \(\psi\) centred on a point of \(\mathcal T\), the remainder and the difference between two of them scale as \(\lvert b\rvert^{1.96}\) to \(\lvert b\rvert^{2.01}\), while omitting the pairs within \(\tfrac14\lvert b\rvert\) of \(\mathcal T\) along \(b\) leaves a term of order \(\lvert b\rvert\).
+
+(iv) \emph{The inputs of the preceding paragraphs.} A kernel that varies slowly on the scale \(\lvert b\rvert\) up to \(\mathcal T\) meets the tangency points at relative order \(\lvert b\rvert^2\) by (iii), so the inertness of \(\mathcal T\) in item~(vi) of the fourth preceding paragraph follows from the slow variation if it holds up to \(\mathcal T\).
+Since \(\lVert[\Xi,1_R(J)]\rVert\le2\lVert\Xi\rVert\) and \(T_\kappa\) is unbounded, no bounded \(\Xi\) has \([\Xi,1_R(J)]=T_\kappa\), and the cutoff of item~(ii) of the preceding paragraph is needed; by (i), with \(\kappa_\delta\) the weight cut off on the transverse lines within \(\delta\) of \(\mathcal T\), the pairing of \(T_\kappa-T_{\kappa_\delta}\) with a kernel bounded by \(M\) on the crossing pairs is at most a multiple of \(\lvert\zeta\rvert M\delta\).
+Under the input of item~(i) of the third preceding paragraph, the window of (ii) therefore contributes to the first-order change of the \(\LUV^2\) term at relative order \(\lvert b\rvert\Lambda\) for a kernel bounded by a multiple of \(\Lambda^3\), which item~(iv) of the second preceding paragraph found for the moment for the entropy and for \(n=2\); \(\omega\) enters this contribution through \(f_1\), \(f_2\) and \(G\) of (i), at relative order \(\lvert b\rvert\Lambda\,\lvert b\rvert/\ell_\omega\).
+Outside the window the weight on the pair at \((z,\tau)\) is \(\tfrac12\cos(q\cdot z)(\zeta\cdot n)\) times
+\[
+  1-(1-2\tau)\,\frac{b_\parallel\cdot\partial(b\cdot n)}{2\lvert b\cdot n\rvert},
+\]
+with the derivative taken along \(\partial R\), up to terms whose ratio to it stays bounded at \(\mathcal T\), which carry the dependence on \(\omega\), and terms of relative order \(\lvert b\rvert^2\); the odd term depends on \(R\) alone and is of order \(\lvert b\rvert/s\) at distance \(s\) from \(\mathcal T\).
+With the frozen tangent half-space, whose kernel is odd in \(\tau\) by item~(ii) of the third preceding paragraph, it meets the first moment of \(K_n\).
+For the entropy that moment is \(\lvert b\cdot n\rvert\,\Phi(V)/3\pi\lvert b\rvert^4\) by item~(iv) of the second preceding paragraph, the product is bounded at \(\mathcal T\), and outside the window the tangency points change the \(\LUV^2\) term only at relative order \((\lvert b\rvert\Lambda)^2\), through \(R\) alone.
+If the moment of \(K_n\) of order \(\Lambda^3(\lvert b\cdot n\rvert\Lambda)^{2/n-1}\) found there for \(b\) normal holds for oblique \(b\), as the factor \(e^{-\lvert b_\parallel\rvert^2/4s}\) of the frozen kernel suggests for \(\lvert b\rvert\Lambda\ll1\), the product grows as \(s^{2/n-2}\), and its integral outside the window is of relative order \(\lvert b\rvert\Lambda\ln(\rho/\lvert b\rvert)\) for \(n=2\) and
+\[
+  (\lvert b\rvert\Lambda)^{4/n-1}(\Lambda\rho)^{1-2/n}
+\]
+for \(n=3,4\), with \(\rho\) the radius of curvature of \(\partial R\) along \(b\) at \(\mathcal T\); for \(n=4\) it does not tend to zero with \(\lvert b\rvert\).
+In these estimates \(\omega\) enters near \(\mathcal T\) only through the bounded terms, with a density integrable at \(\mathcal T\) for the entropy and for \(n=2,3,4\), so the tangency points add no dependence on \(\omega\) beyond the orders of item~(iv) of the second preceding paragraph; the terms that grow at \(\mathcal T\) depend on \(R\) alone.
+
+These are exact identities and a symbolic expansion on each line in (i), exact statements in (ii), a uniform expansion with quadrature computations in (iii), and in (iv) an exact operator statement and consequences under the inputs named there, with estimates for \(n=2,3,4\) under the transfer of the moment to oblique \(b\).
+They do not compute the kernel on the pairs of the window, the moment of \(K_n\) for oblique \(b\), or the terms that depend on \(R\) alone near \(\mathcal T\) for \(n=3,4\), treat points of \(\mathcal T\) where the curvature of \(\partial R\) along \(b_J\) vanishes, construct the state \(\omega_\epsilon\), treat several Fourier components or orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
+

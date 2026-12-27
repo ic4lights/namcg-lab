@@ -1,0 +1,54 @@
+\paragraph{The response of the replica data of the Jordan cut to the first-order change of \(P_\omega\): the tangent half-space cancels (derivation within the class; not closure).}
+Keep the notation of the preceding paragraph with the tuple \((J_1,J_3,J_4)\), \(b_J\neq0\) and \(q_1=0\), so that \(b_2=0\) and \(\dot P_\omega\) acts on functions on the slice \(\Pi\) of the Jordan cut of Section~\ref{sec:status-B}.
+Work in coordinates of \(\Pi\) in which \(G\) is Euclidean, which the affine covariance of the Weyl functional calculus allows, hold the state of the constant block fixed, and take the cover integrals of that section with constant proper-time limits \(\Lambda_{\mathrm{UV},s}\), of the order of \(\LUV\) of Equation~\eqref{eq:LUV-def}, and \(\Lambda\) the largest of them.
+Where \(b\) is transverse to \(\partial R\), a pair \(\{y,y+b\}\) with exactly one point in \(R\) is \(\{z-\tau v,\,z+(1-\tau)v\}\) with \(z\in\partial R\), \(0<\tau<1\) and \(v=\pm b\) pointing out of \(R\) at \(z\).
+For a real weight \(w\) on such pairs let \(T_w\) be the real symmetric operator with \((T_w\psi)(y)=w(y)\psi(y+b)+w(y-b)\psi(y-b)\), so that \(\dot P_\omega=T_\kappa\).
+
+(i) \emph{Reduction to a change of the operator.} For every real symmetric \(T\) with \(1_RT1_R=0=(1-1_R)T(1-1_R)\), such as \(T_w\), the operator \(\Xi=[T,1_R]\) is real and antisymmetric, and \(\hat P_\epsilon=O_\epsilon1_RO_\epsilon^{\mathrm T}\), with \(O_\epsilon=e^{\epsilon\Xi}\), is a projection with derivative \(T\) at \(\epsilon=0\).
+Since \(O_\epsilon\) acts in the same way on the test functions of the fields and of the momenta, it preserves their commutators, and the vacuum of the constant block restricted to the fields and momenta at \(x^2=0\) smeared in the range of \(\hat P_\epsilon\) has the covariances of the vacuum of \(-\partial_2^2+O_\epsilon^{\mathrm T}\Delta_\Pi O_\epsilon\) restricted to \(\mathcal A^J_R\), with \(\Delta_\Pi\) the nonnegative Laplacian of \(\Pi\).
+That operator acts at fixed \(x^2\), so within each sheet of the cover, and the change of the cut is a change of the operator at the fixed Jordan cut \(1_R(J)\), inside the cover construction of Section~\ref{sec:status-B}.
+This is an identity of restricted states; the regularised replica data along \(\hat P_\epsilon\) are taken to be the cover integrals of this operator with the same proper-time limits, and under the input of item~(vi) of the preceding paragraph, that the first-order change with the cut is the pairing of its derivative with a kernel, they change at first order as those of \(P_\omega\) when \(T=\dot P_\omega\).
+
+(ii) \emph{The half-space.} Let \(R=\{n\cdot y<0\}\).
+Relabelling the sheets below \(\Pi\) carries the cover glued cyclically across \(R\) to the cover glued across \(\Pi\setminus R\), for every operator that acts at fixed \(x^2\).
+The point reflection \(y\mapsto-y\) of \(\Pi\) at fixed \(x^2\) is an isometry of the constant block that exchanges \(R\) and \(\Pi\setminus R\) and conjugates \(T_w\) into \(T_{w\circ\iota}\), with \(\iota(y)=-y-b\), which maps the pair at \((z,\tau)\) to the pair at \((-z,1-\tau)\).
+Hence \(\Xi\) of \(T_w\) goes into minus \(\Xi\) of \(T_{w\circ\iota}\), and the cover integral of every sector, and so every R\'enyi trace, takes the same value on \(\hat P_\epsilon\) for \(w\) as on \(\hat P_{-\epsilon}\) for \(w\circ\iota\).
+Suppose that the replica data are differentiable along these families, with first-order change \(\int_{\partial R}\int_0^1w\,k_n\,\mathrm d\tau\,\mathrm d\sigma\); by the translations along \(\partial R\) the density \(k_n\) depends only on \(\tau\), \(b\) and the limits.
+Then, exactly,
+\[
+  k_n(\tau)=-k_n(1-\tau)
+\]
+for every replica index, every \(b\) transverse to \(\partial R\) and every value of \(\lvert b\rvert\Lambda\): a weight even under \(\tau\mapsto1-\tau\) changes no R\'enyi trace and not the entropy at first order.
+Purity and the reflection are both used: for a thermal state of a harmonic chain, or a chain whose mass profile breaks the reflection, the computed density is not antisymmetric.
+
+(iii) \emph{The formal value.} Without proper-time limits, the first law with the modular Hamiltonian of the half-space given by the Bisognano--Wichmann theorem~\cite{BisognanoWichmann1976}, for the massless scalar in four dimensions, gives
+\[
+  k(\tau)=\frac{(b\cdot n)^2}{\pi\lvert b\rvert^4}\,(1-2\tau),
+\]
+and \(1-2\tau\) in two dimensions.
+The field at \(y\in R\) becomes \(\phi(y)+\epsilon w(y)\phi(y+b)\); the equal-time correlators of \(\pi\) and of \(\nabla\phi\) at separation \(b\) both equal \(-1/(2\pi^2\lvert b\rvert^4)\), and the jump of \(w\) at the inner edge of the layer contributes through \(\langle\nabla\phi(y)\,\phi(y+b)\rangle\).
+For harmonic chains, and for a lattice in the normal direction with continuous transverse momenta, which share the purity and the reflection, the computed densities of the entropy and of the second R\'enyi trace are antisymmetric to about \(10^{-6}\) relative, the accuracy of the finite differences, and agree with these values within \(12\) per cent for \(b\) normal at \(b\cdot n=4\) lattice units, \(4\) per cent at \(7\), and \(0.1\) per cent for \(\lvert b\rvert^2=2(b\cdot n)^2\).
+For a flat \(\partial R\), where the area does not change at first order, \(\kappa\) gives the finite change
+\[
+  -\frac1{12\pi}\int_{\partial R}\cos(q\cdot z)\,\frac{(b\cdot n)^2}{\lvert b\rvert^4}\,(b\cdot\partial)\hat r\,\mathrm d\sigma ,\qquad
+  \hat r=\frac{\zeta\cdot\partial\omega}{b\cdot\partial\omega},
+\]
+up to terms of relative order \(\lvert b\rvert^2\) times the second derivatives of \(\hat r\), which depends on \(\omega\) beyond \(R\) unless \(\hat r\) is constant along \(b\) near \(\partial R\), as when \(\omega\) depends there only on the normal coordinate.
+
+(iv) \emph{The cut term of item (vi) of the preceding paragraph.} Since \(q\cdot b=0\), \(\cos(q\cdot y)\) is constant on each segment, and \(\kappa=-\tfrac12\cos(q\cdot z)\,r\), with \(r\) the ratio of the averages of \(\zeta_J\cdot\partial\omega\) and \(v_J\cdot\partial\omega\) on the segment, which is \(\hat r\) at its midpoint up to \(O(\lvert b\rvert^2)\).
+Write \(k_n=\lvert b\cdot n\rvert K_n\), with \(K_n\) the kernel of the response on the pair; dimension allows \(K_n\) of the tangent half-space at \(z\) to be of order \(\Lambda^3\) on pairs within \(\Lambda^{-1}\) of \(\partial R\).
+Its pairing with \(\kappa\) would then be of order \(\Lambda^3\lvert\zeta\rvert\) per unit area, larger by \(\Lambda\ell\) than the change of the area term, which is of order \(\Lambda^2\lvert\zeta\rvert/\ell\) for a radius of curvature \(\ell\), and the remainder of the Poisson expansion applied to such a kernel would exceed it by \(\Lambda\ell(\lvert b\rvert\Lambda)^2\); a kernel slowly varying on the scale \(\lvert b\rvert\) does not by itself exclude these terms.
+By (ii) the even part in \(\tau\) of the weight, which carries \(\hat r(z)\) and the factor \(\zeta\cdot n\), meets the half-space kernel with zero result at every \(\lvert b\rvert\Lambda\).
+Assume that on pairs within a distance small compared with \(\ell\) of \(\partial R\) the kernel of \(1_R(J)\) is that of the tangent half-space, bounded by a multiple of \(\Lambda^3\), plus a part bounded by a multiple of \(\Lambda^2/\ell\) whose pairing with \(T_\kappa\) tends to the derivative along \(1_{R_\epsilon}(J)\) as \(\lvert b\rvert\Lambda\to0\), and let \(\ell_\omega\) be the length on which \(\hat r\) varies near \(\partial R\).
+The half-space kernel then enters only through the odd parts in \(\tau\) of \(r\) and of the parametrisation of the layer about the tangent plane, at relative orders \(\lvert b\rvert\Lambda\,\ell/\ell_\omega\) and \(\lvert b\rvert\Lambda\).
+Away from the points where \(b\) is tangent to \(\partial R\), the first-order change of the \(\Lambda^2\) term with the cut is therefore that of \(1_{R_\epsilon}(J)\),
+\[
+  -\frac1{48\pi}\sum_sw_s\operatorname{tr}\mathbb I_s\,\Lambda_{\mathrm{UV},s}^2\int_{\partial R}\cos(q\cdot y)\,(\zeta\cdot n)\,H\,\mathrm dA_G ,
+\]
+with \(H\) the trace of the second fundamental form of \(\partial R\) in \(\Pi\) for the outward normal, up to a relative error that tends to zero with \(\lvert b\rvert\Lambda\), and \(\omega\) enters it at relative order \(\lvert b\rvert\Lambda\,\ell/\ell_\omega\).
+This assumption on the kernel of the Jordan cut alone, which does not involve \(\omega\), takes the place of the slow-variation input of item~(vi) of the preceding paragraph; it does not require the half-space kernel to vary slowly on the scale \(\lvert b\rvert\), and \(\omega\) then enters at first order in \(\lvert b\rvert\), through the odd part of that kernel, and not at the relative order \(\lvert b\rvert^2\) found there under slow variation.
+
+These are an exact first-order reduction in (i), exact symmetry statements in (ii), a formal value from the first law with lattice and mixed lattice computations in (iii), and a conditional statement in (iv).
+They do not derive the local form of the kernel assumed in (iv), its bounds or the rate of convergence, compute the kernel with the proper-time limits, or show that the regularised response approaches the formal value for \(\lvert b\rvert\Lambda\gg1\).
+They do not treat the points where \(b\) is tangent to \(\partial R\), modes with \(b_2\neq0\) or \(b_J=0\), the slice, the momenta or the state at first order, the change of the state with the cut held fixed, several Fourier components or orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
+

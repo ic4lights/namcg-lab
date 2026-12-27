@@ -1,0 +1,71 @@
+diff of payload source r1 -> r2 (package 298), split at sentence boundaries
+r1 96e6e611fe65557e0006828cfc97eadf13830f80 8480 B ; r2 04c107a353bc627f49f271ba6ff95bd95913f94c 8768 B
+
+edits (each applied exactly once):
+[F1]
+  - Take \(q_1=0\), and let \(\Xi\) be real, antisymmetric and bounded with \([\Xi,1_R(J)]=T_w\)
+  + Take \(q_1=0\), and let \(\Xi\) be real, antisymmetric, bounded and acting at fixed \(x^2\), with \([\Xi,1_R(J)]=T_w\)
+[F2]
+  - the replica traces of the vacuum of the constant block for the image of \(R\) are the cover integrals branched along the displaced edge, equal to those along \(\partial R\) with the data pulled back by the flow.
+  + the replica traces of the vacuum of the constant block for the image of \(R\) are taken to be the cover integrals branched along the displaced edge, which equal those along \(\partial R\) with the data pulled back by the flow.
+[F3]
+  - and \(V=2\bar hb\).
+  + and \(V=2\bar hb\); for \(q_2\neq0\) the weight of this \(\Xi_h\) equals \(\kappa\) only on the pairs whose midpoint lies on \(\Pi\).
+[F4]
+  - along the flow part, exact symmetry statements under the differentiability of the replica data, with symbolic checks of the area and of the parity under \(P\).
+  + along the flow part, exact symmetry statements under the differentiability of the replica data, with the change of the \(\LUV^2\) term along the flow taken from Section~\ref{sec:status-B} under its hypotheses, and symbolic checks of the area and of the parity under \(P\).
+[F5]
+  - \(T_\kappa\) maps a vector supported on the hyperplane \(x^2=t\) to vectors supported on \(x^2=t\pm b_2\)
+  + \(T_\kappa\) maps a distribution supported on the hyperplane \(x^2=t\) to distributions supported on \(x^2=t\pm b_2\)
+[F6a]
+  - \(\Xi_v=\mathcal M_vS_b-S_{-b}\mathcal M_v\) for a function \(v\), and \(r(y)=
+  + \(\Xi_u=\mathcal M_uS_b-S_{-b}\mathcal M_u\) for a function \(u\), and \(r_b(y)=
+[F6b]
+  - [J^X_2,P_\omega]\Big|_{\epsilon=0}=\Xi_v,
+  + [J^X_2,P_\omega]\Big|_{\epsilon=0}=\Xi_u,
+[F6c]
+  -   v(y)=\tfrac12
+  +   u(y)=\tfrac12
+[F6d]
+  - \bigl(\zeta^2-b_2\,r(y)\bigr)
+  + \bigl(\zeta^2-b_2\,r_b(y)\bigr)
+[F6e]
+  - only if \(\zeta^2=b_2r\) on the crossing pairs
+  + only if \(\zeta^2=b_2r_b\) on the crossing pairs
+[F6f]
+  - paragraph \(r=(\zeta\cdot n)/(b\cdot n)\) on
+  + paragraph \(r_b=(\zeta\cdot n)/(b\cdot n)\) on
+
+unified diff (sentence units):
+--- payload_src_appH_r1.tex
++++ payload_src_appH_r2.tex
+@@ -5 +5 @@
+-put \(\chi(y)=1_R(y_J)\), \(\Xi_v=\mathcal M_vS_b-S_{-b}\mathcal M_v\) for a function \(v\), and \(r(y)=\langle\zeta_J\cdot\partial\omega\rangle_y/\langle b_J\cdot\partial\omega\rangle_y\).
++put \(\chi(y)=1_R(y_J)\), \(\Xi_u=\mathcal M_uS_b-S_{-b}\mathcal M_u\) for a function \(u\), and \(r_b(y)=\langle\zeta_J\cdot\partial\omega\rangle_y/\langle b_J\cdot\partial\omega\rangle_y\).
+@@ -10 +10 @@
+-  \frac{\mathrm d}{\mathrm d\epsilon}[J^X_2,P_\omega]\Big|_{\epsilon=0}=\Xi_v,
++  \frac{\mathrm d}{\mathrm d\epsilon}[J^X_2,P_\omega]\Big|_{\epsilon=0}=\Xi_u,
+@@ -14 +14 @@
+-  v(y)=\tfrac12\cos(q\cdot y)\bigl(\chi(y+b)-\chi(y)\bigr)\bigl(\zeta^2-b_2\,r(y)\bigr).
++  u(y)=\tfrac12\cos(q\cdot y)\bigl(\chi(y+b)-\chi(y)\bigr)\bigl(\zeta^2-b_2\,r_b(y)\bigr).
+@@ -16,2 +16,2 @@
+-Where \(\kappa\neq0\), \(P_\omega\) therefore commutes with \(J_2\) to first order only if \(b_2=0\), and with \(J^X_2\) only if \(\zeta^2=b_2r\) on the crossing pairs.
+-In the Poisson expansion of item~(iv) of the third preceding paragraph \(r=(\zeta\cdot n)/(b\cdot n)\) on \(\partial R\), and the condition is \(\zeta^2\,(b\cdot n)=b_2\,(\zeta\cdot n)\):
++Where \(\kappa\neq0\), \(P_\omega\) therefore commutes with \(J_2\) to first order only if \(b_2=0\), and with \(J^X_2\) only if \(\zeta^2=b_2r_b\) on the crossing pairs.
++In the Poisson expansion of item~(iv) of the third preceding paragraph \(r_b=(\zeta\cdot n)/(b\cdot n)\) on \(\partial R\), and the condition is \(\zeta^2\,(b\cdot n)=b_2\,(\zeta\cdot n)\):
+@@ -21 +21 @@
+-(ii) \emph{Modes with \(b_2=0\).} Take \(q_1=0\), and let \(\Xi\) be real, antisymmetric and bounded with \([\Xi,1_R(J)]=T_w\) for a bounded weight \(w\) on the crossing pairs, such as \(\Xi_h\) of item~(ii) of the preceding paragraph with \(h\) bounded, which gives \(w=\kappa\) cut off near the points where \(b\) is tangent to \(\partial R\).
++(ii) \emph{Modes with \(b_2=0\).} Take \(q_1=0\), and let \(\Xi\) be real, antisymmetric, bounded and acting at fixed \(x^2\), with \([\Xi,1_R(J)]=T_w\) for a bounded weight \(w\) on the crossing pairs, such as \(\Xi_h\) of item~(ii) of the preceding paragraph with \(h\) bounded, which gives \(w=\kappa\) cut off near the points where \(b\) is tangent to \(\partial R\).
+@@ -36 +36 @@
+-(iii) \emph{Modes with \(b_2\neq0\).} \(T_\kappa\) maps a vector supported on the hyperplane \(x^2=t\) to vectors supported on \(x^2=t\pm b_2\), and \(b\) does not depend on \(\epsilon\).
++(iii) \emph{Modes with \(b_2\neq0\).} \(T_\kappa\) maps a distribution supported on the hyperplane \(x^2=t\) to distributions supported on \(x^2=t\pm b_2\), and \(b\) does not depend on \(\epsilon\).
+@@ -41 +41,2 @@
+-Take \(\bar h\) on \(\Pi\), extended independently of \(x^2\) as the operator at \(x^2=0\) is in item~(i) of the second preceding paragraph, and \(V=2\bar hb\).
++Take \(\bar h\) on \(\Pi\), extended independently of \(x^2\) as the operator at \(x^2=0\) is in item~(i) of the second preceding paragraph, and \(V=2\bar hb\);
++for \(q_2\neq0\) the weight of this \(\Xi_h\) equals \(\kappa\) only on the pairs whose midpoint lies on \(\Pi\).
+@@ -43 +44 @@
+-the replica traces of the vacuum of the constant block for the image of \(R\) are the cover integrals branched along the displaced edge, equal to those along \(\partial R\) with the data pulled back by the flow.
++the replica traces of the vacuum of the constant block for the image of \(R\) are taken to be the cover integrals branched along the displaced edge, which equal those along \(\partial R\) with the data pulled back by the flow.
+@@ -51 +52 @@
+-These are exact identities on lines in (i), with finite-matrix computations, an exact construction in (ii), with lattice computations of the symplectic form, the restricted vacuum, the complement and the first-order decomposition of the entropy, and in (iii) an exact support statement and, along the flow part, exact symmetry statements under the differentiability of the replica data, with symbolic checks of the area and of the parity under \(P\).
++These are exact identities on lines in (i), with finite-matrix computations, an exact construction in (ii), with lattice computations of the symplectic form, the restricted vacuum, the complement and the first-order decomposition of the entropy, and in (iii) an exact support statement and, along the flow part, exact symmetry statements under the differentiability of the replica data, with the change of the \(\LUV^2\) term along the flow taken from Section~\ref{sec:status-B} under its hypotheses, and symbolic checks of the area and of the parity under \(P\).

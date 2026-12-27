@@ -1,0 +1,60 @@
+\paragraph{The projection \(P_\omega\) at first order about the constant block (derivation within the class; not closure).}
+Keep the notation and the first-order class of the preceding paragraph, with \(\omega\) and \(R\) regarded as a function and a set on \(\mathbb R^4\) through the coordinates of the tuple \(J\), with \(\int(1+\lvert k\rvert^2)\lvert\widetilde\omega(k)\rvert\,\mathrm d^mk<\infty\), and with one real Fourier component \(A_\alpha=a_\alpha\cos(q\cdot y)\), \(a\) constant.
+Put \(\zeta=\theta_0a\) and \(b=\tfrac12\theta_0q\), so that \(q\cdot b=0\).
+
+(i) \emph{The operator at first order.} The Jordan operator is linear in the matrix and \(\mathcal J_{x^\mu}=\mathcal M_{x^\mu}\), so \(J^X=\mathcal M_x+\epsilon\,\mathcal J_{\theta_0A}\) exactly, and
+\[
+  \omega(J^X)=\mathcal M_\omega+\epsilon B+O(\epsilon^2),\qquad
+  B\phi(y)=c(y)\,\phi(y+b)+c(y-b)\,\phi(y-b),
+\]
+with \(c(y)=\cos(q\cdot y)\,I_+(y)\), \(I_\pm\) as in the preceding paragraph, and \(I_-(y)=I_+(y-b)\).
+The term \(-(\zeta\cdot\partial\omega)\phi\) of the plane-wave formula there is cancelled by \(D_\omega[\mathcal M_{\theta_0A}]\), the multiplication by \(\theta_0A\cdot\partial\omega\), so \(B\) has no multiplication part.
+It couples \(y\) only to \(y\pm b\): to first order \(\omega(J^X)\) acts on each line \(y_0+\mathbb Zb\) as a Jacobi matrix with diagonal \(\omega(y_0+jb)\).
+
+(ii) \emph{No gap; the derivative on each line.} The spectrum of \(\mathcal M_\omega\) is the closure of the range of \(\omega\), an interval with \(\tfrac12\) in its interior, since \(\omega\) is continuous, exceeds \(\tfrac12\) on \(R\) and tends to \(0\) at infinity.
+A perturbation of norm \(\epsilon\lVert B\rVert\) moves the spectrum by at most that amount, so no gap at \(\tfrac12\) wider than \(2\epsilon\lVert B\rVert+O(\epsilon^2)\) opens, and the perturbation theory of isolated spectral parts does not apply to \(P_\omega\).
+On a line that does not meet \(\{\omega=\tfrac12\}\), which is almost every line when that set has measure zero, \(\tfrac12\) is at a positive distance from the spectrum of the Jacobi matrix, whose diagonal tends to \(0\).
+There the projection onto its spectrum above \(\tfrac12\) is analytic in \(\epsilon\) near \(0\), and its derivative at \(0\) couples \(y\) and \(y+b\) with the divided difference of the indicator times \(c(y)\); since \(\omega(y+b)-\omega(y)=\langle b\cdot\partial\omega\rangle_y\), this is
+\[
+  \kappa(y)=-\tfrac12\bigl(1_R(y)-1_R(y+b)\bigr)\cos(q\cdot y)\,
+  \frac{\langle\zeta\cdot\partial\omega\rangle_y}{\langle b\cdot\partial\omega\rangle_y},\qquad
+  \langle f\rangle_y=\int_0^1f(y+ub)\,\mathrm du .
+\]
+The radius of analyticity is not uniform: \(\langle b\cdot\partial\omega\rangle_y\to0\) for pairs \(y\in R\), \(y+b\notin R\) that approach a chord of \(\partial R\) parallel to \(b\).
+Where \(c\) does not vanish at the ends of such a chord, \(\epsilon c\) mixes the two points of a pair at an angle close to \(\pi/4\) on lines on which \(\omega(y)-\omega(y+b)\) is small compared with \(\epsilon\lvert c(y)\rvert\) and the other points stay away from \(\tfrac12\), so \(\lVert P_\epsilon-P_0\rVert\) does not tend to \(0\).
+For a disc and an ellipse with \(\zeta\perp b\) the computed supremum over lines of \(\lVert P_\epsilon-P_0\rVert\) is \(1\) at \(\epsilon=10^{-2},10^{-3},10^{-4}\).
+Thus \(P_\omega\) has no first-order expansion in operator norm, and \(\kappa\) defines an unbounded operator \(\dot P_\omega\).
+A multiplication perturbation \(\epsilon\mathcal M_g\) would move \(\partial R\) by a layer of width of order \(\epsilon\) and give \(\lVert(P_\epsilon-P_0)\phi\rVert\) of order \(\epsilon^{1/2}\) for \(\phi\) continuous and nonzero on \(\partial R\); \(B\) has no such part, and in a two-level model of the pairs near a chord their contribution to \(\lVert(P_\epsilon-P_0)\phi\rVert^2\) is of order \(\epsilon^2\ln(1/\epsilon)\).
+
+(iii) \emph{Gauge and curvature directions.} If \(\zeta=\lambda b\), that is \(a\parallel q\) and \(F=0\), then \(\kappa=-\tfrac\lambda2\bigl(1_R(y)-1_R(y+b)\bigr)\cos(q\cdot y)\).
+This is bounded, depends on \(R\) alone, and is the derivative of the conjugation of \(1_R(J)\) by the unitaries \(e^{\mathrm i\epsilon G}\), \(G=\tfrac\lambda2\sin(q\cdot y)\), as the covariance in (i) of the preceding paragraph requires.
+If \(\zeta\) is not parallel to \(b\), so that \(F\neq0\), \(\kappa\) depends on \(\omega\) beyond \(R\), through the ratio of the averages of \(\zeta\cdot\partial\omega\) and \(b\cdot\partial\omega\) on the segments of length \(\lvert b\rvert\) that cross \(\partial R\), hence only through \(\omega\) near \(\partial R\).
+Where \(\partial R\) is flat and \(\omega\) depends there only on the normal coordinate, the ratio is \((\zeta\cdot n)/(b\cdot n)\), with \(n\) the normal, and \(\kappa\) depends on \(R\) alone.
+
+(iv) \emph{The Poisson expansion.} Let \(\phi\), \(\psi\) be smooth with compact supports on which \(b\cdot n\) does not vanish on \(\partial R\).
+In
+\[
+  \langle\phi,\dot P_\omega\psi\rangle=\int\kappa(y)\bigl(\bar\phi(y)\psi(y+b)+\bar\phi(y+b)\psi(y)\bigr)\,\mathrm d^4y
+\]
+write \(y=z-\tfrac b2\).
+Each average is over a segment symmetric about \(z\), so it is the value at \(z\) up to \(O(\lvert b\rvert^2)\), and the ratio is \((\zeta\cdot n_\omega)/(b\cdot n_\omega)\) at \(z\), with \(n_\omega=\partial\omega/\lvert\partial\omega\rvert\).
+The points \(z\) lie in a layer about \(\partial R\) of width \(\lvert b\cdot n\rvert\), symmetric up to \(O(\lvert b\rvert^2)\), so the terms odd in the distance from \(\partial R\) cancel.
+Among them is the only term of order \(\lvert b\rvert\) that depends on \(\omega\), through the derivative of \(n_\omega\) along itself, \((1-n_\omega n_\omega^{\mathrm T})\,\partial\ln\lvert\partial\omega\rvert\). Hence
+\[
+  \langle\phi,\dot P_\omega\psi\rangle=-\int_{\partial R}\cos(q\cdot y)\,(\zeta\cdot n)\,\bar\phi\,\psi\,\mathrm d\sigma+O(\lvert b\rvert^2).
+\]
+The leading term depends on \(R\) alone: it is the derivative at \(\epsilon=0\) of the form of \(1_{R_\epsilon}\), with \(R_\epsilon=\{y:y+\epsilon\zeta\cos(q\cdot y)\in R\}\) the region \(R\) pulled back by the symbol \(y+\epsilon\theta_0A\) of \(X\).
+So \(\omega\) enters only at relative order \(\lvert b\rvert^2=\tfrac14\lvert\theta_0q\rvert^2\), with two more powers of \(\theta_0q\) than the leading term.
+In quadrature computations for a disc and an ellipse with oblique \(b\), the correction and the difference between two \(\omega\) with the same \(R\), a monotone reparametrisation and an anisotropic profile, scale as \(\lvert b\rvert^{1.97}\) to \(\lvert b\rvert^{1.99}\) with nonzero coefficients; averages taken from the end of the segment instead give order \(\lvert b\rvert\).
+
+(v) \emph{Replica data.} At the constant block \(P_\omega=1_R(J)\) for every \(\omega\) with \(\{\omega>\tfrac12\}=R\), so the replica data of the Gaussian state restricted by \(P_\omega\) do not depend on \(\omega\): for the tuple of the slice coordinates they are those of the Jordan cut of Section~\ref{sec:status-B}, with its \(\LUV^2\) term under the hypotheses stated there.
+At first order their change is the sum of the change of the state with the cut \(1_R(J)\) held fixed, which does not involve \(\omega\), and the change of the cut, which involves \(\omega\) only through \(\dot P_\omega\) and, in gauge directions, depends on \(R\) alone.
+For \(F\neq0\), suppose that the first-order change of the regularised entropy with the cut is the pairing of \(\dot P_\omega\) with a kernel that varies slowly on the scale \(\lvert b\rvert\) away from the points where \(b\) is tangent to \(\partial R\), and that those points do not contribute at this order.
+This needs \(\lvert b\rvert\LUV\ll1\), which for \(\LUV\) of Equation~\eqref{eq:LUV-def} and \(\lvert\theta_0\rvert\) of order \(\Theta\) means \(\lvert q\rvert\,\Theta^{1/2}\ll1\), background modes longer than the Moyal length.
+Then by (iv) the cut enters as the Jordan cut \(1_{R_\epsilon}(J)\), and \(\omega\) only at relative order \(\lvert b\rvert^2\), so that the \(\LUV^2\) term is that of \(1_{R_\epsilon}(J)\) at first order in \(\epsilon\) and leading order in \(\lvert b\rvert\), and does not depend on \(\omega\).
+The dependence on \(\omega\) is one of the subsystem, not of an operator: it is neither a contact term \(Q_sR_G\) of an endomorphism nor a change of the proper-time limit shared by the effective action and the replica entropy, and it is kept out of the \(\LUV^2\) term only by the smallness of \(\lvert b\rvert\LUV\).
+
+These are an exact first-order operator identity in (i), exact statements on each line with finite-matrix computations in (ii), exact statements in (iii), an expansion in \(\lvert b\rvert\) with quadrature computations in (iv), and an exact statement at the constant block and a conditional one in (v).
+The regularity of the replica data in the cut and the inertness of the tangency points are inputs of (v), and the area term of \(1_{R_\epsilon}(J)\) is that of Section~\ref{sec:status-B} under its hypotheses.
+At first order in \(\epsilon\) the derivative of \(P_\omega\) exists on almost every line, with the form of (iv), and not in operator norm, and it depends on \(\omega\) beyond \(R\) only in directions with \(F\neq0\) and, in the Poisson expansion, only at relative order \(\lvert b\rvert^2\).
+They do not bound the remainder in (iv) uniformly or near the tangency points, compute replica traces of \(P_\omega\) or the entropy for \(\lvert b\rvert\LUV\gtrsim1\), treat several Fourier components, orders beyond the first, the slice, the momenta, the state or the algebra on nonconstant backgrounds, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.

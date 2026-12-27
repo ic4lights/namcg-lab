@@ -2652,6 +2652,412 @@ The Weyl functional calculus of the Jordan operators defines a cut of the fluctu
 At first order the commuting dressings, whatever selects their tuple, agree with it at leading order in derivatives and differ from it and from each other only through \(D_\omega\) applied to Moyal remainders, which is supported near the layer on which \(\omega\) varies.
 They do not treat the projection \(P_\omega\) at first order, decide whether its replica data depend on \(\omega\), construct the slice, the canonical momenta, the state or the algebra on nonconstant backgrounds, treat orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
 
+\paragraph{The projection \(P_\omega\) at first order about the constant block (derivation within the class; not closure).}
+Keep the notation and the first-order class of the preceding paragraph and take either the four \(J_\mu\) or the tuple \((J_1,J_3,J_4)\) of the Jordan cut of Section~\ref{sec:status-B}, with \(\omega\) and \(R\) on \(\mathbb R^m\) regarded as a function and a set of \(y\in\mathbb R^4\) through the coordinates \(y_J\) of the tuple, with \(\int(1+\lvert k\rvert^2)\lvert\widetilde\omega(k)\rvert\,\mathrm d^mk<\infty\), and with one real Fourier component \(A_\alpha=a_\alpha\cos(q\cdot y)\), \(a\) constant and \(q\neq0\).
+Put \(\zeta=\theta_0a\) and \(b=\tfrac12\theta_0q\), so that \(q\cdot b=0\), and let \(\zeta_J\) and \(b_J\) be their components along the tuple.
+For the four \(J_\mu\), \(\zeta_J=\zeta\) and \(b_J=b\neq0\), since \(\theta_0\) is invertible; for the three, \(b_J=0\) when \(b\) points along \(x^2\).
+Items (ii) to (iv) assume \(b_J\neq0\), and (v) treats \(b_J=0\).
+
+(i) \emph{The operator at first order.} The Jordan operator is linear in the matrix and \(\mathcal J_{x^\mu}=\mathcal M_{x^\mu}\), so \(J^X=\mathcal M_{x_J}+\epsilon\,\mathcal J_{(\theta_0A)_J}\) exactly, and
+\[
+  \omega(J^X)=\mathcal M_\omega+\epsilon B+O(\epsilon^2),\qquad
+  B\phi(y)=c(y)\,\phi(y+b)+c(y-b)\,\phi(y-b),
+\]
+with \(c(y)=\cos(q\cdot y)\,I_+(y)\) and \(I_\pm(y)=\tfrac12\int_0^1(\zeta_J\cdot\partial\omega)(y_J\pm ub_J)\,\mathrm du\), which for the four \(J_\mu\) are those of the preceding paragraph, and \(I_-(y)=I_+(y-b)\).
+The shifts are by the whole of \(b\); \(\zeta_J\) and \(b_J\) enter only the arguments of \(\omega\).
+The derivative \(D_\omega\) of the preceding paragraph, with \(\mathrm d^mk\) and \(k\cdot\mathcal M_{x_J}\), gives the plane-wave formula there with these \(I_\pm\) and the term \(-(\zeta_J\cdot\partial\omega)\phi\), which is cancelled by \(D_\omega[\mathcal M_{(\theta_0A)_J}]\), the multiplication by \((\theta_0A)_J\cdot\partial\omega\), so \(B\) has no multiplication part.
+It couples \(y\) only to \(y\pm b\): to first order \(\omega(J^X)\) acts on each line \(y_0+\mathbb Zb\) as a Jacobi matrix with diagonal \(\omega(y_{0J}+jb_J)\).
+
+(ii) \emph{No gap; the derivative on each line.} The spectrum of \(\mathcal M_\omega\) is the closure of the range of \(\omega\), an interval with \(\tfrac12\) in its interior, since \(\omega\) is continuous, exceeds \(\tfrac12\) on \(R\) and tends to \(0\) at infinity.
+A perturbation of norm \(\epsilon\lVert B\rVert\) moves the spectrum by at most that amount, so no gap at \(\tfrac12\) wider than \(2\epsilon\lVert B\rVert+O(\epsilon^2)\) opens, and the perturbation theory of isolated spectral parts does not apply to \(P_\omega\).
+On a line that does not meet \(\{\omega=\tfrac12\}\), which is almost every line when that set has measure zero, \(\tfrac12\) is at a positive distance from the spectrum of the Jacobi matrix, whose diagonal tends to \(0\) since \(b_J\neq0\).
+There the projection onto its spectrum above \(\tfrac12\) is analytic in \(\epsilon\) near \(0\), and its derivative at \(0\) couples \(y\) and \(y+b\) with the divided difference of the indicator times \(c(y)\); since \(\omega(y_J+b_J)-\omega(y_J)=\langle b_J\cdot\partial\omega\rangle_y\), this is
+\[
+  \kappa(y)=-\tfrac12\bigl(1_R(y_J)-1_R(y_J+b_J)\bigr)\cos(q\cdot y)\,
+  \frac{\langle\zeta_J\cdot\partial\omega\rangle_y}{\langle b_J\cdot\partial\omega\rangle_y},\qquad
+  \langle f\rangle_y=\int_0^1f(y_J+ub_J)\,\mathrm du .
+\]
+The radius of analyticity is not uniform: \(\langle b_J\cdot\partial\omega\rangle_y\to0\) for pairs \(y_J\in R\), \(y_J+b_J\notin R\) that approach a chord of \(\partial R\) parallel to \(b_J\).
+Where \(c\) does not vanish at the ends of such a chord, \(\epsilon c\) mixes the two points of a pair at an angle close to \(\pi/4\) on lines on which \(\omega(y_J)-\omega(y_J+b_J)\) is small compared with \(\epsilon\lvert c(y)\rvert\) and the other points stay away from \(\tfrac12\), so \(\lVert P_\epsilon-P_0\rVert\) does not tend to \(0\).
+For \(m=2\), a disc and an ellipse with \(\zeta\perp b\), the computed supremum over lines of \(\lVert P_\epsilon-P_0\rVert\) is \(1\) at \(\epsilon=10^{-2},10^{-3},10^{-4}\).
+Thus \(P_\omega\) has no first-order expansion in operator norm, and \(\kappa\) defines an unbounded operator \(\dot P_\omega\).
+A multiplication perturbation \(\epsilon\mathcal M_g\) would move \(\partial R\) by a layer of width of order \(\epsilon\) and give \(\lVert(P_\epsilon-P_0)\phi\rVert\) of order \(\epsilon^{1/2}\) for \(\phi\) continuous and nonzero on \(\partial R\); \(B\) has no such part, and in a two-level model of the pairs near a chord their contribution to \(\lVert(P_\epsilon-P_0)\phi\rVert^2\) is of order \(\epsilon^2\ln(1/\epsilon)\).
+
+(iii) \emph{Gauge and curvature directions.} If \(\zeta_J=\lambda b_J\), then \(\kappa=-\tfrac\lambda2\bigl(1_R(y_J)-1_R(y_J+b_J)\bigr)\cos(q\cdot y)\).
+This is bounded and depends on \(R\) alone; the components of \(X\) along the tuple are then those of the mode with \(\zeta=\lambda b\), that is \(a\parallel q\) and \(F=0\), and \(\kappa\) is the derivative of the conjugation of \(1_R(J)\) by the unitaries \(e^{\mathrm i\epsilon G}\), \(G=\tfrac\lambda2\sin(q\cdot y)\), as the covariance in (i) of the preceding paragraph requires.
+For the four \(J_\mu\) the condition \(\zeta_J\parallel b_J\) is \(F=0\); for the three it is weaker, and some modes with \(F\neq0\) satisfy it.
+If \(\zeta_J\) is not parallel to \(b_J\), \(\kappa\) depends in general on \(\omega\) beyond \(R\), through the ratio of the averages of \(\zeta_J\cdot\partial\omega\) and \(b_J\cdot\partial\omega\) on the segments of length \(\lvert b_J\rvert\) that cross \(\partial R\), hence only through \(\omega\) near \(\partial R\).
+Where \(\partial R\) is flat and \(\omega\) depends there only on the normal coordinate, the ratio is \((\zeta_J\cdot n)/(b_J\cdot n)\), with \(n\) the normal, and \(\kappa\) depends on \(R\) alone.
+
+(iv) \emph{The Poisson expansion.} Take \(\partial R\), its outward normal \(n\) and \(n_\omega=\partial\omega/\lvert\partial\omega\rvert\) in \(\mathbb R^4\), so that \(b\cdot n=b_J\cdot n\) and \(\zeta\cdot n=\zeta_J\cdot n\), and let \(\phi\), \(\psi\) be smooth with compact supports on which \(b\cdot n\) does not vanish on \(\partial R\).
+In
+\[
+  \langle\phi,\dot P_\omega\psi\rangle=\int\kappa(y)\bigl(\bar\phi(y)\psi(y+b)+\bar\phi(y+b)\psi(y)\bigr)\,\mathrm d^4y
+\]
+write \(y=z-\tfrac b2\).
+Each average is over a segment symmetric about \(z_J\), so it is the value at \(z\) up to \(O(\lvert b\rvert^2)\), and the ratio is \((\zeta\cdot n_\omega)/(b\cdot n_\omega)\) at \(z\).
+The points \(z\) lie in a layer about \(\partial R\) of width \(\lvert b\cdot n\rvert\), symmetric up to \(O(\lvert b\rvert^2)\), so the terms odd in the distance from \(\partial R\) cancel.
+Among them is the only term of order \(\lvert b\rvert\) that depends on \(\omega\), through the derivative of \(n_\omega\) along itself, \((1-n_\omega n_\omega^{\mathrm T})\,\partial\ln\lvert\partial\omega\rvert\). Hence
+\[
+  \langle\phi,\dot P_\omega\psi\rangle=-\int_{\partial R}\cos(q\cdot y)\,(\zeta\cdot n)\,\bar\phi\,\psi\,\mathrm d\sigma+O(\lvert b\rvert^2).
+\]
+The leading term depends on \(R\) alone: it is the derivative at \(\epsilon=0\) of the form of \(1_{R_\epsilon}\), with \(R_\epsilon=\{y:y+\epsilon\zeta\cos(q\cdot y)\in R\}\) the region \(R\) pulled back by the symbol \(y+\epsilon\theta_0A\) of \(X\).
+So \(\omega\) enters only at relative order \(\lvert b\rvert^2=\tfrac14\lvert\theta_0q\rvert^2\), with two more powers of \(\theta_0q\) than the leading term.
+In quadrature computations for \(m=2\), two discs and two ellipses with oblique \(b\), the correction and the difference between two \(\omega\) with the same \(R\), a monotone reparametrisation and an anisotropic profile, scale as \(\lvert b\rvert^{1.97}\) to \(\lvert b\rvert^{2.00}\) with nonzero coefficients; averages taken from the end of the segment instead give order \(\lvert b\rvert\).
+
+(v) \emph{Modes with \(b_J=0\).} For the three coordinates let \(b\) point along \(x^2\).
+Then \(q\cdot y\) depends on \(y_J\) alone, since \(q\cdot b=0\), and \(B=\mathcal M_{\zeta_J\cdot\partial\omega}\,\mathcal J_{\cos(q\cdot y)}\), where \(\mathcal J_{\cos(q\cdot y)}\) is the multiplication by \(\cos(q\cdot y)\) times \(\tfrac12(S_b+S_{-b})\), with \(S_{\pm b}\phi(y)=\phi(y\pm b)\); \(B\) commutes with \(\mathcal M_\omega\).
+Every line has the constant diagonal \(\omega(y_{0J})\), so \(\kappa=0\), and the projection \(P_\epsilon\) of \(\mathcal M_\omega+\epsilon B\) onto its spectrum above \(\tfrac12\) differs from \(1_R(J)\) only on a shell about \(\partial R\) of width of order \(\epsilon\).
+If \(\tfrac12\) is a regular value of \(\omega\), the joint spectral calculus of these commuting operators and the coarea formula give, for smooth \(\phi\), \(\psi\) with compact supports, exactly
+\[
+  \frac{\mathrm d}{\mathrm d\epsilon}\langle\phi,P_\epsilon\psi\rangle\Big|_{\epsilon=0}
+  =-\int_{\partial R}\cos(q\cdot y)\,(\zeta_J\cdot n)\,\bar\phi(y)\,\tfrac12\bigl(\psi(y+b)+\psi(y-b)\bigr)\,\mathrm d\sigma .
+\]
+This depends on \(R\) alone and agrees with the leading term of (iv) up to \(O(\lvert b\rvert^2)\), while \(\lVert(P_\epsilon-P_0)\phi\rVert^2/\epsilon\) has a limit that is nonzero in general.
+For these modes the derivative on lines therefore vanishes and does not give the first-order change of the form, which comes from a shell, as for a multiplication perturbation.
+
+(vi) \emph{Replica data.} At the constant block \(P_\omega=1_R(J)\) for every \(\omega\) with \(\{\omega>\tfrac12\}=R\), so the replica data of the Gaussian state restricted by \(P_\omega\) do not depend on \(\omega\): for the tuple \((J_1,J_3,J_4)\) they are those of the Jordan cut of Section~\ref{sec:status-B}, with its \(\LUV^2\) term under the hypotheses stated there.
+At first order the slice, the momenta and the state are not constructed here; if the replica data are defined and differentiable in \(\epsilon\), their change is the sum of the change of the state with the cut \(1_R(J)\) held fixed, which does not involve \(\omega\), and the change of the cut, which involves \(\omega\) only through the first-order change of \(P_\omega\) and, for \(\zeta_J\parallel b_J\), depends on \(R\) alone.
+For \(b_J\neq0\) and \(\zeta_J\) not parallel to \(b_J\), suppose that the first-order change of the regularised entropy with the cut is the pairing of \(\dot P_\omega\) with a kernel that varies slowly on the scale \(\lvert b\rvert\) away from the points where \(b\) is tangent to \(\partial R\), and that those points do not contribute at this order.
+This needs \(\lvert b\rvert\LUV\ll1\), which for \(\LUV\) of Equation~\eqref{eq:LUV-def} and \(\lvert\theta_0\rvert\) of order \(\Theta\) means \(\lvert q\rvert\,\Theta^{1/2}\ll1\), background modes longer than the Moyal length.
+Then by (iv) the cut enters as the Jordan cut \(1_{R_\epsilon}(J)\), and \(\omega\) only at relative order \(\lvert b\rvert^2\), so that the \(\LUV^2\) term is that of \(1_{R_\epsilon}(J)\) at first order in \(\epsilon\) and leading order in \(\lvert b\rvert\), and does not depend on \(\omega\).
+The dependence on \(\omega\) is one of the subsystem, not of an operator: it is neither a contact term \(Q_sR_G\) of an endomorphism nor a change of the proper-time limit shared by the effective action and the replica entropy, and in the argument above it is kept out of the \(\LUV^2\) term by the smallness of \(\lvert b\rvert\LUV\).
+
+These are an exact first-order operator identity in (i), exact statements on each line with finite-matrix computations in (ii), exact statements in (iii), an expansion in \(\lvert b\rvert\) with quadrature computations in (iv), an exact statement for the first-order operator in (v), and an exact statement at the constant block and a conditional one in (vi), with finite-matrix and quadrature checks for the three coordinates.
+The regularity of the replica data in the cut and the inertness of the tangency points are inputs of (vi), and the area term of \(1_{R_\epsilon}(J)\) is that of Section~\ref{sec:status-B} under its hypotheses.
+At first order in \(\epsilon\) and for \(b_J\neq0\) the derivative of \(P_\omega\) exists on almost every line, with the pairing of (iv) on smooth vectors, and not in operator norm, and it depends on \(\omega\) beyond \(R\) only if \(\zeta_J\) is not parallel to \(b_J\) and, in the Poisson expansion, only at relative order \(\lvert b\rvert^2\); for \(b_J=0\) it vanishes on lines, and the first-order change of the form, from a shell, depends on \(R\) alone.
+They do not show that the pairing of (iv) is the derivative of \(\langle\phi,P_\epsilon\psi\rangle\), bound the remainder in (iv) uniformly or near the tangency points, compute replica traces of \(P_\omega\) or the entropy for \(\lvert b\rvert\LUV\gtrsim1\) or for \(b_J=0\), treat several Fourier components, orders beyond the first, the slice, the momenta, the state or the algebra on nonconstant backgrounds, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{The response of the replica data of the Jordan cut to the first-order change of \(P_\omega\): the tangent half-space cancels (derivation within the class; not closure).}
+Keep the notation of the preceding paragraph with the tuple \((J_1,J_3,J_4)\), \(b_J\neq0\) and \(q_1=0\), so that \(b_2=0\) and \(\dot P_\omega\) acts on functions on the slice \(\Pi\) of the Jordan cut of Section~\ref{sec:status-B}.
+Work in coordinates of \(\Pi\) in which \(G\) is Euclidean, which the affine covariance of the Weyl functional calculus allows, hold the state of the constant block fixed, and take the cover integrals of that section with constant proper-time limits \(\Lambda_{\mathrm{UV},s}\), of the order of \(\LUV\) of Equation~\eqref{eq:LUV-def}, and \(\Lambda\) the largest of them.
+Where \(b\) is transverse to \(\partial R\), a pair \(\{y,y+b\}\) with exactly one point in \(R\) is \(\{z-\tau v,\,z+(1-\tau)v\}\) with \(z\in\partial R\), \(0<\tau<1\) and \(v=\pm b\) pointing out of \(R\) at \(z\).
+For a real weight \(w\) on such pairs let \(T_w\) be the real symmetric operator with \((T_w\psi)(y)=w(y)\psi(y+b)+w(y-b)\psi(y-b)\), so that \(\dot P_\omega=T_\kappa\).
+
+(i) \emph{Reduction to a change of the operator.} For every real symmetric \(T\) with \(1_RT1_R=0=(1-1_R)T(1-1_R)\), such as \(T_w\), the operator \(\Xi=[T,1_R]\) is real and antisymmetric, and \(\hat P_\epsilon=O_\epsilon1_RO_\epsilon^{\mathrm T}\), with \(O_\epsilon=e^{\epsilon\Xi}\), is a projection with derivative \(T\) at \(\epsilon=0\).
+Since \(O_\epsilon\) acts in the same way on the test functions of the fields and of the momenta, it preserves their commutators, and the vacuum of the constant block restricted to the fields and momenta at \(x^2=0\) smeared in the range of \(\hat P_\epsilon\) has the covariances of the vacuum of \(-\partial_2^2+O_\epsilon^{\mathrm T}\Delta_\Pi O_\epsilon\) restricted to \(\mathcal A^J_R\), with \(\Delta_\Pi\) the nonnegative Laplacian of \(\Pi\).
+That operator acts at fixed \(x^2\), so within each sheet of the cover, and the change of the cut is a change of the operator at the fixed Jordan cut \(1_R(J)\), inside the cover construction of Section~\ref{sec:status-B}.
+This is an identity of restricted states; the regularised replica data along \(\hat P_\epsilon\) are taken to be the cover integrals of this operator with the same proper-time limits, and under the input of item~(vi) of the preceding paragraph, that the first-order change with the cut is the pairing of its derivative with a kernel, they change at first order as those of \(P_\omega\) when \(T=\dot P_\omega\).
+
+(ii) \emph{The half-space.} Let \(R=\{n\cdot y<0\}\).
+Relabelling the sheets below \(\Pi\) carries the cover glued cyclically across \(R\) to the cover glued across \(\Pi\setminus R\), for every operator that acts at fixed \(x^2\).
+The point reflection \(y\mapsto-y\) of \(\Pi\) at fixed \(x^2\) is an isometry of the constant block that exchanges \(R\) and \(\Pi\setminus R\) and conjugates \(T_w\) into \(T_{w\circ\iota}\), with \(\iota(y)=-y-b\), which maps the pair at \((z,\tau)\) to the pair at \((-z,1-\tau)\).
+Hence \(\Xi\) of \(T_w\) goes into minus \(\Xi\) of \(T_{w\circ\iota}\), and the cover integral of every sector, and so every R\'enyi trace, takes the same value on \(\hat P_\epsilon\) for \(w\) as on \(\hat P_{-\epsilon}\) for \(w\circ\iota\).
+Suppose that the replica data are differentiable along these families, with first-order change \(\int_{\partial R}\int_0^1w\,k_n\,\mathrm d\tau\,\mathrm d\sigma\); by the translations along \(\partial R\) the density \(k_n\) depends only on \(\tau\), \(b\) and the limits.
+Then, exactly,
+\[
+  k_n(\tau)=-k_n(1-\tau)
+\]
+for every replica index, every \(b\) transverse to \(\partial R\) and every value of \(\lvert b\rvert\Lambda\): a weight even under \(\tau\mapsto1-\tau\) changes no R\'enyi trace and not the entropy at first order.
+Purity and the reflection are both used: for a thermal state of a harmonic chain, or a chain whose mass profile breaks the reflection, the computed density is not antisymmetric.
+
+(iii) \emph{The formal value.} Without proper-time limits, the first law with the modular Hamiltonian of the half-space given by the Bisognano--Wichmann theorem~\cite{BisognanoWichmann1976}, for the massless scalar in four dimensions, gives
+\[
+  k(\tau)=\frac{(b\cdot n)^2}{\pi\lvert b\rvert^4}\,(1-2\tau),
+\]
+and \(1-2\tau\) in two dimensions.
+The field at \(y\in R\) becomes \(\phi(y)+\epsilon w(y)\phi(y+b)\); the equal-time correlators of \(\pi\) and of \(\nabla\phi\) at separation \(b\) both equal \(-1/(2\pi^2\lvert b\rvert^4)\), and the jump of \(w\) at the inner edge of the layer contributes through \(\langle\nabla\phi(y)\,\phi(y+b)\rangle\).
+For harmonic chains, and for a lattice in the normal direction with continuous transverse momenta, which share the purity and the reflection, the computed densities of the entropy and of the second R\'enyi trace are antisymmetric to about \(10^{-6}\) relative, the accuracy of the finite differences, and agree with these values within \(12\) per cent for \(b\) normal at \(b\cdot n=4\) lattice units, \(4\) per cent at \(7\), and \(0.1\) per cent for \(\lvert b\rvert^2=2(b\cdot n)^2\).
+For a flat \(\partial R\), where the area does not change at first order, \(\kappa\) gives the finite change
+\[
+  -\frac1{12\pi}\int_{\partial R}\cos(q\cdot z)\,\frac{(b\cdot n)^2}{\lvert b\rvert^4}\,(b\cdot\partial)\hat r\,\mathrm d\sigma ,\qquad
+  \hat r=\frac{\zeta\cdot\partial\omega}{b\cdot\partial\omega},
+\]
+up to terms of relative order \(\lvert b\rvert^2\) times the second derivatives of \(\hat r\), which depends on \(\omega\) beyond \(R\) unless \(\hat r\) is constant along \(b\) near \(\partial R\), as when \(\omega\) depends there only on the normal coordinate.
+
+(iv) \emph{The cut term of item (vi) of the preceding paragraph.} Since \(q\cdot b=0\), \(\cos(q\cdot y)\) is constant on each segment, and \(\kappa=-\tfrac12\cos(q\cdot z)\,r\), with \(r\) the ratio of the averages of \(\zeta_J\cdot\partial\omega\) and \(v_J\cdot\partial\omega\) on the segment, which is \(\hat r\) at its midpoint up to \(O(\lvert b\rvert^2)\).
+Write \(k_n=\lvert b\cdot n\rvert K_n\), with \(K_n\) the kernel of the response on the pair; dimension allows \(K_n\) of the tangent half-space at \(z\) to be of order \(\Lambda^3\) on pairs within \(\Lambda^{-1}\) of \(\partial R\).
+Its pairing with \(\kappa\) would then be of order \(\Lambda^3\lvert\zeta\rvert\) per unit area, larger by \(\Lambda\ell\) than the change of the area term, which is of order \(\Lambda^2\lvert\zeta\rvert/\ell\) for a radius of curvature \(\ell\), and the remainder of the Poisson expansion applied to such a kernel would exceed it by \(\Lambda\ell(\lvert b\rvert\Lambda)^2\); a kernel slowly varying on the scale \(\lvert b\rvert\) does not by itself exclude these terms.
+By (ii) the even part in \(\tau\) of the weight, which carries \(\hat r(z)\) and the factor \(\zeta\cdot n\), meets the half-space kernel with zero result at every \(\lvert b\rvert\Lambda\).
+Assume that on pairs within a distance small compared with \(\ell\) of \(\partial R\) the kernel of \(1_R(J)\) is that of the tangent half-space, bounded by a multiple of \(\Lambda^3\), plus a part bounded by a multiple of \(\Lambda^2/\ell\) whose pairing with \(T_\kappa\) tends to the derivative along \(1_{R_\epsilon}(J)\) as \(\lvert b\rvert\Lambda\to0\), and let \(\ell_\omega\) be the length on which \(\hat r\) varies near \(\partial R\).
+The half-space kernel then enters only through the odd parts in \(\tau\) of \(r\) and of the parametrisation of the layer about the tangent plane, at relative orders \(\lvert b\rvert\Lambda\,\ell/\ell_\omega\) and \(\lvert b\rvert\Lambda\).
+Away from the points where \(b\) is tangent to \(\partial R\), the first-order change of the \(\Lambda^2\) term with the cut is therefore that of \(1_{R_\epsilon}(J)\),
+\[
+  -\frac1{48\pi}\sum_sw_s\operatorname{tr}\mathbb I_s\,\Lambda_{\mathrm{UV},s}^2\int_{\partial R}\cos(q\cdot y)\,(\zeta\cdot n)\,H\,\mathrm dA_G ,
+\]
+with \(H\) the trace of the second fundamental form of \(\partial R\) in \(\Pi\) for the outward normal, up to a relative error that tends to zero with \(\lvert b\rvert\Lambda\), and \(\omega\) enters it at relative order \(\lvert b\rvert\Lambda\,\ell/\ell_\omega\).
+This assumption on the kernel of the Jordan cut alone, which does not involve \(\omega\), takes the place of the slow-variation input of item~(vi) of the preceding paragraph; it does not require the half-space kernel to vary slowly on the scale \(\lvert b\rvert\), and \(\omega\) then enters at first order in \(\lvert b\rvert\), through the odd part of that kernel, and not at the relative order \(\lvert b\rvert^2\) found there under slow variation.
+
+These are an exact first-order reduction in (i), exact symmetry statements in (ii), a formal value from the first law with lattice and mixed lattice computations in (iii), and a conditional statement in (iv).
+They do not derive the local form of the kernel assumed in (iv), its bounds or the rate of convergence, compute the kernel with the proper-time limits, or show that the regularised response approaches the formal value for \(\lvert b\rvert\Lambda\gg1\).
+They do not treat the points where \(b\) is tangent to \(\partial R\), modes with \(b_2\neq0\) or \(b_J=0\), the slice, the momenta or the state at first order, the change of the state with the cut held fixed, several Fourier components or orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{The response of the replica data of the Jordan cut to a weight on crossing pairs: the frozen cone in place of the kernel assumption (derivation within the class; not closure).}
+Keep the setting and notation of the preceding paragraph, with \(b_J\neq0\) and \(q_1=0\), and for each sector the relative heat trace \(T_n(s)\) on the cover branched along \(\partial R\) of the paragraph on the relative heat trace at the constant block in Section~\ref{sec:status-B}, so that the replica data of the sector are \(\tfrac12\int T_n(s)\,\mathrm ds/s\) over proper times above \(\Lambda^{-2}\), with \(\Lambda=\Lambda_{\mathrm{UV},s}\) the limit of the sector.
+At \(z\in\partial R\), with \(n\) the outward normal, write \(b_n=b\cdot n\), \(b_\parallel=b-b_nn\) and \(\partial_nh=n\cdot\partial h\); as a subscript of \(C_n\), \(\Upsilon_n\), \(k_n\) and \(K_n\), \(n\) is the replica index.
+
+(i) \emph{Only the change of the cut enters.} Let \(\Xi\) be real and antisymmetric with \([\Xi,1_R]=0\).
+The operator that acts by \(e^{\epsilon\Xi}\) on each slice \(x^2\neq0\) of each sheet preserves the gluing of the cover, cyclic across \(R\) and identical across \(\Pi\setminus R\), and it conjugates the cover operator of \(-\partial_2^2+e^{-\epsilon\Xi}\Delta_\Pi e^{\epsilon\Xi}\) into that of \(-\partial_2^2+\Delta_\Pi\), so \(T_n(s)\) does not change, for every \(n\) and \(s\).
+Hence the first-order change of \(T_n(s)\) along \(e^{\epsilon\Xi}1_Re^{-\epsilon\Xi}\) depends on an antisymmetric \(\Xi\) only through its blocks off the diagonal of \(1_R\), that is, through the first-order change \([\Xi,1_R]\) of the cut.
+On a lattice cover with \(n=2\), a random antisymmetric \(\Xi\) that commutes with \(1_R\) changes \(T_2(s)\) by at most \(10^{-12}\).
+
+(ii) \emph{Shifts.} For a real function \(h\) on \(\Pi\) put \(\Xi_h=\mathcal M_hS_b-S_{-b}\mathcal M_h\), with \(S_{\pm b}\phi(y)=\phi(y\pm b)\).
+It is antisymmetric, and \([\Xi_h,1_R]=T_w\) exactly when \(w(y)=(1_R(y+b)-1_R(y))\,h(y)\) at the lower points \(y\) of the crossing pairs, whatever \(h\) is elsewhere.
+For \(\dot P_\omega=T_\kappa\), with \(\kappa\) of item~(ii) of the second preceding paragraph, this holds with
+\[
+  h(y)=\frac{\cos(q\cdot y)}2\,\frac{\langle\zeta_J\cdot\partial\omega\rangle_y}{\langle b_J\cdot\partial\omega\rangle_y},
+\]
+which is smooth on the pairs away from the points where \(b\) is tangent to \(\partial R\).
+For constant \(h\) the operator \(\Xi_h\) commutes with \(\Delta_\Pi\), so the response vanishes for every \(R\).
+
+(iii) \emph{The flow.} With \(\bar h(y)=h(y-\tfrac b2)\), and \(\mathcal D_V=V\cdot\partial+\tfrac12\operatorname{div}V\) for a vector field \(V\) of \(\Pi\), the expansion of the shifts gives
+\[
+  \Xi_h=2\mathcal D_{\bar hb}+\mathcal R_b ,
+\]
+with \(\mathcal R_b\) of order \(\lvert b\rvert^3\) on smooth functions and translation invariant for constant \(h\).
+The unitary \(e^{2\epsilon\mathcal D_{\bar hb}}\) is the flow of the vector field \(2\bar hb\) with its density factor, and \([2\mathcal D_{\bar hb},1_R]\) is the form \(-\int_{\partial R}2\bar h\,b_n\,\bar\phi\psi\,\mathrm d\sigma\).
+The averages in \(\bar h(z)\) are over the segment centred at \(z\), and \(\partial\omega\) is normal to \(\partial R\), so \(2\bar h\,b_n=\cos(q\cdot z)\,(\zeta\cdot n)\) up to \(O(\lvert b\rvert^2)\); to that order the form is the derivative of \(1_{R_\epsilon}\) of item~(iv) of the second preceding paragraph.
+On the cover the flow changes the metric and the weight by data that do not depend on \(x^2\), and so are smooth across \(\Pi\).
+By the paragraphs on the relative heat trace for data perturbed at first order and on its remainder, it changes \(T_n(s)\) by \(\operatorname{tr}\mathbb I\,\tfrac1{12}(\tfrac1n-n)\,\delta A_G/4\pi s+O(1)\), with \(\delta A_G\) the first-order change of the area of \(\partial R\) along the flow.
+Along this part the \(\LUV^2\) term therefore changes as that of \(1_{R_\epsilon}(J)\) in item~(iv) of the preceding paragraph, and \(\omega\) enters it only at relative order \(\lvert b\rvert^2\), without a power of \(\Lambda\).
+
+(iv) \emph{The frozen cone.} The remainder is evaluated at first order in the gradient of \(h\) on the frozen model of the paragraph on the relative heat trace at the constant block, the cone \(C_n\) of angle \(2\pi n\) in the plane normal to \(\partial R\) times the tangent plane.
+Let \(\Upsilon_n(\beta)\) be the integral over \(C_n\) of the heat kernel at proper time \(1\) between a point and its shift by \(\beta\) along \(n\) within the sheet, minus \(n\) times the value for the plane; it is even, and \(\Upsilon_n(0)=\tfrac1{12}(\tfrac1n-n)\).
+For affine \(h\), \([\Delta_\Pi,\Xi_h]=-2(\partial h\cdot\partial)(S_b-S_{-b})\) and \([\Delta_\Pi,2\mathcal D_{\bar hb}]=-4(\partial h\cdot\partial)(b\cdot\partial)\).
+With \(\beta=b_n/\sqrt s\) and \(\beta_\parallel=\lvert b_\parallel\rvert/\sqrt s\), and since \(\Upsilon_n''(0)=0\) by the vanishing of the integrated normal components of \(D\) in the paragraph on the relative heat trace for data perturbed at first order, the remainder adds to the first-order change of \(T_n(s)\) of one component, per unit area,
+\[
+  \frac{\partial_nh}{\pi\sqrt s}\,e^{-\beta_\parallel^2/4}\,\Upsilon_n'(\beta)
+  -\frac{b_\parallel\cdot\partial h}{2\pi s}\Bigl(e^{-\beta_\parallel^2/4}\,\Upsilon_n(\beta)-\Upsilon_n(0)\Bigr).
+\]
+With the representation of the cone heat kernel used there for \(m_p(n)\), and the continuation used for the commutative cone,
+\[
+  \frac{\mathrm d}{\mathrm dn}\Upsilon_n(\beta)\Big|_{n=1}=-\frac16\Bigl(1+\frac{\beta^2}4\Bigr)e^{-\beta^2/4}
+\]
+to within \(10^{-12}\) by quadrature at thirteen values of \(\beta\) between \(0.05\) and \(6\), and to within \(10^{-6}\) against a difference quotient in \(n\) of the Bessel series of the cone heat kernel; this closed form is not proved here.
+For \(n=2,3,4\) the computed \(\Upsilon_n(\beta)-\Upsilon_n(0)\) grows as \(\lvert\beta\rvert^{2+2/n}\) with a positive coefficient, the order of the terms in \(r^{1/n}\) of the cone heat kernel at its vertex, and a lattice cover with \(n=2\) reproduces \(\Upsilon_2'\) at \(\beta=1,1.5,2\) within \(0.2\) per cent after extrapolation in the lattice spacing.
+For the entropy of one component with a sharp limit \(\Lambda\), the remainder is, per unit area,
+\[
+  -\frac{b_n^3}{6\pi\lvert b\rvert^4}\,\Phi(V)\,\partial_nh
+  +\frac{b_\parallel\cdot\partial h}{24\pi}\Bigl(\Lambda^2-\frac{4(1-e^{-V})}{\lvert b\rvert^2}-\frac{4b_n^2}{\lvert b\rvert^4}\,\Phi(V)\Bigr),
+\]
+with \(V=\lvert b\rvert^2\Lambda^2/4\) and \(\Phi(V)=1-(1+V)e^{-V}\le\min(1,V^2/2)\), so that for \(\lvert b\rvert\Lambda\ll1\) it is
+\[
+  -\frac{\Lambda^4}{192\pi}\Bigl(b_n^3\,\partial_nh-\lvert b_\parallel\rvert^2\,b_\parallel\cdot\partial h\Bigr)
+\]
+up to terms of order \(\lvert b\rvert^5\Lambda^6\lvert\partial h\rvert\).
+For the tangent half-space and \(h\) equal to the normal coordinate the weight is \(\tau b_n\), and with item~(ii) of the preceding paragraph
+\[
+  \int_0^1(1-2\tau)\,k(\tau)\,\mathrm d\tau=\frac{b_n^2}{3\pi\lvert b\rvert^4}\,\Phi\Bigl(\frac{\lvert b\rvert^2\Lambda^2}4\Bigr),
+\]
+which tends to the formal value of item~(iii) there as \(\lvert b\rvert\Lambda\to\infty\), for every direction of \(b\) transverse to \(\partial R\), and is at most \(b_n^2\Lambda^4/96\pi\).
+For the replica index \(n\) and \(b\) normal to \(\partial R\) the same moment of \(k_n\) is of order \(\Lambda^2(\lvert b\rvert\Lambda)^{2/n}\) for \(\lvert b\rvert\Lambda\ll1\), and that of \(K_n\) of order \(\Lambda^3(\lvert b\rvert\Lambda)^{2/n-1}\).
+The bound by a multiple of \(\Lambda^3\) assumed in item~(iv) of the preceding paragraph therefore holds for this moment for the entropy and for \(n=2\), and fails for \(n=3,4\) as \(\lvert b\rvert\Lambda\to0\), as the order of the vertex terms suggests for every \(n>2\).
+
+Near \(\partial R\) the tangential derivative of \(h\) is fixed by \(R\) up to \(O(\lvert b\rvert)\), since \(\partial\omega\) is normal to \(\partial R\), while \(\partial_nh\) depends on \(\omega\) beyond \(R\) unless \(\omega\) depends there only on the normal coordinate.
+Hence, away from the points where \(b\) is tangent to \(\partial R\), with the remainder taken at first order in the gradient of \(h\) about the frozen cone, the first-order change of the \(\LUV^2\) term with the cut is that of \(1_{R_\epsilon}(J)\), given for the entropy in item~(iv) of the preceding paragraph, up to a relative error that tends to zero with \(\lvert b\rvert\Lambda\).
+Relative to the change \(\Lambda^2\lvert\zeta\rvert/\ell\) of the area term, \(\omega\) enters the replica data at order \((\lvert b\rvert\Lambda)^2\ell/\ell_\omega\) for the entropy and \((\lvert b\rvert\Lambda)^{2/n}\ell/\ell_\omega\) for the replica indices \(n=2,3,4\) computed above, without the assumption on the kernel made there; for the entropy this is one power of \(\lvert b\rvert\Lambda\) below the order \(\lvert b\rvert\Lambda\,\ell/\ell_\omega\) obtained there under that assumption, since the moment above is smaller than its bound by \(\lvert b\rvert\Lambda\).
+
+These are exact statements in (i) and (ii), an exact expansion in (iii) with the change of the \(\LUV^2\) term along the flow taken from Section~\ref{sec:status-B} under its hypotheses, and in (iv) an exact reduction to the cone, with a closed form at \(n\to1\) established by quadrature, computed exponents for \(n=2,3,4\) and a lattice check.
+They do not prove the closed form or bound the terms of the remainder beyond first order in the gradient of \(h\) and about the frozen cone, which carry further powers of \(\sqrt s/\ell\) or of \(\lvert b\rvert\) times second derivatives of \(h\).
+They do not treat proper-time weights other than a sharp limit, the points where \(b\) is tangent to \(\partial R\), modes with \(b_2\neq0\) or \(b_J=0\), the slice, the momenta or the state at first order, or the link to the replica data of \(P_\omega\) taken as an input in item~(i) of the preceding paragraph.
+They do not treat several Fourier components or orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the proper-time limits or the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{The slice, the momenta and the state on the range of \(P_\omega\) at first order (derivation within the class; not closure).}
+Keep the notation of the three preceding paragraphs with the tuple \((J_1,J_3,J_4)\) and \(b_J\neq0\).
+Write \(J_2\) for the Jordan operator of \(x^2\), the multiplication by \(y_2\), and \(J^X_2\) for that of \(X^2\); put \(\chi(y)=1_R(y_J)\), \(\Xi_u=\mathcal M_uS_b-S_{-b}\mathcal M_u\) for a function \(u\), and \(r_b(y)=\langle\zeta_J\cdot\partial\omega\rangle_y/\langle b_J\cdot\partial\omega\rangle_y\).
+In the slice construction of Section~\ref{sec:status-B} the region is the fibre at \(x^2=0\) of a cut that commutes with \(J_2\).
+
+(i) \emph{The Euclidean time and the cut.} On each line of item~(ii) of the third preceding paragraph, exactly,
+\[
+  [J_2,\dot P_\omega]=-b_2\,\Xi_\kappa ,\qquad
+  \frac{\mathrm d}{\mathrm d\epsilon}[J^X_2,P_\omega]\Big|_{\epsilon=0}=\Xi_u,
+\]
+with
+\[
+  u(y)=\tfrac12\cos(q\cdot y)\bigl(\chi(y+b)-\chi(y)\bigr)\bigl(\zeta^2-b_2\,r_b(y)\bigr).
+\]
+Where \(\kappa\neq0\), \(P_\omega\) therefore commutes with \(J_2\) to first order only if \(b_2=0\), and with \(J^X_2\) only if \(\zeta^2=b_2r_b\) on the crossing pairs.
+In the Poisson expansion of item~(iv) of the third preceding paragraph \(r_b=(\zeta\cdot n)/(b\cdot n)\) on \(\partial R\), and the condition is \(\zeta^2\,(b\cdot n)=b_2\,(\zeta\cdot n)\): the first-order commutator of \(X^2\) with \(n_\mu X^\mu\) is \(-2\mathrm i\epsilon\sin(q\cdot y)\bigl(b_2\,(\zeta\cdot n)-\zeta^2\,(b\cdot n)\bigr)\), and the condition is that it vanishes.
+It holds for the gauge modes \(\zeta=\lambda b\), and fails for \(b_2=0\) unless \(\zeta^2=0\), and for \(\zeta_J=\lambda b_J\) with \(\zeta^2\neq\lambda b_2\).
+For \(b_2\neq0\), \(J^X_2=e^{\epsilon\Xi'}J_2e^{-\epsilon\Xi'}+O(\epsilon^2)\) with \(\Xi'=(\zeta^2/2b_2)\,\Xi_{\cos(q\cdot y)}\), so at first order the fibres of \(J^X_2\) are spread over \(x^2\) and \(x^2\pm b_2\).
+
+(ii) \emph{Modes with \(b_2=0\).} Take \(q_1=0\), and let \(\Xi\) be real, antisymmetric, bounded and acting at fixed \(x^2\), with \([\Xi,1_R(J)]=T_w\) for a bounded weight \(w\) on the crossing pairs, such as \(\Xi_h\) of item~(ii) of the preceding paragraph with \(h\) bounded, which gives \(w=\kappa\) cut off near the points where \(b\) is tangent to \(\partial R\).
+Then \(\Xi\) commutes with \(J_2\), and so do \(O_\epsilon=e^{\epsilon\Xi}\) and \(\hat P_\epsilon=O_\epsilon1_R(J)O_\epsilon^{\mathrm T}\): the slice is \(\Pi\), the zero set of \(J_2\) as at the constant block, and the region is the fibre of \(\hat P_\epsilon\) at \(x^2=0\).
+\(\hat P_\epsilon\) commutes with \(\mathrm{ad}_1=\mathrm i\theta_1\partial_2\) if \(h\) does not depend on \(y_2\), as when \(q_2=0\); only the fibre at \(x^2=0\) enters.
+For test functions \(f\) of the fields and \(g\) of the momenta on \(\Pi\), with the symplectic form \(\sigma\bigl((f_1,g_1),(f_2,g_2)\bigr)=\langle f_1,g_2\rangle-\langle g_1,f_2\rangle\), the map \((f,g)\mapsto(O_\epsilon f,O_\epsilon g)\) preserves \(\sigma\), since \(O_\epsilon\) is real orthogonal.
+It defines a quasi-free automorphism \(\alpha_\epsilon\) of the canonical commutation relations on \(\Pi\), and the algebra generated by the fields and momenta smeared in the range of \(\hat P_\epsilon\) is \(\alpha_\epsilon(\mathcal A^J_R)\).
+The symplectic complement of its test functions is the image under \(O_\epsilon\) of that of \(\mathcal A^J_R\), the test functions in the range of \(1-\hat P_\epsilon\).
+A map that acts on the fields alone, or a symmetric map such as \(1+\epsilon T_w\), changes \(\sigma\) at first order.
+For every quasi-free state \(\omega_\epsilon\) on \(\Pi\) whose covariances \(C_\epsilon\) are differentiable in \(\epsilon\), the state \(\omega_\epsilon\circ\alpha_\epsilon\) on \(\mathcal A^J_R\) has the covariances \(O_\epsilon^{\mathrm T}C_\epsilon O_\epsilon\) restricted to \(R\), whose first-order change is the restriction of
+\[
+  \frac{\mathrm dC_\epsilon}{\mathrm d\epsilon}\Big|_{\epsilon=0}+[C_0,\Xi].
+\]
+The first-order change of every functional of the restricted covariances that is differentiable at \(C_0\) is therefore exactly the sum of the change of the state with the cut \(1_R(J)\) held fixed and the change of the cut with the state held fixed, the decomposition taken in item~(vi) of the third preceding paragraph.
+For \(C_\epsilon=C_0\), the vacuum of the constant block, this is the identity of restricted states of item~(i) of the second preceding paragraph.
+
+(iii) \emph{Modes with \(b_2\neq0\).} \(T_\kappa\) maps a distribution supported on the hyperplane \(x^2=t\) to distributions supported on \(x^2=t\pm b_2\), and \(b\) does not depend on \(\epsilon\).
+Hence for no family of hypersurfaces \(\Sigma_\epsilon\) differentiable in \(\epsilon\) with \(\Sigma_0=\Pi\) does a cut with first-order derivative \(T_\kappa\neq0\) map the distributions supported on \(\Sigma_\epsilon\) to such distributions at first order; the compression of \(T_\kappa\) to \(\Pi\) vanishes for every \(b_2\neq0\) and is \(T_\kappa\) for \(b_2=0\).
+By (i) the fibres of \(J^X_2\) give no such slice either.
+The expansion \(\Xi_h=2\mathcal D_{\bar hb}+\mathcal R_b\) of item~(iii) of the preceding paragraph holds for every \(b\), \([\Xi_h,1_R(J)]=T_w\) holds for the cylinder over \(\partial R\), and the form \([2\mathcal D_{\bar hb},1_R(J)]\) involves \(b\) only through \(b\cdot n=b_J\cdot n\).
+Take \(\bar h\) on \(\Pi\), extended independently of \(x^2\) as the operator at \(x^2=0\) is in item~(i) of the second preceding paragraph, and \(V=2\bar hb\); for \(q_2\neq0\) the weight of this \(\Xi_h\) equals \(\kappa\) only on the pairs whose midpoint lies on \(\Pi\).
+To first order the flow of \(V\) carries \(\Pi\) to the transported slice \(\Sigma_\epsilon=\{x^2=2\epsilon\bar h\,b_2\}\) and \(\partial R\) to \(\partial R\) displaced by \(\epsilon V\); the replica traces of the vacuum of the constant block for the image of \(R\) are taken to be the cover integrals branched along the displaced edge, which equal those along \(\partial R\) with the data pulled back by the flow.
+The part \(2\bar hb_2\,\partial_2\) of \(V\) does not depend on \(x^2\) and is odd under \(P\), so the data it pulls back are odd under \(P\) and smooth across \(\Pi\), and their first-order contribution to every relative heat trace vanishes, since \(P\) lifts to an isometry of the cover at the constant block, as in the paragraph on the relative heat trace at the constant block in Section~\ref{sec:status-B}.
+Along the flow part, every \(T_n(s)\) therefore changes at first order as for the projection \(b-b_2e_2\) of \(b\) on \(\Pi\), for which item~(iii) of the preceding paragraph applies, and the \(\LUV^2\) term changes as that of \(1_{R_\epsilon}(J)\), since \(2\bar h\,(b\cdot n)=\cos(q\cdot z)\,(\zeta\cdot n)+O(\lvert b\rvert^2)\) does not involve \(b_2\).
+The same holds for every transported slice \(\{x^2=\epsilon\gamma(y_J)\}\): at the constant-block state its first-order contribution vanishes.
+A change of the tuple on the orbit, item~(ii) of the paragraph on the Weyl functional calculus, moves the slice \(x^2=0\) of the tuple to such a graph, with \(\gamma=-(\theta_0\partial G)^2\) on \(\Pi\), the index \(2\) denoting the component along \(x^2\), so the slices of the tuples of the orbit give the same first-order replica data.
+The remainder \(\mathcal R_b\), of order \(\lvert b\rvert^3\), shifts across \(\Pi\); it is not a flow, it has no transported slice, and its lift to the cover needs a prescription that is not given here.
+
+These are exact identities on lines in (i), with finite-matrix computations, an exact construction in (ii), with lattice computations of the symplectic form, the restricted vacuum, the complement and the first-order decomposition of the entropy, and in (iii) an exact support statement and, along the flow part, exact symmetry statements under the differentiability of the replica data, with the change of the \(\LUV^2\) term along the flow taken from Section~\ref{sec:status-B} under its hypotheses, and symbolic checks of the area and of the parity under \(P\).
+The slice of (ii) is the zero set of the Jordan operator of the coordinate \(x^2\) of the constant block, not of \(J^X_2\), with which \(P_\omega\) commutes at first order only under the condition of (i).
+They do not construct the state \(\omega_\epsilon\) of the first-order Gaussian operator, treat \(\mathcal R_b\) for \(b_2\neq0\), the points where \(b\) is tangent to \(\partial R\), the weight \(\kappa\) without a cutoff there, several Fourier components or orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{The points where \(b\) is tangent to \(\partial R\) in the first-order change of \(P_\omega\) (derivation within the class; not closure).}
+Keep the notation of the four preceding paragraphs, with one Fourier component, either tuple, \(b_J\neq0\) and any \(\zeta_J\), and let \(\mathcal T\) be the set of points of \(\partial R\) at which \(b_J\cdot n=0\).
+The crossing condition involves only \(y_J\) and \(b_J\), and \(\phi\), \(\psi\) enter through smooth functions on \(\mathbb R^4\), so the statements below hold for \(b_2=0\) and for \(b_2\neq0\); for \(b_J=0\), \(\kappa=0\) by item~(v) of the fourth preceding paragraph.
+
+(i) \emph{Transverse lines.} Put \(z=y+\tfrac b2\),
+\[
+  W(z)=\int_{-1/2}^{1/2}\omega(z_J+vb_J)\,\mathrm dv,\qquad
+  U(z)=\tfrac12\bigl(\omega(z_J+\tfrac12b_J)+\omega(z_J-\tfrac12b_J)\bigr).
+\]
+Then exactly \(\langle\zeta_J\cdot\partial\omega\rangle_y=\zeta_J\cdot\partial W(z)\) and \(\langle b_J\cdot\partial\omega\rangle_y=b_J\cdot\partial W(z)\), the pair crosses \(\partial R\) if and only if \(\lvert U-\tfrac12\rvert<\tfrac12\lvert b_J\cdot\partial W\rvert\), and, since \(q\cdot b=0\), on the crossing pairs
+\[
+  \kappa=\frac{\cos(q\cdot z)}2\,\frac{\zeta_J\cdot\partial W}{\lvert b_J\cdot\partial W\rvert}.
+\]
+Let \(\nu\) be a unit vector orthogonal to \(b_J\) with \(\nu\cdot n\neq0\) on the part of \(\partial R\) considered; near \(\mathcal T\) the normal is such a vector.
+On a line \(z+\mathbb R\nu\), with the coordinate \(v=U-\tfrac12\) and \(f=\hat b_J\cdot\partial W=\sum_kf_kv^k\), the crossing set near \(\partial R\) is the interval \(\lvert v\rvert<\varepsilon\lvert f\rvert\), \(\varepsilon=\tfrac12\lvert b_J\rvert\), and for smooth \(G=\sum_kG_kv^k\)
+\[
+  \int_{\lvert v\rvert<\varepsilon\lvert f\rvert}\frac G{\lvert f\rvert}\,\mathrm dv
+  =2\varepsilon G_0+\frac{2\varepsilon^3}3\bigl(f_0^2G_2+2f_0f_1G_1+2f_0f_2G_0+f_1^2G_0\bigr)+O(\varepsilon^4),
+\]
+with no inverse power of \(f_0\).
+Hence the integral of \(\kappa F\) along the line, for \(F\) smooth, is \(-\tfrac12\cos(q\cdot z)(\zeta\cdot n)F/\lvert\nu\cdot n\rvert\) at its intersection with \(\partial R\) up to \(O(\lvert b\rvert^2)\), uniformly as the line approaches \(\mathcal T\), where \(f_0\to0\).
+
+(ii) \emph{The size of \(\kappa\) near \(\mathcal T\).} At a point of \(\mathcal T\) where \(\zeta\cdot n\neq0\) and the normal curvature of \(\partial R\) along \(b_J\) does not vanish, \(f_0\) vanishes on the lines through the midpoints of the chords of \(\partial R\) parallel to \(b_J\) of length \(\lvert b_J\rvert\), which lie within a distance of order \(\lvert b\rvert^2\) of the point, and is proportional to the distance of the line from them, and by (i) \(\kappa\) is of order \(1/(\lvert b\rvert\lvert f_0\rvert)\) on an interval of length of order \(\lvert b\rvert\lvert f_0\rvert\).
+So for every \(b\) the function \(\kappa\) is unbounded near those midpoints, integrable there to every power below \(2\), and not square integrable.
+Each crossing pair near such a point crosses \(\partial R\) once, at \(z\) with fraction \(\tau\) as in the third preceding paragraph, but for \(z\) closer to \(\mathcal T\) along \(b_J\) than \(\tfrac12\lvert b_J\rvert\) only part of the range of \(\tau\) occurs, and the pair with \(\tau=\tfrac12\) only beyond \(\tfrac14\lvert b_J\rvert\), at leading order in \(\lvert b\rvert\) over the radius of curvature, and exactly for an ellipsoid; on those pairs \(\lvert\kappa\rvert\) reaches order \(\lvert b\rvert^{-2}\).
+In this window of width of order \(\lvert b\rvert\) the expansions in \(\tau\) about the tangent half-space at \(z\) do not apply, while the transverse lines of (i) cover it.
+
+(iii) \emph{The pairing without the support condition.} On a line of (i), \(f_0=0\) exactly when the line passes through the midpoint of a chord of \(\partial R\) parallel to \(b_J\) of length \(\lvert b_J\rvert\), and then no pair on it crosses \(\partial R\) there.
+If these lines form a set of measure zero, as when the normal curvature of \(\partial R\) along \(b_J\) does not vanish on \(\mathcal T\), then by (i), for all smooth \(\phi\), \(\psi\) with compact supports,
+\[
+  \langle\phi,\dot P_\omega\psi\rangle=-\int_{\partial R}\cos(q\cdot y)\,(\zeta\cdot n)\,\bar\phi\,\psi\,\mathrm d\sigma+O(\lvert b\rvert^2),
+\]
+uniformly, and the transverse lines through a \(\delta\)-neighbourhood of \(\mathcal T\) contribute the leading term over it up to \(O(\lvert b\rvert^2\delta)\), for every \(\delta\), also \(\delta<\lvert b\rvert\).
+The condition on the supports in item~(iv) of the fourth preceding paragraph is therefore not needed, and \(\omega\) enters at relative order \(\lvert b\rvert^2\) also at \(\mathcal T\).
+If \(\mathcal T\) contains an open part of \(\partial R\), such as a flat piece parallel to \(b_J\) on which \(\omega\) depends only on the normal coordinate, no pair crosses there and the formula fails at leading order.
+In quadrature computations on transverse lines for two ellipses and a disc, with \(b\) along an axis and oblique, three profiles \(\omega\) with the same \(R\), \(\zeta\) oblique, normal and parallel to \(b\), and an ellipsoid, with \(\phi\), \(\psi\) centred on a point of \(\mathcal T\), the remainder and the difference between two of them scale as \(\lvert b\rvert^{1.96}\) to \(\lvert b\rvert^{2.01}\), while omitting the pairs within \(\tfrac14\lvert b\rvert\) of \(\mathcal T\) along \(b\) leaves a term of order \(\lvert b\rvert\).
+
+(iv) \emph{The inputs of the preceding paragraphs.} A kernel that varies slowly on the scale \(\lvert b\rvert\) up to \(\mathcal T\) meets the tangency points at relative order \(\lvert b\rvert^2\) by (iii), so the inertness of \(\mathcal T\) in item~(vi) of the fourth preceding paragraph follows from the slow variation if it holds up to \(\mathcal T\).
+Since \(\lVert[\Xi,1_R(J)]\rVert\le2\lVert\Xi\rVert\) and \(T_\kappa\) is unbounded, no bounded \(\Xi\) has \([\Xi,1_R(J)]=T_\kappa\), and the cutoff of item~(ii) of the preceding paragraph is needed; by (i), with \(\kappa_\delta\) the weight cut off on the transverse lines within \(\delta\) of \(\mathcal T\), the pairing of \(T_\kappa-T_{\kappa_\delta}\) with a kernel bounded by \(M\) on the crossing pairs is at most a multiple of \(\lvert\zeta\rvert M\delta\).
+Under the input of item~(i) of the third preceding paragraph, the window of (ii) therefore contributes to the first-order change of the \(\LUV^2\) term at relative order \(\lvert b\rvert\Lambda\) for a kernel bounded by a multiple of \(\Lambda^3\), which item~(iv) of the second preceding paragraph found for the moment for the entropy and for \(n=2\); \(\omega\) enters this contribution through \(f_1\), \(f_2\) and \(G\) of (i), at relative order \(\lvert b\rvert\Lambda\,\lvert b\rvert/\ell_\omega\).
+Outside the window the weight on the pair at \((z,\tau)\) is \(\tfrac12\cos(q\cdot z)(\zeta\cdot n)\) times
+\[
+  1-(1-2\tau)\,\frac{b_\parallel\cdot\partial(b\cdot n)}{2\lvert b\cdot n\rvert},
+\]
+with the derivative taken along \(\partial R\), up to terms whose ratio to it stays bounded at \(\mathcal T\), which carry the dependence on \(\omega\), and terms of relative order \(\lvert b\rvert^2\); the odd term depends on \(R\) alone and is of order \(\lvert b\rvert/s\) at distance \(s\) from \(\mathcal T\).
+With the frozen tangent half-space, whose kernel is odd in \(\tau\) by item~(ii) of the third preceding paragraph, it meets the first moment of \(K_n\).
+For the entropy that moment is \(\lvert b\cdot n\rvert\,\Phi(V)/3\pi\lvert b\rvert^4\) by item~(iv) of the second preceding paragraph, the product is bounded at \(\mathcal T\), and outside the window the tangency points change the \(\LUV^2\) term only at relative order \((\lvert b\rvert\Lambda)^2\), through \(R\) alone.
+If the moment of \(K_n\) of order \(\Lambda^3(\lvert b\cdot n\rvert\Lambda)^{2/n-1}\) found there for \(b\) normal holds for oblique \(b\), as the factor \(e^{-\lvert b_\parallel\rvert^2/4s}\) of the frozen kernel suggests for \(\lvert b\rvert\Lambda\ll1\), the product grows as \(s^{2/n-2}\), and its integral outside the window is of relative order \(\lvert b\rvert\Lambda\ln(\rho/\lvert b\rvert)\) for \(n=2\) and
+\[
+  (\lvert b\rvert\Lambda)^{4/n-1}(\Lambda\rho)^{1-2/n}
+\]
+for \(n=3,4\), with \(\rho\) the radius of curvature of \(\partial R\) along \(b\) at \(\mathcal T\); for \(n=4\) it does not tend to zero with \(\lvert b\rvert\).
+In these estimates \(\omega\) enters near \(\mathcal T\) only through the bounded terms, with a density integrable at \(\mathcal T\) for the entropy and for \(n=2,3,4\), so the tangency points add no dependence on \(\omega\) beyond the orders of item~(iv) of the second preceding paragraph; the terms that grow at \(\mathcal T\) depend on \(R\) alone.
+
+These are exact identities and a symbolic expansion on each line in (i), exact statements in (ii), a uniform expansion with quadrature computations in (iii), and in (iv) an exact operator statement and consequences under the inputs named there, with estimates for \(n=2,3,4\) under the transfer of the moment to oblique \(b\).
+They do not compute the kernel on the pairs of the window, the moment of \(K_n\) for oblique \(b\), or the terms that depend on \(R\) alone near \(\mathcal T\) for \(n=3,4\), treat points of \(\mathcal T\) where the curvature of \(\partial R\) along \(b_J\) vanishes, construct the state \(\omega_\epsilon\), treat several Fourier components or orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{The Gauss law, its centre and the automorphism \(\alpha_\epsilon\) at first order (derivation within the class; not closure).}
+Keep the notation of the five preceding paragraphs with the tuple \((J_1,J_3,J_4)\), one Fourier component with \(q_1=0\), so that \(b_2=0\), and \(b_J\neq0\).
+Write \(q_S\) and \(a_S\) for the components of \(q\) and \(a\) along \(x^1,x^3,x^4\), \(e_\mu\) for the coordinate vectors, and \(c(y)=\cos(q\cdot y)\), \(s(y)=\sin(q\cdot y)\).
+On \(\Pi\) take the fluctuations in the variable \(A\) of the paragraph on locality of the coupling on the replica cover in Section~\ref{sec:status-B}, with their three components along \(\Pi\) and the momenta \(E\); the component along \(x^2\), whose momentum vanishes at the constant block, is left out.
+The map from \(a\) to \(A\) is constant, so \(\alpha_\epsilon\) of item~(ii) of the second preceding paragraph acts on each component by \(O_\epsilon=e^{\epsilon\Xi}\).
+
+(i) \emph{The Gauss generator.} Since \(q\cdot b=0\), exactly
+\[
+  \mathrm i[c,f]_\star=-\Xi_sf,\qquad \mathrm i[s,f]_\star=\Xi_cf,\qquad [\partial_\nu,\Xi_u]=\Xi_{\partial_\nu u}.
+\]
+The linearised matrix gauge transformation \(\delta a^\mu=\mathrm i[X^\mu,\lambda]\) about the background of the fifth preceding paragraph therefore acts on \(A\) along \(\Pi\) as \(\delta A=D_\epsilon\lambda\), with \(D_\epsilon\lambda=\partial\lambda+\epsilon\,a_S\,\Xi_s\lambda\), a shift difference of the form of \(\Xi_h\).
+Its generator is \(G_\epsilon(\lambda)=E(D_\epsilon\lambda)\), the momenta smeared with \(D_\epsilon\lambda\); a term of the background electric field that the constraint from the component along \(x^2\) can carry is not included.
+For a closed space \(V\) of test functions on \(\Pi\), the algebra generated by the fields and momenta smeared in \(V\) has a trivial centre, and the subalgebra commuting with every \(G_\epsilon(\lambda)\) is generated by the fields smeared in the orthogonal complement of the range of \(D_\epsilon\) in \(V\) and by all the momenta smeared in \(V\).
+Its centre is generated by the momenta smeared in the closure of the projection of that range onto \(V\).
+At the constant block, with \(V\) the range of \(1_R(J)\), the centre is generated by the \(E(1_R\partial\psi)\), which are formally, modulo the generators with \(\psi\) vanishing on \(\partial R\), the normal electric flux through \(\partial R\): the electric centre named in Section~\ref{sec:status-B}.
+
+(ii) \emph{Pure gauge modes.} For \(a=c_0q\), where \(F=0\), take \(h=c_0c\), which is \(h\) of item~(ii) of the third preceding paragraph for \(\zeta=2c_0b\).
+Then \(\Xi_h=\mathrm i\,\mathrm{ad}_g\) with \(g=c_0s\), so \(O_\epsilon\) is the conjugation by \(e^{\mathrm i\epsilon g}\), as item~(iii) of the fifth preceding paragraph requires, \(\kappa\) is bounded and needs no cutoff, and by (i), exactly,
+\[
+  \Xi_h\partial\lambda=\partial(\Xi_h\lambda)+c_0\,q_S\,\Xi_s\lambda .
+\]
+So \(O_\epsilon\partial\lambda=D_\epsilon O_\epsilon\lambda\) to first order, and \(\alpha_\epsilon\) maps the gauge-invariant subalgebra of \(\mathcal A^J_R\) and its centre onto those of \(\alpha_\epsilon(\mathcal A^J_R)\) for \(G_\epsilon\).
+It moves each element \(E(1_R\partial\psi)\) of the centre to \(E(O_\epsilon1_R\partial\psi)\): the centre is carried along, not fixed.
+
+(iii) \emph{Magnetic modes.} Let \(q_S\wedge a_S\neq0\), that is, let the components along \(\Pi\) of the background field strength not vanish on \(\Pi\).
+For a bounded open \(R\) and a weight \(w\) on the crossing pairs, let \(\tilde\Xi\) be a linear operator on the test functions of the three components whose commutator with \(1_R(J)\) is \(T_w\) on each component.
+Then for some \(\lambda\) of compact support \(\tilde\Xi\partial\lambda-a_S\Xi_s\lambda\) is not a gradient.
+Indeed, take \(h\) with \(w(y)=(1_R(y+b)-1_R(y))\,h(y)\) on the lower points; then \(\tilde\Xi-\Xi_h\) commutes with \(1_R(J)\).
+Take \(y_0\in R\) with \(y_0+b\) outside the closure of \(R\), as near the point of that closure where \(b\cdot y\) is largest, a ball \(B\) about \(y_0+b\) outside the closure, with \(B-b\subset R\) and of diameter below \(2\lvert b\rvert\), and \(\lambda\) supported in \(B\).
+On \(B-b\) a gradient would need, with \(r=\partial h+a_Ss\) and \(\lambda\), \(\partial\lambda\) taken at \(y+b\),
+\[
+  r_\rho\,\partial_\nu\lambda-r_\nu\,\partial_\rho\lambda-(q_\rho a_\nu-q_\nu a_\rho)\,c\,\lambda=0 .
+\]
+The values of \(\lambda\) and \(\partial\lambda\) at a point are arbitrary, and \(c\neq0\) on a dense open set, so \(q_S\wedge a_S=0\).
+Without the cut, no operator acting in the same way on each component intertwines: its matrix element from \(k\) to \(k+q\) would need \(a_S\sin(k\cdot b)\) to lie in the span of \(k_S\) and \(q_S\) for every \(k\).
+If \(a_S=c_0q_S\) with \(q_S\neq0\), the same argument gives \(r=0\), so \(h=c_0c\) up to a locally constant function on the lower points.
+For \(w=\kappa\), at leading order in \(\lvert b\rvert\) and away from the points where \(b\) is tangent to \(\partial R\), this needs \(c\,(v\cdot n)/(b\cdot n)\) to be locally constant where \(b\cdot n>0\), with \(v=\zeta_J-2c_0b_J\); for strictly convex \(R\) this forces \(v=0\), hence \(a=c_0q\).
+The modes \(a=c_0q+a'e_2\), with \(v=\theta_1a'e_1\), whose background field strength on \(\Pi\) is electric, therefore fail through the cut.
+An intertwining generator exists for every mode if it may mix the components:
+\[
+  \Xi_h+K-K^{\mathrm T},\qquad K=\Xi_r\,\Delta_\Pi^{-1}\partial^{\mathrm T},
+\]
+with \(\Xi_r\) acting on the components with \(r\), but for \(q_S\wedge a_S\neq0\), by the argument above, its commutator with \(1_R(J)\) is not \(T_w\) on each component.
+
+(iv) \emph{The centre and the split.} For \(\Xi=\Xi_h\) in item~(ii) of the second preceding paragraph, the centre of the subalgebra of \(\alpha_\epsilon(\mathcal A^J_R)\) invariant under \(G_\epsilon\) is \(\alpha_\epsilon\) of the momenta smeared in \(1_R\) times the closure of the range of \(O_\epsilon^{\mathrm T}D_\epsilon\), and to first order
+\[
+  O_\epsilon^{\mathrm T}D_\epsilon\lambda=\partial(\lambda-\epsilon\,\Xi_h\lambda)+\epsilon\,\Xi_r\lambda .
+\]
+For the modes of (ii), \(r=0\), and the entropy of the invariant subalgebra with its centre, the classical entropy of the central variables for an \(L^2\)-orthonormal reference plus the conditional term, has the split of item~(ii) of the second preceding paragraph into a change of the state and a change of the cut, since \(O_\epsilon\) is orthogonal.
+For the modes of (iii), the curl of \(r\) is \((q_S\wedge a_S)\,c\) for every \(h\), so for \(R\) containing \(B\) and \(B\pm b\) for a ball \(B\) the same pointwise argument gives a \(\psi\) for which \(1_R\Xi_r\psi\) is not in the closure of the gradients on \(R\).
+The invariant subspace and the centre at the fixed cut then change at first order, and the decomposition of that split needs a third term, the change of the constraint with the state and the cut held fixed.
+In finite quasi-free models this term changes both the classical and the conditional parts for generic generators, and vanishes when they intertwine.
+
+These are exact identities in (i), an exact intertwining in (ii), an exact obstruction in (iii) for the generator named there, with a statement at leading order in \(\lvert b\rvert\) for strictly convex \(R\), and exact statements on the centre in (iv), with symbolic, Fourier and finite-dimensional computations.
+They do not include the term of the background electric field in the constraint, decide whether the first-order Gaussian action preserves the constraint, which for \(F\neq0\) is taken off shell as in the paragraph on the Faddeev--Popov structure, construct \(\omega_\epsilon\), fix the normalisation of the classical term, or compute the third term in the continuum.
+They do not relate the centre to the edge sector of Section~\ref{sec:status-B}, treat \(b_2\neq0\), several Fourier components or orders beyond the first, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
+
+\paragraph{The first-order Gauss law as a change of variable, and the order of the third term (derivation within the class; not closure).}
+Keep the setting and notation of the preceding paragraph, and let \(\mathcal A_b\) act on the test functions of each component by \(\mathcal A_bv(y)=\int_{-1}^{1}v(y+tb)\,\mathrm dt\).
+
+(i) \emph{The Gauss operator.} Since \(q\cdot b=0\), \(s(y+tb)=s(y)\) for every \(t\), so \(\Xi_s\lambda(y)=s(y)\bigl(\lambda(y+b)-\lambda(y-b)\bigr)\), and exactly
+\[
+  D_\epsilon=(1+\epsilon\mathcal Y)\,\partial,\qquad
+  \mathcal Yv=s\,a_S\,\bigl(b\cdot\mathcal A_bv\bigr).
+\]
+Hence, to first order,
+\[
+  \partial\lambda+\epsilon\Xi_r\lambda=\bigl(1+\epsilon(\mathcal Y-\Xi_h)\bigr)\,\partial(\lambda+\epsilon\Xi_h\lambda):
+\]
+of the tilt \(1_R\Xi_r\psi\) of item~(iv) of the preceding paragraph, the part \(-\Xi_h\) is the pull-back of the cut, and the rest is \(\mathcal Y\).
+On smooth functions \(\mathcal A_b=2+\tfrac13(b\cdot\partial)^2+O(\lvert b\rvert^4)\), so \(\mathcal Y=\mathcal Y_0+O(\lvert b\rvert^3)\), with \(\mathcal Y_0v=2s\,a_S\,(b\cdot v)\) a multiplication that mixes the components.
+
+(ii) \emph{The variable.} With \(\zeta=\theta_0a\), the gauge transformation is \(\delta a^\mu=-\{X^\mu,\lambda\}\) at the order of \(\mathcal Y_0\), and \(\tilde A=(1-\epsilon\mathcal Y_0)A\) is, to first order, the pull-back to the coordinates \(y\) of the variable of the paragraph on locality of the coupling on the replica cover in Section~\ref{sec:status-B}, formed with the bivector \((\partial X)\theta_0(\partial X)^{\mathrm T}\) of \(X\) in place of \(\theta_0\).
+Then, for smooth \(\lambda\), \(\delta\tilde A=\partial\lambda\) up to \(O(\epsilon\lvert b\rvert^3)\), for every mode with \(b_2=0\).
+The map \((A,E)\mapsto(\tilde A,(1+\epsilon\mathcal Y_0^{\mathrm T})E)\) is symplectic, and as a multiplication it commutes with \(1_R(J)\) for every \(R\), and to first order with the cut of item~(ii) of the third preceding paragraph.
+At the order of \(\mathcal Y_0\), in \(\tilde A\) the invariant subalgebra and its centre at a cut are therefore those of the flat Gauss law, and at \(1_R(J)\) the centre is generated by the normal flux of \(\tilde E\), which in \(E\) is the flux along \(\tilde n=n+2\epsilon s\,(b\cdot n)\,a_S\); at that order the tilt of the centre at the fixed cut in item~(iv) of the preceding paragraph is this relabelling.
+Since \(\mathcal Y_0\) commutes with \(1_R(J)\), it lies in the class of item~(iii) there, and that obstruction, which uses \(\lambda\) supported on a scale below \(2\lvert b\rvert\), holds also in \(\tilde A\): for such \(\lambda\), \(\delta\tilde A-\partial\lambda=\epsilon(\mathcal Y-\mathcal Y_0)\partial\lambda\) is not of order \(\epsilon\lvert b\rvert^3\), and the tilt at that scale is carried by \(\mathcal Y-\mathcal Y_0\).
+
+(iii) \emph{The third term.} Take the deformed cut directly, as item~(i) of the preceding paragraph allows for every closed space.
+In \(\tilde A\) the constraint does not depend on \(\epsilon\) at the order of \(\mathcal Y_0\), so the first-order change of the entropy of the invariant subalgebra with its centre, if it is differentiable, is the change of the state with the cut held fixed plus the change of the cut with the state held fixed, for magnetic modes as well, with no third term at that order.
+In \(A\), with the state held fixed, the third term equals the change of the state \(\omega_0\circ\beta_\epsilon\), \(\beta_\epsilon\) the map above, at the flat Gauss law, minus the derivative of \(\tfrac12\ln\det\) of the Gram matrix of the \((1+\epsilon\mathcal Y_0)u_k\), with \(u_k\) an \(L^2\)-orthonormal basis of the centre: a change of the reference of the classical term.
+The conditional term is not changed by the relabelling.
+
+(iv) \emph{Its order in \(A\).} Where \(\partial R\) is the tangent plane and \(\mathcal Y_0\) is frozen, let \(Y\) be the symmetric part of \(\mathcal Y_0\).
+Rotations about \(n\), the reflections, the vanishing for \(Y\) a multiple of \(1\), which leaves the range of \(D_\epsilon\) unchanged, and for antisymmetric \(\mathcal Y_0\), which rotates the components of the componentwise vacuum, give the third term per unit area as
+\[
+  \alpha\,\epsilon\,\bigl(\operatorname{tr}Y-3\,n\cdot Yn\bigr)
+  =2\alpha\,\epsilon\,s\,\bigl(a_S\cdot b-3(a_S\cdot n)(b\cdot n)\bigr).
+\]
+On a lattice normal to \(\partial R\), with continuous tangential momenta and the componentwise vacuum, \(\alpha\) is about \(0.0073\) and \(0.0084\) times the inverse square of the lattice spacing in two discretisations of the cut, with the classical part dominant and the conditional part of either sign.
+The two terms of (iii) are each of the order of the volume and cancel to this boundary term.
+So in \(A\) the third term is an area term, of order \(\LUV^2\) by dimension and nonzero in these lattice computations, while in \(\tilde A\) it vanishes at the order of \(\mathcal Y_0\); the difference is the reference of the classical term and the expression of the state.
+
+(v) \emph{The edge sector.} In \(\tilde A\) the Gauss charge of the paragraph on locality of the coupling on the replica cover is the flux through the boundary of the deformed cut, so, under the inputs recorded there, the edge sector enters with that boundary, and its \(U(1)\) edge, Kabat and holonomy readings remain one term: the relabelling supplies none.
+The part \(\mathcal Y-\mathcal Y_0\), of order \(\lvert b\rvert^3\) on smooth functions, is a Moyal correction; its commutator with \(1_R(J)\) lives on the segments that cross \(\partial R\), with a weight constant along each, and its form on smooth test functions is of order \(\lvert b\rvert^2\), the order-\(\lvert b\rvert\) terms cancelling.
+
+These are exact identities in (i), identities and a reduction at the order of \(\mathcal Y_0\) in (ii) and (iii), a symmetry statement with lattice computations in (iv), and in (v) a statement under the inputs of the paragraph on locality of the coupling on the replica cover, with a symbolic expansion.
+They do not construct \(\omega_\epsilon\) in either variable, fix the reference of the classical term, compute the part \(\mathcal Y-\mathcal Y_0\) at the cutoff or with the proper-time limits, or include the background electric field in the constraint.
+They do not treat \(b_2\neq0\), several Fourier components or orders beyond the first, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
+
 \paragraph{Missing step.}
 Either route of the Problem~A item of Section~\ref{sec:ch17-done}:
 (a)~a derivation of Assumption~\ref{ass:dictionary} from the matrix

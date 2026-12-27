@@ -1,0 +1,25 @@
+diff r1 -> r2, package 296 (payload source payload_src_appH_r1.tex -> payload_src_appH_r2.tex, LF)
+Exactly four payload changes, all from review-r1.md, applied verbatim by fix_r2.py (each anchor count 1):
+  1. Fix D (finding 4): line 8, "with \(\Delta_\Pi\) the Laplacian of \(\Pi\)." -> "... the nonnegative Laplacian of \(\Pi\)."
+  2. Fix A (finding 1): after line 9 (unchanged), one new sentence inserted as new line 10
+     ("This is an identity of restricted states; the regularised replica data along \(\hat P_\epsilon\) ...").
+  3. Fix C (finding 3): line 47, "with \(H\) the mean curvature of \(\partial R\) for the outward normal,"
+     -> "with \(H\) the trace of the second fundamental form of \(\partial R\) in \(\Pi\) for the outward normal,"
+  4. Fix B (finding 2): line 48 replaced by the review's Fix B sentence.
+No other payload byte changes (CRLF payload: 53 -> 54 CRLF; 9018 -> 9777 B).
+Finding 5: proposal-only rewording (proposal-r2.md Result 4, obstruction paragraph, stale-passage note); no payload change.
+Generator: make_payload_r2.py = make_payload_r1.py with r1->r2 file names plus an r2-fixes guard with positive control.
+
+---- diff payload_src_appH_r1.tex payload_src_appH_r2.tex ----
+8c8
+< Since \(O_\epsilon\) acts in the same way on the test functions of the fields and of the momenta, it preserves their commutators, and the vacuum of the constant block restricted to the fields and momenta at \(x^2=0\) smeared in the range of \(\hat P_\epsilon\) has the covariances of the vacuum of \(-\partial_2^2+O_\epsilon^{\mathrm T}\Delta_\Pi O_\epsilon\) restricted to \(\mathcal A^J_R\), with \(\Delta_\Pi\) the Laplacian of \(\Pi\).
+---
+> Since \(O_\epsilon\) acts in the same way on the test functions of the fields and of the momenta, it preserves their commutators, and the vacuum of the constant block restricted to the fields and momenta at \(x^2=0\) smeared in the range of \(\hat P_\epsilon\) has the covariances of the vacuum of \(-\partial_2^2+O_\epsilon^{\mathrm T}\Delta_\Pi O_\epsilon\) restricted to \(\mathcal A^J_R\), with \(\Delta_\Pi\) the nonnegative Laplacian of \(\Pi\).
+9a10
+> This is an identity of restricted states; the regularised replica data along \(\hat P_\epsilon\) are taken to be the cover integrals of this operator with the same proper-time limits, and under the input of item~(vi) of the preceding paragraph, that the first-order change with the cut is the pairing of its derivative with a kernel, they change at first order as those of \(P_\omega\) when \(T=\dot P_\omega\).
+47,48c48,49
+< with \(H\) the mean curvature of \(\partial R\) for the outward normal, up to a relative error that tends to zero with \(\lvert b\rvert\Lambda\), and \(\omega\) enters it at relative order \(\lvert b\rvert\Lambda\,\ell/\ell_\omega\).
+< The slow-variation input of item (vi) is thereby replaced by this assumption on the kernel of the Jordan cut alone, which does not involve \(\omega\).
+---
+> with \(H\) the trace of the second fundamental form of \(\partial R\) in \(\Pi\) for the outward normal, up to a relative error that tends to zero with \(\lvert b\rvert\Lambda\), and \(\omega\) enters it at relative order \(\lvert b\rvert\Lambda\,\ell/\ell_\omega\).
+> This assumption on the kernel of the Jordan cut alone, which does not involve \(\omega\), takes the place of the slow-variation input of item~(vi) of the preceding paragraph; it does not require the half-space kernel to vary slowly on the scale \(\lvert b\rvert\), and \(\omega\) then enters at first order in \(\lvert b\rvert\), through the odd part of that kernel, and not at the relative order \(\lvert b\rvert^2\) found there under slow variation.

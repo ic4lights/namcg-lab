@@ -1,0 +1,26 @@
+diff of payload source r2 -> r3 (package 298), split at sentence boundaries
+r2 04c107a353bc627f49f271ba6ff95bd95913f94c 8768 B ; r3 a4ea85f0c17d0a5d14dc8116b970f79bd9331395 8821 B
+
+edits (review-r2 Corrected snippets 1-3, verbatim, each applied exactly once):
+[S1-G2]
+  - (i) \emph{The time coordinate and the cut.}
+  + (i) \emph{The Euclidean time and the cut.}
+[S2-G1]
+  - The same holds for every transported slice \(\{x^2=\epsilon\sigma(y_J)\}\)
+  + The same holds for every transported slice \(\{x^2=\epsilon\gamma(y_J)\}\)
+[S3-G1]
+  - with \(\sigma=-(\theta_0\partial G)^2\) on \(\Pi\)
+  + with \(\gamma=-(\theta_0\partial G)^2\) on \(\Pi\), the index \(2\) denoting the component along \(x^2\)
+
+unified diff (sentence units):
+--- payload_src_appH_r2.tex
++++ payload_src_appH_r3.tex
+@@ -7 +7 @@
+-(i) \emph{The time coordinate and the cut.} On each line of item~(ii) of the third preceding paragraph, exactly,
++(i) \emph{The Euclidean time and the cut.} On each line of item~(ii) of the third preceding paragraph, exactly,
+@@ -47 +47 @@
+-The same holds for every transported slice \(\{x^2=\epsilon\sigma(y_J)\}\):
++The same holds for every transported slice \(\{x^2=\epsilon\gamma(y_J)\}\):
+@@ -49 +49 @@
+-A change of the tuple on the orbit, item~(ii) of the paragraph on the Weyl functional calculus, moves the slice \(x^2=0\) of the tuple to such a graph, with \(\sigma=-(\theta_0\partial G)^2\) on \(\Pi\), so the slices of the tuples of the orbit give the same first-order replica data.
++A change of the tuple on the orbit, item~(ii) of the paragraph on the Weyl functional calculus, moves the slice \(x^2=0\) of the tuple to such a graph, with \(\gamma=-(\theta_0\partial G)^2\) on \(\Pi\), the index \(2\) denoting the component along \(x^2\), so the slices of the tuples of the orbit give the same first-order replica data.

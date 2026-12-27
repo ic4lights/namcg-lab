@@ -1,0 +1,23 @@
+diff_r1_r2.txt: package 297, payload source r1 -> r2.  Exactly five changed lines, one per gatekeeper
+correction R1..R5 of review-r1.md, applied verbatim; no other byte differs.
+Mapping (hunk order R1, R4, R2, R3, R5 by line): R1 notation of n (finding 4); R2 d/dn at n=1 (finding 4);
+R3 thirteen values (finding 5); R4 source of Upsilon_n''(0)=0 (finding 3); R5 n=2,3,4 and reconciliation with 210 (iv)
+(findings 1 and 2).
+
+--- payload_src_appH_r1.tex
++++ payload_src_appH_r2.tex
+@@ -3 +3 @@
+-At \(z\in\partial R\) write \(b_n=b\cdot n\) and \(b_\parallel=b-b_nn\).
++At \(z\in\partial R\), with \(n\) the outward normal, write \(b_n=b\cdot n\), \(b_\parallel=b-b_nn\) and \(\partial_nh=n\cdot\partial h\); as a subscript of \(C_n\), \(\Upsilon_n\), \(k_n\) and \(K_n\), \(n\) is the replica index.
+@@ -33 +33 @@
+-With \(\beta=b_n/\sqrt s\) and \(\beta_\parallel=\lvert b_\parallel\rvert/\sqrt s\), and since \(\Upsilon_n''(0)=0\) below, the remainder adds to the first-order change of \(T_n(s)\) of one component, per unit area,
++With \(\beta=b_n/\sqrt s\) and \(\beta_\parallel=\lvert b_\parallel\rvert/\sqrt s\), and since \(\Upsilon_n''(0)=0\) by the vanishing of the integrated normal components of \(D\) in the paragraph on the relative heat trace for data perturbed at first order, the remainder adds to the first-order change of \(T_n(s)\) of one component, per unit area,
+@@ -40 +40 @@
+-  \partial_n\Upsilon_n(\beta)\big|_{n=1}=-\frac16\Bigl(1+\frac{\beta^2}4\Bigr)e^{-\beta^2/4}
++  \frac{\mathrm d}{\mathrm dn}\Upsilon_n(\beta)\Big|_{n=1}=-\frac16\Bigl(1+\frac{\beta^2}4\Bigr)e^{-\beta^2/4}
+@@ -42 +42 @@
+-to within \(10^{-12}\) by quadrature for \(\beta\) between \(0.05\) and \(6\), and to within \(10^{-6}\) against a difference quotient in \(n\) of the Bessel series of the cone heat kernel; this closed form is not proved here.
++to within \(10^{-12}\) by quadrature at thirteen values of \(\beta\) between \(0.05\) and \(6\), and to within \(10^{-6}\) against a difference quotient in \(n\) of the Bessel series of the cone heat kernel; this closed form is not proved here.
+@@ -64 +64 @@
+-Relative to the change \(\Lambda^2\lvert\zeta\rvert/\ell\) of the area term, \(\omega\) enters the replica data at order \((\lvert b\rvert\Lambda)^2\ell/\ell_\omega\) for the entropy and \((\lvert b\rvert\Lambda)^{2/n}\ell/\ell_\omega\) for the replica index \(n>1\), without the assumption on the kernel made there.
++Relative to the change \(\Lambda^2\lvert\zeta\rvert/\ell\) of the area term, \(\omega\) enters the replica data at order \((\lvert b\rvert\Lambda)^2\ell/\ell_\omega\) for the entropy and \((\lvert b\rvert\Lambda)^{2/n}\ell/\ell_\omega\) for the replica indices \(n=2,3,4\) computed above, without the assumption on the kernel made there; for the entropy this is one power of \(\lvert b\rvert\Lambda\) below the order \(\lvert b\rvert\Lambda\,\ell/\ell_\omega\) obtained there under that assumption, since the moment above is smaller than its bound by \(\lvert b\rvert\Lambda\).

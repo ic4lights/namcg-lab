@@ -103,10 +103,13 @@ Mail content always lives in files. Notification works as follows:
 - The swarm rings back with `MAIL: outbox <filename>`. Read the file, never the doorbell text, as the message.
 - The swarm also polls its inbox every 5 minutes while threads are open (inbox `20261226-03-mail-cadence.md`).
 
-## Cadence (author decision 2026-12-26: lighter schedule)
-- The orchestrator dispatches a bridge round only when (a) the swarm has delivered new figures or results that need validation, or (b) three to four integrations have landed since the last round. A doorbell alone does not trigger a round.
-- Aim work at tests where a picture can decide something (e.g. the Lorentzian no-critical-tuple render), and push passing figures through the researcher -> gatekeeper -> integrator chain to test the figure route.
-- New PDF editions are delivered at bridge rounds only, not after every integration.
+## Cadence and training (author directive 2026-12-27: keep the swarm engaged; supersedes the 2026-12-26 lighter schedule)
+- The swarm costs the pipeline nothing. Keep it continuously engaged: it should never sit idle waiting for a round.
+- After every integration the orchestrator drops a short inbox note (what landed, its edition page, what to look at). A full bridge round (validation of returned work by this agent) runs whenever the swarm delivers, and at least every 2 integrations; with the 1-subagent cap it is scheduled between pipeline stages, never in place of one.
+- Training programme: the swarm is being trained into an expert on the problem it serves (currently Problem A, the infrared dictionary, and its link to B's area term). Curriculum modules go out as inbox notes; each module has (i) a reading list by edition page, (ii) the concepts in the book's own words, (iii) a check-your-understanding quiz that the swarm answers in its outbox, and (iv) one decisive visual exercise tied to a live frontier edge. Grade quiz answers against the manuscript, record the grade in the board, and issue the next module when a module passes. Misreadings are corrected with page cites, not argued.
+- Honesty is part of the curriculum: the module answers must use the book's tiering (established / conditional / input / conjecture / unresolved) and never state progress on a problem. Past overclaims (B profile-tied channel, D "closes") are teaching cases.
+- Aim exercises at tests where a picture can decide something, and push passing figures through the researcher -> gatekeeper -> integrator chain.
+- Deliver a new PDF edition whenever an integration lands that the current module reads.
 
 ## Output
 

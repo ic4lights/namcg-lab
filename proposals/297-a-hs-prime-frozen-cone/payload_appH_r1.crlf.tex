@@ -1,0 +1,70 @@
+\paragraph{The response of the replica data of the Jordan cut to a weight on crossing pairs: the frozen cone in place of the kernel assumption (derivation within the class; not closure).}
+Keep the setting and notation of the preceding paragraph, with \(b_J\neq0\) and \(q_1=0\), and for each sector the relative heat trace \(T_n(s)\) on the cover branched along \(\partial R\) of the paragraph on the relative heat trace at the constant block in Section~\ref{sec:status-B}, so that the replica data of the sector are \(\tfrac12\int T_n(s)\,\mathrm ds/s\) over proper times above \(\Lambda^{-2}\), with \(\Lambda=\Lambda_{\mathrm{UV},s}\) the limit of the sector.
+At \(z\in\partial R\) write \(b_n=b\cdot n\) and \(b_\parallel=b-b_nn\).
+
+(i) \emph{Only the change of the cut enters.} Let \(\Xi\) be real and antisymmetric with \([\Xi,1_R]=0\).
+The operator that acts by \(e^{\epsilon\Xi}\) on each slice \(x^2\neq0\) of each sheet preserves the gluing of the cover, cyclic across \(R\) and identical across \(\Pi\setminus R\), and it conjugates the cover operator of \(-\partial_2^2+e^{-\epsilon\Xi}\Delta_\Pi e^{\epsilon\Xi}\) into that of \(-\partial_2^2+\Delta_\Pi\), so \(T_n(s)\) does not change, for every \(n\) and \(s\).
+Hence the first-order change of \(T_n(s)\) along \(e^{\epsilon\Xi}1_Re^{-\epsilon\Xi}\) depends on an antisymmetric \(\Xi\) only through its blocks off the diagonal of \(1_R\), that is, through the first-order change \([\Xi,1_R]\) of the cut.
+On a lattice cover with \(n=2\), a random antisymmetric \(\Xi\) that commutes with \(1_R\) changes \(T_2(s)\) by at most \(10^{-12}\).
+
+(ii) \emph{Shifts.} For a real function \(h\) on \(\Pi\) put \(\Xi_h=\mathcal M_hS_b-S_{-b}\mathcal M_h\), with \(S_{\pm b}\phi(y)=\phi(y\pm b)\).
+It is antisymmetric, and \([\Xi_h,1_R]=T_w\) exactly when \(w(y)=(1_R(y+b)-1_R(y))\,h(y)\) at the lower points \(y\) of the crossing pairs, whatever \(h\) is elsewhere.
+For \(\dot P_\omega=T_\kappa\), with \(\kappa\) of item~(ii) of the second preceding paragraph, this holds with
+\[
+  h(y)=\frac{\cos(q\cdot y)}2\,\frac{\langle\zeta_J\cdot\partial\omega\rangle_y}{\langle b_J\cdot\partial\omega\rangle_y},
+\]
+which is smooth on the pairs away from the points where \(b\) is tangent to \(\partial R\).
+For constant \(h\) the operator \(\Xi_h\) commutes with \(\Delta_\Pi\), so the response vanishes for every \(R\).
+
+(iii) \emph{The flow.} With \(\bar h(y)=h(y-\tfrac b2)\), and \(\mathcal D_V=V\cdot\partial+\tfrac12\operatorname{div}V\) for a vector field \(V\) of \(\Pi\), the expansion of the shifts gives
+\[
+  \Xi_h=2\mathcal D_{\bar hb}+\mathcal R_b ,
+\]
+with \(\mathcal R_b\) of order \(\lvert b\rvert^3\) on smooth functions and translation invariant for constant \(h\).
+The unitary \(e^{2\epsilon\mathcal D_{\bar hb}}\) is the flow of the vector field \(2\bar hb\) with its density factor, and \([2\mathcal D_{\bar hb},1_R]\) is the form \(-\int_{\partial R}2\bar h\,b_n\,\bar\phi\psi\,\mathrm d\sigma\).
+The averages in \(\bar h(z)\) are over the segment centred at \(z\), and \(\partial\omega\) is normal to \(\partial R\), so \(2\bar h\,b_n=\cos(q\cdot z)\,(\zeta\cdot n)\) up to \(O(\lvert b\rvert^2)\); to that order the form is the derivative of \(1_{R_\epsilon}\) of item~(iv) of the second preceding paragraph.
+On the cover the flow changes the metric and the weight by data that do not depend on \(x^2\), and so are smooth across \(\Pi\).
+By the paragraphs on the relative heat trace for data perturbed at first order and on its remainder, it changes \(T_n(s)\) by \(\operatorname{tr}\mathbb I\,\tfrac1{12}(\tfrac1n-n)\,\delta A_G/4\pi s+O(1)\), with \(\delta A_G\) the first-order change of the area of \(\partial R\) along the flow.
+Along this part the \(\LUV^2\) term therefore changes as that of \(1_{R_\epsilon}(J)\) in item~(iv) of the preceding paragraph, and \(\omega\) enters it only at relative order \(\lvert b\rvert^2\), without a power of \(\Lambda\).
+
+(iv) \emph{The frozen cone.} The remainder is evaluated at first order in the gradient of \(h\) on the frozen model of the paragraph on the relative heat trace at the constant block, the cone \(C_n\) of angle \(2\pi n\) in the plane normal to \(\partial R\) times the tangent plane.
+Let \(\Upsilon_n(\beta)\) be the integral over \(C_n\) of the heat kernel at proper time \(1\) between a point and its shift by \(\beta\) along \(n\) within the sheet, minus \(n\) times the value for the plane; it is even, and \(\Upsilon_n(0)=\tfrac1{12}(\tfrac1n-n)\).
+For affine \(h\), \([\Delta_\Pi,\Xi_h]=-2(\partial h\cdot\partial)(S_b-S_{-b})\) and \([\Delta_\Pi,2\mathcal D_{\bar hb}]=-4(\partial h\cdot\partial)(b\cdot\partial)\).
+With \(\beta=b_n/\sqrt s\) and \(\beta_\parallel=\lvert b_\parallel\rvert/\sqrt s\), and since \(\Upsilon_n''(0)=0\) below, the remainder adds to the first-order change of \(T_n(s)\) of one component, per unit area,
+\[
+  \frac{\partial_nh}{\pi\sqrt s}\,e^{-\beta_\parallel^2/4}\,\Upsilon_n'(\beta)
+  -\frac{b_\parallel\cdot\partial h}{2\pi s}\Bigl(e^{-\beta_\parallel^2/4}\,\Upsilon_n(\beta)-\Upsilon_n(0)\Bigr).
+\]
+With the representation of the cone heat kernel used there for \(m_p(n)\), and the continuation used for the commutative cone,
+\[
+  \partial_n\Upsilon_n(\beta)\big|_{n=1}=-\frac16\Bigl(1+\frac{\beta^2}4\Bigr)e^{-\beta^2/4}
+\]
+to within \(10^{-12}\) by quadrature for \(\beta\) between \(0.05\) and \(6\), and to within \(10^{-6}\) against a difference quotient in \(n\) of the Bessel series of the cone heat kernel; this closed form is not proved here.
+For \(n=2,3,4\) the computed \(\Upsilon_n(\beta)-\Upsilon_n(0)\) grows as \(\lvert\beta\rvert^{2+2/n}\) with a positive coefficient, the order of the terms in \(r^{1/n}\) of the cone heat kernel at its vertex, and a lattice cover with \(n=2\) reproduces \(\Upsilon_2'\) at \(\beta=1,1.5,2\) within \(0.2\) per cent after extrapolation in the lattice spacing.
+For the entropy of one component with a sharp limit \(\Lambda\), the remainder is, per unit area,
+\[
+  -\frac{b_n^3}{6\pi\lvert b\rvert^4}\,\Phi(V)\,\partial_nh
+  +\frac{b_\parallel\cdot\partial h}{24\pi}\Bigl(\Lambda^2-\frac{4(1-e^{-V})}{\lvert b\rvert^2}-\frac{4b_n^2}{\lvert b\rvert^4}\,\Phi(V)\Bigr),
+\]
+with \(V=\lvert b\rvert^2\Lambda^2/4\) and \(\Phi(V)=1-(1+V)e^{-V}\le\min(1,V^2/2)\), so that for \(\lvert b\rvert\Lambda\ll1\) it is
+\[
+  -\frac{\Lambda^4}{192\pi}\Bigl(b_n^3\,\partial_nh-\lvert b_\parallel\rvert^2\,b_\parallel\cdot\partial h\Bigr)
+\]
+up to terms of order \(\lvert b\rvert^5\Lambda^6\lvert\partial h\rvert\).
+For the tangent half-space and \(h\) equal to the normal coordinate the weight is \(\tau b_n\), and with item~(ii) of the preceding paragraph
+\[
+  \int_0^1(1-2\tau)\,k(\tau)\,\mathrm d\tau=\frac{b_n^2}{3\pi\lvert b\rvert^4}\,\Phi\Bigl(\frac{\lvert b\rvert^2\Lambda^2}4\Bigr),
+\]
+which tends to the formal value of item~(iii) there as \(\lvert b\rvert\Lambda\to\infty\), for every direction of \(b\) transverse to \(\partial R\), and is at most \(b_n^2\Lambda^4/96\pi\).
+For the replica index \(n\) and \(b\) normal to \(\partial R\) the same moment of \(k_n\) is of order \(\Lambda^2(\lvert b\rvert\Lambda)^{2/n}\) for \(\lvert b\rvert\Lambda\ll1\), and that of \(K_n\) of order \(\Lambda^3(\lvert b\rvert\Lambda)^{2/n-1}\).
+The bound by a multiple of \(\Lambda^3\) assumed in item~(iv) of the preceding paragraph therefore holds for this moment for the entropy and for \(n=2\), and fails for \(n=3,4\) as \(\lvert b\rvert\Lambda\to0\), as the order of the vertex terms suggests for every \(n>2\).
+
+Near \(\partial R\) the tangential derivative of \(h\) is fixed by \(R\) up to \(O(\lvert b\rvert)\), since \(\partial\omega\) is normal to \(\partial R\), while \(\partial_nh\) depends on \(\omega\) beyond \(R\) unless \(\omega\) depends there only on the normal coordinate.
+Hence, away from the points where \(b\) is tangent to \(\partial R\), with the remainder taken at first order in the gradient of \(h\) about the frozen cone, the first-order change of the \(\LUV^2\) term with the cut is that of \(1_{R_\epsilon}(J)\), given for the entropy in item~(iv) of the preceding paragraph, up to a relative error that tends to zero with \(\lvert b\rvert\Lambda\).
+Relative to the change \(\Lambda^2\lvert\zeta\rvert/\ell\) of the area term, \(\omega\) enters the replica data at order \((\lvert b\rvert\Lambda)^2\ell/\ell_\omega\) for the entropy and \((\lvert b\rvert\Lambda)^{2/n}\ell/\ell_\omega\) for the replica index \(n>1\), without the assumption on the kernel made there.
+
+These are exact statements in (i) and (ii), an exact expansion in (iii) with the change of the \(\LUV^2\) term along the flow taken from Section~\ref{sec:status-B} under its hypotheses, and in (iv) an exact reduction to the cone, with a closed form at \(n\to1\) established by quadrature, computed exponents for \(n=2,3,4\) and a lattice check.
+They do not prove the closed form or bound the terms of the remainder beyond first order in the gradient of \(h\) and about the frozen cone, which carry further powers of \(\sqrt s/\ell\) or of \(\lvert b\rvert\) times second derivatives of \(h\).
+They do not treat proper-time weights other than a sharp limit, the points where \(b\) is tangent to \(\partial R\), modes with \(b_2\neq0\) or \(b_J=0\), the slice, the momenta or the state at first order, or the link to the replica data of \(P_\omega\) taken as an input in item~(i) of the preceding paragraph.
+They do not treat several Fourier components or orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the proper-time limits or the dictionary assumption, and close nothing in Problem~A.
+
