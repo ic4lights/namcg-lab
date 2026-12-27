@@ -1,0 +1,56 @@
+\paragraph{A cut without a selected tuple: the Weyl functional calculus of the Jordan operators (derivation within the class; not closure).}
+Keep the notation of the paragraph on the dependence of the replica data of the Darboux-tuple cut on the weights, with \(\mathcal M_f\), \(\mathcal J_f\) and the commuting dressings, on the Euclidean section unless stated.
+For self-adjoint coordinate matrices \(X^\mu\), a tuple \(J=(J_{\mu_1},\dots,J_{\mu_n})\) of their Jordan operators and a real function \(f\) with integrable Fourier transform \(\hat f\), put
+\[
+  f(J)=\int\frac{\mathrm d^nk}{(2\pi)^n}\,\hat f(k)\,e^{\mathrm ik\cdot J},\qquad
+  P_f=1_{(1/2,\infty)}\bigl(f(J)\bigr).
+\]
+
+(i) \emph{Exact properties.} Left and right multiplication by one self-adjoint matrix commute, and \(k\cdot J\) is the Jordan operator of \(k\cdot X\), so
+\[
+  e^{\mathrm ik\cdot J}\phi=W_k\,\phi\,W_k,\qquad W_k=e^{\mathrm ik\cdot X/2}.
+\]
+Hence \(f(J)\) is bounded, with norm at most \(\int\lvert\hat f\rvert\,\mathrm d^nk/(2\pi)^n\), self-adjoint, and it commutes with \(\phi\mapsto\phi^\dagger\).
+When the \(J_\mu\) commute it is their joint spectral calculus, and \(P_f=1_R(J)\) for \(R=\{f>\tfrac12\}\).
+For every unitary \(U\), \(f(J^{UXU^*})=\mathrm{Ad}_U\,f(J^X)\,\mathrm{Ad}_U^{*}\).
+For a real invertible matrix \(M\), a real vector \(c\) and \(a(y)=My+c\), the Jordan tuple of \(MX+c\) is \(MJ+c\), and
+\[
+  f\bigl(J^{MX+c}\bigr)=(f\circ a)\bigl(J^X\bigr).
+\]
+No tuple is selected and no form on the indices enters, so these statements hold on the Lorentzian section as on the Euclidean one.
+When the \(J_\mu\) do not commute, \(f(J)^2\) differs from \((f^2)(J)\) in general and the spectrum of \(f(J)\) can leave the range of \(f\), so \(P_f\) depends on \(f\) and not only on \(R\).
+
+(ii) \emph{The data of a tuple.} Let \(X^\mu=x^\mu+\epsilon\,\theta_0^{\mu\alpha}A_\alpha\) and let \(G\) be self-adjoint with square-integrable \(\partial G\).
+To first order the symbol of \(X\) in the Weyl calculus of \(e^{\mathrm i\epsilon G}xe^{-\mathrm i\epsilon G}\) is \(y+\epsilon\,\theta_0(A-\partial G)\).
+A change of the tuple on the orbit therefore changes the first-order data of \(X\) in its calculus by the gauge transformation \(A\mapsto A-\partial G\), which leaves \(F\) unchanged; a datum of \(X\) invariant under it does not depend on the tuple at this order.
+
+(iii) \emph{First order.} Write \(J'_G\) for the commuting dressing built from \(e^{\mathrm i\epsilon G}xe^{-\mathrm i\epsilon G}\), so that \(J'_h=J'_{G_h}\), and take the four \(J_\mu\).
+To first order
+\[
+  J^X=\mathcal M_{x+\epsilon\theta_0A}+\epsilon\,(\mathcal J-\mathcal M)_{\theta_0A},\qquad
+  J'_G=\mathcal M_{x+\epsilon\theta_0A}+\epsilon\,(\mathcal J-\mathcal M)_{\theta_0\partial G}.
+\]
+The Weyl calculus of commuting operators is their joint calculus, and its derivative at the tuple \(\mathcal M_x\) along \(V\) is
+\[
+  D_f[V]=\int\frac{\mathrm d^4k}{(2\pi)^4}\,\hat f(k)\int_0^1e^{\mathrm isk\cdot\mathcal M_x}\,\mathrm ik\cdot V\,e^{\mathrm i(1-s)k\cdot\mathcal M_x}\,\mathrm ds ,
+\]
+the multiplication by \(v\cdot\partial f\) when \(V=\mathcal M_v\).
+Hence
+\[
+  f(J^X)-f(J'_G)=\epsilon\,D_f\bigl[(\mathcal J-\mathcal M)_{\theta_0(A-\partial G)}\bigr]+O(\epsilon^2),
+\]
+both being \(\mathcal M_{f(x+\epsilon\theta_0A)}\) at leading order in derivatives, and \(f(J'_h)-f(J'_{h'})=\epsilon\,D_f[(\mathcal J-\mathcal M)_s]+O(\epsilon^2)\).
+For \(g=e^{\mathrm iq\cdot y}\) the operator \((\mathcal J-\mathcal M)_g\) maps \(e^{\mathrm ik\cdot y}\) to \(\bigl(\cos\frac z2-1\bigr)e^{\mathrm i(k+q)\cdot y}\), with \(z=q_\alpha\theta_0^{\alpha\beta}k_\beta\), so for square-integrable \(g\) it vanishes only if \(g=0\).
+Since \(A-\partial G=0\) forces \(F=0\), for \(F\neq0\) no tuple of the orbit, whatever selects it, removes \((\mathcal J-\mathcal M)_{\theta_0(A-\partial G)}\).
+For \(g^\mu=c^\mu e^{\mathrm iq\cdot y}\) with constant \(c\), \(b=\tfrac12\theta_0q\) and \(I_\pm(y)=\tfrac12\int_0^1(c\cdot\partial f)(y\pm ub)\,\mathrm du\), exactly,
+\[
+  D_f\bigl[(\mathcal J-\mathcal M)_g\bigr]\phi(y)
+  =e^{\mathrm iq\cdot y}\bigl(I_+(y)\,\phi(y+b)+I_-(y)\,\phi(y-b)-(c\cdot\partial f)(y)\,\phi(y)\bigr).
+\]
+It vanishes at points whose distance from the support of \(\partial f\) exceeds \(\lvert b\rvert\): for \(f\) constant off a layer about \(\partial R\), the first-order difference between any two of these cut operators is supported on that layer thickened by \(\tfrac12\lvert\theta_0q\rvert\) for each Fourier component \(q\).
+
+These are exact identities in (i), a first-order identity in (ii), and first-order statements with an exact plane-wave formula in (iii), with finite-matrix, quadrature and grid computations.
+The Weyl functional calculus of the Jordan operators defines a cut of the fluctuation space from the coordinate matrices alone on every background, covariant under unitary conjugation and under real affine maps of the coordinate matrices, with no selected tuple and no form, and with a dependence on \(f\).
+At first order the commuting dressings, whatever selects their tuple, agree with it at leading order in derivatives and differ from it and from each other only through \(D_f\) applied to Moyal remainders, which is supported near the layer on which \(f\) varies.
+They do not treat the projection \(P_f\) at first order, decide whether its replica data depend on \(f\), construct the slice, the canonical momenta, the state or the algebra on nonconstant backgrounds, treat orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
+

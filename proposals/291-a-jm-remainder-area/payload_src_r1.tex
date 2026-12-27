@@ -1,0 +1,70 @@
+\paragraph{The Moyal remainder in the replica data of the dressed Darboux-tuple cut (derivation within the class; not closure).}
+Keep the notation of the preceding paragraph on the Euclidean section, with \(\chi=G_h-G_{h'}\) and \(s=\theta_0\partial\chi\).
+In the Weyl calculus of \(x\) write \(\mathcal L_s\phi=s^\mu\partial_\mu\phi\), and let \(\mathrm{ad}^{(1)}_f\) be the first term of the Moyal expansion of \(\mathrm{ad}_f\),
+\[
+  \mathrm{ad}^{(1)}_f\phi=\mathrm i\theta_0^{\alpha\beta}\partial_\alpha f\,\partial_\beta\phi .
+\]
+
+(i) \emph{The generator.} Put \(N_\chi=\mathrm i\,\mathrm{ad}_\chi-\mathcal L_s\).
+For \(\chi=e^{\mathrm iq\cdot y}\) and \(z=q_\alpha\theta_0^{\alpha\beta}k_\beta\),
+\[
+  \mathrm i\,\mathrm{ad}_\chi\,e^{\mathrm ik\cdot y}=2\sin\tfrac z2\;e^{\mathrm i(q+k)\cdot y},\qquad
+  \mathcal L_s\,e^{\mathrm ik\cdot y}=z\,e^{\mathrm i(q+k)\cdot y},
+\]
+so \(N_\chi\) acts by the factor \(2\sin\frac z2-z=-\frac{z^3}{24}+O(z^5)\): it is the sum of the odd terms of order at least three of the Moyal expansion of \(\mathrm i\,\mathrm{ad}_\chi\), and it vanishes when \(s\) is affine.
+This factor changes sign under \((q,k)\mapsto(-q,k+q)\), so for real \(\chi\) the operator \(N_\chi\) is antihermitian on the fluctuations, and it commutes with \(\phi\mapsto\phi^\dagger\).
+Exactly,
+\[
+  [N_\chi,\mathcal M_{x^\mu}]=(\mathcal J-\mathcal M)_{s^\mu},\qquad
+  [N_\chi,\mathrm{ad}^x_\mu]=\mathrm{ad}_{s^\mu}-\mathrm{ad}^{(1)}_{s^\mu},
+\]
+while \([\mathrm i\,\mathrm{ad}_\chi,\mathcal M_{x^\mu}]=\mathcal J_{s^\mu}\) and \([\mathcal L_s,\mathcal M_{x^\mu}]=\mathcal M_{s^\mu}\).
+By (ii) of the preceding paragraph, to first order \(J'_{h'}=e^{-\epsilon N_\chi}J'_he^{\epsilon N_\chi}\), and the invariance of \(F\) gives
+\[
+  F\bigl(Q_X,J'_{h'}\bigr)-F\bigl(Q_X,J'_h\bigr)
+  =\epsilon\,\frac{\mathrm d}{\mathrm dt}\Big|_{t=0}F\bigl(e^{tN_\chi}Q_xe^{-tN_\chi},J^x\bigr)+O(\epsilon^2),
+\]
+with \(Q_x\) the kernel at the constant block.
+The weights therefore enter the data of the dressed cut only through a rotation of the state of the constant-block cut by \(e^{\epsilon N_\chi}\).
+It replaces the Gaussian operator \(L\otimes1\), \(L=\sum_lw_l(\mathrm{ad}^x_l)^2\), by \((L+\epsilon[N_\chi,L])\otimes1\), with
+\[
+  [N_\chi,L]=\sum_lw_l\bigl\{\mathrm{ad}_{s^l}-\mathrm{ad}^{(1)}_{s^l},\,\mathrm{ad}^x_l\bigr\}
+\]
+of order at least four in derivatives.
+The same argument with \(\mathrm i\,\mathrm{ad}_\chi\) in place of \(N_\chi\) gives the cut of \(Y_h\), and with \(\mathcal L_s\) the relabelling of (iii) of the preceding paragraph.
+
+(ii) \emph{Flat entangling surfaces.} Let \(K_w\) be a multiple of the identity, as for \(w=\delta\) and \(\theta_0^{01}=\theta_0^{23}\).
+Assume, extending the hypotheses of the area term of the Jordan cut in Section~\ref{sec:status-B} to \(L+\epsilon[N_\chi,L]\), that the first-order change of the replica data of a region \(D\) of the slice is the integral over \(\partial D\) of a density that is local and linear in the coefficient tensors of \(N_\chi\) and their derivatives.
+Assume also that the density is contracted with \(\delta\) and the normal and tangent projectors of \(\partial D\) only, as the reflections of the branched cover allow.
+These tensors are \((\theta_0\partial)^{\otimes(2m+1)}\chi\), of odd rank, so in every contraction an index of a factor \(\theta_0^{\alpha\beta}\partial_\beta\) meets a derivative.
+Through \(\delta\) this gives \(\theta_0^{\alpha\beta}\partial_\alpha\partial_\beta=0\); through a projector of a flat \(\partial D\) it gives a derivative along \(\partial D\), since \(\theta_0\) is antisymmetric on the normal block.
+On a flat \(\partial D\) every such density is therefore a divergence along \(\partial D\) and integrates to zero for decaying \(\chi\), at every power of the cutoff.
+The relabelling term of (iii) of the preceding paragraph vanishes there as well, with the first variation of the area of a plane, so flat surfaces do not separate the two cuts.
+
+(iii) \emph{Curved surfaces in a computable class.} Take \(\theta_0^{01}=\theta_0^{23}=\theta\), \(w=\delta\), the Euclidean time \(x^1\) and \(\chi\) depending on \(x^2,x^3\) only.
+Then \(N_\chi\) commutes with \(\partial_0\) and \(\partial_1\) and acts on the fields and momenta of the slice by one orthogonal map, so the rotated state is the vacuum of the rotated slice Hamiltonian.
+For \(D=\mathbb R\times D_2\) each Fourier mode in \(x^0\) is then a free field of some mass \(M\) on the \((x^2,x^3)\)-plane, the factor of \(K_w\) dropping out.
+Put one such mode, with \(M=\frac12\) unless stated, on a periodic grid of side \(24\) and spacing \(a\), with momentum cutoff \(\pi/a\).
+Take \(\chi=\theta^{-1}e^{-\lvert y-c\rvert^2/(2\ell^2)}\) with \(\ell=2\) and \(c=(13,10.7)\) unless stated, so that \(s\) does not depend on \(\theta\).
+Write \(\delta S_N\) and \(\delta S_s\) for the first-order changes of the entropy of the cut under \(N_\chi\) and under \(\mathcal L_s\).
+For a band with two flat edges, cut by grid points, \(\lvert\delta S_N\rvert\) and \(\lvert\delta S_s\rvert\) are below \(10^{-8}\), at the accuracy of the computation.
+The same third-order kernel with \(\theta_0\) removed from its coefficient tensor gives \(4.5\times10^{-6}\) to \(2\times10^{-4}\) there.
+For the square \([8,16]^2\), cut by grid points, \(a\,\delta S_s\) stays between \(-6.0\times10^{-4}\) and \(-8.7\times10^{-4}\) for \(a\) from \(1\) to \(\frac14\).
+There \(\delta S_N\neq0\), and \(a^3\delta S_N/\theta^2\) stays between \(4.4\times10^{-5}\) and \(5.5\times10^{-5}\) for \(\theta\in\{\frac1{16},\frac14\}\) and \(\theta\le a\).
+In the same range the term \(-z^3/24\) alone reproduces \(\delta S_N\) to within \(3\%\) for \(\theta\le a/2\).
+For \(\ell=\frac32,3\), \(M=\frac1{10},2,5\), another centre and a rectangle, \(\delta S_N/\delta S_s=\kappa\,\theta^2/(a\ell)^2\) with \(\kappa\) of either sign and \(\lvert\kappa\rvert<1\).
+Take the disc of radius \(\frac92\) about \((12,12)\), cut by the spectral projection at \(\frac12\) of the band-limited multiplication by its indicator.
+There \(\lvert\delta S_s\rvert\) is below \(5\%\) of its value for an ellipse with semi-axes \(6\) and \(\frac72\), since \(s\) is divergence free in the plane.
+Yet \(a^3\delta S_N/\theta^2\) is \(-2.8\times10^{-5}\) and \(-2.5\times10^{-5}\) for \(a=\frac12,\frac25\), and it changes by \(6\%\) when \(\theta\) goes from \(\frac1{16}\) to \(\frac14\).
+Cutting the ellipse instead by the spectral projection of the Jordan operator of the indicator, a cut regularised at the Moyal scale, multiplies \(\delta S_N\) by \(0.85\) at \(\theta=\frac1{16}\) and \(a=\frac12\).
+For \(\theta=1\), where \(\theta\pi/a\) exceeds \(\ell\), \(\delta S_N/\delta S_s\) falls from \(-0.07\) at \(a=1\) to \(-0.70\) at \(a=\frac14\).
+For \(a\le\frac12\) the change of the cut of \(Y_h\) stays between \(-1.0\times10^{-3}\) and \(-1.2\times10^{-3}\), while \(\delta S_s\) grows by a factor \(2.2\).
+
+These are exact identities on plane waves of the Weyl calculus with a first-order reduction in (i), a statement under the stated locality hypothesis in (ii), and computations for one bosonic mode with a grid cutoff in (iii), with exact symbolic and finite-matrix computations.
+At first order in \(\epsilon\), the weights of the selection enter the replica data of the dressed cut through the rotation of the state by \(e^{\epsilon N_\chi}\).
+Under the hypothesis of (ii) this contribution vanishes on flat entangling surfaces.
+In the computations of (iii) it does not vanish on curved ones or at corners, including a smooth disc for which the relabelling term vanishes, and it depends on how the cut is regularised.
+Per mode it grows approximately as \(\theta^2\) times the cube of the cutoff, against its first power for the relabelling term.
+For a cutoff of the order of \(\LUV\) of Equation~\eqref{eq:LUV-def} it is therefore smaller than that term by a factor of at most order \(\lvert\theta_0\rvert/\ell^2\), but it is not a boundary term, and at this order the dressed cut does not remove the weights.
+The values in (iii) are for a grid cutoff, not for the proper-time limits of the area term, and they are not summed over the modes in \(x^0\).
+They do not compute the coefficient of the \(\LUV^2\) term, treat \(\chi\) depending on \(x^0\) or \(x^1\), a kernel with the gauge term about \(Y_h\), the Lorentzian data, orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.

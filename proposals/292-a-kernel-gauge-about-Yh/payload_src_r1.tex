@@ -1,0 +1,51 @@
+\paragraph{The gauge term of the Gaussian kernel and the Moyal remainder of the dressed Darboux-tuple cut (derivation within the class; not closure).}
+Keep the notation of the preceding paragraph on the Euclidean section, where \(w=\delta\), with \(\chi=G_h-G_{h'}\), \(s=\theta_0\partial\chi\) and \(L=\sum_l(\mathrm{ad}^x_l)^2\).
+For a tuple \(Y\) put \(\mathsf G_Y(\mathsf a)=\sum_\mu[Y^\mu,\mathsf a^\mu]\), and let \(Q_{X,g}\) be the inverse of \(\mathsf D_X+g\), the kernel of the Gaussian action about \(X\) with a gauge term \(g=\xi^{-1}\mathsf G^*\mathsf G\), for \(\xi>0\) and a gauge function \(\mathsf G\) of the fluctuations, with \(\mathsf D_X\) as in the paragraph on the Faddeev--Popov structure.
+The kernel of the two preceding paragraphs is \(Q_{X,g}\) with \(\mathsf G=\mathsf G_X\) and \(\xi=1\).
+Take instead the gauge term \(g_h=\xi^{-1}\mathsf G_{Y_h}^*\mathsf G_{Y_h}\) about the selected tuple, with \(\xi\) fixed, so that the weights of the selection enter the kernel only through \(Y_h\); the gauge term with weights \(h=\sqrt\xi\,w\) and parameter \(\xi\) equals the case \(\xi=1\), and weights not a multiple of \(w\) in the gauge function are treated in (iii).
+On a plane wave \(e^{\mathrm ik\cdot y}\) the operator \(\mathrm{ad}^x_\mu\) is the multiplication by \(p_\mu(k)\), with \(p=-\theta_0k\), and
+\[
+  \mathsf D_x=L\,\Pi,\qquad \mathsf G_x^*\mathsf G_x=L\,(1-\Pi),\qquad L=\lvert p\rvert^2,
+\]
+where \(\Pi=1-pp^{\mathrm T}/\lvert p\rvert^2\) at each \(k\) is the projection onto the fluctuations orthogonal to the gauge directions \(\mathrm i[x,\mathsf u]\).
+
+(i) \emph{Reduction.} If \(g_{h'}-g_h=\epsilon\,\delta g+O(\epsilon^2)\), then \(J'_{h'}=e^{-\epsilon N_\chi}J'_he^{\epsilon N_\chi}\) from (i) of the preceding paragraph and the invariance of \(F\) give
+\[
+  F\bigl(Q_{X,g_{h'}},J'_{h'}\bigr)-F\bigl(Q_{X,g_h},J'_h\bigr)=\mathrm dF[\delta Q]+O(\epsilon^2),\qquad
+  \delta Q=\epsilon\bigl([N_\chi,Q_x]-Q_x\,\delta g\,Q_x\bigr),
+\]
+with \(\mathrm dF\) the derivative of \(F\) in the kernel at \((Q_x,J^x)\) and \(Q_x\) the kernel at \(x\).
+Exactly, \([\mathrm i\,\mathrm{ad}_\chi,\mathrm{ad}^x_\mu]=\mathrm{ad}_{s^\mu}\) by the Jacobi identity; to first order \(Y_{h'}=e^{-\mathrm i\epsilon\chi}Y_he^{\mathrm i\epsilon\chi}\), and \(\mathrm i\,\mathrm{ad}_\chi\) is antihermitian, so \(\delta g=-\xi^{-1}[\mathrm i\,\mathrm{ad}_\chi,\mathsf G_x^*\mathsf G_x]\).
+Hence \(\delta Q=-Q_x\,\delta\mathsf P\,Q_x\) with
+\[
+  \delta\mathsf P=\epsilon\,[N_\chi,\mathsf D_x]-\epsilon\,\xi^{-1}[\mathcal L_s,\mathsf G_x^*\mathsf G_x],
+\]
+in place of \(\epsilon\,[N_\chi,\mathsf D_x+\xi^{-1}\mathsf G_x^*\mathsf G_x]\) for the gauge term about \(X\).
+The rotation by \(e^{\epsilon N_\chi}\) of the gauge-invariant part \(\mathsf D_x\) is unchanged, and on the gauge term it is replaced by the transport \(\mathsf G_x\mapsto \mathsf G_xe^{\epsilon\mathcal L_s}\).
+With \(\chi=e^{\mathrm iq\cdot y}\), \(z=q_\alpha\theta_0^{\alpha\beta}k_\beta\), \(n=2\sin\frac z2-z\) and \(p_k=p(k)\), the operator \(\delta\mathsf P/\epsilon\) maps \(e^{\mathrm ik\cdot y}\) to \(e^{\mathrm i(k+q)\cdot y}\) with the matrix
+\[
+  n\,\bigl(\mathsf D_x(k)-\mathsf D_x(k+q)\bigr)-\xi^{-1}z\,\bigl(p_kp_k^{\mathrm T}-p_{k+q}p_{k+q}^{\mathrm T}\bigr).
+\]
+
+(ii) \emph{The transverse block.} Since \(\Pi\,\mathsf G_x^*=0\) and \(Q_x\) commutes with \(\Pi\), no first-order change of the gauge term, of its tuple, its gauge function or \(\xi\), changes \(\Pi Q\Pi\) at first order.
+For the gauge term about \(X\), about \(Y_h\) or any other with these first-order changes,
+\[
+  \Pi\,\delta Q\,\Pi=\epsilon\,\Pi[N_\chi,Q_x]\Pi ,
+\]
+with the plane-wave matrix \(n\,\bigl(L(k)^{-1}-L(k+q)^{-1}\bigr)\,\Pi(k+q)\Pi(k)\), independent of \(\xi\) and nonzero where \(z\neq0\) and \(L(k)\neq L(k+q)\).
+A linear function \(O\) of the fluctuations that vanishes on the gauge directions satisfies \(O=O\Pi\).
+So the two-point functions of all such functions, among them the field strengths of the fluctuation smeared over a region, see only \(\Pi Q\Pi\), and their first-order dependence on the weights is that of the rotation of the preceding paragraph, whatever the gauge term.
+No first-order change of the gauge term removes it: it is fixed by the generator \(N_\chi\) of the change of the dressed tuple, through \([N_\chi,\mathcal M_{x^\mu}]=(\mathcal J-\mathcal M)_{s^\mu}\), and not by the kernel.
+
+(iii) \emph{The other blocks.} On the blocks that involve \(1-\Pi\), the gauge term about \(Y_h\) contributes with the factor \(-\xi^{-1}z\), where the gauge term about \(X\) contributes with \(\xi^{-1}n=-\xi^{-1}\frac{z^3}{24}+O(z^5)\).
+It thus enters at first order in derivatives, the order of the relabelling term of the cut of \(Y_h\), where the gauge term about \(X\) enters at third order.
+These blocks do not affect gauge-invariant two-point functions.
+But for a bounded region \(R\) of positive measure the projection \(1_R(J^x)\) does not commute with \(\Pi\), so replica data of the cut of all components can depend on them.
+For weights \(h\) that are not a multiple of \(w\) in the gauge function itself, no \(\xi\) makes the operator at \(x\) a Laplacian, by (i) of the paragraph on the weights of the selection from the action.
+The kernels for \(h\) and \(h'\) then differ already at order \(\epsilon^0\), by a change of the gauge function that leaves \(\Pi Q_x\Pi\) unchanged because \(x\) is stationary; but such a kernel at \(x\) has a block between \(\Pi\) and \(1-\Pi\), and at first order \(X\) is off shell, as in (ii) of the paragraph on the Faddeev--Popov structure, so (ii) is not established for it.
+
+These are exact operator identities with a first-order reduction in (i), an exact first-order statement on the transverse block in (ii), and exact plane-wave statements in (iii), with exact symbolic, finite-matrix and quadrature computations; the plane-wave kernels are formal at \(k=0\) and \(k+q=0\).
+The differentiability of \(F\) and its invariance under unitaries of the fluctuations are inputs, as in the preceding paragraph.
+At first order in \(\epsilon\), taking the gauge term of the kernel about the selected tuple does not cancel the rotation by \(e^{\epsilon N_\chi}\).
+Its part seen by gauge-invariant linear functions is that of the preceding paragraph for every gauge term with weights \(w\), and on the remaining blocks the dependence on the weights enters at first order in derivatives instead of third.
+They do not compute replica traces or entropies for this kernel, include Faddeev--Popov ghosts in the replica data or decide whether those data depend on the gauge function, treat the first-order terms for weights not a multiple of \(w\) in the gauge function, the Lorentzian section, where the selection fails by (iv) of the paragraph on the weights of the selection from the action, orders beyond the first, regularised kernels, the electric centre or a gauge-invariant subalgebra, derive the dictionary assumption, and close nothing in Problem~A.

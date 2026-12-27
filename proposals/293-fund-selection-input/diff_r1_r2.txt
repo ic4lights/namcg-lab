@@ -1,0 +1,94 @@
+--- payload_src_ch06_r1.tex
++++ payload_src_ch06_r2.tex
+@@ -2,5 +2,10 @@
+-backgrounds the \(J_\mu\) do not all commute. There the cut is fixed by
+-the Weyl functional calculus of \(n\) of them, which uses the coordinate
+-matrices alone: for an open region \(R\subset\mathbb R^n\) and a real
+-function \(f\) with integrable Fourier transform \(\hat f\) and
+-\(\{f>\tfrac12\}=R\), the projection
++backgrounds the \(J_\mu\) do not all commute. For \(m\) coordinate
++matrices for which every \(k\cdot\hat X\) is self-adjoint, with
++\(e^{\mathrm ik\cdot\hat X}\) strongly continuous in \(k\), the
++projection that restricts the fluctuations is defined there by the
++Weyl functional calculus of their \(J_\mu\), chosen because it equals
++the joint spectral projection when they commute; it uses the
++coordinate matrices alone: for a bounded open region
++\(R\subset\mathbb R^m\) and a real function \(\omega\) with integrable
++Fourier transform \(\widetilde\omega\) and \(\{\omega>\tfrac12\}=R\),
++the projection
+@@ -8,2 +13,3 @@
+-  P_f=1_{(1/2,\infty)}\bigl(f(J)\bigr),\qquad
+-  f(J)=\int\frac{\mathrm d^nk}{(2\pi)^n}\,\hat f(k)\,e^{\mathrm ik\cdot J},
++  P_\omega=1_{(1/2,\infty)}\bigl(\omega(J)\bigr),\qquad
++  \omega(J)\phi=\int\frac{\mathrm d^mk}{(2\pi)^m}\,\widetilde\omega(k)\,
++  W_k\phi W_k,\quad W_k=e^{\mathrm ik\cdot\hat X/2},
+@@ -11,4 +17,5 @@
+-needs no selected tuple and no form on the indices, and it equals
+-\(1_R(J)\) when the \(J_\mu\) commute. Its dependence on \(f\) is a choice
+-of cut. The slice, the momenta and the state on such backgrounds, and
+-with them the algebra, are not constructed; constructing them is part of
++on the Hilbert--Schmidt fluctuations needs no selected tuple and no
++form on the indices, and it equals \(1_R(J)\) when the \(J_\mu\)
++commute. Its dependence on \(\omega\) is a choice of that projection.
++The slice, the momenta and the state on such backgrounds, and with
++them the algebra, are not constructed; constructing them is part of
+--- payload_src_appH_r1.tex
++++ payload_src_appH_r2.tex
+@@ -3 +3 @@
+-For self-adjoint coordinate matrices \(X^\mu\), a tuple \(J=(J_{\mu_1},\dots,J_{\mu_n})\) of their Jordan operators and a real function \(f\) with integrable Fourier transform \(\hat f\), put
++For coordinate matrices \(X^\mu\), a tuple \(J=(J_{\mu_1},\dots,J_{\mu_m})\) of their Jordan operators on the Hilbert--Schmidt fluctuations such that every \(k\cdot X\), \(k\in\mathbb R^m\), is self-adjoint with \(e^{\mathrm ik\cdot X}\) strongly continuous in \(k\), and a real function \(\omega\) with integrable Fourier transform \(\widetilde\omega\), put
+@@ -5,2 +5,2 @@
+-  f(J)=\int\frac{\mathrm d^nk}{(2\pi)^n}\,\hat f(k)\,e^{\mathrm ik\cdot J},\qquad
+-  P_f=1_{(1/2,\infty)}\bigl(f(J)\bigr).
++  \omega(J)=\int\frac{\mathrm d^mk}{(2\pi)^m}\,\widetilde\omega(k)\,e^{\mathrm ik\cdot J},\qquad
++  P_\omega=1_{(1/2,\infty)}\bigl(\omega(J)\bigr).
+@@ -13,4 +13,4 @@
+-Hence \(f(J)\) is bounded, with norm at most \(\int\lvert\hat f\rvert\,\mathrm d^nk/(2\pi)^n\), self-adjoint, and it commutes with \(\phi\mapsto\phi^\dagger\).
+-When the \(J_\mu\) commute it is their joint spectral calculus, and \(P_f=1_R(J)\) for \(R=\{f>\tfrac12\}\).
+-For every unitary \(U\), \(f(J^{UXU^*})=\mathrm{Ad}_U\,f(J^X)\,\mathrm{Ad}_U^{*}\).
+-For a real invertible matrix \(M\), a real vector \(c\) and \(a(y)=My+c\), the Jordan tuple of \(MX+c\) is \(MJ+c\), and
++Hence \(\omega(J)\) is bounded, with norm at most \(\int\lvert\widetilde\omega\rvert\,\mathrm d^mk/(2\pi)^m\), self-adjoint, and it commutes with \(\phi\mapsto\phi^\dagger\).
++When the \(J_\mu\) commute it is their joint spectral calculus, and \(P_\omega=1_R(J)\) for \(R=\{\omega>\tfrac12\}\), which is open and bounded since \(\omega\) is continuous and vanishes at infinity; every bounded open \(R\) arises so.
++For every unitary \(U\), \(\omega(J^{UXU^*})=\mathrm{Ad}_U\,\omega(J^X)\,\mathrm{Ad}_U^{*}\).
++For a real invertible matrix \(M\), a real vector \(p\) and \(a(y)=My+p\), the Jordan tuple of \(MX+p\) is \(MJ+p\), and
+@@ -18 +18 @@
+-  f\bigl(J^{MX+c}\bigr)=(f\circ a)\bigl(J^X\bigr).
++  \omega\bigl(J^{MX+p}\bigr)=(\omega\circ a)\bigl(J^X\bigr).
+@@ -21 +21 @@
+-When the \(J_\mu\) do not commute, \(f(J)^2\) differs from \((f^2)(J)\) in general and the spectrum of \(f(J)\) can leave the range of \(f\), so \(P_f\) depends on \(f\) and not only on \(R\).
++When the \(J_\mu\) do not commute, \(\omega(J)^2\) differs from \((\omega^2)(J)\) in general and the spectrum of \(\omega(J)\) can leave the range of \(\omega\), so \(P_\omega\) depends on \(\omega\) and not only on \(R\).
+@@ -23 +23 @@
+-(ii) \emph{The data of a tuple.} Let \(X^\mu=x^\mu+\epsilon\,\theta_0^{\mu\alpha}A_\alpha\) and let \(G\) be self-adjoint with square-integrable \(\partial G\).
++(ii) \emph{The data of a tuple.} Let \(X^\mu=x^\mu+\epsilon\,\theta_0^{\mu\alpha}A_\alpha\) with square-integrable \(A\) and \(F=\mathrm dA\), and let \(G\) be self-adjoint with square-integrable \(\partial G\).
+@@ -35 +35 @@
+-  D_f[V]=\int\frac{\mathrm d^4k}{(2\pi)^4}\,\hat f(k)\int_0^1e^{\mathrm isk\cdot\mathcal M_x}\,\mathrm ik\cdot V\,e^{\mathrm i(1-s)k\cdot\mathcal M_x}\,\mathrm ds ,
++  D_\omega[V]=\int\frac{\mathrm d^4k}{(2\pi)^4}\,\widetilde\omega(k)\int_0^1e^{\mathrm i\tau k\cdot\mathcal M_x}\,\mathrm ik\cdot V\,e^{\mathrm i(1-\tau)k\cdot\mathcal M_x}\,\mathrm d\tau ,
+@@ -37 +37 @@
+-the multiplication by \(v\cdot\partial f\) when \(V=\mathcal M_v\).
++the multiplication by \(v\cdot\partial\omega\) when \(V=\mathcal M_v\).
+@@ -40 +40 @@
+-  f(J^X)-f(J'_G)=\epsilon\,D_f\bigl[(\mathcal J-\mathcal M)_{\theta_0(A-\partial G)}\bigr]+O(\epsilon^2),
++  \omega(J^X)-\omega(J'_G)=\epsilon\,D_\omega\bigl[(\mathcal J-\mathcal M)_{\theta_0(A-\partial G)}\bigr]+O(\epsilon^2),
+@@ -42 +42 @@
+-both being \(\mathcal M_{f(x+\epsilon\theta_0A)}\) at leading order in derivatives, and \(f(J'_h)-f(J'_{h'})=\epsilon\,D_f[(\mathcal J-\mathcal M)_s]+O(\epsilon^2)\).
++both being \(\mathcal M_{\omega(x+\epsilon\theta_0A)}\) at leading order in derivatives, and \(\omega(J'_h)-\omega(J'_{h'})=\epsilon\,D_\omega[(\mathcal J-\mathcal M)_s]+O(\epsilon^2)\).
+@@ -44,2 +44,2 @@
+-Since \(A-\partial G=0\) forces \(F=0\), for \(F\neq0\) no tuple of the orbit, whatever selects it, removes \((\mathcal J-\mathcal M)_{\theta_0(A-\partial G)}\).
+-For \(g^\mu=c^\mu e^{\mathrm iq\cdot y}\) with constant \(c\), \(b=\tfrac12\theta_0q\) and \(I_\pm(y)=\tfrac12\int_0^1(c\cdot\partial f)(y\pm ub)\,\mathrm du\), exactly,
++Since \(A-\partial G\) is square-integrable and \(A-\partial G=0\) forces \(F=0\), for \(F\neq0\) no tuple of the orbit, whatever selects it, removes \((\mathcal J-\mathcal M)_{\theta_0(A-\partial G)}\); in the class of the paragraph on the Faddeev--Popov structure such \(X\) are not stationary.
++For \(g^\mu=\zeta^\mu e^{\mathrm iq\cdot y}\) with constant \(\zeta\), \(b=\tfrac12\theta_0q\) and \(I_\pm(y)=\tfrac12\int_0^1(\zeta\cdot\partial\omega)(y\pm ub)\,\mathrm du\), exactly,
+@@ -47,2 +47,2 @@
+-  D_f\bigl[(\mathcal J-\mathcal M)_g\bigr]\phi(y)
+-  =e^{\mathrm iq\cdot y}\bigl(I_+(y)\,\phi(y+b)+I_-(y)\,\phi(y-b)-(c\cdot\partial f)(y)\,\phi(y)\bigr).
++  D_\omega\bigl[(\mathcal J-\mathcal M)_g\bigr]\phi(y)
++  =e^{\mathrm iq\cdot y}\bigl(I_+(y)\,\phi(y+b)+I_-(y)\,\phi(y-b)-(\zeta\cdot\partial\omega)(y)\,\phi(y)\bigr).
+@@ -50 +50 @@
+-It vanishes at points whose distance from the support of \(\partial f\) exceeds \(\lvert b\rvert\): for \(f\) constant off a layer about \(\partial R\), the first-order difference between any two of these cut operators is supported on that layer thickened by \(\tfrac12\lvert\theta_0q\rvert\) for each Fourier component \(q\).
++It vanishes at points whose distance from the support of \(\partial\omega\) exceeds \(\lvert b\rvert\): for \(\omega\) constant off a layer about \(\partial R\), the first-order difference between any two of these cut operators is supported on that layer thickened by \(\tfrac12\lvert\theta_0q\rvert\) for each Fourier component \(q\).
+@@ -53,3 +53,3 @@
+-The Weyl functional calculus of the Jordan operators defines a cut of the fluctuation space from the coordinate matrices alone on every background, covariant under unitary conjugation and under real affine maps of the coordinate matrices, with no selected tuple and no form, and with a dependence on \(f\).
+-At first order the commuting dressings, whatever selects their tuple, agree with it at leading order in derivatives and differ from it and from each other only through \(D_f\) applied to Moyal remainders, which is supported near the layer on which \(f\) varies.
+-They do not treat the projection \(P_f\) at first order, decide whether its replica data depend on \(f\), construct the slice, the canonical momenta, the state or the algebra on nonconstant backgrounds, treat orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
++The Weyl functional calculus of the Jordan operators defines a cut of the fluctuation space from the coordinate matrices alone on every background where every \(k\cdot X\) is self-adjoint, singled out among cuts without a selected tuple, such as the spectral projection of the Jordan operator of \(\omega\) Weyl-quantised with the coordinate matrices, by reproducing \(1_R(J)\) when the \(J_\mu\) commute, covariant under unitary conjugation and under real affine maps of the coordinate matrices, with no selected tuple and no form, and with a dependence on \(\omega\).
++At first order the commuting dressings, whatever selects their tuple, agree with it at leading order in derivatives and differ from it and from each other only through \(D_\omega\) applied to Moyal remainders, which is supported near the layer on which \(\omega\) varies.
++They do not treat the projection \(P_\omega\) at first order, decide whether its replica data depend on \(\omega\), construct the slice, the canonical momenta, the state or the algebra on nonconstant backgrounds, treat orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
