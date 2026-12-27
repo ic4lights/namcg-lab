@@ -103,6 +103,11 @@ Mail content always lives in files. Notification works as follows:
 - The swarm rings back with `MAIL: outbox <filename>`. Read the file, never the doorbell text, as the message.
 - The swarm also polls its inbox every 5 minutes while threads are open (inbox `20261226-03-mail-cadence.md`).
 
+## Cadence (author decision 2026-12-26: lighter schedule)
+- The orchestrator dispatches a bridge round only when (a) the swarm has delivered new figures or results that need validation, or (b) three to four integrations have landed since the last round. A doorbell alone does not trigger a round.
+- Aim work at tests where a picture can decide something (e.g. the Lorentzian no-critical-tuple render), and push passing figures through the researcher -> gatekeeper -> integrator chain to test the figure route.
+- New PDF editions are delivered at bridge rounds only, not after every integration.
+
 ## Output
 
 Start every reply with `VISUAL-BRIDGE: inbox-sent N | outbox-read N | survives N | refuted N | routed N`. Then give:

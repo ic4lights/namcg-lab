@@ -1,0 +1,69 @@
+\paragraph{The Faddeev--Popov structure of the Darboux-tuple selection (derivation within the class; not closure).}
+Keep the notation of the three preceding paragraphs, with Equation~\eqref{eq:Smatrix} at \(C_{\mu\nu\lambda}=0\) and no matter term.
+For a tuple \(Y\) and coordinate matrices \(X\), take the Gaussian integral over the fluctuations \(\mathsf a\) about \(X\) with the gauge function \(G_h(\mathsf a)=h_{\mu\nu}[Y^\mu,\mathsf a^\nu]\) about \(Y\), the gauge term of the preceding paragraph and the linearised gauge transformations \(\mathsf a=T_X\mathsf u\), \((T_X\mathsf u)^\nu=\mathrm i[X^\nu,\mathsf u]\).
+Its Faddeev--Popov operator and one-loop effective action are
+\[
+  M_{Y,X}\mathsf u=h_{\mu\nu}\,[Y^\mu,[X^\nu,\mathsf u]],\qquad
+  \Gamma_1[Y;X]=\tfrac12\ln\det\bigl(\mathsf D_X+\xi^{-1}G_h^{*}G_h\bigr)-\ln\det M_{Y,X},
+\]
+with \(\mathsf D_X\) the operator \(\mathsf D\) of \(S_2\) about \(X\), up to a constant that depends on \(\xi\) only.
+
+(i) \emph{Symmetry and Hessian.} For self-adjoint \(\mathsf u,\mathsf v\) of finite rank the Jacobi identity gives
+\[
+  \operatorname{Tr}(\mathsf v\,M_{Y,X}\mathsf u)-\operatorname{Tr}(\mathsf u\,M_{Y,X}\mathsf v)=\operatorname{Tr}(\mathsf v\,[c,\mathsf u]),\qquad
+  c=h_{\mu\nu}[Y^\mu,X^\nu]=h_{\mu\nu}[Y^\mu,X^\nu-Y^\nu],
+\]
+so \(M_{Y,X}\) is symmetric for the trace pairing if and only if \(c\) commutes with every operator of finite rank.
+For a Darboux tuple \(Y\) with \(X-Y\) Hilbert--Schmidt the symbol of \(c\) in the Weyl calculus of \(Y\) is \(\mathrm ih_{\mu\nu}\theta_0^{\mu\alpha}\partial_\alpha\) applied to square-integrable symbols, whose Fourier transform is a function, so \(c\) is a multiple of the identity only if \(c=0\).
+Hence \(M_{Y,X}\) is symmetric if and only if \(Y\) is a critical point of \(S_h\), that is, if and only if \(X\) lies on the slice of the background gauge about \(Y\), which is the orthogonal complement for the form \(h\) of the tangent directions \(\mathrm i[\mathsf g,Y]\) of the orbit.
+Along \(t\mapsto e^{\mathrm it\mathsf g}Ye^{-\mathrm it\mathsf g}\), for self-adjoint \(\mathsf g\) of finite rank and every \(Y\),
+\[
+  \frac{\mathrm d^2}{\mathrm dt^2}\,S_h\Big|_{t=0}=2\operatorname{Tr}(\mathsf g\,M_{Y,X}\mathsf g),
+\]
+the term \(\operatorname{Tr}(\mathsf g[\mathsf g,c])\) being zero, so at a critical point the Faddeev--Popov operator is half the Hessian of \(S_h\) on the orbit.
+Since \(S_h[e^{\mathrm iG}Ye^{-\mathrm iG};X]=S_h[Y;e^{-\mathrm iG}Xe^{\mathrm iG}]\), the critical points on the orbit are the gauge copies of \(X\) on that slice, each with Faddeev--Popov determinant the determinant of half the Hessian there, and the minimiser of (ii) of the Darboux-tuple paragraph is the copy of smallest \(S_h\), the one retained when this gauge is fixed by minimising \(S_h\) on each orbit.
+At \(Y=X=x\) the operator is \(-\Delta_K\), positive on the Euclidean section; for \(h=\eta\) its symbol \(k_\alpha K^{\alpha\beta}k_\beta\) is indefinite.
+
+(ii) \emph{Gauge-invariant data.} If \(X\) is stationary, \(\mathsf D_X\) annihilates the range of \(T_X\), and the finite-dimensional Faddeev--Popov identity, applied formally to the unregularised determinants, gives, for every \(Y\), \(h\) and \(\xi>0\) with \(M_{Y,X}\) invertible,
+\[
+  \Gamma_1[Y;X]=\tfrac12\ln\det{}'\mathsf D_X-\tfrac12\ln\det\bigl(T_X^{*}T_X\bigr),
+\]
+with \(\det'\) on the orthogonal complement of the range of \(T_X\), independent of \(Y\) and \(h\); so are the expectation values of gauge-invariant functions.
+In the class of (ii) of the Darboux-tuple paragraph, at first order, the equation of motion reads \(K_w^{\gamma\alpha}\partial_\gamma F_{\alpha\beta}=0\) with \(K_w=\theta_0^{\mathrm T}w\,\theta_0\); on the Euclidean section \(K_w\) is positive definite and, with \(\mathrm dF=0\), the only square-integrable solution is \(F=0\), where \(Y=X\) at this order.
+For \(F\neq0\) the Gaussian integral about \(X\) is therefore taken off shell: its quadratic action is not invariant under the linearised gauge transformations, as the independence of the weights of a background gauge term in the paragraph on the dependence of the cut on the weights assumes, and the identity does not apply to it.
+With one proper-time cut-off per operator the terms of order \(\LUV^2\) depend on the gauge parameter even on stationary backgrounds, as in the paragraph on the gauge parameter in the comparison of \(G_T\) with \(G_A\) in Section~\ref{sec:status-B}, so the independence holds for the formal determinants only.
+
+(iii) \emph{One loop off shell.} On the Euclidean section let \(\mathsf P=\mathsf D_X+\xi^{-1}G_h^{*}G_h\) and \(B_X=\mathsf D_XT_X\), which by gauge invariance of the action is \(\mathsf u\mapsto(\mathrm ig_{\mathrm{YM}}^2[E_k,\mathsf u])_k\), with \(E_k\) the derivative of the action with respect to \(X^k\).
+For a family \(Y_t\), with \(\dot G_h\) the derivative of the gauge function, the finite-dimensional identity, applied formally,
+\[
+  \frac{\mathrm d}{\mathrm dt}\Gamma_1[Y_t;X]=-\operatorname{Tr}\bigl(\mathsf P^{-1}B_X\,M_{Y_t,X}^{-1}\dot G_h\bigr)
+\]
+holds, and it vanishes on shell.
+For \(Y=e^{\mathrm i\epsilon G}xe^{-\mathrm i\epsilon G}\) and \(X=x+\epsilon\,\theta_0A\) both \(B_X\) and \(\dot G_h\) are of order \(\epsilon\), so
+\[
+  \Gamma_1[e^{\mathrm i\epsilon G}xe^{-\mathrm i\epsilon G};X]=\Gamma_1[x;X]+\epsilon^2\ell_A(G)+O(\epsilon^3)
+\]
+with \(\ell_A\) linear in \(G\): at the order at which \(S_h\) is the positive quadratic form of the Darboux-tuple paragraph, \(\Gamma_1\) is affine in \(G\) and has no isolated critical point.
+For \(h=\sqrt\xi\,w\) one has \(\mathsf P=L\otimes1\) and \(M_{x,x}=\sqrt\xi\,L\) at \(x\), with \(L=\sum_lw_l\,\mathrm{ad}_l^2\), and, with \(E_k\) at first order, \(\ell_A(G)\) is a multiple of
+\[
+  \sum_k\operatorname{Tr}\bigl(L^{-1}\mathrm{ad}_{E_k}L^{-1}\mathrm{ad}_{[G,x^k]}\bigr)
+  =\operatorname{Tr}\bigl(L^{-1}\mathrm{ad}_{\sum_k[x^k,E_k]}L^{-1}\mathrm{ad}_G\bigr)=0,
+\]
+by cyclicity of the formal trace, because the \(\mathrm{ad}_k\) commute with each other and with \(L\) and, by unitary invariance of the action, \(\sum_k[X^k,E_k]=0\) holds identically, so that \(\sum_k[x^k,E_k]=0\) at first order; the same holds with \(L^{-1}\) replaced by any function of \(L\), so for this gauge the formal \(\Gamma_1\) is constant on the orbit at order \(\epsilon^2\).
+
+(iv) \emph{The ghost factor alone.} By covariance \(\ln\det M_{Y,X}=\ln\det M_{x,X'}\) with \(X'=e^{-\mathrm i\epsilon G}Xe^{\mathrm i\epsilon G}=x+f\), and \(M_{x,X'}=M_{x,x}+h_{\mu\nu}\mathrm{ad}_{x^\mu}\mathrm{ad}_{f^\nu}\) exactly.
+In the Weyl calculus of \(x\) the diagonal of \(\mathrm{ad}_f\) vanishes, so the term of first order in \(f\) is zero and the term of second order is
+\[
+  -\tfrac12\operatorname{Tr}\bigl((M_{x,x}^{-1}h_{\mu\nu}\mathrm{ad}_{x^\mu}\mathrm{ad}_{f^\nu})^2\bigr).
+\]
+On the Euclidean section, with the supplied cutoff \(k_\alpha K^{\alpha\beta}k_\beta\le\Lambda^2\) on the spectrum of \(M_{x,x}=-\Delta_K\),
+\[
+  \int_{k\cdot Kk\le\Lambda^2}\frac{(h\theta_0k)(h\theta_0k)^{\mathrm T}}{(k\cdot Kk)^2}\,\mathrm d^4k
+  =\frac{\pi^2\Lambda^2}{4\,|\det\theta_0|\sqrt{\det h}}\;h ,
+\]
+and the nonplanar part is of lower order by the Riemann--Lebesgue lemma, so for rapidly decreasing \(f\) the part of order \(\Lambda^2\) of the term of second order in \(f\) of \(-\ln\det M_{Y,X}\) is \(c\,\Lambda^2S_h[Y;X]\) with \(c>0\).
+Stationarity of the ghost factor on the orbit thus returns, at leading order in \(\Lambda\), the selection by \(S_h\) with the weights of the gauge function, while a cutoff on \(k\cdot K'k\) with \(K'\) not a multiple of \(K\) gives a tensor that is in general not a multiple of \(h\); in the formal \(\Gamma_1\) the gauge-field factor cancels the dependence on \(G\) at order \(\epsilon^2\) by (iii), and whether a joint regularisation of the two factors keeps this cancellation is not examined.
+
+These are exact operator identities in (i), an exact finite-dimensional identity applied formally to the Hilbert--Schmidt fluctuations with a first-order statement in (ii), an exact finite-dimensional identity applied formally, with a statement to second order in \(\epsilon\) and a trace identity for formal traces in (iii), and a statement at leading order in the cutoff in (iv), with finite-matrix, exact symbolic and Monte Carlo computations.
+Within these statements the measure of the Gaussian integral supplies no selection of the tuple or of the weights beyond the gauge function put into it: the selection by \(S_h\) is the gauge in which the Faddeev--Popov operator is symmetric and half the Hessian of \(S_h\), formal gauge-invariant data do not depend on \(Y\) or \(h\), the formal one-loop effective action is affine in \(G\) at the order at which \(S_h\) selects and constant for \(h=\sqrt\xi\,w\), and the ghost factor alone returns \(S_h\) with the weights of the gauge function.
+They do not treat the Lorentzian section beyond the indefiniteness in (i), regularised determinants in (ii) and (iii), orders beyond \(\epsilon^2\) in (iii), the constancy for \(h\) not a multiple of \(w\), other regularisations in (iv), gauge copies away from the first-order minimiser, the cubic term or a matter term, decide whether replica traces or entropies of the cut depend on \(h\), and close nothing in Problem~A.

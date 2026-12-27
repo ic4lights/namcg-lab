@@ -2299,6 +2299,174 @@ These are an exact criterion for Darboux-tuple cuts with symbols of the stated c
 At first order, and for general backgrounds, the form \(h\), up to a positive factor, is a datum of the cut and of its region algebras, not a choice that leaves them unchanged.
 They do not fix \(h\) from the matrix theory or its integral, decide whether replica traces or entropies of the cut depend on \(h\), which needs the state of the Gaussian action about \(X\), treat the Lorentzian form, orders beyond the first or symbols outside the stated class, and close nothing in Problem~A.
 
+\paragraph{The weights of the Darboux-tuple selection from the action (derivation within the class; not closure).}
+Keep the notation of the two preceding paragraphs, take Equation~\eqref{eq:Smatrix} with \(C_{\mu\nu\lambda}=0\) and no matter term, and let \(w=\operatorname{diag}(w_0,\dots,w_3)\) be the constant form that contracts its matrix indices, \(\eta\) there and \(\delta\) on the Euclidean section.
+For symmetric \(h\) and fluctuations \(\mathsf a\) about a tuple \(Y\) put \(G_h(\mathsf a)=h_{\mu\nu}[Y^\mu,\mathsf a^\nu]\), and write \(S_h[Y;X]\) for \(S_h[Y]\) at the coordinate matrices \(X\).
+
+(i) \emph{Weights of the quadratic operator.} About every configuration the second variation of the action is \(S_2\) of the paragraph on quadratic fluctuations of the rank-\(4\) point, with the \(w_k\) of this form: its components are contracted with \(w\), its Laplacian \(\sum_lw_l\,\mathrm{ad}_l^2\) and its ghost operator carry the weights \(w\), and its middle term is \(-\frac{1}{2g_{\mathrm{YM}}^2}\|G_w(\mathsf a)\|_{\mathrm{HS}}^2\).
+The form \(w\) does not depend on the configuration, and on the Euclidean section it is positive definite.
+For \(\xi>0\) the background gauge term \(\frac{1}{2\xi g_{\mathrm{YM}}^2}\|G_h(\mathsf a)\|_{\mathrm{HS}}^2\) about a Darboux tuple cancels the middle term for every \(\mathsf a\) if and only if \(h=\pm\sqrt\xi\,w\).
+By (i) of the Darboux-tuple paragraph it suffices to take the constant block, where in Fourier variables the condition reads
+\[
+  (h\theta_0k)(h\theta_0k)^{\mathrm T}=\xi\,(w\theta_0k)(w\theta_0k)^{\mathrm T}\qquad\text{for all }k,
+\]
+so that every vector is an eigenvector of \(w^{-1}h\).
+The critical condition of \(S_h\) is \(G_h(X-Y)=0\) about \(Y\), and the commutators of a Darboux tuple are central, so the weights \(h\) whose gauge function \(G_h\), used in a background gauge term about the selected tuple, makes the gauge-fixed quadratic operator of the action the Laplacian \(\sum_lw_l\,\mathrm{ad}_l^2\) on each component for some \(\xi>0\) are the nonzero multiples of \(w\); on the Euclidean section the positive ones are positive definite and, by the scale invariance of the preceding paragraph, select one tuple.
+
+(ii) \emph{Covariance.} The action is invariant under \(X^\mu\mapsto R^\mu{}_\nu X^\nu\) for \(R^{\mathrm T}wR=w\), and \(S_h[RY;RX]=S_{R^{\mathrm T}hR}[Y;X]\), so that \(Y_h[RX]=R\,Y_{R^{\mathrm T}hR}[X]\) where the minimisers are unique.
+For a form \(h\) that does not depend on the configuration, the selection commutes at first order, for every \(A\), with every \(R\) in the identity component of the group of \(w\) if and only if \(R^{\mathrm T}hR\) is a multiple of \(h\) for all such \(R\), by the preceding paragraph, since \(\theta_0\) is nondegenerate.
+The determinant and the connectedness of the identity component make the factor \(1\), and the invariant symmetric forms of \(\mathrm{SO}(4)\) and of \(\mathrm{SO}(3,1)\) on \(\mathbb R^4\) are the multiples of \(\delta\) and of \(\eta\).
+On the Euclidean section this leaves \(h=\lambda\delta\) with \(\lambda>0\), which gives the tuple of (i), unique at first order and with no free weight.
+For forms that depend on the configuration covariance is weaker: \(h=\theta_0^{\mathrm T}\theta_0\) is positive definite and covariant, and it is a multiple of \(\delta\) only if \(\theta_0^{\mathrm T}\theta_0\) is a multiple of the identity.
+In an orthonormal basis with \(\theta_0^{01}=\theta_1\) and \(\theta_0^{23}=\theta_2\), the stabiliser of \(\theta_0\) in \(\mathrm{SO}(4)\) is \(\mathrm{SO}(2)\times\mathrm{SO}(2)\) if \(|\theta_1|\neq|\theta_2|\), with invariant forms \(a\delta\) on the indices \(0,1\) plus \(b\delta\) on \(2,3\), and a group \(\mathrm U(2)\) if \(|\theta_1|=|\theta_2|\), with invariant forms the multiples of \(\delta\).
+So covariance alone fixes a form that depends on \(\theta_0\), up to a factor, only when \(|\theta_1|=|\theta_2|\).
+
+(iii) \emph{The action alone.} The action depends on a configuration only through its commutators, which equal \(\mathrm i\theta_0\) for every Darboux tuple with this \(\theta_0\), so it takes the same, formally infinite, value on these tuples and selects none.
+A Darboux tuple \(x\) is stationary, its commutators being central, so \((\mathsf D[x,\mathsf u])_k=[\sum_lw_l[x_l,[x_l,x_k]],\mathsf u]=0\) and the gauge directions lie in the kernel of the symmetric form \(S_2\) about \(x\).
+With \(\epsilon A\) and \(\epsilon G\) in place of \(A\) and \(G\), \(Y=e^{\mathrm iG}xe^{-\mathrm iG}\) and \(S_2^Y\) the quadratic action about \(Y\), unitary invariance of the trace then gives
+\[
+  S_2^Y(X-Y)=\epsilon^2\,S_2^x(\theta_0A)+O(\epsilon^3),\qquad(\theta_0A)^\mu=\theta_0^{\mu\alpha}A_\alpha ,
+\]
+so the quadratic action of \(X-Y\) about \(Y\) does not depend on \(G\) at the order at which \(S_h\) selects \(Y\).
+A selection built from the action therefore needs a term that is not gauge invariant, such as the gauge term of (i).
+
+(iv) \emph{Lorentzian form.} For \(w=\eta\), (i) and (ii) give multiples of \(\eta\), and \(K=\theta_0^{\mathrm T}\eta\theta_0\) has the signature of \(\eta\).
+Besides the unboundedness of \(S_\eta\), at first order the critical condition \(\Delta_KG=\partial_\alpha(K^{\alpha\beta}A_\beta)\) forces, off the cone \(k_\rho K^{\rho\sigma}k_\sigma=0\),
+\[
+  \widehat{\partial_\beta G}=\frac{k_\beta\,k_\alpha K^{\alpha\gamma}\hat A_\gamma}{k_\rho K^{\rho\sigma}k_\sigma},
+\]
+which is not square integrable when \(k_\alpha K^{\alpha\gamma}\hat A_\gamma\) is continuous and nonzero at a point of the cone other than \(0\), as for \(A_\alpha=\delta_{\alpha0}e^{-|x|^2/2}\) and every \(\theta_0\).
+For such \(A\) no Darboux tuple \(e^{\mathrm iG}xe^{-\mathrm iG}\) with square-integrable \(\partial G\) is critical at first order, so the selection fails as a critical point and not only as a minimum.
+
+These are an exact second-variation identity and an exact criterion for the gauge weights in (i), an exact covariance identity with first-order statements and exact classifications of invariant forms in (ii), an exact constancy statement and a statement to second order in \(\epsilon\) in (iii), and a first-order nonexistence statement in (iv), with finite-matrix, exact symbolic and Monte Carlo computations.
+On the Euclidean section and at first order the action fixes the weight of the selection as \(\delta\), up to the irrelevant factor, once the gauge function of the selection is required to make the gauge-fixed quadratic operator about the selected tuple a Laplacian, or the selection to be covariant with a form that does not depend on the configuration; the selection by \(S_h\) and these requirements are inputs.
+They do not derive the selection or these requirements from the matrix theory or its integral, give a selection on the Lorentzian section, exclude forms that depend on the configuration when \(|\theta_1|\neq|\theta_2|\), treat orders beyond the first, the cubic term or a matter term, decide whether replica traces or entropies of the cut depend on \(h\), and close nothing in Problem~A.
+
+\paragraph{The Faddeev--Popov structure of the Darboux-tuple selection (derivation within the class; not closure).}
+Keep the notation of the three preceding paragraphs, with Equation~\eqref{eq:Smatrix} at \(C_{\mu\nu\lambda}=0\) and no matter term.
+For a tuple \(Y\) and coordinate matrices \(X\), take the Gaussian integral over the fluctuations \(\mathsf a\) about \(X\) with the gauge function \(G_h(\mathsf a)=h_{\mu\nu}[Y^\mu,\mathsf a^\nu]\) about \(Y\), the gauge term of the preceding paragraph and the linearised gauge transformations \(\mathsf a=T_X\mathsf u\), \((T_X\mathsf u)^\nu=\mathrm i[X^\nu,\mathsf u]\).
+Its Faddeev--Popov operator and one-loop effective action are
+\[
+  M_{Y,X}\mathsf u=h_{\mu\nu}\,[Y^\mu,[X^\nu,\mathsf u]],\qquad
+  \Gamma_1[Y;X]=\tfrac12\ln\det\bigl(\mathsf D_X+\xi^{-1}G_h^{*}G_h\bigr)-\ln\det M_{Y,X},
+\]
+with \(\mathsf D_X\) the operator \(\mathsf D\) of \(S_2\) about \(X\), up to a constant that depends on \(\xi\) only.
+
+(i) \emph{Symmetry and Hessian.} For self-adjoint \(\mathsf u,\mathsf v\) of finite rank the Jacobi identity gives
+\[
+  \operatorname{Tr}(\mathsf v\,M_{Y,X}\mathsf u)-\operatorname{Tr}(\mathsf u\,M_{Y,X}\mathsf v)=\operatorname{Tr}(\mathsf v\,[c,\mathsf u]),\qquad
+  c=h_{\mu\nu}[Y^\mu,X^\nu]=h_{\mu\nu}[Y^\mu,X^\nu-Y^\nu],
+\]
+so \(M_{Y,X}\) is symmetric for the trace pairing if and only if \(c\) commutes with every operator of finite rank.
+For a Darboux tuple \(Y\) with \(X-Y\) Hilbert--Schmidt the symbol of \(c\) in the Weyl calculus of \(Y\) is \(\mathrm ih_{\mu\nu}\theta_0^{\mu\alpha}\partial_\alpha\) applied to square-integrable symbols, whose Fourier transform is a function, so \(c\) is a multiple of the identity only if \(c=0\).
+Hence \(M_{Y,X}\) is symmetric if and only if \(Y\) is a critical point of \(S_h\), that is, if and only if \(X\) lies on the slice of the background gauge about \(Y\), which is the orthogonal complement for the form \(h\) of the tangent directions \(\mathrm i[\mathsf g,Y]\) of the orbit.
+Along \(t\mapsto e^{\mathrm it\mathsf g}Ye^{-\mathrm it\mathsf g}\), for self-adjoint \(\mathsf g\) of finite rank and every \(Y\),
+\[
+  \frac{\mathrm d^2}{\mathrm dt^2}\,S_h\Big|_{t=0}=2\operatorname{Tr}(\mathsf g\,M_{Y,X}\mathsf g),
+\]
+the term \(\operatorname{Tr}(\mathsf g[\mathsf g,c])\) being zero, so at a critical point the Faddeev--Popov operator is half the Hessian of \(S_h\) on the orbit.
+Since \(S_h[e^{\mathrm iG}Ye^{-\mathrm iG};X]=S_h[Y;e^{-\mathrm iG}Xe^{\mathrm iG}]\), the critical points on the orbit are the gauge copies of \(X\) on that slice, each with Faddeev--Popov determinant the determinant of half the Hessian there, and the minimiser of (ii) of the Darboux-tuple paragraph is the copy of smallest \(S_h\), the one retained when this gauge is fixed by minimising \(S_h\) on each orbit.
+At \(Y=X=x\) the operator is \(-\Delta_K\), positive on the Euclidean section; for \(h=\eta\) its symbol \(k_\alpha K^{\alpha\beta}k_\beta\) is indefinite.
+
+(ii) \emph{Gauge-invariant data.} If \(X\) is stationary, \(\mathsf D_X\) annihilates the range of \(T_X\), and the finite-dimensional Faddeev--Popov identity, applied formally to the unregularised determinants, gives, for every \(Y\), \(h\) and \(\xi>0\) with \(M_{Y,X}\) invertible,
+\[
+  \Gamma_1[Y;X]=\tfrac12\ln\det{}'\mathsf D_X-\tfrac12\ln\det\bigl(T_X^{*}T_X\bigr),
+\]
+with \(\det'\) on the orthogonal complement of the range of \(T_X\), independent of \(Y\) and \(h\); so are the expectation values of gauge-invariant functions.
+In the class of (ii) of the Darboux-tuple paragraph, at first order, the equation of motion reads \(K_w^{\gamma\alpha}\partial_\gamma F_{\alpha\beta}=0\) with \(K_w=\theta_0^{\mathrm T}w\,\theta_0\); on the Euclidean section \(K_w\) is positive definite and, with \(\mathrm dF=0\), the only square-integrable solution is \(F=0\), where \(Y=X\) at this order.
+For \(F\neq0\) the Gaussian integral about \(X\) is therefore taken off shell: its quadratic action is not invariant under the linearised gauge transformations, as the independence of the weights of a background gauge term in the paragraph on the dependence of the cut on the weights assumes, and the identity does not apply to it.
+With one proper-time cut-off per operator the terms of order \(\LUV^2\) depend on the gauge parameter even on stationary backgrounds, as in the paragraph on the gauge parameter in the comparison of \(G_T\) with \(G_A\) in Section~\ref{sec:status-B}, so the independence holds for the formal determinants only.
+
+(iii) \emph{One loop off shell.} On the Euclidean section let \(\mathsf P=\mathsf D_X+\xi^{-1}G_h^{*}G_h\) and \(B_X=\mathsf D_XT_X\), which by gauge invariance of the action is \(\mathsf u\mapsto(\mathrm ig_{\mathrm{YM}}^2[E_k,\mathsf u])_k\), with \(E_k\) the derivative of the action with respect to \(X^k\).
+For a family \(Y_t\), with \(\dot G_h\) the derivative of the gauge function, the finite-dimensional identity, applied formally,
+\[
+  \frac{\mathrm d}{\mathrm dt}\Gamma_1[Y_t;X]=-\operatorname{Tr}\bigl(\mathsf P^{-1}B_X\,M_{Y_t,X}^{-1}\dot G_h\bigr)
+\]
+holds, and it vanishes on shell.
+For \(Y=e^{\mathrm i\epsilon G}xe^{-\mathrm i\epsilon G}\) and \(X=x+\epsilon\,\theta_0A\) both \(B_X\) and \(\dot G_h\) are of order \(\epsilon\), so
+\[
+  \Gamma_1[e^{\mathrm i\epsilon G}xe^{-\mathrm i\epsilon G};X]=\Gamma_1[x;X]+\epsilon^2\ell_A(G)+O(\epsilon^3)
+\]
+with \(\ell_A\) linear in \(G\): at the order at which \(S_h\) is the positive quadratic form of the Darboux-tuple paragraph, \(\Gamma_1\) is affine in \(G\) and has no isolated critical point.
+For \(h=\sqrt\xi\,w\) one has \(\mathsf P=L\otimes1\) and \(M_{x,x}=\sqrt\xi\,L\) at \(x\), with \(L=\sum_lw_l\,\mathrm{ad}_l^2\), and, with \(E_k\) at first order, \(\ell_A(G)\) is a multiple of
+\[
+  \sum_k\operatorname{Tr}\bigl(L^{-1}\mathrm{ad}_{E_k}L^{-1}\mathrm{ad}_{[G,x^k]}\bigr)
+  =\operatorname{Tr}\bigl(L^{-1}\mathrm{ad}_{\sum_k[x^k,E_k]}L^{-1}\mathrm{ad}_G\bigr)=0,
+\]
+by cyclicity of the formal trace, because the \(\mathrm{ad}_k\) commute with each other and with \(L\) and, by unitary invariance of the action, \(\sum_k[X^k,E_k]=0\) holds identically, so that \(\sum_k[x^k,E_k]=0\) at first order; the same holds with \(L^{-1}\) replaced by any function of \(L\), so for this gauge the formal \(\Gamma_1\) is constant on the orbit at order \(\epsilon^2\).
+
+(iv) \emph{The ghost factor alone.} By covariance \(\ln\det M_{Y,X}=\ln\det M_{x,X'}\) with \(X'=e^{-\mathrm i\epsilon G}Xe^{\mathrm i\epsilon G}=x+f\), and \(M_{x,X'}=M_{x,x}+h_{\mu\nu}\mathrm{ad}_{x^\mu}\mathrm{ad}_{f^\nu}\) exactly.
+In the Weyl calculus of \(x\) the diagonal of \(\mathrm{ad}_f\) vanishes, so the term of first order in \(f\) is zero and the term of second order is
+\[
+  -\tfrac12\operatorname{Tr}\bigl((M_{x,x}^{-1}h_{\mu\nu}\mathrm{ad}_{x^\mu}\mathrm{ad}_{f^\nu})^2\bigr).
+\]
+On the Euclidean section, with the supplied cutoff \(k_\alpha K^{\alpha\beta}k_\beta\le\Lambda^2\) on the spectrum of \(M_{x,x}=-\Delta_K\),
+\[
+  \int_{k\cdot Kk\le\Lambda^2}\frac{(h\theta_0k)(h\theta_0k)^{\mathrm T}}{(k\cdot Kk)^2}\,\mathrm d^4k
+  =\frac{\pi^2\Lambda^2}{4\,|\det\theta_0|\sqrt{\det h}}\;h ,
+\]
+and the nonplanar part is of lower order by the Riemann--Lebesgue lemma, so for rapidly decreasing \(f\) the part of order \(\Lambda^2\) of the term of second order in \(f\) of \(-\ln\det M_{Y,X}\) is \(c\,\Lambda^2S_h[Y;X]\) with \(c>0\).
+Stationarity of the ghost factor on the orbit thus returns, at leading order in \(\Lambda\), the selection by \(S_h\) with the weights of the gauge function, while a cutoff on \(k\cdot K'k\) with \(K'\) not a multiple of \(K\) gives a tensor that is in general not a multiple of \(h\); in the formal \(\Gamma_1\) the gauge-field factor cancels the dependence on \(G\) at order \(\epsilon^2\) by (iii), and whether a joint regularisation of the two factors keeps this cancellation is not examined.
+
+These are exact operator identities in (i), an exact finite-dimensional identity applied formally to the Hilbert--Schmidt fluctuations with a first-order statement in (ii), an exact finite-dimensional identity applied formally, with a statement to second order in \(\epsilon\) and a trace identity for formal traces in (iii), and a statement at leading order in the cutoff in (iv), with finite-matrix, exact symbolic and Monte Carlo computations.
+Within these statements the measure of the Gaussian integral supplies no selection of the tuple or of the weights beyond the gauge function put into it: the selection by \(S_h\) is the gauge in which the Faddeev--Popov operator is symmetric and half the Hessian of \(S_h\), formal gauge-invariant data do not depend on \(Y\) or \(h\), the formal one-loop effective action is affine in \(G\) at the order at which \(S_h\) selects and constant for \(h=\sqrt\xi\,w\), and the ghost factor alone returns \(S_h\) with the weights of the gauge function.
+They do not treat the Lorentzian section beyond the indefiniteness in (i), regularised determinants in (ii) and (iii), orders beyond \(\epsilon^2\) in (iii), the constancy for \(h\) not a multiple of \(w\), other regularisations in (iv), gauge copies away from the first-order minimiser, the cubic term or a matter term, decide whether replica traces or entropies of the cut depend on \(h\), and close nothing in Problem~A.
+
+\paragraph{Dependence of the replica data of the Darboux-tuple cut on the weights (derivation within the class; not closure).}
+Keep the notation of the four preceding paragraphs on the Euclidean section, with \(X^\mu=x^\mu+\epsilon\,\theta_0^{\mu\alpha}A_\alpha\) and, to first order in \(\epsilon\), the selected tuples \(Y_h=e^{\mathrm i\epsilon G_h}xe^{-\mathrm i\epsilon G_h}\), where \(\Delta_KG_h=\partial_\alpha(K^{\alpha\beta}A_\beta)\).
+For a symbol \(f\) in the Weyl calculus of \(x\) write, in this paragraph, \(\mathcal M_f\) for the multiplication by \(f\), \(\mathcal J_f\phi=\tfrac12(f\star\phi+\phi\star f)\) for its Jordan operator and \((\theta_0\partial f)^\mu=\theta_0^{\mu\alpha}\partial_\alpha f\), so that \(J^x_\mu=\mathcal M_{x^\mu}=\mathcal J_{x^\mu}\).
+For the state take the kernel \(Q_X\) of the Gaussian action about \(X\) with the background gauge term about \(X\) with weights \(w\) and \(\xi=1\); it depends on \(X\) alone, and \(Q_{UXU^*}=\mathrm{Ad}_UQ_X\mathrm{Ad}_U^*\) for every unitary \(U\).
+Let \(F(Q,T)\) be a datum of a kernel \(Q\) and a commuting tuple \(T\) on the fluctuations, such as a R\'enyi trace or the entropy obtained by Fock factorisation over the range of a joint spectral projection of \(T\), that is unchanged under \((Q,T)\mapsto(\mathrm{Ad}_UQ\,\mathrm{Ad}_U^*,\mathrm{Ad}_UT\,\mathrm{Ad}_U^*)\) and differentiable along the perturbations below.
+
+(i) \emph{Reduction.} Put \(\chi=G_h-G_{h'}\), so that \(\hat\chi=-\mathrm i\,u\cdot\hat A\) with the \(u\) of the paragraph on the dependence of the cut on the weights, and \(s=\theta_0\partial\chi\), which is divergence free since \(\theta_0\) is antisymmetric.
+To first order \(Y_{h'}=e^{-\mathrm i\epsilon\chi}Y_he^{\mathrm i\epsilon\chi}\), and therefore
+\[
+  F\bigl(Q_X,J^{Y_{h'}}\bigr)=F\bigl(Q_{X_\chi},J^{Y_h}\bigr),\qquad
+  X_\chi=e^{\mathrm i\epsilon\chi}Xe^{-\mathrm i\epsilon\chi}:
+\]
+the dependence of the data on \(h\) is their response, at a fixed cut, to a gauge transformation of the coordinate matrices.
+This response vanishes when the gauge transformation leaves the cut projection or the kernel invariant, and not in general, since the state about \(X_\chi\) differs from that about \(X\) on a cut that does not move with it.
+
+(ii) \emph{The tuples.} Exactly, \([\mathrm{ad}_G,\mathcal J_f]=\mathcal J_{[G,f]_\star}\), where \(\mathrm{ad}_G\phi=[G,\phi]_\star\), and \([x^\mu,G]_\star=\mathrm i(\theta_0\partial G)^\mu\).
+With the commuting dressing \(J'_h\) of the Darboux-tuple paragraph, built from \(Y_h\), this gives, to first order,
+\[
+  J^{Y_h}=J^x+\epsilon\,\mathcal J_{\theta_0\partial G_h},\qquad
+  J'_h=\mathcal M_{x+\epsilon\theta_0A}+\epsilon\,(\mathcal J-\mathcal M)_{\theta_0\partial G_h},
+\]
+and hence
+\[
+  J^{Y_h}-J^{Y_{h'}}=\epsilon\,\mathcal J_s,\qquad
+  J'_h-J'_{h'}=\epsilon\,(\mathcal J-\mathcal M)_s .
+\]
+Here \((\mathcal J-\mathcal M)_f\) is the sum of the even terms of order at least two of the Moyal expansion; it vanishes for affine \(f\), and for \(f\) of degree at most \(3\) it is exactly
+\[
+  (\mathcal J-\mathcal M)_f=-\tfrac18\,\theta_0^{\alpha\beta}\theta_0^{\gamma\delta}\,(\partial_\alpha\partial_\gamma f)\,\partial_\beta\partial_\delta .
+\]
+These identities hold for any two tuples \(e^{\mathrm i\epsilon G}xe^{-\mathrm i\epsilon G}\) with square-integrable \(\partial G\), whatever selects them, and independently of the signature of \(w\).
+
+(iii) \emph{The cut of \(Y_h\).} Since \(\mathcal M_s=s(J^x)\) is a function of the tuple, to first order
+\[
+  J^{Y_{h'}}=(1-\epsilon s)(J^{Y_h})-\epsilon\,(\mathcal J-\mathcal M)_s :
+\]
+up to the Moyal remainder, the cut of \(Y_{h'}\) is that of \(Y_h\) with every region \(R\) replaced by its image under \(1+\epsilon s\), and, the state being fixed, the data of \(R\) for \(h'\) are those of this image for \(h\).
+For a region \(D\) of the slice of the paragraph on the Jordan cut in Section~\ref{sec:status-B}, under the hypotheses of its area term, which is proportional to the area of \(\partial D\), and taking that term to depend on the edge \(\partial D\) alone, the term changes at first order by \(\epsilon\) times its coefficient times the first variation of this area along \(s\); the component of \(s\) normal to the flat slice does not enter at this order.
+For a ball of small radius \(r\) in the slice, with Euclidean time \(x^t\), this variation is \(\tfrac{8\pi}{3}r^2\) times the trace of the slice block of \(\partial s\), that is \(-\tfrac{8\pi}{3}r^2\,\partial_ts^t\) at leading order in \(r\), since \(\partial_\mu s^\mu=0\).
+Take \(\theta_0^{01}=\theta_0^{23}=1\), \(w=h=\delta\), \(h'=\operatorname{diag}(2,1,1,1)\), the slice \(x^1=0\) with time \(x^1\), and \(A_\alpha=\delta_{\alpha0}\,e^{-\lvert x-c\rvert^2/2}\) with \(c=(0,\tfrac12,0,0)\).
+Then \(K_w=1\), so the Gaussian operator is the flat Laplacian in these coordinates, and \(\partial_1s^1=-0.01887\) at the origin, so the area term of a small ball about the origin depends on \(h\) at first order; for \(c=0\), \(\partial_1s^1\) vanishes on the slice by parity in \(x^1\).
+
+(iv) \emph{The dressed cut.} For a kernel that depends on \(X\) alone, (ii) gives
+\[
+  F\bigl(Q_X,J'_h\bigr)-F\bigl(Q_X,J'_{h'}\bigr)=\epsilon\,\mathrm dF\bigl[(\mathcal J-\mathcal M)_s\bigr]+O(\epsilon^2),
+\]
+with \(\mathrm dF\) the derivative of \(F\) in the tuple.
+The displacement of (iii) cancels, and what remains carries two more powers of \(\theta_0\) and two more derivatives of \(s\); for \(s\) varying on a length \(\ell\), at wave numbers up to \(\lvert\theta_0\rvert^{-1/2}\), it is smaller than the displacement by a factor of order \(\lvert\theta_0\rvert/\ell^2\), the relative order of the first correction to the Moyal commutator of Remark~\ref{rem:ch3-moyal-check} at the same wave numbers.
+It vanishes when \(s\) is affine.
+
+These are an exact covariance reduction in (i), exact identities on Weyl symbols with a first-order chain in (ii), a first-order relabelling statement with an area variation under the hypotheses of the area term and a numerical value in (iii), and a first-order statement in (iv), with finite-matrix, exact symbolic, Fourier-grid and quadrature computations.
+At first order in \(\epsilon\), the weights of the selection, and any other first-order selection of the tuple on the orbit, enter the replica data of the dressed cut only through \((\mathcal J-\mathcal M)_s\), and so not at leading order in derivatives, for a kernel that depends on \(X\) alone; for the cut of \(Y_h\) they enter at that order through a relabelling of regions by the divergence-free displacement \(s\), which changes the area term.
+The kernel with the background gauge term about \(X\) and the differentiability of the data are inputs.
+They do not decide whether \((\mathcal J-\mathcal M)_s\) changes the data, treat a kernel whose gauge term is taken about \(Y_h\) with weights \(h\), as in the paragraph on the Faddeev--Popov structure, construct the slice, the canonical momenta or the restricted state on nonconstant backgrounds, treat the Lorentzian data, orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the dressed regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
+
 \paragraph{Missing step.}
 An error-controlled identification of the algebraic inclusion generated
 by \(K_0\) (or of \([\hat X,\Phi]\)) with the modular Hamiltonian \(H_D\)
@@ -4810,6 +4978,150 @@ Equation~\eqref{eq:first-law-zero}, is an assumption that goes beyond
 the fixed-algebra identity.  This paragraph records that distinction;
 it does not derive the area term or the stationarity condition, and
 Problem~B remains open.
+
+\paragraph{Boundary terms of the reference modular Hamiltonian and the vacua of neighbouring backgrounds (derivation within the class; bounded obstruction; not closure).}
+Let the algebra of \(D\) be generated by finitely many canonical pairs
+\(r=(x_1,\dots,x_n,p_1,\dots,p_n)\) with \([r_i,r_j]=\mathrm iJ_{ij}\), and let \(\rho_D(\lambda)\) be a
+differentiable family of Gaussian states with mean \(\bar r(\lambda)\) and covariance
+\(\Gamma_{ij}=\tfrac12\langle\{r_i-\bar r_i,r_j-\bar r_j\}\rangle\) that is faithful at \(\lambda=0\), that is,
+whose symplectic eigenvalues there satisfy \(\nu_k>\tfrac12\). With \(\Gamma(0)=S(\nu\oplus\nu)S^{\mathrm T}\) and
+\(S\) symplectic, the reference modular Hamiltonian is
+\(H_D^{(0)}=\tfrac12(r-\bar r)^{\mathrm T}h\,(r-\bar r)+\mathrm{const}\), and
+\[
+  h=S^{-\mathrm T}(\epsilon\oplus\epsilon)S^{-1},\qquad \epsilon_k=2\operatorname{arccoth}(2\nu_k),\qquad
+  \frac{\mathrm dS_D}{\mathrm d\lambda}\Big|_{\lambda=0}
+  =\frac12\operatorname{Tr}\Bigl(h\,\frac{\mathrm d\Gamma}{\mathrm d\lambda}\Big|_{\lambda=0}\Bigr),
+\]
+independently of the change of the mean: \(S_D=\sum_ks(\nu_k)\) with \(s'(\nu_k)=\epsilon_k\), and
+\(\langle H_D^{(0)}\rangle\) changes at first order only through \(\Gamma\). This is the fixed-algebra identity of
+the ledger for Gaussian families (checked numerically on random faithful states with up to eight modes and on the
+vacua of harmonic chains under changes of the mass and of local mass and stiffness profiles). A decomposition
+\(h=h_1+h_2\), for instance into a part of the form of the term with \(\xi^\nu\) of Equation~\eqref{eq:first-law}
+and a part localised at \(\partial D\), splits \(\mathrm dS_D\) into
+\(\tfrac12\operatorname{Tr}(h_1\,\mathrm d\Gamma)\) and \(\tfrac12\operatorname{Tr}(h_2\,\mathrm d\Gamma)\) and
+adds nothing to it.
+
+For a free scalar \(\phi\) of mass \(m\) on flat space and the half-space \(x^1>0\), the Bisognano--Wichmann
+theorem identifies \(H_D^{(0)}\) with \(2\pi\) times the boost generator, written in canonical form as the integral
+of \(x^1T^{\mathrm{can}}_{00}\); the coupling \(\xi R\phi^2\) vanishes on flat space, so neither the state nor the
+algebra, nor this canonical tensor, depends on \(\xi\). The tensor of the coupling \(\xi R\phi^2\) on flat space is
+\(T^{\xi}_{00}=T^{\mathrm{can}}_{00}-\xi\nabla^2\phi^2\), and
+\(\int_0^\infty x\,\partial_x^2(\phi^2)\,\mathrm dx=\phi^2|_{x=0}\) for fields that decay, while the transverse
+derivatives integrate to zero, so
+\[
+  H_D^{(0)}=2\pi\int_{x^1>0}x^1\,T^{\xi}_{00}\,\mathrm d^3x+2\pi\xi\int_{x^1=0}\phi^2\,\mathrm d^2x ,
+\]
+the boundary term of the modular Hamiltonian discussed in~\cite{HerzogNishioka2016}; for general regions in
+spacetime dimension three and higher, the local terms of the modular Hamiltonian cannot be formed from the stress
+tensor alone~\cite{AriasBlancoCasiniHuerta2017}. Read by the form of the terms, with \(T^{\xi}\) in the place of
+\(T^{\mathrm{op}}_{\mu\nu}\), the boundary term belongs to \(H_{\mathrm{area}}\) in Equation~\eqref{eq:HD-boost};
+the operators of Equation~\eqref{eq:Smatrix} carry no independent \(\xi\). Its expectation is of order \(\LUV^2\)
+per unit area, with a part of that order that is constant for a regulator tied to the background metric of this
+comparison, so on a fixed region its first-order change along changes of the mass or of the coupling is of lower
+order (in a harmonic chain of 80 sites at \(m=0.1\), the derivative of \(\langle\phi^2\rangle\) at the cut with
+respect to \(\ln m^2\) is within one per cent of the value \(-1/(4\pi)\) of the continuum in two dimensions). When
+the region varies with that background metric, the part of order \(\LUV^2\) of its change is
+\(2\pi\xi\langle\phi^2\rangle\,\delta A\), a multiple of the change of the area, with the coefficient opposite to
+that of the contact \(-2\pi\xi A\langle\phi^2\rangle\) in the paragraph on replica prescriptions against published
+contact-term treatments.
+
+The boundary terms therefore do not contradict the first candidate of the paragraph on the \(\LUV^2\) defect about
+nonconstant backgrounds as a first-law term: under the local expansion the part of order \(\LUV^2\) of \(S_D\) for
+the vacua of neighbouring backgrounds is \(c\,A_G(\partial D)\), a boundary term of \(H_D^{(0)}\) is a summand of
+\(\delta\langle H_D^{(0)}\rangle\) and of \(c\,\delta A_G(\partial D)\), and only the division of that change
+between the term with \(\xi^\nu\) and the area term depends on the choice of the stress; with the stress of the
+field equation, that division fixes, by the form of the terms, the area coefficient compared with \(c_T\) in the
+paragraph on the Adler--Zee split of the induced coefficient. Were a boundary term
+\(\int_{\partial D}b\,\mathrm dA_G\) whose expectation at order \(\LUV^2\) is a constant \(b_2\) a contribution in
+addition to \(c\,A_G(\partial D)\), it would change the coefficient of the defect from \(c\) to \(c+b_2\) and would
+cancel the defect only by making that total coefficient zero, as for the further area term of the paragraph on the
+Adler--Zee split; if \(b_2\) is a smooth function of the value of \(\omega\), the term is of the form treated in
+the paragraph on configuration-dependent area coefficients.
+
+These statements are exact for finitely many modes and faithful Gaussian states; those on \(c\) and \(b_2\) are for
+the setting and the local expansion of the paragraph on the \(\LUV^2\) defect as a first-law term; and they use the
+Bisognano--Wichmann theorem for the free scalar on flat space and the half-space; the order counting in \(\LUV\) is
+the standard one for the free scalar. Boundary terms whose coefficients depend on the normal or the extrinsic
+geometry of \(\partial D\), and boundary terms from the tensor and connection blocks, are not covered. They do not
+compute the boundary terms of the modular Hamiltonian of the fluctuations of Equation~\eqref{eq:Smatrix}, do not
+supply a further first-order contribution that cancels the defect, and do not
+derive Assumption~\ref{ass:EE}. Problem~B remains open and PROGRAMME CONDITIONAL.
+
+\paragraph{Normal-dependent boundary densities and the \(\LUV^2\) defect (derivation within the class; bounded obstruction; not closure).}
+Keep the setting of the preceding paragraph and of the paragraph on the \(\LUV^2\) defect about nonconstant
+backgrounds as a first-law term, with the Yang--Mills term of Equation~\eqref{eq:Smatrix}. With \(X^a=x^a+A^a\) in the
+matrix chart and the trace weighted by \(\rho\), the part of \(\rho\,\eta_{ac}\eta_{bd}\{X^a,X^b\}\{X^c,X^d\}\)
+quadratic in \(A\) is bilinear in the first derivatives of \(A\), with coefficients algebraic in the value of
+\(\omega\) (exact; the first derivatives of \(\Theta\) enter only its Euler--Lagrange operator). So are the scalar
+density \(\rho\,G^{\mu\nu}\partial_\mu\phi\,\partial_\nu\phi\) and the Maxwell--axion form of the connection sector in
+the paragraph on Moser variables. Their variations with respect to the background and their canonical tensors
+therefore contain no term \(t^{ij}\partial_i\partial_j\phi^2\), and relative to them the Bisognano--Wichmann form of
+the preceding paragraph has no boundary term of the kind of \(2\pi\xi\int\phi^2\). Such terms arise from a change of
+presentation: with \(\chi=\rho^{-1/2}\phi\) and \(\rho=(\det G)^{1/4}\) the scalar density acquires
+\(\tfrac12\sqrt G\,G^{\mu\nu}V_\mu\partial_\nu\chi^2\), whose variation with respect to \(G\) gives \(t^{ij}\)
+proportional to \(G^{ij}\) and a boundary density that does not depend on the normal; and by the fixed-algebra
+identity of the preceding paragraph a change of presentation adds nothing to \(\mathrm dS_D\).
+
+\emph{Normal-dependent densities.} An improvement \(\partial^\alpha\partial^\beta(Y_{\mu\alpha\nu\beta}\phi^2)\) of
+the stress, with \(Y\) a tensor with the symmetries of a curvature tensor, changes the boost integral of the flat
+half-space by a boundary term proportional to \(\int Y(u,m,u,m)\,\phi^2\), with \(u\) the normal of the slice and
+\(m\) that of the boundary in it; for
+\(Y_{\mu\alpha\nu\beta}=\xi(G_{\mu\nu}G_{\alpha\beta}-G_{\mu\beta}G_{\alpha\nu})\) it is the term of the preceding
+paragraph. Let such a term, with \(\langle\phi^2\rangle\) of order \(\LUV^2\), be a contribution in addition to
+\(c\,A_G(\partial D)\) whose part of that order is \(\int_{\partial D}Y(u,m,u,m)\,\mathrm dA_G\), with \(Y\) a smooth
+function of the value of \(\omega\) with values in curvature-type tensors. For geodesic balls its term of order
+\(\ell^2\) is \(\tfrac{4\pi}3\ell^2\,\mathrm{Ric}_Y(u,u)(p)\), with \(\mathrm{Ric}_Y\) the contraction of \(Y\) with
+\(G\). On the directions of the paragraph on the defect the values \(\delta\omega(p)\) fill the tangent space of the
+level set of \(\operatorname{Pf}\omega\), which contains values with \(\delta G\) not proportional to \(G\); with
+\(k\) the conormal of the slice and \(\mathrm{Ric}^\sharp_Y=G^{-1}\mathrm{Ric}_YG^{-1}\),
+\(\mathrm{Ric}_Y(u,u)=\mathrm{Ric}^\sharp_Y(k,k)/G^{-1}(k,k)\); its stationarity for every \(k\) gives
+\(\delta\mathrm{Ric}^\sharp_Y(k,k)\,G^{-1}(k,k)=\mathrm{Ric}^\sharp_Y(k,k)\,\delta G^{-1}(k,k)\), and since
+\(G^{-1}(k,k)\) is an irreducible polynomial in \(k\), \(\mathrm{Ric}_Y=\kappa G\) with \(\kappa\) a function of
+\(\rho\). So \(Y(u,m,u,m)=\kappa(\rho)/3+W(u,m,u,m)\), with \(W\) of zero contraction with \(G\); the first term is a
+coefficient of the class of the paragraph on configuration-dependent area coefficients.
+
+\emph{Order \(\ell^4\) about a constant block.} With \(E(v,w)=W(u,v,u,w)\), traceless on the slice, geodesic balls of
+a smooth three-metric give
+\[
+  \int_{\partial D}E(m,m)\,\mathrm dA=\frac{4\pi}{15}\,\ell^4\Bigl[\nabla^i\nabla^jE_{ij}-\frac13R^{ij}E_{ij}\Bigr](p)
+  +O(\ell^6),
+\]
+with no terms of order \(\ell^2\) or \(\ell^3\) (exact in Riemann normal coordinates). Let the density be covariant
+under the transformations of \(\mathrm O(4)\) that act on the chart and the matrix index together, as every term built
+from the Yang--Mills term and \(\eta\) alone is. At a value of \(\omega\) with \(\operatorname{Pf}\omega>0\) and
+distinct block values, the curvature-type tensors invariant under its stabiliser form a four-dimensional space, and
+those of zero contraction are spanned by the parts \(W_\pm\) of zero contraction of \(\omega_\pm\otimes\omega_\pm\),
+with \(\omega_\pm\) the parts of \(\omega\) self-dual and anti-self-dual for \(G\) (exact at the blocks below). So
+\(W=f_+W_++f_-W_-\) with \(f_\pm\) smooth functions of the value of \(\omega\). About a constant block the defect and
+the change of the term \(\kappa(\rho)/3\) vanish at order \(\ell^4\) on the directions of the paragraph on the defect,
+so stationarity there requires the first-order change of the bracket to vanish at \(p\). Take a slice whose normal
+lies in no plane invariant under \(G^{-1}\omega\). In exact arithmetic at seven constant blocks (four random values
+and three rotated block forms with block ratios \(2\), \(\tfrac{11}{10}\) and \(100\)), on the 38-dimensional space of
+two-jets at \(p\) of closed \(\delta\omega\) with \(\delta\rho\) vanishing to second order and \(\delta\mathfrak J\)
+to first order, this condition, with \(f_\pm\) and their first derivatives as unknowns, has rank \(12\) of \(14\), and
+its null space consists of the derivatives along \(\mathrm d\operatorname{Pf}\), which these two-jets do not see; so
+\(f_+=f_-=0\) there. On the same two-jets \(\delta R_\Pi(p)\) and the change of the term \(\kappa(\rho)/3\) vanish,
+and without \(\delta\mathfrak J=0\) they do not; for a normal in an invariant plane the rank is \(6\). The constraints
+have rank \(33\) of \(35\) at every block tested, with two relations that hold at every value of \(\omega\), the
+divergence of \(\delta(\rho\mathfrak J)\) fixed by the second derivatives of \(\delta\rho\) and the gauge identity
+\(\Theta^{\nu\lambda}\partial_\lambda\delta(\rho\mathfrak J^\nu)=0\); since the entries are rational in the value of
+\(\omega\) and the rank of a matrix does not drop near a point, the rank \(12\) holds off a proper algebraic subset of
+the values with \(\operatorname{Pf}\omega>0\), so \(f_\pm=0\) at every such value by continuity, and at the values
+with \(\operatorname{Pf}\omega<0\) by a reflection, which exchanges \(W_+\) and \(W_-\). A density of this form with a
+nonzero part \(W\) would therefore break at order \(\ell^4\) the stationarity of the constant blocks, and the only
+densities of the class compatible with it change \(c\) to \(c+\kappa(\rho)/3\), the class of the paragraph on
+configuration-dependent area coefficients, in which no coefficient supplies the required term.
+
+These statements are for the Poisson limit, the Euclidean section with \(\eta=\delta\), four matrix coordinates, the
+Yang--Mills term, first order about the backgrounds stated, the balls, directions and two-jets of the paragraph on the
+defect, and densities that are pointwise in the value of \(\omega\), quadratic in \(u\wedge m\) and covariant under
+the joint transformations of \(\mathrm O(4)\), with the order counting of the preceding paragraph; the reading of the
+improvement terms is by the form of the flat half-space. Densities with other dependence on the normal or on
+derivatives of \(\omega\), regulator data that break the joint covariance, the Gauss-law edge terms and the contact
+terms of the connection and tensor blocks, extrinsic-curvature terms, non-pointwise terms and a change of the
+covariance of the state are not covered. They do not compute the boundary terms of the modular Hamiltonian about
+nonconstant backgrounds, do not supply a further first-order contribution that cancels the defect, and do not derive
+Assumption~\ref{ass:EE}. Problem~B remains open and PROGRAMME CONDITIONAL.
 
 \paragraph{Replica insertion identity (conditional; not closure).}
 Let \(Z_n(\varepsilon)\) be the Euclidean partition function on a

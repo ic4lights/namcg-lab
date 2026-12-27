@@ -1,0 +1,42 @@
+\paragraph{The weights of the Darboux-tuple selection from the action (derivation within the class; not closure).}
+Keep the notation of the two preceding paragraphs, take Equation~\eqref{eq:Smatrix} with \(C_{\mu\nu\lambda}=0\) and no matter term, and let \(w=\operatorname{diag}(w_0,\dots,w_3)\) be the constant form that contracts its matrix indices, \(\eta\) there and \(\delta\) on the Euclidean section.
+For symmetric \(h\) and fluctuations \(\mathsf a\) about a tuple \(Y\) put \(G_h(\mathsf a)=h_{\mu\nu}[Y^\mu,\mathsf a^\nu]\), and write \(S_h[Y;X]\) for \(S_h[Y]\) at the coordinate matrices \(X\).
+
+(i) \emph{Weights of the quadratic operator.} About every configuration the second variation of the action is \(S_2\) of the paragraph on quadratic fluctuations of the rank-\(4\) point, with the \(w_k\) of this form: its components are contracted with \(w\), its Laplacian \(\sum_lw_l\,\mathrm{ad}_l^2\) and its ghost operator carry the weights \(w\), and its middle term is \(-\frac{1}{2g_{\mathrm{YM}}^2}\|G_w(\mathsf a)\|_{\mathrm{HS}}^2\).
+The form \(w\) does not depend on the configuration, and on the Euclidean section it is positive definite.
+For \(\xi>0\) the background gauge term \(\frac{1}{2\xi g_{\mathrm{YM}}^2}\|G_h(\mathsf a)\|_{\mathrm{HS}}^2\) about a Darboux tuple cancels the middle term for every \(\mathsf a\) if and only if \(h=\pm\sqrt\xi\,w\).
+By (i) of the Darboux-tuple paragraph it suffices to take the constant block, where in Fourier variables the condition reads
+\[
+  (h\theta_0k)(h\theta_0k)^{\mathrm T}=\xi\,(w\theta_0k)(w\theta_0k)^{\mathrm T}\qquad\text{for all }k,
+\]
+so that every vector is an eigenvector of \(w^{-1}h\).
+The critical condition of \(S_h\) is \(G_h(X-Y)=0\) about \(Y\), and the commutators of a Darboux tuple are central, so the weights \(h\) whose gauge function \(G_h\), used in a background gauge term about the selected tuple, makes the gauge-fixed quadratic operator of the action the Laplacian \(\sum_lw_l\,\mathrm{ad}_l^2\) on each component for some \(\xi>0\) are the nonzero multiples of \(w\); on the Euclidean section the positive ones are positive definite and, by the scale invariance of the preceding paragraph, select one tuple.
+
+(ii) \emph{Covariance.} The action is invariant under \(X^\mu\mapsto R^\mu{}_\nu X^\nu\) for \(R^{\mathrm T}wR=w\), and \(S_h[RY;RX]=S_{R^{\mathrm T}hR}[Y;X]\), so that \(Y_h[RX]=R\,Y_{R^{\mathrm T}hR}[X]\) where the minimisers are unique.
+For a form \(h\) that does not depend on the configuration, the selection commutes at first order, for every \(A\), with every \(R\) in the identity component of the group of \(w\) if and only if \(R^{\mathrm T}hR\) is a multiple of \(h\) for all such \(R\), by the preceding paragraph, since \(\theta_0\) is nondegenerate.
+The determinant and the connectedness of the identity component make the factor \(1\), and the invariant symmetric forms of \(\mathrm{SO}(4)\) and of \(\mathrm{SO}(3,1)\) on \(\mathbb R^4\) are the multiples of \(\delta\) and of \(\eta\).
+On the Euclidean section this leaves \(h=\lambda\delta\) with \(\lambda>0\), which gives the tuple of (i), unique at first order and with no free weight.
+For forms that depend on the configuration covariance is weaker: \(h=\theta_0^{\mathrm T}\theta_0\) is positive definite and covariant, and it is a multiple of \(\delta\) only if \(\theta_0^{\mathrm T}\theta_0\) is a multiple of the identity.
+In an orthonormal basis with \(\theta_0^{01}=\theta_1\) and \(\theta_0^{23}=\theta_2\), the stabiliser of \(\theta_0\) in \(\mathrm{SO}(4)\) is \(\mathrm{SO}(2)\times\mathrm{SO}(2)\) if \(|\theta_1|\neq|\theta_2|\), with invariant forms \(a\delta\) on the indices \(0,1\) plus \(b\delta\) on \(2,3\), and a group \(\mathrm U(2)\) if \(|\theta_1|=|\theta_2|\), with invariant forms the multiples of \(\delta\).
+So covariance alone fixes a form that depends on \(\theta_0\), up to a factor, only when \(|\theta_1|=|\theta_2|\).
+
+(iii) \emph{The action alone.} The action depends on a configuration only through its commutators, which equal \(\mathrm i\theta_0\) for every Darboux tuple with this \(\theta_0\), so it takes the same, formally infinite, value on these tuples and selects none.
+A Darboux tuple \(x\) is stationary, its commutators being central, so \((\mathsf D[x,\mathsf u])_k=[\sum_lw_l[x_l,[x_l,x_k]],\mathsf u]=0\) and the gauge directions lie in the kernel of the symmetric form \(S_2\) about \(x\).
+With \(\epsilon A\) and \(\epsilon G\) in place of \(A\) and \(G\), \(Y=e^{\mathrm iG}xe^{-\mathrm iG}\) and \(S_2^Y\) the quadratic action about \(Y\), unitary invariance of the trace then gives
+\[
+  S_2^Y(X-Y)=\epsilon^2\,S_2^x(\theta_0A)+O(\epsilon^3),\qquad(\theta_0A)^\mu=\theta_0^{\mu\alpha}A_\alpha ,
+\]
+so the quadratic action of \(X-Y\) about \(Y\) does not depend on \(G\) at the order at which \(S_h\) selects \(Y\).
+A selection built from the action therefore needs a term that is not gauge invariant, such as the gauge term of (i).
+
+(iv) \emph{Lorentzian form.} For \(w=\eta\), (i) and (ii) give multiples of \(\eta\), and \(K=\theta_0^{\mathrm T}\eta\theta_0\) has the signature of \(\eta\).
+Besides the unboundedness of \(S_\eta\), at first order the critical condition \(\Delta_KG=\partial_\alpha(K^{\alpha\beta}A_\beta)\) forces, off the cone \(k_\rho K^{\rho\sigma}k_\sigma=0\),
+\[
+  \widehat{\partial_\beta G}=\frac{k_\beta\,k_\alpha K^{\alpha\gamma}\hat A_\gamma}{k_\rho K^{\rho\sigma}k_\sigma},
+\]
+which is not square integrable when \(k_\alpha K^{\alpha\gamma}\hat A_\gamma\) is continuous and nonzero at a point of the cone other than \(0\), as for \(A_\alpha=\delta_{\alpha0}e^{-|x|^2/2}\) and every \(\theta_0\).
+For such \(A\) no Darboux tuple \(e^{\mathrm iG}xe^{-\mathrm iG}\) with square-integrable \(\partial G\) is critical at first order, so the selection fails as a critical point and not only as a minimum.
+
+These are an exact second-variation identity and an exact criterion for the gauge weights in (i), an exact covariance identity with first-order statements and exact classifications of invariant forms in (ii), an exact constancy statement and a statement to second order in \(\epsilon\) in (iii), and a first-order nonexistence statement in (iv), with finite-matrix, exact symbolic and Monte Carlo computations.
+On the Euclidean section and at first order the action fixes the weight of the selection as \(\delta\), up to the irrelevant factor, once the gauge function of the selection is required to make the gauge-fixed quadratic operator about the selected tuple a Laplacian, or the selection to be covariant with a form that does not depend on the configuration; the selection by \(S_h\) and these requirements are inputs.
+They do not derive the selection or these requirements from the matrix theory or its integral, give a selection on the Lorentzian section, exclude forms that depend on the configuration when \(|\theta_1|\neq|\theta_2|\), treat orders beyond the first, the cubic term or a matter term, decide whether replica traces or entropies of the cut depend on \(h\), and close nothing in Problem~A.

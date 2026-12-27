@@ -10,10 +10,15 @@ V1  Gaussian first-order lemma on a finite-mode algebra: dS/dlam = 1/2 Tr(h dGam
 V2  Neighbouring vacua of a harmonic chain (vacuum map Gamma(H(background))) with mass, local mass bumps
     (curvature-coupling-like), stiffness bumps (metric-like): FD derivative of S_D equals 1/2 Tr(h_ref dGamma_D),
     m in {0.05, 0.1, 0.3, 1.0}, region sizes {8, 16, 24}, bump distances {0, 3, 8}.
-V3  Mean shift at fixed covariance: S_D exactly unchanged, while <K_ref> about the displaced state changes.
-V4  Boundary-term split: h_ref = h_BW + h_rem with h_BW the lattice Bisognano-Wichmann kernel of the canonical
-    energy density. 1/2 Tr(h_BW dGamma) alone fails the first law (tooth); the remainder h_rem is concentrated
-    at the cut; the two parts sum to dS (no further term).
+V3  Mean shift at fixed covariance: <K_ref> = 1/2 Tr(h Sigma), Sigma the second moment about the reference mean,
+    has zero first derivative in the shift (central finite difference) and positive second derivative a^T h a;
+    control: the uncentred moment changes at first order. S_D is a function of the covariance alone (the shift is
+    a unitary displacement), so its invariance is by construction and is not tested numerically.
+V4  (a) Discrete improvement identity: sum_{j=0}^{M-1} j Delta^2 g_j = g_0 - M g_{M-1} + (M-1) g_M exactly, with
+    no weight on g_{-1} outside D (tooth: weight j+1/2 at the cut leaks). (b) Along neighbouring vacua of an
+    80-site harmonic chain the boundary operator <phi_0^2> changes at first order in ln m^2, close to the 1+1
+    continuum value -1/(4 pi) (illustration only; it does not test the 4D L_UV^2 counting). No lattice
+    Bisognano-Wichmann kernel is constructed.
 V5  Continuum improvement identity: 2 pi int_0^inf x d^2(phi^2)/dx^2 dx = 2 pi phi^2(0) (exact, sympy), the
     boundary term between the canonical and improved boost kernels; tooth: weight x^2 gives 0, not phi^2(0).
 """
@@ -218,10 +223,17 @@ a = rng.normal(size=2 * n)
 m0 = rng.normal(size=2 * n)  # nonzero reference mean
 # <K_ref> with K_ref = 1/2 (r - m0)^T h (r - m0): for state mean m0 + s a, cov G0:
 # <K_ref>(s) = 1/2 Tr(h G0) + 1/2 s^2 a^T h a  -> first order zero; but the energy-like <1/2 r^T h r> changes at O(s)
-dK_ref = 0.0  # analytic: derivative at s=0 of 1/2 s^2 a.h.a
+def Kref(s):
+    d = s * a  # state mean m0 + s a, reference mean m0
+    return 0.5 * np.trace(h @ (G0 + np.outer(d, d)))
+eps = 1e-3
+dK_ref = (Kref(eps) - Kref(-eps)) / (2 * eps)
+d2K_ref = (Kref(eps) - 2 * Kref(0.0) + Kref(-eps)) / eps ** 2
+scale = abs(Kref(0.0)) + abs(float(a @ h @ a))
 dE = float(m0 @ h @ a)
-check('V3 S_D unchanged by mean shift (covariance-only entropy); first-order <K_ref> change 0',
-      dK_ref == 0.0 and abs(S_of(G0) - S_of(G0)) == 0.0, 'quadratic-local-energy change %.3e (nonzero)' % dE)
+check('V3 first-order <K_ref> change under a mean shift vanishes (FD); second order = a^T h a > 0',
+      abs(dK_ref) < 1e-9 * scale and abs(d2K_ref - float(a @ h @ a)) < 1e-5 * scale and float(a @ h @ a) > 0,
+      'dK=%.1e, d2K=%.6e, a^T h a=%.6e; uncentred change %.3e' % (dK_ref, d2K_ref, float(a @ h @ a), dE))
 check('V3 control: uncentred quadratic expectation changes at first order', abs(dE) > 1e-3)
 
 # ---------------- V4 boundary term between canonical and improved kernels (lattice, exact identity)

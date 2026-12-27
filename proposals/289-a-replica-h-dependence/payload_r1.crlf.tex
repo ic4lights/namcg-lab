@@ -1,0 +1,55 @@
+\paragraph{Dependence of the replica data of the Darboux-tuple cut on the weights (derivation within the class; not closure).}
+Keep the notation of the four preceding paragraphs on the Euclidean section, with \(X^\mu=x^\mu+\epsilon\,\theta_0^{\mu\alpha}A_\alpha\) and, to first order in \(\epsilon\), the selected tuples \(Y_h=e^{\mathrm i\epsilon G_h}xe^{-\mathrm i\epsilon G_h}\), where \(\Delta_KG_h=\partial_\alpha(K^{\alpha\beta}A_\beta)\).
+For a symbol \(f\) in the Weyl calculus of \(x\) write, in this paragraph, \(\mathcal M_f\) for the multiplication by \(f\), \(\mathcal J_f\phi=\tfrac12(f\star\phi+\phi\star f)\) for its Jordan operator and \((\theta_0\partial f)^\mu=\theta_0^{\mu\alpha}\partial_\alpha f\), so that \(J^x_\mu=\mathcal M_{x^\mu}=\mathcal J_{x^\mu}\).
+For the state take the kernel \(Q_X\) of the Gaussian action about \(X\) with the background gauge term about \(X\) with weights \(w\) and \(\xi=1\); it depends on \(X\) alone, and \(Q_{UXU^*}=\mathrm{Ad}_UQ_X\mathrm{Ad}_U^*\) for every unitary \(U\).
+Let \(F(Q,T)\) be a datum of a kernel \(Q\) and a commuting tuple \(T\) on the fluctuations, such as a R\'enyi trace or the entropy obtained by Fock factorisation over the range of a joint spectral projection of \(T\), that is unchanged under \((Q,T)\mapsto(\mathrm{Ad}_UQ\,\mathrm{Ad}_U^*,\mathrm{Ad}_UT\,\mathrm{Ad}_U^*)\) and differentiable along the perturbations below.
+
+(i) \emph{Reduction.} Put \(\chi=G_h-G_{h'}\), so that \(\hat\chi=-\mathrm i\,u\cdot\hat A\) with the \(u\) of the paragraph on the dependence of the cut on the weights, and \(s=\theta_0\partial\chi\), which is divergence free since \(\theta_0\) is antisymmetric.
+To first order \(Y_{h'}=e^{-\mathrm i\epsilon\chi}Y_he^{\mathrm i\epsilon\chi}\), and therefore
+\[
+  F\bigl(Q_X,J^{Y_{h'}}\bigr)=F\bigl(Q_{X_\chi},J^{Y_h}\bigr),\qquad
+  X_\chi=e^{\mathrm i\epsilon\chi}Xe^{-\mathrm i\epsilon\chi}:
+\]
+the dependence of the data on \(h\) is their response, at a fixed cut, to a gauge transformation of the coordinate matrices.
+This response vanishes when the gauge transformation leaves the cut projection or the kernel invariant, and not in general, since the state about \(X_\chi\) differs from that about \(X\) on a cut that does not move with it.
+
+(ii) \emph{The tuples.} Exactly, \([\mathrm{ad}_G,\mathcal J_f]=\mathcal J_{[G,f]_\star}\), where \(\mathrm{ad}_G\phi=[G,\phi]_\star\), and \([x^\mu,G]_\star=\mathrm i(\theta_0\partial G)^\mu\).
+With the commuting dressing \(J'_h\) of the Darboux-tuple paragraph, built from \(Y_h\), this gives, to first order,
+\[
+  J^{Y_h}=J^x+\epsilon\,\mathcal J_{\theta_0\partial G_h},\qquad
+  J'_h=\mathcal M_{x+\epsilon\theta_0A}+\epsilon\,(\mathcal J-\mathcal M)_{\theta_0\partial G_h},
+\]
+and hence
+\[
+  J^{Y_h}-J^{Y_{h'}}=\epsilon\,\mathcal J_s,\qquad
+  J'_h-J'_{h'}=\epsilon\,(\mathcal J-\mathcal M)_s .
+\]
+Here \((\mathcal J-\mathcal M)_f\) is the sum of the even terms of order at least two of the Moyal expansion; it vanishes for affine \(f\), and for \(f\) of degree at most \(3\) it is exactly
+\[
+  (\mathcal J-\mathcal M)_f=-\tfrac18\,\theta_0^{\alpha\beta}\theta_0^{\gamma\delta}\,(\partial_\alpha\partial_\gamma f)\,\partial_\beta\partial_\delta .
+\]
+These identities hold for any two tuples \(e^{\mathrm i\epsilon G}xe^{-\mathrm i\epsilon G}\) with square-integrable \(\partial G\), whatever selects them, and independently of the signature of \(w\).
+
+(iii) \emph{The cut of \(Y_h\).} Since \(\mathcal M_s=s(J^x)\) is a function of the tuple, to first order
+\[
+  J^{Y_{h'}}=(1-\epsilon s)(J^{Y_h})-\epsilon\,(\mathcal J-\mathcal M)_s :
+\]
+up to the Moyal remainder, the cut of \(Y_{h'}\) is that of \(Y_h\) with every region \(R\) replaced by its image under \(1+\epsilon s\), and, the state being fixed, the data of \(R\) for \(h'\) are those of this image for \(h\).
+For a region \(D\) of the slice of the paragraph on the Jordan cut in Section~\ref{sec:status-B}, under the hypotheses of its area term, which is proportional to the area of \(\partial D\), and taking that term to depend on the edge \(\partial D\) alone, the term changes at first order by \(\epsilon\) times its coefficient times the first variation of this area along \(s\); the component of \(s\) normal to the flat slice does not enter at this order.
+For a ball of small radius \(r\) in the slice, with Euclidean time \(x^t\), this variation is \(\tfrac{8\pi}{3}r^2\) times the trace of the slice block of \(\partial s\), that is \(-\tfrac{8\pi}{3}r^2\,\partial_ts^t\) at leading order in \(r\), since \(\partial_\mu s^\mu=0\).
+Take \(\theta_0^{01}=\theta_0^{23}=1\), \(w=h=\delta\), \(h'=\operatorname{diag}(2,1,1,1)\), the slice \(x^1=0\) with time \(x^1\), and \(A_\alpha=\delta_{\alpha0}\,e^{-\lvert x-c\rvert^2/2}\) with \(c=(0,\tfrac12,0,0)\).
+Then \(K_w=1\), so the Gaussian operator is the flat Laplacian in these coordinates, and \(\partial_1s^1=-0.01887\) at the origin, so the area term of a small ball about the origin depends on \(h\) at first order; for \(c=0\), \(\partial_1s^1\) vanishes on the slice by parity in \(x^1\).
+
+(iv) \emph{The dressed cut.} For a kernel that depends on \(X\) alone, (ii) gives
+\[
+  F\bigl(Q_X,J'_h\bigr)-F\bigl(Q_X,J'_{h'}\bigr)=\epsilon\,\mathrm dF\bigl[(\mathcal J-\mathcal M)_s\bigr]+O(\epsilon^2),
+\]
+with \(\mathrm dF\) the derivative of \(F\) in the tuple.
+The displacement of (iii) cancels, and what remains carries two more powers of \(\theta_0\) and two more derivatives of \(s\); for \(s\) varying on a length \(\ell\), at wave numbers up to \(\lvert\theta_0\rvert^{-1/2}\), it is smaller than the displacement by a factor of order \(\lvert\theta_0\rvert/\ell^2\), the order of the higher-derivative corrections in \(\Theta\) of Equation~\eqref{eq:dictionary}.
+It vanishes when \(s\) is affine.
+
+These are an exact covariance reduction in (i), exact identities on Weyl symbols with a first-order chain in (ii), a first-order relabelling statement with an area variation under the hypotheses of the area term and a numerical value in (iii), and a first-order statement in (iv), with finite-matrix, exact symbolic, Fourier-grid and quadrature computations.
+At first order in \(\epsilon\), the weights of the selection, and any other first-order selection of the tuple on the orbit, enter the replica data of the dressed cut only through \((\mathcal J-\mathcal M)_s\), and so not at leading order in derivatives, for a kernel that depends on \(X\) alone; for the cut of \(Y_h\) they enter at that order through a relabelling of regions by the divergence-free displacement \(s\), which changes the area term.
+The kernel with the background gauge term about \(X\) and the differentiability of the data are inputs.
+They do not decide whether \((\mathcal J-\mathcal M)_s\) changes the data, treat a kernel whose gauge term is taken about \(Y_h\) with weights \(h\), as in the paragraph on the Faddeev--Popov structure, construct the slice, the canonical momenta or the restricted state on nonconstant backgrounds, treat the Lorentzian data, orders beyond the first, the electric centre or a gauge-invariant subalgebra, identify the dressed regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
+
