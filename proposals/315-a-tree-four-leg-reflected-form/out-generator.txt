@@ -1,0 +1,52 @@
+PRE   chapters/appH-microscopic-proofs.tex sha1 de01b9aa30a04c9910d97ea5278af3b7749d3a50 1784406 B
+anchor count 1, PRE line 3405, preceded by the item-225 paragraph (PRE line 3370)
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+escape survival: OK (30 backslash commands)
+PRE   sha1 de01b9aa30a04c9910d97ea5278af3b7749d3a50  1784406 B
+INS   sha1 13de99cd5d4515f4e8fa5583db91543711052144  3472 B  CRLF=31
+POST  sha1 f098374f6d47bb9079de7056c4125b5f5d886685  1787878 B
+anchor PRE line 3405, POST line 3436
+payload POST lines 3405-3435
+GUARD status=True crlf=True nolabel=True closer=True accounting=True slice=True scope=True
+CTRL-FIRED status-line
+CTRL-FIRED bare-lf
+CTRL-FIRED new-label
+CTRL-FIRED single-closer
+CTRL-FIRED byte-accounting
+CTRL-FIRED slice
+CTRL-FIRED no-sign-claim
+CTRL-FIRED no-time-zero-claim
+CTRL-FIRED no-decides
+CTRL-FIRED no-closure
+CTRL-FIRED no-unused-M-N
+CTRL-FIRED no-bare-approximation
+CTRL-FIRED require-count (9 strings, a duplicated occurrence breaks the guard)
+CTRL-FIRED require-presence (9 strings, removal breaks the guard)
+status lines byte-identical PRE to POST: 17
+refs resolved: ['ass:dictionary']
+cites: [] (none expected; the identities are derived here)
+INS   sha1 13de99cd5d4515f4e8fa5583db91543711052144 3472 B CRLF=31
+POST  chapters/appH-microscopic-proofs.tex sha1 f098374f6d47bb9079de7056c4125b5f5d886685 1787878 B -> proposals/315-a-tree-four-leg-reflected-form\appH-spliced-r1.tex
+GENERATOR OK

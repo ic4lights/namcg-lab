@@ -1,0 +1,59 @@
+PRE   chapters/appH-microscopic-proofs.tex sha1 de01b9aa30a04c9910d97ea5278af3b7749d3a50 1784406 B
+anchor count 1, PRE line 3405, preceded by the item-225 paragraph (PRE line 3370)
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+escape survival: OK (47 backslash commands)
+PRE   sha1 de01b9aa30a04c9910d97ea5278af3b7749d3a50  1784406 B
+INS   sha1 53e6f226d77e5a751f79245955e269060e68a03b  4269 B  CRLF=33
+POST  sha1 bffa15351cd70cd655228fd6c3235da0253a1972  1788675 B
+anchor PRE line 3405, POST line 3438
+payload POST lines 3405-3437
+GUARD status=True crlf=True nolabel=True closer=True accounting=True slice=True scope=True symbol=True
+CTRL-FIRED status-line
+CTRL-FIRED bare-lf
+CTRL-FIRED new-label
+CTRL-FIRED single-closer
+CTRL-FIRED byte-accounting
+CTRL-FIRED slice
+CTRL-FIRED bare-D
+CTRL-FIRED symbol-count
+CTRL-FIRED no-sign-claim
+CTRL-FIRED no-time-zero-claim
+CTRL-FIRED no-decides
+CTRL-FIRED no-closure
+CTRL-FIRED no-unused-M-N
+CTRL-FIRED no-bare-approximation
+CTRL-FIRED no-bare-D
+CTRL-FIRED no-three-partitions
+CTRL-FIRED no-r1-cancellation-clause
+CTRL-FIRED no-Vmean-zero
+CTRL-FIRED no-exact-on-A
+CTRL-FIRED require-count (17 strings, a duplicated occurrence breaks the guard)
+CTRL-FIRED require-presence (17 strings, removal breaks the guard)
+status lines byte-identical PRE to POST: 17
+refs resolved: ['ass:dictionary']
+cites: [] (none expected; the identities are derived here)
+INS   sha1 53e6f226d77e5a751f79245955e269060e68a03b 4269 B CRLF=33
+POST  chapters/appH-microscopic-proofs.tex sha1 bffa15351cd70cd655228fd6c3235da0253a1972 1788675 B -> proposals/315-a-tree-four-leg-reflected-form\appH-spliced-r2.tex
+GENERATOR OK

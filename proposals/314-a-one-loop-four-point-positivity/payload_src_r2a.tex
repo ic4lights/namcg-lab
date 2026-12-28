@@ -1,0 +1,34 @@
+\paragraph{The one-loop quartic term of the transverse fluctuations at the constant block with a common proper-time cut-off (conditional; not closure).}
+Keep the constant block, the content, the operators \(H_i\), the weights \(w_i\), the generators \(\Sigma_i^{ab}\), the cut-off \(t_0\), the shift \(\varsigma\) and the operators \(E_r\) of the preceding paragraph, and take a transverse fluctuation with components \(u_I\), \(I=5,\dots,10\), whose Weyl symbols are Schwartz functions.
+Since the transverse coordinates vanish in the background, \(\delta(-\Box)=0\), \(\delta F_{\mu I}=[\bar X_\mu,u_I]\) for \(\mu=1,\dots,4\), and \(\delta F_{\mu\nu}=\delta F_{IJ}=0\).
+In the Duhamel expansion of the species sum of \(\operatorname{Tr}\mathrm e^{-tH_i}\), every term of order four in \(u\) with fewer than four generators carries a weighted trace of at most three generators: those with none or two are \(c_0\) and \(c_2\) times invariant tensors, and \(\sum_iw_i\operatorname{tr}(\Sigma_i^{ab}\Sigma_i^{cd}\Sigma_i^{ef})=0\) for all indices, since the spinor has twice the index of the vector and the rotation algebra in ten dimensions has no cubic invariant (exact, also checked numerically for all indices).
+With the normalisation of the generators of the preceding paragraph the term of order four of \(\Gamma^{t_0}_\varsigma\) is therefore
+\[
+\Gamma^{(4)}=-2\int_{t_0}^\infty\mathrm dt\,t^3\,\mathrm e^{-t\varsigma}\int_\Delta\sum_iw_i\operatorname{Tr}\bigl[\mathcal F_iE_{r_1}\mathcal F_iE_{r_2}\mathcal F_iE_{r_3}\mathcal F_iE_{r_4}\bigr]\,\mathrm dr,
+\]
+with \(\mathcal F_i=\sum_{\mu,I}\Sigma_i^{\mu I}\,\mathrm{ad}\,\delta F_{\mu I}\) and \(\Delta\) the simplex \(r_j\ge0\), \(r_1+r_2+r_3+r_4=1\).
+If the operators \(\mathcal F_i\) and \(E_r\) commuted, the weighted trace would reduce, after averaging over cyclic orders, to the four quartic traces of~\cite[Equation~(3.51)]{IKKT1997} (checked numerically on random field strengths); at the constant block they do not commute.
+For \(u_I=\alpha_Ie_p\) the coefficient of \(\delta F_{\mu I}\) is \(-(\Theta p)_\mu\alpha_I\) times \(e_p\).
+With \(e_p\star e_k=\mathrm e^{-\mathrm ip\cdot\Theta k/2}e_{p+k}\), legs \(e_{p_1},\dots,e_{p_4}\) in this order with \(p_1+\dots+p_4=0\), \(P_j=p_{j+1}+\dots+p_4\) and \(\bar P=\sum_jr_jP_j\), the trace of the product of their adjoint actions with \(E_{r_1},\dots,E_{r_4}\) is, per unit volume of the symbols,
+\[
+\frac{1}{16\pi^2t^2\theta_1^2\theta_2^2}\sum_{\chi\in\{\pm1\}^4}\chi_1\chi_2\chi_3\chi_4\,\mathrm e^{\mathrm i\psi_\chi-t\Phi-|b_\chi|^2/16t},
+\]
+where
+\[
+b_\chi=\sum_j\chi_jp_j,
+\qquad
+\psi_\chi=\tfrac12\,b_\chi\cdot\Theta\bar P-\tfrac12\sum_j\chi_j\,p_j\cdot\Theta P_j,
+\qquad
+\Phi=\sum_jr_j|\Theta P_j|^2-|\Theta\bar P|^2\ge0 .
+\]
+The two constant \(\chi\) give the planar part, with Moyal phases only, and for generic momenta the other fourteen give nonplanar parts damped by \(\mathrm e^{-|b_\chi|^2/16t}\) (exact; checked against a direct evaluation of the momentum integral, and the same expressions reproduce the two-point formula of the preceding paragraph, on the one-loop self-energy with a common proper-time cut-off).
+The integrand in \(t\) is of order \(t\) as \(t\to0\), so for \(\varsigma>0\) the term \(\Gamma^{(4)}\) has a finite limit as \(t_0\to0\) and needs no regulator, in contrast to the separate planar parts of the two-point function.
+For a real transverse wave \(u_I=a_I\cos(p\cdot x+\varphi)\) with \(a\in\mathbb R^6\) all legs are \(\pm p\), the Moyal phases vanish since \(p\cdot\Theta p=0\), each trace is \(16\) times the integral of \(\sin^4(p\cdot\Theta k/2)\) against a positive Gaussian weight, and the weighted species trace of the fourth power of the unit generator \(\Sigma_i\) of the plane of \(\Theta p\) and \(a\), the same for all four legs, is \(\sum_iw_i\operatorname{tr}(\Sigma_i\Sigma_i\Sigma_i\Sigma_i)=\tfrac32\), \(2\) from the vector less half of \(1\) from the spinor, and the four leg coefficients have a positive product, so each ordered trace is a positive multiple of \(\int\sin^4(p\cdot\Theta k/2)\).
+Hence \(\Gamma^{(4)}<0\) on every such wave with \(p\neq0\), for every \(t_0\ge0\) and \(\varsigma>0\) (exact); since \(p\cdot\Theta p=0\), the commutator terms of the quartic part of \(S_{\mathrm E}\) and the source of the connection fluctuations in its cubic part vanish on it, so \(\Gamma^{(4)}\) is its leading quartic term.
+On the computed families of two to four waves with \(\varsigma=0\), \(\Gamma^{(4)}\) is finite and negative (numerical, values on these families only).
+The rotation by \(\pi\) about the edge preserves \(\Theta\) and leaves \(\Gamma^{(4)}\) invariant, while \(\varrho\) carries it, as the paragraph on a reflection of the Gaussian fluctuation measure carries \(V\), to the same functional with \(\theta_1\) reversed; \(\Gamma^{(4)}\) is not invariant under \(\varrho\) either (numerical witness with momenta in both planes, stable under refinement), which records the same non-invariance for the one-loop term and not a new property of \(\varrho\).
+With the covariance of the fluctuations proportional to \(g_{\mathrm{YM}}^2\), the first-order four-leg contribution of \(V\) to the reflected form on functionals of two fields is of relative order \(g_{\mathrm{YM}}^2\) and that of \(\Gamma^{(4)}\) of relative order \(g_{\mathrm{YM}}^4\), so at order \(g_{\mathrm{YM}}^2\) the four-point level of either form is decided by the tree terms, not by \(\Gamma^{(4)}\).
+The sign above does not decide the rotation form at order \(g_{\mathrm{YM}}^4\), which needs the four-linear form of \(\Gamma^{(4)}\) with two legs reflected together with the tree terms at that order; this is not computed here.
+These statements are for the constant block, one loop, the content supplied as in the preceding paragraphs, the cut-off stated, the modulus of the fermion determinant and transverse fluctuations, and the quartic term is that of the background-field effective action.
+They do not treat the connection fluctuations, higher loops, nonconstant backgrounds, the Lorentzian contraction or the interacting measure; the content is supplied, not derived, and beyond the two-point function the reconstruction remains an input.
+They do not derive Assumption~\ref{ass:dictionary}, and this paragraph does not close Problem~A.

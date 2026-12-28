@@ -1,0 +1,39 @@
+nu=2 nv=2 nx=1 seed=5  (V monomials 16)
+  classes: connected 24576 (2.7520053854e-01) | disconnected 2304 (1.1602652831e+00)
+  <VO>_G               = 1.4354658216e+00
+  <V>_G enumerated     = 8.4096829505e+00
+  A sum_x tr(Cu Kx)    = 8.4096829505e+00   rel to <V>_G: 0.000e+00
+  <O>_G                = 1.3796777951e-01
+  <V>_G<O>_G           = 1.1602652831e+00   rel to disc class: 3.827e-16
+  D_naive              = 2.7520053854e-01
+  D_conn enumerated    = 2.7520053854e-01
+  2A*S6 (6 subsets)    = 2.7520053854e-01   rel to D_conn: 5.648e-15
+  2A*S3 (3 partitions) = -1.5512246059e-02   rel to D_conn: 1.056e+00
+  S6/S3 = -17.740857     disc/<VO>_G = 0.808285
+
+nu=3 nv=3 nx=1 seed=7  (V monomials 81)
+  classes: connected 629856 (-2.1284057235e+04) | disconnected 59049 (2.2653979643e+04)
+  <VO>_G               = 1.3699224078e+03
+  <V>_G enumerated     = 6.0103809004e+01
+  A sum_x tr(Cu Kx)    = 6.0103809004e+01   rel to <V>_G: 1.182e-16
+  <O>_G                = 3.7691420924e+02
+  <V>_G<O>_G           = 2.2653979643e+04   rel to disc class: 3.372e-15
+  D_naive              = -2.1284057235e+04
+  D_conn enumerated    = -2.1284057235e+04
+  2A*S6 (6 subsets)    = -2.1284057235e+04   rel to D_conn: 1.094e-14
+  2A*S3 (3 partitions) = -5.8561096534e+04   rel to D_conn: 1.751e+00
+  S6/S3 = 0.363450     disc/<VO>_G = 16.536688
+
+nu=3 nv=2 nx=2 seed=23  (V monomials 72)
+  classes: connected 559872 (6.8214124221e+02) | disconnected 52488 (1.4829219892e+03)
+  <VO>_G               = 2.1650632314e+03
+  <V>_G enumerated     = 1.2578462763e+01
+  A sum_x tr(Cu Kx)    = 1.2578462763e+01   rel to <V>_G: 7.061e-16
+  <O>_G                = 1.1789373766e+02
+  <V>_G<O>_G           = 1.4829219892e+03   rel to disc class: 3.527e-15
+  D_naive              = 6.8214124221e+02
+  D_conn enumerated    = 6.8214124221e+02
+  2A*S6 (6 subsets)    = 6.8214124221e+02   rel to D_conn: 1.433e-14
+  2A*S3 (3 partitions) = 3.8175504642e+02   rel to D_conn: 4.404e-01
+  S6/S3 = 1.786856     disc/<VO>_G = 0.684932
+

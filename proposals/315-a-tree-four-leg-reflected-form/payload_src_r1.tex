@@ -1,0 +1,30 @@
+\paragraph{The first-order four-point response of the commutator-squared vertex at the constant block (exact reduction; not closure).}
+Keep the setting of the paragraph on the rotation positivity of the one-loop two-point function on the time-zero fields: two real scalar components \(u\) and \(v\) outside the connection sector, each with the weight \(\mathrm e^{-S_2}\) and the same \(m\), and the vertex \(V\) there.
+Each component carries that weight with no cross term, so the Gaussian covariance is component diagonal and the covariance between \(u\) and \(v\) vanishes.
+The Moyal product is bilinear, so \(W(x)\) is bilinear in \(u\) and \(v\); write \(W(x)=\sum_{y,z}B_x(y,z)\,u(y)v(z)\) for the vertex slice at \(x\), with \(A\) the coupling, so that \(V=A\sum_xW(x)^2\) (exact).
+The vertex carries exactly two legs of \(u\) and two of \(v\), so in every contraction of \(V\) with a product of \(u\) fields the two \(v\) legs close into a loop and the vertex reaches the external legs only through its two \(u\) legs.
+With \(C_u\) the covariance of \(u\), the \(v\) loop closed at the vertex and \(D\) the connected first-order response,
+\[
+K_x=B_x\,C_v\,B_x^{\mathsf T},\qquad D:=\langle V\,O\rangle_G-\langle V\rangle_G\langle O\rangle_G ,
+\]
+and for four smeared \(u\) fields \(O=u(f_1)u(f_2)u(f_3)u(f_4)\) the response is
+\[
+D=2A\sum_x\sum_{\{i,j\}\mid\{k,l\}}(C_uf_i)^{\mathsf T}K_x(C_uf_j)\,C_u(f_k,f_l) ,
+\]
+the inner sum over the three complementary pairings of the four legs; this is an identity and not an approximation (exact).
+The factor \(2\) is the two orderings of the two factors of \(W^2\), and the contraction class in which the two \(u\) legs of the vertex contract with each other is the class contributing \(\langle V\rangle_G\langle O\rangle_G\), which cancels.
+Every surviving term is a product of exactly two propagators of \(u\) with a \(v\) loop closed at the vertex, and \(D\) is linear in \(C_v\), so the first-order correction to the four-point function of \(u\) alone carries no irreducible four-leg term.
+Of the four-point functions of \(u\) and \(v\), the channel with two legs of each is the only one in which all four legs of \(V\) reach external legs.
+With \(P_x(f,g)=(C_uf)^{\mathsf T}B_x(C_vg)\) and \(O=u(f_1)u(f_2)v(g_1)v(g_2)\),
+\[
+\begin{aligned}
+D=2A\sum_x\Bigl[\,&P_x(f_1,g_1)P_x(f_2,g_2)+P_x(f_1,g_2)P_x(f_2,g_1)\\
+&+C_u(f_1,f_2)\,(C_vg_1)^{\mathsf T}B_x^{\mathsf T}C_uB_x\,(C_vg_2)\\
+&+C_v(g_1,g_2)\,(C_uf_1)^{\mathsf T}K_x\,(C_uf_2)\Bigr] ,
+\end{aligned}
+\]
+again an identity (exact); and the Gaussian part of that mixed four-point function is its single same-component pairing \(C_u(f_1,f_2)C_v(g_1,g_2)\), since the covariance between \(u\) and \(v\) vanishes.
+So at this order the commutator-squared term enters the single-component four-point reflected form only through products of two propagators of \(u\), and its genuine four-leg content sits in the mixed sector.
+These statements are for the constant block, the two scalar components, the component-diagonal Gaussian, and first order in \(V\), with both identities checked by exact enumeration of the Wick pairings.
+They do not determine the sign of either response, do not restrict the four legs to the time-zero fields of the half-space, and do not treat the connection exchange, the higher chaoses or the interacting measure.
+They do not derive Assumption~\ref{ass:dictionary}, and this paragraph does not close Problem~A.

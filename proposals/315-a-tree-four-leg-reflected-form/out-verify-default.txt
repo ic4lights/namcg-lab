@@ -1,0 +1,23 @@
+PASS A1 two-point <u0 u1> = Cu[0,1]  -1.068510658640e+00 vs -1.068510658640e+00
+PASS A2 four-point Wick = 3 pairings  7.113448091331e+00 vs 7.113448091331e+00
+PASS A3 odd point vanishes
+PASS A4 C_uv = 0: <u v u v> = Cu Cv only  -1.329213959791e+00 vs -1.329213959791e+00
+PASS B1 reduction coefficient is leg-independent (fit)  fits [2.0, 2.0, 2.0]
+PASS B2 fitted coefficient = 2 (exact)  2.00000000000000
+PASS B3 reduction identity holds on three fresh leg sets  coef=2.000000000000
+PASS B4 two-point response is nonzero (same vertex, item 220 channel)  1.263370e+03
+PASS B5 four-leg D is a 2-propagator sum, not a contact term
+PASS C1 tooth: u-channel response is linear in Cv (a v loop)  ratios 1.000000e-02 1.000000e-02
+PASS C2 tooth: a u^4 vertex piece gives an irreducible term not scaled by Cv  D(Cv)=7.096951e+03 D(small Cv)=2.668295e+03 D(V only)=4.429098e+03
+PASS C3 tooth: C_uv != 0 destroys the reduction  D=4.440807e+03 formula=4.429098e+03
+PASS D1 mixed-channel response = 2A[MM + MM + Cu N + Cv K2]  D=3.96357946e+04 cand=3.96357946e+04
+PASS D2 the mixed channel is the only place V reaches four legs at once
+PASS E1 D homogeneous of degree 4 in the legs
+PASS E2 D linear in the coupling A
+PASS E3 D linear in Cv (v loop)
+PASS E4 D symmetric under permuting the four legs  24 permutations
+PASS E5 identity holds for a non-positive-definite Cu (combinatorial, not analytic)  D=-2.577861e+06 F=-2.577861e+06
+PASS F1 T is linear in each slot, additive and antisymmetric  |T|max=3.222e+00 N=3
+PASS F2 T(u,v)(x) = sum_{y,z} B_x(y,z) u(y) v(z), B_x = T(delta_y, delta_z)(x)  worst rel err 1.723e-15 over 81 points
+PASS F3 the reconstruction tracks the kernel (opposite Moyal phase)  recon=1.527785e-02-9.348688e-01j T_conj=1.527785e-02-9.348688e-01j T=-1.527785e-02+9.348688e-01j
+ALL PASS (22/22)

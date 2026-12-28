@@ -1,0 +1,34 @@
+PASS A1 two-point <u0 u1> = Cu[0,1]  -1.068510658640e+00 vs -1.068510658640e+00
+PASS A2 four-point Wick = 3 pairings  7.113448091331e+00 vs 7.113448091331e+00
+PASS A3 odd point vanishes
+PASS A4 C_uv = 0: <u v u v> = Cu Cv only  -1.329213959791e+00 vs -1.329213959791e+00
+PASS B1 reduction coefficient is leg-independent (fit)  fits [2.0, 2.0, 2.0]
+PASS B2 fitted coefficient = 2 (exact)  2.00000000000000
+PASS B3 reduction identity holds on three fresh leg sets  coef=2.000000000000
+PASS B4 two-point response is nonzero (same vertex, item 220 channel)  1.263370e+03
+PASS B5 four-leg D is a 2-propagator sum, not a contact term
+PASS C1 tooth: u-channel response is linear in Cv (a v loop)  ratios 1.000000e-02 1.000000e-02
+PASS C2 tooth: a u^4 vertex piece gives an irreducible term not scaled by Cv  D(Cv)=7.096951e+03 D(small Cv)=2.668295e+03 D(V only)=4.429098e+03
+PASS C3 tooth: C_uv != 0 destroys the reduction  D=4.440807e+03 formula=4.429098e+03
+PASS D1 mixed-channel connected response = 2A[MM + MM + Cu N + Cv K2]  D=3.96357946e+04 cand=3.96357946e+04
+PASS D2 the mixed channel is the only place V reaches four legs at once
+PASS E1 D homogeneous of degree 4 in the legs
+PASS E2 D linear in the coupling A
+PASS E3 D linear in Cv (v loop)
+PASS E4 D symmetric under permuting the four legs  24 permutations
+PASS E5 identity holds for a non-positive-definite Cu (combinatorial, not analytic)  D=-2.577861e+06 F=-2.577861e+06
+PASS F1 T is linear in each slot, additive and antisymmetric  |T|max=3.222e+00 N=3
+PASS F2 T(u,v)(x) = sum_{y,z} B_x(y,z) u(y) v(z), B_x = T(delta_y, delta_z)(x)  worst rel err 1.723e-15 over 81 points
+PASS F3 the reconstruction tracks the kernel (opposite Moyal phase)  recon=1.527785e-02-9.348688e-01j T_conj=1.527785e-02-9.348688e-01j T=-1.527785e-02+9.348688e-01j
+PASS G1 <V>_G = A sum_x tr(Cu K_x), and <V>_G is not zero  enumerated 3.9185498231e+01 vs A*sum tr(Cu Kx) 3.9185498231e+01, rel 1.81e-16
+PASS G2 the single disconnected class = <V>_G <O>_G  disc 6.2937402571e+03 vs <V><O> 6.2937402571e+03, rel 5.06e-15
+PASS G3 connected classes = 2A * the six two-subset formula  conn -2.8226759529e+03 vs 2A*S6 -2.8226759529e+03, rel 5.48e-15
+PASS G4 the subtraction removes exactly that class and nothing else  <VO> 3.4710643041e+03 minus <V><O> 6.2937402571e+03 = -2.8226759529e+03
+PASS G5 tooth: the three-partition reading is not the identity  conn -2.8226759529e+03 vs 2A*S3 -9.2382599063e+03, rel 6.94e-01
+PASS G6 the disconnected part is present and is not negligible  559872 connected, 52488 disconnected matchings; disc/<VO> = 1.8132
+PASS G7 tooth: of the three vertex self-pairings exactly one is nonzero  1 of 3
+PASS G8 tooth: C_uv != 0 breaks the <V>_G closed form and the six-subset identity  rel G1 5.15e-05, G3 9.59e-04; G2 stays exact by construction, rel 1.33e-14
+PASS G9 mixed channel: the connected classes = the four-term display  conn -2.5511609285e+03 vs display -2.5511609285e+03, rel 1.02e-14
+PASS G10 mixed channel: the same single disconnected class = <V>_G <O>_G  disc -1.7903755617e+03 vs <V><O> -1.7903755617e+03, rel 1.65e-15
+PASS G11 mixed channel: <O>_G is its single same-component pairing  <O> -4.5689748568e+01 vs Cu(f1,f2)Cv(g1,g2) -4.5689748568e+01; 248832 conn, 23328 disc
+ALL PASS (33/33)

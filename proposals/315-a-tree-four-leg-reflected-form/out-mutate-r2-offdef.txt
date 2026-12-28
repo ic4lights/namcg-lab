@@ -1,0 +1,7 @@
+CAUGHT  M1 coefficient 1 instead of 2   rel 5.000e-01
+CAUGHT  M2 coefficient 3 instead of 2   rel 5.000e-01
+CAUGHT  M3 three partitions instead of six two-subsets   rel 1.582e-01
+CAUGHT  M4 premise violated: C_uv != 0   rel 2.932e-03
+CAUGHT  M5 the review-r1 claim <V>_G = 0 (then D_c would be <V O>_G)   rel 2.889e-01
+CAUGHT  M6 <V>_G = A sum tr(Cu Kx) used with C_uv != 0   rel 4.846e-04
+MUTATIONS ALL CAUGHT (6/6)

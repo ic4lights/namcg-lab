@@ -11,7 +11,21 @@ generated_prev_post285: "2026-12-26 POST-285 pass (pathfinder; DIFF UPDATE cover
 generated_prev_post288: "2026-12-26 POST-288 pass (pathfinder; DIFF UPDATE covering integrations 200-202: 286 (ordinal 200, A, weight-free selection), 287 (201, B, normal-dependent boundary densities), 288 (202, A, FP/measure selection; 3(a) literal full scan, 30/30). Read: ledger ## 200-202; proposals/287-b-kref-normal-boundary/review-r3.md; proposals/288-a-fp-measure-selection/review-r2.md and review-r1.md (Pre-existing section); proposals/286-a-weight-free-selection/review-r2.md Scope; appH live L2302, L2345, L2412-2413, L2415, L2450, L4678-4680, L4995; ch17-agenda.tex L660-686; digest --check: DIGEST CURRENT (vacuous on a dirty tree). Previous frontier backed up to scratch/frontier-backup/frontier-20261226-1946.yaml. Advisory only; no label, status or priority touched; no mathematics originated."
 generated_prev_post294: "2026-12-27 POST-294 pass (pathfinder; DIFF UPDATE covering ledger ## 203-208: packages 289, 290 (batch), 291, 292, 293 (STRUCTURAL, author-approved D1+D2, integrated), 294 (STRUCTURAL, author-approved D6-a, integrated). Read: ledger ## 203-208 and the ## 293 block (L9655-9696); proposals/293-fund-selection-input/review-r2.md and proposals/294-fund-a-target-reconcile/review-r2.md Scope; live appH sec:status-A (live L12; A cut without a selected tuple L2599; Missing step L2655); ch17-agenda.tex L655-693 and the A criterion item L714-716; reports/graph/closure-audit-20261224.md; digest --check: DIGEST CURRENT (vacuous on a dirty tree). Previous frontier backed up to scratch/frontier-backup/frontier-20261227-0900.yaml. Advisory only; no label, status or priority touched; no mathematics originated."
 generated_prev_post296: "2026-12-27 POST-296 pass (pathfinder; DIFF UPDATE after integrations 209 (proposal 295, P_omega at first order) and 210 (proposal 296, H_S antisymmetry lemma and H_S' assumption); both r2 ACCEPT, MILESTONE none, Problem A OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL unchanged. Read: ledger ## 209 and ## 210 (index blocks L9698-9710 and the full entries), proposals/295-a-pomega-first-order/review- [superseded by POST-301]"
-generated: "2026-12-27 POST-302 END-OF-RUN DIFF UPDATE (pathfinder; after proposal 302 route (a) scoping, r3 ACCEPT, M5, AUTHOR-DECISION A-302-1/2/3, NOT integrated; Problem A OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL unchanged; plus SME pre-merge review reports/sme-local-gpu-20261227-2330.md). Read: proposals/302-a-route-a-dictionary-scoping/review-r3.md in full, proposal-r3 L25-35, the SME report in full; digest --check DIGEST STALE (head changed), not generated. Previous frontier backed up to scratch/frontier-backup/frontier-20261227-end.yaml. Advisory only; no label, status or priority touched; no mathematics originated."
+generated_prev_post302: "2026-12-27 POST-302 END-OF-RUN DIFF UPDATE (pathfinder; after proposal 302 route (a) scoping, r3 ACCEPT, M5, AUTHOR-DECISION A-302-1/2/3, NOT integrated; Problem A OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL unchanged; plus SME pre-merge review reports/sme-local-gpu-20261227-2330.md). Read: proposals/302-a-route-a-dictionary-scoping/review-r3.md in full, proposal-r3 L25-35, the SME report in full; digest --check DIGEST STALE (head changed), not generated. Previous frontier backed up to scratch/frontier-backup/frontier-20261227-end.yaml. Advisory only; no label, status or priority touched; no mathematics originated."
+generated: "2026-12-28 POST-315 DIFF UPDATE (pathfinder; advisory; covers integrations 223 (package 312, M3 correction + content lemma), 224 (package 313, non-formal continuum window at the constant block under one common proper-time cut-off) and 225 (package 314, one-loop four-point positivity sub-lemma + wording correction), plus package 315 in revision (ACCEPT WITH REQUIRED REVISIONS, NOT integrated) and the two author-gating records 311 (AWAITING AUTHOR) and 307 (STALLED). Read this pass, narrow ranges only: appH L11-22 (sec:status-A label L13; Status: OPEN / Priority: CRITICAL PATH for the matrix-derived label / Completion: PROGRAMME CONDITIONAL), appH L3244-3252 and L3286-3292 (the two These statements are for ... caveat clauses naming the cubic coupling to the connection fluctuations and the four-leg term of V as not treated), appH L3405-3432 (Missing step, routes (a) and (b)); ledger L9784-9833 (entries 307 STALLED, 308/220, 309/221, 310ab/222, 311 AWAITING AUTHOR, 223/312, 224/313, 225/314 and their Open avenues lines); frontier previous-state header and gap-A / chain-4 structure. NOT read (dispatch instruction): every proposals/315 proposal-*.md and review-*.md; the 315 facts are the gatekeeper-verified dispatch facts and are marked as such on each edge. scripts/make_digest.py --check printed DIGEST CURRENT (check only; vacuous on a permanently-dirty tree, so every appH pointer was re-read from live bytes). Previous frontier backed up to scratch/frontier-backup/frontier-20261228-pre315.yaml. Advisory only; no manuscript file touched; no status, priority or completion label altered; no proof content authored."
+post315_bookkeeping: "POST-315 DIFF UPDATE (2026-12-28; pathfinder; advisory). (1) INTEGRATED since the previous frontier state, all on Problem A route (b) sub-problem 2 and none of them closure: 223 (package 312, researcher, r1 ACCEPT, MILESTONE M3 correction, ledger L9814-9819) - the M3 correction replaced five appH clauses and ch02 that asserted eq:Smatrix / the microscopic theory is bosonic, and added the conditional content lemma: at the constant block only D=10 IKKT content (s=16) cancels the one-loop self-energy, delta^2 Gamma = (1/2) c0 T1 - 2 c2 T2 with c0 = D-2-s/2 and c2 = (s-16)/8, only (D,s) = (10,16) cancelling both. 224 (package 313, r2 ACCEPT after r1 ACCEPT WITH REQUIRED REVISIONS, ledger L9820-9826) - the non-formal continuum window at the constant block under one common proper-time cut-off t0: the one-loop cancellation of item 223 holds per proper time, transverse self-energy zero for every t; avenue list at ledger L9825. 225 (package 314, r2 ACCEPT, ledger L9827-9833) - one-loop four-point positivity sub-lemma plus a wording correction (the leg generator named as the SIMPLE bivector contraction Sigma_i^(p,a), weighted species trace (3/2)|Theta p|^4|a|^4); integrated at appH POST de01b9aa30a04c9910d97ea5278af3b7749d3a50 / 1,784,406 B, payload appH L3370-3404, Missing step now appH L3405; avenue list at ledger L9833. Problem A stays OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL (appH L15-17 read this pass); NO label touched by this pass. (2) IN REVISION, NOT INTEGRATED: package 315 (proposals/315-a-tree-four-leg-reflected-form; verdict ACCEPT WITH REQUIRED REVISIONS per the dispatch; the planner did NOT open its proposal or review). Recorded bounded reduction: the connected first-order four-point response of the commutator-squared vertex has NO irreducible four-leg term in the single-component channel; its four-leg content sits in the mixed channel. The gatekeeper judged the redirect only PARTLY warranted: item 225 avenue (1) survives, re-scoped. The hypothesis class of that reduction is NOT quoted here because the accepting review was not read (dispatch instruction); every edge carrying it says so explicitly. (3) CONFLATION TRAP, kept explicit: THE CONNECTION EXCHANGE (the cubic scalar-connection coupling, a tree-level object at order g^2, named as not treated at appH L3248 and L3289) and THE CONNECTION-FLUCTUATION QUARTIC TERM, delta(-Box) != 0 (item 225 avenue (3), ledger L9833) are DIFFERENT objects at DIFFERENT orders. A prior proposal conflated them. They are carried as two separate edges (A.route-b.conn-exchange-cubic-scalar-connection and A.route-b.conn-fluctuation-quartic-term-delta-Box-nonzero) and are never merged, re-ranked as one, or dispatched as one. (4) AUTHOR-GATING RECORDS ADDED to blocked_gaps: package 311 (S_matter field content, O1 vs O2; ledger L9807 AWAITING AUTHOR) and package 307 (STALLED on wording; a verbatim r4 snippet exists at ledger L9788). 312 content lemma and 315 physical applicability are PROGRAMME-CONDITIONAL on the 311 decision; item 224 avenues are recorded as gated on the 311 content decision and item 217 input (ii) (ledger L9825). (5) NOTHING DELETED; every prior edge, rank and note retained. Rank integers on the new A edges are local to this pass queue (precedent post294 / post296 / post302); the authoritative dispatch order is recommended_dispatch_post315."
+recommended_dispatch_post315:
+  note: "Advisory; the orchestrator and the author decide. N = 1 serial (concurrency cap 1). Order per the post-315 A ranking carried by the dispatch and reconciled against the ledger Open avenues lines at L9818, L9825 and L9833; ranking rules 1-2 re-derived from appH L3405-3432 (Missing step, routes (a)/(b)) and appH L15-17. All eight are Problem A edges, i.e. chain 4 only, so chain-4 disjointness from chain 3 (Problem B) is preserved."
+  next_1: {edge: A.route-b.conn-exchange-cubic-scalar-connection, chain: 4, problem: A, src: "appH L3248 and L3289 caveat clauses; dispatch relaxation 1", note: "NOT the connection-fluctuation quartic term (see A.route-b.conn-fluctuation-quartic-term-delta-Box-nonzero)"}
+  next_2: {edge: A.route-b.mixed-channel-form-sign, chain: 4, problem: A, src: "dispatch relaxation 2 (package 315 mixed-channel content)"}
+  next_3: {edge: A.route-b.identities-restricted-strict-time-zero-class-Ra, chain: 4, problem: A, src: "dispatch relaxation 3"}
+  next_4: {edge: A.route-b.u-channel-sign-bound-against-gaussian-four-point, chain: 4, problem: A, src: "dispatch relaxation 4"}
+  next_5: {edge: A.route-b.four-linear-Gamma4-two-Rpi-reflected-legs-g4, chain: 4, problem: A, src: "ledger L9833 item 225 Open avenues (2)"}
+  next_6: {edge: A.route-b.conn-fluctuation-quartic-term-delta-Box-nonzero, chain: 4, problem: A, src: "ledger L9833 item 225 Open avenues (3); DISTINCT from next_1"}
+  next_7: {edge: A.route-b.finite-N-common-regulator, chain: 4, problem: A, src: "ledger L9833 avenue (4); also L9825 avenue (2) and L9818 avenue (2)", note: "recorded as gated on the 311 content decision and item 217 input (ii) (ledger L9825)"}
+  next_8: {edge: A.route-b.rho-hermiticity-density-step-nogo-only, chain: 4, problem: A, src: "ledger L9833 avenue (5)", note: "no-go only; ranked last under rule 1"}
+  not_dispatchable: "Package 311 (O1 vs O2) needs the author; package 307 needs the author to authorise an r4 (ledger L9788). Neither is an autonomous dispatch."
+counts_note_post315: "POST-315 counts from the LIVE yaml.safe_load parse of this file after the write, identical filter applied to the pre-pass backup scratch/frontier-backup/frontier-20261228-pre315.yaml: pre 13 gaps / 12 chains / 43 blocked_gaps / 456 attack ids / 9 auxiliary-marked / 282 closable; post 13 / 12 / 45 / 465 / 9 / 291. RULE: closable = attack edges whose state first token is untried, attempted-open or attempted-partial, excluding edges carrying an auxiliary state marker (the post294 auxiliary-retired-D3 set). Delta: +9 attack ids minted on gap A (8 ranked relaxations + 1 record edge for the package-315 bounded reduction), +9 closable, +2 blocked_gaps (package 311 author gate, package 307 stalled). The historical post302 figure of 273 closable used a different filter and is not comparable. File-parse counts, not statuses; no edge deleted; no label touched."
 generated_prev_post301: "2026-12-27 POST-301 pass + A CLOSURE AUDIT (pathfinder; DIFF UPDATE after ledger ## 211-215 = proposals 297-301, all r2/r3 ACCEPT, MILESTONE none, Problem A OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL unchanged). Read: ledger ## 207-215, appH Problem A section L13-3090 incl. L2655-3059 in full, ch17 L370-400 and L640-735, review Scope/Open-avenue sections of 295-301. Audit: reports/graph/a-closure-audit-20261227.md. Previous frontier backed up to scratch/frontier-backup/frontier-20261227-pre-audit.yaml. Advisory only; no label, status or priority touched; no mathematics originated."
 post302_bookkeeping: "POST-302 DIFF UPDATE. (1) Proposal 302 (fundamentality, STRUCTURAL, route (a) dictionary scoping) r3 ACCEPT | M5 | AUTHOR-DECISION | PROGRESS improving; no payload, not integrated; bounded no-go/structural sharpenings, PROGRAMME-CONDITIONAL, nothing DERIVED (review-r3 Scope). (2) Recorded bounded edges: clause (K) four-coordinate same-type positive-mixture no-go (Results 3-6), Result 7/7c and Result 8, N1 negative (no core coupling of the vacuum point to Theta-bar; hypothesis class quoted on each edge). (3) Author decision gate: A-302-1 choose the matching clause of ass:dictionary (R1c constant-Theta-bar scaffold, R2 delta contraction, R0 keep core and record (K) negated; default until ruled R0; researcher recommends R1c with guard only if T1(0) returns the correct s, else R0); A-302-2 whether to add (Phi) to route (a) in the appH Missing step (L3062-3065); A-302-3 whether to add an A-E dependency note at ch17 L688-691 (recommendation: no text change). R1c couples A to D1. (4) New A edges: A.route-a.T1-0-sign-s (rank 1, decision-neutral), A.route-a.T1-operator-metric-off-constant-block (2), A.route-a.core-ebar-Thetabar-coupling-via-Phi (3, blocked-by author A-302-1/2), A.route-a.null-class-selection-mechanism (4). A.route-a-exits-of-kinetic-sign-no-go untried -> attempted-open (rank 6, umbrella). (5) SME leads (never evidence): classical-term reference / Frenkel-Hartnoll double-counting gates any area coefficient from the Gauss-law chain (author flag; A.centre.classical-term-reference-and-SUN-gauss-law stays blocked-by:author-flag); analytic n->1 identity for 211 (parked refinement A.O1-a.odd-moment-f-tau-n-to-1, not promoted); arXiv:2303.08012 kinetic-sign check (lead on T1(0) and the exits edge, unverified). (6) Parked first-order refinements stay parked. (7) Nothing deleted; labels untouched."
 recommended_dispatch_post302:
@@ -1310,6 +1324,10 @@ counts_note_prev_post111: '''POST-111 counts, by live parse of this file (reprod
 counts_note_prev_post109: 'POST-109 counts, by live parse of this file (reproducible rule, stated so a later pass can re-derive them): gaps = 13 (top-level `- gap:` entries between the `gaps:` and `chains:` keys); closable = 131 (attack edges whose `state` first token, after stripping quotes and inline comments, is `untried` or `attempted-open`; the six CORE.* advisory candidates and the CORR.* housekeeping edges carry other states and are excluded by that rule); chains = 11; blocked_gaps = 16; attack edges = 205 (all `- id:` entries between `gaps:` and `chains:`, plus the 6 CORE.* advisory candidates below the advisory block). This pass: 0 edges ADDED (review-185-r2 names no avenue that no existing edge already carries), 1 edge moved untried -> attempted-integrated (A.map.rank4-k0-specify-hquad, item 185), 1 edge re-ranked (A.map.rank4-k0-two-readings-from-fock, rank 4 -> 2, chain-4 head, on the granting review order), 0 deleted. The POST-108 note recorded 211 edges under a count that included the 6 CORE.* candidates counted differently; the two numbers are not comparable, which is why the parse rule is stated here.'
 counts_note_prev_post108: 'POST-108 counts, by live parse of this file (reproducible rule, stated so a later pass can re-derive them): gaps = 13 (top-level `- gap:` entries under the `gaps:` key); closable = 132 (attack edges whose `state` first token, after stripping quotes and inline comments, is `untried` or `attempted-open`; the six CORE.* advisory candidates carry a different state and are excluded by that rule); chains = 11; blocked_gaps = 16; attack edges = 211 (all `- id:` entries, including the 6 CORE.* advisory candidates and the CORR.* housekeeping edges). This pass: 5 edges ADDED (all named by review-183-r2), 2 edges moved untried/blocked -> attempted-integrated (item 183), 0 deleted. Previous pass recorded no re-derived counts in the header; the item-169 note counted 162 edges under a narrower parse rule, so those numbers are not comparable to these.'
 based_on:
+  ledger_post315: "reports/ledger.md L9784-9833 read in narrow ranges this pass: ## 307 STALLED (L9784-9789), ## 220 - 308 (L9790), ## 221 - 309 (L9796), ## 222 - 310ab (L9801), ## 311 AWAITING AUTHOR (L9807-9813), ## 223 - 312 (L9814-9819), ## 224 - 313 (L9820-9826), ## 225 - 314 (L9827-9833, EOF); the Open avenues lines at L9818, L9825 and L9833 are the src of five of the new edges."
+  appH_post315: "chapters/appH-microscopic-proofs.tex read in narrow ranges this pass: L11-22 (sec:status-A L13; Status: OPEN; Priority: CRITICAL PATH for the matrix-derived label; Completion: PROGRAMME CONDITIONAL), L3244-3252 and L3286-3292 (the two These statements are for ... clauses naming the cubic coupling to the connection fluctuations and the four-leg term of V as not treated), L3405-3432 (Missing step, routes (a) and (b)). No full chapters scan this pass; digest + targeted reads."
+  reviews_post315: "NONE READ. Per the dispatch instruction no proposals/315 proposal-*.md or review-*.md was opened; every package-315 fact on the new edges is a gatekeeper-verified dispatch fact and is labelled NOT QUOTED wherever a hypothesis class would have to come from the accepting review."
+  digest_post315: "scripts/make_digest.py --check printed DIGEST CURRENT (check only; NOT regenerated). Per the standing dirty-tree rule this is treated as vacuous for freshness and every pointer above was re-read from live bytes."
   ledger_post267: "reports/ledger.md ## 267 (L9360-EOF) read IN FULL: Item, SCAN, Error corrected, Correction, Verdict history, Integration pins, Bookkeeping, ROUTED OUTSIDE ITEMS R1-R8."
   reviews_post267: "proposals/267-ch06-first-law-remainder-order/review-r2.md read IN FULL (VERDICT: ACCEPT | MILESTONE: M3 | FLAGS: none | PROGRESS: improving | OPEN: 0/0); review-r1.md Findings F1-F6, Scope and Ranked follow-ups read."
   digest_post267: "scripts/make_digest.py --check printed DIGEST CURRENT (check only; not regenerated); every pointer re-read from the working tree."
@@ -5158,8 +5176,173 @@ gaps:
     rank_reason: "accepted bounded negative; relaxation named by the review (core coupling via (Phi)) is carried on A.route-a.core-ebar-Thetabar-coupling-via-Phi"
     minted_post302: "MINTED POST-302 from the cited review (src named per edge); the planner adds no method."
     lead_for_researcher: "-"
+  - id: A.route-b.conn-exchange-cubic-scalar-connection
+    rank_post315: 1
+    named_as: "appH L3248 and L3289 caveat clauses, read this pass: the constant-block two-scalar-component one-loop two-point statements do NOT treat the cubic coupling to the connection fluctuations (nor the four-leg term of V on the time-zero fields, the time-zero momenta, the higher chaoses). Named as a relaxation by the post-315 dispatch: the CONNECTION EXCHANGE, i.e. the cubic scalar-connection coupling, is now the only tree-level source at order g^2 that can give an irreducible four-leg term in the single-component channel."
+    requires_symbols:
+    - "the cubic scalar-connection coupling term of the matrix action"
+    - "the four-leg term it generates at order g^2 on time-zero fields"
+    available_from:
+    - "items 223 and 224 (appH, constant block, common proper-time cut-off t0): the one-loop self-energy cancellation and the non-formal continuum window"
+    - "item 225 (appH L3370-3404): the one-loop four-point positivity sub-lemma"
+    missing_inputs:
+    - "no upstream source supplies the cubic coupling contribution to the connected first-order four-point response in the single-component channel; package 315 removed the commutator-squared vertex from that role"
+    prior_attempts:
+    - {ref: proposals/315-a-tree-four-leg-reflected-form, verdict: "ACCEPT WITH REQUIRED REVISIONS (not integrated)", outcome: bounded, hypothesis_class: "NOT QUOTED - the planner did not open the review (dispatch instruction); per the dispatch the connected first-order four-point response of the commutator-squared vertex has no irreducible four-leg term in the single-component channel, its four-leg content sitting in the mixed channel"}
+    state: untried
+    rank: 1
+    closure_relevance: input
+    conflates_with: "NONE - this edge is the CUBIC (tree-level, order g^2) connection exchange and is a DIFFERENT object from A.route-b.conn-fluctuation-quartic-term-delta-Box-nonzero (quartic term, delta(-Box) != 0, item 225 avenue (3)). A prior proposal conflated the two; they are never merged or dispatched as one."
+    rank_reason: "rule 1 missing-step adjacency: it attacks the object the appH caveat clauses name as not treated and is the only remaining tree-level order-g^2 source for the single-component four-leg term; rule 4: it is the surviving re-scoped continuation of item 225 avenue (1) after 315"
+    minted_post315: "MINTED POST-315 from cited sources (appH L3248, L3289; dispatch ranking); the planner adds no method."
+    lead_for_researcher: "-"
+  - id: A.route-b.connected-first-order-four-point-commutator-squared-vertex
+    rank_post315: 9
+    named_as: "package 315 bounded reduction as routed by the 2026-12-28 dispatch: the connected first-order four-point response of the commutator-squared vertex has no irreducible four-leg term in the single-component channel; its four-leg content sits in the mixed channel; the gatekeeper judged the redirect only PARTLY warranted and item 225 avenue (1) survives, re-scoped."
+    requires_symbols:
+    - "the connected first-order four-point response of the commutator-squared vertex"
+    - "the mixed channel and the single-component channel of the four-point response"
+    available_from:
+    - "items 223-225 (appH constant-block one-loop results)"
+    missing_inputs:
+    - "the accepting review of package 315 was not opened by the planner, so the exact hypothesis class and the scope of the partly-warranted redirect are not recorded here"
+    prior_attempts:
+    - {ref: proposals/315-a-tree-four-leg-reflected-form, verdict: "ACCEPT WITH REQUIRED REVISIONS (in revision; NOT integrated)", outcome: bounded, hypothesis_class: "NOT QUOTED (review not opened)"}
+    state: attempted-open
+    rank: 9
+    closure_relevance: bounded-reduction-record
+    rank_reason: "record edge: preserves the attempt history of the package-315 reduction so it survives refreshes; NOT integrated and NOT closure; the dispatchable content is carried by relaxations 2-4 below"
+    minted_post315: "MINTED POST-315 from the dispatch facts; the planner adds no method and states no proof content."
+    lead_for_researcher: "-"
+  - id: A.route-b.mixed-channel-form-sign
+    rank_post315: 2
+    named_as: "the sign of the mixed-channel form, named by the post-315 dispatch as relaxation 2 after package 315 relocated the four-leg content of the connected first-order four-point response into the mixed channel."
+    requires_symbols:
+    - "the mixed-channel four-leg form produced by the commutator-squared vertex"
+    available_from:
+    - "A.route-b.connected-first-order-four-point-commutator-squared-vertex (the 315 reduction)"
+    missing_inputs:
+    - "no source determines the sign of the mixed-channel form"
+    prior_attempts:
+    - {ref: proposals/315-a-tree-four-leg-reflected-form, verdict: "ACCEPT WITH REQUIRED REVISIONS (not integrated)", outcome: bounded, hypothesis_class: "NOT QUOTED (review not opened)"}
+    state: untried
+    rank: 2
+    closure_relevance: input
+    conflates_with: "NONE - distinct from A.route-b.conn-exchange-cubic-scalar-connection (a different object at a different order)."
+    rank_reason: "rule 1: a direct consequence object of the 315 reduction on the same missing-step clause; rule 4: positive-aimed"
+    minted_post315: "MINTED POST-315 from the dispatch ranking; src marked as a dispatch fact, not a manuscript quotation."
+    lead_for_researcher: "-"
+  - id: A.route-b.identities-restricted-strict-time-zero-class-Ra
+    rank_post315: 3
+    named_as: "restriction of both package-315 identities to the strict time-zero class of R_a, named by the post-315 dispatch as relaxation 3; the appH caveat clauses at L3248 and L3289 name the time-zero fields as a restriction the constant-block statements do not treat."
+    requires_symbols:
+    - "the strict time-zero class of R_a"
+    - "both package-315 identities"
+    available_from:
+    - "A.route-b.connected-first-order-four-point-commutator-squared-vertex"
+    - "appH L3248 and L3289 (time-zero fields named as not treated)"
+    missing_inputs:
+    - "the restriction is not established by any source"
+    prior_attempts:
+    - {ref: proposals/315-a-tree-four-leg-reflected-form, verdict: "ACCEPT WITH REQUIRED REVISIONS (not integrated)", outcome: bounded, hypothesis_class: "NOT QUOTED (review not opened)"}
+    state: untried
+    rank: 3
+    closure_relevance: input
+    rank_reason: "rule 3 closeness: a restriction of identities already derived; no new object required"
+    minted_post315: "MINTED POST-315 from the dispatch ranking plus the appH caveat clauses read this pass."
+    lead_for_researcher: "-"
+  - id: A.route-b.u-channel-sign-bound-against-gaussian-four-point
+    rank_post315: 4
+    named_as: "the u-channel sign bound against the Gaussian four-point form, named by the post-315 dispatch as relaxation 4."
+    requires_symbols:
+    - "the u-channel of the four-point response"
+    - "the Gaussian four-point form"
+    available_from:
+    - "item 225 (appH L3370-3404) Gaussian and one-loop four-point data"
+    missing_inputs:
+    - "no source establishes the u-channel sign bound"
+    prior_attempts:
+    - {ref: proposals/315-a-tree-four-leg-reflected-form, verdict: "ACCEPT WITH REQUIRED REVISIONS (not integrated)", outcome: bounded, hypothesis_class: "NOT QUOTED (review not opened)"}
+    state: untried
+    rank: 4
+    closure_relevance: input
+    rank_reason: "rule 1: the same four-point object as the surviving item 225 avenue (1); rule 3: consumes material item 225 already derived"
+    minted_post315: "MINTED POST-315 from the dispatch ranking."
+    lead_for_researcher: "-"
+  - id: A.route-b.four-linear-Gamma4-two-Rpi-reflected-legs-g4
+    rank_post315: 5
+    named_as: "ledger L9833 (item 225 Open avenues, ranked) avenue (2), verbatim: four-linear form of Gamma^(4) with two R_pi-reflected legs at g^4 (Widder per-q)."
+    requires_symbols:
+    - "Gamma^(4) four-linear form"
+    - "two R_pi-reflected legs"
+    available_from:
+    - "item 225 (appH L3370-3404) and items 223-224 constant-block one-loop results"
+    missing_inputs:
+    - "the four-linear g^4 form with the R_pi reflection is not derived by any source"
+    prior_attempts:
+    - {ref: proposals/314-a-one-loop-four-point-positivity, verdict: "r2 ACCEPT (integrated as item 225)", outcome: accepted, hypothesis_class: "-"}
+    state: untried
+    rank: 5
+    closure_relevance: input
+    rank_reason: "rule 1: one hop from the surviving avenue; the ledger ranks it below avenue (1) and ahead of avenues (3)-(5)"
+    minted_post315: "MINTED POST-315 from ledger L9833 avenue (2)."
+    lead_for_researcher: "-"
+  - id: A.route-b.conn-fluctuation-quartic-term-delta-Box-nonzero
+    rank_post315: 6
+    named_as: "ledger L9833 (item 225 Open avenues, ranked) avenue (3), verbatim: connection-fluctuation quartic term (delta(-Box) != 0); the appH caveat clauses at L3248 and L3289 name the cubic coupling to the connection fluctuations and the four-leg term of V as not treated."
+    requires_symbols:
+    - "the connection-fluctuation quartic term of the effective action"
+    - "delta(-Box) != 0"
+    available_from:
+    - "items 223-225 constant-block one-loop results"
+    missing_inputs:
+    - "no source evaluates the connection-fluctuation quartic term"
+    prior_attempts:
+    - {ref: proposals/314-a-one-loop-four-point-positivity, verdict: "r2 ACCEPT (integrated as item 225)", outcome: accepted, hypothesis_class: "-"}
+    state: untried
+    rank: 6
+    closure_relevance: input
+    conflates_with: "NONE - this is the QUARTIC connection-fluctuation term (delta(-Box) != 0) and is a DIFFERENT object at a DIFFERENT order from A.route-b.conn-exchange-cubic-scalar-connection (the CUBIC / tree-level connection exchange at order g^2). A prior proposal conflated them; this edge is kept separate on purpose."
+    rank_reason: "ledger avenue (3); rule 1 satisfied (a named untested object on the same clause) but the ledger ranks it below avenues (1) and (2)"
+    minted_post315: "MINTED POST-315 from ledger L9833 avenue (3) plus appH L3248 / L3289."
+    lead_for_researcher: "-"
+  - id: A.route-b.finite-N-common-regulator
+    rank_post315: 7
+    named_as: "ledger L9833 avenue (4) finite-N common regulator; the same object appears at ledger L9825 avenue (2) (finite-N regularisation with a common regulator and controlled non-central error) and ledger L9818 avenue (2). The integrated item-224 window is non-formal precisely because the regulator is a common proper-time cut-off; item 225 avenue (4) repeats it."
+    requires_symbols:
+    - "a finite-N common regulator with a controlled non-central error"
+    available_from:
+    - "item 224 (common proper-time cut-off t0 at the constant block)"
+    missing_inputs:
+    - "no finite-N regulator with controlled non-central error exists in the sources; the ledger records the item-224 and item-225 avenues as gated on the 311 content decision and item 217 input (ii) (ledger L9825)"
+    prior_attempts:
+    - {ref: proposals/313-a-continuum-window-common-regulator, verdict: "r2 ACCEPT (integrated as item 224)", outcome: accepted, hypothesis_class: "-"}
+    state: untried
+    rank: 7
+    closure_relevance: input
+    rank_reason: "ledger avenue (4); it also appears on the 312 and 313 avenue lists, but the ledger records it as gated on the author-pending 311 content decision, so it ranks below the positive-aimed four-leg edges"
+    minted_post315: "MINTED POST-315 from ledger L9818 / L9825 / L9833."
+    lead_for_researcher: "-"
+  - id: A.route-b.rho-hermiticity-density-step-nogo-only
+    rank_post315: 8
+    named_as: "ledger L9833 avenue (5), verbatim: rho Hermiticity density step (no-go only). Item 225 R2 (ledger L9829) keeps the rho clause tightened to name item 219 paragraph (appH L3154-3199) and to state not a new property of rho, with guards forbidding the words reflection positive, Hermitian, sesquilinear and fails."
+    requires_symbols:
+    - "the rho density step of item 219 (appH L3154-3199)"
+    available_from:
+    - "item 219 paragraph (appH L3154-3199) as named by item 225 R2"
+    missing_inputs:
+    - "the Hermiticity density step is not established"
+    prior_attempts:
+    - {ref: proposals/314-a-one-loop-four-point-positivity, verdict: "r2 ACCEPT (integrated as item 225)", outcome: accepted, hypothesis_class: "-"}
+    state: untried
+    rank: 8
+    closure_relevance: no-go-only
+    rank_reason: "rule 1: its only possible outcome is a bounded no-go, so it ranks below every untried positive-aimed edge and below every improving positive-aimed attempt whatever its closeness; the ledger itself marks it no-go only"
+    minted_post315: "MINTED POST-315 from ledger L9833 avenue (5)."
+    lead_for_researcher: "-"
   post231_note: "POST-231 (items 231/232; NO integration ordinal; ledger ## 231 L7528-7601). ONE EDGE MINTED on this gap: A.coframe-identification-route-i (chain-4 head, rank 1) - review-r2 ranked relaxations item 1 / route (i), the Problem A coframe identification (appH L5151-5155; the operator-construction half already displayed at L5100-5151), the upstream gate for the F ass:emergent-op discharge on route (i) and for DERIVED status of any B/F derivation (ch17 L671-676); queued by the gatekeeper routing (review-r2 L140; ledger ## 231 Routing: attack the upstream gate before further F edges). Chain 4 UNPARKED for this single named edge (reconciliation on chain 4); the A Missing step itself remains unrouted (blocked_gaps A.identification-and-continuum untouched). The scout Task-4 directive is weighed with the F4 conflation caveat and is pointer-only. No label touched; Problem A stays OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL (appH L15-20 verbatim)."
   post234_note: "POST-234 (item 234; RECORD-ONLY; ledger ## 234 L7682-7690). COFRAME-GAP AVENUE STATUS, after the R1 consumption: R1 (matter-coupling alignment) EXHAUSTED WITHIN ITS CLASS (analysed-bounded-negative; no_gos_summary entry 234; the edge carries the full record); F2 (derived scale tie) NECESSARY BUT NOT SUFFICIENT, NOT a standalone next package (item-234 4.2 item 2: no constant-l rescaling makes the alignment residual an identity and no l(x) != 0 makes the defect vanish for generic background Theta); F3 (out-of-class mechanisms: Moyal corrections at the cutoff, fermionic/additional-scalar determinants, dynamical operator Theta) RECORDED-NOT-PROPOSED with acceptance constraints F3(i)-(iii) ((i) a bridge violating the displayed coordinate/internal grammar; (ii) a potential deformation evading the spectrum obstruction - within the invariant family that means selecting Theta itself, out of class; (iii) genuine cutoff dynamics beyond the displayed operator content); F4 (R4 wider-class mapping) RECORD-ONLY BOTTOM with acceptance criteria F3(i)-(iii); F1 (= D1.locked-frame-dictionary-independence, chain 7) the ONLY positive-aimed avenue, AUTHOR-PARKED and gated on the item-059 noncompact-SO(3,1) open point, rank risen per the derivation-first directive. PER THE DERIVATION-FIRST QUALIFICATION THE COFRAME GAP IS PARKABLE PENDING AN AUTHOR CHAIN-7 DECISION: every positive avenue on it is author-parked, gated behind the author, or recorded-not-proposed because its plausible outcome is the same bounded no-go in a further class; no autonomous dispatch can reopen it. The author decisions that would reopen positive-aimed coframe work: (a) unpark chain 7 / dispatch D1.locked-frame-dictionary-independence (F1), and/or (b) attack the item-059 noncompact-SO(3,1) open point. The A Missing step (modular identification, appH L2190-2197) remains untouched and unrouted (blocked_gaps A.identification-and-continuum stands; the grammar lemma SHARPENS item-233 upstream note: ass:dictionary assumed bridge cannot be repaired by any matter-sector coupling in the displayed grammar). Problem A stays OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL (labels not touched). Streak note (ledger ## 234 L7689): fourth consecutive record-only bounded negative (231, 232, 233, 234); no positive derivation among them; the only positive-aimed avenue remaining on the coframe gap is F1, author-parked."
+  post315_note: "POST-315 (2026-12-28). Integrations 223 (package 312: M3 bosonic-claim correction + content lemma, only D=10 IKKT content s=16 cancels the one-loop self-energy at the constant block), 224 (package 313: non-formal continuum window under one common proper-time cut-off) and 225 (package 314: one-loop four-point positivity sub-lemma + wording correction, appH payload L3370-3404) are recorded on the new A.route-b.* edges and in post315_bookkeeping; none of them is closure and none derives ass:dictionary. Package 315 is in revision (ACCEPT WITH REQUIRED REVISIONS, not integrated) and its bounded reduction removed the commutator-squared vertex as a single-component four-leg source. The eight ranked relaxations after 315 are minted as A.route-b.* edges (see recommended_dispatch_post315). THE CONFLATION TRAP IS RECORDED ON BOTH EDGES: the cubic connection exchange (appH L3248, L3289) and the connection-fluctuation quartic term with delta(-Box) != 0 (ledger L9833 avenue (3)) are different objects at different orders. The A Missing step (appH L3405-3432) is untouched and still has no routable edge; blocked_gaps A.identification-and-continuum stands. Problem A stays OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL (appH L15-17); no label touched."
 - gap: 'B: derive entanglement stationarity delta S_D = 0 for allowed fixed-volume variations from the microscopic dynamics, establish the area contribution and its relation to the emergent metric without presupposing it, and specify the map g^(0) -> g'
   post294_note: "POST-294 gating relations recorded (src): ch17 L690-693 (A derivation of B or F that still invokes Assumption dictionary is DERIVED only after Problem A is; the ch17 criterion item for B, L707-710, also requires no use of the dictionary); review-293-r2 avenue 1 (O1-a is the only branch compatible with B shared proper-time limit, L5298/L5309 as cited). New route-(b) edge B.route-b-constant-block-state-variations-only minted from review-294-r2 avenue 1; review-294-r2 further route-(b) ingredient: B regions off the Poisson chart. No B label touched."
   post285_note: "POST-285: item 285 (ordinal 199) integrated before 'Replica insertion identity' (appH L4814 paragraph 'Boundary terms of the reference modular Hamiltonian and the vacua of neighbouring backgrounds'): Lemma G dS_D = 1/2 Tr(h dGamma) (faithful finite-mode Gaussian, mean-independent); the first candidate of the L^2-defect paragraph is consistent with the published boundary terms under its local-expansion hypothesis; isotropic b_2 -> c -> c+b_2 or item-270 class; no new no-go; B stays OPEN. Ledger ## 199; review-285-r2."
@@ -13001,6 +13184,15 @@ chains:
   post70: 'POST-70 (items 142 ordinal 68 and 143 ordinal 69 integrated; appH sec:status-A L12-183: 142 paragraph L146-163, 143 paragraph L164-175, Missing step L176-183). A.map.rank4-weyl-pair-uniqueness consumed by 143 (attempted-open, rank 45, history). A.map.rank4-fluctuation-dictionary-test SKIPPED by the orchestrator per adversary-P 20261129-1605 A1/A2/A7 (tautological at quadratic order, class differs from ass:dictionary; not dead, rank 21, re-entry conditions on the edge). Dispatch queue, derivation-first and rule 2 (A is the upstream gate of the DERIVED status of B and F, ch17 L671-675): head A.map.rank4-dictionary-free-cut (1), A.map.rank4-commutative-bridge (2), A.map.rank4-alphan-selection (3), A.map.rank4-matrix-integral-selection (4); A.map.rank4-theta23-mod-family (5) and A.map.rank4-criterion-beyond-quadratic (6) flagged: plausible outcome only a statistic of a gauge class / the same classification in a wider class. All edit the same sec:status-A passage; one at a time. A.map.theta2-pullback-select stays blocked-by:author-direction. Coordinate A.map.rank4-dictionary-free-cut with chain-2 edge G.cut-pm (same cut object, different passage): dispatch one, merge before integration.'
   skipped_2026_11_28_post61: "A.map.theta2-pullback-select SKIPPED pending a defined input class (adversary-P F4/F5/F6; ledger decision 2026-11-28). Other chain-4 edges untouched."
   edges:
+  - A.route-b.conn-exchange-cubic-scalar-connection
+  - A.route-b.mixed-channel-form-sign
+  - A.route-b.identities-restricted-strict-time-zero-class-Ra
+  - A.route-b.u-channel-sign-bound-against-gaussian-four-point
+  - A.route-b.four-linear-Gamma4-two-Rpi-reflected-legs-g4
+  - A.route-b.conn-fluctuation-quartic-term-delta-Box-nonzero
+  - A.route-b.finite-N-common-regulator
+  - A.route-b.rho-hermiticity-density-step-nogo-only
+  - A.route-b.connected-first-order-four-point-commutator-squared-vertex
   - A.route-a.T1-0-sign-s
   - A.route-a.T1-operator-metric-off-constant-block
   - A.route-a.core-ebar-Thetabar-coupling-via-Phi
@@ -13327,6 +13519,7 @@ chains:
   - A.P-omega.cover-lift-prescription-Rb   # 7
   - A.nonconstant-background-joint-J-calculus-centre-gauge-invariance   # 8
   - A.O1-a.remainder-beyond-frozen-cone-front-face   # 9
+  post315_note: "POST-315 (2026-12-28): chain 4 (Problem A) keeps its dispatch slot; its head queue is replaced by the eight post-315 A.route-b.* relaxations in the order of recommended_dispatch_post315 (src: ledger L9818 / L9825 / L9833 avenue lists and the appH L3248 / L3289 caveat clauses). DISJOINTNESS: chain 4 stays Problem A only; chains 3 (Problem B) and 12 (corrections) touch different manuscript passages, so no two chains share a problem-ledger problem. THE CONFLATION TRAP: A.route-b.conn-exchange-cubic-scalar-connection (cubic, tree level, order g^2) and A.route-b.conn-fluctuation-quartic-term-delta-Box-nonzero (quartic, delta(-Box) != 0) must never be dispatched as one package. AUTHOR GATES: package 311 (S_matter content O1 vs O2, ledger L9807 AWAITING AUTHOR) and package 307 (STALLED on wording, r4 snippet at ledger L9788) are not autonomous dispatches; both are recorded in blocked_gaps. No status, priority or completion label was touched."
 - chain: 5
   post239_note: "POST-239 (item 239, ordinal 154; ledger ## 239 L7841-7909). THE F BAND STAYS STANDBY. A NEW SOURCE-NAMED AVENUE on this gap is recorded on the gap-F note and is NOT dispatchable and NOT minted: 'discharging ass:emergent-op (the map) - supplies T3 and completes the T2 area clause but NOT delta S_D = 0' (review-239-r1 Scope, Open bullet L52; review-239-r2 L40; ledger ## 239 Routing (2)). The manuscript places the discharge in Problem F (appH L2389-2392; appH L5258-5261 'the missing step of Problem F includes discharging Assumption ass:emergent-op, or replacing it by another derived ingredient'), the standing item-227 dependency record (frontier L3362) bounds what its success would give, and no source names a route past the accepted bounded results no_gos_summary 231 / 233 / 234 or past the author-parked positive continuation D1.locked-frame-dictionary-independence (chain 7). Item 239 touched no Problem-F passage; Problem F's own Missing step (appH L4731-4738 post-239) is unchanged; every F edge stays consumed-by-228/229/230/231 or blocked as recorded. ch17 L671-676 gating stands. Problem F remains OPEN / CRITICAL PATH / PROGRAMME-CONDITIONAL; no label touched."
   post240_note: "POST-240 (item 240, ordinal 155; ledger ## 240). THE F BAND STAYS STANDBY. The item-240 sources add one further CONNECTED reference to this gap and it is NOT dispatchable and NOT minted: review-240-r2 L50 avenue (2) records that the identification of the NAMCG doubling-gluing transmission data in non-equivariant directions closes the class scope at theory level and connects to the Problem F map, and avenue (4) records that the Problem F map gates B DERIVED status regardless of avenues (1)-(3). The standing Problem-F record is unchanged and re-verified live at post-240 numbering: Assumption ass:emergent-op is assumed not derived (appH L5325-5327 post-240; L5252-5254 pre-240); the missing step of Problem F includes discharging that assumption or replacing it by another derived ingredient (appH L5331-5334 post-240); the coframe identification is not derived (appH L5390-5394 post-240); and no source names a route past the accepted bounded results on this object (no_gos_summary 231 class C_B, 233 the route-(i) generic-Theta exclusion, 234 the matter-coupling alignment R1 exhausted within its class). Problem A remains WHOLLY AUTHOR-PARKED on the routable side (review-240-r2 L50 avenue (4); ledger ## 240 Routing (4)), so the item-234 standby re-derivation STANDS: attack the upstream gate (Problem A) before further F edges. DISJOINTNESS: any F-side package would touch appH sec:status-F (the L4792-5400 region at post-240 numbering) and is disjoint from the chain-3 Problem B passages by construction"
@@ -13550,6 +13743,14 @@ chains:
   problem: 'package-281 routed batch correction (appH Problem A/B passages and appG, ch16, appE, ch05, ch01, ch09); no status change'
   notes: "POST-281 (2026-12-26): ONE batch-correction chain for review-r4's routed list (ledger ## 195). EXCLUSIVE: it shares appH with chains 3, 4 and 11 and so is serialised (never concurrent; N = 1). Ordinal accounting: ordinal 195 was a literal full scan (5 gatekeeper passes, ledger ## 195); 196 is next; ordinal 197 owes a protocol-3(a) literal full scan, so the package at 197 should be light and this batch is the recommended 197 slot. Whether the 195 scan resets the 3(a) every-5th cadence is for the orchestrator and author (the 197 date is carried from the orchestrator instruction and the post-280 frontier). Author-only items m4 and the R7 H and G qualifiers are NOT in this chain (blocked_gaps). Merge at dispatch with the residual chain-11 appH tidies."
 blocked_gaps:
+  # POST-315 additions below: two author-gating records (package 311 S_matter content O1 vs O2, AWAITING AUTHOR; package 307 STALLED on wording).
+  # Neither is an attack edge and neither is dispatchable autonomously; both are records of author decisions the sources say are required.
+- gap: 'Problem A route (b) sub-problem 2 content gate: the S_matter field content, option O1 versus O2 (package 311; ledger L9807-9813 AWAITING AUTHOR; STRUCTURAL, author only; not integrated)'
+  blocked_by: 'AUTHOR decision O1 (keep S_matter explicitly unspecified) versus O2 (fix to D=10 IKKT content: traceless complex chiral-16, holomorphic bilinear, no Majorana condition, C=0; then whether the Presentation A core is the 10-matrix action or the six transverse matrices are part of S_matter); O2-MW excluded'
+  unblock_per_sources: 'ledger L9807-9813: the author decision is needed before the content question can be settled; the item-223 content lemma (only (D,s) = (10,16) cancels the one-loop self-energy) and package 315 physical applicability are PROGRAMME-CONDITIONAL on it (ledger ## 223 and ## 225); ledger L9825 records the item-224 and item-225 avenues as gated on the 311 content decision and item 217 input (ii). No autonomous unblock exists in the sources.'
+- gap: 'Problem A route (b) sub-problem 2 avenue h2 (package 307-a-quartic-slice-positivity; ledger L9784-9789 STALLED, not integrated)'
+  blocked_by: 'AUTHOR authorisation of an r4 (stalled_in_a_row = 1)'
+  unblock_per_sources: 'ledger L9788: review-r3 supplies a verbatim r4 snippet and an r4 consisting of that snippet only is concrete and needs no research; the AUTHOR may authorise r4 (round 4, within the base cap) or leave the item stalled. Lesson recorded at ledger L9789: do not state class-wide numerical envelopes of family-dependent, non-invariant ratios.'
 - gap: 'A.route-a.core-ebar-Thetabar-coupling-via-Phi (edge; review-302-r3 relaxation 2)'
   blocked_by: 'author decisions A-302-1 and A-302-2 (proposal 302 r3, M5, not integrated)'
   unblock_per_sources: 'review-302-r3 Author decisions: A-302-1 chooses the matching clause (R1c/R2/R0); A-302-2 decides whether (Phi) is added to route (a) at appH Missing step L3062-3065; T1(0) (sign s) should be in hand when the author rules. Under R1c, (Phi) also gates the O-unify_vac alignment. The shift symmetry at appH L7700 is the named constraint. Planner records only.'
