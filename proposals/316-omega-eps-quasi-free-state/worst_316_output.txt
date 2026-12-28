@@ -1,0 +1,21 @@
+d=1 n=  8 m= 2 eps=0.3  rel(C)=1.798e-15  rel(J)=1.798e-15  rel(<N>)=1.419e-13
+d=1 n= 12 m= 3 eps=0.7  rel(C)=2.526e-15  rel(J)=2.526e-15  rel(<N>)=6.975e-14
+d=1 n= 16 m= 3 eps=0.3  rel(C)=6.065e-15  rel(J)=6.065e-15  rel(<N>)=9.112e-14
+d=1 n= 32 m= 3 eps=0.3  rel(C)=5.125e-15  rel(J)=5.125e-15  rel(<N>)=3.439e-13
+d=1 n= 64 m= 6 eps=0.1  rel(C)=9.256e-15  rel(J)=9.256e-15  rel(<N>)=1.258e-12
+d=1 n= 64 m= 6 eps=0.3  rel(C)=7.919e-15  rel(J)=7.919e-15  rel(<N>)=1.307e-13
+d=1 n= 64 m= 6 eps=0.5  rel(C)=5.088e-14  rel(J)=5.088e-14  rel(<N>)=4.293e-14
+d=1 n= 64 m= 6 eps=1.0  rel(C)=1.270e-14  rel(J)=1.270e-14  rel(<N>)=1.370e-14
+d=2 n=  6 m= 1 eps=0.3  rel(C)=7.028e-15  rel(J)=7.028e-15  rel(<N>)=1.617e-13
+d=2 n=  6 m= 1 eps=0.5  rel(C)=4.849e-15  rel(J)=4.849e-15  rel(<N>)=5.583e-14
+d=2 n=  8 m= 1 eps=0.3  rel(C)=2.341e-14  rel(J)=2.341e-14  rel(<N>)=4.692e-14
+d=2 n= 12 m= 1 eps=0.3  rel(C)=3.759e-14  rel(J)=3.759e-14  rel(<N>)=6.671e-14
+d=3 n=  5 m= 1 eps=0.3  rel(C)=1.759e-14  rel(J)=1.759e-14  rel(<N>)=9.916e-14
+d=3 n=  5 m= 1 eps=0.4  rel(C)=2.358e-14  rel(J)=2.358e-14  rel(<N>)=3.784e-14
+d=3 n=  6 m= 1 eps=0.3  rel(C)=3.985e-14  rel(J)=3.985e-14  rel(<N>)=5.926e-14
+d=3 n=  8 m= 1 eps=0.3  rel(C)=7.433e-14  rel(J)=7.433e-14  rel(<N>)=6.720e-14
+
+worst  C_0 reduction  rel = 7.433e-14   at (d=3 n=8 m=1 eps=0.3)
+worst  J_0 reduction  rel = 7.433e-14   at (d=3 n=8 m=1 eps=0.3)
+worst  <N> = Shale    rel = 1.258e-12   at (d=1 n=64 m=6 eps=0.1)
+worst over all three identities: 1.258e-12  ->  accurate to 1e-11 or better

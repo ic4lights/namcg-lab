@@ -1,0 +1,60 @@
+PASS  P1 J0^2 = -1
+PASS  P1 J0 preserves sigma
+PASS  P1 g_0(u,v) = -sigma(u,J0 v)
+PASS  P1 C_0 positive definite
+PASS  P1 vacuum symplectic eigenvalues = 1   min=1 max=1
+PASS  P1 Xi antisymmetric (Xi=[T_w,1_R])
+PASS  P1 [Xi,1_R] = T_w on the crossing support
+PASS  P1 O orthogonal
+PASS  P1 O symplectic on K
+PASS  P2 C_eps = Om^T C_0 Om = diag(M^-1/2,M^1/2)  [d=1 n=8 m=2 eps=0.3]
+PASS  P2 J_eps = Om^T J_0 Om  [d=1 n=8]
+PASS  P2 d/d eps [e^-eps Xi C_0 e^eps Xi] = [C_0,Xi]  [d=1 n=8]
+PASS  P2 C_eps = Om^T C_0 Om = diag(M^-1/2,M^1/2)  [d=1 n=12 m=3 eps=0.7]
+PASS  P2 J_eps = Om^T J_0 Om  [d=1 n=12]
+PASS  P2 d/d eps [e^-eps Xi C_0 e^eps Xi] = [C_0,Xi]  [d=1 n=12]
+PASS  P2 C_eps = Om^T C_0 Om = diag(M^-1/2,M^1/2)  [d=2 n=6 m=1 eps=0.5]
+PASS  P2 J_eps = Om^T J_0 Om  [d=2 n=6]
+PASS  P2 d/d eps [e^-eps Xi C_0 e^eps Xi] = [C_0,Xi]  [d=2 n=6]
+PASS  P2 C_eps = Om^T C_0 Om = diag(M^-1/2,M^1/2)  [d=3 n=5 m=1 eps=0.4]
+PASS  P2 J_eps = Om^T J_0 Om  [d=3 n=5]
+PASS  P2 d/d eps [e^-eps Xi C_0 e^eps Xi] = [C_0,Xi]  [d=3 n=5]
+PASS  P3 beta = 0 when O = 1  [d=1]
+PASS  P3 beta = 0 when [O,D] = 0  [d=1]
+PASS  P3 beta first order = -1/2 [D^1/2,Xi] D^-1/2  [d=1 n=8]
+PASS  P3 beta = 0 when O = 1  [d=2]
+PASS  P3 beta = 0 when [O,D] = 0  [d=2]
+PASS  P3 beta first order = -1/2 [D^1/2,Xi] D^-1/2  [d=2 n=6]
+PASS  P3 beta = 0 when O = 1  [d=3]
+PASS  P3 beta = 0 when [O,D] = 0  [d=3]
+PASS  P3 beta first order = -1/2 [D^1/2,Xi] D^-1/2  [d=3 n=5]
+PASS  P4 <N> = Shale sum  [d=1 n=8 m=2 eps=0.3]   <N>=0.01530333048 Shale=0.01530333048 rel=1.4e-13
+PASS  P4 <N> = 0 for the undeformed state  [d=1 n=8]
+PASS  P4 <N> = Shale sum  [d=1 n=16 m=3 eps=0.3]   <N>=0.02543502086 Shale=0.02543502086 rel=9.1e-14
+PASS  P4 <N> = 0 for the undeformed state  [d=1 n=16]
+PASS  P4 <N> = Shale sum  [d=2 n=6 m=1 eps=0.3]   <N>=0.08024285083 Shale=0.08024285083 rel=1.6e-13
+PASS  P4 <N> = 0 for the undeformed state  [d=2 n=6]
+PASS  P4 <N> = Shale sum  [d=3 n=5 m=1 eps=0.3]   <N>=0.277672746 Shale=0.277672746 rel=9.9e-14
+PASS  P4 <N> = 0 for the undeformed state  [d=3 n=5]
+PASS  P5 wrong powers of D in beta [control]
+PASS  P5 beta_plus = 1/2(O + D^1/2 O D^-1/2), not -beta [control]
+PASS  P5 unweighted (plain Frobenius) Shale norm [control]
+PASS  P5 J_eps = Om J_0 Om^T (wrong order) [control]
+PASS  P5 no deformation in the covariance [control]
+PASS  P5 T_w 1_R without the commutator is not antisymmetric [control]
+PASS  P5 mean number with omega_k and 1/omega_k swapped [control]
+PASS  P5 beta does not vanish for O = 1 under the 'plus' mutation [control]
+--- Part 6: Shale sum under lattice refinement (physical box fixed,
+           physical separation |b| = 0.1 fixed, eps = 0.3) ---
+PASS  P6 Shale sum increases monotonically under refinement [d=1]   n=16:0.026228 n=32:0.038599 n=64:0.053786 n=128:0.071071 n=256:0.09067
+PASS  P6 monotonicity control (reversed list must not be increasing) [d=1] [control]
+PASS  P6 Shale sum grows by a factor > 2 over the range [d=1]   factor=3.46
+PASS  P6 Shale sum increases monotonically under refinement [d=2]   n=6:0.080243 n=8:0.13134 n=12:0.25046
+PASS  P6 monotonicity control (reversed list must not be increasing) [d=2] [control]
+PASS  P6 Shale sum grows by a factor > 2 over the range [d=2]   factor=3.12
+PASS  P6 Shale sum increases monotonically under refinement [d=3]   n=5:0.27767 n=6:0.48146 n=8:1.0507
+PASS  P6 monotonicity control (reversed list must not be increasing) [d=3] [control]
+PASS  P6 Shale sum grows by a factor > 2 over the range [d=3]   factor=3.78
+PASS  P6 Shale sum quadratic in eps (ratio 4 for eps 0.1 -> 0.2)   ratio=3.993
+
+56 checks, 0 failures

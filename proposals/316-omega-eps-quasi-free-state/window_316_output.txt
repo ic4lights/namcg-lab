@@ -1,0 +1,18 @@
+B = 0.100  eps = 0.30  d = 1  sharp 1_R (INSIDE the appH L2902 class)
+delta = fixed PHYSICAL window around the boundary; None = all crossing pairs
+
+--- weight restricted to all pairs ---
+  n= 32  m= 3  weighted pairs=   3  Shale=0.0385991  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  n= 64  m= 6  weighted pairs=   6  Shale=0.053786  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  n=128  m=13  weighted pairs=  13  Shale=0.0710711  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1.841   monotone increasing: True
+--- weight restricted to delta=0.020 ---
+  n= 32  m= 3  weighted pairs=   2  Shale=0.0301991  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  n= 64  m= 6  weighted pairs=   3  Shale=0.0405423  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  n=128  m=13  weighted pairs=   6  Shale=0.0559194  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1.852   monotone increasing: True
+--- weight restricted to delta=0.005 ---
+  n= 32  m= 3  weighted pairs=   0  Shale=4.05226e-29  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  n= 64  m= 6  weighted pairs=   1  Shale=0.0293246  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  n=128  m=13  weighted pairs=   2  Shale=0.0444934  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1097989531814472755158450176.000   monotone increasing: True

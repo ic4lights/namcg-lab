@@ -1,0 +1,28 @@
+B = 0.100  eps = 0.30  d = 1  (physical box 1, spacing 1/n)
+widths are PHYSICAL (ramp spans W*n sites)
+
+--- sharp ---
+  n= 32  m= 3  |b|=m/n=0.0938  sites-per-ramp=  0.0  Shale=0.0385991  [Xi,chi]-T_w rel=0  antisym=0.0e+00
+  n= 64  m= 6  |b|=m/n=0.0938  sites-per-ramp=  0.0  Shale=0.053786  [Xi,chi]-T_w rel=0  antisym=0.0e+00
+  n=128  m=13  |b|=m/n=0.1016  sites-per-ramp=  0.0  Shale=0.0710711  [Xi,chi]-T_w rel=0  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1.841   monotone increasing: True
+--- W=0.05 ---
+  n= 32  m= 3  |b|=m/n=0.0938  sites-per-ramp=  1.6  Shale=0.0248756  [Xi,chi]-T_w rel=0.375  antisym=0.0e+00
+  n= 64  m= 6  |b|=m/n=0.0938  sites-per-ramp=  3.2  Shale=0.0257584  [Xi,chi]-T_w rel=0.375  antisym=0.0e+00
+  n=128  m=13  |b|=m/n=0.1016  sites-per-ramp=  6.4  Shale=0.0285734  [Xi,chi]-T_w rel=0.375  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1.149   monotone increasing: True
+--- W=0.10 ---
+  n= 32  m= 3  |b|=m/n=0.0938  sites-per-ramp=  3.2  Shale=0.0097356  [Xi,chi]-T_w rel=0.462  antisym=0.0e+00
+  n= 64  m= 6  |b|=m/n=0.0938  sites-per-ramp=  6.4  Shale=0.012495  [Xi,chi]-T_w rel=0.4  antisym=0.0e+00
+  n=128  m=13  |b|=m/n=0.1016  sites-per-ramp= 12.8  Shale=0.0148699  [Xi,chi]-T_w rel=0.397  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1.527   monotone increasing: True
+--- W=0.20 ---
+  n= 32  m= 3  |b|=m/n=0.0938  sites-per-ramp=  6.4  Shale=0.000905195  [Xi,chi]-T_w rel=0.78  antisym=0.0e+00
+  n= 64  m= 6  |b|=m/n=0.0938  sites-per-ramp= 12.8  Shale=0.000944728  [Xi,chi]-T_w rel=0.78  antisym=0.0e+00
+  n=128  m=13  |b|=m/n=0.1016  sites-per-ramp= 25.6  Shale=0.0013419  [Xi,chi]-T_w rel=0.742  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1.482   monotone increasing: True
+
+--- prefactor reduction against sharp, at fixed physical width ---
+  n= 32 sharp=0.0385991   W=0.05: 0.0248756 (x1.552 smaller);  W=0.10: 0.0097356 (x3.965 smaller);  W=0.20: 0.000905195 (x42.642 smaller)
+  n= 64 sharp=0.053786   W=0.05: 0.0257584 (x2.088 smaller);  W=0.10: 0.012495 (x4.305 smaller);  W=0.20: 0.000944728 (x56.933 smaller)
+  n=128 sharp=0.0710711   W=0.05: 0.0285734 (x2.487 smaller);  W=0.10: 0.0148699 (x4.780 smaller);  W=0.20: 0.0013419 (x52.963 smaller)

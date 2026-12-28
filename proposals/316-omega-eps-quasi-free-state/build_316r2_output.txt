@@ -1,0 +1,46 @@
+escape-survival: identical command multiset (src LF vs payload CRLF)
+custom guards: CLEAN
+CTRL-FIRED M6-bare-beta-epsilon
+CTRL-FIRED M6-J-zero
+CTRL-FIRED M6-mathcal-H-minus
+CTRL-FIRED require:M5-finite-size
+CTRL-FIRED require:M5-no-continuum
+CTRL-FIRED require:M2-ranges-stated
+CTRL-FIRED require:M2-d23-one-site
+CTRL-FIRED require:M2-d1-half-site
+CTRL-FIRED require:m6-referent
+CTRL-FIRED require:scope-close
+CTRL-FIRED require:M4-no-divergence
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\beta_\epsilon
+PRE   95739b4894a77917ce6d6801e3b4afec0a6b314d44a96efc3f9014a81f028ff2  1788675 B
+m6 referent: 3rd preceding paragraph opens with (ii) \emph{Modes with \(b_2=0\).} Take \(q_1
+        (1st/2nd precede it: 'These are exact identities on line' / '(iii) \\emph{Modes with \\(b_2\\neq0\\')
+anchor PRE line 2932, 149 B, count 1: \paragraph{The points where \(b\) is tangent to \(\partial R\) in the first-order change o
+PRE   sha1 bffa15351cd70cd655228fd6c3235da0253a1972  1788675 B
+INS   sha1 f0713ac42a41bc7fc32a7475a8aa56e18964a05c  2318 B  CRLF=36
+POST  sha1 7a516e09104d0ae75df07af719e2f231865078a6  1790993 B
+anchor PRE line 2932, POST line 2968
+payload POST lines 2932-2967
+POST  sha256 ce9f1de3f16eb300d8cff3e19c570f5c9b7427b00c359aecbcdece05ef150386  1790993 B  delta +2318
+wrote scratch\appH_316r2_post.tex
+BUILD OK

@@ -1,0 +1,71 @@
+=== y=28.0 ===
+516
+L. Status of the Open Problems
+
+=== y=58.9 ===
+where γ′ = γ/2g2
+
+=== y=61.3 ===
+YM. Write Mγ = ϵΛTΛ + iγ′h for the matrix of this form on the
+contour; then (ϵ + iγ′)h = Mγ −2ϵℓℓT. Let γ ≤0 and ϵ ≥0, not both zero, and write
+ϵ + iγ′ = |ϵ + iγ′|eiφ with −π/2 ≤φ ≤0. Write h ∈−C0 as −T T diag(dµ)T with the
+arguments βµ of C0. By (ii) of the preceding paragraph at least eight of the βµ lie in
+(0, π/2), so Re(eiφh) has at least eight negative eigenvalues, while by the identity above
+
+=== y=138.7 ===
+it has at most one when Re Mγ is positive semidefinite. So h /∈−C0 persists. For fixed
+γ > 0 it fails. The contour A0 = eiπ/8X0, Ai = e−3πi/8Xi has h = −eiπ/4⊮∈−C0 and
+Re iSb = −SE, and its quadratic exponent has negative real part whenever γ′ > ϵ.
+
+=== y=185.2 ===
+(ii) Necessity at N = 2. At N = 2 the condition on Re M is necessary for absolute
+convergence. Suppose Re(aTMa) < 0 for a real a. Take the colour columns x1 = Ra′,
+x2 = z2/R and x3 = z3/R, with a′ in a small cone around a, |z2|, |z3| < 1 and
+R large. Then det G = R−2 det(ZThZ) with Z = (a′, z2, z3), Sb is bounded, and
+the regulator factor has modulus at least ecϵR2−C. Since det(ZThZ) is a nonzero
+polynomial, the modulus of the integrand of Iϵ[1] integrates to at least a constant times
+∫︁∞R−19ecϵR2
+
+=== y=276.3 ===
+dR = ∞. So at N = 2 every linear contour on which Iϵ[1] converges
+absolutely has Re M positive semidefinite, and the same argument applies to ΛTPΛ
+and to Mγ. By (i) its h is not in −C0, and if the contour is damped, h ∈C, then h ∈C0.
+The bounded no-go of (iii) of the preceding paragraph therefore covers every damped
+linear contour on which the regulated integrand is absolutely integrable, whatever path
+leads to it. In particular, no path along which Re iSb ≤0 while h leaves the closure
+of C ends on a contour with h ∈−C0 on which the regulated integrand is absolutely
+integrable. For N ≥3 the same holds for the contours on which the regulator factor is
+bounded by 1, the class used in the Stokes arguments above. Non-integrability outside
+that class is not shown for N ≥3.
+
+=== y=429.0 ===
+(iii) General positive definite regulators at N = 2. For a general positive def-
+inite P the inertia in (i) is not fixed.
+Take P = diag(1, 1, 1
+
+=== y=444.2 ===
+4, 1, . . . , 1) and Λ =
+diag(1, 1, 2, 1, . . . , 1)Λ′, where Λ′ has rows (0, 0, 1), (1, 0, 0) and (4i/5, 1, 0) in the first
+three indices and is the identity in the others. Then Re ΛTPΛ = diag( 9
+
+=== y=474.6 ===
+25, 1, 1, . . . , 1),
+while Re h = diag(−39
+
+=== y=489.7 ===
+25, 4, −1, 1, . . . , 1) has two negative eigenvalues. Whether such P
+admit contours with h ∈−C0 is not decided here. A statement about paths holds
+instead. At N = 2 and for h ∈C0, let ⟨Tr XαXβ⟩h be the ratio of the integrals over real
+X of (det G)4eiSb Tr XαXβ and of (det G)4eiSb; the denominator does not vanish by (iv)
+of the preceding paragraph. This ratio equals cEeiπ/4(h−1)αβ, with cE = ⟨Tr ˜A2
+
+=== y=550.4 ===
+0⟩E > 0.
+Both sides are holomorphic on C0, transform alike under real congruences, and agree
+at h = eiπ/4⊮. So they agree at every eiπ/4T TT, and by the identity theorem, as in (iv)
+of the preceding paragraph, everywhere on C0. On a contour with h ∈C0 this gives
+⟨Tr AµAν⟩= cEeiπ/4ηµν, which is the limit of the paragraph on the regulated Lorentzian
+integral. The integrand is even in h, so on a contour with h ∈−C0 the same ratio gives
+−cEeiπ/4ηµν. Now let Λ(τ), 0 ≤τ ≤1, be piecewise continuously differentiable, with
+Λ(0) real, Re iSb ≤0 on every contour of the path, Re Λ(τ)TPΛ(τ) positive definite
+

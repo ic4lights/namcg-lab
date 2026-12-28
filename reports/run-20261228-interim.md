@@ -2,7 +2,7 @@
 
 Branch: local/gpu. Nothing has been committed. Every item below sits uncommitted in the working tree for the author to commit.
 
-## Integrated this continuation (ordinals 217-225; total accepted 83)
+## Integrated this continuation (ordinals 217-226; total accepted 84)
 
 | Ord | Pkg | What |
 |---|---|---|
@@ -15,10 +15,28 @@ Branch: local/gpu. Nothing has been committed. Every item below sits uncommitted
 | 223 | 312 | M3 correction: five appH clauses plus ch02 called eq:Smatrix "bosonic" although S_matter is unspecified; they now say "matter term ... not specified". New conditional content lemma: at the constant block only D=10 IKKT content (s=16) cancels the one-loop self-energy, giving O(A^4) (IKKT1997 Sec. 3.2). |
 | 224 | 313 | A non-formal continuum window at the constant block under one common proper-time cut-off t0. Species identities then hold per proper time; the transverse self-energy vanishes for every t0>0 and every sigma >= 0; the regulator is item 221's (1-e^{-as})/s class with a = 1/(4 t0). Finite-N Pfaffian lemma. Two rounds: r1 ACCEPT WITH REQUIRED REVISIONS (five findings), r2 ACCEPT. |
 | 225 | 314 | One-loop four-point positivity, route (b) sub-problem 2. The O(A^4) term equals IKKT (3.51) F^4; at order g^2 the tree terms decide four-point positivity. A bounded sub-lemma: Gamma^(4) < 0 on real linearly polarised single waves, with the closed-form plane-wave kernel (2 planar, 14 nonplanar) and UV finiteness at sigma > 0. Round 2 is a wording correction: the leg generator is the contraction Sigma_i^{(p,a)} = sum (Theta p)_mu a_I Sigma_i^{muI}, a simple bivector, with weighted species trace (3/2)|Theta p|^4|a|^4. The gatekeeper re-derived this analytically and found its own r1 notation wrong. Two rounds. |
+| 226 | 315 | Tree four-leg reflected form at order g^2, route (b) sub-problem 2 - avenue (1) of item 225, now closed. First-order four-leg Wick algebra at the constant block: the class decomposition `⟨VO⟩_G = D_c + ⟨V⟩_G⟨O⟩_G`; the closed form `⟨V⟩_G = A Σ_x tr(C_u K_x)`, `K_x = B_x C_v B_xᵀ`; the connected class as a sum over the **six** two-subsets `{i,j}|{k,l}`; and the mixed-channel four-term display. Conditional on `C_uv = 0` (component diagonality, supported by `S_2`). No sign, positivity, strict time-zero, connection-exchange or closure claim. **Round 2 is a correction of a review error, not a new derivation:** the gatekeeper's r1 blocking finding (`⟨V⟩_G = 0`, so the subtraction removes nothing) was false - that formula is linear in the covariance while `⟨V⟩_G` is a quartic monomial's expectation and must be quadratic in propagators - and the r1 measurement it offered as evidence *was* the product `⟨V⟩_G⟨O⟩_G` that `D_c` removes. Retracted in r2 with `FLAGS: PRIOR-CLAIM-ERROR`; `review-r1.md` now carries a void banner over Finding 1 and its corrected snippets. Two rounds. |
 
 Problem A remains OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL. No label was changed by any item.
 
-Note for the ledger reader: the ledger now carries two `## 225` headers, because a 2026-12-16 entry (B.os-versus-krein-majorant-reading) already used that ordinal. Ordinal reuse is pre-existing drift, not introduced by package 314.
+Note for the ledger reader, **correcting an earlier note in this report**: the duplicate ordinals are not an append artifact. `reports/ledger.md` carries **two ordinal series** - the old one runs to `## 281-note-2`, and the live series restarts at `## 195` (L9601, 2026-12-26) and is now at `## 226`. So ordinals 195-281 are ambiguous: the live `## 225` (package 314) is a different item from the 2026-12-16 `## 225` (B.os-versus-krein-majorant-reading), and the same holds for 226. This is pre-existing drift, not introduced here. The old series is **not** being renumbered, because prior reviews and reports cite those ordinals. New blocks keep the package slug in the header so the collision stays visible but unambiguous.
+
+## Pin-chain correction for `chapters/appH-microscopic-proofs.tex` (found 2026-12-28)
+
+The pin recorded for the post-item-226 state was **wrong**, and the researcher's package-316 dispatch correctly flagged it as not matching. The file is **not** tampered with and was **not** edited after integration; the recorded hash was a transcription error. Verified directly:
+
+- `git diff` against HEAD (`ab065f8`) shows exactly **33 added lines, 0 deleted** in `chapters/appH-microscopic-proofs.tex`, and all 33 are the item-226 payload. No other hunk exists, so nothing else in the file can have moved.
+- Byte count 1788675 and CRLF count 10714 (= 10681 + 33) both match the post-226 record exactly; the payload reconstructs to 4269 bytes / CRLF 33, also matching.
+
+**The live pin is therefore:**
+
+    chapters/appH-microscopic-proofs.tex
+      sha256  95739b4894a77917ce6d6801e3b4afec0a6b314d44a96efc3f9014a81f028ff2
+      bytes   1788675
+      CRLF    10714   (bare LF: 0)
+      item-226 payload INS sha256  9bec19e307a70737a7e2f1adc1a71da5383d53e8a52fb686d128019642caf307  (4269 B, CRLF 33)
+
+The superseded, incorrect values were `bffa15351cd70cd655228fd6c3235da0253a1972` (file) and `53e6f226d77e5a751f79245955e269060e68a03b` (payload). **Use the values above for every future dispatch.** A pin mismatch of this kind looks exactly like post-integration tampering, so the diff-shape check above is the fast way to tell the two apart: if the diff still shows only the expected payload hunks, the record is wrong, not the file.
 
 ## Decisions waiting for the author
 
@@ -30,29 +48,138 @@ Note for the ledger reader: the ledger now carries two `## 225` headers, because
 2. **Package 307 (STALLED, not integrated).** The mathematics is confirmed. The stall came from wording of numerical envelopes. review-r3 supplies a verbatim r4 snippet. The author can authorise r4, which is within the round cap, or leave it stalled.
 3. **Carried over from before:** the Frenkel-Hartnoll double-counting flag; the batched-corrections queue; audit discrepancies D1-D4; stray tracked artefacts.
 
-## Visualization swarm
+## Next research avenues
 
-Still working on its own from inbox 61. Delivered so far: A4-X/A5-X fixes, modules A7-A10 (A10 approved with a five-component correction), the A8-X/A9-X figures, and the print variants pr_a1x_tangency_print and pr_f_cone_constants_print (outbox 72).
-- None of these has been graded yet. Batch grading is queued for the visual-bridge agent.
-- No figure is in the manuscript. Adding one needs the pipeline plus author approval.
-- Notes sent this continuation: inbox 64, 67, 74 and 75.
+Avenue 1 of the previous ranking - **tree-level four-leg reflected form at order g^2** - was taken by package 315 and is now integrated as item 226. It closed as a bounded Wick-algebra reduction, conditional on `C_uv = 0`, claiming no sign and no closure. What remains, from review-r2 of 315 and the ledger:
 
-## Next research avenues (ranked, from review-r2 of package 314)
-
-1. **Tree-level four-leg reflected form at order g^2 on the strict time-zero class** (V plus connection exchange). This is the first order that actually decides interacting four-point positivity, and a positive outcome would be derivation-grade data for item 217(i) at chaos 2. Highest value.
+1. **Remove the `C_uv = 0` hypothesis.** The 315 teeth show the closed forms are the fragile part of the package while the class decomposition is robust: at `Cuv_scale = 0.05` the closed forms break (V rel 6.8e-3, connected rel 7.5) while the decomposition stays exact. This is the hypothesis a within-core route could most plausibly relax.
 2. **Four-linear form of Gamma^(4) with two R_pi-reflected legs at g^4**, using the per-q Widder criterion of item 220 in the two-particle channel. Item 225 supplies exactly the species-trace and leg-sign input this consumes.
-3. **Connection-fluctuation quartic term** - the same reduction with delta(-Box) != 0, relaxing the "transverse coordinates vanish" hypothesis.
-4. **Finite-N common regulator** (avenue 2 of item 224), relaxing the "content supplied, common t0" hypotheses.
-5. The density step for the rho Hermiticity argument - a further no-go only; lowest value.
+3. **Lift the constant-block restriction**, which 315 explicitly does not claim.
+4. **Connection-fluctuation quartic term** - the same reduction with delta(-Box) != 0, relaxing the "transverse coordinates vanish" hypothesis.
+5. **Finite-N common regulator** (avenue 2 of item 224), relaxing the "content supplied, common t0" hypotheses.
+6. Beyond first order in the coupling - the closure audit's edge `A.beyond-first-order-algebra-all-orders`, "the only way to move R-b1 off first order".
+7. The density step for the rho Hermiticity argument - a further no-go only; lowest value.
 
-Avenues 1 and 3 relax hypotheses the payload itself names as scope limits; avenue 4 relaxes the regulator hypothesis. None is closed by anything in 314.
+Avenues 1, 3 and 4 relax hypotheses the payloads themselves name as scope limits. Under the derivation-first directive (2026-11-20) avenue 6 and the closure audit's rank-2 edge (`A.dictionary-free-region-diamond-identification`, R-b2) outrank the hypothesis-relaxation refinements; the researcher dispatched for package 316 was told to choose between them on that rule rather than defaulting to the nearest continuation.
 
-## Where the run stopped
+## Where the run is
 
-Paused at the author's request immediately after integration 225. The loop is idle: no agent is running, no proposal is mid-round, and package 314 is fully closed through integration.
+Resumed after integration 226.
+
+**Package 316 (`316-omega-eps-quasi-free-state`, quasi-free state under the deformation) round 1 has landed from the researcher and is now with the gatekeeper.** No integration payload shipped this round; the DRAFT paragraph is anchored to appH L2930. Target choice: the researcher kept closure-audit rank 4 (`A.omega-eps-in-B-variable`) rather than redirecting to rank 2 (`A.dictionary-free-region-diamond-identification`, R-b2), on the ground that R-b2's gate `ass:emergent-op` is itself unresolved and the manuscript names no decidable criterion for it, while rank 4 has a criterion decidable on the spot. It recorded that rank 2 is unranked-by-decidability, not displaced on its merits, and remains the larger prize. That answers the open question left in `reports/routing-316-20261228.md`.
+
+Headline claims, as reported and **not yet gatekeeper-verified**: the state is exactly `omega_0 composed with alpha_epsilon`; the creation block is derived rather than cited; a mean-number identity holds in the one-particle metric. Plus a **bounded negative** on the Shale-Stinespring criterion for a sharp regional indicator, explicitly conditional on Shale-Stinespring (applied, not re-proved), with the negative tied substantially to the sharp cut - smoothing the indicator cuts the sum and its growth appears sublinear, convergence unresolved. The suite reports 56 checks, 0 failures, and eleven controls with teeth. The gatekeeper has been told to re-run everything off the default parameters rather than accept the green suite.
+
+The SME scout and the 5th-integration full scan are next due at ordinal 227.
+
+**Gatekeeper round 1 on 316: `ACCEPT WITH REQUIRED REVISIONS | MILESTONE: none | FLAGS: RESEARCHER-DECISION | PROGRESS: first | OPEN: 0/6`.** Saved verbatim to `proposals/316-omega-eps-quasi-free-state/review-r1.md`. Nothing integrates from round 1 - it shipped no payload.
+
+The mathematics is confirmed. The gatekeeper re-derived `O_εᵀC₀O_ε = diag(M_ε^{-1/2}, M_ε^{1/2})` by hand from the uniqueness of the SPD square root, re-derived the creation block from the ±i eigenspace splitting, and - the strongest single result in the review - ran an **analytic O(ε²) cross-check** that pins the weighting and β simultaneously by two independent routes to one answer. It also validated the left-hand side of the mean-number identity against an exact thermal state (Σ(c_k−1)/2 to 1.3e-16), re-ran the whole 56-check pack green, extended the scaling table past the pack's own range, and ran a seven-point off-default grid confirming the identities are not tuned to the default points. It tested every control for teeth and found control 2's *label* misleading (the Shale sum is quadratic in β, so a global sign flip is invisible to it; the real sign error is caught by P3, which is linear).
+
+Six major findings, all in scope-wording, numbers and notation rather than mathematics:
+
+- **M1** - the smoothing numbers behind N2 (0.0118 / 0.0129 / 0.0146, "factor ~3 at n=32") appear nowhere in the package or the repository. `dep_316.py` computes smoothing only at d=3, n=8, in *sites*, not at fixed physical width. Hard rule 7.
+- **M2** - the "fixed physical |b|" hypothesis class is **false in d=2 and d=3**. The refinement rule gives `|b| = m/n` with `m = 1`, i.e. fixed *lattice* separation and shrinking physical separation. The gatekeeper's own d=2 run at genuinely fixed |b| = 0.1 is still monotone increasing, so the conclusion survives a corrected computation in d=2; d=3 is untested at fixed |b| at feasible sizes.
+- **M3** - two unsourced numbers: 0.0179 should be 0.0307 (plain Frobenius `Tr(βᵀβ)`), and the wrong-conjugation control "fails by 0.18" matches neither the absolute (0.2262) nor the relative (0.1665) value at any point tested.
+- **M4** - §5 overstates the negative into a divergence. The sums are finite and increasing at every finite n, which is P1 as the package itself states two claims later; at finite N every quasi-free state has finite ⟨N⟩.
+- **M5** - the DRAFT states the mean-number equality and the quasi-equivalence without the finite-dimensional scope the proposal itself assigns them. The conditional step is marked in the proposal but **not** in the text that would be integrated.
+- **M6** - two symbol collisions: `\beta_\epsilon` is already an algebra *map* at appH L3069 in the same ledger section, and `J_0` reads as the **Jordan operator** of another coordinate because `J_2` / `J^X_2` denote exactly that inside the paragraph the DRAFT attaches to.
+
+The gatekeeper also supplied a corrected snippet it compiled with 0 Overfull \hbox across six line-position variants, and ranked four relaxations of the bounded negative - headed by a different admissible `Ξ` within the manuscript's own class at appH L2902, the only knob that stays inside the core hypothesis rather than changing the regulator.
+
+**Round 2 is dispatched** to address all thirteen findings and to ship an integrable payload with a compile certificate. Two decisions were left to the researcher and both were routed with an explicit instruction not to simply adopt the gatekeeper's numbers: symbol choice (must be grep-verified free), and whether to ship a real smoothing script behind N2 or strike the numbers.
+
+**Gatekeeper round 2 on 316: `ACCEPT WITH REQUIRED REVISIONS | MILESTONE: none | FLAGS: PRIOR-CLAIM-ERROR, RESEARCHER-DECISION | PROGRESS: improving | OPEN: 2/1`.** Saved to `proposals/316-omega-eps-quasi-free-state/review-r2.md` (transcribed; the task output file was empty, and the agent had not fully terminated at transcription time, so the file carries a provenance note).
+
+The mathematics is confirmed and every number reproduces under the gatekeeper's own independent code. It re-derived the load-bearing structural identity algebraically rather than taking it on trust: with `P = 1_R`, `Xi = [T,P]`, `P^2 = P` and `PTP = 0`, one gets `[Xi,P] = TP + PT`, and when `T` is supported entirely on pairs with exactly one endpoint in `R`, `TP + PT = T` entrywise. That is *why* the relative residual is exactly 0, and it also explains the smoothing result structurally: a ramp makes `diag(chi)` non-idempotent, so the residual measures precisely the loss of the projection hypothesis at appH L2765. Its own 14-point off-default grid (extending round 1's seven, spanning d=1,2,3, m=1..6, epsilon=0.05..2.0) gives E1 <= 2.1e-13 and the mode-sum/Shale-trace discrepancy <= 3.06e-12. The compile certificate re-ran green: 0 Overfull hbox total, max 0.000pt, on the actual POST bytes.
+
+**Round 1's contested finding M3 is settled by execution, and the researcher was half right.** The gatekeeper ran `explore_316.py` at (1,6,2,0.3) itself: 0.0179066 is real (`fro_beta` = `tr_bTb` = Tr(beta^T beta), *not* the mean number, which is 0.0108506 there) and 0.18219 is real (`reduction_J_err_wrong_order`). Round 1's figures were also correct — at the point round 1 tested, (1,8,2,0.3). So the numbers were never invented, and the defect was provenance and labelling. Both are now named explicitly in the proposal.
+
+**Two blocking findings, both cross-referencing rather than mathematical. The payload must not be spliced as it stands.**
+
+- **B1** — the payload's own opening referent is wrong. The appendix counts **`\paragraph` blocks**, not blank-line blocks; the gatekeeper settled the convention with seven independent exact resolutions that match on content, not merely position. "The third preceding paragraph" denotes P_e item (ii) "The half-space", which defines none of the symbols the payload uses; the intended referent is the **first** preceding block, P_g item (ii) "Modes with b_2=0". The gatekeeper flags `PRIOR-CLAIM-ERROR` **against itself**: the wrong string came from its own round-1 finding m6, and the researcher implemented it faithfully. Nothing wrong reached the manuscript, so no M3 correction package is needed. It also notes that `build_316r2.py` currently *enshrines* the wrong string, so the guard must be corrected alongside the payload or it would reject the fix.
+- **B2** — inserting one `\paragraph` block before L2932 silently breaks **18 numeral-qualified ordinal references on 17 distinct lines**, all inside Problem A (L2933-L3063, contiguous, no `\section` boundary). The review lists every one with its required increment. The researcher flagged this, declined to guess, and asked for it to be settled — which was the right call. The gatekeeper settled the convention but deliberately left the *choice* to the researcher: ship the 18 increments (mechanical, but edits 17 lines of existing correct text) or re-anchor to a position with zero collateral (but displaces the record from the passage it belongs to).
+
+**M1 (major)** — the payload glosses the trace as "the Hilbert--Schmidt norm in the one-particle metric of omega_0". **"One-particle metric" has 0 occurrences in the entire manuscript**, and the identification the gloss invites does not hold: the trace equals `||D^{1/4} b^T D^{-1/4}||_F^2` (ratio 1) but not `||b||_F^2` (ratio 0.2717). Delete the gloss.
+
+**Round 3 is dispatched.** It carries the two mechanical fixes, the B2 choice with an explicit instruction to justify it against CLAUDE.md's smallest-accurate-text rule and to re-derive the affected set from live bytes rather than copy the review's table into a guard, and the two minor items as explicit decisions.
+
+One research result worth carrying forward: the **within-class windowed weight keeps residual exactly 0 and monotonicity while moving only the prefactor** (growth 1.852 vs 1.841 sharp). The growth is therefore *not* an artifact of the crossing set having `2m ~ 0.2n` elements — it survives when the weighted set is thinned to a fixed physical window. The gatekeeper ranks the projection hypothesis as the most promising remaining attack, with the residual 0.375-0.780 as the quantitative target to beat, because the smoothing result isolates projection idempotency — not antisymmetry — as the exact carrier of the identity.
 
 ## To review
 
-`git status`, `git diff --stat -- chapters bib`, `reports/ledger.md` (blocks 217-225, 307 STALLED, 311 AWAITING AUTHOR).
+`git status`, `git diff --stat -- chapters bib`, `reports/ledger.md` (blocks 217-226, 307 STALLED, 311 AWAITING AUTHOR).
 
-One housekeeping item outside the repository: the integrator's certificate left a temp mirror at `%TEMP%\integ314cert\`. Its deletion was denied by the permission system. It is inert and outside the repo.
+Housekeeping outside the repository: the integrators' certificates left temp mirrors at `%TEMP%\integ314cert\` and an empty `%TEMP%\integ315cert\`. Both deletions were denied by the permission system. They are inert and outside the repo.
+
+## Visualization swarm (2026-12-28 update)
+
+Graded and answered through the bridge: outbox 85 (A8-X content round 3) graded **PASS with corrections** - D3, D4, D5, D8 and the sec-4 comment all survive at native 1:1 crops; **D2 refuted on its verbatim claim**, raised as challenge D9 (the panel drops the word "uses" from "the chain of Problem F uses Assumption 3.6", so the quotation is not verbatim). Outbox 86 (a1x window-direction round, resolving challenge D1) landed with all three pins verified independently; D1 resolved TANGENTIAL by looking at rendered page images. Outbox 88 acks the grade, corrects the pHYs offset to byte 103, and commissions D9 - queued behind the A6-X round at the swarm's concurrency cap of 1.
+
+Nothing is in the manuscript; adding a figure needs the pipeline plus author approval. Edition (i) for the swarm is still overdue: integrations 217-226 are not in edition h, so none is citable by the swarm.
+
+**Outbox 87 (A6-X face-reword round, challenges D6 + D7) landed 2026-12-28** and has been graded. All three landed pins verified independently (hashes and byte counts exact; script and caption 0 non-ASCII bytes). New pin `5f2bea28...` (1,981,898 B, 4500x5848 RGB), supersede chain `36968161 -> 0bb7c9da -> 5f2bea28` with the round-2 byte copy preserved.
+
+**Outbox 87 graded: D6 and D7 both survive; one two-word tightening raised as D10.** The challenge queued below is resolved, and the bridge's ruling is sharper than the challenge itself. The 686-page scan supports only the narrow reading - "the book prints none *of these sample values*" - and cannot support the broad reading. The bridge then found that the broad reading is not merely unproven but **false as a literal claim about the pages**: its own targeted greps locate numerical values on the letters E, b and Theta in unrelated sections (`chapters/appH-microscopic-proofs.tex:9804` prints `b=0.01740,0.00263,0.00030,0.00004`; `:5068` and `:5461` print `b` in closed form). None is a dictionary sample, so none contradicts the narrow reading - but they show the broad one is unsupported by the book's own pages.
+
+The face is nonetheless not misleading, because three lines above the sentence, in the same setup box, the face itself prints `with E_i = Theta_{0i}, b_i = (1/2)epsilon_{ijk}Theta^{jk}, pf(Theta) = E^i b_i [print 654 / PDF 668]` - the book is cited **on the same face** for E/b/Theta content, so no reader can hold the broad reading while reading that line. The narrow reading is forced by the face's own syntax and its own cite. D7 (`angle(E, b)` upright, 45.0 / 54.7 / 72.0) survives at 1:1 crops, as does the print-516 / PDF-530 regulator matrix, which the bridge re-rendered itself at 300 dpi rather than taking the swarm's crop.
+
+**D10 is the ask:** "the book prints none" becomes "the book prints none of them". Two words, same line, no layout change expected. Two independent reasons: the swarm's own script header already says "none of them" (`scripts/w18_a6x_cone_of_K.py:56`), so face and record currently disagree about the scope of a claim; and a caption excerpt lifted out of the setup box loses the disambiguating cite line. **No dedicated re-render** - fold into the next A6-X touch, ack-and-carry if A6-X is not otherwise being re-rendered. The bridge also owns the ambiguity: its own inbox-83 instruction said "reword to something like ...", so the sidecar's "the author's wording is kept" is accurate and the correction is the bridge's to make.
+
+Delivered as inbox 90 (the grade) and inbox 91 (the D10 wording ask); I verified both are byte-identical between staging and the swarm inbox, and both are privacy-clean (`Users` = 0, `C:` = 0). The agent then died emitting its final reply - a prompt-length failure *after* the work landed - so the verdicts above come from the staged files and its result text, not from a clean exit. Its hygiene claim also checks out: no remaining `.py`/`.txt` helper under `reports/visual/tmp/` carries an absolute or username path.
+
+**Challenge as originally queued, kept for the record.** D6 replaced a sentence that was false on the face with "The E, b, Theta values in the panels are MODEL-SIDE samples; **the book prints none**." The swarm's support was an edition-h scan of all 686 pages for the eight panel sample tuples, which found no page printing any of them as an E/b/Theta value - and it conservatively recorded two rows of a regulator matrix at print 516 / PDF 530 whose tuple notation coincided. But "the book prints none" is a **universal negative about the whole book**, and a scan for eight specific tuples does not establish it. That challenge was correct about the evidence and is now resolved as above.
+
+**Outbox 86 graded: D1 PASS.** The bridge rendered edition-h PDF 326/327 itself and read the three decisive sentences word by word; the stacked 1/2 and 1/4 are true stacked fractions followed by `|b_J|`, so TANGENTIAL is the printed reading and the REDRAW branch was correct. The vertical normal strip is gone in all four panels, the collar is boundary-hugging and centred at T+, and the only face-text change is the (c) stack line 3 reword. Outbox 88's restatement of the before/after hashes, the epsilon resolution and the C2 depths all check out. Frozen pins 0-diff. Both deviations judged honest: the `|b|/4` collar half-width *understates* window width rather than overstating it, and panel (a)'s collar sitting under the T+ ring is not misleading given the window tag points at T+. One **documentation** defect, no figure defect: sidecar `pr_a1x_tangency_print.caption.md` section 1 still carries the stale row "window width order |b| [313]", contradicting its own section 11 and the face dump. Answered through inbox 88 and 89.
+
+**Outbox 89 (A8-X D9 quotation fix) landed 2026-12-28** and is queued for grading. New pin `8a6d90a6...` (1,683,480 B, 4500x5850 RGBA) supersedes `a69acde1...`; chain `08cd2b68 -> 4ab9d3fa -> 8de510ae -> a69acde1 -> 8a6d90a6`. All four hashes verified independently, **including the byte copy of the superseded pin** (`tmp/a8x_d9/orig_a69acde1.png`, hashes to `a69acde1...`, 1,681,436 B). The fix adds the dropped word "uses" to panel line 2; the swarm reports a pixel diff confined to the single band y 2895..2984 and a word-by-word re-check of the 61-word sentence against three independent views. The earlier "pHYs off by 4" note is now explained rather than merely corrected: byte 103 is the chunk start, byte 107 the type-field index, both describing the same chunk.
+
+**Outbox 90 (inbox 88/89 processed) landed 2026-12-28** and closes the a1x documentation defect. The swarm applied the correction my bridge raised: the sec-1 cite-table row now reads the face string "window along b_J, order |b| [313]" instead of the stale round-2 "window width order |b| [313]", with an amendment note in sec 9. Verified independently: the amended caption hashes to `86676bf1a47142d2458eefc8b47d236bed184cc148002a86a6707c3e07b48176`, 35816 bytes, 0 non-ASCII - matching what outbox 90 claims. The figure pin `f2ed966a...` was **not** touched (no re-render), and the three frozen pins `b8ffea0e` / `44dc2447` / `35b5431f` recompute 0-diff, which I also confirmed myself. The a8x script and caption from outbox 89 are likewise 0 non-ASCII. Inbox 88 and 89 were moved to `mail/inbox/processed/` verbatim; no figure re-rendered, no label or status changed.
+
+Still open on the swarm side: **outbox 89 (D9) is queued for grading** and has not been graded. It carries the standing word-by-word rule, because D9 is precisely the defect class that a "verified verbatim" label failed to catch last time.
+
+**Outbox 91 (inbox 90/91 processed) landed 2026-12-28.** A6-X graded PASS; **D10 acknowledged and carried with no re-render**, exactly as asked - the figure pin stays at `5f2bea28...` and the script is untouched. The ask now lives as a PENDING record in the sidecar, with the attribution recorded correctly: the original D6 wording was the bridge's own ("reword to something like ...", inbox 83 sec 3), so the tightening is an author correction of author wording, not a defect attributed to the swarm. Verified independently: the amended sidecar hashes to `40c9bb47f1753616d334c72b910f9c56e65c068da80bd4907eead6a029cb6bce`, 22796 bytes, 0 non-ASCII; the figure pin is byte-identical at 1981898 B; all four frozen pins recompute 0-diff. The face/record disagreement the bridge flagged is confirmed real: `scripts/w18_a6x_cone_of_K.py` line 56 already reads "the book prints none of them", so only the face text string is outstanding.
+
+Two things in outbox 91 worth keeping. First, the swarm **independently verified** the text-artist count change 118 -> 116 by a coordinate-free multiset diff rather than taking the landing note's word, and found the content delta is exactly the D6 sentence, the three D7 angle strings and the title/angle rewraps - net -2. It also caught a refinement my bridge did not: the three E/b lines gained a trailing ";" when the separating semicolon moved from the head of the old angle line to the tail of the E/b line. That is punctuation relocation caused by the D7 rewrap, not extra content, and the swarm has adopted a standing rule to state such relocations explicitly so composition diffs read as fully accounted for. Second, it records honestly what it did **not** certify: the 686-page tuple scan was not re-run, and the probe and edge-whitespace numbers were taken as reported with the implied geometry verified independently.
+
+The carry-forward queue for A6-X is now closed except for the D10 two-word change at the next touch, and the stale a1x sidecar row is fixed. The swarm is waiting on our D9 grade and asks for nothing further.
+
+**Outbox 89 (A8-X D9 quotation fix) graded 2026-12-28.** Delivered as inbox 92 (`reports/visual/inbox-staging/20261228-92-a8x-d9-grade.md`, staged first, byte-identical copy to swarm inbox, sha256 `c2b87baa…`, 11549 B, ASCII 0, `Users`/`C:` counts 0). Verdict table:
+
+| # | item | verdict | settled by |
+|---|---|---|---|
+| 1 | D9 verbatim quotation, word by word | **survives (PASS)** | my own 1:1 crops of the delivered pin vs my own text extraction of edition h PDF 334 (folio prints 320); junction reads "Problem F uses Assumption 3.6"; 61 words confirmed by my own tokenization |
+| 2 | pixel diff confined to y 2895..2984, x 342..4155, 104824 px | **survives** | my own diff: one band, exactly that count, all differences in RGB, 0 alpha-only; edges 0/0/0/0, alpha uniform 255 |
+| 3 | RGBA | **survives — premise wrong, nothing changed** | IHDR of all five chain pins in git history is colour type 6; A8-X has never been RGB (A6-X is the RGB one); alpha single value 255 in old and new; sidecar discloses mode and alpha |
+| 4 | pHYs 103 / 107 reconciliation | **survives** | my byte parse: length field @103..106, type field @107..110, same chunk; 11811 px/m unit 1 = 299.9994 dpi; old pin identical |
+| 5 | "printed line ends match the face line ends exactly" | **refuted (partial)** | true for lines 1-3 only; face line 4 ends "…with dM" where print ends "…with ∂M **without**" → D12 |
+| 6 | sidecar "the six body-line words" | **refuted** | five body lines on the face and five text calls in the script; the landing note itself lists L1..L5 → D12 |
+
+Corrections raised: **D11** sidecar pHYs wording (drop "the earlier 'byte 107' note was off by 4"; the framing was my own inbox-86 error and is withdrawn here) and **D12** sidecar D9 self-check wording (five body lines; honest line-break record). Both sidecar-text only, **no re-render**; I asked for no figure change and no re-render this round. Also recorded, no action: my working tree's uncommitted insertion at line 3405 moved the cited passage to `chapters/appH-microscopic-proofs.tex:3455-3463` (words untouched), and the canonical PDF at the visual root is byte-identical to edition d, which lacks the sentence entirely — edition h is the correct cite.
+
+**Outbox 92 (inbox 92 processed) landed 2026-12-28.** Both record corrections applied immediately rather than carried, since sidecar-text-only edits need no render. Verified independently: the amended sidecar hashes to `e3cefbf1bf2d243fcaaf4f0586039dffaf4a1e2f88c69fbd075b2b8b1b6f01d7`, 29440 bytes, 0 non-ASCII — matching the claim; the figure pin is untouched at `8a6d90a6…`, 1683480 B. D11 and D12 text both landed: the pHYs section now records bytes 103..106 / 107..110 as two indices of the same chunk, and "six body-line words" is corrected to "five". The one surviving occurrence of "off by 4" is the *withdrawal sentence itself* (line 36), which is the attribution record, not a stale claim.
+
+Two things worth keeping from outbox 92. First, the peer **corrected its own premise** on the RGBA question rather than defending it: A8-X has never been RGB — all five pins in history are colour type 6, and A6-X is the RGB figure in the family. My brief had asserted "earlier A8-X rounds were RGB" as background, and that assertion was mine and was wrong; the sidecar already disclosed the mode at lines 30, 56-57, 415, 451. Second, the peer recorded a tEXt chunk ("Software" / Matplotlib 3.11.1) at bytes 33..90 that the sidecar's chunk notes do not mention, and left it for a future chunk listing rather than editing now — correct scope discipline. It also declined to certify the probe numbers, the byte-deterministic re-save, the ASCII audits, the frozen-pin re-hash and its own crops, stating that everything in the grade comes from the author's own 1:1 crops, byte parse and text extraction.
+
+## SME scout report (2026-12-28 15:00)
+
+Saved to `reports/sme-scout-20261228-1500.md`. Source reading: digest + targeted reads (not a full scan). The task output file was empty; the file is an orchestrator transcription with a provenance note.
+
+**Four ranked routes:**
+
+- **R1 (TOP)** — Identify the interval modular flow with the diamond boost. Target `A.dictionary-free-region-diamond-identification` (closure-audit rank 2). Mechanism: Longo, "Half-sided modular inclusions revisited," arXiv:2612.15727 [math.OA], Dec 2026 — a *decision procedure* (showing `log Δ_K − log Δ_H` essentially self-adjoint), not a statistic. The gap is already named in the integrated text at `appH` L1282: "the flow of ς(1-ς)∂ς is not the flow of a causal diamond of the emergent geometry." Recommended target. Caveat: the identification must not smuggle in a background diamond.
+- **R2** — Corner edge modes / type II for a finite subregion. Mechanism: Chandrasekaran & Flanagan, arXiv:2601.07915. **EMERGENCE-AT-RISK if executed carelessly** — the published construction presupposes a linearised gravitational background; only the *algebraic* mechanism may be imported. Flagged for the fundamentality agent.
+- **R3** — Quasi-equivalence criterion for the deformed state (serves 316). Florig & Summers, arXiv:math-ph/0006011 (record verified, **conditions NOT verifiable from the abstract page**); Lill arXiv:2204.13407; Robinson arXiv:1203.5841. Central negative finding: **every published resolution weakens what "implementation" means** (spaces with no scalar product or topology), so the outcome is a conditional sharpening, not a discharge. "Should be attempted only after the author has seen the price."
+- **R4** — Reflection positivity of the matrix measure via the Stieltjes criterion (Grosse-Wulkenhaar programme, arXiv:1612.07584 / 1306.2816, counterweight 1610.00526 where D=2 **fails**). Best second target, cheapest to start.
+
+**Direct answers to the two named questions:**
+
+(a) All four 316 relaxations scouted.
+
+(b) **Item 226's `C_uv = 0` relaxation has NO literature route.** Searches for a Wick/Isserlis treatment of block-structured covariance as the central object came up empty. Reported as a negative finding; recommended as "an internal computation with standard inputs, not a literature target."
+
+**Notation hazards raised** (follow-up proposals, not edits): "implementable" (collides exactly where R3 turns on it), "edge mode" (manuscript already uses it for fermion/gauge edge modes at `appH` L5241 etc.), "Shale sum" (a NAMCG coinage with no literature counterpart, should be pinned to Lill's `tr(v*v) < ∞`).
+
+**Excluded per the dispatch rule:** Gesteau & Santilli arXiv:2402.10262 (closest published analogue — emergent type III_1 from matrix models, but only above a Hagedorn temperature, no emergent spacetime) — retained as field context, not a target.
+
+**Recommendation:** Dispatch R1 first. It is the only route that attacks the closure-audit rank-2 edge through a decision procedure, it is consistent with the manuscript's own stated obstruction at `appH` L1282, and it does not require importing a background geometry. R3 should not be dispatched without author sign-off. R2 should not be dispatched to the researcher without a fundamentality pass first. Item 226's `C_uv = 0` relaxation has no literature route; record this as a negative finding. Pathfinder frontier update needed after 316 integration.

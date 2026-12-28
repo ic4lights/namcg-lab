@@ -1,0 +1,27 @@
+=== M3(i): which norm?  point (d=1, n=8, m=2, eps=0.3) ===
+  mean number from the covariance alone  <N> = 0.01530333048
+  correct   Tr(D^1/2 b^T D^-1/2 b)      = 0.01530333048
+  swapped   Tr(D^-1/2 b^T D^1/2 b)      = 0.1140367793
+  plain Frobenius  Tr(b^T b)            = 0.0306848926
+  relative gaps against <N>:
+     swapped   Tr(D^-1/2 b^T D^1/2 b)  |diff|/<N> = 6.452
+     plain Frobenius  Tr(b^T b)  |diff|/<N> = 1.005
+
+=== M3(ii): wrong conjugation order Om J0 Om^T, at every suite point ===
+  (d=1 n= 8 m=2 eps=0.3)  correct=2.44e-15   wrong abs=0.2262   wrong / ||J_eps||_inf = 0.1665
+  (d=1 n=12 m=3 eps=0.7)  correct=3.77e-15   wrong abs=0.5422   wrong / ||J_eps||_inf = 0.3628
+  (d=2 n= 6 m=1 eps=0.5)  correct=9.77e-15   wrong abs=0.5388   wrong / ||J_eps||_inf = 0.2675
+  (d=3 n= 5 m=1 eps=0.4)  correct=6.33e-14   wrong abs=0.5868   wrong / ||J_eps||_inf = 0.2187
+
+=== N1: eps-law at (d=1, n=64, m=6), sharp 1_R ===
+  eps=0.05  Shale=0.00150156
+  eps=0.10  Shale=0.00600365   ratio=3.998   eps^2 law=4
+  eps=0.30  Shale=0.053786   ratio=8.959   eps^2 law=9
+  eps=1.00  Shale=0.567321   ratio=10.55   eps^2 law=11.11
+
+  a global sign flip of beta is invisible to the Shale sum (quadratic):
+  (d=1 n= 8 m=2 eps=0.3)  Shale(beta)=0.0153033  Shale(beta_plus)=8.0153  ratio=523.8
+  (d=1 n=16 m=3 eps=0.3)  Shale(beta)=0.025435  Shale(beta_plus)=16.0254  ratio=630.1
+  (d=2 n= 6 m=1 eps=0.3)  Shale(beta)=0.0802429  Shale(beta_plus)=36.0802  ratio=449.6
+  the sign is carried by beta itself, which verify_316.py P3 tests
+  linearly: beta = -1/2 eps [D^1/2,Xi] D^-1/2 + O(eps^2).

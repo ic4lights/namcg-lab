@@ -1,3 +1,14 @@
+> **VOID IN PART - orchestrator banner added 2026-12-28, not part of the verbatim review.**
+> Round-1 **Finding 1** (the blocking claim that `⟨V⟩_G = 0`, so the subtraction removes nothing,
+> so the vertex self-contraction class survives) and the **corrected snippets for L06-L08, L15 and
+> L16** are RETRACTED. The round-2 gatekeeper retracted them in `review-r2.md`, Finding 1
+> (RETRACTED): the formula is linear in the covariance while `⟨V⟩_G` is the expectation of a
+> quartic monomial and must be quadratic in propagators. The r1 measurement labelled "the extra
+> class that does not cancel" *was* `⟨V⟩_G⟨O⟩_G`, the very product the subtraction removes.
+> Nothing from r1 was merged. **No later round may cite, re-derive from, or re-integrate
+> Finding 1 or those snippets.** Findings 2, 3, 4, 5, 6, 7 and 8 stand and were all fixed in r2.
+> The body below is the verbatim round-1 review, preserved unedited for the record.
+
 VERDICT: ACCEPT WITH REQUIRED REVISIONS | MILESTONE: none | FLAGS: RESEARCHER-DECISION | PROGRESS: first | OPEN: 1/2
 
 ## Verdict
