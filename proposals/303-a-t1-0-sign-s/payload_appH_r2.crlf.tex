@@ -1,0 +1,28 @@
+\paragraph{Overall sign of the tree-level transfer of the quartic term on a constant background (not closure).}
+Let \(\bar X^\mu\) be Hermitian with \([\bar X^\mu,\bar X^\nu]=\mathrm i\bar\Theta^{\mu\nu}\), where \(\bar\Theta\) is constant, real and non-degenerate, in the irreducible Weyl representation of Remark~\ref{rem:ch3-trace-quadratic}, with the matrix indices contracted by \(\eta\) as in Equation~\eqref{eq:Smatrix}, and with the transverse coordinates of Definition~\ref{def:matrix-coords-ext} vanishing in the background.
+For a Hermitian Hilbert--Schmidt fluctuation \(\varphi\) along a transverse direction of Definition~\ref{def:matrix-coords-ext}, which has \(\eta_{II}=+1\), the second-order part of the quartic term of Equation~\eqref{eq:Smatrix}, with its printed coefficient, is
+\[
+S_\varphi=-\frac{1}{2g_{\mathrm{YM}}^2}\,\eta_{\mu\nu}\operatorname{Tr}\bigl([\bar X^\mu,\varphi][\bar X^\nu,\varphi]\bigr)
+=\frac{1}{2g_{\mathrm{YM}}^2}\sum_\mu\eta_{\mu\mu}\bigl\|[\bar X^\mu,\varphi]\bigr\|_{\mathrm{HS}}^2 ,
+\]
+since the commutator of two Hermitian operators is anti-Hermitian; this identity holds for all Hermitian \(\bar X^\mu\), not only for constant \(\bar\Theta\).
+For \(\varphi=W(f)\) with a real Schwartz symbol \(f\), the identity \([\bar X^\mu,W(f)]=\mathrm iW(\bar\Theta^{\mu\beta}\partial_\beta f)\) and the trace pairing of the paragraph on explicit Weyl data give, exactly,
+\[
+S_\varphi=\frac{1}{8\pi^2g_{\mathrm{YM}}^2}\int\mathrm d^4x\,\rho\,K^{\alpha\beta}\,\partial_\alpha f\,\partial_\beta f,
+\qquad
+K^{\alpha\beta}=\bar\Theta^{\mu\alpha}\eta_{\mu\nu}\bar\Theta^{\nu\beta},
+\qquad
+\rho=\lvert\operatorname{Pf}\bar\Theta\rvert^{-1},
+\]
+with a positive coefficient.
+The gauge fluctuations carry the same sign: with the background gauge term of the paragraph on quadratic fluctuations of the rank-\(4\) point, and \(\mathsf a_k=W(f_k)\), the quadratic part is the same expression summed over \(k\) with the weights \(\eta_{kk}\), and with \(\mathsf a^k=\bar\Theta^{k\nu}A_\nu\) the polarisation form \(\eta_{kl}\mathsf a^k\mathsf a^l\) becomes \(K^{\nu\lambda}A_\nu A_\lambda\).
+A complex field \(\varphi_1+\mathrm i\varphi_2\) built from two transverse directions gives the dagger contraction with coefficient \(+1/(2g_{\mathrm{YM}}^2)\) and the same sign, whereas the dagger contraction of a Hermitian fluctuation with the printed coefficient gives the opposite sign.
+The tensor \(K\) is congruent to \(\eta\), with one negative and three positive eigenvalues.
+In a coordinate frame, the Hamiltonian density of a Lagrangian density \(\sigma\,K'^{ab}\partial_af\,\partial_bf\), with \(\sigma=\pm1\) and \(K'\) the components of \(K\) in that frame, is bounded below, for \(K'^{00}\neq0\), exactly when \(\sigma K'^{00}>0\) and the spatial block \(\sigma K'^{ij}\) is negative semidefinite.
+By Cauchy interlacing that block of \(K'\) has at least two positive eigenvalues, so for the sign of \(S_\varphi\), \(\sigma=+1\), the energy is bounded below in no frame, while for \(\sigma=-1\) it is bounded below in frames adapted to the cone of \(K\).
+The quartic term is even in \(\eta\), so the opposite sign convention for the matrix contraction gives the same \(S_\varphi\).
+Hence, with the weight \(e^{\mathrm iS}\) used for Equation~\eqref{eq:Smatrix} in the paragraph on the regulated Lorentzian integral at finite \(N\) in Section~\ref{sec:status-E}, and the weight \(e^{\mathrm iS_L}=e^{-S_E}\) of the rule \(S_E=-\mathrm iS_L\) of Appendix~\ref{app:seeley-dewitt}, under which the kinetic term of Equation~\eqref{eq:Smicro} has positive energy, the transferred kinetic form is \(-(8\pi^2g_{\mathrm{YM}}^2)^{-1}\) times the positive-energy form \(-\rho K^{\alpha\beta}\partial_\alpha f\,\partial_\beta f\) built on the cone of \(K\), a negative multiple.
+The escape of the paragraph on the kinetic-sign content of Assumption~\ref{ass:dictionary} in Section~\ref{sec:status-N} that takes the cone of \(K\) as the kinetic structure of Equation~\eqref{eq:Smicro} therefore needs, in addition, the reversal of this overall sign.
+These are exact operator identities for Schwartz symbols at tree level and second order, with symbolic and truncated-Fock numerical checks.
+They do not treat loops, the fermions, the matter term of Equation~\eqref{eq:Smatrix}, nonconstant backgrounds beyond the identity for \(S_\varphi\) in Hilbert--Schmidt norms, or the field \(\Phi\) of Equation~\eqref{eq:Smicro}, which is not a fluctuation of the matrix coordinates; they do not fix the weight of Equation~\eqref{eq:Smatrix}, derive the dictionary assumption or its sign, and this paragraph does not close Problem~A.
+

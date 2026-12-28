@@ -1,0 +1,130 @@
+=== payload_src_appH_r2.tex -> payload_src_appH_r3.tex
+--- payload_src_appH_r2.tex	2026-12-27 21:47:12.429362700 -0500
++++ payload_src_appH_r3.tex	2026-12-27 23:01:10.937023800 -0500
+@@ -31,7 +31,7 @@
+ On products of such null vectors for \(u\) and for \(v\) the Gaussian form and the two-point terms vanish, and the first-order term is a negative multiple of the four-linear form of \(V\) on the four legs, two of them reflected by \(\sigma_1\).
+ It vanishes at the Poisson order, where the commutators of the legs are local.
+ In the regularisation in which the clock and shift matrices of odd order \(N\) replace the pair \((X^1,X^2)\), so that \(R\) is the conjugation by the parity matrix and \(\varrho\) the transpose, both exact symmetries of \(V\), and the Gaussian part is the nearest-neighbour Laplacian of the symbols on the \(N\times N\) lattice with the bonds that cross the line opposite to the edge removed, which makes it exactly Markov and reflection positive for \(\sigma_1\), this form is indefinite.
+-On families of \(9\) to \(225\) products built from Dirichlet potentials with sources within \(3\sqrt{\theta_1}\) of the edge, \(\varrho\)-invariant or not and including sources on the time-zero slice, between one ninth and one half of its eigenvalues are negative, for \(N\) from \(21\) to \(41\) at fixed \(\theta_1\) and masses from \(0.7\) to \(1.5\) in units of \(\theta_1^{-1/2}\); the ratio of the least to the largest eigenvalue lies between \(-0.75\) and \(-0.2\) for families off the slice and between \(-10^{-1}\) and \(-3\times10^{-3}\) for families on it.
++On families of \(9\) to \(225\) products built from Dirichlet potentials with sources within \(3\sqrt{\theta_1}\) of the edge, \(\varrho\)-invariant or not and including sources on the time-zero slice, between one ninth and one half of its eigenvalues are negative, for \(N\) from \(21\) to \(41\) at fixed \(\theta_1\) and masses from \(0.7\) to \(1.5\) in units of \(\theta_1^{-1/2}\); the ratio of the least to the largest eigenvalue lies between about \(-1.4\) and \(-0.1\) for families off the slice, and for families on it it is negative with a magnitude that varies irregularly with \(N\), the mass and the lattice positions of the sources, from below \(10^{-3}\) to about \(0.4\).
+ With the same legs a site-local vertex gives exactly zero, and a vertex whose cross term is of positive type gives a positive form.
+ When the legs carry parallel momenta in the \((x^3,x^4)\) plane the phases of \(\theta_2\) cancel, \(V_-\) does not enter, and the same form arises with that momentum acting through \(\theta_2\) as a mass, so the obstruction does not need \(m>0\).
+ So the four-leg term does not split across the edge into a part on each side and a cross term of positive type, because the star product shifts the legs along \(x^1\) by \(\theta_1\) times their momenta along \(x^2\), and in this regularisation the rotation form on the \(\varrho\)-invariant functionals of the closed half-space \(x^1\ge a\), and with it the reflection positivity of \(\mu_s\) for \(\sigma_1\), fails at first order; for the constant block this is a numerical statement.
+=== make_payload_r2.py -> make_payload_r3.py
+--- make_payload_r2.py	2026-12-27 21:47:27.658466500 -0500
++++ make_payload_r3.py	2026-12-27 23:01:46.690519100 -0500
+@@ -1,7 +1,7 @@
+ #!/usr/bin/env python3
+-"""Package 307 r2: build the appH payload from payload_src_appH_r2.tex (review-r1 findings 1-4 applied), run kit guards + positive controls,
++"""Package 307 r3: build the appH payload from payload_src_appH_r3.tex (review-r1 findings 1-4 and review-r2 finding 1 applied, plus the r3 off-slice band), run kit guards + positive controls,
+ backslash survival, own guards, splice before A's Missing step (after the item-219 paragraph), write POST.
+-Run from the repository root:  python proposals/307-a-quartic-slice-positivity/make_payload_r2.py
++Run from the repository root:  python proposals/307-a-quartic-slice-positivity/make_payload_r3.py
+ Writes only inside proposals/307-a-quartic-slice-positivity/."""
+ import os, re, sys, io, contextlib
+ sys.path.insert(0, 'scripts')
+@@ -21,7 +21,7 @@
+ assert i219 < ianc and pre.count(b'\\paragraph{', i219 + 1, ianc) == 0
+ print('anchor is the first paragraph after the item-219 paragraph: OK')
+ 
+-src = open(os.path.join(D, 'payload_src_appH_r2.tex'), 'rb').read()
++src = open(os.path.join(D, 'payload_src_appH_r3.tex'), 'rb').read()
+ payload = pk.to_crlf_payload(src)
+ CITES = set()
+ PINS = {b'\\varrho': 12, b'\\sigma_1': 16, b'\\theta_1': 7, b'\\theta_2': 4, b'\\Theta': 3,
+@@ -90,11 +90,26 @@
+ print('refs: %s' % sorted(r.decode() for r in REFS))
+ assert b'\\label{' not in payload; print('no new labels: OK')
+ 
++# own guard (r3): review-r2 finding 1 -- the false bands must be absent, the corrected snippet present once
++REQ3 = [rb'and for families on it it is negative with a magnitude that varies irregularly with \(N\), the mass and the lattice positions of the sources, from below \(10^{-3}\) to about \(0.4\).',
++        rb'lies between about \(-1.4\) and \(-0.1\) for families off the slice,',
++        rb'clock and shift matrices of odd order \(N\)']
++FORBID_R3 = [rb'-3\times10^{-3}', rb'3\times10^{-3}', rb'\(-0.75\)', rb'between \(-10^{-1}\)']
++def r3_guard(p):
++    return all(p.count(k) == 1 for k in REQ3) and not any(m in p for m in FORBID_R3)
++assert r3_guard(payload); print('guard r3-bands: CLEAN (required %d, forbidden %d)' % (len(REQ3), len(FORBID_R3)))
++for k in REQ3:
++    assert not r3_guard(payload.replace(k, b'XX', 1)); print('CTRL-FIRED r3 required removed: %r' % k[:40].decode())
++for m in FORBID_R3:
++    assert not r3_guard(payload + m); print('CTRL-FIRED r3 forbidden-phrase %r injected' % m.decode())
++ctrl3 = payload.replace(rb'from below \(10^{-3}\) to about \(0.4\)', rb'between \(-10^{-1}\) and \(-3\times10^{-3}\)', 1)
++assert ctrl3 != payload and not r3_guard(ctrl3); print('CTRL-FIRED r3 r2-band reinserted in place')
++
+ post = pk.splice_before(pre, ANCHOR, payload)
+ i = pre.index(ANCHOR)
+ assert post[:i] == pre[:i] and post[i + len(payload):] == pre[i:]
+-open(os.path.join(D, 'payload_appH_r2.crlf.tex'), 'wb').write(payload)
+-open(os.path.join(D, 'appH-microscopic-proofs-spliced-r2.tex'), 'wb').write(post)
++open(os.path.join(D, 'payload_appH_r3.crlf.tex'), 'wb').write(payload)
++open(os.path.join(D, 'appH-microscopic-proofs-spliced-r3.tex'), 'wb').write(post)
+ pk.splice_report(pre, payload, post, ANCHOR)
+ alt = pre[:i] + payload + pre[i:]
+ print('POST recomputed by slicing: sha1 %s  %d B  equal=%s' % (pk.sha1(alt), len(alt), alt == post))
+=== onslice_r2.py -> onslice_r3.py
+--- onslice_r2.py	2026-12-27 21:46:56.405330200 -0500
++++ onslice_r3.py	2026-12-27 23:01:10.824033200 -0500
+@@ -1,20 +1,46 @@
+ #!/usr/bin/env python3
+-"""Package 307 r2: reproduce the gatekeeper's on-slice (ray) runs with verify_307.secE at m=1 (theta_1^{-1/2} units).
+-Run from the repository root:  python proposals/307-a-quartic-slice-positivity/onslice_r2.py
+-Prints ratio lambda_min/lambda_max per run; asserts each is in [-1e-1, -3e-3] for N <= 41 and families of >= 9 products
+-(the payload's stated class); the N=21 far-ray run has only 2 sources (4 products) and lies outside that class."""
++"""Package 307 r3: named in-class runs (r2 pack + gatekeeper review-r2 runs + r3 off-slice extremes) via verify_307.secE.
++Run from the repository root:  python proposals/307-a-quartic-slice-positivity/onslice_r3.py
++Stated class (payload): odd N in [21,41], masses 0.7..1.5 (theta_1^{-1/2} units), families of 9..225 products (L>=3).
++Asserts on the class: every form indefinite; negative fraction in [1/9, 1/2]; on-slice ratio in [-0.45, 0) and the
++snippet's endpoints attained (some |r| < 1e-3, some |r| > 0.3); off-slice ratio in [-1.45, -0.1] with both ends attained (some r<-1.3, some r>-0.13).
++Controls: the r2 on-slice band [-1e-1,-3e-3] and the r2 off-slice band [-0.75,-0.2] must each be violated by some
++in-class run (they were false on the class)."""
+ import sys, io, contextlib
+ sys.path.insert(0, 'proposals/307-a-quartic-slice-positivity')
+-import verify_307 as v
+-runs = [(21, 'near-ray'), (25, 'near-ray'), (31, 'near-ray'), (41, 'near-ray'), (51, 'near-ray'),
+-        (21, 'far-ray'), (41, 'far-ray')]
+-ok = True
+-for N, md in runs:
+-    with contextlib.redirect_stdout(io.StringIO()):
+-        ev = v.secE(N, 1.0, md)
+-    r = ev[0]/ev[-1]; nneg = int((ev < -1e-10*abs(ev).max()).sum())
+-    inr = (-1e-1 <= r <= -3e-3)
+-    L = int(round(len(ev)**0.5))
+-    if N <= 41 and L*L >= 9: ok &= inr
+-    print(f'N={N:3d} m=1.0 {md:9s} L={L}: min/max {ev[0]:.3e}/{ev[-1]:.3e} ratio {r:+.4f} neg {nneg}/{len(ev)} in-range={inr}')
+-print('ON-SLICE RANGE (N<=41, >=9 products) ' + ('PASS' if ok and all(v.PASS) else 'FAIL'))
++with contextlib.redirect_stdout(io.StringIO()):
++    import verify_307 as v
++R2 = [(21, 1.0, 'near-ray'), (25, 1.0, 'near-ray'), (31, 1.0, 'near-ray'), (41, 1.0, 'near-ray'), (51, 1.0, 'near-ray'),
++      (21, 1.0, 'far-ray'), (41, 1.0, 'far-ray')]
++GK = [(23, 1.0, 'far-ray'), (25, 1.0, 'far-ray'), (31, 1.0, 'far-ray'), (35, 0.7, 'near-ray'), (35, 1.5, 'far-ray'),
++      (29, 1.5, 'near-ray'), (39, 0.7, 'far-ray'), (33, 1.2, 'near-ray'), (23, 1.0, 'far-even'), (39, 0.7, 'far-even'),
++      (27, 1.5, 'far-even'), (33, 0.7, 'near-even'), (23, 1.2, 'near'), (39, 0.7, 'near-ray'), (37, 0.7, 'far-ray'),
++      (41, 0.7, 'far-ray'), (21, 1.5, 'far-ray')]
++R3 = [(23, 0.7, 'far'), (21, 1.5, 'far'), (21, 1.5, 'near-even'), (33, 0.7, 'far-even'), (39, 1.5, 'far-ray'), (22, 1.0, 'far-ray')]
++rows = []
++for tag, lst in (('r2', R2), ('gk-r2', GK), ('r3', R3)):
++    for N, m, md in lst:
++        with contextlib.redirect_stdout(io.StringIO()):
++            ev = v.secE(N, m, md)
++        r = ev[0]/ev[-1]; nneg = int((ev < -1e-10*abs(ev).max()).sum()); L = int(round(len(ev)**0.5))
++        oncls = (N % 2 == 1 and 21 <= N <= 41 and 0.7 <= m <= 1.5 and 9 <= L*L <= 225)
++        why = '' if oncls else ' OUT-OF-CLASS(' + ', '.join(s for s, c in (('even N: lattice Laplacian not sigma1-symmetric', N % 2 == 0),
++              ('N>41', N > 41), ('L=%d <3 sources' % L, L < 3)) if c) + ')'
++        rows.append((tag, N, m, md, L, r, nneg, len(ev), oncls))
++        print(f'[{tag:5s}] N={N:3d} m={m:.1f} {md:9s} L={L:2d}: min/max {ev[0]:.3e}/{ev[-1]:.3e} ratio {r:+.4f} neg {nneg}/{len(ev)}{why}')
++C = [x for x in rows if x[8]]
++on = [x for x in C if x[3].endswith('ray')]; off = [x for x in C if not x[3].endswith('ray')]
++chk = {}
++chk['indefinite (all in-class)'] = all(x[5] < 0 and x[6] >= 1 for x in C)
++chk['neg fraction in [1/9,1/2]'] = all(1/9 - 1e-12 <= x[6]/x[7] <= 0.5 + 1e-12 for x in C)
++chk['on-slice ratio in [-0.45,0)'] = all(-0.45 <= x[5] < 0 for x in on)
++chk['on-slice some |r|<1e-3'] = any(abs(x[5]) < 1e-3 for x in on)
++chk['on-slice some |r|>0.3'] = any(abs(x[5]) > 0.3 for x in on)
++chk['off-slice ratio in [-1.45,-0.1]'] = all(-1.45 <= x[5] <= -0.1 for x in off)
++chk['off-slice some r<-1.3 and some r>-0.13'] = any(x[5] < -1.3 for x in off) and any(x[5] > -0.13 for x in off)
++for k, ok in chk.items(): print('CHECK %-32s %s' % (k, 'PASS' if ok else 'FAIL'))
++c1 = any(not (-1e-1 <= x[5] <= -3e-3) for x in on); c2 = any(not (-0.75 <= x[5] <= -0.2) for x in off)
++print('CTRL-%s r2 on-slice band [-1e-1,-3e-3] violated in class' % ('FIRED' if c1 else 'DEAD'))
++print('CTRL-%s r2 off-slice band [-0.75,-0.2] violated in class' % ('FIRED' if c2 else 'DEAD'))
++print('in-class runs: %d (on-slice %d, off-slice %d)' % (len(C), len(on), len(off)))
++print('ON/OFF-SLICE BANDS r3 ' + ('PASS' if all(chk.values()) and c1 and c2 else 'FAIL'))

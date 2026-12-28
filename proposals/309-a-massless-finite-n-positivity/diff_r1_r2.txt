@@ -1,0 +1,148 @@
+=== payload source r1 -> r2
+--- payload_src_appH_r1.tex	2026-12-28 00:49:43.007667800 -0500
++++ payload_src_appH_r2.tex	2026-12-28 01:06:10.800505700 -0500
+@@ -28,12 +28,12 @@
+ D(z)=\theta_1^2z+\theta_2^2\lvert q\rvert^2+2\epsilon\bigl(C(0)-C(z+\lvert q\rvert^2)\bigr),
+ \qquad z=P^2,
+ \]
+-increases from \(-\infty\) to \(+\infty\) between consecutive poles \(z=-\lvert q\rvert^2-t_j\), and also to the left of all of them, and is positive at \(z=0\); its zeros are therefore real, simple and negative and interlace with the poles, \(1/D=\sum_ir_i/(z+\tau_i)\) with \(r_i=1/D'(-\tau_i)>0\) and \(\tau_i>0\), \(w_q\) is a positive sum of the functions \(K_0\), and the rotation form of the resummed two-point function is nonnegative on the time-zero fields at every \(q\neq0\) (exact).
++increases from \(-\infty\) to \(+\infty\) between consecutive poles \(z=-\lvert q\rvert^2-t_j\), to the left of all of them and to the right of all of them, and is positive at \(z=0\); since \(D\) times the product of the factors \(z+\lvert q\rvert^2+t_j\) is a polynomial of degree one more than the number of poles, its zeros are real, simple and negative and interlace with the poles, \(1/D=\sum_ir_i/(z+\tau_i)\) with \(r_i=1/D'(-\tau_i)>0\) and \(\tau_i>0\), \(w_q\) is a positive sum of the functions \(K_0\), and the rotation form of the resummed two-point function is nonnegative on the time-zero fields at every \(q\neq0\) (exact).
+ For the cut-off \(C(s)=(1-\mathrm e^{-as})/s\), \(a>0\), also with the coincident value \(C(0)\), the function \(D\) is entire and positive on \(z\ge0\), while \((z+\lvert q\rvert^2)D(z)\), a quadratic polynomial plus \(2\epsilon\,\mathrm e^{-a(z+\lvert q\rvert^2)}\), is entire of order one and not a polynomial times an exponential, so by Hadamard's factorisation theorem it has infinitely many zeros, of which at most three are real, since its third derivative has no zero; by the argument of the preceding paragraph the rotation form is then not nonnegative on the time-zero fields at any \(q\neq0\), for every \(\epsilon>0\) (exact).
+ A consistent coincident value is therefore not sufficient by itself, and neither regularisation is derived from the matrix model.
+ At fixed \(\theta_1\) the torus of the clock and shift matrices has period of order \((\theta_1N)^{1/2}\), so a fixed nonzero momentum has \(\lvert p\rvert^2\) of order \(N\).
+-For \(1\ll\lvert p\rvert\ll N\) the function \(G_N(p)/N^4\) approaches \(1/(4\pi^2\lvert p\rvert^2)\), so with \(g_{\mathrm{YM}}^2N^2\) fixed the nonplanar part approaches that of the preceding paragraph, while \(\Lambda(p)\) and the nonplanar part at fixed momentum are of order \(1/N\) and the planar part \(2g_{\mathrm{YM}}^2N^2\,G_N(0)/N^4\) is of order one, with \(G_N(0)/N^4\) positive and increasing on the orders computed.
+-At fixed coupling the planar part therefore dominates at every fixed nonzero momentum, the mass of the resummed two-point function grows like \(N^{1/2}\) at fixed \(\theta_1\), and its rotation form on the time-zero fields tends to that of a contact term, which vanishes on data at a positive distance from the edge.
++For \(\kappa_{12}=\kappa_{34}=1\) and \(1\ll\lvert p\rvert\ll N\) the function \(G_N(p)/N^4\) approaches \(1/(4\pi^2\lvert p\rvert^2)\), so with \(g_{\mathrm{YM}}^2N^2\) fixed the nonplanar part approaches that of the preceding paragraph, while \(\Lambda(p)\) and the nonplanar part at fixed momentum are of order \(1/N\) and the planar part \(2g_{\mathrm{YM}}^2N^2\,G_N(0)/N^4\) is of order one, with \(G_N(0)/N^4\) positive and increasing on the orders computed.
++At fixed \(g_{\mathrm{YM}}^2N^2\) the planar part therefore dominates at every fixed nonzero momentum, the mass of the resummed two-point function grows like \(N^{1/2}\) at fixed \(\theta_1\), and its rotation form on the time-zero fields tends to that of a contact term, which vanishes on data at a positive distance from the edge.
+ Subtracting the planar part and adding a mass fixed in units of \(\theta_1\), a term that the quadratic part of \(S_{\mathrm E}\) does not contain, gives at \(p=e_1\) a multiplier whose limit is \(-2g_{\mathrm{YM}}^2N^2\) times the limit of \(G_N(e_1)/N^4\), which is positive on the orders computed, so the positivity at finite \(N\) is lost for large \(N\), and at fixed momentum the subtracted kernel approaches the kernel of the preceding paragraph with finite \(c\), with its window \(\lvert q\rvert^2>x_+\).
+ These statements are for the constant block, two scalar components, \(m=0\), the contraction of \(v\) at one loop and the two-point function; the asymptotic statements in \(N\) use the standard asymptotics of the lattice Green function, checked numerically, and the cubic coupling to the connection fluctuations, the four-leg term of \(V\), the time-zero momenta and the higher chaoses are not treated.
+ They do not construct an interacting state space, the positivity of the two-point function does not give the positivity of the interacting measure, and beyond the Gaussian order the reconstruction remains an input.
+=== verify_309.py r1 (3d4aa83e, kept as verify_309_r1.py) -> r2
+--- verify_309_r1.py	2026-12-28 00:51:16.929446300 -0500
++++ verify_309.py	2026-12-28 01:04:17.313488100 -0500
+@@ -14,6 +14,8 @@
+   G  continuum: CBF lemma checks (C_a=1/(s+a^2); two-pole Stieltjes C), 308 finite-c tooth,
+      heat-kernel regulator: nonreal zeros of D with D>0 on z>=0
+   H  N -> infinity at fixed theta: G_N(0)/N^4, G_N(e1)/N^4, nonplanar asymptotics, counterterm tachyon
++  H3 (r2) anisotropic weights: G_N(p)/N^4 -> 1/(4 pi^2 k12 k34 sum_mu p_mu^2/k_mu) (general form passes);
++     tooth: the bare 1/(4 pi^2 |p|^2) form fails at kappa=(1,0.5)
+ Run:  python -u verify_309.py            (default)
+       python -u verify_309.py --offdef   (off-default parameter sets)
+ """
+@@ -263,6 +265,23 @@
+     check('H2 G_N(0)/N^4 increasing and in (0.15, 0.16) on the N computed', all(0.15 < w[1] < 0.16 for w in W[1:]) and all(W[i][1] <= W[i+1][1] + 1e-12 for i in range(len(W)-1)),
+           ', '.join(f'{w[0]}:{w[1]:.5f}' for w in W))
+ 
++def secH3(N, kappas, tol=0.1):
++    """r2 (review M1): anisotropic Green-function asymptotics. Reference R1(p) = G(p)/N^4 * 4pi^2|p|^2 at kappa=(1,1).
++    General form R_gen = G/N^4 * 4pi^2 k12 k34 sum p_mu^2/k_mu must agree with R1 within tol (kappa-independent);
++    bare form R_bare = G/N^4 * 4pi^2 |p|^2 must disagree (tooth) for non-unit kappa. p is taken with a nonzero
++    (x1,x2)-plane component: p=(0,0,4,0) at kappa=(1,0.5) gives bare/R1 = 0.96 and would not test the tooth."""
++    ps = [(3,0,0,0), (4,4,0,0), (5,3,2,0)]
++    G1, _, _ = Gfull(N, 1.0, 1.0)
++    R1 = {p: G1[p]/N**4*4*np.pi**2*sum(x*x for x in p) for p in ps}
++    for k12, k34 in kappas:
++        G, _, _ = Gfull(N, k12, k34); kap = [k12, k12, k34, k34]
++        gen = {p: G[p]/N**4*4*np.pi**2*k12*k34*sum(x*x/km for x, km in zip(p, kap)) for p in ps}
++        bare = {p: G[p]/N**4*4*np.pi**2*sum(x*x for x in p) for p in ps}
++        dg = max(abs(gen[p]/R1[p]-1) for p in ps); db = max(abs(bare[p]/R1[p]-1) for p in ps)
++        info = ' '.join(f'{p}:gen/R1={gen[p]/R1[p]:.4f},bare/R1={bare[p]/R1[p]:.4f}' for p in ps)
++        check(f'H3 N={N} kappa=({k12},{k34}): general form 1/(4pi^2 k12 k34 sum p^2/k) kappa-independent within {tol}', dg <= tol, info)
++        ctrl(f'H3 N={N} kappa=({k12},{k34}): bare 1/(4pi^2|p|^2) form rejected (max dev {db:.3f} > {tol})', db > tol)
++
+ if __name__ == '__main__':
+     print('verify_309', 'OFFDEF' if OFF else 'DEFAULT', flush=True)
+     for N in ([3, 5] if not OFF else [7]):
+@@ -275,6 +294,7 @@
+         secF(11, 1.0, 1.0, 0.3)
+         secG()
+         secH([11, 17, 25, 33, 41], 5.0)
++        secH3(41, [(1.0, 0.5), (2.0, 2.0)])
+     else:
+         secBC(15, 0.7, 1.9, [5e-5, 0.02]); secBC(13, 1.3, 1.3, [1e-2])
+         secD(15, 0.7, 1.9)
+@@ -283,4 +303,5 @@
+         secF(13, 0.7, 1.9, 1.0)
+         secG()
+         secH([13, 21, 29, 37, 45], 1.0)
++        secH3(45, [(0.7, 1.9), (1.3, 0.5)])
+     print(f'SUMMARY {"ALL PASS" if all(PASS) else "FAILURES"} {sum(PASS)}/{len(PASS)}; CTRL {sum(CTRL)}/{len(CTRL)} fired', flush=True)
+=== make_payload_r1.py -> make_payload_r2.py
+--- make_payload_r1.py	2026-12-28 00:49:43.008689700 -0500
++++ make_payload_r2.py	2026-12-28 01:06:34.721575900 -0500
+@@ -1,7 +1,7 @@
+ #!/usr/bin/env python3
+-"""Package 309 r1: build the appH payload from payload_src_appH_r1.tex, run kit guards + positive controls,
++"""Package 309 r2: build the appH payload from payload_src_appH_r2.tex (r1 + review-r1 snippets M1, m1, m2 verbatim), run kit guards + positive controls,
+ backslash survival, own guards, splice before A's Missing step (after the item-220 paragraph), write POST.
+-Run from the repository root:  python proposals/309-a-massless-finite-n-positivity/make_payload_r1.py
++Run from the repository root:  python proposals/309-a-massless-finite-n-positivity/make_payload_r2.py
+ Writes only inside proposals/309-a-massless-finite-n-positivity/. No bib change."""
+ import os, re, sys, io, contextlib
+ sys.path.insert(0, 'scripts')
+@@ -12,7 +12,7 @@
+ ANCHOR = (b'\\paragraph{Missing step.}\r\nEither route of the Problem~A item of '
+           b'Section~\\ref{sec:ch17-done}:')
+ 
+-pre = pk.read('chapters/appH-microscopic-proofs.tex', sha1=PRE_SHA1, length=PRE_LEN)
++pre = pk.read('chapters/appH-microscopic-proofs.tex', sha1=PRE_SHA1, length=PRE_LEN)   # re-hash PRE first
+ print('PRE re-hash: OK (%s / %d)' % (PRE_SHA1, PRE_LEN))
+ assert pre.count(ANCHOR) == 1, 'anchor count %d' % pre.count(ANCHOR)
+ print('full anchor occurrences in PRE: 1')
+@@ -26,9 +26,9 @@
+ print('BIB re-hash (unchanged by this package): OK (%s / %d)' % (BIB_SHA1, BIB_LEN))
+ keys = pk.bib_keys(bib)
+ 
+-src = open(os.path.join(D, 'payload_src_appH_r1.tex'), 'rb').read()
++src = open(os.path.join(D, 'payload_src_appH_r2.tex'), 'rb').read()
+ payload = pk.to_crlf_payload(src)
+-PINS = {b'\\Lambda': 10, b'\\kappa': 14, b'\\theta_1': 4, b'\\epsilon': 3, b'\\omega': 2, b'\\sigma': 3, b'G_N': 9}
++PINS = {b'\\Lambda': 10, b'\\kappa': 16, b'\\theta_1': 4, b'\\epsilon': 3, b'\\omega': 2, b'\\sigma': 3, b'G_N': 9}
+ cfg = pk.GuardConfig(closer=b'this paragraph does not close Problem~A.\r\n\r\n',
+                      closer_token=b'does not close Problem~A',
+                      cite_keys=keys, token_counts=PINS)
+@@ -71,11 +71,16 @@
+         b'They do not construct an interacting state space',
+         b'does not give the positivity of the interacting measure',
+         b'beyond the Gaussian order the reconstruction remains an input',
+-        b'They do not derive Assumption~\\ref{ass:dictionary}']
++        b'They do not derive Assumption~\\ref{ass:dictionary}',
++        b'For \\(\\kappa_{12}=\\kappa_{34}=1\\) and \\(1\\ll\\lvert p\\rvert\\ll N\\) the function',
++        b'to the left of all of them and to the right of all of them, and is positive at \\(z=0\\); since \\(D\\) times the product of the factors \\(z+\\lvert q\\rvert^2+t_j\\) is a polynomial of degree one more than the number of poles, its zeros are real',
++        b'At fixed \\(g_{\\mathrm{YM}}^2N^2\\) the planar part therefore dominates']
+ MUSTNOT = [b'interacting measure is reflection positive', b'the reconstruction is matrix-derived beyond',
+            b'derives Assumption', b'discharges Assumption', b'state space is constructed',
+            b'for all families', b'for every \\(N\\)', b'for all \\(N\\)', b'uniformly in \\(N\\)', b'between about',
+-           b'on the class', b'positivity survives', b'Stieltjes', b'complete Bernstein']
++           b'on the class', b'positivity survives', b'Stieltjes', b'complete Bernstein',
++           b'At fixed coupling', b'and also to the left of all of them', b'its zeros are therefore real',
++           b'For \\(1\\ll\\lvert p\\rvert\\ll N\\)']
+ def own_guard(p):
+     return all(p.count(m) == 1 for m in MUST) and not any(m in p for m in MUSTNOT)
+ assert own_guard(payload)
+@@ -87,6 +92,14 @@
+     assert not own_guard(payload + m)
+ print('CTRL-FIRED scope-content forbidden x%d' % len(MUSTNOT))
+ 
++REQ = b'At fixed \\(g_{\\mathrm{YM}}^2N^2\\)'
++assert payload.count(REQ) == 1, 'required phrase count %d' % payload.count(REQ)
++print('guard required-phrase %s: CLEAN (count 1)' % REQ.decode())
++c3 = payload.replace(REQ, b'At fixed coupling', 1)
++assert c3.count(REQ) != 1; print('CTRL-FIRED required-phrase (reverted to "At fixed coupling")')
++c4 = payload.replace(b'dominates at every fixed nonzero momentum', b'dominates at every fixed nonzero momentum (' + REQ + b')', 1)
++assert c4.count(REQ) != 1; print('CTRL-FIRED required-phrase (duplicated)')
++
+ DEC = rb'\d\.\d'
+ assert not re.search(DEC, payload); print('guard no-decimal-numbers: CLEAN')
+ assert re.search(DEC, payload + b' 0.15 '); print('CTRL-FIRED no-decimal-numbers')
+@@ -101,8 +114,8 @@
+ assert post[:i] == pre[:i] and post[i + len(payload):] == pre[i:]
+ assert post[i - 5:i] == b'.\r\n\r\n', 'payload must follow the item-220 closing sentence and a blank line'
+ assert pre[:i].endswith(b'and this paragraph does not close Problem~A.\r\n\r\n')
+-open(os.path.join(D, 'payload_appH_r1.crlf.tex'), 'wb').write(payload)
+-open(os.path.join(D, 'appH-microscopic-proofs-spliced-r1.tex'), 'wb').write(post)
++open(os.path.join(D, 'payload_appH_r2.crlf.tex'), 'wb').write(payload)
++open(os.path.join(D, 'appH-microscopic-proofs-spliced-r2.tex'), 'wb').write(post)
+ pk.splice_report(pre, payload, post, ANCHOR)
+ alt = pre[:i] + payload + pre[i:]
+ print('POST recomputed by slicing: sha1 %s  %d B  equal=%s' % (pk.sha1(alt), len(alt), alt == post))

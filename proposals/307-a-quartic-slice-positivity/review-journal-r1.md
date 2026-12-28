@@ -1,0 +1,13 @@
+# review-journal r1 (gatekeeper)
+- start: PRE appH sha1 decfa75a.../1746776 matches pin; INS 934d78fe/8039, POST(spliced file) 845ff915/1754815 match.
+- read proposal-r1, notes, cert log.
+- verify_307 default ALL PASS 54/54, --offdef ALL PASS 50/50 (rc 0).
+- read appH L3105-3234 (items 217, 219, Missing step). Lemma re-derived: OK (trivial, exact). mu_s formula OK.
+- Tadpole: multiplier M(p)=2(C(0)-C(Theta p)) >=0 only with consistent regulator; with c renormalised, C(Theta p)->inf as p->0 (UV/IR) -> resummed precision negative at small p. m=0 resummed RP claim is FORMAL -> major finding candidate. m>0 first-order negativity on null vectors robust.
+- seam cut in build_gauss is the antipodal x1 seam (c=(N-1)/2 <-> -(N-1)/2), not at edge; payload wording "one line of bonds parallel to the edge removed" ambiguous -> minor.
+- "time-zero data" includes momenta (L3114) which are rho-odd -> wording minor.
+- generator rc0 45 CTRL-FIRED 0 DEAD; INS/POST match; independent splice equal; selftest PASS; cert re-run PASS (0 overfull, 696 pp).
+- independent four-leg (own Weyl, cond-cov legs, +-1 polarisation): N=29 m=.9 ratio -.63; N=37 m=1 -.53; N=31 m=0 -.54 -> confirms.
+- on-slice near-ray ratio N=21 -.0032, 25 -.0048, 31 -.013, 41 -.028, 51 -.034; far-ray N=41 -.0033 -> payload range "-1e-1..-1e-2" too narrow (minor).
+- findings: MAJOR m=0 resummed RP formal; minor seam wording; minor ratio range; minor time-zero data vs fields (momenta rho-odd); minor h2 framing in ledger.
+- verdict drafted: ACCEPT WITH REQUIRED REVISIONS, OPEN 0/1 (major: m=0 resummed formal). appH re-hash end: decfa75a5483b5e92ddf2d13548afbfe735cafbd

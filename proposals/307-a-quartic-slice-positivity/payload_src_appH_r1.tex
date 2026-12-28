@@ -1,0 +1,40 @@
+\paragraph{Rotation positivity of the fluctuation measure beyond the Gaussian order at the constant block (derivation within the class; bounded obstruction; not closure).}
+Keep the setting and the notation of the two preceding paragraphs and take two real scalar components \(u\) and \(v\) there, for instance two transverse components of Definition~\ref{def:matrix-coords-ext} vanishing in the background, so that the commutator-squared term adds
+\[
+V=\frac{1}{2g_{\mathrm{YM}}^2}\bigl\|[u,v]\bigr\|^2
+\]
+to \(S_2(u)+S_2(v)\) in the Euclidean weight; first order means first order in \(V\).
+Write \(R\) for the inner rotation \(\phi\mapsto\mathrm e^{\mathrm i\pi Q_a}\phi\,\mathrm e^{-\mathrm i\pi Q_a}\), which preserves \(V\) exactly and acts on symbols as the rotation by \(\pi\) of the \((x^1,x^2)\) plane about the edge, and \(\sigma_1=R\circ\varrho\), which acts as \(x^1\mapsto2a-x^1\); the maps \(R\), \(\sigma_1\) and \(\varrho\) are commuting linear involutions built from the matrices.
+For every measure \(\mu\) on the fluctuations with \(R_\ast\mu=\mu\) and all functionals \(F\) and \(G\) with \(F\circ\varrho=F\) and \(G\circ\varrho=G\),
+\[
+\int\overline{F\circ R}\,G\,\mathrm d\mu=\int\overline{F\circ\sigma_1}\,G\,\mathrm d\mu_s,
+\qquad
+\mu_s=\tfrac12\bigl(\mu+(\sigma_1)_\ast\mu\bigr),
+\]
+since \(F\circ R=F\circ\sigma_1\), \(R\circ\sigma_1=\varrho\) and \(R^2=1\) (exact).
+Functionals of the time-zero data are \(\varrho\)-invariant, and so are products of fields smeared with test functions even in \(x^2\).
+Positivity of the rotation form on the \(\varrho\)-invariant functionals of the fields in the closed half-space \(x^1\ge a\), among them the functionals of the time-zero data in \(R_a\), is therefore the reflection positivity for \(\sigma_1\) of the \(\sigma_1\)-invariant measure \(\mu_s\) on these functionals.
+For the Gaussian measure it holds by the preceding paragraph and the inner rotation by \(\pi/2\), and the obstruction recorded there for the rotation, which uses test functions odd under \(\varrho\), does not reach this class.
+For \(\mu\propto\mathrm e^{-S_2-V}\) one has \(\mu_s\propto\mathrm e^{-S_2-V_+}\cosh V_-\), with \(V_\pm\) the parts of \(V\) even and odd under \(\sigma_1\).
+Since \(\sigma_1\) carries \(\star_\Theta\) to the product with \(\theta_1\) reversed, \(V_+\) is the mean of \(V\) over the two relative orientations of the blocks, the four-linear form of \(V_-\) vanishes when the momenta of its legs in the \((x^3,x^4)\) plane are parallel, and only \(V_+\) enters at first order.
+Integrating out \(v\) at first order adds \(\tfrac{1}{2g_{\mathrm{YM}}^2}\langle u,Mu\rangle\) to the action of \(u\), where \(M=\mathbb E[\mathrm{ad}_v^2]\ge0\); on symbols \(Mu=2c\,u-2k\ast u\), with \(c\) the coincident value of the covariance of \(v\), divergent and local, and
+\[
+k(w)=\kappa\,\widetilde C(\Theta^{-1}w)=\frac{\kappa'}{\lvert w\rvert^2+m^2},
+\qquad\kappa,\kappa'>0,
+\]
+where \(\widetilde C\) is the covariance of \(v\) in momentum space and \(\lvert w\rvert\) the Euclidean length of the coordinate difference, since the inverse metric \(\operatorname{diag}(\theta_1^2,\theta_1^2,\theta_2^2,\theta_2^2)\) of \(S_2\) evaluated on \(\Theta^{-1}w\) is \(\lvert w\rvert^2\).
+The local part does not couple the two sides of \(x^1=a\), and the part of the action that couples them is a negative multiple of \(\langle u_<,k\ast u_>\rangle\), with \(u_>\) and \(u_<\) the restrictions to \(x^1>a\) and \(x^1<a\).
+For \(m=0\), \(k\) is a multiple of the covariance \(1/\lvert w\rvert^2\) of the massless field in four dimensions, which is reflection positive for \(\sigma_1\); this coupling is then of positive type, and the Gaussian measure of \(u\) with this action, the two-point function at first order with the self-energy resummed, is reflection positive for \(\sigma_1\) by the standard criterion, so its rotation form is positive on \(\varrho\)-invariant data.
+For \(m>0\) the restriction of \(k\) to the \(x^1\) axis, a multiple of \(((s+t)^2+m^2)^{-1}\) for distances \(s,t>0\) from the edge, is not a positive kernel, since \(1/(r^2+m^2)\) is not completely monotone in \(r\).
+The null vectors of the Gaussian form include the fields minus their conditional expectations given the fields in \(x^1\le a\), smeared with \(\varrho\)-invariant test functions in \(x^1>a\); on them the first-order term is a positive multiple of \(\langle G\circ\sigma_1,k\ast G\rangle\), with \(G\) the Dirichlet potential of the test function, and it takes negative values, so for \(m>0\) the rotation form fails at first order on this class (exact).
+On products of such null vectors for \(u\) and for \(v\) the Gaussian form and the two-point terms vanish, and the first-order term is a negative multiple of the four-linear form of \(V\) on the four legs, two of them reflected by \(\sigma_1\).
+It vanishes at the Poisson order, where the commutators of the legs are local.
+In the regularisation in which the clock and shift matrices of odd order \(N\) replace the pair \((X^1,X^2)\), so that \(R\) is the conjugation by the parity matrix and \(\varrho\) the transpose, both exact symmetries of \(V\), and the Gaussian part is the nearest-neighbour Laplacian of the symbols on the \(N\times N\) lattice with one line of bonds parallel to the edge removed, which makes it exactly Markov and reflection positive for \(\sigma_1\), this form is indefinite.
+On families of \(9\) to \(225\) products built from Dirichlet potentials with sources within \(3\sqrt{\theta_1}\) of the edge, \(\varrho\)-invariant or not and including sources on the time-zero slice, between one ninth and one half of its eigenvalues are negative, for \(N\) from \(21\) to \(41\) at fixed \(\theta_1\) and masses from \(0.7\) to \(1.5\) in units of \(\theta_1^{-1/2}\); the ratio of the least to the largest eigenvalue lies between \(-0.75\) and \(-0.2\) for families off the slice and between \(-10^{-1}\) and \(-10^{-2}\) for families on it.
+With the same legs a site-local vertex gives exactly zero, and a vertex whose cross term is of positive type gives a positive form.
+When the legs carry parallel momenta in the \((x^3,x^4)\) plane the phases of \(\theta_2\) cancel, \(V_-\) does not enter, and the same form arises with that momentum acting through \(\theta_2\) as a mass, so the obstruction does not need \(m>0\).
+So the four-leg term does not split across the edge into a part on each side and a cross term of positive type, because the star product shifts the legs along \(x^1\) by \(\theta_1\) times their momenta along \(x^2\), and in this regularisation the rotation form on the \(\varrho\)-invariant functionals of the closed half-space \(x^1\ge a\), and with it the reflection positivity of \(\mu_s\) for \(\sigma_1\), fails at first order; for the constant block this is a numerical statement.
+On functionals of the time-zero data in \(R_a\) alone the Gaussian form is positive definite, since the Laplace transform in the Bessel representation of the preceding paragraph is injective and the forms on the higher chaoses are its tensor powers, so the first-order test has no null direction there, and the positivity of the rotation form on that class at fixed coupling is not decided here.
+These statements are for the constant block, two scalar components, the term \(V\) of the commutator-squared term at first order and the Euclidean weight of the preceding paragraph; the two-point statement treats the contraction of \(v\) only, with its coincident value as a local term, and not the cubic coupling to the connection fluctuations; the statement on the four-leg term is exact in each regularisation and numerical as to the constant block.
+They do not construct an interacting state space, do not treat nonconstant backgrounds, and leave the equality of the time-zero and wedge algebras an input; beyond the Gaussian order the reconstruction remains an input.
+They do not derive Assumption~\ref{ass:dictionary}, and this paragraph does not close Problem~A.

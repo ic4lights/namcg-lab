@@ -1,0 +1,341 @@
+# diff r1 -> r2, package 306
+## payload source (payload_src_appH_r1.tex -> payload_src_appH_r2.tex)
+--- payload_src_appH_r1.tex	2026-12-27 20:46:09.446161400 -0500
++++ payload_src_appH_r2.tex	2026-12-27 20:58:01.542502100 -0500
+@@ -29,16 +29,16 @@
+ For the connection fluctuations, \(\varrho\) composed with \(a^\mu\mapsto L^\mu{}_\nu a^\nu\), \(L=\operatorname{diag}(-1,1,1,1)\), maps \([X^\mu,\lambda]\) to \([X^\mu,\varrho\lambda]\) and preserves the norm of the field strength and the Gaussian connection action at \(\alpha=1\); it is the pairing \(P_\ast\) of the paragraph on the conjugate of the half-space state as a map of the fluctuations, and its positivity, recorded there for two-point functions of gauge-invariant probes, is not treated here.
+ The inner rotation by \(\pi\) of the preceding paragraph, composed with \(\phi\mapsto\phi^\dagger\), acts on symbols as \(f\mapsto\overline{f\circ R}\), with \(R\) the rotation by \(\pi\) about the edge \(\{x^1=a,\ x^2=0\}\).
+ It is not reflection positive with the positive half \(x^2>0\), nor with \(x^1>a\): \(R\) is the reflection across the boundary composed with \(x^1\mapsto2a-x^1\), respectively with \(x^2\mapsto-x^2\), and for a test function odd under the latter the form of \(R\) is minus the positive form of the reflection across the boundary.
+-More generally, let \(A\) be an affine isometry of \(G^{-1}\) mapping an open half-space \(\mathsf H\) onto the interior of its complement.
++More generally, let \(A\) be an affine map of \(\mathbb R^4\) with \(S_2(f\circ A)=S_2(f)\) for all \(f\), hence an isometry of the metric of \(S_2\), which restricts to \(G^{-1}\) on \(\Pi\), mapping an open half-space \(\mathsf H\) onto the interior of its complement.
+ Then \(A\) is the reflection across \(\partial\mathsf H\) composed with an isometry \(S\) preserving \(\mathsf H\), which acts on the boundary data of the formula above by a unitary operator; the form of \(f\mapsto\overline{f\circ A}\) is the positive form composed with that operator, and it is nonnegative for all test functions supported in \(\mathsf H\) only if the operator is positive, hence the identity, that is only if \(S=1\) and \(\det A=-1\).
+-By the statement on the matrix algebra every map induced by an automorphism or anti-automorphism acting affinely on the coordinate matrices has determinant \(1\), so none of them, the inner rotation composed with conjugation and the transpose in the number bases of both pairs among them, makes the Gaussian measure reflection positive with a half-space as positive half.
++By the statement on the matrix algebra every map induced by an automorphism or anti-automorphism acting affinely on the coordinate matrices has determinant \(1\), so none of them that leaves \(S_2\) invariant, the inner rotation composed with conjugation and the transpose in the number bases of both pairs among them, makes the Gaussian measure reflection positive with a half-space as positive half.
+ On data at \(x^2=0\) supported in \(R_a\) the form of the rotation is positive: there \(R\) acts as \(x^1\mapsto2a-x^1\), and at fixed \((k_3,k_4)\) the equal-time covariance in \(x^1\) is a positive multiple of the modified Bessel function of order zero of \(Mu/|\theta_1|\), a Laplace transform of a positive measure in \(u\), where \(u\) is the sum of the distances to the edge and \(M^2=\theta_2^2(k_3^2+k_4^2)+m^2\).
+ This is the positivity of \(\Delta^{1/2}\) on the vectors of the time-zero fields, and it does not construct the state space.
+ Beyond the Gaussian order \(\varrho\) is not a symmetry.
+ Under the Weyl map \((f\circ A)\star(g\circ A)=(f\star'g)\circ A\), with \(\star'\) the product of \(M\Theta M^{\mathrm T}\) for the linear part \(M\) of \(A\), so \(\varrho\) carries the commutator square \(\|[u,v]\|^2\) of two fluctuation components, a term of the quartic part of \(S_{\mathrm E}\), to the same functional with \(\theta_1\) reversed.
+ For plane waves of momenta \(k=(\kappa,0,\lambda,0)\) and \(l=(0,\kappa,0,\lambda)\) the mean densities of the two functionals differ by a positive multiple of \(\sin(\theta_1\kappa^2)\sin(\theta_2\lambda^2)\), which is nonzero for suitable \(\kappa\), \(\lambda\) (exact).
+ More generally, invariance of the commutator square under \(f\mapsto f\circ A\), composed with an orthogonal map of the component index and with conjugation, requires at leading order in a rescaling of the momenta \((k\cdot M\Theta M^{\mathrm T}l)^2=(k\cdot\Theta l)^2\) for all \(k\) and \(l\), hence \(M\Theta M^{\mathrm T}=\pm\Theta\) and \(\det M=1\).
+-So in this class no map is both a reflection positive pairing of a half-space for the Gaussian measure and a symmetry of the quartic term, and beyond the Gaussian order the reconstruction remains an input.
++So in this class no map that leaves \(S_2\) invariant is both a reflection positive pairing of a half-space for the Gaussian measure and a symmetry of the quartic term, and beyond the Gaussian order the reconstruction remains an input.
+ Every direction of a nondegenerate block has a noncommuting partner, so the time of such a cut does not commute with a coordinate of its slice, the space-time noncommutative class in which noncommutative scalar field theories have no perturbatively unitary \(S\)-matrix~\cite{GomisMehen2000}; whether this applies to the fluctuations of Equation~\eqref{eq:Smatrix} is not decided here.
+ These statements are for the constant block, one scalar component outside the connection sector, with the stated remark on the connection fluctuations, and the Gaussian order, except for the statements on the quartic term; the identities for \(\varrho\) and for the forms are exact, with symbolic and numerical checks.
+ They do not treat nonconstant backgrounds, on which \(\varrho\) is not shown to be a symmetry of the Gaussian part, the interacting measure, the cubic and matter terms of Equation~\eqref{eq:Smatrix}, or the equality of the time-zero and wedge algebras.
+
+## CRLF payload (payload_appH_r1.crlf.tex -> payload_appH_r2.crlf.tex), changed lines (CR stripped for display)
+32c32
+< More generally, let \(A\) be an affine isometry of \(G^{-1}\) mapping an open half-space \(\mathsf H\) onto the interior of its complement.
+---
+> More generally, let \(A\) be an affine map of \(\mathbb R^4\) with \(S_2(f\circ A)=S_2(f)\) for all \(f\), hence an isometry of the metric of \(S_2\), which restricts to \(G^{-1}\) on \(\Pi\), mapping an open half-space \(\mathsf H\) onto the interior of its complement.
+34c34
+< By the statement on the matrix algebra every map induced by an automorphism or anti-automorphism acting affinely on the coordinate matrices has determinant \(1\), so none of them, the inner rotation composed with conjugation and the transpose in the number bases of both pairs among them, makes the Gaussian measure reflection positive with a half-space as positive half.
+---
+> By the statement on the matrix algebra every map induced by an automorphism or anti-automorphism acting affinely on the coordinate matrices has determinant \(1\), so none of them that leaves \(S_2\) invariant, the inner rotation composed with conjugation and the transpose in the number bases of both pairs among them, makes the Gaussian measure reflection positive with a half-space as positive half.
+41c41
+< So in this class no map is both a reflection positive pairing of a half-space for the Gaussian measure and a symmetry of the quartic term, and beyond the Gaussian order the reconstruction remains an input.
+---
+> So in this class no map that leaves \(S_2\) invariant is both a reflection positive pairing of a half-space for the Gaussian measure and a symmetry of the quartic term, and beyond the Gaussian order the reconstruction remains an input.
+
+## generator (make_payload_r1.py -> make_payload_r2.py)
+--- make_payload_r1.py	2026-12-27 20:46:09.448172800 -0500
++++ make_payload_r2.py	2026-12-27 20:58:01.346428700 -0500
+@@ -1,7 +1,8 @@
+ #!/usr/bin/env python3
+-"""Package 306 r1: build the appH payload from payload_src_appH_r1.tex, run kit guards + positive controls,
++"""Package 306 r2: apply the three review-r1 F1 replacements (each exactly once) to payload_src_appH_r1.tex,
++write payload_src_appH_r2.tex, build the appH payload, run kit guards + positive controls,
+ backslash survival, own guards, splice before A's Missing step, write POST.
+-Run from the repository root:  python proposals/306-a-matrix-reflection-positivity/make_payload_r1.py
++Run from the repository root:  python proposals/306-a-matrix-reflection-positivity/make_payload_r2.py
+ Writes only inside proposals/306-a-matrix-reflection-positivity/."""
+ import os, re, sys, io, contextlib
+ sys.path.insert(0, 'scripts')
+@@ -21,10 +22,26 @@
+ assert i217 < ianc and pre.count(b'\\paragraph{', i217 + 1, ianc) == 0
+ print('anchor is the first paragraph after the item-217 paragraph: OK')
+ 
+-src = open(os.path.join(D, 'payload_src_appH_r1.tex'), 'rb').read()
++src1 = open(os.path.join(D, 'payload_src_appH_r1.tex'), 'rb').read()
++F1 = [
++    (rb'More generally, let \(A\) be an affine isometry of \(G^{-1}\) mapping an open half-space \(\mathsf H\) onto the interior of its complement.',
++     rb'More generally, let \(A\) be an affine map of \(\mathbb R^4\) with \(S_2(f\circ A)=S_2(f)\) for all \(f\), hence an isometry of the metric of \(S_2\), which restricts to \(G^{-1}\) on \(\Pi\), mapping an open half-space \(\mathsf H\) onto the interior of its complement.'),
++    (rb'so none of them, the inner rotation composed with conjugation and the transpose in the number bases of both pairs among them, makes',
++     rb'so none of them that leaves \(S_2\) invariant, the inner rotation composed with conjugation and the transpose in the number bases of both pairs among them, makes'),
++    (rb'So in this class no map is both a reflection positive pairing',
++     rb'So in this class no map that leaves \(S_2\) invariant is both a reflection positive pairing'),
++]
++src = src1
++for k, (old, new) in enumerate(F1, 1):
++    src = pk.replace_once(src, old, new)
++    print('F1 replacement %d applied exactly once (+%d B)' % (k, len(new) - len(old)))
++assert len(src) == len(src1) + sum(len(n) - len(o) for o, n in F1)
++open(os.path.join(D, 'payload_src_appH_r2.tex'), 'wb').write(src)
++print('payload_src_appH_r2.tex: sha1 %s  %d B' % (pk.sha1(src), len(src)))
+ payload = pk.to_crlf_payload(src)
+ CITES = {b'OsterwalderSchrader1973', b'OsterwalderSchrader1975', b'GomisMehen2000'}
+-PINS = {b'\\varrho': 14, b'\\theta': 9, b'\\Theta': 5, b'\\mathrm': 30}
++PINS = {b'\\varrho': 14, b'\\theta': 9, b'\\Theta': 5, b'\\mathrm': 30,
++        b'\\mathbb': 1, b'S_2': 11, b'\\circ': 8, b'\\Pi': 2}
+ cfg = pk.GuardConfig(closer=b'this paragraph does not close Problem~A.\r\n\r\n',
+                      closer_token=b'does not close Problem~A',
+                      cite_keys=CITES, token_counts=PINS)
+@@ -72,11 +89,27 @@
+     assert not own_guard(payload + m)
+ print('CTRL-FIRED scope-content forbidden x%d' % len(MUSTNOT))
+ 
++# r2 guard: F1 hypothesis phrases with exact counts
++REQ = {rb'leaves \(S_2\) invariant': 2, rb'S_2(f\circ A)=S_2(f)': 1}
++def req_guard(p):
++    return all(p.count(m) == n for m, n in REQ.items())
++assert req_guard(payload); print('guard F1-hypothesis phrases: CLEAN %s' % {m.decode(): n for m, n in REQ.items()})
++for m in REQ:
++    assert not req_guard(payload.replace(m, b'XX', 1)), m
++    print('CTRL-FIRED F1-phrase removed: %s' % m.decode())
++assert not req_guard(payload + rb'leaves \(S_2\) invariant'); print('CTRL-FIRED F1-phrase extra occurrence')
++for k, (o, n) in enumerate(F1, 1):
++    assert not req_guard(payload.replace(n, o, 1)), k
++    print('CTRL-FIRED F1-phrase: replacement %d reverted to r1 wording' % k)
++for o, n in F1:
++    assert o not in payload, 'r1 wording survived'
++print('guard r1 F1 wording absent: CLEAN')
++
+ post = pk.splice_before(pre, ANCHOR, payload)
+ i = pre.index(ANCHOR)
+ assert post[:i] == pre[:i] and post[i + len(payload):] == pre[i:]
+-open(os.path.join(D, 'payload_appH_r1.crlf.tex'), 'wb').write(payload)
+-open(os.path.join(D, 'appH-microscopic-proofs-spliced-r1.tex'), 'wb').write(post)
++open(os.path.join(D, 'payload_appH_r2.crlf.tex'), 'wb').write(payload)
++open(os.path.join(D, 'appH-microscopic-proofs-spliced-r2.tex'), 'wb').write(post)
+ pk.splice_report(pre, payload, post, ANCHOR)
+ alt = pre[:i] + payload + pre[i:]
+ print('POST recomputed by slicing: sha1 %s  %d B  equal=%s' % (pk.sha1(alt), len(alt), alt == post))
+
+## proposal (proposal-r1.md -> proposal-r2.md)
+--- proposal-r1.md	2026-12-27 20:49:11.678179000 -0500
++++ proposal-r2.md	2026-12-27 21:00:55.269683200 -0500
+@@ -1,4 +1,23 @@
+-# Proposal 306-a-matrix-reflection-positivity, round 1 (proposed ordinal 219)
++# Proposal 306-a-matrix-reflection-positivity, round 2 (proposed ordinal 219)
++
++## Round-2 response to review-r1 (ACCEPT WITH REQUIRED REVISIONS; F1 major, F2 minor, F3 batched)
++
++- **F1 (major), applied verbatim.** I checked each replacement before applying it and found no error.
++  - Replacement 1. The lemma now assumes `S_2(f∘A) = S_2(f)` for all `f`. Check of the parenthetical "hence an isometry of the metric of `S_2`, which restricts to `G^{-1}` on `Pi`":
++    - Under the Weyl map, `θ_1∂_1, θ_1∂_2, θ_2∂_3, θ_2∂_4` act as `±i ad_μ` (item 217, L3120). So the symbol form of `S_2` is `∫ (g^{μν} ∂_μ f̄ ∂_ν f + m^2|f|^2)`, up to the positive Weyl normalisation, with inverse metric `g^{-1} = diag(θ_1^2, θ_1^2, θ_2^2, θ_2^2)`.
++    - Its restriction to `Pi = {x^2 = 0}` in `(x^1, x^3, x^4)` is `diag(θ_1^{-2}, θ_2^{-2}, θ_2^{-2})`. This is the inverse of item 217's `G^{ij} = diag(θ_1^2, θ_2^2, θ_2^2)` (L3113), that is, the metric `G^{-1}`.
++    - For affine `A = (M, b)`, `S_2(f∘A) = S_2(f)` for all `f` forces `|det M| = 1` (mass term) and `M g^{-1} M^T = g^{-1}` (gradient term). So `A` is an isometry of `g`. The "hence" is correct, and the converse also holds.
++  - Replacement 2. Both instances named, the inner π-rotation composed with `†` and the transpose in both number bases, leave `S_2` invariant: the rotation acts in the `(x^1, x^2)` plane, where `g` is `θ_1^{-2}·1`, and the transpose acts by `diag(1, -1, 1, -1)`. So "among them" stays true.
++  - Replacement 3 restricts the quartic conclusion to the same class.
++  - Effect: the no-go claims now carry exactly the hypothesis the proof uses. In the proposal I made the matching edits to Result items 2 and 4, to (3) and to the claim table.
++  - Token pins are unchanged (`\varrho`=14, `\theta`=9, `\Theta`=5, `\mathrm`=30). New pins: `\mathbb`=1, `S_2`=11, `\circ`=8, `\Pi`=2.
++- **F2 (minor), fixed.** In the reproduction pack:
++  - the PASS-line counts are now 83 (defaults) and 75 (`--offdef`);
++  - the D1 range is now 1.67e-5 to 2.54e-3;
++  - the pack now says that D1 is PSD by construction. The test is a positive-weight sum of rank-one terms from the discretised factorization, so it re-checks that factorization and nothing more. The independent content is in the teeth (D2, D2b, D3, D4, D5t, D6) and in the analytic factorization (Research §2).
++  - I re-ran `verify_306.py` on defaults: rc 0, 83 `^PASS` lines, `ALL PASS`.
++- **F3 (minor, batched).** Recorded under "Batched follow-up" below. It is not part of this payload.
++
+ 
+ ## Result
+ 
+@@ -16,14 +35,14 @@
+    - Consequence: **the first input of item 217 (OS reconstruction) becomes matrix-derived for one scalar component, at the constant block and the Gaussian order.** The time-zero/wedge equality is still an input.
+ 2. **BOUNDED NO-GO (exact): H3 as stated fails.**
+    - The inner pi-rotation composed with the dagger acts on Hermitian fluctuations as the rotation by pi about the edge. That rotation is not reflection positive for either the half `x^2>0` or the half `x^1>a`; an odd test function gives exactly minus the positive form.
+-   - General lemma: for a half-space positive half and an affine `G^{-1}`-isometry `A`, positivity holds **iff** `A` is the reflection across the boundary (`det A = -1`).
+-   - So no map induced by an algebra (anti-)automorphism gives a reflection-positive Gaussian with a half-space positive half. This covers the H3 composite and the full transpose; L6576 forces their determinant to be 1.
+-   - Hypothesis class: half-space positive halves; maps acting on symbols by affine `G^{-1}`-isometries (optionally composed with conjugation); the free Gaussian measure.
++   - General lemma: for a half-space positive half and an affine map `A` of `R^4` that leaves `S_2` invariant (an isometry of the metric of `S_2`, which restricts to `G^{-1}` on `Pi`), positivity holds **iff** `A` is the reflection across the boundary (`det A = -1`).
++   - So no map induced by an algebra (anti-)automorphism that leaves `S_2` invariant gives a reflection-positive Gaussian with a half-space positive half. This covers the H3 composite and the full transpose; L6576 forces their determinant to be 1.
++   - Hypothesis class: half-space positive halves; maps acting on symbols by affine maps leaving `S_2` invariant (optionally composed with conjugation); the free Gaussian measure.
+ 3. **ESTABLISHED (exact, Gaussian): the relaxation that survives for H3.** On time-zero data supported in `R_a`, the rotation form is positive. Its kernel is `K_0`-Bessel, which is a Laplace transform of a positive measure. This is the Euclidean form of `Delta^{1/2} >= 0` on time-zero field vectors. It does not construct a state space.
+ 4. **BOUNDED NO-GO (exact), quartic.**
+    - `rho` maps `star_Theta` to `star_{P Theta P}`, which reverses `theta_1`. The commutator square `||[u,v]||^2` therefore changes: for plane waves the mean densities differ by `sin(theta_1 kappa^2) sin(theta_2 lambda^2)`.
+    - In the class of affine point maps composed with an orthogonal index map and conjugation, invariance of the commutator square forces `M Theta M^T = +-Theta`, hence `det M = 1`. Gaussian half-space positivity forces `det = -1`.
+-   - So no map in this class does both. Beyond the Gaussian order the reconstruction stays an input.
++   - So no map in this class that leaves `S_2` invariant does both. Beyond the Gaussian order the reconstruction stays an input.
+ 5. **Orientation (question 4).** At finite N, the printed `e^{iS}` and its conjugate `e^{iS_L}` both reach the same Euclidean weight `e^{-S_E}` on the Section-E contours, with conjugate phases (conditional for N>=3). So the positivity statement does not depend on the orientation. It does not fix the item-216 sign. The passage from finite N to the N=infinity constant block is not made.
+ 6. **OPEN.** The interacting measure: RP under any reflection; the nonconstant background; the time-zero/wedge equality.
+ 
+@@ -98,7 +117,7 @@
+ `Ad e^{i pi Q_a}` acts on symbols as `f∘R`, with `R` the rotation by pi about `(a,0)` in the (1,2) plane (item 217). The dagger acts on symbols as conjugation. So the composite is `f -> conj(f∘R)`, which is trivial on Hermitian fields.
+ 
+ Lemma (half-space).
+-- Let `H` be an open half-space and `A` an affine `G^{-1}`-isometry with `A(H) = int(H^c)`. Set `S := R_H A`.
++- Let `H` be an open half-space and `A` an affine map of `R^4` with `S_2(f∘A) = S_2(f)` for all `f` (an isometry of the metric of `S_2`) and `A(H) = int(H^c)`. Set `S := R_H A`.
+ - `S` preserves `H`, so it preserves `∂H` and the normal. Hence `S` commutes with `R_H` and acts on the boundary transform `f̂` by a unitary `U_S` on `L^2(d^3k/omega)`: phases for tangential translations, `k`-rotations for the orthogonal part.
+ - The `A`-form equals `B(Sf, f) = <U_S f̂, f̂>`. The boundary transforms of test functions in `H` are dense (sharp-time data give `e^{-omega t} ĥ`). So positivity forces `U_S >= 0`, and a positive unitary is `1`, which gives `S = id`.
+ - **Hence `det A = -1`.**
+@@ -108,7 +127,7 @@
+ - (D4) Half `x^1>a`: `S` is the reflection of `x^2`. Negative.
+ - (D3) The full transpose, `(x^2,x^4) -> -(x^2,x^4)`, with half `x^2>0`. Negative.
+ 
+-L6576 gives `det M = 1` for all algebra-(anti)automorphism-induced affine maps (Pfaffian argument; C4 re-checks `Pf(M T M^T) = det M Pf T` and `Pf(-T) = Pf(T)` in 4D). So none of them is RP with a half-space positive half. **Bounded no-go; class stated in the Result.**
++L6576 gives `det M = 1` for all algebra-(anti)automorphism-induced affine maps (Pfaffian argument; C4 re-checks `Pf(M T M^T) = det M Pf T` and `Pf(-T) = Pf(T)` in 4D). So none of them that leaves `S_2` invariant is RP with a half-space positive half. **Bounded no-go; class stated in the Result.**
+ 
+ Relaxation that survives (D5), with the positive half equal to time-zero data in `R_a`:
+ - On such data `R` acts as `x^1 -> 2a - x^1`.
+@@ -166,9 +185,9 @@
+ | 4 | OS reconstruction yields the Fock space, vacuum and `H` of the free field of `G^{-1}` with time `x^2`, from matrix data | established, given the OS theorem (cited) |
+ | 5 | Input (i) of item 217 follows from the matrix measure for one scalar at constant block and Gaussian order | established within the class |
+ | 6 | L_*`rho` maps matrix gauge transformations to gauge transformations and preserves the alpha=1 action and the F-norm | established (exact); its positivity is not treated |
+-| 7 | H3 composite is not RP for halves `x^2>0` and `x^1>a`; half-space lemma `det A = -1`; no automorphism-induced map is RP | bounded no-go (exact) |
++| 7 | H3 composite is not RP for halves `x^2>0` and `x^1>a`; half-space lemma `det A = -1` for affine `A` leaving `S_2` invariant; no automorphism-induced map leaving `S_2` invariant is RP | bounded no-go (exact) |
+ | 8 | Rotation positivity on time-zero data in `R_a` | established (Gaussian; exact via `K_0` Laplace representation) |
+-| 9 | `rho` is not a quartic symmetry; point-map class cannot do both | bounded no-go (exact) |
++| 9 | `rho` is not a quartic symmetry; no map in the point-map class that leaves `S_2` invariant does both | bounded no-go (exact) |
+ | 10 | Space-time NC implies non-unitarity for the matrix fluctuations | conjecture (literature on NCFT only; "not decided") |
+ | 11 | Orientation independence of the tested Euclidean measure | conditional (finite N, N>=3 conditional per Section E; the N=infinity passage is not made) |
+ | 12 | Time-zero/wedge equality; BW beyond Gaussian; interacting RP | unresolved |
+@@ -179,7 +198,8 @@
+ 
+ - **Anchor** (full, occurs exactly once in PRE): `\paragraph{Missing step.}\r\nEither route of the Problem~A item of Section~\ref{sec:ch17-done}:` (PRE line 3148).
+ - **Splice:** canonical `replace(anchor, payload+anchor)`.
+-- **Payload:** `payload_appH_r1.crlf.tex` (CRLF, generated from `payload_src_appH_r1.tex` by `make_payload_r1.py`).
++- **Payload:** `payload_appH_r2.crlf.tex` (CRLF). `make_payload_r2.py` generates it from `payload_src_appH_r2.tex`, which it derives from `payload_src_appH_r1.tex` by applying the three F1 replacements, each exactly once.
++- **Changed against r1:** only the three F1 sentences. Everything else in the paragraph is byte-identical; see `diff_r1_r2.txt`.
+ 
+ ```latex
+ \paragraph{A reflection of the Gaussian fluctuation measure built from the coordinate matrices at the constant block (derivation within the class; not closure).}
+@@ -213,16 +233,16 @@
+ For the connection fluctuations, \(\varrho\) composed with \(a^\mu\mapsto L^\mu{}_\nu a^\nu\), \(L=\operatorname{diag}(-1,1,1,1)\), maps \([X^\mu,\lambda]\) to \([X^\mu,\varrho\lambda]\) and preserves the norm of the field strength and the Gaussian connection action at \(\alpha=1\); it is the pairing \(P_\ast\) of the paragraph on the conjugate of the half-space state as a map of the fluctuations, and its positivity, recorded there for two-point functions of gauge-invariant probes, is not treated here.
+ The inner rotation by \(\pi\) of the preceding paragraph, composed with \(\phi\mapsto\phi^\dagger\), acts on symbols as \(f\mapsto\overline{f\circ R}\), with \(R\) the rotation by \(\pi\) about the edge \(\{x^1=a,\ x^2=0\}\).
+ It is not reflection positive with the positive half \(x^2>0\), nor with \(x^1>a\): \(R\) is the reflection across the boundary composed with \(x^1\mapsto2a-x^1\), respectively with \(x^2\mapsto-x^2\), and for a test function odd under the latter the form of \(R\) is minus the positive form of the reflection across the boundary.
+-More generally, let \(A\) be an affine isometry of \(G^{-1}\) mapping an open half-space \(\mathsf H\) onto the interior of its complement.
++More generally, let \(A\) be an affine map of \(\mathbb R^4\) with \(S_2(f\circ A)=S_2(f)\) for all \(f\), hence an isometry of the metric of \(S_2\), which restricts to \(G^{-1}\) on \(\Pi\), mapping an open half-space \(\mathsf H\) onto the interior of its complement.
+ Then \(A\) is the reflection across \(\partial\mathsf H\) composed with an isometry \(S\) preserving \(\mathsf H\), which acts on the boundary data of the formula above by a unitary operator; the form of \(f\mapsto\overline{f\circ A}\) is the positive form composed with that operator, and it is nonnegative for all test functions supported in \(\mathsf H\) only if the operator is positive, hence the identity, that is only if \(S=1\) and \(\det A=-1\).
+-By the statement on the matrix algebra every map induced by an automorphism or anti-automorphism acting affinely on the coordinate matrices has determinant \(1\), so none of them, the inner rotation composed with conjugation and the transpose in the number bases of both pairs among them, makes the Gaussian measure reflection positive with a half-space as positive half.
++By the statement on the matrix algebra every map induced by an automorphism or anti-automorphism acting affinely on the coordinate matrices has determinant \(1\), so none of them that leaves \(S_2\) invariant, the inner rotation composed with conjugation and the transpose in the number bases of both pairs among them, makes the Gaussian measure reflection positive with a half-space as positive half.
+ On data at \(x^2=0\) supported in \(R_a\) the form of the rotation is positive: there \(R\) acts as \(x^1\mapsto2a-x^1\), and at fixed \((k_3,k_4)\) the equal-time covariance in \(x^1\) is a positive multiple of the modified Bessel function of order zero of \(Mu/|\theta_1|\), a Laplace transform of a positive measure in \(u\), where \(u\) is the sum of the distances to the edge and \(M^2=\theta_2^2(k_3^2+k_4^2)+m^2\).
+ This is the positivity of \(\Delta^{1/2}\) on the vectors of the time-zero fields, and it does not construct the state space.
+ Beyond the Gaussian order \(\varrho\) is not a symmetry.
+ Under the Weyl map \((f\circ A)\star(g\circ A)=(f\star'g)\circ A\), with \(\star'\) the product of \(M\Theta M^{\mathrm T}\) for the linear part \(M\) of \(A\), so \(\varrho\) carries the commutator square \(\|[u,v]\|^2\) of two fluctuation components, a term of the quartic part of \(S_{\mathrm E}\), to the same functional with \(\theta_1\) reversed.
+ For plane waves of momenta \(k=(\kappa,0,\lambda,0)\) and \(l=(0,\kappa,0,\lambda)\) the mean densities of the two functionals differ by a positive multiple of \(\sin(\theta_1\kappa^2)\sin(\theta_2\lambda^2)\), which is nonzero for suitable \(\kappa\), \(\lambda\) (exact).
+ More generally, invariance of the commutator square under \(f\mapsto f\circ A\), composed with an orthogonal map of the component index and with conjugation, requires at leading order in a rescaling of the momenta \((k\cdot M\Theta M^{\mathrm T}l)^2=(k\cdot\Theta l)^2\) for all \(k\) and \(l\), hence \(M\Theta M^{\mathrm T}=\pm\Theta\) and \(\det M=1\).
+-So in this class no map is both a reflection positive pairing of a half-space for the Gaussian measure and a symmetry of the quartic term, and beyond the Gaussian order the reconstruction remains an input.
++So in this class no map that leaves \(S_2\) invariant is both a reflection positive pairing of a half-space for the Gaussian measure and a symmetry of the quartic term, and beyond the Gaussian order the reconstruction remains an input.
+ Every direction of a nondegenerate block has a noncommuting partner, so the time of such a cut does not commute with a coordinate of its slice, the space-time noncommutative class in which noncommutative scalar field theories have no perturbatively unitary \(S\)-matrix~\cite{GomisMehen2000}; whether this applies to the fluctuations of Equation~\eqref{eq:Smatrix} is not decided here.
+ These statements are for the constant block, one scalar component outside the connection sector, with the stated remark on the connection fluctuations, and the Gaussian order, except for the statements on the quartic term; the identities for \(\varrho\) and for the forms are exact, with symbolic and numerical checks.
+ They do not treat nonconstant backgrounds, on which \(\varrho\) is not shown to be a symmetry of the Gaussian part, the interacting measure, the cubic and matter terms of Equation~\eqref{eq:Smatrix}, or the equality of the time-zero and wedge algebras.
+@@ -254,17 +274,19 @@
+ Folder: `proposals/306-a-matrix-reflection-positivity/`.
+ 
+ - `verify_306.py` (sha1 `833e6364b102aa9c5a273821026e447ad59de39c`). Sections A (truncated Fock identities, quartic non-invariance, controls, L_* gauge), B (sympy Weyl-kernel transpose), C (plane-wave density, `Θ' = ±Θ` lemma, Pfaffian), D (Gaussian RP Gram tests: positive for `rho`; teeth for the pi-rotation, full transpose and straddling functions; time-zero rotation positivity plus teeth), E (orientation phases).
+-- `make_payload_r1.py` (sha1 `25d6ce80e641497b74db8b9535f9b722efd62b78`), the payload generator, and its output `make_payload_r1.out`.
+-- `cert-r1.log`, the compile certificate.
++- `make_payload_r2.py` (sha1 `8210a3379165cf6f220482c0494ea04237b1070b`), the r2 payload generator, and its output `make_payload_r2.out`. It carries every r1 guard and positive control, and adds the F1-phrase guard and its controls.
++- `cert-r2.log`, the r2 compile certificate.
++- `diff_r1_r2.txt`, the unified diff of the payload source and of the proposal, r1 to r2.
++- The r1 files (`make_payload_r1.py`, `make_payload_r1.out`, `cert-r1.log`, `payload_*_r1*`, `appH-...-spliced-r1.tex`) are kept unchanged for audit.
+ - `notes.md`, the progress journal.
+ 
+ **Reproduction pack** (run from the repo root; each command takes less than 3 minutes):
+ 
+ ```
+-python proposals/306-a-matrix-reflection-positivity/verify_306.py            # -> last line "ALL PASS" (80 PASS lines)
+-python proposals/306-a-matrix-reflection-positivity/verify_306.py --offdef   # -> "ALL PASS" (72 PASS lines; other seeds, theta signs, m^2, a)
+-python proposals/306-a-matrix-reflection-positivity/make_payload_r1.py
+-python scripts/payload_kit.py cert <scratch-outside-repo> chapters/appH-microscopic-proofs.tex=proposals/306-a-matrix-reflection-positivity/appH-microscopic-proofs-spliced-r1.tex --probe "A reflection of the Gaussian fluctuation measure"
++python proposals/306-a-matrix-reflection-positivity/verify_306.py            # -> last line "ALL PASS" (83 lines starting PASS)
++python proposals/306-a-matrix-reflection-positivity/verify_306.py --offdef   # -> "ALL PASS" (75 lines starting PASS; other seeds, theta signs, m^2, a)
++python proposals/306-a-matrix-reflection-positivity/make_payload_r2.py
++python scripts/payload_kit.py cert <scratch-outside-repo> chapters/appH-microscopic-proofs.tex=proposals/306-a-matrix-reflection-positivity/appH-microscopic-proofs-spliced-r2.tex --probe "A reflection of the Gaussian fluctuation measure" --probe "invariant is both a reflection positive pairing"
+ ```
+ 
+ Expected invariants:
+@@ -274,30 +296,55 @@
+ - `B1`: PASS.
+ - `C1`: the difference equals `sin(theta1 kappa^2) sin(theta2 lambda^2)`.
+ - `C2`: exactly the two solutions `T' = ±T`.
+-- `D1`: min eig/max ≥ 0 (values 3e-5 to 8e-4).
++- `D1`: min eig/max ≥ 0. Defaults give values from 1.67e-5 to 2.54e-3; `--offdef` gives 2.06e-4 and 4.68e-4. D1 is PSD by construction, because the discretised factorization is a positive-weight sum of rank-one terms. It therefore re-checks only that factorization, not the positivity independently. The independent content is in the teeth (`D2`, `D2b`, `D3`, `D4`, `D5t`, `D6`) and in the analytic factorization of Research §2.
+ - `D2`, `D3`, `D4`: min eig/max ≤ -2e-2.
+ - `D2b`: rot = -rho to 1e-6 relative (e.g. -2.1287 vs 2.1287).
+ - `D5`: ≥ 0 (4e-6 to 1e-4); `D5t` and `D6` are ≤ -0.25.
+ - `E1`, `E2`: `-(2 N0s + Nss)/(4 g^2) = -S_E`.
+ 
+-Kit and pin lines (from `make_payload_r1.out` and `cert-r1.log`):
++Kit and pin lines (verbatim from `make_payload_r2.out`, except that the 24 kit `CTRL-FIRED` lines, the 4 escape-survival controls, the no-label control, the scope-content controls and the 16 token-pin controls are summarised; all are present in the file and all FIRED):
+ 
+ ```
+ PRE re-hash: OK (29a4deabb3974a59be67bb13c6a679c756ceb59c / 1737225)
+ full anchor occurrences in PRE: 1
+ anchor is the first paragraph after the item-217 paragraph: OK
+-payload guards: CLEAN   (CTRL-FIRED x24 kit controls incl. long-inline, orphan-name, escape-tail, closure-claim, token-count)
+-escape-survival: CLEAN  (CTRL-FIRED \varrho \theta \bar \Delta)
+-guard no-label-wording: CLEAN  (CTRL-FIRED)
+-guard scope-content: CLEAN (9 required, 5 forbidden)  (CTRL-FIRED x9, x5)
++F1 replacement 1 applied exactly once (+131 B)
++F1 replacement 2 applied exactly once (+30 B)
++F1 replacement 3 applied exactly once (+30 B)
++payload_src_appH_r2.tex: sha1 d47cb43d6aee59cdbbe835a924f7b7a514b15468  9504 B
++payload guards: CLEAN
++cite keys present in bib: ['GomisMehen2000', 'OsterwalderSchrader1973', 'OsterwalderSchrader1975']
++escape-survival: CLEAN
++guard no-label-wording: CLEAN
++guard scope-content: CLEAN (9 required, 5 forbidden)
++guard F1-hypothesis phrases: CLEAN {'leaves \\(S_2\\) invariant': 2, 'S_2(f\\circ A)=S_2(f)': 1}
++CTRL-FIRED F1-phrase removed: leaves \(S_2\) invariant
++CTRL-FIRED F1-phrase removed: S_2(f\circ A)=S_2(f)
++CTRL-FIRED F1-phrase extra occurrence
++CTRL-FIRED F1-phrase: replacement 1 reverted to r1 wording
++CTRL-FIRED F1-phrase: replacement 2 reverted to r1 wording
++CTRL-FIRED F1-phrase: replacement 3 reverted to r1 wording
++guard r1 F1 wording absent: CLEAN
+ PRE   sha1 29a4deabb3974a59be67bb13c6a679c756ceb59c  1737225 B
+-INS   sha1 0818ae1c4505829ae690d340328bb3e681ec4b04  9360 B  CRLF=47
+-POST  sha1 b378add30f040072ff17208c062dfcdabf7b201f  1746585 B
+-anchor PRE line 3148, POST line 3195; payload POST lines 3148-3194
+-POST recomputed by slicing: equal=True
+-token pins: \varrho=14 \theta=9 \Theta=5 \mathrm=30 (each ±1 rejected: CTRL-FIRED x8)
+-CERT: pdflatex;bibtex;pdflatex;pdflatex rc=[0,0,0,0]; undefined cit/ref 0; multiply defined 0;
+-      Overfull hbox total 0, >2.0pt 0, max 0.000pt; 694 pages; probe 1; git diff --check rc=0 (control FIRED); CERT PASS
++INS   sha1 7ecc5858f926a79cee3ab8027410ac199df2418d  9551 B  CRLF=47
++POST  sha1 decfa75a5483b5e92ddf2d13548afbfe735cafbd  1746776 B
++anchor PRE line 3148, POST line 3195
++payload POST lines 3148-3194
++POST recomputed by slicing: sha1 decfa75a5483b5e92ddf2d13548afbfe735cafbd  1746776 B  equal=True
++token pins accepted: {'\\varrho': 14, '\\theta': 9, '\\Theta': 5, '\\mathrm': 30, '\\mathbb': 1, 'S_2': 11, '\\circ': 8, '\\Pi': 2}
++compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
++decfa75a5483b5e92ddf2d13548afbfe735cafbd chapters/appH-microscopic-proofs.tex (1746776 B)
++sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
++undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
++bibtex Warning--: 0
++Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
++Output written: 694 pages, 4830166 bytes
++probe 'A reflection of the Gaussian fluctuation measure': 1
++probe 'invariant is both a reflection positive pairing': 1
++throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
++control (trailing space injected): git diff --check rc=2 -> FIRED
++scratch trees removed: True
++CERT PASS
+ ```
+ 
+ ## Decisions Taken
+@@ -306,8 +353,17 @@
+ 2. **The positive half is `1_(0,inf)(J_2)`, not "supported in R_a".** OS needs a time half. `R_a` is a subset of the slice and enters only through input (ii). The time-zero `R_a` version is recorded as the relaxation (D5).
+ 3. **The quartic is stated as a bounded no-go in an explicit class, plus a ranked fork.** No claim that the interacting measure fails RP for every reflection.
+ 4. **The connection-sector P_* remark is included** (one sentence, exact algebra). It gives Problem B's selected pairing a matrix-level form. Its positivity is explicitly not claimed beyond the recorded two-point level.
+-5. **Single splice, with no edit to L6588.** The minimal-change rule applies, the stale-text pointer is queued for the next corrections bundle, and that sentence stays true in its own setting.
++5. **Single splice, with no edit to L6588** (confirmed by review-r1 F3: batch). The minimal-change rule applies, the stale-text pointer is queued for the next corrections bundle, and that sentence stays true in its own setting.
+ 6. **Mass term `m^2 >= 0` is included** to cover IR-regulated variants. The `m = 0` case is the item-217 setting, and both are tested.
++7. **F1 replacements applied verbatim (r2).** I checked them and found no error (see "Round-2 response"). Rejected: my own rewording, since the reviewer's text is exact and adds only the hypothesis the proof uses; and a wider class such as "affine maps of determinant 1", which the lemma does not cover.
++8. **Additional token pins (r2).** `\mathbb`, `S_2`, `\circ` and `\Pi` are pinned, so the r2 sentences are locked against silent drift. Each pin also rejects ±1.
++
++## Batched follow-up (not part of this payload)
++
++- **F3 pending pointer for the next corrections bundle (ledger entry):**
++  - Location: appH L6588, the Problem B scope sentence ("...or for the Gaussian measure beyond its two-point function, and it is not inherited from a reflection of the matrix integral, by the statement on the matrix algebra").
++  - Wording to append: ", except at the constant block, where for a scalar component the paragraph on a reflection of the Gaussian fluctuation measure in Section~\ref{sec:status-A} gives the positivity of the whole Gaussian measure under a reflection of the fluctuations built from the matrices; for maps that are not algebra maps, the paragraph on a reflection of the Gaussian fluctuation measure in Section~\ref{sec:status-A} records that, in the point-map class, none is also a symmetry of the quartic term".
++  - Editing B's scope passage triggers a 3(c) full scan, so this belongs with the corrections bundle and not with this payload.
+ 
+ ## Milestone assessment
+ 
+@@ -353,5 +409,6 @@
+   - any reading of the GomisMehen2000 sentence as a result about Equation eq:Smatrix.
+ - Check that "does not apply to it" (L6576 class) is accurate. `rho` is linear but not multiplicative in either order (A4).
+ - Off-default checks to run: `--offdef`. Also try `n`, `m` truncations of your choice in section A; the identities are exact at any truncation.
++- **r2 re-check scope (per review-r1):** the three changed sentences, the new INS/POST hashes and the cert. INS `7ecc5858f926a79cee3ab8027410ac199df2418d` / 9551 B; POST `decfa75a5483b5e92ddf2d13548afbfe735cafbd` / 1746776 B; PRE unchanged.
+ - Note the D5 history: the first run failed because of support leakage across the edge. The passing test uses sharp `x^1` support.
+ - The orchestrator's line pointers (L6511-6527, L6140-6176) are stale. The current passages are L6573-6588 and L3895ff.

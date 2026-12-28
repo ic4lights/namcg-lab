@@ -1,0 +1,176 @@
+=== payload source r1 -> r2 (LF sources) ===
+--- payload_src_appH_r1.tex	2026-12-27 23:50:42.515767700 -0500
++++ payload_src_appH_r2.tex	2026-12-28 00:04:38.097040000 -0500
+@@ -1,5 +1,5 @@
+ \paragraph{Rotation positivity of the one-loop two-point function on the time-zero fields at the constant block (derivation within the class; bounded obstruction; not closure).}
+-Keep the setting of the two preceding paragraphs and take two real scalar components \(u\) and \(v\) there, both with the weight \(\mathrm e^{-S_2}\) of the preceding paragraph and the same \(m\), and the commutator-squared term
++Keep the setting of the two preceding paragraphs and take two real scalar components \(u\) and \(v\) there, outside the connection sector, both with the weight \(\mathrm e^{-S_2}\) of the preceding paragraph and the same \(m\), and the commutator-squared term
+ \[
+ V=\frac{1}{2g_{\mathrm{YM}}^2}\bigl\|[u,v]\bigr\|^2 .
+ \]
+@@ -13,12 +13,13 @@
+ \varphi(s)=\frac{m\,K_1(m\sqrt s)}{\sqrt s}=\frac1s-m\int_0^\infty\frac{J_1(m\tau)}{\tau^2+s}\,\mathrm d\tau ,
+ \]
+ with \(K_1\) and \(J_1\) the Bessel functions of order one; the integral representation is exact.
+-With \(c\) taken as a finite local constant and absorbed with \(m^2\) into a constant \(\mu^2\ge0\), the two-point function of \(u\) with this self-energy resummed is a positive multiple of \(1/D\), where for momenta \(p=(p_1,p_2,q)\), \(q=(p_3,p_4)\), \(P^2=p_1^2+p_2^2\) and a constant \(\epsilon>0\) proportional to \(g_{\mathrm{YM}}^2\),
++Since \(\varphi(s)\) grows without bound as \(s\) tends to zero for every \(m\), this multiplier is nonnegative only for the infinite coincident value of the unregularised covariance.
++With \(c\) instead taken as a finite local constant, under which the multiplier is negative at small \(\lvert p\rvert\), and absorbed with \(m^2\) into a constant \(\mu^2\ge0\), the two-point function of \(u\) with this self-energy resummed is a positive multiple of \(1/D\), where for momenta \(p=(p_1,p_2,q)\), \(q=(p_3,p_4)\), \(P^2=p_1^2+p_2^2\) and a constant \(\epsilon>0\) proportional to \(g_{\mathrm{YM}}^2\),
+ \[
+ D=\theta_1^2P^2+\theta_2^2\lvert q\rvert^2+\mu^2-2\epsilon\,\varphi\bigl(P^2+\lvert q\rvert^2\bigr).
+ \]
+ At fixed \(q\) the form on data \(f\) on \(R_a\) is \(\iint\overline{f_q(s)}\,w_q(s+t)\,f_q(t)\,\mathrm ds\,\mathrm dt\), with \(s\) and \(t\) the distances to the edge and \(w_q(r)\) the two-dimensional Fourier transform in \((p_1,p_2)\) of the two-point function at distance \(r\).
+-By Bernstein's theorem on exponentially convex functions~\cite{Bernstein1929}, a continuous \(w_q\) bounded at infinity makes this form nonnegative for every \(f_q\) exactly when \(w_q(r)=\int\mathrm e^{-\lambda r}\,\mathrm d\nu_q(\lambda)\) with a positive measure \(\nu_q\) on \([0,\infty)\); for the Gaussian measure \(\nu_q\) has the density \((\lambda^2-\omega_q^2)^{-1/2}\) on \(\lambda>\omega_q\) and vanishes below \(\omega_q\), where \(\omega_q^2=(\theta_2^2\lvert q\rvert^2+\mu^2)/\theta_1^2\), as in the Bessel representation of the preceding paragraph with \(\mu\) in place of \(m\).
++By the representation theorem for continuous functions \(w\) on an interval with \(w(s+t)\) a kernel of positive type~\cite[Chapter~VI, Theorem~21]{Widder1941}, a continuous \(w_q\) bounded at infinity makes this form nonnegative for every \(f_q\) exactly when \(w_q(r)=\int\mathrm e^{-\lambda r}\,\mathrm d\nu_q(\lambda)\) with a positive measure \(\nu_q\) on \([0,\infty)\); for the Gaussian measure \(\nu_q\) has the density \((\lambda^2-\omega_q^2)^{-1/2}\) on \(\lambda>\omega_q\) and vanishes below \(\omega_q\), where \(\omega_q^2=(\theta_2^2\lvert q\rvert^2+\mu^2)/\theta_1^2\), as in the Bessel representation of the preceding paragraph with \(\mu\) in place of \(m\).
+ The factor \(\varphi\) has a pole at \(P^2=-\lvert q\rvert^2\) and a continuum at \(P^2=-\lvert q\rvert^2-\tau^2\) of weight \(-mJ_1(m\tau)\,\mathrm d\tau\).
+ Write \(\tau_q^2=\omega_q^2-\lvert q\rvert^2\), which equals \(\mu^2/\theta_1^2\) for \(\theta_1=\theta_2\); for \(m>0\) and \(\tau_q>0\), which holds for \(\mu>0\) and small \(\lvert q\rvert\), the continuum begins below the threshold \(\omega_q\).
+ At first order in \(\epsilon\), about the Gaussian weight with \(\mu^2\) in place of \(m^2\), the density of \(\nu_q\) at \(\lvert q\rvert<\lambda<\omega_q\), where the Gaussian part vanishes, is a positive multiple of
+@@ -29,7 +30,7 @@
+ \]
+ and as \(\lambda\) tends to \(\omega_q\) the integral grows like \((\omega_q-\lambda)^{-3/2}\) times a positive multiple of \(J_1(m\tau_q)\), while a real local constant contributes only at \(\lambda\ge\omega_q\).
+ So if \(J_1(m\tau_q)>0\), as for \(0<m\tau_q<j_{1,1}\) with \(j_{1,1}\) the first positive zero of \(J_1\), then for every \(\epsilon>0\) the form at first order is negative on some data at this \(q\), whatever the real local constant, and no bound of the first-order term below by a multiple of the Gaussian form holds on the time-zero fields (exact).
+-For every \(m\ge0\) a positive local constant alone, such as \(2c\) about the Gaussian weight with \(m^2\), already excludes a uniform bound of this kind: its first-order term is a negative multiple of the form of \(C_u^2=-\partial C_u/\partial m^2\), with \(C_u\) the covariance of \(u\), whose ratio to the Gaussian form grows without bound with the distance of the data from the edge, and in the regularisation by the clock and shift matrices of odd order \(N\), with the Gaussian part the nearest-neighbour Laplacian of the symbols with the bonds across the line opposite to the edge removed, this ratio increases with the distance and its largest value increases with \(N\) for the orders computed.
++For every \(m\ge0\) a positive local constant alone, such as \(2c\) about the Gaussian weight with \(m^2\), already excludes a uniform bound of this kind: its first-order term is a negative multiple of the form of \(C_u^2=-\partial C_u/\partial m^2\), with \(C_u\) the covariance of \(u\), whose ratio to the Gaussian form grows without bound with the distance of the data from the edge, and in the regularisation by the clock and shift matrices of odd order \(N\), with the Gaussian part the nearest-neighbour Laplacian of the symbols with the bonds across the line opposite to the edge removed, for the orders computed this ratio increases with the distance and its largest value increases with \(N\).
+ For the resummed two-point function, if \(J_1(m\tau_q)>0\) then for fixed \(q\neq0\) and small \(\epsilon\) the function \(D\) of \(z=P^2\), continued from \(\operatorname{Im}z>0\) across the continuum near \(-\omega_q^2\), has a zero \(z_\ast\) with
+ \[
+ \operatorname{Im}z_\ast=\frac{\pi\epsilon\,m\,J_1(m\tau_q)}{\theta_1^2\,\tau_q}\bigl(1+O(\epsilon)\bigr)>0,
+
+=== bib entry r1 -> r2 ===
+--- bernstein.bib	2026-12-27 23:36:50.226549300 -0500
++++ widder.bib	2026-12-28 00:04:38.114117800 -0500
+@@ -1,9 +1,7 @@
+-@article{Bernstein1929,
+-  author  = {Bernstein, Serge},
+-  title   = {Sur les fonctions absolument monotones},
+-  journal = {Acta Mathematica},
+-  volume  = {52},
+-  pages   = {1--66},
+-  year    = {1929},
+-  doi     = {10.1007/BF02592679}
++@book{Widder1941,
++  author    = {Widder, David Vernon},
++  title     = {The {L}aplace Transform},
++  publisher = {Princeton University Press},
++  address   = {Princeton},
++  year      = {1941}
+ }
+
+=== generator r1 -> r2 ===
+--- make_payload_r1.py	2026-12-27 23:51:01.389129600 -0500
++++ make_payload_r2.py	2026-12-28 00:05:13.181046500 -0500
+@@ -1,8 +1,8 @@
+ #!/usr/bin/env python3
+-"""Package 308 r1: build the appH payload from payload_src_appH_r1.tex, run kit guards + positive controls,
+-backslash survival, own guards, splice before A's Missing step (after the item-219 paragraph), build the
+-spliced bib with Bernstein1929, write POST files.
+-Run from the repository root:  python proposals/308-a-slice-relative-bound/make_payload_r1.py
++"""Package 308 r2: build the appH payload from payload_src_appH_r2.tex (r1 source + review-r1 snippets C1-C4),
++run kit guards + positive controls, backslash survival, own guards, splice before A's Missing step (after the
++item-219 paragraph), build the spliced bib with Widder1941 (replacing r1's Bernstein1929), write POST files.
++Run from the repository root:  python proposals/308-a-slice-relative-bound/make_payload_r2.py
+ Writes only inside proposals/308-a-slice-relative-bound/."""
+ import os, re, sys, io, contextlib
+ sys.path.insert(0, 'scripts')
+@@ -22,26 +22,45 @@
+ assert i219 < ianc and pre.count(b'\\paragraph{', i219 + 1, ianc) == 0
+ print('anchor is the first paragraph after the item-219 paragraph: OK')
+ 
+-bib_pre = open('bib/namcg.bib', 'rb').read()
++BIB_PRE_SHA1, BIB_PRE_LEN = '44e884dbf55a1a2322a301abf0f654522bcb2c05', 46313
++bib_pre = pk.read('bib/namcg.bib', sha1=BIB_PRE_SHA1, length=BIB_PRE_LEN)
++print('BIB PRE re-hash: OK (%s / %d)' % (BIB_PRE_SHA1, BIB_PRE_LEN))
+ keys_pre = pk.bib_keys(bib_pre)
+-assert b'Bernstein1929' not in keys_pre
+-entry = pk.to_crlf_payload(open(os.path.join(D, 'bernstein.bib'), 'rb').read()).rstrip(b'\r\n') + b'\r\n'
++assert b'Widder1941' not in keys_pre and b'Bernstein1929' not in keys_pre
++entry = pk.to_crlf_payload(open(os.path.join(D, 'widder.bib'), 'rb').read()).rstrip(b'\r\n') + b'\r\n'
++assert entry.startswith(b'@book{Widder1941,\r\n') and b'Bernstein' not in entry
+ pk.check_bib_entry(entry, keys_pre)
+ bib_post = pk.append_bib(bib_pre, entry)
++assert bib_post[:len(bib_pre)] == bib_pre and bib_post[len(bib_pre):] == b'\r\n' + entry
++assert b'Bernstein1929' not in bib_post and bib_post.count(b'@book{Widder1941,') == 1
++print('bib append: PRE prefix intact, appended = CRLF + entry, no Bernstein1929: OK')
+ print('BIB PRE sha1 %s %d B; ENTRY %d B; BIB POST sha1 %s %d B' % (pk.sha1(bib_pre), len(bib_pre), len(entry),
+                                                                   pk.sha1(bib_post), len(bib_post)))
+ 
+-src = open(os.path.join(D, 'payload_src_appH_r1.tex'), 'rb').read()
++src = open(os.path.join(D, 'payload_src_appH_r2.tex'), 'rb').read()
+ payload = pk.to_crlf_payload(src)
+-CITES = keys_pre | {b'Bernstein1929'}
+-PINS = {b'\\theta_1': 11, b'\\theta_2': 4, b'\\Theta': 6, b'\\epsilon': 9, b'\\varphi': 5, b'\\tau_q': 10,
++CITES = keys_pre | {b'Widder1941'}
++PINS = {b'\\theta_1': 11, b'\\theta_2': 4, b'\\Theta': 6, b'\\epsilon': 9, b'\\varphi': 6, b'\\tau_q': 10,
+         b'\\omega_q': 11, b'J_1': 9}
+ cfg = pk.GuardConfig(closer=b'this paragraph does not close Problem~A.\r\n\r\n',
+                      closer_token=b'does not close Problem~A',
+                      cite_keys=CITES, token_counts=PINS)
+ pk.check_payload(payload, cfg)
+-assert set(re.findall(rb'\\cite\{([^}]*)\}', payload)) == {b'Bernstein1929'}
+-print('citations in payload: Bernstein1929 only (new bib entry)')
++CITE_RE = rb'\\cite[tp]?\*?(?:\[[^\]]*\])*\{([^}]*)\}'
++assert set(re.findall(CITE_RE, payload)) == {b'Widder1941'}
++assert payload.count(b'\\cite[Chapter~VI, Theorem~21]{Widder1941}') == 1 and payload.count(b'\\cite') == 1
++print('citations in payload: Widder1941 only, once, with [Chapter~VI, Theorem~21] (new bib entry)')
++ctrl_cite = payload.replace(b'{Widder1941}', b'{Bernstein1929}', 1)
++assert set(re.findall(CITE_RE, ctrl_cite)) != {b'Widder1941'}
++print('CTRL-FIRED citation-set (Widder1941 -> Bernstein1929)')
++try:
++    with contextlib.redirect_stdout(io.StringIO()):
++        pk.check_payload(ctrl_cite, cfg)
++    kit_fired = False
++except BaseException:
++    kit_fired = True
++assert kit_fired
++print('CTRL-FIRED kit cite-key rejects Bernstein1929 (not in bib PRE + Widder1941)')
+ 
+ diff = pk.escape_survival(src, payload)
+ print('escape-survival: ' + ('CLEAN' if not diff else repr(diff)))
+@@ -64,7 +83,11 @@
+         b'no bound of the first-order term below by a multiple of the Gaussian form holds on the time-zero fields (exact).',
+         b'is not nonnegative on the time-zero fields (exact).',
+         b'is nonnegative on the time-zero fields at this \\(q\\) (exact)',
+-        b'for the orders computed.',
++        b'for the orders computed this ratio increases with the distance and its largest value increases with \\(N\\).',
++        b'this multiplier is nonnegative only for the infinite coincident value of the unregularised covariance.',
++        b'under which the multiplier is negative at small \\(\\lvert p\\rvert\\)',
++        b'outside the connection sector',
++        b'a kernel of positive type~\\cite[Chapter~VI, Theorem~21]{Widder1941}',
+         b'the four-leg term of \\(V\\) on the time-zero fields, the time-zero momenta and the higher chaoses are not treated',
+         b'a consistent regularisation of \\(c\\) and \\(C_v\\) is not given',
+         b'They do not construct an interacting state space',
+@@ -73,10 +96,21 @@
+         b'They do not derive Assumption~\\ref{ass:dictionary}']
+ MUSTNOT = [b'interacting measure is reflection positive', b'the reconstruction is matrix-derived beyond',
+            b'derives Assumption', b'discharges Assumption', b'state space is constructed',
+-           b'for all families', b'between about', b'on the class', b'uniformly in \\(N\\)']
++           b'for all families', b'between about', b'on the class', b'uniformly in \\(N\\)',
++           b'Bernstein1929', b'Bernstein', b'exponentially convex']
+ def own_guard(p):
+     return all(p.count(m) == 1 for m in MUST) and not any(m in p for m in MUSTNOT)
+-assert own_guard(payload); print('guard scope-content: CLEAN (%d required, %d forbidden)' % (len(MUST), len(MUSTNOT)))
++assert own_guard(payload)
++# r2 guards: required phrase 'infinite coincident value' (review M1); forbidden phrase 'Bernstein1929' (review M2)
++assert payload.count(b'infinite coincident value') == 1
++print('guard required-phrase infinite coincident value: CLEAN')
++assert payload.replace(b'infinite coincident value', b'XX', 1).count(b'infinite coincident value') != 1
++print('CTRL-FIRED required-phrase infinite coincident value')
++assert b'Bernstein1929' not in payload
++print('guard forbidden-phrase Bernstein1929: CLEAN')
++assert b'Bernstein1929' in ctrl_cite and not own_guard(ctrl_cite)
++print('CTRL-FIRED forbidden-phrase Bernstein1929')
++print('guard scope-content: CLEAN (%d required, %d forbidden)' % (len(MUST), len(MUSTNOT)))
+ for m in MUST:
+     assert not own_guard(payload.replace(m, b'XX', 1))
+ print('CTRL-FIRED scope-content required x%d' % len(MUST))
+@@ -98,9 +132,9 @@
+ i = pre.index(ANCHOR)
+ assert post[:i] == pre[:i] and post[i + len(payload):] == pre[i:]
+ assert post[i - 5:i] == b'.\r\n\r\n', 'payload must follow the item-219 closing sentence and a blank line'
+-open(os.path.join(D, 'payload_appH_r1.crlf.tex'), 'wb').write(payload)
+-open(os.path.join(D, 'appH-microscopic-proofs-spliced-r1.tex'), 'wb').write(post)
+-open(os.path.join(D, 'namcg-spliced-r1.bib'), 'wb').write(bib_post)
++open(os.path.join(D, 'payload_appH_r2.crlf.tex'), 'wb').write(payload)
++open(os.path.join(D, 'appH-microscopic-proofs-spliced-r2.tex'), 'wb').write(post)
++open(os.path.join(D, 'namcg-spliced-r2.bib'), 'wb').write(bib_post)
+ pk.splice_report(pre, payload, post, ANCHOR)
+ alt = pre[:i] + payload + pre[i:]
+ print('POST recomputed by slicing: sha1 %s  %d B  equal=%s' % (pk.sha1(alt), len(alt), alt == post))

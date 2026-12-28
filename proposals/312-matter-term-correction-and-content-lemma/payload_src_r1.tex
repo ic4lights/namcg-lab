@@ -1,0 +1,33 @@
+\paragraph{The one-loop self-energy at the constant block with the content of the ten-dimensional matrix model (conditional; not closure).}
+Keep the constant block of the preceding paragraphs, read in Definition~\ref{def:matrix-coords-ext} with \(D=10\), the transverse coordinates vanishing in the background, the Euclidean contraction and \(C_{\mu\nu\lambda}=0\).
+Supply the content of~\cite{IKKT1997}, an input since the matter term of Equation~\eqref{eq:Smatrix} is not specified, with the operators \(H_i\), the weights \(w_i\) and the effective action \(\Gamma_\varsigma\) of the paragraph on one loop about commuting matrices in Section~\ref{sec:status-D}: background Feynman gauge, one shift \(\varsigma>0\) common to all species, and no phase of the fermion determinant.
+At the constant block \([\bar X^a,\bar X^b]\) is a multiple of the identity, so \(\mathrm{ad}[\bar X_a,\bar X_b]=0\), each \(\mathrm{ad}[\hat X_a,\hat X_b]\) is of first order in \(A=\hat X-\bar X\), and \(R=(-\Box_{\bar X}+\varsigma)^{-1}\) is the same for all species.
+Let \(\delta\) and \(\delta^2\) be the first and second derivatives along \(\bar X+tA\) at \(t=0\), and \(F_{ab}=[\hat X_a,\hat X_b]\).
+Since the generators \(\Sigma_i^{ab}\) are traceless, the terms with one generator drop out, and the second variation is exactly
+\[
+\delta^2\Gamma_\varsigma=\tfrac12c_0\,T_1(A)-2c_2\,T_2(A),
+\]
+with the species-independent traces
+\[
+T_1=\operatorname{Tr}[R\,\delta^2(-\Box)]-\operatorname{Tr}[R\,\delta(-\Box)\,R\,\delta(-\Box)],
+\qquad
+T_2=\sum_{a<b}\operatorname{Tr}[R\,\mathrm{ad}\,\delta F_{ab}\,R\,\mathrm{ad}\,\delta F_{ab}],
+\]
+the count \(c_0=\sum_iw_id_i\), with \(d_i\) the number of components of species \(i\), and the index \(c_2=\sum_iw_i\operatorname{tr}(\Sigma_i^{12}\Sigma_i^{12})\), the coefficient of the rotation-invariant form \(\delta^{ac}\delta^{bd}-\delta^{ad}\delta^{bc}\) in \(\sum_iw_i\operatorname{tr}(\Sigma_i^{ab}\Sigma_i^{cd})\).
+For a \(D\)-component vector of weight \(1\), the ghosts of weight \(-2\) and one spinor of \(s\) components of weight \(-\tfrac12\) with the Clifford coupling, \(\operatorname{tr}(\Sigma^{12}\Sigma^{12})\) is \(-2\) for the vector and \(-s/4\) for the spinor, so \(c_0=D-2-\tfrac s2\) and \(c_2=(s-16)/8\); both vanish exactly for \(D=10\), \(s=16\), the content above.
+Since \(\mathrm{ad}\,\delta F_{ab}\) is anti-Hermitian and \(R\) is positive,
+\[
+T_2=-\sum_{a<b}\bigl\|R^{1/2}\,\mathrm{ad}\,\delta F_{ab}\,R^{1/2}\bigr\|^2,
+\]
+which vanishes only if every \(\delta F_{ab}\) is central; for the count-balanced contents \(D=3,4,6\) with \(s=2(D-2)\), where \(c_0=0\) and \(c_2\neq0\), the second variation \(-2c_2T_2\) at a background with central commutators is therefore nonzero whenever \(\delta F\) is not central.
+With the content above the species identities with up to three factors give, formally for operators,
+\[
+\Gamma_\varsigma[\bar X+A]-\Gamma_\varsigma[\bar X]=O(A^4)
+\]
+at every fixed \(\varsigma>0\), so the one-loop self-energy of every fluctuation about the constant block vanishes, its planar and nonplanar parts together, and so does the one-loop cubic vertex; in particular the six transverse components receive no one-loop mass there.
+This is the one-loop cancellation of~\cite[Section~3.2]{IKKT1997} for commutators that are multiples of the identity, to third order in the field strength, applied to a fluctuation \(A\), each commutator then being of first order in \(A\).
+For two transverse components \(u\) and \(v\), whose commutator square is the term \(V\) of the paragraph on rotation positivity, the continuum counterpart at the constant block of the planar part that dominates in the clock-and-shift regularisation of the preceding paragraph is therefore cancelled at this content, together with the nonplanar part, and at every fixed \(\varsigma>0\) the resummed one-loop two-point function is the Gaussian one with \(m=0\), whose rotation form on the time-zero fields is nonnegative by the paragraph on the reflection of the Gaussian fluctuation measure.
+That regularisation does not carry this argument, since a commutator of finite matrices is traceless and so no finite matrices have nonzero central commutators.
+The content is supplied, not derived, and no matter term of Equation~\eqref{eq:Smatrix} is fixed by it.
+These statements are for the constant block, one loop, the content and regulator stated and the modulus of the fermion determinant, and the statement on other contents is for the class of a vector, the ghosts and one Clifford-coupled spinor; they do not treat the limit \(\varsigma\to0\), a regularisation at finite \(N\) that keeps the cancellation, higher loops, nonconstant backgrounds, the cubic term, the Lorentzian contraction or the interacting measure, and beyond the Gaussian order the reconstruction remains an input.
+They do not derive Assumption~\ref{ass:dictionary}, and this paragraph does not close Problem~A.

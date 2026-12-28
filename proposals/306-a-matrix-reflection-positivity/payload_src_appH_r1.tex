@@ -1,0 +1,47 @@
+\paragraph{A reflection of the Gaussian fluctuation measure built from the coordinate matrices at the constant block (derivation within the class; not closure).}
+Keep the setting and the scalar component \(\phi\) of the preceding paragraph, with the Euclidean weight \(\mathrm e^{-S_2}\),
+\[
+S_2=\frac{1}{2g_{\mathrm{YM}}^2}\sum_\mu\bigl\|[X^\mu,\phi]\bigr\|^2+\frac{m^2}{2g_{\mathrm{YM}}^2}\|\phi\|^2,
+\qquad m\ge0,
+\]
+whose first term is the quadratic part about the constant block of the weight \(\mathrm e^{-S_{\mathrm E}}\) of the paragraph on the regulated Lorentzian integral at finite \(N\) in Section~\ref{sec:status-E}.
+At finite \(N\) the weight \(\mathrm e^{\mathrm iS}\) of Equation~\eqref{eq:Smatrix} with the printed sign reaches \(\mathrm e^{-S_{\mathrm E}}\) on the contours there, conditionally for \(N\ge3\), and for real observables the opposite orientation gives the complex conjugate integral, hence the same weight with conjugate phases; the constant block is not a configuration of finite matrices, and that passage is not made here.
+The orientation therefore does not enter what follows, and the sign recorded in the paragraph on the overall sign of the tree-level transfer of the quartic term is not fixed by it.
+At the constant block the pairs \((X^1,X^2)\) and \((X^3,X^4)\) act irreducibly on the factors of \(\mathcal H=\mathcal H_{12}\otimes\mathcal H_{34}\).
+Let \(K\) be the antiunitary operator on \(\mathcal H_{12}\) with \(KX^1K^{-1}=X^1\) and \(KX^2K^{-1}=-X^2\), unique up to a phase (complex conjugation in the number basis of \(X^1+\mathrm iX^2\)), and define on the Hilbert--Schmidt fluctuations the partial transpose
+\[
+\varrho(A\otimes B)=KA^\dagger K^{-1}\otimes B,
+\]
+extended linearly.
+It is a linear involution, isometric in the Hilbert--Schmidt norm, it commutes with \(\phi\mapsto\phi^\dagger\), it anticommutes with \(J_2\) and \(\mathrm{ad}_1\), and it commutes with \(J_1\), \(J_3\), \(J_4\), \(\mathrm{ad}_2\), \(\mathrm{ad}_3\) and \(\mathrm{ad}_4\); under the Weyl map it is \(f(x)\mapsto f(\bar x)\) with \(\bar x=(x^1,-x^2,x^3,x^4)\) (exact).
+Hence \(S_2\circ\varrho=S_2\), \(\varrho\) maps the range of \(1_{(0,\infty)}(J_2)\) onto that of \(1_{(-\infty,0)}(J_2)\), and \(\varrho T_s=T_{-s}\varrho\) for the inner translations \(T_s\phi=\mathrm e^{-\mathrm isX^1/\theta_1}\phi\,\mathrm e^{\mathrm isX^1/\theta_1}\), which translate \(J_2\) and preserve \(S_2\).
+The map \(\varrho\) is neither an automorphism nor an anti-automorphism of the algebra of the matrices, so the statement on the matrix algebra in the paragraph on the conjugate of the half-space state in Section~\ref{sec:status-B}, which concerns such maps, does not apply to it.
+Under the Weyl map the range of \(1_{(0,\infty)}(J_2)\) consists of the symbols supported in \(x^2>0\), and for every such test function \(f\), with \(C\) the covariance of \(\phi\),
+\[
+\iint\overline{f(\bar x)}\,C(x,y)\,f(y)\,\mathrm d^4x\,\mathrm d^4y
+=c\int\frac{\mathrm d^3k}{\omega}\,\Bigl|\int f(y)\,\mathrm e^{-\omega y^2/|\theta_1|-\mathrm ik\cdot\vec y}\,\mathrm d^4y\Bigr|^2\ge0,
+\]
+where \(c>0\), \(\vec y=(y^1,y^3,y^4)\) and \(\omega^2=G^{ij}k_ik_j+m^2\).
+A Gaussian measure is reflection positive exactly when its covariance is, so \(\mathrm e^{-S_2}\) is reflection positive for \(\varrho\) with the positive half \(1_{(0,\infty)}(J_2)\).
+The construction of~\cite{OsterwalderSchrader1973,OsterwalderSchrader1975} then gives, from the matrix data, a Hilbert space, a vacuum and a positive generator \(H\) with \(\mathrm e^{-sH}\) induced by \(T_s\) for \(s\ge0\).
+By the formula above they are the Fock space, the vacuum and the second quantization of \(\omega/|\theta_1|\) of the free field of the metric \(G^{-1}\) on \(\Pi\) with time \(x^2\), that is, the free field reconstructed from the Euclidean Gaussian measure that the preceding paragraph takes as an input.
+For this component, at the constant block and the Gaussian order, that input therefore follows from the matrix measure through \(\varrho\), without Assumption~\ref{ass:dictionary}, and the positivity holds for the whole Gaussian measure and not only for its two-point function; the equality of the time-zero and wedge algebras remains an input.
+For the connection fluctuations, \(\varrho\) composed with \(a^\mu\mapsto L^\mu{}_\nu a^\nu\), \(L=\operatorname{diag}(-1,1,1,1)\), maps \([X^\mu,\lambda]\) to \([X^\mu,\varrho\lambda]\) and preserves the norm of the field strength and the Gaussian connection action at \(\alpha=1\); it is the pairing \(P_\ast\) of the paragraph on the conjugate of the half-space state as a map of the fluctuations, and its positivity, recorded there for two-point functions of gauge-invariant probes, is not treated here.
+The inner rotation by \(\pi\) of the preceding paragraph, composed with \(\phi\mapsto\phi^\dagger\), acts on symbols as \(f\mapsto\overline{f\circ R}\), with \(R\) the rotation by \(\pi\) about the edge \(\{x^1=a,\ x^2=0\}\).
+It is not reflection positive with the positive half \(x^2>0\), nor with \(x^1>a\): \(R\) is the reflection across the boundary composed with \(x^1\mapsto2a-x^1\), respectively with \(x^2\mapsto-x^2\), and for a test function odd under the latter the form of \(R\) is minus the positive form of the reflection across the boundary.
+More generally, let \(A\) be an affine isometry of \(G^{-1}\) mapping an open half-space \(\mathsf H\) onto the interior of its complement.
+Then \(A\) is the reflection across \(\partial\mathsf H\) composed with an isometry \(S\) preserving \(\mathsf H\), which acts on the boundary data of the formula above by a unitary operator; the form of \(f\mapsto\overline{f\circ A}\) is the positive form composed with that operator, and it is nonnegative for all test functions supported in \(\mathsf H\) only if the operator is positive, hence the identity, that is only if \(S=1\) and \(\det A=-1\).
+By the statement on the matrix algebra every map induced by an automorphism or anti-automorphism acting affinely on the coordinate matrices has determinant \(1\), so none of them, the inner rotation composed with conjugation and the transpose in the number bases of both pairs among them, makes the Gaussian measure reflection positive with a half-space as positive half.
+On data at \(x^2=0\) supported in \(R_a\) the form of the rotation is positive: there \(R\) acts as \(x^1\mapsto2a-x^1\), and at fixed \((k_3,k_4)\) the equal-time covariance in \(x^1\) is a positive multiple of the modified Bessel function of order zero of \(Mu/|\theta_1|\), a Laplace transform of a positive measure in \(u\), where \(u\) is the sum of the distances to the edge and \(M^2=\theta_2^2(k_3^2+k_4^2)+m^2\).
+This is the positivity of \(\Delta^{1/2}\) on the vectors of the time-zero fields, and it does not construct the state space.
+Beyond the Gaussian order \(\varrho\) is not a symmetry.
+Under the Weyl map \((f\circ A)\star(g\circ A)=(f\star'g)\circ A\), with \(\star'\) the product of \(M\Theta M^{\mathrm T}\) for the linear part \(M\) of \(A\), so \(\varrho\) carries the commutator square \(\|[u,v]\|^2\) of two fluctuation components, a term of the quartic part of \(S_{\mathrm E}\), to the same functional with \(\theta_1\) reversed.
+For plane waves of momenta \(k=(\kappa,0,\lambda,0)\) and \(l=(0,\kappa,0,\lambda)\) the mean densities of the two functionals differ by a positive multiple of \(\sin(\theta_1\kappa^2)\sin(\theta_2\lambda^2)\), which is nonzero for suitable \(\kappa\), \(\lambda\) (exact).
+More generally, invariance of the commutator square under \(f\mapsto f\circ A\), composed with an orthogonal map of the component index and with conjugation, requires at leading order in a rescaling of the momenta \((k\cdot M\Theta M^{\mathrm T}l)^2=(k\cdot\Theta l)^2\) for all \(k\) and \(l\), hence \(M\Theta M^{\mathrm T}=\pm\Theta\) and \(\det M=1\).
+So in this class no map is both a reflection positive pairing of a half-space for the Gaussian measure and a symmetry of the quartic term, and beyond the Gaussian order the reconstruction remains an input.
+Every direction of a nondegenerate block has a noncommuting partner, so the time of such a cut does not commute with a coordinate of its slice, the space-time noncommutative class in which noncommutative scalar field theories have no perturbatively unitary \(S\)-matrix~\cite{GomisMehen2000}; whether this applies to the fluctuations of Equation~\eqref{eq:Smatrix} is not decided here.
+These statements are for the constant block, one scalar component outside the connection sector, with the stated remark on the connection fluctuations, and the Gaussian order, except for the statements on the quartic term; the identities for \(\varrho\) and for the forms are exact, with symbolic and numerical checks.
+They do not treat nonconstant backgrounds, on which \(\varrho\) is not shown to be a symmetry of the Gaussian part, the interacting measure, the cubic and matter terms of Equation~\eqref{eq:Smatrix}, or the equality of the time-zero and wedge algebras.
+The time \(x^2\) is the time of the reconstruction; its identification with a time of the emergent spacetime uses Assumption~\ref{ass:emergent-op}, and Assumption~\ref{ass:lorentzian} is not discharged.
+They do not derive Assumption~\ref{ass:dictionary}, and this paragraph does not close Problem~A.
+

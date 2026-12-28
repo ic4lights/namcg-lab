@@ -1,0 +1,43 @@
+@@EDIT E1 chapters/appH-microscopic-proofs.tex
+@@OLD
+The displayed action is bosonic. Add \(n_D\) Dirac fields
+@@NEW
+The matter term of Equation~\eqref{eq:Smatrix} is not specified. Add \(n_D\) Dirac fields
+@@END
+@@EDIT E2 chapters/appH-microscopic-proofs.tex
+@@OLD
+Supply the content of~\cite{IKKT1997}, an input since Equation~\eqref{eq:Smatrix} is bosonic: the ten-component vector
+@@NEW
+Supply the content of~\cite{IKKT1997}, an input since the matter term of Equation~\eqref{eq:Smatrix} is not specified: the ten-component vector
+@@END
+@@EDIT E3 chapters/appH-microscopic-proofs.tex
+@@OLD
+the fermion content of~\cite{IKKT1997}, an input since that equation is bosonic, with
+@@NEW
+the fermion content of~\cite{IKKT1997}, an input since the matter term of that equation is not specified, with
+@@END
+@@EDIT E4 chapters/appH-microscopic-proofs.tex
+@@OLD
+and (P2) is supplied content, since Equation~\eqref{eq:Smatrix} is bosonic.
+@@NEW
+and (P2) is supplied content, since the matter term of Equation~\eqref{eq:Smatrix} is not specified.
+@@END
+@@EDIT E5 chapters/appH-microscopic-proofs.tex
+@@OLD
+supplied as an input since the displayed action is bosonic: the ten-component vector
+@@NEW
+supplied as an input since the matter term of Equation~\eqref{eq:Smatrix} is not specified: the ten-component vector
+@@END
+@@EDIT E6 chapters/ch02-preliminaries.tex
+@@OLD
+        operator. NAMCG as formulated in the source notes is bosonic
+        at the microscopic level. Fermionic matter can be coupled to
+        the emergent vierbein later; it is not needed to obtain
+        \(G_{\mu\nu}\).
+@@NEW
+        operator. The matter term of the matrix action,
+        Equation~\eqref{eq:Smatrix}, is not specified in this book;
+        computations in Appendix~\ref{app:status} that need fermions
+        supply their content as an input, and that content enters the
+        induced coefficients computed there.
+@@END

@@ -11,7 +11,17 @@ generated_prev_post285: "2026-12-26 POST-285 pass (pathfinder; DIFF UPDATE cover
 generated_prev_post288: "2026-12-26 POST-288 pass (pathfinder; DIFF UPDATE covering integrations 200-202: 286 (ordinal 200, A, weight-free selection), 287 (201, B, normal-dependent boundary densities), 288 (202, A, FP/measure selection; 3(a) literal full scan, 30/30). Read: ledger ## 200-202; proposals/287-b-kref-normal-boundary/review-r3.md; proposals/288-a-fp-measure-selection/review-r2.md and review-r1.md (Pre-existing section); proposals/286-a-weight-free-selection/review-r2.md Scope; appH live L2302, L2345, L2412-2413, L2415, L2450, L4678-4680, L4995; ch17-agenda.tex L660-686; digest --check: DIGEST CURRENT (vacuous on a dirty tree). Previous frontier backed up to scratch/frontier-backup/frontier-20261226-1946.yaml. Advisory only; no label, status or priority touched; no mathematics originated."
 generated_prev_post294: "2026-12-27 POST-294 pass (pathfinder; DIFF UPDATE covering ledger ## 203-208: packages 289, 290 (batch), 291, 292, 293 (STRUCTURAL, author-approved D1+D2, integrated), 294 (STRUCTURAL, author-approved D6-a, integrated). Read: ledger ## 203-208 and the ## 293 block (L9655-9696); proposals/293-fund-selection-input/review-r2.md and proposals/294-fund-a-target-reconcile/review-r2.md Scope; live appH sec:status-A (live L12; A cut without a selected tuple L2599; Missing step L2655); ch17-agenda.tex L655-693 and the A criterion item L714-716; reports/graph/closure-audit-20261224.md; digest --check: DIGEST CURRENT (vacuous on a dirty tree). Previous frontier backed up to scratch/frontier-backup/frontier-20261227-0900.yaml. Advisory only; no label, status or priority touched; no mathematics originated."
 generated_prev_post296: "2026-12-27 POST-296 pass (pathfinder; DIFF UPDATE after integrations 209 (proposal 295, P_omega at first order) and 210 (proposal 296, H_S antisymmetry lemma and H_S' assumption); both r2 ACCEPT, MILESTONE none, Problem A OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL unchanged. Read: ledger ## 209 and ## 210 (index blocks L9698-9710 and the full entries), proposals/295-a-pomega-first-order/review- [superseded by POST-301]"
-generated: "2026-12-27 POST-301 pass + A CLOSURE AUDIT (pathfinder; DIFF UPDATE after ledger ## 211-215 = proposals 297-301, all r2/r3 ACCEPT, MILESTONE none, Problem A OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL unchanged). Read: ledger ## 207-215, appH Problem A section L13-3090 incl. L2655-3059 in full, ch17 L370-400 and L640-735, review Scope/Open-avenue sections of 295-301. Audit: reports/graph/a-closure-audit-20261227.md. Previous frontier backed up to scratch/frontier-backup/frontier-20261227-pre-audit.yaml. Advisory only; no label, status or priority touched; no mathematics originated."
+generated: "2026-12-27 POST-302 END-OF-RUN DIFF UPDATE (pathfinder; after proposal 302 route (a) scoping, r3 ACCEPT, M5, AUTHOR-DECISION A-302-1/2/3, NOT integrated; Problem A OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL unchanged; plus SME pre-merge review reports/sme-local-gpu-20261227-2330.md). Read: proposals/302-a-route-a-dictionary-scoping/review-r3.md in full, proposal-r3 L25-35, the SME report in full; digest --check DIGEST STALE (head changed), not generated. Previous frontier backed up to scratch/frontier-backup/frontier-20261227-end.yaml. Advisory only; no label, status or priority touched; no mathematics originated."
+generated_prev_post301: "2026-12-27 POST-301 pass + A CLOSURE AUDIT (pathfinder; DIFF UPDATE after ledger ## 211-215 = proposals 297-301, all r2/r3 ACCEPT, MILESTONE none, Problem A OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL unchanged). Read: ledger ## 207-215, appH Problem A section L13-3090 incl. L2655-3059 in full, ch17 L370-400 and L640-735, review Scope/Open-avenue sections of 295-301. Audit: reports/graph/a-closure-audit-20261227.md. Previous frontier backed up to scratch/frontier-backup/frontier-20261227-pre-audit.yaml. Advisory only; no label, status or priority touched; no mathematics originated."
+post302_bookkeeping: "POST-302 DIFF UPDATE. (1) Proposal 302 (fundamentality, STRUCTURAL, route (a) dictionary scoping) r3 ACCEPT | M5 | AUTHOR-DECISION | PROGRESS improving; no payload, not integrated; bounded no-go/structural sharpenings, PROGRAMME-CONDITIONAL, nothing DERIVED (review-r3 Scope). (2) Recorded bounded edges: clause (K) four-coordinate same-type positive-mixture no-go (Results 3-6), Result 7/7c and Result 8, N1 negative (no core coupling of the vacuum point to Theta-bar; hypothesis class quoted on each edge). (3) Author decision gate: A-302-1 choose the matching clause of ass:dictionary (R1c constant-Theta-bar scaffold, R2 delta contraction, R0 keep core and record (K) negated; default until ruled R0; researcher recommends R1c with guard only if T1(0) returns the correct s, else R0); A-302-2 whether to add (Phi) to route (a) in the appH Missing step (L3062-3065); A-302-3 whether to add an A-E dependency note at ch17 L688-691 (recommendation: no text change). R1c couples A to D1. (4) New A edges: A.route-a.T1-0-sign-s (rank 1, decision-neutral), A.route-a.T1-operator-metric-off-constant-block (2), A.route-a.core-ebar-Thetabar-coupling-via-Phi (3, blocked-by author A-302-1/2), A.route-a.null-class-selection-mechanism (4). A.route-a-exits-of-kinetic-sign-no-go untried -> attempted-open (rank 6, umbrella). (5) SME leads (never evidence): classical-term reference / Frenkel-Hartnoll double-counting gates any area coefficient from the Gauss-law chain (author flag; A.centre.classical-term-reference-and-SUN-gauss-law stays blocked-by:author-flag); analytic n->1 identity for 211 (parked refinement A.O1-a.odd-moment-f-tau-n-to-1, not promoted); arXiv:2303.08012 kinetic-sign check (lead on T1(0) and the exits edge, unverified). (6) Parked first-order refinements stay parked. (7) Nothing deleted; labels untouched."
+recommended_dispatch_post302:
+  note: "Advisory; orchestrator and author decide. N = 1 serial. Rule 1 (missing-step adjacency) and rule 2 (route (a) object gates the dependent first-order route-(b) refinements, kept parked) re-derived from review-302-r3 and the SME report; ch17 L683-693 and L721-723 to be re-grepped before dispatch."
+  next_1: {edge: A.route-a.T1-0-sign-s, chain: 4, problem: A, src: "review-302-r3 relaxation 1 and T1(0) recommendation; decision-neutral"}
+  next_2: {edge: A.route-a.T1-operator-metric-off-constant-block, chain: 4, problem: A, src: "review-302-r3 relaxation 4; after T1(0)"}
+  next_3: {edge: A.route-a.core-ebar-Thetabar-coupling-via-Phi, chain: 4, problem: A, src: "review-302-r3 relaxation 2; NOT dispatchable until author rules A-302-1/2 (STRUCTURAL)"}
+  next_4: {edge: A.route-a.null-class-selection-mechanism, chain: 4, problem: A, src: "review-302-r3 relaxation 3; meaningful only under R1c with correct s"}
+  next_5: {edge: A.dictionary-free-region-diamond-identification, chain: 4, problem: A, src: "review-294-r2 avenue 2"}
+counts_note_post302: "POST-302 LIVE yaml.safe_load parse: 13 gaps / 12 chains / 43 blocked_gaps entries / 456 attack edge ids (+7 minted this pass: 4 open, 3 bounded) / closable 273 (state untried, attempted-open or attempted-partial, excluding auxiliary-retired-D3 edges; the filter differs from earlier notes). File-parse counts, not statuses; nothing deleted."
 post296_bookkeeping: "POST-296 DIFF UPDATE (ledger ## 209, ## 210; proposals 295 and 296; both r2 ACCEPT; MILESTONE none). (1) A.P-omega-first-order and A.O1-a-omega-independence-LUV2-replica-entropy: untried -> attempted-open (accepted conditional; hypothesis classes quoted in prior_attempts; nothing DERIVED, Problem A OPEN). (2) New A edges (all from review Open avenues, src per edge): A.P-omega-first-order.extend-v-exact-omegaJX-bJ0 (1), A.O1-a.derive-HS-prime-frozen-cone-parametrix (2), A.O1-a.odd-moment-f-tau-n-to-1 (3), A.O1-a.b2-nonzero (4), A.HT-tangency-resolution-controlled (5), A.O1-a.entropy-shell-cut-bJ0 (7), A.O1-a.large-b-LUV-and-O1-b-map (8). Entries not minted: several modes and second order (review-295-r2 avenue 7, bottom priority, left unrouted). (3) A.P-omega-slice-momenta-state-on-range stays untried, rank 3 -> 6 (D4 order: after the residuals of steps 1 and 1b), with the b_2-shift obstruction recorded. (4) Rank integers on A edges are local to gap A (rank_post210); the global ordering is A before B (rule 2); ranks of non-A edges are not renumbered by this pass. Nothing deleted. No status, priority, completion or label touched."
 counts_note_post296: "POST-296 LIVE yaml.safe_load parse: 13 gaps / 12 chains / 40 blocked_gaps entries / 433 attack edge ids / closable 256 (state untried, attempted-open or attempted-partial, excluding auxiliary-retired-D3 edges; same counting applied to the pre-211 backup gives 426 edges / 249, so the earlier note figure 258 used a different filter). Delta +7 edges minted on A. File-parse counts, not statuses; nothing deleted."
 recommended_dispatch_post296:
@@ -1862,6 +1872,7 @@ gaps:
     rank_post301: 93
     parked_post301: "single-mode first-order refinement"
     post301_note: "PARKED POST-301 (advisory, rule 1): analytic proof of an n->1 identity recorded numerical in 211; refines a statistic inside the 211 conditional sub-lemma. Not deleted; revisit if audit Q1 says the first-order programme can reach the item."
+    post302_note: "POST-302 (SME lead, reports/sme-local-gpu-20261227-2330.md item 211, major presentational): the n->1 identity is numerical (13 values at 1e-12) and carries the entropy claim of the H_S' chain; an analytic proof is named as SME suggested target 3. The edge stays among the PARKED single-mode first-order refinements (parked_first_order_refinements_post301); not promoted; the author directive keeps first-order refinements parked until A-302-1 is decided."
   - id: A.O1-a.b2-nonzero
     rank_post210: 4
     named_as: "proposals/296-a-hs-proper-time-replica/review-r2.md Scope of what is established, Open avenues ranked 3, verbatim: b_2 != 0. Ledger ## 210 Next avenues (b_2!=0). Related: review-295-r2 Open avenues 2 (B shifts x^2 by b_2, which breaks commutation with ad_1)."
@@ -2002,6 +2013,8 @@ gaps:
     lead_for_researcher: "review-294-r2 further route-(b) ingredients: ass:emergent-op, G cut-to-dM identification, B regions off the Poisson chart, matrix-side attribution of the ch08 operator (pointers only, no method)."
     rank_post301: 2
     post301_note: "A closure audit 2026-12-27 section 5: route-(b) sub-problem 2 (R-b2); the one Missing-step clause 207-215 do not touch at all (every 209-215 closing sentence: \"identify the regions with diamonds without Assumption emergent-op ... close nothing in Problem A\"). Consumers: B stationarity H_D, G(i). Ranked 2."
+    rank_post302: 5
+    post302_note: "POST-302: ranks 1-4 taken by A.route-a.* (T1(0), T1, (Phi) coupling [author-gated], null-class selection); this route-(b) edge (review-294-r2 avenue 2) is the next route-(b) positive-aimed edge."
   - id: A.route-a-exits-of-kinetic-sign-no-go
     rank_post294: 10
     named_as: "proposals/294-fund-a-target-reconcile/review-r2.md Scope of what is established Avenues ranked 3, verbatim in substance: route (a) beyond the flat Abelian class, through the recorded exits of the kinetic-sign no-go (appH N, cited there as L9785-9786)."
@@ -2012,14 +2025,18 @@ gaps:
     missing_inputs:
     - "no source states a derivation; the exits are recorded, not worked"
     prior_attempts:
+    - {ref: proposals/302-a-route-a-dictionary-scoping, verdict: "r3 ACCEPT | M5 | AUTHOR-DECISION (not integrated)", outcome: bounded, hypothesis_class: "four-coordinate class of same-type quadratic transfers and their positive mixtures on real data; clause (K) as matching to g^(0)=eta in matrix labels (proposal-r3 L31)"}
     - {ref: proposals/127-n-dict-kinetic-sign, verdict: "r2 ACCEPT (STRUCTURAL)", outcome: bounded, hypothesis_class: "quadratic eta/g0-contracted commutator transfers of ass:dictionary on real nondegenerate Theta, declared two-contraction exhaustion input; flat Abelian class (frontier N.dict-kinetic-sign record; re-quote from the accepting review before dispatch)"}
-    state: untried
-    rank: 10
+    state: attempted-open
+    rank: 6
     closure_relevance: input
     rank_reason: "review-294-r2 avenue 3 (third of three); a relaxation named by a source, ranked below route-(b) avenues and the D4 order"
     minted_post294: "MINTED POST-294 from the cited review Scope/avenues and ledger ## 207-208 (author decision D4); the planner adds no method."
     rank_post301: 1
     post301_note: "A closure audit 2026-12-27 (reports/graph/a-closure-audit-20261227.md section 5): route-(a) structural pass ranked 1 by discharge of the Missing step (one object, whole item). Named at review-294-r2 avenue 3; no integrated A text from 207-215 touches it; a fundamentality (STRUCTURAL) scoping pass is the directive 2026-12-27 form. Planner adds no method."
+    rank_post302: 6
+    post302_note: "POST-302: scoping pass delivered by proposal 302 (r3 ACCEPT, M5, AUTHOR-DECISION A-302-1/2/3, NOT integrated). Remaining exits are carried as the A.route-a.* edges (T1(0) rank 1, T1, (Phi) coupling gated, null-class selection). This parent stays as the umbrella; no re-attempt inside the bounded class."
+    lead_for_researcher_post302: "SME lead (reports/sme-local-gpu-20261227-2330.md; unverified, abstract-level): read the kinetic-sign section of arXiv:2303.08012 before relying on the no-go as a field statement."
   - id: A.P-omega-domain-hypothesis-and-unbounded-regions
     rank_post294: 12
     named_as: "proposals/293-fund-selection-input/review-r2.md Scope of what is established, after the ranked list, verbatim in substance: a new relaxation that could widen E1 - the domain hypothesis in the first-order equivariant class, and unbounded regions (wedges), which need a separate definition."
@@ -5017,6 +5034,129 @@ gaps:
     rank_reason: "gated on the author flag."
     parked_post301: "gated on author flag"
     minted_post301: "MINTED POST-301 from the cited sources (src named per edge); the planner adds no method."
+    lead_for_researcher: "-"
+    post302_note: "POST-302 (SME pre-merge review reports/sme-local-gpu-20261227-2330.md, lead only): flagged major - the area-order third term depends on the reference of the classical term, so no area coefficient from the Gauss-law chain (214, 215) is meaningful until that reference is fixed; same issue as the Frenkel-Hartnoll (arXiv:2301.01325) / Donnelly-Wall (arXiv:1412.1895) double-counting flag (author flag, not in manuscript). Still blocked-by:author-flag; no state change; stays blocked until the author decides. Frenkel-Hartnoll and Donnelly-Wall read at abstract level only; not independently verified."
+  - id: A.route-a.T1-0-sign-s
+    rank_post302: 1
+    named_as: "review-302-r3 Scope relaxation 1 and Recommended disposition (T1(0) recommendation, option (i)): the sign s of the plain eq:Smatrix contraction with coefficient -1/(4 g_YM^2) relative to eq:Smicro; decision-neutral, does not depend on A-302-1; decides whether R1c is available at all."
+    requires_symbols:
+    - "sign s of eq:Smatrix relative to eq:Smicro"
+    available_from:
+    - "eq:Smicro, eq:Smatrix (ch03 L224-231 as read by review-302-r3)"
+    missing_inputs:
+    - "no source supplies s; T1(0) pending"
+    prior_attempts:
+    - {ref: proposals/302-a-route-a-dictionary-scoping, verdict: "r3 ACCEPT | M5 | AUTHOR-DECISION (not integrated)", outcome: bounded, hypothesis_class: "- (untried edge; the r3 results are context)"}
+    state: untried
+    rank: 1
+    closure_relevance: input
+    rank_reason: "review-302-r3 relaxation 1 and recommendation: dispatch now, decision-neutral, gates A-302-1 (wrong s excludes R1c, default R0); rule 1 derives an input the matching-clause decision consumes"
+    minted_post302: "MINTED POST-302 from the cited review (src named per edge); the planner adds no method."
+    lead_for_researcher: "SME lead (reports/sme-local-gpu-20261227-2330.md, Literature checked and Suggested next target 4; abstract-level, unverified, never evidence): the kinetic-sign section of arXiv:2303.08012 (Euclidean induced gravity) is the check to read before relying on the route (a) no-go as a statement about the field. The planner states no method."
+  - id: A.route-a.T1-operator-metric-off-constant-block
+    rank_post302: 2
+    named_as: "review-302-r3 Scope relaxation 4 'T1 proper (the operator metric off the constant block)' and Recommended disposition 'dispatch T1(0) now, then T1'."
+    requires_symbols:
+    - "operator metric of the fluctuation operator off the constant block"
+    available_from:
+    - "A.route-a.T1-0-sign-s (sequenced after)"
+    missing_inputs:
+    - "T1(0) result s; no source supplies the operator metric off the constant block"
+    prior_attempts:
+    - {ref: proposals/302-a-route-a-dictionary-scoping, verdict: "r3 ACCEPT | M5 | AUTHOR-DECISION (not integrated)", outcome: bounded, hypothesis_class: "- (untried edge)"}
+    state: untried
+    rank: 2
+    closure_relevance: input
+    rank_reason: "review-302-r3 ranks it 4th of eight relaxations but the recommendation orders it directly after T1(0); positive-aimed, same missing-step object (clause K)"
+    minted_post302: "MINTED POST-302 from the cited review (src named per edge); the planner adds no method."
+    lead_for_researcher: "-"
+  - id: A.route-a.core-ebar-Thetabar-coupling-via-Phi
+    rank_post302: 3
+    named_as: "review-302-r3 Scope relaxation 2: a core coupling between I (the frame/eta index) and the matrix labels, breaking the U(N)xU(4)/mu separation; (Phi) is the candidate, subject to the shift symmetry at appH L7700; Known obstruction under A-302-1; A-302-2 asks whether (Phi) enters route (a) at appH Missing step L3062-3065."
+    requires_symbols:
+    - "core coupling of vacuum point to Theta-bar"
+    - "(Phi)"
+    available_from:
+    - "A.route-a.N1 negative (obstruction record)"
+    missing_inputs:
+    - "author ruling on A-302-1 (R1c vs R2 vs R0) and A-302-2"
+    - "no current core equation couples the vacuum point to Theta-bar"
+    prior_attempts:
+    - {ref: proposals/302-a-route-a-dictionary-scoping, verdict: "r3 ACCEPT | M5 | AUTHOR-DECISION (not integrated)", outcome: bounded, hypothesis_class: "Presentation-B tree level, eq:Smicro + eq:V, A_mu = 0, constant Theta-bar entering only via g^(0) (review-302-r3 Scope of what is established, Hypothesis class of the N1 negative)"}
+    state: blocked-by:author-decision-A-302-1-and-A-302-2
+    rank: 3
+    closure_relevance: input
+    rank_reason: "review-302-r3: under R1c (Phi) also gates the O-unify_vac alignment; STRUCTURAL (fundamentality, mandatory gatekeeper full scan); not dispatchable until the author rules; edge stays on the frontier"
+    minted_post302: "MINTED POST-302 from the cited review (src named per edge); the planner adds no method."
+    lead_for_researcher: "-"
+  - id: A.route-a.null-class-selection-mechanism
+    rank_post302: 4
+    named_as: "review-302-r3 Scope relaxation 3: a selection mechanism for the null class Theta-bar_{mu nu}Theta-bar^{mu nu} = 0 with Pf Theta-bar != 0 ('Stationarity does not select it'); equivalent content of O-unify_vac with the aligned time row (Result 7c(a),(b))."
+    requires_symbols:
+    - "null class selection"
+    - "aligned locked time row"
+    available_from:
+    - "Result 7c (302, not integrated)"
+    missing_inputs:
+    - "no source supplies a selection mechanism; meaningful only if R1c is adopted (A-302-1) and T1(0) returns the correct s"
+    prior_attempts:
+    - {ref: proposals/302-a-route-a-dictionary-scoping, verdict: "r3 ACCEPT | M5 | AUTHOR-DECISION (not integrated)", outcome: bounded, hypothesis_class: "Presentation-B tree level, eq:Smicro + eq:V, A_mu = 0, constant Theta-bar entering only via g^(0) (review-302-r3 Scope of what is established, Hypothesis class of the N1 negative)"}
+    state: untried
+    rank: 4
+    closure_relevance: input
+    rank_reason: "review-302-r3 relaxation 3; positive-aimed but sequenced after T1(0)/A-302-1 (R1c only); STRUCTURAL if it changes the core"
+    minted_post302: "MINTED POST-302 from the cited review (src named per edge); the planner adds no method."
+    lead_for_researcher: "-"
+  - id: A.route-a.clause-K-four-coordinate-same-type-positive-mixture-no-go
+    rank_post302: 200
+    named_as: "review-302-r3 Scope 'Results 3-6 as rescoped' (proposal-r3 L31): within the four-coordinate class of same-type quadratic transfers and their positive mixtures on real data, clause (K) of ass:dictionary (ch03 L358-361) is not derivable under the current core (K = matching to g^(0)=eta in matrix labels, Lorentzian contraction)."
+    requires_symbols:
+    - "clause (K)"
+    available_from:
+    - "-"
+    missing_inputs:
+    - "wider classes (D>4 mixtures, loop/non-quadratic, mixed-sign) are named open relaxations 5-7, no source works them"
+    prior_attempts:
+    - {ref: proposals/302-a-route-a-dictionary-scoping, verdict: "r3 ACCEPT | M5 | AUTHOR-DECISION (not integrated)", outcome: bounded, hypothesis_class: "four-coordinate class of same-type quadratic transfers and their positive mixtures on real data; clause (K) as matching to g^(0)=eta in matrix labels with a Lorentzian contraction (quoted from proposal-r3 L31; review-302-r3: Results 3-6 as rescoped); D>4 mixtures, loop-induced or non-quadratic transfers, mixed-sign sectors not covered"}
+    state: bounded
+    rank: 200
+    closure_relevance: bounded-record
+    rank_reason: "accepted bounded no-go (not integrated); re-attempting inside the class is never ranked closable; wider-class extension ranks last (rule 1)"
+    minted_post302: "MINTED POST-302 from the cited review (src named per edge); the planner adds no method."
+    lead_for_researcher: "-"
+  - id: A.route-a.result7-7c-result8-vacuum-alignment-bounds
+    rank_post302: 201
+    named_as: "review-302-r3 Scope: Result 7 (fixed identification frame), Result 7c (a) null class Theta-bar_{mu nu}Theta-bar^{mu nu}=0 with Pf != 0, (b) alignment, (c) GL(4) vacuity; Result 8: the representative vacuum fails O-unify_vac in matrix labels and in the whole O(3,1) admissible class."
+    requires_symbols:
+    - "O-unify_vac"
+    available_from:
+    - "-"
+    missing_inputs:
+    - "derived alignment and derived vacuum point (see A.route-a.null-class-selection-mechanism and A.route-a.core-ebar-Thetabar-coupling-via-Phi)"
+    prior_attempts:
+    - {ref: proposals/302-a-route-a-dictionary-scoping, verdict: "r3 ACCEPT | M5 | AUTHOR-DECISION (not integrated)", outcome: bounded, hypothesis_class: "fixed identification frame / admissible class 'matrix labels up to O(3,1)' (frames in which the eq:Smatrix contraction is eta); Result 8 holds in the whole O(3,1) admissible class (review-302-r3 Scope of what is established)"}
+    state: bounded
+    rank: 201
+    closure_relevance: bounded-record
+    rank_reason: "accepted exact structural sharpenings, PROGRAMME-CONDITIONAL, nothing DERIVED; ranked below untried positive-aimed edges"
+    minted_post302: "MINTED POST-302 from the cited review (src named per edge); the planner adds no method."
+    lead_for_researcher: "-"
+  - id: A.route-a.N1-no-core-coupling-vacuum-point-to-Thetabar
+    rank_post302: 202
+    named_as: "review-302-r3 Scope and Hypothesis class of the N1 negative: no current core equation ties the vacuum point (e-bar) to Theta-bar; the vacuum manifold is Theta-bar-degenerate at tree level (appH L10213)."
+    requires_symbols:
+    - "vacuum manifold M = vU"
+    available_from:
+    - "-"
+    missing_inputs:
+    - "relaxations 2-8 of review-302-r3 Scope"
+    prior_attempts:
+    - {ref: proposals/302-a-route-a-dictionary-scoping, verdict: "r3 ACCEPT | M5 | AUTHOR-DECISION (not integrated)", outcome: bounded, hypothesis_class: "Presentation-B tree level, eq:Smicro + eq:V, A_mu = 0, constant Theta-bar entering only via g^(0) (review-302-r3 Scope of what is established, Hypothesis class of the N1 negative)"}
+    state: bounded
+    rank: 202
+    closure_relevance: bounded-record
+    rank_reason: "accepted bounded negative; relaxation named by the review (core coupling via (Phi)) is carried on A.route-a.core-ebar-Thetabar-coupling-via-Phi"
+    minted_post302: "MINTED POST-302 from the cited review (src named per edge); the planner adds no method."
     lead_for_researcher: "-"
   post231_note: "POST-231 (items 231/232; NO integration ordinal; ledger ## 231 L7528-7601). ONE EDGE MINTED on this gap: A.coframe-identification-route-i (chain-4 head, rank 1) - review-r2 ranked relaxations item 1 / route (i), the Problem A coframe identification (appH L5151-5155; the operator-construction half already displayed at L5100-5151), the upstream gate for the F ass:emergent-op discharge on route (i) and for DERIVED status of any B/F derivation (ch17 L671-676); queued by the gatekeeper routing (review-r2 L140; ledger ## 231 Routing: attack the upstream gate before further F edges). Chain 4 UNPARKED for this single named edge (reconciliation on chain 4); the A Missing step itself remains unrouted (blocked_gaps A.identification-and-continuum untouched). The scout Task-4 directive is weighed with the F4 conflation caveat and is pointer-only. No label touched; Problem A stays OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL (appH L15-20 verbatim)."
   post234_note: "POST-234 (item 234; RECORD-ONLY; ledger ## 234 L7682-7690). COFRAME-GAP AVENUE STATUS, after the R1 consumption: R1 (matter-coupling alignment) EXHAUSTED WITHIN ITS CLASS (analysed-bounded-negative; no_gos_summary entry 234; the edge carries the full record); F2 (derived scale tie) NECESSARY BUT NOT SUFFICIENT, NOT a standalone next package (item-234 4.2 item 2: no constant-l rescaling makes the alignment residual an identity and no l(x) != 0 makes the defect vanish for generic background Theta); F3 (out-of-class mechanisms: Moyal corrections at the cutoff, fermionic/additional-scalar determinants, dynamical operator Theta) RECORDED-NOT-PROPOSED with acceptance constraints F3(i)-(iii) ((i) a bridge violating the displayed coordinate/internal grammar; (ii) a potential deformation evading the spectrum obstruction - within the invariant family that means selecting Theta itself, out of class; (iii) genuine cutoff dynamics beyond the displayed operator content); F4 (R4 wider-class mapping) RECORD-ONLY BOTTOM with acceptance criteria F3(i)-(iii); F1 (= D1.locked-frame-dictionary-independence, chain 7) the ONLY positive-aimed avenue, AUTHOR-PARKED and gated on the item-059 noncompact-SO(3,1) open point, rank risen per the derivation-first directive. PER THE DERIVATION-FIRST QUALIFICATION THE COFRAME GAP IS PARKABLE PENDING AN AUTHOR CHAIN-7 DECISION: every positive avenue on it is author-parked, gated behind the author, or recorded-not-proposed because its plausible outcome is the same bounded no-go in a further class; no autonomous dispatch can reopen it. The author decisions that would reopen positive-aimed coframe work: (a) unpark chain 7 / dispatch D1.locked-frame-dictionary-independence (F1), and/or (b) attack the item-059 noncompact-SO(3,1) open point. The A Missing step (modular identification, appH L2190-2197) remains untouched and unrouted (blocked_gaps A.identification-and-continuum stands; the grammar lemma SHARPENS item-233 upstream note: ass:dictionary assumed bridge cannot be repaired by any matter-sector coupling in the displayed grammar). Problem A stays OPEN / CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL (labels not touched). Streak note (ledger ## 234 L7689): fourth consecutive record-only bounded negative (231, 232, 233, 234); no positive derivation among them; the only positive-aimed avenue remaining on the coframe gap is F1, author-parked."
@@ -12861,6 +13001,13 @@ chains:
   post70: 'POST-70 (items 142 ordinal 68 and 143 ordinal 69 integrated; appH sec:status-A L12-183: 142 paragraph L146-163, 143 paragraph L164-175, Missing step L176-183). A.map.rank4-weyl-pair-uniqueness consumed by 143 (attempted-open, rank 45, history). A.map.rank4-fluctuation-dictionary-test SKIPPED by the orchestrator per adversary-P 20261129-1605 A1/A2/A7 (tautological at quadratic order, class differs from ass:dictionary; not dead, rank 21, re-entry conditions on the edge). Dispatch queue, derivation-first and rule 2 (A is the upstream gate of the DERIVED status of B and F, ch17 L671-675): head A.map.rank4-dictionary-free-cut (1), A.map.rank4-commutative-bridge (2), A.map.rank4-alphan-selection (3), A.map.rank4-matrix-integral-selection (4); A.map.rank4-theta23-mod-family (5) and A.map.rank4-criterion-beyond-quadratic (6) flagged: plausible outcome only a statistic of a gauge class / the same classification in a wider class. All edit the same sec:status-A passage; one at a time. A.map.theta2-pullback-select stays blocked-by:author-direction. Coordinate A.map.rank4-dictionary-free-cut with chain-2 edge G.cut-pm (same cut object, different passage): dispatch one, merge before integration.'
   skipped_2026_11_28_post61: "A.map.theta2-pullback-select SKIPPED pending a defined input class (adversary-P F4/F5/F6; ledger decision 2026-11-28). Other chain-4 edges untouched."
   edges:
+  - A.route-a.T1-0-sign-s
+  - A.route-a.T1-operator-metric-off-constant-block
+  - A.route-a.core-ebar-Thetabar-coupling-via-Phi
+  - A.route-a.null-class-selection-mechanism
+  - A.route-a.clause-K-four-coordinate-same-type-positive-mixture-no-go
+  - A.route-a.result7-7c-result8-vacuum-alignment-bounds
+  - A.route-a.N1-no-core-coupling-vacuum-point-to-Thetabar
   - A.omega-eps-in-B-variable
   - A.third-term-YmY0-commutator-size
   - A.beyond-first-order-algebra-all-orders
@@ -13403,6 +13550,9 @@ chains:
   problem: 'package-281 routed batch correction (appH Problem A/B passages and appG, ch16, appE, ch05, ch01, ch09); no status change'
   notes: "POST-281 (2026-12-26): ONE batch-correction chain for review-r4's routed list (ledger ## 195). EXCLUSIVE: it shares appH with chains 3, 4 and 11 and so is serialised (never concurrent; N = 1). Ordinal accounting: ordinal 195 was a literal full scan (5 gatekeeper passes, ledger ## 195); 196 is next; ordinal 197 owes a protocol-3(a) literal full scan, so the package at 197 should be light and this batch is the recommended 197 slot. Whether the 195 scan resets the 3(a) every-5th cadence is for the orchestrator and author (the 197 date is carried from the orchestrator instruction and the post-280 frontier). Author-only items m4 and the R7 H and G qualifiers are NOT in this chain (blocked_gaps). Merge at dispatch with the residual chain-11 appH tidies."
 blocked_gaps:
+- gap: 'A.route-a.core-ebar-Thetabar-coupling-via-Phi (edge; review-302-r3 relaxation 2)'
+  blocked_by: 'author decisions A-302-1 and A-302-2 (proposal 302 r3, M5, not integrated)'
+  unblock_per_sources: 'review-302-r3 Author decisions: A-302-1 chooses the matching clause (R1c/R2/R0); A-302-2 decides whether (Phi) is added to route (a) at appH Missing step L3062-3065; T1(0) (sign s) should be in hand when the author rules. Under R1c, (Phi) also gates the O-unify_vac alignment. The shift symmetry at appH L7700 is the named constraint. Planner records only.'
 - gap: 'A.selection-regularised-gamma1-joint-regulator (edge; review-288-r2 avenue 4)'
   blocked_by: 'author-sanctioned regulator (review-288-r2: it needs an author-sanctioned regulator)'
   unblock_per_sources: 'review-288-r2 Open avenues 4: A regularised Gamma_1 with a joint regulator. This relaxes formality, and a non-cancelling Lambda^2 G-dependence would make the measure select. It needs an author-sanctioned regulator. No agent chooses the regulator (planner records only).'

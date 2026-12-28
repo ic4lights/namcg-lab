@@ -1,0 +1,50 @@
+\paragraph{Rotation positivity of the one-loop two-point function on the time-zero fields at the constant block (derivation within the class; bounded obstruction; not closure).}
+Keep the setting of the two preceding paragraphs and take two real scalar components \(u\) and \(v\) there, outside the connection sector, both with the weight \(\mathrm e^{-S_2}\) of the preceding paragraph and the same \(m\), and the commutator-squared term
+\[
+V=\frac{1}{2g_{\mathrm{YM}}^2}\bigl\|[u,v]\bigr\|^2 .
+\]
+For functionals of the time-zero fields of \(u\) in \(R_a\) the rotation by \(\pi\) about the edge acts as \(x^1\mapsto2a-x^1\) on \(\Pi\), and its form on the fields smeared with a test function \(f\) on \(R_a\) is fixed by the two-point function of \(u\).
+Integrating out \(v\) at first order in \(V\) adds \(\tfrac{1}{2g_{\mathrm{YM}}^2}\langle u,Mu\rangle\) to the action of \(u\), with \(M=\mathbb E[\mathrm{ad}_v^2]\ge0\) and \(\mathrm{ad}_v^2u=v\star v\star u-2\,v\star u\star v+u\star v\star v\).
+For a plane wave \(e_p\) one has \(\mathbb E[v\star v]=c\) and \(\mathbb E[v\star e_p\star v]=C_v(\Theta p)\,e_p\), where \(C_v\) is the covariance of \(v\) in position space and \(c=C_v(0)\) its coincident value, so the multiplier of \(M\) is \(2c-2C_v(\Theta p)\).
+Evaluated at \(\Theta p\), the metric of \(S_2\) gives the Euclidean length \(\lvert p\rvert\), so \(C_v(\Theta p)\) is a positive multiple of
+\[
+\varphi\bigl(\lvert p\rvert^2\bigr),
+\qquad
+\varphi(s)=\frac{m\,K_1(m\sqrt s)}{\sqrt s}=\frac1s-m\int_0^\infty\frac{J_1(m\tau)}{\tau^2+s}\,\mathrm d\tau ,
+\]
+with \(K_1\) and \(J_1\) the Bessel functions of order one; the integral representation is exact.
+Since \(\varphi(s)\) grows without bound as \(s\) tends to zero for every \(m\), this multiplier is nonnegative only for the infinite coincident value of the unregularised covariance.
+With \(c\) instead taken as a finite local constant, under which the multiplier is negative at small \(\lvert p\rvert\), and absorbed with \(m^2\) into a constant \(\mu^2\ge0\), the two-point function of \(u\) with this self-energy resummed is a positive multiple of \(1/D\), where for momenta \(p=(p_1,p_2,q)\), \(q=(p_3,p_4)\), \(P^2=p_1^2+p_2^2\) and a constant \(\epsilon>0\) proportional to \(g_{\mathrm{YM}}^2\),
+\[
+D=\theta_1^2P^2+\theta_2^2\lvert q\rvert^2+\mu^2-2\epsilon\,\varphi\bigl(P^2+\lvert q\rvert^2\bigr).
+\]
+At fixed \(q\) the form on data \(f\) on \(R_a\) is \(\iint\overline{f_q(s)}\,w_q(s+t)\,f_q(t)\,\mathrm ds\,\mathrm dt\), with \(s\) and \(t\) the distances to the edge and \(w_q(r)\) the two-dimensional Fourier transform in \((p_1,p_2)\) of the two-point function at distance \(r\).
+By the representation theorem for continuous functions \(w\) on an interval with \(w(s+t)\) a kernel of positive type~\cite[Chapter~VI, Theorem~21]{Widder1941}, a continuous \(w_q\) bounded at infinity makes this form nonnegative for every \(f_q\) exactly when \(w_q(r)=\int\mathrm e^{-\lambda r}\,\mathrm d\nu_q(\lambda)\) with a positive measure \(\nu_q\) on \([0,\infty)\); for the Gaussian measure \(\nu_q\) has the density \((\lambda^2-\omega_q^2)^{-1/2}\) on \(\lambda>\omega_q\) and vanishes below \(\omega_q\), where \(\omega_q^2=(\theta_2^2\lvert q\rvert^2+\mu^2)/\theta_1^2\), as in the Bessel representation of the preceding paragraph with \(\mu\) in place of \(m\).
+The factor \(\varphi\) has a pole at \(P^2=-\lvert q\rvert^2\) and a continuum at \(P^2=-\lvert q\rvert^2-\tau^2\) of weight \(-mJ_1(m\tau)\,\mathrm d\tau\).
+Write \(\tau_q^2=\omega_q^2-\lvert q\rvert^2\), which equals \(\mu^2/\theta_1^2\) for \(\theta_1=\theta_2\); for \(m>0\) and \(\tau_q>0\), which holds for \(\mu>0\) and small \(\lvert q\rvert\), the continuum begins below the threshold \(\omega_q\).
+At first order in \(\epsilon\), about the Gaussian weight with \(\mu^2\) in place of \(m^2\), the density of \(\nu_q\) at \(\lvert q\rvert<\lambda<\omega_q\), where the Gaussian part vanishes, is a positive multiple of
+\[
+\frac{1}{\theta_1^4\tau_q^4\sqrt{\lambda^2-\lvert q\rvert^2}}
+-\int_0^{T}\frac{m\,J_1(m\tau)\,\mathrm d\tau}{\theta_1^4(\tau_q^2-\tau^2)^2\sqrt{T^2-\tau^2}},
+\qquad T^2=\lambda^2-\lvert q\rvert^2,
+\]
+and as \(\lambda\) tends to \(\omega_q\) the integral grows like \((\omega_q-\lambda)^{-3/2}\) times a positive multiple of \(J_1(m\tau_q)\), while a real local constant contributes only at \(\lambda\ge\omega_q\).
+So if \(J_1(m\tau_q)>0\), as for \(0<m\tau_q<j_{1,1}\) with \(j_{1,1}\) the first positive zero of \(J_1\), then for every \(\epsilon>0\) the form at first order is negative on some data at this \(q\), whatever the real local constant, and no bound of the first-order term below by a multiple of the Gaussian form holds on the time-zero fields (exact).
+For every \(m\ge0\) a positive local constant alone, such as \(2c\) about the Gaussian weight with \(m^2\), already excludes a uniform bound of this kind: its first-order term is a negative multiple of the form of \(C_u^2=-\partial C_u/\partial m^2\), with \(C_u\) the covariance of \(u\), whose ratio to the Gaussian form grows without bound with the distance of the data from the edge, and in the regularisation by the clock and shift matrices of odd order \(N\), with the Gaussian part the nearest-neighbour Laplacian of the symbols with the bonds across the line opposite to the edge removed, for the orders computed this ratio increases with the distance and its largest value increases with \(N\).
+For the resummed two-point function, if \(J_1(m\tau_q)>0\) then for fixed \(q\neq0\) and small \(\epsilon\) the function \(D\) of \(z=P^2\), continued from \(\operatorname{Im}z>0\) across the continuum near \(-\omega_q^2\), has a zero \(z_\ast\) with
+\[
+\operatorname{Im}z_\ast=\frac{\pi\epsilon\,m\,J_1(m\tau_q)}{\theta_1^2\,\tau_q}\bigl(1+O(\epsilon)\bigr)>0,
+\]
+by Rouch\'e's theorem, so \(z_\ast\) lies off the real axis on the sheet of \(D\) itself; for such \(\epsilon\) also \(D\) is positive and increasing on \(P^2\ge0\), and \(w_q\) is bounded.
+A function \(w_q\) of the form above with a positive \(\nu_q\) has a transform \(\int\mathrm d\nu_q(\lambda)\,2\pi\lambda(\lambda^2+z)^{-3/2}\) that is analytic off \((-\infty,0]\), whereas \(1/D\) has a pole at \(z_\ast\); hence for these \(q\) the rotation form of the resummed one-loop two-point function is not nonnegative on the time-zero fields (exact).
+For \(m=0\), the case without the mass term of \(S_2\), which the quadratic part of \(S_{\mathrm E}\) does not contain, \(\varphi(s)=1/s\), the continuum is absent, and with \(x=P^2+\lvert q\rvert^2\) and \(\beta=(\theta_2^2-\theta_1^2)\lvert q\rvert^2+\mu^2\),
+\[
+\frac1D=\frac{x}{\theta_1^2(x-x_+)(x-x_-)},
+\qquad
+x_\pm=\frac{-\beta\pm\sqrt{\beta^2+8\epsilon\theta_1^2}}{2\theta_1^2},
+\]
+a sum of two simple poles in \(P^2\) with positive residues; for \(\lvert q\rvert^2>x_+\) both lie at \(P^2<0\), so \(\nu_q\) is positive and the rotation form of the resummed one-loop two-point function is nonnegative on the time-zero fields at this \(q\) (exact), while for \(\lvert q\rvert^2<x_+\) one pole lies at \(P^2>0\).
+For \(m>0\) both statements come from the continuum of the nonplanar part \(C_v(\Theta p)\), which depends through \(\Theta\) on the momentum \(p_1\) conjugate to the distance from the edge.
+These statements are for the constant block, two scalar components, the contraction of \(v\) at one loop with its coincident value as a finite local constant, and the two-point function; the cubic coupling to the connection fluctuations, the four-leg term of \(V\) on the time-zero fields, the time-zero momenta and the higher chaoses are not treated, and a consistent regularisation of \(c\) and \(C_v\) is not given.
+They do not construct an interacting state space, and for \(m=0\) the positivity of the two-point function does not give the positivity of the interacting measure; beyond the Gaussian order the reconstruction remains an input.
+They do not derive Assumption~\ref{ass:dictionary}, and this paragraph does not close Problem~A.

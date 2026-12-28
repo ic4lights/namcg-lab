@@ -1,0 +1,43 @@
+\paragraph{The one-loop self-energy at the constant block with a common proper-time cut-off (conditional; not closure).}
+Keep the constant block, the content, the operators \(H_i\) and the notation of the preceding paragraph, and regularise the one-loop effective action by one proper-time cut-off \(t_0>0\) common to all species,
+\[
+\Gamma^{t_0}_\varsigma=-\frac12\sum_iw_i\int_{t_0}^\infty\frac{\mathrm dt}{t}\,\mathrm e^{-t\varsigma}\operatorname{Tr}\mathrm e^{-tH_i},
+\qquad\varsigma\ge0,
+\]
+with the spinor entering through its operator \(H_i\), the square of its Clifford operator on the chiral subspace as in~\cite[Equation~(3.14)]{IKKT1997}, so that the cut-off is common although that operator is of first order, and only the modulus of the fermion determinant is regularised.
+Each \(H_i\) is covariant under unitary conjugation of the matrices, so \(\Gamma^{t_0}_\varsigma\) is invariant under the background gauge transformations.
+At the constant block \(\operatorname{Tr}\mathrm e^{-tH_i}\) is not trace class: per unit volume of the symbols it is \(d_i/(16\pi^2t^2\theta_1^2\theta_2^2)\), that is \(d_i/(4t^2\theta_1\theta_2)\) per state of \(\mathcal H\), whose states have density \(1/(4\pi^2\theta_1\theta_2)\) per unit volume, and the species sum of these vanishes at every \(t\) since \(c_0=0\).
+For fluctuations whose Weyl symbols are Schwartz functions, the terms of the Duhamel expansion at fixed \(t>0\) of the difference of \(\operatorname{Tr}\mathrm e^{-tH_i}\) between \(\bar X+A\) and \(\bar X\) are trace class: each contains a left or right multiplication by such a symbol, a product of two multiplications by square-integrable symbols, and each of these composed with \(\mathrm e^{-rt(-\Box_{\bar X})}\), \(r>0\), is a Hilbert--Schmidt operator.
+With \(E_r=\mathrm e^{-rt(-\Box_{\bar X})}\), \(0\le r\le1\), the terms with one generator again drop out and
+\[
+\delta^2\sum_iw_i\operatorname{Tr}\mathrm e^{-tH_i}=c_0\,\tau_1(t)+4c_2\,\tau_2(t),
+\]
+with the species-independent traces
+\[
+\tau_1=-t\operatorname{Tr}\bigl[\delta^2(-\Box)\,E_1\bigr]+t^2\int_0^1\operatorname{Tr}\bigl[\delta(-\Box)\,E_r\,\delta(-\Box)\,E_{1-r}\bigr]\,\mathrm dr,
+\]
+\[
+\tau_2=t^2\int_0^1\sum_{a<b}\operatorname{Tr}\bigl[\mathrm{ad}\,\delta F_{ab}\,E_r\,\mathrm{ad}\,\delta F_{ab}\,E_{1-r}\bigr]\,\mathrm dr,
+\]
+which, integrated against \(-\tfrac12\mathrm e^{-t\varsigma}\,\mathrm dt/t\) over \(t>0\), give the traces \(\tfrac12c_0T_1-2c_2T_2\) of the preceding paragraph.
+The terms with up to three factors cancel by the same species identities at each \(t\), so with the content above the first three variations of \(\Gamma^{t_0}_\varsigma\) at \(\bar X\) vanish for every \(t_0>0\) and \(\varsigma>0\), each species contributing a finite term, and their limit as \(t_0\to0\) is zero.
+For a transverse component \(u=\alpha e_p+\bar\alpha e_{-p}\), with \(e_p\) the Weyl image of \(\mathrm e^{\mathrm ip\cdot x}\), species \(i\) contributes to the second variation, per unit volume of the symbols,
+\[
+\frac{|\alpha|^2}{4\pi^2\theta_1^2\theta_2^2}\int_{t_0}^\infty\mathrm e^{-t\varsigma}\bigl(1-\mathrm e^{-|p|^2/4t}\bigr)\Bigl(\frac{d_i}{t^2}+\frac{2k_i\,|\Theta p|^2J(t)}{t}\Bigr)\mathrm dt,
+\]
+with \(k_i=\operatorname{tr}(\Sigma_i^{12}\Sigma_i^{12})\), \(J(t)=\int_0^1\mathrm e^{-tr(1-r)|\Theta p|^2}\,\mathrm dr\), \(|\Theta p|^2\) the multiplier of \(-\Box_{\bar X}\) and \(|p|\) the Euclidean length, the terms \(1\) and \(\mathrm e^{-|p|^2/4t}\) being the planar and nonplanar parts.
+Each is finite for \(t_0>0\), also at \(\varsigma=0\) for \(p\neq0\); as \(t_0\to0\) the planar parts diverge like \(d_i/t_0\) and \(2k_i|\Theta p|^2\ln(1/t_0)\) and the nonplanar parts converge.
+With the content above the integrand of the species sum vanishes identically, also at \(\varsigma=0\), whereas for \(D=6\), \(s=8\), where \(c_0=0\) and \(c_2=-1\), the sum diverges like \(-2|\Theta p|^2\ln(1/t_0)\) times the prefactor (exact, with numerical checks).
+Restricted to the contraction of one transverse component \(v\) in the term \(V\) of the paragraph on rotation positivity, the same cut-off at \(\varsigma=0\) gives a nonplanar covariance at \(\Theta p\) that is a positive multiple of \((1-\mathrm e^{-|p|^2/4t_0})/|p|^2\), with coincident value its limit at \(p=0\): this is the cut-off of the paragraph on the massless one-loop two-point function at finite \(N\), with parameter \(1/(4t_0)\), for which the rotation form is not nonnegative on the time-zero fields at any \(q\neq0\).
+With the content above no self-energy remains on which the cut-off could act: at every \(t_0>0\) and \(\varsigma\ge0\), and in the limit \(t_0\to0\), the resummed one-loop two-point function of a transverse component is the Gaussian one with \(m=0\), without the formal step and the shift of the preceding paragraph.
+Its covariance is reflection positive for \(\varrho\) with the positive half \(x^2>0\), by the formula of the paragraph on a reflection of the Gaussian fluctuation measure, and its rotation form on the time-zero fields is nonnegative.
+For the reconstruction from the Euclidean Gaussian measure, an input of the paragraph on the modular group of the Jordan-cut algebra, this gives beyond the Gaussian order, in this class and at one loop, its two-point part for the transverse components; the one-loop four-point function, whose leading term has the form of the quartic terms of~\cite[Equation~(3.51)]{IKKT1997}, the higher chaoses and the positivity of the interacting measure are not treated.
+A combination \(\sum_j\beta_j\ln(H_i+\varsigma+M_j^2)\) with coefficients \(\beta_j\) and masses \(M_j\) common to all species, or a common window \(g(-\Box_{\bar X})\) multiplying each \(\ln(H_i+\varsigma)\) inside the trace, keeps the identities by the same argument (also checked numerically at \(N=3\) about commuting matrices), the window without background gauge invariance; a cut-off that differs between species does not, since the planar parts above have species-dependent coefficients.
+The phase of the fermion determinant is not regularised by \(\Gamma^{t_0}_\varsigma\).
+For finite traceless Hermitian matrices, in an orthonormal basis of Hermitian generators and with the ten \(16\times16\) Clifford blocks of the chiral spinor taken as nine real symmetric ones and \(\mathrm i\) times the identity, the fermion matrix obeys \(M[X]^\ast=-M[RX]\), with \(R\) the reflection of the tenth matrix, so \(\operatorname{Pf}M[RX]\) is the complex conjugate of \(\operatorname{Pf}M[X]\), as in the case of a vanishing matrix in~\cite[Appendix]{IKKT1997}.
+Since the Pfaffian is invariant under proper rotations of the matrices, for \(\bar X\) spanning \(d\) directions the imaginary part of \(\operatorname{Pf}M[\bar X+A]\) is a polynomial in \(A\) invariant under the rotations of the other \(10-d\) directions and odd under their reflections, hence of degree at least \(10-d\) in the components of \(A\) along them; for \(d=4\) the phase does not enter the first five variations wherever \(\operatorname{Pf}M[\bar X]\neq0\) (exact; the exponents \(6\), \(3\), \(2\), \(1\) for \(d=4,7,8,9\) are also found numerically at \(N=4\) and~\(5\)).
+At the constant block this applies to a regularisation of the phase covariant under the rotations of the six transverse directions and conjugated by their reflections; no such regularisation is constructed here.
+These statements are for the constant block, one loop, the content supplied as in the preceding paragraph, the cut-off stated and the modulus of the fermion determinant, with the statement at \(\varsigma=0\) for the transverse components; they concern the variations of order up to three and not a bound on the remainder uniform in \(\varsigma\), and the statement on the phase is for finite matrices.
+They do not treat higher loops, nonconstant backgrounds, the Lorentzian contraction, a regularisation at finite \(N\) that keeps the cancellation or the interacting measure; the content is supplied, not derived, and beyond the two-point function at one loop the reconstruction remains an input.
+They do not derive Assumption~\ref{ass:dictionary}, and this paragraph does not close Problem~A.
+

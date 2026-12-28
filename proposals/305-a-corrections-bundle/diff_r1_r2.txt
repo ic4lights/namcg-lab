@@ -1,0 +1,37 @@
+Package 305: r1 -> r2 differences (generated; LF view)
+
+### edits_src_r1.txt vs edits_src_r2.txt
+--- edits_src_r1.txt
++++ edits_src_r2.txt
+@@ -7,5 +7,3 @@
+ field \(\Phi^I{}_A\) whose existence that assumption asserts, with its
+-left action in Equation~\eqref{eq:Dmu-Phi} and its transformation law,
+-Equation~\eqref{eq:Phi-transform}, which Presentation~B puts in by
+-hand; or (b)~a
++left action in Equation~\eqref{eq:Dmu-Phi}; or (b)~a
+ --- DROP
+@@ -80,3 +78,3 @@
+ direct computation, the tree-level second-order part of the quartic
+-term on a constant background is a negative multiple of the
++term on a constant non-degenerate background is a negative multiple of the
+ positive-energy kinetic form built on the cone of
+
+### appH-microscopic-proofs-spliced-r1.tex vs appH-microscopic-proofs-spliced-r2.tex
+--- appH-microscopic-proofs-spliced-r1.tex
++++ appH-microscopic-proofs-spliced-r2.tex
+@@ -3154,5 +3154,3 @@
+ field \(\Phi^I{}_A\) whose existence that assumption asserts, with its
+-left action in Equation~\eqref{eq:Dmu-Phi} and its transformation law,
+-Equation~\eqref{eq:Phi-transform}, which Presentation~B puts in by
+-hand; or (b)~a
++left action in Equation~\eqref{eq:Dmu-Phi}; or (b)~a
+ re-derivation of the chains of the other critical-path problems
+
+### ch03-matrix-action-spliced-r1.tex vs ch03-matrix-action-spliced-r2.tex
+--- ch03-matrix-action-spliced-r1.tex
++++ ch03-matrix-action-spliced-r2.tex
+@@ -166,3 +166,3 @@
+ direct computation, the tree-level second-order part of the quartic
+-term on a constant background is a negative multiple of the
++term on a constant non-degenerate background is a negative multiple of the
+ positive-energy kinetic form built on the cone of

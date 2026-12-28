@@ -1,0 +1,55 @@
+== payload_src_appH_r2.tex -> payload_src_appH_r3.tex
+22c22
+< By the representation theorem for continuous functions \(w\) on an interval with \(w(s+t)\) a kernel of positive type~\cite[Chapter~VI, Theorem~21]{Widder1941}, a continuous \(w_q\) bounded at infinity makes this form nonnegative for every \(f_q\) exactly when \(w_q(r)=\int\mathrm e^{-\lambda r}\,\mathrm d\nu_q(\lambda)\) with a positive measure \(\nu_q\) on \([0,\infty)\); for the Gaussian measure \(\nu_q\) has the density \((\lambda^2-\omega_q^2)^{-1/2}\) on \(\lambda>\omega_q\) and vanishes below \(\omega_q\), where \(\omega_q^2=(\theta_2^2\lvert q\rvert^2+\mu^2)/\theta_1^2\), as in the Bessel representation of the preceding paragraph with \(\mu\) in place of \(m\).
+---
+> By the representation theorem for continuous functions \(w\) on an interval with \(w(s+t)\) a kernel of positive type~\cite[Chapter~VI, Theorem~21 and the closing remark of \S21]{Widder1941}, a continuous \(w_q\) bounded at infinity makes this form nonnegative for every \(f_q\) exactly when \(w_q(r)=\int\mathrm e^{-\lambda r}\,\mathrm d\nu_q(\lambda)\) with a positive measure \(\nu_q\) on \([0,\infty)\); for the Gaussian measure \(\nu_q\) has the density \((\lambda^2-\omega_q^2)^{-1/2}\) on \(\lambda>\omega_q\) and vanishes below \(\omega_q\), where \(\omega_q^2=(\theta_2^2\lvert q\rvert^2+\mu^2)/\theta_1^2\), as in the Bessel representation of the preceding paragraph with \(\mu\) in place of \(m\).
+== payload_appH_r2.crlf.tex -> payload_appH_r3.crlf.tex (bytes)
+4940
+22c22
+< By the representation theorem for continuous functions \(w\) on an interval with \(w(s+t)\) a kernel of positive type~\cite[Chapter~VI, Theorem~21]{Widder1941}, a continuous \(w_q\) bounded at infinity makes this form nonnegative for every \(f_q\) exactly when \(w_q(r)=\int\mathrm e^{-\lambda r}\,\mathrm d\nu_q(\lambda)\) with a positive measure \(\nu_q\) on \([0,\infty)\); for the Gaussian measure \(\nu_q\) has the density \((\lambda^2-\omega_q^2)^{-1/2}\) on \(\lambda>\omega_q\) and vanishes below \(\omega_q\), where \(\omega_q^2=(\theta_2^2\lvert q\rvert^2+\mu^2)/\theta_1^2\), as in the Bessel representation of the preceding paragraph with \(\mu\) in place of \(m\).
+---
+> By the representation theorem for continuous functions \(w\) on an interval with \(w(s+t)\) a kernel of positive type~\cite[Chapter~VI, Theorem~21 and the closing remark of \S21]{Widder1941}, a continuous \(w_q\) bounded at infinity makes this form nonnegative for every \(f_q\) exactly when \(w_q(r)=\int\mathrm e^{-\lambda r}\,\mathrm d\nu_q(\lambda)\) with a positive measure \(\nu_q\) on \([0,\infty)\); for the Gaussian measure \(\nu_q\) has the density \((\lambda^2-\omega_q^2)^{-1/2}\) on \(\lambda>\omega_q\) and vanishes below \(\omega_q\), where \(\omega_q^2=(\theta_2^2\lvert q\rvert^2+\mu^2)/\theta_1^2\), as in the Bessel representation of the preceding paragraph with \(\mu\) in place of \(m\).
+== make_payload_r2.py -> make_payload_r3.py
+2c2
+< """Package 308 r2: build the appH payload from payload_src_appH_r2.tex (r1 source + review-r1 snippets C1-C4),
+---
+> """Package 308 r3: build the appH payload from payload_src_appH_r3.tex (r2 source + review-r2 n1 locator),
+5c5
+< Run from the repository root:  python proposals/308-a-slice-relative-bound/make_payload_r2.py
+---
+> Run from the repository root:  python proposals/308-a-slice-relative-bound/make_payload_r3.py
+40c40
+< src = open(os.path.join(D, 'payload_src_appH_r2.tex'), 'rb').read()
+---
+> src = open(os.path.join(D, 'payload_src_appH_r3.tex'), 'rb').read()
+51,52c51,53
+< assert payload.count(b'\\cite[Chapter~VI, Theorem~21]{Widder1941}') == 1 and payload.count(b'\\cite') == 1
+< print('citations in payload: Widder1941 only, once, with [Chapter~VI, Theorem~21] (new bib entry)')
+---
+> assert payload.count(b'\\cite[Chapter~VI, Theorem~21 and the closing remark of \\S21]{Widder1941}') == 1 and payload.count(b'\\cite') == 1
+> assert b'\\cite[Chapter~VI, Theorem~21]{Widder1941}' not in payload
+> print('citations in payload: Widder1941 only, once, with [Chapter~VI, Theorem~21 and the closing remark of \\S21] (new bib entry)')
+73a75,79
+> # r3 control: the new \S command must be counted by escape-survival (backslash loss must fire)
+> assert payload.count(b'\\S21') == 1
+> fired = bool(pk.escape_survival(src, payload.replace(b'\\S21', b'S21', 1)))
+> print('CTRL-%s escape-survival \\S (backslash dropped)' % ('FIRED' if fired else 'DEAD'))
+> assert fired
+90c96
+<         b'a kernel of positive type~\\cite[Chapter~VI, Theorem~21]{Widder1941}',
+---
+>         b'a kernel of positive type~\\cite[Chapter~VI, Theorem~21 and the closing remark of \\S21]{Widder1941}',
+135,137c141,143
+< open(os.path.join(D, 'payload_appH_r2.crlf.tex'), 'wb').write(payload)
+< open(os.path.join(D, 'appH-microscopic-proofs-spliced-r2.tex'), 'wb').write(post)
+< open(os.path.join(D, 'namcg-spliced-r2.bib'), 'wb').write(bib_post)
+---
+> open(os.path.join(D, 'payload_appH_r3.crlf.tex'), 'wb').write(payload)
+> open(os.path.join(D, 'appH-microscopic-proofs-spliced-r3.tex'), 'wb').write(post)
+> open(os.path.join(D, 'namcg-spliced-r3.bib'), 'wb').write(bib_post)
+== spliced appH r2 -> r3
+3216c3216
+< By the representation theorem for continuous functions \(w\) on an interval with \(w(s+t)\) a kernel of positive type~\cite[Chapter~VI, Theorem~21]{Widder1941}, a continuous \(w_q\) bounded at infinity makes this form nonnegative for every \(f_q\) exactly when \(w_q(r)=\int\mathrm e^{-\lambda r}\,\mathrm d\nu_q(\lambda)\) with a positive measure \(\nu_q\) on \([0,\infty)\); for the Gaussian measure \(\nu_q\) has the density \((\lambda^2-\omega_q^2)^{-1/2}\) on \(\lambda>\omega_q\) and vanishes below \(\omega_q\), where \(\omega_q^2=(\theta_2^2\lvert q\rvert^2+\mu^2)/\theta_1^2\), as in the Bessel representation of the preceding paragraph with \(\mu\) in place of \(m\).
+---
+> By the representation theorem for continuous functions \(w\) on an interval with \(w(s+t)\) a kernel of positive type~\cite[Chapter~VI, Theorem~21 and the closing remark of \S21]{Widder1941}, a continuous \(w_q\) bounded at infinity makes this form nonnegative for every \(f_q\) exactly when \(w_q(r)=\int\mathrm e^{-\lambda r}\,\mathrm d\nu_q(\lambda)\) with a positive measure \(\nu_q\) on \([0,\infty)\); for the Gaussian measure \(\nu_q\) has the density \((\lambda^2-\omega_q^2)^{-1/2}\) on \(\lambda>\omega_q\) and vanishes below \(\omega_q\), where \(\omega_q^2=(\theta_2^2\lvert q\rvert^2+\mu^2)/\theta_1^2\), as in the Bessel representation of the preceding paragraph with \(\mu\) in place of \(m\).
+== spliced bib r2 -> r3: identical

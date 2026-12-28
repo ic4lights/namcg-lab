@@ -1,0 +1,12 @@
+# Gatekeeper journal, 311 r1
+- manifest scratch/gk311-manifest.txt (raw sha1); vs gk310: only appH differs (cce7586e/1763474 -> 99bd293b/1764521 = proposal pin). 29 chapter files + bib identical -> carried forward from 310 scan.
+- appH delta vs integ310-backup read in full: +6 lines at L72 (A summary: reconstruction from matrix measure, constant block) and L6733 B scope sentence extended (item 222). No interaction with S_matter content.
+- Register passages read: ch02 495-510, ch03 100-240, 340-384, appH 3154-3323 (items 219-221 + Missing step), 6060-6112, 7880-7894, 7930-7943, 8030-8040, 8186-8225.
+- probe_311_content.py and check_torus_eom.py re-run: byte-identical numbers to .out files.
+- Independent check (scratchpad gk311/indep.py, own operator build from explicit Sigma generators): d2Gamma = 1/2 c0 T1 - 2 c2 T2' (T2' = sum_a Tr[R ad dF_{a u} R ad dF_{a u}]) matches finite differences to 1e-5..1e-8 for D=4,6,8,10 Dirac/Weyl/bosonic, 3 seeds, n=2..4, s=0.05..1.7. c0=D-2-s/2, c2=-2+s/8 confirmed incl. chiral reps.
+- Note: count-balanced converse is provable (T2' definite for non-central dF), not only numerical.
+- Issue found: "Gaussian one with varsigma in place of m^2" - varsigma is a loop regulator, tree kernel massless unless varsigma is put in the action.
+- probe_311.py re-run (89 s): output identical to probe_311.out modulo timing.
+- Anchors: all four count 1; new labels unused; IKKT1997 citecheck NO-IDENTIFIER, verified by hand (arXiv hep-th/9612115, NPB 498 (1997) 467). MST hep-th/0002075 abstract supports the 16-supercharge remark.
+- Findings drafted: (M) T2 normalisation factor 4 in draft display; (M) varsigma vs m^2; (M) O2 def: trace zero modes -> Pf=0 unless traceless; D=4 core vs D=10 conditional-extension scope; (M) transverse one-loop masslessness vs gap obligation missing from cost table; (m) register misses appH:3584, R5 count (8219/9272 not 'bosonic'), D1 overread; 'bosonic' explicit only at 7888/8035/8195 (+6065/9367 'displayed action', ch02:502).
+- Verdict plan: AWRR | M5, M3 | AUTHOR-DECISION, PRIOR-CLAIM-ERROR, SME-CONSULT | first | 0/5

@@ -1,0 +1,101 @@
+=== edit_E1_add r1 -> r2 (word diff)
+, except at the constant block, where for a scalar component the paragraph on a reflection of the Gaussian fluctuation measure in Section~\ref{sec:status-A} gives the positivity of the whole Gaussian measure under a reflection of the fluctuations built from the matrices; for maps that are [-not algebra maps,-]{+neither automorphisms nor anti-automorphisms of the matrix algebra,+} that paragraph records that no affine map of the chart that leaves the Gaussian part of the weight invariant, also when composed with conjugation and an orthogonal map of the component index, is both a reflection positive pairing of a half-space {+for the Gaussian measure+} and a symmetry of the quartic term
+
+=== edit_E2_add r1 vs r2
+byte-identical
+=== spliced r1 -> r2 (unified)
+--- appH-microscopic-proofs-spliced-r1.tex	2026-12-28 01:20:08.346974200 -0500
++++ appH-microscopic-proofs-spliced-r2.tex	2026-12-28 01:22:25.632372400 -0500
+@@ -6730,7 +6730,7 @@
+ 
+ \emph{Consequence for \(\rho_D\).} Suppose that the state space of the slice is the reconstruction of~\cite{OsterwalderSchrader1973,OsterwalderSchrader1975} from the Euclidean Gaussian measure of the background with a pairing of the class above. That pairing then leaves the measure invariant, maps gauge-invariant probes to gauge-invariant probes and has a positive reflected form, and the conjugat
+ 
+-These statements are for the Poisson limit, the Gaussian order and pairings that act on the chart by \(x\mapsto\bar x\) and pointwise linearly on the fields. The selection holds on the radial block class. The reflected forms are computed about constant \(\bar\Theta\) at the level of two-point functions. The reconstruction is an input here: its positivity is not established on nonconstant backgrou
++These statements are for the Poisson limit, the Gaussian order and pairings that act on the chart by \(x\mapsto\bar x\) and pointwise linearly on the fields. The selection holds on the radial block class. The reflected forms are computed about constant \(\bar\Theta\) at the level of two-point functions. The reconstruction is an input here: its positivity is not established on nonconstant backgrou
+ 
+ \paragraph{Nearest published statements and the reduced-action charge mechanism (conditional; not closure).}
+ The nearest published analogues compute entanglement of matrix degrees of freedom rather than the response of a block to fixed-volume deformations: target-space entanglement of eigenvalue subregions with qualitative area agreement in the bubbling-geometry matrix model~\cite{TsuchiyaYamashiro2022}; momentum-space entanglement on fuzzy spheres~\cite{KawamotoKuroki2021}; perturbative interaction cor
+=== generator r1 -> r2
+--- make_payload_r1.py	2026-12-28 01:16:14.961646100 -0500
++++ make_payload_r2.py	2026-12-28 01:22:25.093772600 -0500
+@@ -1,10 +1,10 @@
+ #!/usr/bin/env python3
+-"""Package 310 r1: two pointer-only in-line edits of chapters/appH-microscopic-proofs.tex.
++"""Package 310 r2 (review 310-r1 R1, R2: E1 only; E2 byte-identical to r1): two pointer-only in-line edits of chapters/appH-microscopic-proofs.tex.
+ E1 (review 306-r1 F3): append a pointer to the Problem B scope sentence of the paragraph on the conjugate of the
+     half-space state ("... it is not inherited from a reflection of the matrix integral, by the statement on the
+     matrix algebra").
+ E2 (consistency): one sentence after the item-218 pointer in the free/Poisson lemma of Problem A.
+-Run from the repository root:  python proposals/310-ab-positivity-pointer-corrections/make_payload_r1.py
++Run from the repository root:  python proposals/310-ab-positivity-pointer-corrections/make_payload_r2.py
+ Writes only inside proposals/310-ab-positivity-pointer-corrections/."""
+ import os, re, sys
+ sys.path.insert(0, 'scripts')
+@@ -19,10 +19,14 @@
+           rb' The statement on the matrix algebra is for maps acting affinely')
+ E1_ADD = (rb', except at the constant block, where for a scalar component the paragraph on a reflection of the'
+           rb' Gaussian fluctuation measure in Section~\ref{sec:status-A} gives the positivity of the whole Gaussian'
+-          rb' measure under a reflection of the fluctuations built from the matrices; for maps that are not algebra'
+-          rb' maps, that paragraph records that no affine map of the chart that leaves the Gaussian part of the weight'
++          rb' measure under a reflection of the fluctuations built from the matrices; for maps that are neither'
++          rb' automorphisms nor anti-automorphisms of the matrix algebra, that paragraph records that no affine map of the chart that leaves the Gaussian part of the weight'
+           rb' invariant, also when composed with conjugation and an orthogonal map of the component index, is both a'
+-          rb' reflection positive pairing of a half-space and a symmetry of the quartic term')
++          rb' reflection positive pairing of a half-space for the Gaussian measure and a symmetry of the quartic term')
++rv = open(os.path.join(D, 'review-r1.md'), 'rb').read()
++snip = rv.split(b'## Corrected snippet', 1)[1].split(b'```latex', 1)[1].split(b'```', 1)[0].strip(b'\r\n')
++assert snip == E1_ADD, 'E1 differs from the review-r1 corrected snippet'
++print('E1 == review-r1 "Corrected snippet" byte-for-byte: OK (%d B)' % len(snip))
+ E1_NEW = E1_OLD.replace(rb'matrix algebra. The statement', rb'matrix algebra' + E1_ADD + rb'. The statement', 1)
+ assert E1_NEW != E1_OLD and len(E1_NEW) == len(E1_OLD) + len(E1_ADD)
+ 
+@@ -36,6 +40,9 @@
+           b'and wedge algebras remains an input.\r\n')
+ E2_NEW = E2_OLD.replace(b'Mutual information follows', E2_ADD + b'Mutual information follows', 1)
+ assert len(E2_NEW) == len(E2_OLD) + len(E2_ADD)
++assert pk.sha1(E2_ADD) == 'cb3ddf5270607dcb65bca8b5a74c5f1e9d82417e' and len(E2_ADD) == 384
++assert E2_ADD == open(os.path.join(D, 'edit_E2_add_r1.tex'), 'rb').read()
++print('E2 byte-identical to r1 (cb3ddf5270607dcb65bca8b5a74c5f1e9d82417e / 384 B): OK')
+ 
+ # item-219 paragraph must exist exactly once, in sec:status-A, and before sec:status-B
+ T219 = b'\\paragraph{A reflection of the Gaussian fluctuation measure built from the coordinate matrices at the constant block'
+@@ -128,9 +135,12 @@
+ # own scope guard on the new text
+ MUST = [(E1_ADD, rb'except at the constant block'), (E1_ADD, rb'for a scalar component'),
+         (E1_ADD, rb'leaves the Gaussian part of the weight invariant'), (E1_ADD, rb'is both a reflection positive pairing'),
++        (E1_ADD, rb'of a half-space for the Gaussian measure'),
++        (E1_ADD, rb'neither automorphisms nor anti-automorphisms of the matrix algebra'),
+         (E2_ADD, b'the equality of the time-zero\r\nand wedge algebras remains an input'), (E2_ADD, b'In the same class')]
+ MUSTNOT = [b'interacting measure is reflection positive', b'derives Assumption', b'Assumption~\\ref{ass:dictionary}',
+-           b'symmetry of the matrix integral', b'closes', b'beyond the Gaussian order the reconstruction follows']
++           b'symmetry of the matrix integral', b'closes', b'beyond the Gaussian order the reconstruction follows',
++           b'algebra maps', b'point-map class']
+ def scope_ok(e1, e2):
+     t = {id(E1_ADD): e1, id(E2_ADD): e2}
+     return all(t[id(f)].count(m) == 1 for f, m in MUST) and not any(m in e1 + e2 for m in MUSTNOT)
+@@ -144,9 +154,22 @@
+     assert not scope_ok(E1_ADD + m, E2_ADD)
+ print('CTRL-FIRED scope-content forbidden x%d' % len(MUSTNOT))
+ 
+-open(os.path.join(D, 'appH-microscopic-proofs-spliced-r1.tex'), 'wb').write(post)
+-open(os.path.join(D, 'edit_E1_add_r1.tex'), 'wb').write(E1_ADD)
+-open(os.path.join(D, 'edit_E2_add_r1.tex'), 'wb').write(E2_ADD)
++# r2 explicit guards (review 310-r1 R1/R2), each with its own positive control
++def r2_ok(e1):
++    return (b'algebra maps' not in e1 and b'point-map class' not in e1
++            and e1.count(b'of a half-space for the Gaussian measure') == 1)
++assert r2_ok(E1_ADD); print('guard r2 forbidden "algebra maps" / "point-map class", required "of a half-space for the Gaussian measure": CLEAN')
++assert not r2_ok(E1_ADD.replace(b'neither automorphisms nor anti-automorphisms of the matrix algebra', b'not algebra maps', 1))
++print('CTRL-FIRED forbidden "algebra maps" (r1 wording restored)')
++assert not r2_ok(E1_ADD + b' in the point-map class'); print('CTRL-FIRED forbidden "point-map class"')
++assert not r2_ok(E1_ADD.replace(b'of a half-space for the Gaussian measure', b'of a half-space', 1))
++print('CTRL-FIRED required "of a half-space for the Gaussian measure" (r1 wording restored)')
++assert post.count(b'algebra maps') == pre.count(b'algebra maps') == 0
++print('"algebra maps" in PRE %d, POST %d' % (pre.count(b'algebra maps'), post.count(b'algebra maps')))
++
++open(os.path.join(D, 'appH-microscopic-proofs-spliced-r2.tex'), 'wb').write(post)
++open(os.path.join(D, 'edit_E1_add_r2.tex'), 'wb').write(E1_ADD)
++open(os.path.join(D, 'edit_E2_add_r2.tex'), 'wb').write(E2_ADD)
+ print('E1 INS sha1 %s  %d B' % (pk.sha1(E1_ADD), len(E1_ADD)))
+ print('E2 INS sha1 %s  %d B' % (pk.sha1(E2_ADD), len(E2_ADD)))
+ print('E1 line PRE %d, E2 lines PRE %d-%d (insert after line %d)' % (

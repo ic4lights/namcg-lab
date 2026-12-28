@@ -1,0 +1,12 @@
+# Gatekeeper math-pass journal, 304 r1 (pass 1 of 2)
+- started; proposal read. Launching verify_304 default/offdef in background.
+- appH sha1 498748e8.../1728213 matches PRE. Anchor 'Either route of the Problem~A item' unique (L3090, paragraph L3089).
+- verify_304 default & --offdef re-run: 69 PASS each, 0 FAIL, byte-identical to saved outputs (after CR norm).
+- Own checks (scratchpad gk304.py): symbolic symplectic defect of (e2,nu)-rotation ∝ sin(alpha) -> vanishes iff nu ∝ dx1 (E and L); rotation field of q_a; -iK0[h]-Q_a = -a^2/(2θ1); Fock θ=2.3,a=-1.1,β=2.2 OK.
+- Own lattice: L=32,m=0.5: 0.9847..0.9849 (outside 1% band; flat in x -> lattice mass renormalization, linear weight kept); L=36,m=0.1: 0.9863..0.9994. Thermal teeth fire. Minor: 1% band is parameter-dependent.
+- payload_kit selftest PASS (23 controls). make_payload_r1.py re-run: output identical to saved. Independent splice: PRE 498748e8/1728213, INS 62747252/6353 (35 CRLF, 0 bare LF, ASCII), POST bc9aeaff/1734566, equals spliced file. Cert re-run: CERT PASS, 0 undefined, 0 overfull, probe 1.
+- citecheck: HislopLongo1982 VERIFIED; BisognanoWichmann1976 NO-IDENTIFIER -> hand-checked Crossref 10.1063/1.522898 (JMP 17, 303, 1976) matches.
+- Candidate source for time-zero/wedge generation: Araki 1963 JMP 4, 1343 (doi 10.1063/1.1703912, record exists); support for the claim not independently verified -> SME question.
+- FINDING M1: payload quartic sentence: printed eta of eq:Smatrix is diag(-1,1,..) with X^1 timelike; Euclidean rotation e^{iβQ_a}+index rotation does NOT preserve eta -> only boost branch is a symmetry of eq:Smatrix as printed; rotation branch holds for definite contraction (Euclidean setting). Wording must pair them.
+- FINDING M2: BW step relies on the reconstructed free field (OS from Euclidean Gaussian measure, chart reflection not induced by matrix algebra; appH L6514-6526 records 'The reconstruction is an input here'); closer must name the reconstruction and the time-zero/wedge generation as inputs.
+- Provisional: ACCEPT WITH REQUIRED REVISIONS (OPEN 0/2: M1 quartic eta pairing, M2 inputs reconstruction+time-zero/wedge). Minors: novelty vs L6146 overstated in proposal prose; lattice band mass-dependent; pi realised by ad_1. Flags RESEARCHER-DECISION, SME-CONSULT. Math pass complete.

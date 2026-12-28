@@ -1,0 +1,93 @@
+=== payload_src_appH_r1.tex -> payload_src_appH_r2.tex
+--- payload_src_appH_r1.tex	2026-12-27 21:32:12.779362100 -0500
++++ payload_src_appH_r2.tex	2026-12-27 21:47:12.429362700 -0500
+@@ -12,8 +12,8 @@
+ \mu_s=\tfrac12\bigl(\mu+(\sigma_1)_\ast\mu\bigr),
+ \]
+ since \(F\circ R=F\circ\sigma_1\), \(R\circ\sigma_1=\varrho\) and \(R^2=1\) (exact).
+-Functionals of the time-zero data are \(\varrho\)-invariant, and so are products of fields smeared with test functions even in \(x^2\).
+-Positivity of the rotation form on the \(\varrho\)-invariant functionals of the fields in the closed half-space \(x^1\ge a\), among them the functionals of the time-zero data in \(R_a\), is therefore the reflection positivity for \(\sigma_1\) of the \(\sigma_1\)-invariant measure \(\mu_s\) on these functionals.
++Functionals of the time-zero fields are \(\varrho\)-invariant, unlike those of the time-zero momenta, and so are products of fields smeared with test functions even in \(x^2\).
++Positivity of the rotation form on the \(\varrho\)-invariant functionals of the fields in the closed half-space \(x^1\ge a\), among them the functionals of the time-zero fields in \(R_a\), is therefore the reflection positivity for \(\sigma_1\) of the \(\sigma_1\)-invariant measure \(\mu_s\) on these functionals.
+ For the Gaussian measure it holds by the preceding paragraph and the inner rotation by \(\pi/2\), and the obstruction recorded there for the rotation, which uses test functions odd under \(\varrho\), does not reach this class.
+ For \(\mu\propto\mathrm e^{-S_2-V}\) one has \(\mu_s\propto\mathrm e^{-S_2-V_+}\cosh V_-\), with \(V_\pm\) the parts of \(V\) even and odd under \(\sigma_1\).
+ Since \(\sigma_1\) carries \(\star_\Theta\) to the product with \(\theta_1\) reversed, \(V_+\) is the mean of \(V\) over the two relative orientations of the blocks, the four-linear form of \(V_-\) vanishes when the momenta of its legs in the \((x^3,x^4)\) plane are parallel, and only \(V_+\) enters at first order.
+@@ -24,17 +24,18 @@
+ \]
+ where \(\widetilde C\) is the covariance of \(v\) in momentum space and \(\lvert w\rvert\) the Euclidean length of the coordinate difference, since the inverse metric \(\operatorname{diag}(\theta_1^2,\theta_1^2,\theta_2^2,\theta_2^2)\) of \(S_2\) evaluated on \(\Theta^{-1}w\) is \(\lvert w\rvert^2\).
+ The local part does not couple the two sides of \(x^1=a\), and the part of the action that couples them is a negative multiple of \(\langle u_<,k\ast u_>\rangle\), with \(u_>\) and \(u_<\) the restrictions to \(x^1>a\) and \(x^1<a\).
+-For \(m=0\), \(k\) is a multiple of the covariance \(1/\lvert w\rvert^2\) of the massless field in four dimensions, which is reflection positive for \(\sigma_1\); this coupling is then of positive type, and the Gaussian measure of \(u\) with this action, the two-point function at first order with the self-energy resummed, is reflection positive for \(\sigma_1\) by the standard criterion, so its rotation form is positive on \(\varrho\)-invariant data.
++For \(m=0\), \(k\) is a multiple of the covariance \(1/\lvert w\rvert^2\) of the massless field in four dimensions, which is reflection positive for \(\sigma_1\), so this coupling is of positive type and the first-order term is nonnegative on the null vectors described next.
++The Gaussian measure of \(u\) with this action, the two-point function at first order with the self-energy resummed, is then reflection positive for \(\sigma_1\) by the standard criterion only formally: the Fourier multiplier of \(M\) is \(2c\) minus twice that of \(k\ast\), which grows without bound at small momenta, so it is nonnegative only for the infinite coincident value, and a regularisation of \(c\) that keeps \(k\) reflection positive is not given here.
+ For \(m>0\) the restriction of \(k\) to the \(x^1\) axis, a multiple of \(((s+t)^2+m^2)^{-1}\) for distances \(s,t>0\) from the edge, is not a positive kernel, since \(1/(r^2+m^2)\) is not completely monotone in \(r\).
+ The null vectors of the Gaussian form include the fields minus their conditional expectations given the fields in \(x^1\le a\), smeared with \(\varrho\)-invariant test functions in \(x^1>a\); on them the first-order term is a positive multiple of \(\langle G\circ\sigma_1,k\ast G\rangle\), with \(G\) the Dirichlet potential of the test function, and it takes negative values, so for \(m>0\) the rotation form fails at first order on this class (exact).
+ On products of such null vectors for \(u\) and for \(v\) the Gaussian form and the two-point terms vanish, and the first-order term is a negative multiple of the four-linear form of \(V\) on the four legs, two of them reflected by \(\sigma_1\).
+ It vanishes at the Poisson order, where the commutators of the legs are local.
+-In the regularisation in which the clock and shift matrices of odd order \(N\) replace the pair \((X^1,X^2)\), so that \(R\) is the conjugation by the parity matrix and \(\varrho\) the transpose, both exact symmetries of \(V\), and the Gaussian part is the nearest-neighbour Laplacian of the symbols on the \(N\times N\) lattice with one line of bonds parallel to the edge removed, which makes it exactly Markov and reflection positive for \(\sigma_1\), this form is indefinite.
+-On families of \(9\) to \(225\) products built from Dirichlet potentials with sources within \(3\sqrt{\theta_1}\) of the edge, \(\varrho\)-invariant or not and including sources on the time-zero slice, between one ninth and one half of its eigenvalues are negative, for \(N\) from \(21\) to \(41\) at fixed \(\theta_1\) and masses from \(0.7\) to \(1.5\) in units of \(\theta_1^{-1/2}\); the ratio of the least to the largest eigenvalue lies between \(-0.75\) and \(-0.2\) for families off the slice and between \(-10^{-1}\) and \(-10^{-2}\) for families on it.
++In the regularisation in which the clock and shift matrices of odd order \(N\) replace the pair \((X^1,X^2)\), so that \(R\) is the conjugation by the parity matrix and \(\varrho\) the transpose, both exact symmetries of \(V\), and the Gaussian part is the nearest-neighbour Laplacian of the symbols on the \(N\times N\) lattice with the bonds that cross the line opposite to the edge removed, which makes it exactly Markov and reflection positive for \(\sigma_1\), this form is indefinite.
++On families of \(9\) to \(225\) products built from Dirichlet potentials with sources within \(3\sqrt{\theta_1}\) of the edge, \(\varrho\)-invariant or not and including sources on the time-zero slice, between one ninth and one half of its eigenvalues are negative, for \(N\) from \(21\) to \(41\) at fixed \(\theta_1\) and masses from \(0.7\) to \(1.5\) in units of \(\theta_1^{-1/2}\); the ratio of the least to the largest eigenvalue lies between \(-0.75\) and \(-0.2\) for families off the slice and between \(-10^{-1}\) and \(-3\times10^{-3}\) for families on it.
+ With the same legs a site-local vertex gives exactly zero, and a vertex whose cross term is of positive type gives a positive form.
+ When the legs carry parallel momenta in the \((x^3,x^4)\) plane the phases of \(\theta_2\) cancel, \(V_-\) does not enter, and the same form arises with that momentum acting through \(\theta_2\) as a mass, so the obstruction does not need \(m>0\).
+ So the four-leg term does not split across the edge into a part on each side and a cross term of positive type, because the star product shifts the legs along \(x^1\) by \(\theta_1\) times their momenta along \(x^2\), and in this regularisation the rotation form on the \(\varrho\)-invariant functionals of the closed half-space \(x^1\ge a\), and with it the reflection positivity of \(\mu_s\) for \(\sigma_1\), fails at first order; for the constant block this is a numerical statement.
+-On functionals of the time-zero data in \(R_a\) alone the Gaussian form is positive definite, since the Laplace transform in the Bessel representation of the preceding paragraph is injective and the forms on the higher chaoses are its tensor powers, so the first-order test has no null direction there, and the positivity of the rotation form on that class at fixed coupling is not decided here.
++On functionals of the time-zero fields in \(R_a\) alone the Gaussian form is positive definite, since the Laplace transform in the Bessel representation of the preceding paragraph is injective and the forms on the higher chaoses are its tensor powers, so the first-order test has no null direction there, and the positivity of the rotation form on that class at fixed coupling is not decided here.
+ These statements are for the constant block, two scalar components, the term \(V\) of the commutator-squared term at first order and the Euclidean weight of the preceding paragraph; the two-point statement treats the contraction of \(v\) only, with its coincident value as a local term, and not the cubic coupling to the connection fluctuations; the statement on the four-leg term is exact in each regularisation and numerical as to the constant block.
+ They do not construct an interacting state space, do not treat nonconstant backgrounds, and leave the equality of the time-zero and wedge algebras an input; beyond the Gaussian order the reconstruction remains an input.
+ They do not derive Assumption~\ref{ass:dictionary}, and this paragraph does not close Problem~A.
+=== make_payload_r1.py -> make_payload_r2.py
+--- make_payload_r1.py	2026-12-27 21:32:53.068307500 -0500
++++ make_payload_r2.py	2026-12-27 21:47:27.658466500 -0500
+@@ -1,7 +1,7 @@
+ #!/usr/bin/env python3
+-"""Package 307 r1: build the appH payload from payload_src_appH_r1.tex, run kit guards + positive controls,
++"""Package 307 r2: build the appH payload from payload_src_appH_r2.tex (review-r1 findings 1-4 applied), run kit guards + positive controls,
+ backslash survival, own guards, splice before A's Missing step (after the item-219 paragraph), write POST.
+-Run from the repository root:  python proposals/307-a-quartic-slice-positivity/make_payload_r1.py
++Run from the repository root:  python proposals/307-a-quartic-slice-positivity/make_payload_r2.py
+ Writes only inside proposals/307-a-quartic-slice-positivity/."""
+ import os, re, sys, io, contextlib
+ sys.path.insert(0, 'scripts')
+@@ -21,10 +21,10 @@
+ assert i219 < ianc and pre.count(b'\\paragraph{', i219 + 1, ianc) == 0
+ print('anchor is the first paragraph after the item-219 paragraph: OK')
+ 
+-src = open(os.path.join(D, 'payload_src_appH_r1.tex'), 'rb').read()
++src = open(os.path.join(D, 'payload_src_appH_r2.tex'), 'rb').read()
+ payload = pk.to_crlf_payload(src)
+ CITES = set()
+-PINS = {b'\\varrho': 13, b'\\sigma_1': 16, b'\\theta_1': 7, b'\\theta_2': 4, b'\\Theta': 3,
++PINS = {b'\\varrho': 12, b'\\sigma_1': 16, b'\\theta_1': 7, b'\\theta_2': 4, b'\\Theta': 3,
+         b'\\mathrm': 11, b'\\mu_s': 5}
+ cfg = pk.GuardConfig(closer=b'this paragraph does not close Problem~A.\r\n\r\n',
+                      closer_token=b'does not close Problem~A',
+@@ -72,6 +72,18 @@
+     assert not own_guard(payload + m)
+ print('CTRL-FIRED scope-content forbidden x%d' % len(MUSTNOT))
+ 
++# own guard (r2): required phrases from review-r1 findings 1 and 4, each with a positive control
++REQ = {b'only formally': 1, b'time-zero fields': 3}
++FORBID_R2 = [b'time-zero data', b'so its rotation form is positive on']
++def r2_guard(p):
++    return all(p.count(k) == n for k, n in REQ.items()) and not any(m in p for m in FORBID_R2)
++assert r2_guard(payload); print('guard r2-required-phrases: CLEAN (%s; forbidden %d)' % (
++    ', '.join('%s x%d' % (k.decode(), n) for k, n in REQ.items()), len(FORBID_R2)))
++for k in REQ:
++    assert not r2_guard(payload.replace(k, b'XX', 1)); print('CTRL-FIRED required-phrase %r removed' % k.decode())
++for m in FORBID_R2:
++    assert not r2_guard(payload + m); print('CTRL-FIRED forbidden-phrase %r injected' % m.decode())
++
+ # own guard: refs only to verified labels
+ REFS = set(re.findall(rb'\\ref\{([^}]*)\}', payload))
+ assert REFS == {b'def:matrix-coords-ext', b'ass:dictionary'}, REFS
+@@ -81,8 +93,8 @@
+ post = pk.splice_before(pre, ANCHOR, payload)
+ i = pre.index(ANCHOR)
+ assert post[:i] == pre[:i] and post[i + len(payload):] == pre[i:]
+-open(os.path.join(D, 'payload_appH_r1.crlf.tex'), 'wb').write(payload)
+-open(os.path.join(D, 'appH-microscopic-proofs-spliced-r1.tex'), 'wb').write(post)
++open(os.path.join(D, 'payload_appH_r2.crlf.tex'), 'wb').write(payload)
++open(os.path.join(D, 'appH-microscopic-proofs-spliced-r2.tex'), 'wb').write(post)
+ pk.splice_report(pre, payload, post, ANCHOR)
+ alt = pre[:i] + payload + pre[i:]
+ print('POST recomputed by slicing: sha1 %s  %d B  equal=%s' % (pk.sha1(alt), len(alt), alt == post))

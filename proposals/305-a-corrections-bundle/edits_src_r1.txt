@@ -1,0 +1,91 @@
+=== EDIT A4 appH part1
+--- OLD
+limit and the error at each order in \(\Theta\); or (b)~a
+--- NEW
+limit and the error at each order in \(\Theta\), and that supplies the
+Presentation-A carrier, that is the origin in the matrix model, of the
+field \(\Phi^I{}_A\) whose existence that assumption asserts, with its
+left action in Equation~\eqref{eq:Dmu-Phi} and its transformation law,
+Equation~\eqref{eq:Phi-transform}, which Presentation~B puts in by
+hand; or (b)~a
+--- DROP
+
+=== EDIT A1 appH part2
+--- OLD
+degree \(\le 2\)). For a Rindler wedge, the Bisognano--Wichmann
+--- NEW
+degree \(\le 2\)). For the adjoint action of \(-\mathrm iK_0\) at constant
+\(\Theta\), the diamond branch of this reading is excluded in the class of
+the paragraph on the modular group of the Jordan-cut algebra of a
+half-space below, where the conformal Killing flow of a double cone is
+the adjoint action of no operator. For a Rindler wedge, the Bisognano--Wichmann
+--- DROP
+
+=== EDIT A2a appH part2
+--- OLD
+which \(H_{\mathrm{quad}}\), is not derived here. Nor is the statement
+--- NEW
+which \(H_{\mathrm{quad}}\), is not derived here (for half-spaces at
+constant \(\Theta\), see below). Nor is the statement
+--- DROP
+
+=== EDIT A2b appH part2
+--- OLD
+is an unproved estimate.
+Mutual information follows
+--- NEW
+is an unproved estimate.
+In the class of the paragraph on the modular group of the Jordan-cut
+algebra of a half-space below, and for the adjoint action of
+\(-\mathrm iK_0\), the first of these two steps holds in Euclidean
+continuation, with the inputs stated there, for the half-spaces
+\(R_a\) treated there and the wedge charge, and fails in the diamond
+case, since no \(H_{\mathrm{quad}}\) gives the diamond conformal
+Killing flow; the diamond antecedent of the lemma on \(H_D\) therefore
+fails in that class.
+Mutual information follows
+--- DROP
+
+=== EDIT A3 appH part2
+--- OLD
+the free-field case. The
+estimate,
+--- NEW
+the free-field case.
+An exception is the class of the paragraph on the modular group of
+the Jordan-cut algebra of a half-space below: for the half-spaces
+\(R_a\) at constant \(\Theta\), in Euclidean continuation, at the
+Gaussian order and with the inputs stated there, the adjoint action
+of \(-\mathrm iK_0\) recovers the flow of the wedge of the metric built
+from \(\Theta\), whose identification with the emergent geometry uses
+Assumption~\ref{ass:emergent-op}, and does not recover the diamond
+vector field.
+The
+estimate,
+--- DROP
+
+=== EDIT C1 ch03 part3
+--- OLD
+The first term is the IKKT / reduced-Yang--Mills kinetic term. On a
+background
+--- NEW
+The first term is the IKKT-type commutator-squared term, with the
+overall sign printed here. The matrix integral is weighted by
+\(e^{\mathrm iS_{\mathrm{matrix}}}\) with this sign, the weight used
+for the quartic term in the paragraph on the regulated Lorentzian
+integral at finite \(N\) in Section~\ref{sec:status-E}. This
+orientation is the complex conjugate of the orientation
+\(e^{\mathrm iS_L}\) of Appendix~\ref{app:seeley-dewitt}, under which
+the kinetic term of~\eqref{eq:Smicro} below has positive energy: by
+direct computation, the tree-level second-order part of the quartic
+term on a constant background is a negative multiple of the
+positive-energy kinetic form built on the cone of
+\(K^{\alpha\beta}=\Theta^{\mu\alpha}\eta_{\mu\nu}\Theta^{\nu\beta}\)
+(Section~\ref{sec:status-A}, paragraph on the overall sign of the
+tree-level transfer of the quartic term). This fixes the convention of
+the weight and does not supply the sign required by
+Assumption~\ref{ass:dictionary}.
+On a
+background
+--- DROP
+IKKT / reduced-Yang--Mills kinetic term.
