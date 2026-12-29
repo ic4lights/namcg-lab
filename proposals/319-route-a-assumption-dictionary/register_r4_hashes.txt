@@ -1,0 +1,18 @@
+core-register-319.md pre-edit sha256 (round-3 state, preserved as core-register-319.pre-r4.md):
+  06e68d5a23ec020641ae74411dd9711a73459b39cf67dc0a72de8d9db3433b52  9786 bytes
+core-register-319.md post-edit sha256 (round-4 state, R3 register half: row 3 pointer
+corrected to the r3 proposal section 2, Flags block round reference corrected, header and
+check-round list updated, round-4 edit note added):
+  3be7226c4660b259b394e53e3ed45baa6634605945e822e7fde4c8c1cd7f5810  10597 bytes
+
+core-register-319.pre-r3.md (round-2 state, the r3 pre-edit artefact) is NOT superseded and
+stays pinned:
+  f8c4d7fabbb0f0863880f50b5818edbbc16da81af18044194b2fb7d3befe3e69  8826 bytes
+
+Proposal round files, unchanged by this round (byte-identical to their reviewed states):
+  ee88ca46673a88c9a9440dfae45f9b4ec49f4e4594ba3fb97319a82c180c2cf5  36204 bytes  proposal-r1.md
+  3d61b06fae78bccb1ae0e1475dbb9fcc32ffd231c419dbe9f8b9b3c3bf920aa5  59463 bytes  proposal-r2.md
+  5e1d3f1b9b230be2a8ab0532b0a1817b1789211b7b1c501d6bfe5673a63b722c  72016 bytes  proposal-r3.md
+  cd8903c9eb372e3f3607d9b97a319d2ddc82ce6f157c6760061613bbbf98dd47  17203 bytes  review-r3.md
+  fe2c912e32526346f992b33c85aca4ba6998ff18d292d4178a14303ba0d700d5  4676 bytes  check_319.py
+  24d7b8ceafc19d3ae26c2c92e6feb49a13c48676566f152c647b34bd9da91eff  3757 bytes  check_319_r4_output.txt

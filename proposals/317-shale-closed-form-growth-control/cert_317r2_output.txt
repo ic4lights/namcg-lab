@@ -1,0 +1,24 @@
+PRE   sha256 a9fad86c12d1333284b09478d7d31b7edb715187f4d6d1e1d1da3e378d13b417  1790975 B  CRLF=10749
+INS   sha256 a64ce9d8bdf7f94d13e49999a451ebe71887977177750b111fc9f2a2d8d575a2  1431 B  CRLF=23
+POST  sha256 679206c9dc85d4ef31d0068d3dd9545720831b7805226496967c6229b1bbd51c  1792406 B  CRLF=10772  delta +1431
+POST lines 10773 (+23), paragraph blocks 297 -> 298 (+1)
+generator recorded POST 679206c9dc85d4ef31d0068d3dd9545720831b7805226496967c6229b1bbd51c 1792406 B -> MATCH
+generator recorded payload a64ce9d8bdf7f94d13e49999a451ebe71887977177750b111fc9f2a2d8d575a2 1431 B -> MATCH
+round-2 text invariants on POST: OK
+probes: 4, each present in POST and absent from PRE
+compile certificate (317r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+c4328b08cb94170b03664f35011f138385c796b6 chapters/appH-microscopic-proofs.tex (1792406 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 706 pages, 4911694 bytes
+probe 'be positive definite,': 1
+probe 'admits no cancellation at leading order': 1
+probe 'does not control the refinement growth': 1
+probe 'finite-size identity; growth still uncontrolled': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+CERT_RESULT PASS

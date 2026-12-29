@@ -1,0 +1,216 @@
+=============== verify_316.py
+PASS  P1 J0^2 = -1
+PASS  P1 J0 preserves sigma
+PASS  P1 g_0(u,v) = -sigma(u,J0 v)
+PASS  P1 C_0 positive definite
+PASS  P1 vacuum symplectic eigenvalues = 1   min=1 max=1
+PASS  P1 Xi antisymmetric (Xi=[T_w,1_R])
+PASS  P1 [Xi,1_R] = T_w on the crossing support
+PASS  P1 O orthogonal
+PASS  P1 O symplectic on K
+PASS  P2 C_eps = Om^T C_0 Om = diag(M^-1/2,M^1/2)  [d=1 n=8 m=2 eps=0.3]
+PASS  P2 J_eps = Om^T J_0 Om  [d=1 n=8]
+PASS  P2 d/d eps [e^-eps Xi C_0 e^eps Xi] = [C_0,Xi]  [d=1 n=8]
+PASS  P2 C_eps = Om^T C_0 Om = diag(M^-1/2,M^1/2)  [d=1 n=12 m=3 eps=0.7]
+PASS  P2 J_eps = Om^T J_0 Om  [d=1 n=12]
+PASS  P2 d/d eps [e^-eps Xi C_0 e^eps Xi] = [C_0,Xi]  [d=1 n=12]
+PASS  P2 C_eps = Om^T C_0 Om = diag(M^-1/2,M^1/2)  [d=2 n=6 m=1 eps=0.5]
+PASS  P2 J_eps = Om^T J_0 Om  [d=2 n=6]
+PASS  P2 d/d eps [e^-eps Xi C_0 e^eps Xi] = [C_0,Xi]  [d=2 n=6]
+PASS  P2 C_eps = Om^T C_0 Om = diag(M^-1/2,M^1/2)  [d=3 n=5 m=1 eps=0.4]
+PASS  P2 J_eps = Om^T J_0 Om  [d=3 n=5]
+PASS  P2 d/d eps [e^-eps Xi C_0 e^eps Xi] = [C_0,Xi]  [d=3 n=5]
+PASS  P3 beta = 0 when O = 1  [d=1]
+PASS  P3 beta = 0 when [O,D] = 0  [d=1]
+PASS  P3 beta first order = -1/2 [D^1/2,Xi] D^-1/2  [d=1 n=8]
+PASS  P3 beta = 0 when O = 1  [d=2]
+PASS  P3 beta = 0 when [O,D] = 0  [d=2]
+PASS  P3 beta first order = -1/2 [D^1/2,Xi] D^-1/2  [d=2 n=6]
+PASS  P3 beta = 0 when O = 1  [d=3]
+PASS  P3 beta = 0 when [O,D] = 0  [d=3]
+PASS  P3 beta first order = -1/2 [D^1/2,Xi] D^-1/2  [d=3 n=5]
+PASS  P4 <N> = Shale sum  [d=1 n=8 m=2 eps=0.3]   <N>=0.01530333048 Shale=0.01530333048 rel=1.4e-13
+PASS  P4 <N> = 0 for the undeformed state  [d=1 n=8]
+PASS  P4 <N> = Shale sum  [d=1 n=16 m=3 eps=0.3]   <N>=0.02543502086 Shale=0.02543502086 rel=9.1e-14
+PASS  P4 <N> = 0 for the undeformed state  [d=1 n=16]
+PASS  P4 <N> = Shale sum  [d=2 n=6 m=1 eps=0.3]   <N>=0.08024285083 Shale=0.08024285083 rel=1.6e-13
+PASS  P4 <N> = 0 for the undeformed state  [d=2 n=6]
+PASS  P4 <N> = Shale sum  [d=3 n=5 m=1 eps=0.3]   <N>=0.277672746 Shale=0.277672746 rel=9.9e-14
+PASS  P4 <N> = 0 for the undeformed state  [d=3 n=5]
+PASS  P5 wrong powers of D in beta [control]
+PASS  P5 beta_plus = 1/2(O + D^1/2 O D^-1/2), not -beta [control]
+PASS  P5 unweighted (plain Frobenius) Shale norm [control]
+PASS  P5 J_eps = Om J_0 Om^T (wrong order) [control]
+PASS  P5 no deformation in the covariance [control]
+PASS  P5 T_w 1_R without the commutator is not antisymmetric [control]
+PASS  P5 mean number with omega_k and 1/omega_k swapped [control]
+PASS  P5 beta does not vanish for O = 1 under the 'plus' mutation [control]
+--- Part 6: Shale sum under lattice refinement (physical box fixed,
+           physical separation |b| = 0.1 fixed, eps = 0.3) ---
+PASS  P6 Shale sum increases monotonically under refinement [d=1]   n=16:0.026228 n=32:0.038599 n=64:0.053786 n=128:0.071071 n=256:0.09067
+PASS  P6 monotonicity control (reversed list must not be increasing) [d=1] [control]
+PASS  P6 Shale sum grows by a factor > 2 over the range [d=1]   factor=3.46
+PASS  P6 Shale sum increases monotonically under refinement [d=2]   n=6:0.080243 n=8:0.13134 n=12:0.25046
+PASS  P6 monotonicity control (reversed list must not be increasing) [d=2] [control]
+PASS  P6 Shale sum grows by a factor > 2 over the range [d=2]   factor=3.12
+PASS  P6 Shale sum increases monotonically under refinement [d=3]   n=5:0.27767 n=6:0.48146 n=8:1.0507
+PASS  P6 monotonicity control (reversed list must not be increasing) [d=3] [control]
+PASS  P6 Shale sum grows by a factor > 2 over the range [d=3]   factor=3.78
+PASS  P6 Shale sum quadratic in eps (ratio 4 for eps 0.1 -> 0.2)   ratio=3.993
+
+56 checks, 0 failures
+--- verify_316.py EXIT=0  (1s)
+=============== worst_316.py
+d=1 n=  8 m= 2 eps=0.3  rel(C)=1.798e-15  rel(J)=1.798e-15  rel(<N>)=1.419e-13
+d=1 n= 12 m= 3 eps=0.7  rel(C)=2.526e-15  rel(J)=2.526e-15  rel(<N>)=6.975e-14
+d=1 n= 16 m= 3 eps=0.3  rel(C)=6.065e-15  rel(J)=6.065e-15  rel(<N>)=9.112e-14
+d=1 n= 32 m= 3 eps=0.3  rel(C)=5.125e-15  rel(J)=5.125e-15  rel(<N>)=3.439e-13
+d=1 n= 64 m= 6 eps=0.1  rel(C)=9.256e-15  rel(J)=9.256e-15  rel(<N>)=1.258e-12
+d=1 n= 64 m= 6 eps=0.3  rel(C)=7.919e-15  rel(J)=7.919e-15  rel(<N>)=1.307e-13
+d=1 n= 64 m= 6 eps=0.5  rel(C)=5.088e-14  rel(J)=5.088e-14  rel(<N>)=4.293e-14
+d=1 n= 64 m= 6 eps=1.0  rel(C)=1.270e-14  rel(J)=1.270e-14  rel(<N>)=1.370e-14
+d=2 n=  6 m= 1 eps=0.3  rel(C)=7.028e-15  rel(J)=7.028e-15  rel(<N>)=1.617e-13
+d=2 n=  6 m= 1 eps=0.5  rel(C)=4.849e-15  rel(J)=4.849e-15  rel(<N>)=5.583e-14
+d=2 n=  8 m= 1 eps=0.3  rel(C)=2.341e-14  rel(J)=2.341e-14  rel(<N>)=4.692e-14
+d=2 n= 12 m= 1 eps=0.3  rel(C)=3.759e-14  rel(J)=3.759e-14  rel(<N>)=6.671e-14
+d=3 n=  5 m= 1 eps=0.3  rel(C)=1.759e-14  rel(J)=1.759e-14  rel(<N>)=9.916e-14
+d=3 n=  5 m= 1 eps=0.4  rel(C)=2.358e-14  rel(J)=2.358e-14  rel(<N>)=3.784e-14
+d=3 n=  6 m= 1 eps=0.3  rel(C)=3.985e-14  rel(J)=3.985e-14  rel(<N>)=5.926e-14
+d=3 n=  8 m= 1 eps=0.3  rel(C)=7.433e-14  rel(J)=7.433e-14  rel(<N>)=6.720e-14
+
+worst  C_0 reduction  rel = 7.433e-14   at (d=3 n=8 m=1 eps=0.3)
+worst  J_0 reduction  rel = 7.433e-14   at (d=3 n=8 m=1 eps=0.3)
+worst  <N> = Shale    rel = 1.258e-12   at (d=1 n=64 m=6 eps=0.1)
+worst over all three identities: 1.258e-12  ->  accurate to 1e-11 or better
+--- worst_316.py EXIT=0  (1s)
+=============== nums_316.py
+=== M3(i): which norm?  point (d=1, n=8, m=2, eps=0.3) ===
+  mean number from the covariance alone  <N> = 0.01530333048
+  correct   Tr(D^1/2 b^T D^-1/2 b)      = 0.01530333048
+  swapped   Tr(D^-1/2 b^T D^1/2 b)      = 0.1140367793
+  plain Frobenius  Tr(b^T b)            = 0.0306848926
+  relative gaps against <N>:
+     swapped   Tr(D^-1/2 b^T D^1/2 b)  |diff|/<N> = 6.452
+     plain Frobenius  Tr(b^T b)  |diff|/<N> = 1.005
+
+=== M3(ii): wrong conjugation order Om J0 Om^T, at every suite point ===
+  (d=1 n= 8 m=2 eps=0.3)  correct=2.44e-15   wrong abs=0.2262   wrong / ||J_eps||_inf = 0.1665
+  (d=1 n=12 m=3 eps=0.7)  correct=3.77e-15   wrong abs=0.5422   wrong / ||J_eps||_inf = 0.3628
+  (d=2 n= 6 m=1 eps=0.5)  correct=9.77e-15   wrong abs=0.5388   wrong / ||J_eps||_inf = 0.2675
+  (d=3 n= 5 m=1 eps=0.4)  correct=6.33e-14   wrong abs=0.5868   wrong / ||J_eps||_inf = 0.2187
+
+=== N1: eps-law at (d=1, n=64, m=6), sharp 1_R ===
+  eps=0.05  Shale=0.00150156
+  eps=0.10  Shale=0.00600365   ratio=3.998   eps^2 law=4
+  eps=0.30  Shale=0.053786   ratio=8.959   eps^2 law=9
+  eps=1.00  Shale=0.567321   ratio=10.55   eps^2 law=11.11
+
+  a global sign flip of beta is invisible to the Shale sum (quadratic):
+  (d=1 n= 8 m=2 eps=0.3)  Shale(beta)=0.0153033  Shale(beta_plus)=8.0153  ratio=523.8
+  (d=1 n=16 m=3 eps=0.3)  Shale(beta)=0.025435  Shale(beta_plus)=16.0254  ratio=630.1
+  (d=2 n= 6 m=1 eps=0.3)  Shale(beta)=0.0802429  Shale(beta_plus)=36.0802  ratio=449.6
+  the sign is carried by beta itself, which verify_316.py P3 tests
+  linearly: beta = -1/2 eps [D^1/2,Xi] D^-1/2 + O(eps^2).
+--- nums_316.py EXIT=0  (0s)
+=============== explore_316.py
+J0_squared = 1.3322676295501878e-15
+sigma_compat = 1.3322676295501878e-15
+g0_relation = 0.0
+C0_min_eig = 0.44504186791262884
+symp_eig_C0_abs = [1.+0.j 1.+0.j 1.+0.j 1.+0.j 1.+0.j 1.+0.j 1.+0.j 1.+0.j 1.+0.j 1.+0.j
+ 1.+0.j 1.+0.j]
+Xi_antisym_err = 0.0
+comm_Xi_chi_vs_T_relerr = 0.0
+O_orthogonal_err = 5.551115123125783e-16
+O_symplectic_err = 5.551115123125783e-16
+reduction_cov_err = 1.7763568394002505e-15
+reduction_J_err = 1.7763568394002505e-15
+reduction_J_err_wrong_order = 0.18219213636228676
+beta_at_O1 = 6.661338147750939e-16
+Nmean_imag_residue = 0.0
+Nmean_direct = 0.010850639277948382
+cands = {'fro_beta': 0.017906649387990563, 'tr_D12_bT_Dm12_b': 0.010850639277947957, 'tr_Dm12_bT_D12_b': 0.05074823431273421, 'tr_bTb': 0.01790664938799056, 'fro_tilt': 0.23005830932750734}
+--- explore_316.py EXIT=0  (1s)
+=============== smooth_316.py
+B = 0.100  eps = 0.30  d = 1  (physical box 1, spacing 1/n)
+widths are PHYSICAL (ramp spans W*n sites)
+
+--- sharp ---
+  n= 32  m= 3  |b|=m/n=0.0938  sites-per-ramp=  0.0  Shale=0.0385991  [Xi,chi]-T_w rel=0  antisym=0.0e+00
+  n= 64  m= 6  |b|=m/n=0.0938  sites-per-ramp=  0.0  Shale=0.053786  [Xi,chi]-T_w rel=0  antisym=0.0e+00
+  n=128  m=13  |b|=m/n=0.1016  sites-per-ramp=  0.0  Shale=0.0710711  [Xi,chi]-T_w rel=0  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1.841   monotone increasing: True
+--- W=0.05 ---
+  n= 32  m= 3  |b|=m/n=0.0938  sites-per-ramp=  1.6  Shale=0.0248756  [Xi,chi]-T_w rel=0.375  antisym=0.0e+00
+  n= 64  m= 6  |b|=m/n=0.0938  sites-per-ramp=  3.2  Shale=0.0257584  [Xi,chi]-T_w rel=0.375  antisym=0.0e+00
+  n=128  m=13  |b|=m/n=0.1016  sites-per-ramp=  6.4  Shale=0.0285734  [Xi,chi]-T_w rel=0.375  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1.149   monotone increasing: True
+--- W=0.10 ---
+  n= 32  m= 3  |b|=m/n=0.0938  sites-per-ramp=  3.2  Shale=0.0097356  [Xi,chi]-T_w rel=0.462  antisym=0.0e+00
+  n= 64  m= 6  |b|=m/n=0.0938  sites-per-ramp=  6.4  Shale=0.012495  [Xi,chi]-T_w rel=0.4  antisym=0.0e+00
+  n=128  m=13  |b|=m/n=0.1016  sites-per-ramp= 12.8  Shale=0.0148699  [Xi,chi]-T_w rel=0.397  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1.527   monotone increasing: True
+--- W=0.20 ---
+  n= 32  m= 3  |b|=m/n=0.0938  sites-per-ramp=  6.4  Shale=0.000905195  [Xi,chi]-T_w rel=0.78  antisym=0.0e+00
+  n= 64  m= 6  |b|=m/n=0.0938  sites-per-ramp= 12.8  Shale=0.000944728  [Xi,chi]-T_w rel=0.78  antisym=0.0e+00
+  n=128  m=13  |b|=m/n=0.1016  sites-per-ramp= 25.6  Shale=0.0013419  [Xi,chi]-T_w rel=0.742  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1.482   monotone increasing: True
+
+--- prefactor reduction against sharp, at fixed physical width ---
+  n= 32 sharp=0.0385991   W=0.05: 0.0248756 (x1.552 smaller);  W=0.10: 0.0097356 (x3.965 smaller);  W=0.20: 0.000905195 (x42.642 smaller)
+  n= 64 sharp=0.053786   W=0.05: 0.0257584 (x2.088 smaller);  W=0.10: 0.012495 (x4.305 smaller);  W=0.20: 0.000944728 (x56.933 smaller)
+  n=128 sharp=0.0710711   W=0.05: 0.0285734 (x2.487 smaller);  W=0.10: 0.0148699 (x4.780 smaller);  W=0.20: 0.0013419 (x52.963 smaller)
+--- smooth_316.py EXIT=0  (0s)
+=============== window_316.py
+B = 0.100  eps = 0.30  d = 1  sharp 1_R (INSIDE the appH L2902 class)
+delta = fixed PHYSICAL window around the boundary; None = all crossing pairs
+
+--- weight restricted to all pairs ---
+  n= 32  m= 3  weighted pairs=   3  Shale=0.0385991  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  n= 64  m= 6  weighted pairs=   6  Shale=0.053786  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  n=128  m=13  weighted pairs=  13  Shale=0.0710711  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1.841   monotone increasing: True
+--- weight restricted to delta=0.020 ---
+  n= 32  m= 3  weighted pairs=   2  Shale=0.0301991  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  n= 64  m= 6  weighted pairs=   3  Shale=0.0405423  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  n=128  m=13  weighted pairs=   6  Shale=0.0559194  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1.852   monotone increasing: True
+--- weight restricted to delta=0.005 ---
+  n= 32  m= 3  weighted pairs=   0  Shale=4.05226e-29  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  n= 64  m= 6  weighted pairs=   1  Shale=0.0293246  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  n=128  m=13  weighted pairs=   2  Shale=0.0444934  [Xi,1_R]-T_w rel=0  antisym=0.0e+00
+  growth factor n=32 -> n=128 : 1097989531814472755158450176.000   monotone increasing: True
+--- window_316.py EXIT=0  (1s)
+=============== scale_316.py
+=== d = 1
+{'d': 1, 'n': 8, 'N': 8, 'm': 1, 'eps': 0.3, 'shale': 0.01641688702821005, 'shale_first_order': 0.18339277755238467, 'ortho_err': 5.551115123125783e-16, 'xi_antisym_err': 0.0, 'nnz_xi': 2}
+{'d': 1, 'n': 16, 'N': 16, 'm': 2, 'eps': 0.3, 'shale': 0.026228049324893803, 'shale_first_order': 0.29296235377901636, 'ortho_err': 5.551115123125783e-16, 'xi_antisym_err': 0.0, 'nnz_xi': 4}
+{'d': 1, 'n': 32, 'N': 32, 'm': 3, 'eps': 0.3, 'shale': 0.038599053253265785, 'shale_first_order': 0.4311107070530622, 'ortho_err': 5.551115123125783e-16, 'xi_antisym_err': 0.0, 'nnz_xi': 6}
+{'d': 1, 'n': 64, 'N': 64, 'm': 6, 'eps': 0.3, 'shale': 0.053785974705857185, 'shale_first_order': 0.6007084610415089, 'ortho_err': 5.551115123125783e-16, 'xi_antisym_err': 0.0, 'nnz_xi': 12}
+{'d': 1, 'n': 128, 'N': 128, 'm': 13, 'eps': 0.3, 'shale': 0.07107109901152964, 'shale_first_order': 0.7937245843098575, 'ortho_err': 5.551115123125783e-16, 'xi_antisym_err': 0.0, 'nnz_xi': 26}
+=== d = 2
+{'d': 2, 'n': 6, 'N': 36, 'm': 1, 'eps': 0.3, 'shale': 0.08024285083267822, 'shale_first_order': 0.8965162174726341, 'ortho_err': 5.551115123125783e-16, 'xi_antisym_err': 0.0, 'nnz_xi': 12}
+{'d': 2, 'n': 8, 'N': 64, 'm': 1, 'eps': 0.3, 'shale': 0.1313350962256799, 'shale_first_order': 1.4671422204190727, 'ortho_err': 5.551115123125783e-16, 'xi_antisym_err': 0.0, 'nnz_xi': 16}
+{'d': 2, 'n': 12, 'N': 144, 'm': 1, 'eps': 0.3, 'shale': 0.25046336419906906, 'shale_first_order': 2.797545623189303, 'ortho_err': 5.551115123125783e-16, 'xi_antisym_err': 0.0, 'nnz_xi': 24}
+{'d': 2, 'n': 16, 'N': 256, 'm': 2, 'eps': 0.3, 'shale': 0.4196487891983097, 'shale_first_order': 4.687397660464352, 'ortho_err': 5.551115123125783e-16, 'xi_antisym_err': 0.0, 'nnz_xi': 64}
+=== d = 3
+{'d': 3, 'n': 5, 'N': 125, 'm': 1, 'eps': 0.3, 'shale': 0.27767274600418, 'shale_first_order': 3.102746862928182, 'ortho_err': 5.551115123125783e-16, 'xi_antisym_err': 0.0, 'nnz_xi': 50}
+{'d': 3, 'n': 6, 'N': 216, 'm': 1, 'eps': 0.3, 'shale': 0.48145710499605954, 'shale_first_order': 5.379097304835707, 'ortho_err': 5.551115123125783e-16, 'xi_antisym_err': 0.0, 'nnz_xi': 72}
+{'d': 3, 'n': 8, 'N': 512, 'm': 1, 'eps': 0.3, 'shale': 1.0506807698054472, 'shale_first_order': 11.737137763352589, 'ortho_err': 5.551115123125783e-16, 'xi_antisym_err': 0.0, 'nnz_xi': 128}
+{'d': 3, 'n': 10, 'N': 1000, 'm': 1, 'eps': 0.3, 'shale': 1.8848116626634503, 'shale_first_order': 21.053501658625528, 'ortho_err': 5.551115123125783e-16, 'xi_antisym_err': 0.0, 'nnz_xi': 200}
+--- scale_316.py EXIT=0  (1s)
+=============== dep_316.py
+--- eps dependence, sharp chi ---
+d=1 n=64 eps=0.05 shale=0.00150156
+d=1 n=64 eps=0.10 shale=0.00600365
+d=1 n=64 eps=0.30 shale=0.053786
+d=1 n=64 eps=1.00 shale=0.567321
+d=3 n=8 eps=0.05 shale=0.0293385
+d=3 n=8 eps=0.10 shale=0.117301
+d=3 n=8 eps=0.30 shale=1.05068
+d=3 n=8 eps=1.00 shale=11.057
+--- smoothed chi, d=3 n=8, eps=0.3 (widths in SITES) ---
+smooth width s=0.0  shale=1.05068
+smooth width s=1.0  shale=0.0574414
+smooth width s=2.0  shale=0.0385228
+--- dep_316.py EXIT=0  (3s)

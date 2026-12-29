@@ -1,0 +1,17 @@
+S(eps)/eps^2 over eps in [0.05, 0.1, 0.2, 0.3, 0.6]
+(S_2 = the eps->0 limit, reported separately; drift = (max-min)/min of the ratios)
+  d=1 n=10  m=1   ratios 0.21050 0.21041 0.21004 0.20942 0.20612  drift   2.12%   S_2(first order) 0.210535
+  d=1 n=16  m=2   ratios 0.29292 0.29279 0.29228 0.29142 0.28685  drift   2.11%   S_2(first order) 0.292962
+  d=1 n=24  m=2   ratios 0.36531 0.36515 0.36452 0.36346 0.35784  drift   2.09%   S_2(first order) 0.365360
+  d=2 n=6   m=1   ratios 0.89638 0.89597 0.89432 0.89159 0.87696  drift   2.21%   S_2(first order) 0.896516
+  d=2 n=8   m=1   ratios 1.46692 1.46627 1.46364 1.45928 1.43594  drift   2.16%   S_2(first order) 1.467142
+  d=3 n=5   m=1   ratios 3.10226 3.10080 3.09496 3.08525 3.03335  drift   2.27%   S_2(first order) 3.102747
+worst relative drift of S/eps^2 over the window: 2.27%
+CLAIM m1: the sum is quadratic in epsilon TO LEADING ORDER; S/eps^2 is not constant.
+
+review-r2 m1 illustrative case d=1, n=10, m=1 (recorded 0.21050 0.21041 0.21004 0.20942 0.20613):
+  eps=0.05 0.21050  eps=0.10 0.21041  eps=0.20 0.21004  eps=0.30 0.20942  eps=0.60 0.20612
+  max deviation 5.32e-06 (the eps=0.60 entry: this run 0.2061247, the review recorded 0.20613, a last-digit difference)
+  REPRODUCES review-r2 m1 to the recorded precision
+fit S = c2 eps^2 + c3 eps^3 on eps in [0.05,0.30]: c2=0.211150 c3=-0.005742, max rel resid 8.71e-05
+FIT OK: the deviation from pure quadratic behaviour is the cubic term, as predicted.

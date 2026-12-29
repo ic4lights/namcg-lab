@@ -1,0 +1,28 @@
+(A) exact rational 3x3 example, D = diag(1,16,81)
+    ||M||_F^2 == -Tr(D^{1/4} Xi D^{-1/2} Xi D^{1/4}) residual 0
+    ||M||_F^2 == -Tr(D^{-1/2} Xi D^{1/2} Xi)       residual 0
+    ||M||_F^2 == -Tr(Xi P)                         residual 0
+    ||M||_F^2 == -Tr(P Xi)                         residual 0
+    ||Xi||_F^2 == -Tr(Xi^2)                        residual 0
+    C2 trace/square/conjugation = 1085/72 / 1085/72 / 1085/72
+    C2 mid1/mid2/i<k = 1085/72 / 1085/72 / 1085/72
+    diagonal coefficients [0, 0, 0] (all zero), diagonal Xi entries [0, 0, 0]
+    round-1 chain: Tr(D^{1/4}XiD^{-1/2}XiD^{-1/4}) = -497/36, Tr(XiD^{-1/2}Xi) = -497/36, truth ||M||_F^2 = 2093/36
+    => the round-1 conjugation chain is refuted exactly: FIRED
+
+(B) 2x2 counterexample D = diag(1,4), Xi = [[0,1],[-1,0]]
+    P = [[0, 1/2], [-2, 0]]
+    truth: ||M||_F^2 = 5/2, ||Xi||_F^2 = 2, C2 = 1/4
+    Tr(D^{1/4}XiD^{-1/2}XiD^{-1/4})  (round-1 middle) = -3/2
+    Tr(Xi D^{-1/2} Xi)               (round-1 end) = -3/2
+    Tr(D^{1/4}XiD^{-1/4})^2 as a plain square      = -2
+    -Tr(D^{-1/2}XiD^{1/2}Xi)         (corrected)   = 5/2
+    -Tr(Xi P)                        (corrected)   = 5/2
+    => 3 of 5 candidates refute the round-1 chain: FIRED
+
+(C) 200 random trials (N=2..9)
+    worst residuals: F2 1.92e-15  F3a 1.24e-13  F3b 1.37e-13  F3c 1.37e-13  F3d 1.31e-13  diag 0.00e+00
+    round-1 conjugation chain fails on 200/200 trials: FIRED
+
+ALL CHECKS PASS.  Corrected F2/F3 chains verified exactly and numerically;
+the round-1 chains are refuted, so the corrections in the record are real.

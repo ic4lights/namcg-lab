@@ -1,0 +1,24 @@
+Package 317 r1: closed form of the O(eps^2) mean-number coefficient
+  d=1 n=8   m=1   C2=0.183393  spec=0.183393  rich=0.183393  |Xi|^2=0.5/0.5  ||W||>=||Xi||:True  alg=1.4e-15 rich=1.2e-07 area=2.2e-16 match=1.4e-15
+  d=1 n=16  m=2   C2=0.292962  spec=0.292962  rich=0.292962  |Xi|^2=1.0/1.0  ||W||>=||Xi||:True  alg=1.9e-15 rich=1.2e-07 area=0.0e+00 match=1.9e-15
+  d=1 n=32  m=3   C2=0.431111  spec=0.431111  rich=0.431111  |Xi|^2=1.5/1.5  ||W||>=||Xi||:True  alg=2.8e-15 rich=1.2e-07 area=1.5e-16 match=0.0e+00
+  d=1 n=64  m=6   C2=0.600708  spec=0.600708  rich=0.600709  |Xi|^2=3.0/3.0  ||W||>=||Xi||:True  alg=1.8e-15 rich=1.1e-07 area=1.5e-16 match=1.3e-15
+  d=2 n=6   m=1   C2=0.896516  spec=0.896516  rich=0.896516  |Xi|^2=3.0/3.0  ||W||>=||Xi||:True  alg=7.4e-16 rich=1.2e-07 area=1.5e-16 match=3.7e-16
+  d=2 n=8   m=1   C2=1.467142  spec=1.467142  rich=1.467142  |Xi|^2=4.0/4.0  ||W||>=||Xi||:True  alg=6.1e-16 rich=1.2e-07 area=0.0e+00 match=6.1e-16
+  d=2 n=12  m=1   C2=2.797546  spec=2.797546  rich=2.797546  |Xi|^2=6.0/6.0  ||W||>=||Xi||:True  alg=9.5e-16 rich=1.2e-07 area=1.5e-16 match=9.5e-16
+  d=3 n=5   m=1   C2=3.102747  spec=3.102747  rich=3.102747  |Xi|^2=12.5/12.5  ||W||>=||Xi||:True  alg=3.1e-15 rich=1.3e-07 area=1.4e-16 match=0.0e+00
+  d=3 n=6   m=1   C2=5.379097  spec=5.379097  rich=5.379098  |Xi|^2=18.0/18.0  ||W||>=||Xi||:True  alg=6.6e-16 rich=1.2e-07 area=2.0e-16 match=3.3e-16
+  d=3 n=8   m=1   C2=11.737138  spec=11.737138  rich=11.737139  |Xi|^2=32.0/32.0  ||W||>=||Xi||:True  alg=7.6e-16 rich=1.2e-07 area=2.2e-16 match=3.0e-16
+  d=1 n=16  m=3   C2=0.284115  spec=0.284115  rich=0.284115  |Xi|^2=1.5/1.5  ||W||>=||Xi||:True  alg=2.0e-15 rich=1.2e-07 area=1.5e-16 match=2.0e-16
+  d=1 n=24  m=2   C2=0.365360  spec=0.365360  rich=0.365360  |Xi|^2=1.0/1.0  ||W||>=||Xi||:True  alg=4.3e-15 rich=1.2e-07 area=0.0e+00 match=1.1e-15
+worst algebraic-form/direct error:   4.25e-15
+worst Richardson-limit error:        1.26e-07
+worst area-law error:                2.22e-16
+worst match to scale_316.run:        1.89e-15
+
+positive controls (each must FIRE):
+  C1 sign-flip control fires (bad C2 != direct): True
+  C2 missing-1/2 control fires: True
+  C3 pure-quadratic control: S(0.3) deviates from C2*eps^2 by 0.528% (> machine noise), ratio spread 0.528%, small-eps->C2: True -> fires: True
+
+ALL CHECKS PASS. C2 closed form verified across d=1,2,3 with teeth.

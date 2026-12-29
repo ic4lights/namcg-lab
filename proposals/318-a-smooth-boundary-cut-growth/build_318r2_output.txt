@@ -1,0 +1,79 @@
+escape-survival: identical command multiset (src LF vs payload CRLF)
+payload 4995 B, 19 content lines + 1 blank, 20 CRLF
+custom guards: CLEAN
+custom positive controls (each injected/deleted string must fire its guard):
+  CTRL-FIRED D2-no-established-numerical
+  CTRL-FIRED D2-no-mechanism-identified
+  CTRL-FIRED F3-no-resolvable-tension
+  CTRL-FIRED D1-no-derivation-grade
+  CTRL-FIRED F4-no-essentially-constant
+  CTRL-FIRED no-much-smaller
+  CTRL-FIRED no-frontier-ids
+  CTRL-FIRED no-closes-problem-a
+  CTRL-FIRED B1-no-ordinal-referent
+  CTRL-FIRED F2-unit-convention
+  CTRL-FIRED F10-two-clauses
+  CTRL-FIRED F10-class-unchanged
+  CTRL-FIRED F1-limit-deficit
+  CTRL-FIRED F1-odd-n-identity
+  CTRL-FIRED D3-richardson-extension
+  CTRL-FIRED D2-conditional-numerical
+  CTRL-FIRED D1-sub-polynomial-criterion
+  CTRL-FIRED D1-not-a-bound
+  CTRL-FIRED F3-causal-link-open
+  CTRL-FIRED F7-area-law-regime
+  CTRL-FIRED F8-tension-conditional
+  CTRL-FIRED scope-close
+custom positive controls: 22 fired, 0 dead
+kit guards and kit positive controls:
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+PRE   sha256 679206c9dc85d4ef31d0068d3dd9545720831b7805226496967c6229b1bbd51c  1792406 B  CRLF=10772
+anchor L3147, 111 B, count 1: \paragraph{Overall sign of the tree-level transfer of the quartic term on a constant backgro
+referent heading L3124: \paragraph{Closed form of the first-order mean number and its spectral
+PRE   sha1 c4328b08cb94170b03664f35011f138385c796b6  1792406 B
+INS   sha1 e3f8abdf6fed93e728ec8cfa8040584accc87caf  4995 B  CRLF=20
+POST  sha1 b844fc6589310cb9eafebe5137991f5dccd78294  1797401 B
+anchor PRE line 3147, POST line 3167
+payload POST lines 3147-3166
+POST  sha256 5be30a0035bd9fbe4273b8cfdeb64edf296c691954a805bcd52b66d70e221a2a  1797401 B  delta +4995
+
+structural checks (each with a mutated argument that must make it fail):
+  S1-anchor-unique                           target PASS
+      control: a second copy of the anchor line appended at EOF -> FIRED
+  S2-anchor-standalone-line                  target PASS
+      control: the anchor line prefixed with "XX " on the same line -> FIRED
+  S3-anchor-preceded-by-blank                target PASS
+      control: one CRLF of the blank line before the anchor deleted -> FIRED
+  S4-pre-pin                                 target PASS
+      control: first byte flipped, breaking the sha256 pin -> FIRED
+  S7-payload-absent-in-pre                   target PASS
+      control: the payload appended to PRE, so it is already present -> FIRED
+  S5-referent-heading-unique-in-post         target PASS
+      control: a duplicate referent heading appended at EOF -> FIRED
+  S6-referent-line-unmoved-by-splice         target PASS
+      control: two lines prepended, shifting every line number by 2 -> FIRED
+POST line count 10793 (+20), paragraph blocks 298 -> 299 (+1)
+payload heading at POST line 3147 (= the anchor line); referent heading still at L3124
+BUILD OK

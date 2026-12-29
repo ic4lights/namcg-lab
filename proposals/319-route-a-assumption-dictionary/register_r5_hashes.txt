@@ -1,0 +1,40 @@
+register_r5_hashes.txt - proposal 319 (route-a-assumption-dictionary), round 5.
+Mechanical revision round: review-r4.md snippets S1-S9 applied verbatim to
+proposal-r4.md; no mathematics, assumption, derivation step, hypothesis or locator
+changed beyond S1-S9 plus the mandated round-5 header line.
+
+Round-5 artefacts (this round):
+  d6e107758a38bb9322defd3d495c0ef595623e236e74e2521690aae86b01c36d  82252 bytes  proposal-r5.md
+  6fa2d0849eb4c04185faa0bbe2ff5bcd798450bc933ab37a59ac7bd3c6ab8de8  13757 bytes  apply_319r5.py
+  c6f016349c90c26eb3fdc2ee23135e4d5e7bf43d084f4d21f58184a5212c78ba  12698 bytes  apply_319r5_output.txt
+  24d7b8ceafc19d3ae26c2c92e6feb49a13c48676566f152c647b34bd9da91eff  3757 bytes  check_319_r5_output.txt
+
+Register: core-register-319.md is UNCHANGED at round 5 -
+  3be7226c4660b259b394e53e3ed45baa6634605945e822e7fde4c8c1cd7f5810  10597 bytes  (byte-identical to the round-4 post-edit state pinned in
+  register_r4_hashes.txt). The S1-S9 corrections are proposal-side locator fixes; a
+grep of the register for the old locator values returns zero hits for 'L7816', '7840'
+and 'per-class basis in section 3', and its row 3 already reads 'per-class note in the
+r3 proposal, section 2'. The single remaining 'section 3' string is inside the round-4
+edit note quoting the before-text. The register is therefore already consistent, no
+core-register-319.pre-r5.md backup was created, and no register hash changes.
+
+Inputs, unchanged and re-verified byte-identical this round:
+  c35a796f0005169e7b9ef7b2389aa5764095fb09438081377e58ac9ecf67fc83  81612 bytes  proposal-r4.md
+  240a6119ec5d35b72e455886d06f124c456e5c3b8ef9f4b2b64e917c0eae59ec  22217 bytes  review-r4.md
+  (proposal-r4.md is not pinned in register_r4_hashes.txt; the hash above is the
+  r5 baseline. review-r4.md is the source of snippets S1-S9.)
+
+Prior rounds, all MATCHING register_r4_hashes.txt (no drift):
+  ee88ca46673a88c9a9440dfae45f9b4ec49f4e4594ba3fb97319a82c180c2cf5  36204 bytes  proposal-r1.md
+  3d61b06fae78bccb1ae0e1475dbb9fcc32ffd231c419dbe9f8b9b3c3bf920aa5  59463 bytes  proposal-r2.md
+  5e1d3f1b9b230be2a8ab0532b0a1817b1789211b7b1c501d6bfe5673a63b722c  72016 bytes  proposal-r3.md
+  f8c4d7fabbb0f0863880f50b5818edbbc16da81af18044194b2fb7d3befe3e69  8826 bytes  core-register-319.pre-r3.md
+  06e68d5a23ec020641ae74411dd9711a73459b39cf67dc0a72de8d9db3433b52  9786 bytes  core-register-319.pre-r4.md
+  cd8903c9eb372e3f3607d9b97a319d2ddc82ce6f157c6760061613bbbf98dd47  17203 bytes  review-r3.md
+  fe2c912e32526346f992b33c85aca4ba6998ff18d292d4178a14303ba0d700d5  4676 bytes  check_319.py
+  24d7b8ceafc19d3ae26c2c92e6feb49a13c48676566f152c647b34bd9da91eff  3757 bytes  check_319_r4_output.txt
+
+Verification re-run: python -I check_319.py -> 45 PASS, TOTAL FAILURES: 0, EXIT=0;
+check_319_r5_output.txt is byte-identical to check_319_r4_output.txt (the script reads
+only chapters/*.tex and holds no proposal line anchor, so no change to it was needed).
+

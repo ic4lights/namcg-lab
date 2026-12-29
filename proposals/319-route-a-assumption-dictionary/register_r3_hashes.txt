@@ -1,0 +1,4 @@
+core-register-319.md pre-edit sha256 (round-2 state, preserved as core-register-319.pre-r3.md):
+  f8c4d7fabbb0f0863880f50b5818edbbc16da81af18044194b2fb7d3befe3e69  8826 bytes
+core-register-319.md post-edit sha256 (round-3 state, m6 header-note correction):
+  06e68d5a23ec020641ae74411dd9711a73459b39cf67dc0a72de8d9db3433b52  9786 bytes

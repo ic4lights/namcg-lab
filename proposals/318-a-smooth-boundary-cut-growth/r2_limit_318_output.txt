@@ -1,0 +1,39 @@
+Package 318 r2: limit / closed-form / prefactor / scoping checks
+S1 smooth Xi antisymmetry max|Xi+Xi^T| = 0.000e+00 (must be 0)
+PC-A antisymmetry control on perturbed Xi fires: True
+S2 smooth Xi support offsets: [-3, 3] (must be {-3, 3})
+S3 orthogonality max|O^T O - I| = 3.553e-15 (must be < 1e-13)
+
+F1 genuine delta_s -> 0 limit (NOT the r1 hard branch):
+  sharp d=1 n=32 m=3: C2_trace = 0.4311107
+  ds=1e-02    C2 = 0.2771923  rel deficit vs sharp = 0.3570
+  ds=1e-03    C2 = 0.2771923  rel deficit vs sharp = 0.3570
+  ds=1e-04    C2 = 0.2771923  rel deficit vs sharp = 0.3570
+  flatness max-min over ds in [1e-4,1e-2] = 0.000e+00 (must be < 1e-9)
+PC-B 'limit equals sharp' control fires on genuine even-n limit: True
+  odd n=17 m=2: limit C2 = 0.3030232945  sharp C2 = 0.3030232945  rel = 2.198e-15
+  odd n=33 m=3: limit C2 = 0.4373981496  sharp C2 = 0.4373981496  rel = 2.031e-15
+
+F6 C2_spec prefactor (item-228 form: (1/2) sum_{i<k} = 0.25 sum_all):
+  C2_trace = 0.4311107  C2_spec(0.25) = 0.4311107  C2_spec(0.5) = 0.8622214
+  rel(C2_spec(0.25), C2_trace) = 7.726e-16 (must be < 1e-12)
+  C2_spec(0.5) / C2_trace = 2.000000 (must be 2)
+  r1 printed value reproduced: 0.862221 == 0.862221 -> True
+PC-C prefactor-0.3 control fires: True
+
+F10 scoping of the smooth construction:
+  max|chi_s^2 - chi_s| = 0.250000 (must be 0.25)
+  sharp max|chi^2 - chi| = 0.0e+00 (projection: must be 0)
+  nonzero weight entries: sharp = 3 (crossing pairs = m = 3)
+  nonzero weight entries: smooth = 29 (all pairs = n-m = 29)
+PC-D crossing-support control fires on smooth weight: True
+
+Richardson extension of the item-228 closed form to smooth Xi:
+  d=1 n=16  m=2 ds=2.0: C2_trace=0.00536483  C2_rich=0.00536483  rel=2.908e-09
+  d=1 n=32  m=3 ds=5.0: C2_trace=0.00068876  C2_rich=0.00068876  rel=3.417e-10
+  d=2 n=6   m=1 ds=1.0: C2_trace=0.01431835  C2_rich=0.01431835  rel=1.858e-09
+  sharp d=1 n=16  m=2: C2_trace=0.29296235  C2_rich=0.29296239  rel=1.171e-07
+  sharp d=1 n=32  m=3: C2_trace=0.43111071  C2_rich=0.43111076  rel=1.154e-07
+PC-E wrong-coefficient control fires: True
+
+ALL CHECKS PASS

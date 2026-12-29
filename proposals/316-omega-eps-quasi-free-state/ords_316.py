@@ -8,7 +8,15 @@ Why this exists
 `review-r2.md` finding B2 supplies a table of 18 numeral-qualified ordinal references broken
 by inserting one `\paragraph` block before appH L2932.  That table is a snapshot: another
 chain's integration may have moved those lines, and the review says the affected set must be
-re-derived from live bytes.  This script does that twice, independently:
+re-derived from live bytes.  This script does that twice, independently, at TWO anchors:
+
+  anchor L2932  the r2 anchor.  Kept as a POSITIVE CONTROL: the simulation must report a
+                non-zero casualty set there, which proves the zero-collateral test below can
+                fail and is not vacuous.
+  anchor L3089  the r3 anchor chosen in proposal-r3.md (review finding B2, option (b)).
+                The simulation must report ZERO casualties.
+
+For each anchor the collateral set is computed two ways:
 
   (A) EMPIRICALLY - actually simulate the insertion, re-parse the POST text, re-resolve
       every reference occurrence, and report the occurrences whose resolved target block
@@ -16,8 +24,8 @@ re-derived from live bytes.  This script does that twice, independently:
   (B) ANALYTICALLY - the rule derived below, used for the whole-file zero-collateral scan
       (the empirical route is O(n^2) over 10714 candidate lines and is not run there).
 
-(B) is checked against (A) at the actual anchor before it is trusted for the scan; the two
-must agree exactly or the script aborts.
+(B) is checked against (A) at both anchors before it is trusted for the scan; the two must
+agree exactly or the script aborts.
 
 Counting convention (settled by review-r2 finding B1, re-verified here at L2884, L2888,
 L2898, L2913, L2914, L2933, L2934): a reference counts `\paragraph`-opening blocks, not
@@ -56,7 +64,8 @@ ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 APP = os.path.join(ROOT, 'chapters', 'appH-microscopic-proofs.tex')
 
 APP_SHA = '95739b4894a77917ce6d6801e3b4afec0a6b314d44a96efc3f9014a81f028ff2'
-ANCHOR_LINE = 2932
+ANCHOR_R3 = 3089          # chosen anchor: block 80, "Overall sign of the tree-level ..."
+ANCHOR_R2 = 2932          # r2 anchor: block 77, "The points where b is tangent ..." (control)
 SRC = os.path.join(HERE, 'payload_316r3_src.tex')
 
 
@@ -65,6 +74,14 @@ def read_app():
     sha = hashlib.sha256(b).hexdigest()
     assert sha == APP_SHA, 'appH pin mismatch: %s' % sha
     return b.decode('utf-8')
+
+
+def payload_crlf():
+    """Exactly the bytes build_316r3.py integrates (same normalisation as payload_kit)."""
+    s = open(SRC, 'rb').read()
+    assert b'\r' not in s, 'source must be LF'
+    s = s.replace(b'\r\n', b'\n').rstrip(b'\n') + b'\n\n'
+    return s.replace(b'\n', b'\r\n').decode('utf-8')
 
 
 WORD = {
@@ -129,9 +146,13 @@ def target_line(starts, line, N, direction):
 # ---------------------------------------------------------------- (A) empirical
 
 def empirical(lines, starts, anchor_line, payload_text):
+    # payload.split gives the content lines plus one empty string per trailing CRLF;
+    # the join supplies the separator CRLF itself, so drop the last element or the
+    # blank line after the payload is duplicated and the line count is off by one.
     plines = payload_text.split('\r\n')
-    npl = len(plines)
-    post = '\r\n'.join(lines[:anchor_line - 1] + plines + lines[anchor_line - 1:])
+    npl = len(plines) - 1                      # CRLF-terminated lines actually inserted
+    post = '\r\n'.join(lines[:anchor_line - 1] + plines[:-1] + lines[anchor_line - 1:])
+    assert len(post.split('\r\n')) == len(lines) + npl
     qlines, qstarts = parse(post)
     new_anchor = anchor_line + npl
 
@@ -204,17 +225,59 @@ def analytic_collateral_count(lines, starts, h):
     return len(analytic_refs(lines, starts, h))
 
 
+# ---------------------------------------------------------------- driver
+
+def run_anchor(tag, anchor_line, lines, starts, payload, refs):
+    print('\n' + '=' * 78)
+    print('ANCHOR %s: insert before L%d' % (tag, anchor_line))
+    print('=' * 78)
+    anchor = lines[anchor_line - 1]
+    nocc = sum(1 for l in lines if l == anchor)
+    print('anchor line L%d, %d B, occurs %d time(s) among the %d PRE lines:'
+          % (anchor_line, len(anchor), nocc, len(lines)))
+    print('  %s' % anchor[:96])
+    assert nocc == 1, 'anchor line is not unique'
+    h = containing(starts, anchor_line)
+    assert starts[h] == anchor_line, 'anchor line is not a block opening'
+
+    ch, npl, new_anchor, qlines, qstarts, own = empirical(lines, starts, anchor_line, payload)
+    an = analytic_refs(lines, starts, h)
+    an_keys = sorted((r['line'], r['text'], r['N']) for r in an)
+    ch_keys = sorted((c['pre_line'], c['text'], c['N']) for c in ch)
+    print('\n(A) EMPIRICAL collateral, inserting %d CRLF lines before L%d:' % (npl, anchor_line))
+    print('    %-9s %-5s %-6s %-32s %-11s %s'
+          % ('PRE line', 'N', 'kind', 'text', 'target PRE', 'target POST'))
+    for c in sorted(ch, key=lambda d: d['pre_line']):
+        print('    %-9d %-5d %-6s %-32s L%-10s L%-10s'
+              % (c['pre_line'], c['N'], c['kind'], c['text'][:32],
+                 c['target_pre'], c['target_post']))
+    print('    changed occurrences: %d on %d distinct lines  (numeral %d, bare %d)'
+          % (len(ch), len(set(c['pre_line'] for c in ch)),
+             sum(1 for c in ch if c['kind'] == 'numeral'),
+             sum(1 for c in ch if c['kind'] == 'bare')))
+    print('    backward references carried by the payload itself: %d' % len(own))
+
+    print('\n(B) analytic rule: %d affected' % len(an))
+    print('    analytic and empirical sets identical: %s' % (an_keys == ch_keys))
+    assert an_keys == ch_keys, (
+        'analytic rule disagrees with empirical resolution: %r vs %r' % (an_keys, ch_keys))
+    print('    RULE CONFIRMED at this anchor: affected <=> at/after insertion point '
+          'and (b - N) <= h - 1')
+
+    print('\n    block #%d opens L%d; the block the payload would precede is L%d-L%d'
+          % (h, starts[h], starts[h], starts[h + 1] - 1 if h + 1 < len(starts) else len(lines)))
+    return dict(tag=tag, h=h, npl=npl, changed=ch, analytic=an, own=own,
+                qlines=qlines, qstarts=qstarts, new_anchor=new_anchor)
+
+
 def main():
     text = read_app()
-    payload = open(SRC, 'rb').read().decode('utf-8')
+    payload = payload_crlf()
     lines, starts = parse(text)
     nsec = sum(1 for l in lines if l.startswith('\\section{'))
-    print('PRE sha256 %s  %d lines  %d paragraph blocks  %d section lines'
-          % (hashlib.sha256(text.encode()).hexdigest()[:16], len(lines), len(starts), nsec))
-
-    anchor = lines[ANCHOR_LINE - 1]
-    print('anchor L%d (%d B, count %d): %s'
-          % (ANCHOR_LINE, len(anchor), text.count(anchor), anchor[:86]))
+    print('PRE sha256 %s  %d B  %d lines  %d paragraph blocks  %d section lines'
+          % (hashlib.sha256(text.encode()).hexdigest(), len(open(APP, 'rb').read()),
+             len(lines), len(starts), nsec))
 
     refs = references(lines)
     nb = sum(1 for r in refs if r['direction'] == 'preceding')
@@ -224,87 +287,98 @@ def main():
           % (len(refs), nb, nf, sum(1 for r in refs if r['kind'] == 'numeral'),
              sum(1 for r in refs if r['kind'] == 'bare')))
 
+    # the payload itself must carry no ordinal reference, so that no FUTURE insertion
+    # can break it and so that this payload cannot be a casualty of anything it does not say
+    pown = references(payload.split('\r\n'))
+    print('ordinal references inside the payload: %d  %s'
+          % (len(pown), [r['text'] for r in pown]))
+    assert not pown, 'the payload carries an ordinal reference: %r' % pown
+
     # ---- the seven attestations that settle the counting convention
     print('\n=== counting-convention attestations (paragraph-block vs blank-line-block) ===')
-    blank = []
-    for i, l in enumerate(lines, 1):
-        if l.strip() == '' :
-            blank.append(i)
+    blank = [i for i, l in enumerate(lines, 1) if l.strip() == '']
     for ln in (2884, 2888, 2898, 2913, 2914, 2933, 2934):
-        rs = [r for r in refs if r['line'] == ln and r['N'] > 1]
-        for r in rs:
+        for r in [r for r in refs if r['line'] == ln and r['N'] > 1]:
             b = containing(starts, ln)
             tp = starts[b - r['N']] if 0 <= b - r['N'] < len(starts) else None
-            # blank-line-block resolution for contrast
             bb = [i for i in blank if i < ln]
             tb = bb[-r['N']] if len(bb) >= r['N'] else None
-            print('  L%-5d N=%-2d  paragraph-block -> L%-6s   blank-line-block -> L%-6s   | %s'
-                  % (ln, r['N'], tp, tb, lines[ln - 1][:0] or ''))
+            print('  L%-5d N=%-2d  paragraph-block -> L%-6s   blank-line-block -> L%-6s'
+                  % (ln, r['N'], tp, tb))
             if tp:
                 print('          target opens: %s' % lines[tp - 1][:78])
 
-    # ---- (A) empirical
-    ch, npl, new_anchor, qlines, qstarts, own = empirical(lines, starts, ANCHOR_LINE, payload)
-    h = containing(starts, ANCHOR_LINE)
-    an = analytic_refs(lines, starts, h)
-    an_keys = sorted((r['line'], r['text'], r['N']) for r in an)
-    ch_keys = sorted((c['pre_line'], c['text'], c['N']) for c in ch)
-    print('\n=== (A) EMPIRICAL collateral, inserting %d payload lines before L%d ==='
-          % (npl, ANCHOR_LINE))
-    print('%-9s %-5s %-6s %-30s %-11s %s' % ('PRE line', 'N', 'kind', 'text', 'target PRE', 'target POST'))
-    for c in sorted(ch, key=lambda d: d['pre_line']):
-        print('%-9d %-5d %-6s %-30s L%-10s L%-10s'
-              % (c['pre_line'], c['N'], c['kind'], c['text'][:30], c['target_pre'], c['target_post']))
-    print('changed occurrences: %d on %d distinct lines'
-          % (len(ch), len(set(c['pre_line'] for c in ch))))
-    print('  numeral-qualified %d, bare %d'
-          % (sum(1 for c in ch if c['kind'] == 'numeral'), sum(1 for c in ch if c['kind'] == 'bare')))
-    print('\nbackward references carried by the payload itself: %d' % len(own))
-    for r in own:
-        bq = containing(qstarts, r['line'])
-        print('   POST L%-6d %-8s %-42s N=%-2d -> block #%d opening L%s'
-              % (r['line'], r['kind'], r['text'][:42], r['N'], bq - r['N'],
-                 qstarts[bq - r['N']] if 0 <= bq - r['N'] < len(qstarts) else None))
-        print('      that block opens: %s'
-              % qlines[qstarts[bq - r['N']] - 1][:86])
+    # ---- both anchors
+    ctrl = run_anchor('R2 (positive control, rejected)', ANCHOR_R2, lines, starts, payload, refs)
+    pick = run_anchor('R3 (chosen)', ANCHOR_R3, lines, starts, payload, refs)
 
-    print('\n=== (B) analytic rule vs (A) empirical ===')
-    print('analytic %d, empirical %d, identical sets: %s'
-          % (len(an), len(ch), an_keys == ch_keys))
-    assert an_keys == ch_keys, 'analytic rule disagrees with empirical resolution: %r vs %r' % (an_keys, ch_keys)
-    print('RULE CONFIRMED: affected <=> at/after insertion point and (b - N) <= h - 1')
+    print('\n=== THE DECISIVE ASSERTIONS ===')
+    n_ctrl = len(ctrl['changed'])
+    n_pick = len(pick['changed'])
+    print('r2 anchor L%d: %d casualties  -> positive control %s'
+          % (ANCHOR_R2, n_ctrl, 'FIRES' if n_ctrl > 0 else 'DEAD'))
+    assert n_ctrl > 0, 'positive control dead: the zero-collateral test cannot fail'
+    print('r3 anchor L%d: %d casualties  -> zero-collateral claim %s'
+          % (ANCHOR_R3, n_pick, 'HOLDS' if n_pick == 0 else 'FAILS'))
+    assert n_pick == 0, 'r3 anchor is not zero-collateral: %r' % (pick['changed'],)
+    print('both anchors: analytic rule agrees with empirical resolution')
 
-    # ---- references inside the block immediately after the insertion point
-    print('\n=== references inside block #%d (L%d - L%d), the block the payload precedes ==='
-          % (h, starts[h], starts[h + 1] - 1 if h + 1 < len(starts) else len(lines)))
-    for r in [r for r in refs if containing(starts, r['line']) == h]:
-        print('   L%-6d %-8s %-42s N=%-2d target L%s'
+    # what the r2 anchor would have cost, spelled out (the review counted only the
+    # numeral-qualified ones)
+    print('\n=== the r2 anchor\'s casualty set, by kind (the review-r2 table counted only '
+          'numeral-qualified references) ===')
+    num = [c for c in ctrl['changed'] if c['kind'] == 'numeral']
+    bare = [c for c in ctrl['changed'] if c['kind'] == 'bare']
+    print('  numeral-qualified: %d occurrences on %d distinct lines %s'
+          % (len(num), len(set(c['pre_line'] for c in num)),
+             sorted(set(c['pre_line'] for c in num))))
+    print('  bare (no numeral to increment): %d occurrences on %d lines'
+          % (len(bare), len(set(c['pre_line'] for c in bare))))
+    for c in bare:
+        print('    L%-6d %-40s target PRE L%s -> POST %s'
+              % (c['pre_line'], c['text'], c['target_pre'], c['target_post']))
+        print('           that line reads: %s' % lines[c['pre_line'] - 1][:150])
+
+    # ---- references inside the block the r3 payload would precede
+    h = pick['h']
+    lo, hi = starts[h], (starts[h + 1] - 1 if h + 1 < len(starts) else len(lines))
+    print('\n=== references inside the block the r3 payload precedes (L%d-L%d) ===' % (lo, hi))
+    inside = [r for r in refs if containing(starts, r['line']) == h]
+    if not inside:
+        print('    none: that block carries no ordinal reference at all')
+    for r in inside:
+        print('    L%-6d %-8s %-42s N=%-2d target L%s'
               % (r['line'], r['kind'], r['text'][:42], r['N'],
                  target_line(starts, r['line'], r['N'], r['direction'])))
+    print('    references anywhere at or after L%d pointing back to block #%d or earlier: %d'
+          % (lo, h - 1, len(analytic_refs(lines, starts, h))))
 
     # ---- (B) whole-file scan for zero-collateral insertion points
     print('\n=== ZERO-COLLATERAL SCAN: inserting a payload block before each of the %d '
           'paragraph blocks ===' % len(starts))
     counts = [(h2, analytic_collateral_count(lines, starts, h2)) for h2 in range(len(starts))]
+    cmap = dict(counts)
     zero = [h2 for h2, c in counts if c == 0]
     print('block indices with zero collateral: %d of %d' % (len(zero), len(starts)))
-    print('%-8s %-8s %-10s %s' % ('blk idx', 'opens L', 'collateral', 'first line of block'))
+
     def show(h2, tag):
-        print('%-8d L%-7d %-10d %s%s' % (h2, starts[h2], dict(counts)[h2], lines[starts[h2] - 1][:60], tag))
-    show(h, '   <== r2/r3 anchor')
-    print('  ... blocks around the anchor:')
-    for h2 in range(max(0, h - 6), min(len(starts), h + 8)):
-        show(h2, '   <== anchor' if h2 == h else '')
+        print('  %-8d L%-7d collateral %-4d %s%s'
+              % (h2, starts[h2], cmap[h2], lines[starts[h2] - 1][:62], tag))
+
+    print('\n  blocks around the r2 anchor (the chain L2883-L3088):')
+    for h2 in range(72, 84):
+        show(h2, '   <== r2 anchor' if h2 == containing(starts, ANCHOR_R2) else
+             ('   <== r3 anchor' if h2 == containing(starts, ANCHOR_R3) else ''))
+
     near = [h2 for h2 in zero if 2600 <= starts[h2] <= 3470]
-    print('\nzero-collateral blocks opening inside L2600-L3470: %d' % len(near))
+    print('\n  zero-collateral block openings inside L2600-L3470: %d' % len(near))
     for h2 in near:
-        print('   blk %-4d opens L%-6d %s' % (h2, starts[h2], lines[starts[h2] - 1][:70]))
-    if not near:
-        print('   NONE - no zero-collateral insertion point exists in the Problem A region')
-    allz = [h2 for h2 in zero]
-    print('\nall zero-collateral block openings (index, line): %s'
-          % [(h2, starts[h2]) for h2 in allz][:40])
-    # also: positions that are NOT block openings - mid-block insertions
+        show(h2, '')
+    print('\n  nearest zero-collateral position at or after the r2 anchor: %s'
+          % ([(h2, starts[h2]) for h2 in zero if starts[h2] >= ANCHOR_R2][:1],))
+    print('  zero-collateral block openings: %d of %d' % (len(zero), len(starts)))
+    print('  all zero-collateral block openings (index, line), first 40: %s'
+          % [(h2, starts[h2]) for h2 in zero][:40])
     print('\nNOTE: only block-opening positions are scanned; a payload inserted mid-block '
           'would split an existing block and is not an option (it would change the '
           'block structure of existing text).')

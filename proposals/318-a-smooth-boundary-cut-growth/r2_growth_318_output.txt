@@ -1,0 +1,90 @@
+Package 318 r2: growth / bands / separation rule / d=2 / area law
+
+F2 C2_smooth vs C2_sharp, d=1, m=round(0.1n), delta_s in LATTICE SITES:
+  n      m     sharp      ds=1       ds=2       ds=5       ds=n/4     ds=m
+  16    2    2.9296e-01  5.1229e-02  5.3648e-03  8.2289e-05  2.3956e-04  5.3648e-03
+  24    2    3.6536e-01  6.3783e-02  6.6243e-03  9.4979e-05  3.8352e-05  6.6243e-03
+  32    3    4.3111e-01  1.4521e-01  2.9385e-02  6.8876e-04  6.9838e-05  6.6932e-03
+  48    5    5.2687e-01  2.5381e-01  1.0862e-01  6.6553e-03  1.1766e-04  6.6553e-03
+  64    6    6.0071e-01  3.0806e-01  1.5826e-01  1.4457e-02  7.3354e-05  7.0782e-03
+  96    10   7.0958e-01  4.0341e-01  2.6809e-01  6.9396e-02  1.2106e-04  6.8616e-03
+  128   13   7.9372e-01  4.6871e-01  3.2849e-01  1.2475e-01  1.0859e-04  6.9925e-03
+  192   19   9.1982e-01  5.6766e-01  4.1692e-01  2.1891e-01  9.7085e-05  7.1273e-03
+  256   26   1.0126e+00  6.4293e-01  4.8466e-01  2.8778e-01  1.0975e-04  7.0655e-03
+  ratios smooth/sharp:
+  n      ds=1     ds=2     ds=5     ds=n/4   ds=m
+  16    0.1749  0.0183  0.0003  8.1770e-04  1.8312e-02
+  24    0.1746  0.0181  0.0003  1.0497e-04  1.8131e-02
+  32    0.3368  0.0682  0.0016  1.6200e-04  1.5525e-02
+  48    0.4817  0.2062  0.0126  2.2331e-04  1.2632e-02
+  64    0.5128  0.2635  0.0241  1.2211e-04  1.1783e-02
+  96    0.5685  0.3778  0.0978  1.7061e-04  9.6700e-03
+  128   0.5905  0.4139  0.1572  1.3681e-04  8.8098e-03
+  192   0.6171  0.4533  0.2380  1.0555e-04  7.7486e-03
+  256   0.6349  0.4786  0.2842  1.0839e-04  6.9777e-03
+  violations of C2_smooth < C2_sharp over computed range: 0
+PC-G2 reversed-sequence control fires: True
+
+F3 band fractions of C2 over r = lambda_min/lambda_max
+  bands: [0,0.01) [0.01,0.1) [0.1,0.5) [0.5,1]  (item-228 four bands)
+  n=16   m=2   sharp     4-band: 0.0130 0.8568 0.1156 0.0145 | 3-band: 0.0130 0.8568 0.1301
+  n=16   m=2   ds=2      4-band: 0.0013 0.7554 0.2083 0.0350 | 3-band: 0.0013 0.7554 0.2433
+  n=32   m=3   sharp     4-band: 0.4127 0.4760 0.0984 0.0129 | 3-band: 0.4127 0.4760 0.1113
+  n=32   m=3   ds=2      4-band: 0.1960 0.6397 0.1412 0.0231 | 3-band: 0.1960 0.6397 0.1643
+  n=32   m=3   ds=5      4-band: 0.0039 0.5899 0.3263 0.0799 | 3-band: 0.0039 0.5899 0.4062
+  n=128  m=13  sharp     4-band: 0.5110 0.3670 0.1013 0.0207 | 3-band: 0.5110 0.3670 0.1220
+  n=128  m=13  ds=2      4-band: 0.2862 0.5343 0.1430 0.0364 | 3-band: 0.2862 0.5343 0.1794
+  n=128  m=13  ds=5      4-band: 0.2021 0.6041 0.1512 0.0426 | 3-band: 0.2021 0.6041 0.1938
+  n=32   m=8   ds=8      4-band: 0.0003 0.3675 0.5365 0.0957 | 3-band: 0.0003 0.3675 0.6322
+  n=128  m=13  ds=32     4-band: 0.0001 0.3296 0.4549 0.2153 | 3-band: 0.0001 0.3296 0.6703
+  item-228 reproduction (sharp, four bands):
+    n=64   m=6  : 0.492 0.390 0.102 0.016
+    n=256  m=26 : 0.566 0.316 0.096 0.022
+PC-G1 wrong-band-mask control fires: True
+
+F4 separation rule b and delta_s = n/4, m: alpha fits
+  b = 0.05:
+    ds=n/4  alpha(full)=-0.240 alpha(first half)=-1.058  seq: 8.245e-06 1.157e-06 9.787e-06 1.361e-06 2.544e-06 4.415e-06 2.663e-06
+    ds=m    alpha(full)=+0.381 alpha(first half)=+0.706  seq: 4.251e-03 5.001e-03 7.510e-03 8.756e-03 8.909e-03 8.930e-03 9.356e-03
+    sharp  alpha(full)=+0.525  seq: 2.694e-01 3.215e-01 4.172e-01 4.907e-01 5.783e-01 7.022e-01 7.859e-01
+  b = 0.10:
+    ds=n/4  alpha(full)=-0.011 alpha(first half)=-0.472  seq: 2.396e-04 3.835e-05 6.984e-05 1.177e-04 7.335e-05 1.211e-04 1.086e-04
+    ds=m    alpha(full)=+0.096 alpha(first half)=+0.186  seq: 5.365e-03 6.624e-03 6.693e-03 6.655e-03 7.078e-03 6.862e-03 6.993e-03
+    sharp  alpha(full)=+0.479  seq: 2.930e-01 3.654e-01 4.311e-01 5.269e-01 6.007e-01 7.096e-01 7.937e-01
+  b = 0.20:
+    ds=n/4  alpha(full)=+0.134 alpha(first half)=+0.314  seq: 1.314e-03 2.019e-03 1.394e-03 2.091e-03 1.926e-03 1.768e-03 1.952e-03
+    ds=m    alpha(full)=+0.029 alpha(first half)=+0.026  seq: 4.409e-03 4.282e-03 4.704e-03 4.437e-03 4.561e-03 4.691e-03 4.618e-03
+    sharp  alpha(full)=+0.460  seq: 2.841e-01 3.490e-01 4.129e-01 4.907e-01 5.601e-01 6.648e-01 7.392e-01
+PC-G4 fitter control (synthetic n^3 -> alpha=3): True
+
+F4b fixed delta_s alphas, d=1, b=0.1 (lattice-site widths):
+  ds=1.0  alpha(16..128)=+1.141 alpha(16..256)=+0.937
+  ds=2.0  alpha(16..128)=+2.207 alpha(16..256)=+1.740
+  ds=5.0  alpha(16..128)=+3.933 alpha(16..256)=+3.300
+
+F5 d=2, m=1 (FIXED LATTICE SEPARATION; physical sep 1/n decreases):
+  d=2 ds=sharp  alpha=+1.816  C2: 6.2055e-01 8.9652e-01 1.1541e+00 1.4671e+00
+  d=2 ds=1.0    alpha=+1.042  C2: 1.7972e-02 1.4318e-02 3.2498e-02 2.3572e-02
+  d=2 ds=2.0    alpha=+1.344  C2: 8.2242e-04 1.0140e-03 1.2708e-03 1.5412e-03
+
+F7 area law ||Xi||_F^2 (sharp = m/2 exactly in d=1):
+  sharp n=32   m=3  : ||Xi||^2 = 1.500000  m/2 = 1.500000
+  sharp n=64   m=6  : ||Xi||^2 = 3.000000  m/2 = 3.000000
+  sharp n=128  m=13 : ||Xi||^2 = 6.500000  m/2 = 6.500000
+  sharp n=256  m=26 : ||Xi||^2 = 13.000000  m/2 = 13.000000
+  smooth/sharp norm ratios at n=64, m=6:
+    ds=0.5: ratio = 0.8304
+    ds=1.0: ratio = 0.6944
+    ds=2.0: ratio = 0.4106
+    ds=6.0: ratio = 0.0463
+  smooth/sharp norm ratios at n=128, m=13:
+    ds=1.0: ratio = 0.8589
+    ds=2.0: ratio = 0.7180
+  smooth norm at fixed ds=2 grows with n (m=round(0.1n)):
+    n=16  : ||Xi||^2 = 0.0463  (sharp m/2 = 1.0)
+    n=32  : ||Xi||^2 = 0.1862  (sharp m/2 = 1.5)
+    n=64  : ||Xi||^2 = 1.2318  (sharp m/2 = 3.0)
+    n=128 : ||Xi||^2 = 4.6668  (sharp m/2 = 6.5)
+PC-G3 area-law control fires on smooth norm: True
+
+ALL CHECKS PASS

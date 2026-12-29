@@ -1,0 +1,29 @@
+Package 318 r1: growth exponent alpha for smooth vs sharp cuts (d=1)
+================================================================================
+
+Alpha for various fixed delta_s (in lattice sites):
+  delta_s  |  alpha    |  C_2 at n=16   |  C_2 at n=128
+     0.0   |  +0.479   |  2.9296e-01       |  7.9372e-01
+     1.0   |  +1.141   |  5.1229e-02       |  4.6871e-01
+     2.0   |  +2.207   |  5.3648e-03       |  3.2849e-01
+     3.0   |  +3.010   |  9.2632e-04       |  2.4363e-01
+     5.0   |  +3.933   |  8.2289e-05       |  1.2475e-01
+     8.0   |  +4.421   |  1.0775e-05       |  3.9959e-02
+
+Alpha for delta_s scaling with n:
+  delta_s rule  |  alpha    |  C_2 at n=16   |  C_2 at n=128
+  delta_s = n/16 |  +0.085   |  5.1229e-02       |  3.9959e-02
+  delta_s = n/8  |  +0.020   |  5.3648e-03       |  2.8846e-03
+  delta_s = n/4  |  -0.011   |  2.3956e-04       |  1.0859e-04
+  delta_s = m    |  +0.096   |  5.3648e-03       |  6.9925e-03
+  delta_s = 2m   |  +0.081   |  2.3956e-04       |  2.9911e-04
+  delta_s = sqrt(n) |  +2.257   |  2.3956e-04       |  1.2129e-02
+
+--- d=2 comparison (n <= 8, m=1) ---
+
+Alpha for fixed delta_s (d=2):
+  delta_s=0.0: alpha=+1.816  C2(n=5)=6.2055e-01  C2(n=8)=1.4671e+00
+  delta_s=1.0: alpha=+1.042  C2(n=5)=1.7972e-02  C2(n=8)=2.3572e-02
+  delta_s=2.0: alpha=+1.344  C2(n=5)=8.2242e-04  C2(n=8)=1.5412e-03
+
+Done.

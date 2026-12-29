@@ -1,0 +1,82 @@
+blocks (blank-line delimited):        930
+  headed by a block-opening command:  304
+  unheaded prose:                     626  (67.3%)
+  unheaded prose whose first line carries a "do/does not" denial: 172
+
+the five unheaded blocks closest to the round-2 anchor L2932:
+  L2916   (iii) \emph{Modes with \(b_2\neq0\).} \(T_\kappa\) maps a distribution supported on the hyperplane \(x^2=t\) t
+  L2928   These are exact identities on lines in (i), with finite-matrix computations, an exact construction in (ii), wi
+  L2936   (i) \emph{Transverse lines.} Put \(z=y+\tfrac b2\),
+  L2954   (ii) \emph{The size of \(\kappa\) near \(\mathcal T\).} At a point of \(\mathcal T\) where \(\zeta\cdot n\neq0
+  L2959   (iii) \emph{The pairing without the support condition.} On a line of (i), \(f_0=0\) exactly when the line pass
+
+house pattern in the first-order chain L2600-L3470:
+  64 blocks, 45 unheaded
+    L2604   (ii) \emph{The transverse block.} Since \(\Pi\,\mathsf G_x^*=0\) and \(Q_x\) commutes with \(\Pi\), no first-o
+    L2614   (iii) \emph{The other blocks.} On the blocks that involve \(1-\Pi\), the gauge term about \(Y_h\) contributes 
+    L2621   These are exact operator identities with a first-order reduction in (i), an exact first-order statement on the
+    L2635   (i) \emph{Exact properties.} Left and right multiplication by one self-adjoint matrix commute, and \(k\cdot J\
+    L2649   (ii) \emph{The data of a tuple.} Let \(X^\mu=x^\mu+\epsilon\,\theta_0^{\mu\alpha}A_\alpha\) with square-integr
+    L2653   (iii) \emph{First order.} Write \(J'_G\) for the commuting dressing built from \(e^{\mathrm i\epsilon G}xe^{-\
+    L2678   These are exact identities in (i), a first-order identity in (ii), and first-order statements with an exact pl
+    L2689   (i) \emph{The operator at first order.} The Jordan operator is linear in the matrix and \(\mathcal J_{x^\mu}=\
+    L2699   (ii) \emph{No gap; the derivative on each line.} The spectrum of \(\mathcal M_\omega\) is the closure of the r
+    L2714   (iii) \emph{Gauge and curvature directions.} If \(\zeta_J=\lambda b_J\), then \(\kappa=-\tfrac\lambda2\bigl(1_
+    L2720   (iv) \emph{The Poisson expansion.} Take \(\partial R\), its outward normal \(n\) and \(n_\omega=\partial\omega
+    L2736   (v) \emph{Modes with \(b_J=0\).} For the three coordinates let \(b\) point along \(x^2\).
+    L2747   (vi) \emph{Replica data.} At the constant block \(P_\omega=1_R(J)\) for every \(\omega\) with \(\{\omega>\tfra
+    L2754   These are an exact first-order operator identity in (i), exact statements on each line with finite-matrix comp
+    L2765   (i) \emph{Reduction to a change of the operator.} For every real symmetric \(T\) with \(1_RT1_R=0=(1-1_R)T(1-1
+    L2770   (ii) \emph{The half-space.} Let \(R=\{n\cdot y<0\}\).
+    L2782   (iii) \emph{The formal value.} Without proper-time limits, the first law with the modular Hamiltonian of the h
+    L2796   (iv) \emph{The cut term of item (vi) of the preceding paragraph.} Since \(q\cdot b=0\), \(\cos(q\cdot y)\) is 
+    L2809   These are an exact first-order reduction in (i), exact symmetry statements in (ii), a formal value from the fi
+    L2817   (i) \emph{Only the change of the cut enters.} Let \(\Xi\) be real and antisymmetric with \([\Xi,1_R]=0\).
+    L2822   (ii) \emph{Shifts.} For a real function \(h\) on \(\Pi\) put \(\Xi_h=\mathcal M_hS_b-S_{-b}\mathcal M_h\), wit
+    L2831   (iii) \emph{The flow.} With \(\bar h(y)=h(y-\tfrac b2)\), and \(\mathcal D_V=V\cdot\partial+\tfrac12\operatorn
+    L2842   (iv) \emph{The frozen cone.} The remainder is evaluated at first order in the gradient of \(h\) on the frozen 
+    L2874   Near \(\partial R\) the tangential derivative of \(h\) is fixed by \(R\) up to \(O(\lvert b\rvert)\), since \(
+    L2878   These are exact statements in (i) and (ii), an exact expansion in (iii) with the change of the \(\LUV^2\) term
+    L2888   (i) \emph{The Euclidean time and the cut.} On each line of item~(ii) of the third preceding paragraph, exactly
+    L2902   (ii) \emph{Modes with \(b_2=0\).} Take \(q_1=0\), and let \(\Xi\) be real, antisymmetric, bounded and acting a
+    L2916   (iii) \emph{Modes with \(b_2\neq0\).} \(T_\kappa\) maps a distribution supported on the hyperplane \(x^2=t\) t
+    L2928   These are exact identities on lines in (i), with finite-matrix computations, an exact construction in (ii), wi
+    L2936   (i) \emph{Transverse lines.} Put \(z=y+\tfrac b2\),
+    L2954   (ii) \emph{The size of \(\kappa\) near \(\mathcal T\).} At a point of \(\mathcal T\) where \(\zeta\cdot n\neq0
+    L2959   (iii) \emph{The pairing without the support condition.} On a line of (i), \(f_0=0\) exactly when the line pass
+    L2969   (iv) \emph{The inputs of the preceding paragraphs.} A kernel that varies slowly on the scale \(\lvert b\rvert\
+    L2986   These are exact identities and a symbolic expansion on each line in (i), exact statements in (ii), a uniform e
+    L2995   (i) \emph{The Gauss generator.} Since \(q\cdot b=0\), exactly
+    L3005   (ii) \emph{Pure gauge modes.} For \(a=c_0q\), where \(F=0\), take \(h=c_0c\), which is \(h\) of item~(ii) of t
+    L3013   (iii) \emph{Magnetic modes.} Let \(q_S\wedge a_S\neq0\), that is, let the components along \(\Pi\) of the back
+    L3033   (iv) \emph{The centre and the split.} For \(\Xi=\Xi_h\) in item~(ii) of the second preceding paragraph, the ce
+    L3042   These are exact identities in (i), an exact intertwining in (ii), an exact obstruction in (iii) for the genera
+    L3049   (i) \emph{The Gauss operator.} Since \(q\cdot b=0\), \(s(y+tb)=s(y)\) for every \(t\), so \(\Xi_s\lambda(y)=s(
+    L3061   (ii) \emph{The variable.} With \(\zeta=\theta_0a\), the gauge transformation is \(\delta a^\mu=-\{X^\mu,\lambd
+    L3067   (iii) \emph{The third term.} Take the deformed cut directly, as item~(i) of the preceding paragraph allows for
+    L3072   (iv) \emph{Its order in \(A\).} Where \(\partial R\) is the tangent plane and \(\mathcal Y_0\) is frozen, let 
+    L3082   (v) \emph{The edge sector.} In \(\tilde A\) the Gauss charge of the paragraph on locality of the coupling on t
+    L3085   These are exact identities in (i), identities and a reduction at the order of \(\mathcal Y_0\) in (ii) and (ii
+
+
+classification of the 64 blocks of the first-order chain L2600-L3470:
+  item line (i),(ii),...     35
+  block-opening command      19
+  closing scope paragraph    9
+  free prose                 1
+classification of all 930 blocks of the appendix:
+  free prose                 538
+  block-opening command      304
+  item line (i),(ii),...     73
+  closing scope paragraph    15
+
+CONCLUSION for decision D-1, option (c-prime):
+  * unheaded blocks are attested file-wide (626 of 930), so an unheaded insert is a
+    possible FORM; the rejection does not rest on form.
+  * but in the first-order chain the only unheaded kinds are item lines and
+    closing scope paragraphs, so an unheaded block inserted after L2930 would be
+    read as either another item of block 75 or another scope paragraph of it,
+    i.e. it would mis-attribute a new record to an existing item.
+  * and option (c-prime) does not remove the 20 collateral casualties, which
+    depend on the insertion POSITION, not on the heading.
+UNHEADED OK

@@ -3086,6 +3086,84 @@ These are exact identities in (i), identities and a reduction at the order of \(
 They do not construct \(\omega_\epsilon\) in either variable, fix the reference of the classical term, compute the part \(\mathcal Y-\mathcal Y_0\) at the cutoff or with the proper-time limits, or include the background electric field in the constraint.
 They do not treat \(b_2\neq0\), several Fourier components or orders beyond the first, identify the regions with diamonds without Assumption~\ref{ass:emergent-op}, derive the dictionary assumption, and close nothing in Problem~A.
 
+\paragraph{The first-order lift: covariance identity, creation block and mean
+number (reduction to implementability; first order, \(b_2=0\); not closure).}
+Keep the notation of item~(ii) of the paragraph on the slice, the momenta and
+the state on the range of \(P_\omega\) at first order, with
+\(\Delta_\Pi\) the nonnegative Laplacian of \(\Pi\) and
+\(\mathcal O_\epsilon=O_\epsilon\oplus O_\epsilon\) the map
+\((f,g)\mapsto(O_\epsilon f,O_\epsilon g)\) of that item.
+Let \(C_0\) be the covariance of the vacuum of the constant block and
+\(M_\epsilon=O_\epsilon^{\mathrm T}\Delta_\Pi O_\epsilon\).
+Then \(\mathcal O_\epsilon^{\mathrm T}C_0\mathcal O_\epsilon\) is the
+covariance \(\mathrm{diag}(M_\epsilon^{-1/2},M_\epsilon^{1/2})\), which is the
+identity behind the covariances asserted above, and relative to the
+\(\pm\mathrm i\) eigenspace splitting of the complex structure of that vacuum
+the creation block of \(\mathcal O_\epsilon\) is
+\begin{equation}
+\beta_\epsilon^{\mathrm{cr}}=\tfrac12\left(O_\epsilon-\Delta_\Pi^{1/2}
+O_\epsilon\Delta_\Pi^{-1/2}\right),
+\end{equation}
+which vanishes when \(O_\epsilon=1\) or when \([O_\epsilon,\Delta_\Pi]=0\).
+At every finite matrix size the mean of the number operator of \(\omega_0\) in
+the state \(\omega_0\circ\alpha_\epsilon\) equals
+\(\mathrm{Tr}\left(\Delta_\Pi^{1/2}(\beta_\epsilon^{\mathrm{cr}})^{\mathrm T}
+\Delta_\Pi^{-1/2}\beta_\epsilon^{\mathrm{cr}}\right)\), and it is finite there.
+For \(\Xi=[T_\kappa,1_R]\) with \(\kappa\) supported on pairs at separation
+\(b\) crossing \(\partial R\) and \(1_R\) the sharp region projection, this sum
+behaves as \(\epsilon^2\) to leading order on the range computed, and over the
+ranges computed (\(n\le256\) in one dimension, \(n\le12\) in two and \(n\le8\) in
+three) it increases under refinement of the lattice at fixed box in all three
+dimensions; in two and three dimensions the refinement keeps the separation at
+one lattice site, so the physical separation decreases with the box, while in
+one dimension it stays within half a lattice spacing of \(b\).
+This does not construct \(\omega_\epsilon\) as a state on a single Hilbert
+space in the continuum, does not take the continuum limit of the sum, and does
+not treat \(b_2\neq0\) or orders beyond the first.
+
+\paragraph{Closed form of the first-order mean number and its spectral
+positivity (finite-size identity; growth still uncontrolled; not closure).}
+Let \(\Xi=[T_\kappa,1_R]\) be real antisymmetric and let \(\Delta_\Pi\) be positive definite,
+so that \(\Delta_\Pi^{-1/2}\) exists, as in the identity above. The coefficient
+of \(\epsilon^2\) in the mean number of the first-order
+lift equals
+\begin{align}
+C_2 &= \tfrac12\big[\operatorname{Tr}(\Xi^2)-\operatorname{Tr}\big(\Delta_\Pi^{1/2}\Xi\Delta_\Pi^{-1/2}\Xi\big)\big] \notag\\
+    &= \tfrac14\operatorname{Tr}\Big[\big(\Xi-\Delta_\Pi^{1/2}\Xi\Delta_\Pi^{-1/2}\big)^2\Big] \notag\\
+    &= \tfrac12\Big(\|\Delta_\Pi^{1/4}\Xi\Delta_\Pi^{-1/4}\|_{\mathrm F}^2-\|\Xi\|_{\mathrm F}^2\Big).
+\end{align}
+In the eigenbasis of \(\Delta_\Pi\), with eigenvalues \(\lambda_i>0\) and matrix elements
+\(\Xi_{ik}\),
+\begin{equation}
+C_2=\tfrac12\sum_{i<k}\frac{(\sqrt{\lambda_i}-\sqrt{\lambda_k})^2}{\sqrt{\lambda_i\lambda_k}}\,
+|\Xi_{ik}|^2,
+\end{equation}
+which is manifestly non-negative. Hence \(C_2\ge0\) and
+\(\|\Delta_\Pi^{1/4}\Xi\Delta_\Pi^{-1/4}\|_{\mathrm F}\ge\|\Xi\|_{\mathrm F}\); in particular the
+\(\epsilon^2\) growth recorded above admits no cancellation at leading order. This is a
+finite-size identity: it does not take the continuum limit, does not control the refinement growth
+of \(C_2\), and does not treat \(b_2\neq0\) or orders beyond the first.
+
+\paragraph{A smooth boundary profile for the region cut (closed-form extension; conditional and numerical growth data; not closure).}
+Keep the lattice, the regulator \(\Delta_\Pi\) and the mean-number sum of the paragraph on the closed form of the first-order mean number, but replace the sharp region projection \(1_R\) by the profile \(\chi_s[y]=\tfrac12\left(1-\tanh((y-n/2)/\delta_s)\right)\) on the first axis, with weight \(w[y]=-\tfrac12(\chi_s[y]-\chi_s[y+m])\) on every pair at separation \(m\), and \(\Xi=[T,\chi_s]\), real antisymmetric and supported on the offsets \(\pm m\), with \(T[y,y+m]=T[y+m,y]=w[y]\) on the first axis.
+The width \(\delta_s\) is measured in lattice sites, so a fixed \(\delta_s\) has physical width \(\delta_s/n\to0\) under refinement, and \(\delta_s\) proportional to \(n\) is the fixed-physical-width family.
+This construction lies outside the class of the no-cancellation statement of that paragraph in two clauses: the profile is not a projection (\(\max|\chi_s^2-\chi_s|=1/4\)), and the support is not confined to pairs crossing the boundary, \(w\) being nonzero on all \(n-m\) pairs at separation \(m\).
+The class and its statement are unchanged, and nothing below extends, weakens or closes it.
+As \(\delta_s\to0\) the profile approaches the sharp indicator away from the boundary site.
+At even \(n\) the boundary site takes the value \(1/2\) and the measured \(C_2\) differs from the sharp-cut value by \(35.7\%\), flat in \(\delta_s\) down to \(10^{-4}\), measured at \(n=32\), \(m=3\);
+at odd \(n\) the limit agrees with the sharp value to machine precision on the ten computed odd-\(n\) pairs, and this is an identity: the complement profile leaves \(\Xi\) invariant exactly, the reflection \(y\mapsto n-1-y\) conjugates \(\Xi\) to \(-R\Xi R\) with \(R\) commuting with \(\Delta_\Pi\), so \(C_2\) of the first \(k\) sites equals \(C_2\) of the first \(n-k\) sites, the odd-\(n\) limit region being the complement-reflection of the sharp region.
+The closed form above applies to this \(\Xi\) without modification, since its hypothesis is real antisymmetry of \(\Xi\) and positive definiteness of \(\Delta_\Pi\), and a first-order Richardson extrapolation in \(\epsilon\) of the mean-number sum divided by \(\epsilon^2\) agrees with the closed form to within \(3\times10^{-9}\) relative at \(d=1\), \(n=16,32\) and \(d=2\), \(n=6\).
+The growth data are conditional and numerical, over the ranges computed.
+At every computed refinement size (\(d=1\), \(n\le256\), separation \(m\) proportional to \(n\)) the smooth-profile \(C_2\) is below the sharp-cut value, with the ratio below 1 at every computed size, rising with \(n\) at \(\delta_s=2\) from \(0.018\) to \(0.48\), while at \(\delta_s=n/4\) it stays at or below \(10^{-3}\) and at \(\delta_s=m\) of order \(10^{-2}\).
+A fitted exponent within \(0.1\) of zero over \(n\le128\) at \(b=0.1\) for \(\delta_s=n/4\) is consistent with, but does not establish, sub-polynomial growth under refinement; it is not a bound, not a proof of convergence, the sequence is not monotone, and its sign moves with the separation rule \(b=m/n\) (\(-0.24\), \(-0.01\), \(+0.13\) for \(b=0.05,0.1,0.2\)).
+Fixed-lattice-width smoothing raises the fitted exponent (\(\delta_s=2\): \(+2.21\) over \(16\le n\le128\)) while leaving \(C_2\) below the sharp value at every computed \(n\); the sharp-cut exponent is robust over \(b\) (\(+0.46\) to \(+0.53\)).
+In two dimensions the comparison points the other way (sharp \(+1.82\) against \(+1.04\) and \(+1.34\) at \(\delta_s=1,2\), separation clamped to one lattice site over \(5\le n\le8\), where the physical separation decreases).
+At fixed \(n\) smoothing moves spectral weight away from the region of small eigenvalue ratio \(r=\lambda_{\min}/\lambda_{\max}\), where the weight of the closed form grows without bound; the share of \(C_2\) at \(r<0.01\) at \(n=32\) is \(0.41\) sharp, \(0.20\) at \(\delta_s=2\) and \(0.004\) at \(\delta_s=5\), and at \(\delta_s=n/4\) the weight sits mostly at large ratio (\(0.63\) and \(0.67\) of \(C_2\) at \(r\ge0.1\) for \(n=32,128\)).
+Under refinement at fixed \(\delta_s=2\) that share grows with \(n\) (\(0.0013\to0.29\) over \(16\le n\le128\)) but stays below the sharp value, and whether this distribution controls the fitted exponent is not established.
+The area-law value \(m/2\) is reduced by an order of magnitude only for \(\delta_s\gtrsim m\); at fixed \(\delta_s=2\) the smooth \(\|\Xi\|_{\mathrm F}^2\) grows with \(n\) (\(0.046\to4.67\) over \(16\le n\le128\)), faster than the sharp value, while remaining below it over the computed range.
+The sharp-region tension with the dictionary requirement of Problem~A is conditional on the dictionary consuming only sharp regions, which is not established.
+None of this controls the growth, derives a bound or a cancellation mechanism, or takes the continuum limit of the sum; it treats \(b_2=0\) and first order only, and closes nothing in Problem~A.
+
 \paragraph{Overall sign of the tree-level transfer of the quartic term on a constant background (not closure).}
 Let \(\bar X^\mu\) be Hermitian with \([\bar X^\mu,\bar X^\nu]=\mathrm i\bar\Theta^{\mu\nu}\), where \(\bar\Theta\) is constant, real and non-degenerate, in the irreducible Weyl representation of Remark~\ref{rem:ch3-trace-quadratic}, with the matrix indices contracted by \(\eta\) as in Equation~\eqref{eq:Smatrix}, and with the transverse coordinates of Definition~\ref{def:matrix-coords-ext} vanishing in the background.
 For a Hermitian Hilbert--Schmidt fluctuation \(\varphi\) along a transverse direction of Definition~\ref{def:matrix-coords-ext}, which has \(\eta_{II}=+1\), the second-order part of the quartic term of Equation~\eqref{eq:Smatrix}, with its printed coefficient, is

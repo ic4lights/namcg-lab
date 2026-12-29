@@ -1,0 +1,120 @@
+PRE sha256 95739b4894a77917ce6d6801e3b4afec0a6b314d44a96efc3f9014a81f028ff2  1788675 B  10715 lines  296 paragraph blocks  12 section lines
+paragraph references: 601 total (600 backward, 1 forward); 116 numeral-qualified, 485 bare
+ordinal references inside the payload: 0  []
+
+=== counting-convention attestations (paragraph-block vs blank-line-block) ===
+  L2884  N=3   paragraph-block -> L2683     blank-line-block -> L2873  
+          target opens: \paragraph{The projection \(P_\omega\) at first order about the constant block
+  L2888  N=3   paragraph-block -> L2683     blank-line-block -> L2877  
+          target opens: \paragraph{The projection \(P_\omega\) at first order about the constant block
+  L2898  N=3   paragraph-block -> L2683     blank-line-block -> L2877  
+          target opens: \paragraph{The projection \(P_\omega\) at first order about the constant block
+  L2913  N=3   paragraph-block -> L2683     blank-line-block -> L2882  
+          target opens: \paragraph{The projection \(P_\omega\) at first order about the constant block
+  L2914  N=2   paragraph-block -> L2759     blank-line-block -> L2887  
+          target opens: \paragraph{The response of the replica data of the Jordan cut to the first-ord
+  L2933  N=4   paragraph-block -> L2683     blank-line-block -> L2901  
+          target opens: \paragraph{The projection \(P_\omega\) at first order about the constant block
+  L2934  N=4   paragraph-block -> L2683     blank-line-block -> L2901  
+          target opens: \paragraph{The projection \(P_\omega\) at first order about the constant block
+
+==============================================================================
+ANCHOR R2 (positive control, rejected): insert before L2932
+==============================================================================
+anchor line L2932, 149 B, occurs 1 time(s) among the 10715 PRE lines:
+  \paragraph{The points where \(b\) is tangent to \(\partial R\) in the first-order change of \(P_
+
+(A) EMPIRICAL collateral, inserting 35 CRLF lines before L2932:
+    PRE line  N     kind   text                             target PRE  target POST
+    2933      4     numeral the four preceding paragraphs    L2683       L2759      
+    2934      4     numeral the fourth preceding paragraph   L2683       L2759      
+    2956      3     numeral the third preceding paragraph    L2759       L2813      
+    2965      4     numeral the fourth preceding paragraph   L2683       L2759      
+    2969      4     numeral the fourth preceding paragraph   L2683       L2759      
+    2969      1     bare   the preceding paragraphs         L2883       LPAYLOAD   
+    2970      1     bare   the preceding paragraph          L2883       LPAYLOAD   
+    2971      2     numeral the second preceding paragraph   L2813       L2883      
+    2971      3     numeral the third preceding paragraph    L2759       L2813      
+    2977      3     numeral the third preceding paragraph    L2759       L2813      
+    2978      2     numeral the second preceding paragraph   L2813       L2883      
+    2984      2     numeral the second preceding paragraph   L2813       L2883      
+    2990      5     numeral the five preceding paragraphs    L2683       L2759      
+    2993      2     numeral the second preceding paragraph   L2883       LPAYLOAD   
+    2999      5     numeral the fifth preceding paragraph    L2683       L2759      
+    3005      3     numeral the third preceding paragraph    L2813       L2883      
+    3006      5     numeral the fifth preceding paragraph    L2683       L2759      
+    3033      2     numeral the second preceding paragraph   L2883       LPAYLOAD   
+    3037      2     numeral the second preceding paragraph   L2883       LPAYLOAD   
+    3063      3     numeral the third preceding paragraph    L2883       LPAYLOAD   
+    changed occurrences: 20 on 18 distinct lines  (numeral 18, bare 2)
+    backward references carried by the payload itself: 0
+
+(B) analytic rule: 20 affected
+    analytic and empirical sets identical: True
+    RULE CONFIRMED at this anchor: affected <=> at/after insertion point and (b - N) <= h - 1
+
+    block #76 opens L2932; the block the payload would precede is L2932-L2988
+
+==============================================================================
+ANCHOR R3 (chosen): insert before L3089
+==============================================================================
+anchor line L3089, 111 B, occurs 1 time(s) among the 10715 PRE lines:
+  \paragraph{Overall sign of the tree-level transfer of the quartic term on a constant background 
+
+(A) EMPIRICAL collateral, inserting 35 CRLF lines before L3089:
+    PRE line  N     kind   text                             target PRE  target POST
+    changed occurrences: 0 on 0 distinct lines  (numeral 0, bare 0)
+    backward references carried by the payload itself: 0
+
+(B) analytic rule: 0 affected
+    analytic and empirical sets identical: True
+    RULE CONFIRMED at this anchor: affected <=> at/after insertion point and (b - N) <= h - 1
+
+    block #79 opens L3089; the block the payload would precede is L3089-L3116
+
+=== THE DECISIVE ASSERTIONS ===
+r2 anchor L2932: 20 casualties  -> positive control FIRES
+r3 anchor L3089: 0 casualties  -> zero-collateral claim HOLDS
+both anchors: analytic rule agrees with empirical resolution
+
+=== the r2 anchor's casualty set, by kind (the review-r2 table counted only numeral-qualified references) ===
+  numeral-qualified: 18 occurrences on 17 distinct lines [2933, 2934, 2956, 2965, 2969, 2971, 2977, 2978, 2984, 2990, 2993, 2999, 3005, 3006, 3033, 3037, 3063]
+  bare (no numeral to increment): 2 occurrences on 2 lines
+    L2969   the preceding paragraphs                 target PRE L2883 -> POST PAYLOAD
+           that line reads: (iv) \emph{The inputs of the preceding paragraphs.} A kernel that varies slowly on the scale \(\lvert b\rvert\) up to \(\mathcal T\) meets the tangenc
+    L2970   the preceding paragraph                  target PRE L2883 -> POST PAYLOAD
+           that line reads: Since \(\lVert[\Xi,1_R(J)]\rVert\le2\lVert\Xi\rVert\) and \(T_\kappa\) is unbounded, no bounded \(\Xi\) has \([\Xi,1_R(J)]=T_\kappa\), and the cutoff 
+
+=== references inside the block the r3 payload precedes (L3089-L3116) ===
+    none: that block carries no ordinal reference at all
+    references anywhere at or after L3089 pointing back to block #78 or earlier: 0
+
+=== ZERO-COLLATERAL SCAN: inserting a payload block before each of the 296 paragraph blocks ===
+block indices with zero collateral: 133 of 296
+
+  blocks around the r2 anchor (the chain L2883-L3088):
+  72       L2683    collateral 4    \paragraph{The projection \(P_\omega\) at first order about th
+  73       L2759    collateral 17   \paragraph{The response of the replica data of the Jordan cut 
+  74       L2813    collateral 24   \paragraph{The response of the replica data of the Jordan cut 
+  75       L2883    collateral 23   \paragraph{The slice, the momenta and the state on the range o
+  76       L2932    collateral 20   \paragraph{The points where \(b\) is tangent to \(\partial R\)   <== r2 anchor
+  77       L2989    collateral 8    \paragraph{The Gauss law, its centre and the automorphism \(\a
+  78       L3046    collateral 5    \paragraph{The first-order Gauss law as a change of variable, 
+  79       L3089    collateral 0    \paragraph{Overall sign of the tree-level transfer of the quar   <== r3 anchor
+  80       L3117    collateral 0    \paragraph{The modular group of the Jordan-cut algebra of a ha
+  81       L3154    collateral 4    \paragraph{A reflection of the Gaussian fluctuation measure bu
+  82       L3201    collateral 3    \paragraph{Rotation positivity of the one-loop two-point funct
+  83       L3252    collateral 6    \paragraph{The massless one-loop two-point function with a con
+
+  zero-collateral block openings inside L2600-L3470: 5
+  71       L2627    collateral 0    \paragraph{A cut without a selected tuple: the Weyl functional
+  79       L3089    collateral 0    \paragraph{Overall sign of the tree-level transfer of the quar
+  80       L3117    collateral 0    \paragraph{The modular group of the Jordan-cut algebra of a ha
+  87       L3405    collateral 0    \paragraph{The first-order four-point response of the commutat
+  88       L3438    collateral 0    \paragraph{Missing step.}
+
+  nearest zero-collateral position at or after the r2 anchor: [(79, 3089)]
+  zero-collateral block openings: 133 of 296
+  all zero-collateral block openings (index, line), first 40: [(0, 15), (1, 26), (2, 83), (3, 122), (4, 170), (5, 172), (6, 174), (7, 176), (11, 222), (13, 252), (15, 358), (16, 371), (17, 393), (18, 408), (19, 433), (20, 450), (21, 475), (22, 499), (24, 670), (25, 676), (38, 1506), (45, 1668), (46, 1690), (53, 1808), (54, 1820), (62, 2144), (64, 2223), (71, 2627), (79, 3089), (80, 3117), (87, 3405), (88, 3438), (89, 3473), (90, 3496), (91, 3507), (92, 3589), (93, 3645), (103, 4558), (104, 4659), (106, 4834)]
+
+NOTE: only block-opening positions are scanned; a payload inserted mid-block would split an existing block and is not an option (it would change the block structure of existing text).

@@ -1,0 +1,80 @@
+word-level invariant: nothing outside the heading and the hypothesis clause changed
+  r2 L3 ( 79 B): so that \(\Delta_\Pi^{-1/2}\) exists, as in the identity above. The coefficient
+  r2 L4 ( 55 B): of \(\epsilon^2\) in the mean number of the first-order
+  r2 L5 ( 11 B): lift equals
+  r2 L6 ( 13 B): \begin{align}
+escape-survival: identical command multiset (src LF vs payload CRLF)
+payload a64ce9d8bdf7f94d13e49999a451ebe71887977177750b111fc9f2a2d8d575a2  1431 B, 23 CRLF
+heading matches review-r1 verbatim: '\\paragraph{Closed form of the first-order mean number and it'
+custom guards: CLEAN
+CTRL-FIRED F1-workflow-metadata
+CTRL-FIRED F1-old-heading
+CTRL-FIRED F7-no-uv-cutoff-claim
+CTRL-FIRED hypothesis-replaced
+CTRL-FIRED no-closure-word
+CTRL-FIRED require:F1-heading-line1
+CTRL-FIRED require:F1-heading-line2
+CTRL-FIRED require:opt-hypothesis-a
+CTRL-FIRED require:opt-hypothesis-b
+CTRL-FIRED require:closed-form-trace
+CTRL-FIRED require:closed-form-square
+CTRL-FIRED require:closed-form-conj
+CTRL-FIRED require:spectral-final
+CTRL-FIRED require:positivity
+CTRL-FIRED require:no-leading-order-cancellation
+CTRL-FIRED require:scope-no-continuum
+CTRL-FIRED require:scope-no-growth-control
+CTRL-FIRED require:scope-no-b2
+custom positive controls: 18 fired, 0 dead
+PRE   a9fad86c12d1333284b09478d7d31b7edb715187f4d6d1e1d1da3e378d13b417  1790975 B  CRLF=10749
+anchor L3124 occurs exactly once in the live bytes (111 B)
+
+structural checks (each with a mutated argument that must make it fail):
+  S1-anchor-unique                 PRE PASS
+      control: the anchor line duplicated at EOF -> FIRED
+  S2-anchor-standalone-line        PRE PASS
+      control: the anchor prefixed with "XX " on its line -> FIRED
+  S3-anchor-preceded-by-blank      PRE PASS
+      control: one CRLF of the blank line deleted -> FIRED
+  S4-preceding-block-is-item227    PRE PASS
+      control: the predicate run at a paragraph heading inside Problem B -> FIRED
+  S5-item227-denial-intact         PRE PASS
+      control: the item-227 denial line deleted from the block above the anchor -> FIRED
+  S6-join-guard                    PRE PASS
+      control: the payload tail CRLF removed (the join would lose the blank line) -> FIRED
+  guards total: 18 custom + 6 structural, every control firing
+longest inline math body: payload 74 B, appH 176 B
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\Delta_\Pi
+PRE   sha1 051a4a014906c68038fb26a29fca2fe62cb12bc1  1790975 B
+INS   sha1 0236c54a3823fc16c1b8837980c6a406cb2032a4  1431 B  CRLF=23
+POST  sha1 c4328b08cb94170b03664f35011f138385c796b6  1792406 B
+anchor PRE line 3124, POST line 3147
+payload POST lines 3124-3146
+POST  sha256 679206c9dc85d4ef31d0068d3dd9545720831b7805226496967c6229b1bbd51c  1792406 B  CRLF=10772  delta +1431
+POST lines 10773 (+23), paragraph blocks 297 -> 298 (+1)
+payload heading at POST line 3124 (= the PRE anchor line 3124); the anchor moves to line 3147
+payload line lengths: max 125, mean 63.0; appH: max 5960, median 77
+BUILD OK

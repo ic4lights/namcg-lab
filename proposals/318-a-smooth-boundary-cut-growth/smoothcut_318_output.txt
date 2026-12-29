@@ -1,0 +1,58 @@
+Package 318 r1: smooth boundary cut and C_2 growth
+======================================================================
+
+(SC1) Sharp-cut verification against closedform_317.py:
+  d=1 n=16 m=2: C2_sharp=0.292962 C2_smooth_sharp=0.292962 rel_err=0.00e+00 [PASS]
+  d=1 n=32 m=3: C2_sharp=0.431111 C2_smooth_sharp=0.431111 rel_err=0.00e+00 [PASS]
+  d=2 n=8 m=1: C2_sharp=1.467142 C2_smooth_sharp=1.467142 rel_err=0.00e+00 [PASS]
+
+(PC1) Positive control: delta_s -> 0 recovers sharp cut:
+  delta_s=0.0: C2=0.431111 rel_to_sharp=0.00e+00
+  delta_s=0.5: C2=0.256135 rel_to_sharp=4.06e-01
+  delta_s=1.0: C2=0.145210 rel_to_sharp=6.63e-01
+  delta_s=2.0: C2=0.029385 rel_to_sharp=9.32e-01
+
+(PC2) Positive control: delta_s -> infinity gives C_2 -> 0:
+  delta_s=10: C2=2.329454e-05  ||Xi||_F^2=2.267558e-03
+  delta_s=50: C2=1.021020e-07  ||Xi||_F^2=1.054563e-05
+  delta_s=200: C2=5.072661e-10  ||Xi||_F^2=4.555541e-08
+  delta_s=1000: C2=8.247856e-13  ||Xi||_F^2=7.338541e-11
+
+(SC2) C_2 vs transition width delta_s (d=1, n=32, m=3):
+  delta_s  |  C_2        |  ||Xi||_F^2  |  ratio to sharp
+     0.0   |  4.311107e-01  |  1.500000e+00  |  1.0000
+     1.0   |  1.452104e-01  |  6.156674e-01  |  0.3368
+     2.0   |  2.938522e-02  |  1.862342e-01  |  0.0682
+     3.0   |  6.693198e-03  |  6.951611e-02  |  0.0155
+     5.0   |  6.887562e-04  |  1.712042e-02  |  0.0016
+     8.0   |  6.983800e-05  |  4.382038e-03  |  0.0002
+    12.0   |  9.836501e-06  |  1.317251e-03  |  0.0000
+    20.0   |  1.594997e-06  |  2.715327e-04  |  0.0000
+
+(SC3) Refinement growth: C_2 vs n for several delta_s (d=1, m=round(0.1n)):
+  n    m   |  delta_s=0 (sharp)  |  delta_s=2   |  delta_s=5   |  delta_s=n/4
+  16   2   |  2.9296e-01        |  5.3648e-03    |  8.2289e-05    |  2.3956e-04
+  32   3   |  4.3111e-01        |  2.9385e-02    |  6.8876e-04    |  6.9838e-05
+  64   6   |  6.0071e-01        |  1.5826e-01    |  1.4457e-02    |  7.3354e-05
+  128  13  |  7.9372e-01        |  3.2849e-01    |  1.2475e-01    |  1.0859e-04
+
+(SC4) Area law: ||Xi||_F^2 for sharp vs smooth (d=1):
+  n=16   m=2  : sharp ||Xi||^2=1.0000 (area law 1.0000)
+           delta_s=2.0  : smooth ||Xi||^2=0.0463  ratio=0.0463
+           delta_s=5.0  : smooth ||Xi||^2=0.0035  ratio=0.0035
+           delta_s=4.0  : smooth ||Xi||^2=0.0068  ratio=0.0068
+  n=32   m=3  : sharp ||Xi||^2=1.5000 (area law 1.5000)
+           delta_s=2.0  : smooth ||Xi||^2=0.1862  ratio=0.1242
+           delta_s=5.0  : smooth ||Xi||^2=0.0171  ratio=0.0114
+           delta_s=8.0  : smooth ||Xi||^2=0.0044  ratio=0.0029
+  n=64   m=6  : sharp ||Xi||^2=3.0000 (area law 3.0000)
+           delta_s=2.0  : smooth ||Xi||^2=1.2318  ratio=0.4106
+           delta_s=5.0  : smooth ||Xi||^2=0.2207  ratio=0.0736
+           delta_s=16.0 : smooth ||Xi||^2=0.0088  ratio=0.0029
+
+(PC3) Positive control: flipping spectral weight sign changes C_2:
+  C_2 (correct) = 0.862221
+  C_2 (flipped) = -0.862221
+  Sign flip changes C_2: PASS
+
+Done.

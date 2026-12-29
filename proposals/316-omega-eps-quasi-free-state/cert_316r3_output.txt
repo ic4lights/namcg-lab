@@ -1,0 +1,22 @@
+PRE   95739b4894a77917ce6d6801e3b4afec0a6b314d44a96efc3f9014a81f028ff2  1788675 B
+INS   aaf029a56e42d1d9cfe5097fc3ceea985bf3c5cbc01cdcf422893c2ab7384e7d  2300 B  CRLF=35
+POST  a9fad86c12d1333284b09478d7d31b7edb715187f4d6d1e1d1da3e378d13b417  1790975 B  delta +2300
+POST lines 10750 (+35), paragraph blocks 296 -> 297 (+1)
+build recorded POST a9fad86c12d1333284b09478d7d31b7edb715187f4d6d1e1d1da3e378d13b417 1790975 B -> MATCH
+probes: 4, each present in POST and absent from PRE
+compile certificate (316r3): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+051a4a014906c68038fb26a29fca2fe62cb12bc1 chapters/appH-microscopic-proofs.tex (1790975 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 706 pages, 4907297 bytes
+probe 'the paragraph on the slice': 1
+probe 'to leading order on the range': 1
+probe 'the mean of the number operator': 1
+probe 'within half a lattice spacing': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+CERT_RESULT PASS

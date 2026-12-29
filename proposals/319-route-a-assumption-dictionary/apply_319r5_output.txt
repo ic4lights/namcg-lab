@@ -1,0 +1,160 @@
+apply_319r5.py: applying review-r4.md snippets S1-S9 verbatim
+source : proposal-r4.md c35a796f0005169e7b9ef7b2389aa5764095fb09438081377e58ac9ecf67fc83 81612 bytes
+review : review-r4.md 240a6119ec5d35b72e455886d06f124c456e5c3b8ef9f4b2b64e917c0eae59ec 22217 bytes
+PASS review-r4.md 'Corrected snippet' yields 20 fenced blocks (found 20)
+PASS verbatim-match review block  0 = S1 old (55 chars)
+PASS verbatim-match review block  1 = S1 new (55 chars)
+PASS verbatim-match review block  2 = S2 old (90 chars)
+PASS verbatim-match review block  3 = S2 new (90 chars)
+PASS verbatim-match review block  4 = S3 old (124 chars)
+PASS verbatim-match review block  5 = S3 new (266 chars)
+PASS verbatim-match review block  6 = S4 old (140 chars)
+PASS verbatim-match review block  7 = S4 new (200 chars)
+PASS verbatim-match review block  8 = S5 old (456 chars)
+PASS verbatim-match review block  9 = S5 new (567 chars)
+PASS verbatim-match review block 10 = S6 old (92 chars)
+PASS verbatim-match review block 11 = S6 new (92 chars)
+PASS verbatim-match review block 12 = S7a old (435 chars)
+PASS verbatim-match review block 13 = S7a new (467 chars)
+PASS verbatim-match review block 14 = S7b old (86 chars)
+PASS verbatim-match review block 15 = S7b new (161 chars)
+PASS verbatim-match review block 16 = S8 old (727 chars)
+PASS verbatim-match review block 17 = S8 new (947 chars)
+PASS verbatim-match review block 18 = S9 old (83 chars)
+PASS verbatim-match review block 19 = S9 new (83 chars)
+PASS source has no CR byte (LF file)
+PASS header line found exactly once
+PASS header line rewritten to round 5 (mandated output-file constraint; not one of S1-S9)
+PASS S1 old text occurs exactly once (found 1)
+APPLIED S1
+PASS S2 old text occurs exactly once (found 1)
+APPLIED S2
+PASS S3 old text occurs exactly once (found 1)
+APPLIED S3
+PASS S4 old text occurs exactly once (found 1)
+APPLIED S4
+PASS S5 old text occurs exactly once (found 1)
+APPLIED S5
+PASS S6 old text occurs exactly once (found 1)
+APPLIED S6
+PASS S7a old text occurs exactly once (found 1)
+APPLIED S7a
+PASS S7b old text occurs exactly once (found 1)
+APPLIED S7b
+PASS S8 old text occurs exactly once (found 1)
+APPLIED S8
+PASS S9 old text occurs exactly once (found 1)
+APPLIED S9
+PASS S1 new text present after substitution
+PASS S2 new text present after substitution
+PASS S3 new text present after substitution
+PASS S4 new text present after substitution
+PASS S5 new text present after substitution
+PASS S6 new text present after substitution
+PASS S7a new text present after substitution
+PASS S7b new text present after substitution
+PASS S8 new text present after substitution
+PASS S9 new text present after substitution
+PASS S1 old text no longer present
+PASS S2 old text no longer present
+PASS S3 old text no longer present
+PASS S4 old text no longer present
+PASS S5 old text no longer present
+PASS S6 old text no longer present
+PASS S7a old text no longer present
+PASS S7b old text no longer present
+PASS S8 old text no longer present
+PASS S9 old text no longer present
+PASS round-5 header present exactly once
+PASS round-4 header gone
+PASS output is pure ASCII (0 non-ASCII bytes)
+PASS output has no UTF-8 BOM
+PASS output contains no CR byte
+PASS first line is exactly the round-5 header
+WROTE proposal-r5.md  82252 bytes  sha256 d6e107758a38bb9322defd3d495c0ef595623e236e74e2521690aae86b01c36d
+PASS round-trip: inverting the 10 substitutions on proposal-r5.md reproduces proposal-r4.md byte-for-byte
+DIFF: 996 source lines -> 1003 output lines; 55 +/- lines
+--- proposal-r4.md
++++ proposal-r5.md
+@@ -1,2 +1,2 @@
+-# Proposal 319-route-a-assumption-dictionary, round 4  [STRUCTURAL - author only]
++# Proposal 319-route-a-assumption-dictionary, round 5  [STRUCTURAL - author only]
+ 
+@@ -28,3 +28,3 @@
+ |---|---|---|
+-| 1 | L496-501 (the "What 302 already contained" bullet, section 4) | snippet R1 applied verbatim: "the shift symmetry recorded at appH L7700" is replaced by "the shift symmetry recorded in the eta-contracted-candidate paragraph (appH L7775-7799 at the current tree, the tangent-index shift sentence itself at L7778-7782, with the follow-on routes at L7816-7840; 302 cites this as appH L7700, which was accurate against the pre-integration tree)". The bullet tail from "bounded no-go for (K)." is re-wrapped (whitespace only; no clause and no wording changes). The line numbers inside R1 were re-verified this round by a targeted read of appH L7698-7701, L7775-7782, L7799 and L7816-7840. The matching "flagged rather than fixed" note under "Special instructions" is updated to record the fix |
++| 1 | L496-501 (the "What 302 already contained" bullet, section 4) | snippet R1 applied verbatim: "the shift symmetry recorded at appH L7700" is replaced by "the shift symmetry recorded in the eta-contracted-candidate paragraph (appH L7775-7799 at the current tree, the tangent-index shift sentence itself at L7778-7782, with the follow-on routes at L7816-7867; 302 cites this as appH L7700, which was accurate against the pre-integration tree)" [range corrected at r4 from L7816-7840: the block opened at L7816 runs to L7867, its two follow-on routes being at L7823-7840 and L7842-7852]. The bullet tail from "bounded no-go for (K)." is re-wrapped (whitespace only; no clause and no wording changes). The line numbers inside R1 were re-verified this round by a targeted read of appH L7698-7701, L7775-7782, L7799 and L7816-7840, extended at the gatekeeper's r4 verification to L7816-7867. The matching "flagged rather than fixed" note under "Special instructions" is updated to record the fix |
+ | 2 | L299-305 (the constant-Theta bullet of the per-class applicability note, section 2) | snippet R2 applied verbatim: "legs (iii) and (v) are recorded at" becomes "this package's legs (iii) and (v) -- the numbering used here is this package's own and differs from appH's, as disambiguated in section 3 -- are recorded at". The bullet tail from "central u(1) part invisible to commutators." is re-wrapped. Applied to the note only: the quoted phrase inside "Special instructions for the gatekeeper" is left verbatim as the historical record of the r3 flag. This closes the residual half of r2 finding M1's second required action |
+@@ -235,7 +235,9 @@
+   hash of `core-register-319.pre-r3.md` (verified, not re-read);
+-  `chapters/appH-microscopic-proofs.tex` L7698-7701, L7775-7782, L7799 and L7816-7840
+-  (targeted read-only, to confirm the line numbers inside snippet R1 against the current tree:
+-  L7700 sits inside the covariant-completion scope statement; the eta-contracted-candidate
+-  paragraph opens at L7775 and the tangent-index shift sentence spans L7778-7782; L7816 opens
+-  "Integrable frames and indefinite gauge kinetic terms" and the paragraph ends at L7840).
++  `chapters/appH-microscopic-proofs.tex` L7698-7701, L7775-7782, L7799 and L7816-7840, and
++  the gatekeeper's r4 verification L7816-7867 (targeted read-only, to confirm the line
++  numbers inside snippet R1 against the current tree: L7700 sits inside the covariant-
++  completion scope statement; the eta-contracted-candidate paragraph opens at L7775 and the
++  tangent-index shift sentence spans L7778-7782; L7816 opens "Integrable frames and
++  indefinite gauge kinetic terms", that block runs to L7867, and its two follow-on routes
++  are at L7823-7840 and L7842-7852).
+   `MILESTONE.md` was NOT read at round 4; the milestone assessment below adopts the
+@@ -271,3 +273,3 @@
+ | 2 | eq:dictionary / eq:dict-again | ch03:367-373; ch17:394-399 | emergence-critical |
+-| 3 | eq:Dmu-Phi printed left action | ch03:230-233 | emergence-critical; its left-action half is unattainable in every class where O1-O4 are supplied on a nondegenerate bivector, under (H1)+(H3a)/(H3b)+(H4), and unsupplied under (H3c) (proposal 319 negation; per-class basis in section 3) |
++| 3 | eq:Dmu-Phi printed left action | ch03:230-233 | emergence-critical; its left-action half is unattainable in every class where O1-O4 are supplied on a nondegenerate bivector, under (H1)+(H3a)/(H3b)+(H4), and unsupplied under (H3c) (proposal 319 negation; per-class basis in section 2) |
+ | 4 | S_matter, unspecified matter term | ch03:142-157, 182-186; **appH:8158 (direct source)** | undocumented core aspect; no candidate for the carrier is specified in the integrated corpus (a specified matter sector is not excluded) |
+@@ -534,3 +536,3 @@
+   the current tree, the tangent-index shift sentence itself at L7778-7782, with the
+-  follow-on routes at L7816-7840; 302 cites this as appH L7700, which was accurate against
++  follow-on routes at L7816-7867; 302 cites this as appH L7700, which was accurate against
+   the pre-integration tree); that is the **origin** half of O5, which this package's
+@@ -756,3 +758,3 @@
+   L7695-7706 is the covariant-completion scope statement and the tangent-index
+-  shift-symmetry passage sits at appH L7775-7799 / L7816-7840. The r3 gatekeeper adjudicated
++  shift-symmetry passage sits at appH L7775-7799 / L7816-7867. The r3 gatekeeper adjudicated
+   the flag and supplied snippet R1; R1 is applied verbatim at round 4 and the item is closed.
+@@ -765,7 +767,9 @@
+   "flagged rather than fixed" note is updated accordingly. One further stale pointer of
+-  the same class as finding 3 was found and is NOT corrected (no text invented): the
+-  register-delta table row 3 above still reads "(proposal 319 negation; per-class basis in
+-  section 3)" and should read "section 2"; it is flagged for the gatekeeper rather than
+-  edited, because it was not in a supplied snippet. The line numbers inside R1 were
+-  re-verified by a targeted read of appH L7698-7701, L7775-7782, L7799 and L7816-7840.
++  the same class as finding 3 was found and flagged rather than corrected at round 4 (no
++  text invented): the register-delta table row 3 read "(proposal 319 negation; per-class
++  basis in section 3)". The r4 gatekeeper confirmed that it needs correction, supplied the
++  wording "per-class basis in section 2", and it is corrected in this round. The line
++  numbers inside R1 were
++  re-verified by a targeted read of appH L7698-7701, L7775-7782, L7799 and L7816-7840; the
++  gatekeeper's r4 verification extended that last range to L7816-7867.
+ - Register hashes for the r4 edit (audit trail for an in-place edit): pre-edit sha256
+@@ -924,3 +928,3 @@
+   form only in whitespace apart from the substituted clause, and that the line numbers it now
+-  cites (appH L7775-7799, L7778-7782, L7816-7840) are the current-tree sites of the
++  cites (appH L7775-7799, L7778-7782, L7816-7867) are the current-tree sites of the
+   eta-contracted candidate and of the integrable-frames paragraph; (2) confirm R2 is present
+@@ -952,10 +956,13 @@
+   confirm `proposal-r1.md` and `proposal-r2.md` are byte-identical.
+-- **Both items flagged rather than fixed at r3 are now fixed, and one new item is flagged
+-  rather than fixed.** The r3 gatekeeper adjudicated both r3 flags and supplied the
+-  corrections, so r3 item (a) (the 302 shift-symmetry line cite) is closed by snippet R1 and
+-  r3 item (b) (the residual leg-numbering ambiguity in the per-class applicability note) is
+-  closed by snippet R2, both verbatim. **Newly flagged, not fixed (no text invented):** the
+-  register-delta table row 3 above still reads "(proposal 319 negation; per-class basis in
+-  section 3)"; that is the same stale-pointer class as r3 finding 3, it was not in a supplied
+-  snippet, and it should read "section 2". The gatekeeper should confirm or supply wording.
++- **Both items flagged rather than fixed at r3 are now fixed, and the one item flagged at
++  r4 is fixed on the r4 gatekeeper's supplied wording.** The r3 gatekeeper adjudicated both
++  r3 flags and supplied the corrections, so r3 item (a) (the 302 shift-symmetry line cite)
++  is closed by snippet R1 and r3 item (b) (the residual leg-numbering ambiguity in the
++  per-class applicability note) is closed by snippet R2, both verbatim. **Flagged at r4,
++  fixed on the gatekeeper's wording:** the register-delta table row 3 read "(proposal 319
++  negation; per-class basis in section 3)", the same stale-pointer class as r3 finding 3;
++  the gatekeeper confirmed it and supplied "per-class basis in section 2", applied in this
++  round. The gatekeeper's r4 verification also corrected the follow-on-routes locator in R1
++  from L7816-7840 to L7816-7867: the block opened at L7816 runs to L7867, with its two
++  follow-on routes at L7823-7840 and L7842-7852.
+ - **Revision-round protocol.** The r2 delta is wording and scoping only. Re-derive the
+TOTAL FAILURES: 0

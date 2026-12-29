@@ -1,0 +1,15 @@
+F6 label-fix verification (review-r1 of package 317)
+  scaling_317_r1_orig.py         b86e651c312e9dc5  6169 B
+  scaling_317.py                 840c644787c94984  6272 B
+  scaling_317_output.txt         1eefd85c53b18f31  2949 B
+  scaling_317_output_r2.txt      acc8935d3d32bb17  2956 B
+  pre-fix copy reproduces scaling_317_output.txt byte-for-byte: OK
+  changed line 12:
+    - [m=round(0.1n)=1 here: FIXED LATTICE sep (caveat)] d=2
+    + [m=round(0.1n): 1 at n=6,8,12, 2 at n=16 (mixed; caveat)] d=2
+  fixed output == r1 output with the single label substituted; numeric tokens 266, identical in order and value: OK
+  printed m sequences: d=2 [1, 1, 1, 2] (mixed, as the new label says), d=3 [1, 1, 1, 1]: OK
+  control: the old label claims m=1 throughout d=2 and is contradicted by m=[1, 1, 1, 2]: FIRED; the new label makes no such claim: OK
+  the old label still appears on the d=3 line (d=3 is genuinely all m=1): OK
+
+ALL CHECKS PASS.  The F6 label fix changes one printed label line and no number.

@@ -1,0 +1,7 @@
+scratch dirs: ['317r2dbg-git']
+pdf exists: False
+len flat 0
+=== count 'exists': 0
+=== count 'identity': 0
+=== count 'positive definite, so that': 0
+=== count 'admits no cancellation': 0

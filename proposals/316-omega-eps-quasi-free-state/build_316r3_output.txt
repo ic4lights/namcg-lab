@@ -1,0 +1,73 @@
+escape-survival: identical command multiset (src LF vs payload CRLF)
+payload 2300 B, 34 content lines + 1 blank, 35 CRLF
+custom guards: CLEAN
+CTRL-FIRED M6-bare-beta-epsilon
+CTRL-FIRED M6-J-zero
+CTRL-FIRED M6-mathcal-H-minus
+CTRL-FIRED B1-no-ordinal-referent
+CTRL-FIRED M1-no-hs-gloss
+CTRL-FIRED M1-no-oneparticle-metric
+CTRL-FIRED m2-no-dup-close
+CTRL-FIRED require:scope-heading
+CTRL-FIRED require:B2-referent-head
+CTRL-FIRED require:B2-referent-tail
+CTRL-FIRED require:M5-finite-size
+CTRL-FIRED require:m1-leading-order
+CTRL-FIRED require:M2-ranges-stated
+CTRL-FIRED require:M4-no-divergence
+CTRL-FIRED require:M2-d23-one-site
+CTRL-FIRED require:M2-d1-half-site
+CTRL-FIRED require:M5-no-continuum
+CTRL-FIRED require:m2-scope-close
+custom positive controls: 18 fired, 0 dead
+PRE   95739b4894a77917ce6d6801e3b4afec0a6b314d44a96efc3f9014a81f028ff2  1788675 B
+anchor L3089, 111 B, count 1: \paragraph{Overall sign of the tree-level transfer of the quartic term on a constant backgro
+
+structural checks (each with a mutated argument that must make it fail):
+  S1-anchor-unique                             PRE PASS
+      control: same anchor with a second copy of the anchor line appended at EOF -> FIRED
+  S2-anchor-is-a-standalone-block-opening      PRE PASS
+      control: the anchor line prefixed with "XX " on the same line -> FIRED
+  S3-anchor-preceded-by-blank                  PRE PASS
+      control: one CRLF of the blank line before the anchor deleted -> FIRED
+  S4-anchor-in-problem-A                       PRE PASS
+      control: the same predicate at a paragraph opening inside Problem B -> FIRED
+  S5-preceding-block-closes-with-scope         PRE PASS
+      control: every "They do not ..." line deleted from the block before the anchor -> FIRED
+  S6-referent-findable                         PRE PASS
+      control: predicate run with the non-unique phrase "the slice" (7 headings match) -> FIRED
+  S7-no-intervening-covariance-assertion       PRE PASS
+      control: segment widened back to L2600, which does contain covariance assertions -> 6 covariance mentions -> FIRED
+  S8-zero-collateral                           PRE PASS
+      control: the same simulation at the r2 anchor L2932 (must report casualties) -> FIRED
+  guards total: 18 custom + 8 structural, every control firing
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\beta_\epsilon
+PRE   sha1 bffa15351cd70cd655228fd6c3235da0253a1972  1788675 B
+INS   sha1 c94e850fe4da440673d13dc63de55d447d2de4c1  2300 B  CRLF=35
+POST  sha1 051a4a014906c68038fb26a29fca2fe62cb12bc1  1790975 B
+anchor PRE line 3089, POST line 3124
+payload POST lines 3089-3123
+POST  sha256 a9fad86c12d1333284b09478d7d31b7edb715187f4d6d1e1d1da3e378d13b417  1790975 B  delta +2300
+POST line count 10750 (+35), paragraph blocks 296 -> 297 (+1)
+payload heading at POST line 3089 (= the anchor); the block it names opens at POST line 2883, unchanged from PRE
+BUILD OK

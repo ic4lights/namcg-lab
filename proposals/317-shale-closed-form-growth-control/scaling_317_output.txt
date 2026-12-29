@@ -1,0 +1,50 @@
+Package 317 r1: refinement growth of C2 and its spectral mechanism
+
+(S1,S2) growth at FIXED PHYSICAL separation (m = round(0.1 n)):
+  [fixed physical separation ~0.1] d=1
+    n=8    m=1    C2=0.183393  |Xi|^2=0.50 (area 0.50)  ||W||^2=0.8668
+    n=16   m=2    C2=0.292962  |Xi|^2=1.00 (area 1.00)  ||W||^2=1.5859
+    n=32   m=3    C2=0.431111  |Xi|^2=1.50 (area 1.50)  ||W||^2=2.3622
+    n=64   m=6    C2=0.600708  |Xi|^2=3.00 (area 3.00)  ||W||^2=4.2014
+    n=128  m=13   C2=0.793725  |Xi|^2=6.50 (area 6.50)  ||W||^2=8.0874
+    n=256  m=26   C2=1.012575  |Xi|^2=13.00 (area 13.00)  ||W||^2=15.0252
+    fitted alpha = d log C2 / d log n = 0.489  over n in [8,256]
+  [m=round(0.1n)=1 here: FIXED LATTICE sep (caveat)] d=2
+    n=6    m=1    C2=0.896516  |Xi|^2=3.00 (area 3.00)  ||W||^2=4.7930
+    n=8    m=1    C2=1.467142  |Xi|^2=4.00 (area 4.00)  ||W||^2=6.9343
+    n=12   m=1    C2=2.797546  |Xi|^2=6.00 (area 6.00)  ||W||^2=11.5951
+    n=16   m=2    C2=4.687398  |Xi|^2=16.00 (area 16.00)  ||W||^2=25.3748
+    fitted alpha = d log C2 / d log n = 1.673  over n in [6,16]
+  [m=round(0.1n)=1 here: FIXED LATTICE sep (caveat)] d=3
+    n=5    m=1    C2=3.102747  |Xi|^2=12.50 (area 12.50)  ||W||^2=18.7055
+    n=6    m=1    C2=5.379097  |Xi|^2=18.00 (area 18.00)  ||W||^2=28.7582
+    n=8    m=1    C2=11.737138  |Xi|^2=32.00 (area 32.00)  ||W||^2=55.4743
+    n=10   m=1    C2=21.053502  |Xi|^2=50.00 (area 50.00)  ||W||^2=92.1070
+    fitted alpha = d log C2 / d log n = 2.752  over n in [5,10]
+
+(S1,S2) growth at FIXED LATTICE separation (m = 1), d=1 for contrast:
+  [fixed lattice separation] d=1
+    n=16   m=1    C2=0.269402  |Xi|^2=0.50 (area 0.50)  ||W||^2=1.0388
+    n=32   m=1    C2=0.359050  |Xi|^2=0.50 (area 0.50)  ||W||^2=1.2181
+    n=64   m=1    C2=0.450640  |Xi|^2=0.50 (area 0.50)  ||W||^2=1.4013
+    n=128  m=1    C2=0.543241  |Xi|^2=0.50 (area 0.50)  ||W||^2=1.5865
+    n=256  m=1    C2=0.636358  |Xi|^2=0.50 (area 0.50)  ||W||^2=1.7727
+    fitted alpha = d log C2 / d log n = 0.308  over n in [16,256]
+
+(S3) r-banded decomposition of C2 (bands of r = lambda_min/lambda_max):
+  bands: [0,0.01) [0.01,0.1) [0.1,0.5) [0.5,1]
+    d=1 n=64   m=6    C2 fractions: 0.492  0.390  0.102  0.016
+    d=1 n=256  m=26   C2 fractions: 0.566  0.316  0.096  0.022
+    d=2 n=12   m=1    C2 fractions: 0.000  0.845  0.150  0.005
+    d=3 n=8    m=1    C2 fractions: 0.000  0.906  0.087  0.008
+
+(S4) controls:
+    (a) uniform region: max|kappa| = 0.0e+00, |Xi|^2 = 0.00e+00, C2 = 0.00e+00
+    (b) r-band fractions sum to 1.000000000000 (must be 1)
+    (c) W(0.999) = 2.50e-07 (->0), W(1e-6) = 9.98e+02 (->inf)
+    all scaling controls PASS.
+
+SUMMARY.  C2 grows under refinement in all d; the spectral weight
+W(r)=(1-sqrt r)^2/sqrt r depends only on the eigenvalue ratio, so the
+growth is the n-dependence of how boundary-localised Xi populates
+IR-UV mode pairs.  No leading-order cancellation (W >= 0).

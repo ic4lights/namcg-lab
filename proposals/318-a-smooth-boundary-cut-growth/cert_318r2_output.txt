@@ -1,0 +1,24 @@
+PRE   679206c9dc85d4ef31d0068d3dd9545720831b7805226496967c6229b1bbd51c  1792406 B
+INS   f9f0795541c36cf62fa8422caa054a9860719d3f9cb0cde3ca6d7590ae08c5ad  4995 B  CRLF=20
+POST  5be30a0035bd9fbe4273b8cfdeb64edf296c691954a805bcd52b66d70e221a2a  1797401 B  delta +4995
+POST lines 10793 (+20), paragraph blocks 298 -> 299 (+1)
+build recorded POST 5be30a0035bd9fbe4273b8cfdeb64edf296c691954a805bcd52b66d70e221a2a 1797401 B -> MATCH
+F1/F2/D2 correction checks: present and absent clauses all verified
+probes: 5, each present in POST and absent from PRE
+compile certificate (318r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+b844fc6589310cb9eafebe5137991f5dccd78294 chapters/appH-microscopic-proofs.tex (1797401 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 0, > 2.0pt 0, max 0.000pt
+Output written: 708 pages, 4919226 bytes
+probe 'the complement profile leaves': 1
+probe 'Richardson extrapolation': 1
+probe 'measured in lattice sites': 1
+probe 'data are conditional and numerical': 1
+probe 'dictionary consuming only sharp regions': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+CERT_RESULT PASS

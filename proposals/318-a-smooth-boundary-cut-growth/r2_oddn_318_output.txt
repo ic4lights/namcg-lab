@@ -1,0 +1,38 @@
+Odd-n limit agreement: robust or coincidence?
+
+(A) odd n: tanh limit (ds=1e-4) vs sharp 1_R, several (n, m):
+  n=17  m=2: limit=0.3030232945 sharp=0.3030232945 rel=2.198e-15  AGREE
+  n=17  m=3: limit=0.2961633861 sharp=0.2961633861 rel=7.497e-16  AGREE
+  n=17  m=4: limit=0.2785749669 sharp=0.2785749669 rel=7.971e-16  AGREE
+  n=21  m=2: limit=0.3409587967 sharp=0.3409587967 rel=4.233e-15  AGREE
+  n=21  m=3: limit=0.3413140471 sharp=0.3413140471 rel=2.602e-15  AGREE
+  n=25  m=3: limit=0.3784193694 sharp=0.3784193694 rel=2.347e-15  AGREE
+  n=33  m=3: limit=0.4373981496 sharp=0.4373981496 rel=2.031e-15  AGREE
+  n=33  m=5: limit=0.4311220096 sharp=0.4311220096 rel=1.545e-15  AGREE
+  n=41  m=4: limit=0.4887840334 sharp=0.4887840334 rel=1.363e-15  AGREE
+  n=49  m=5: limit=0.5319734611 sharp=0.5319734611 rel=1.670e-15  AGREE
+
+(B) odd n: does C2 depend on cut position at all?
+    sharp regions with k = n//2, n//2+1, n//2+2 sites (m=2):
+  n=17 : C2(k=8)=0.3030232945  C2(k=9)=0.3030232945  C2(k=10)=0.2972224456
+  n=21 : C2(k=10)=0.3409587967  C2(k=11)=0.3409587967  C2(k=12)=0.3371087149
+  n=33 : C2(k=16)=0.4225109742  C2(k=17)=0.4225109742  C2(k=18)=0.4209162184
+
+(C) even n: same region-shift sensitivity (m=3, n=32):
+  C2(first 14 sites) = 0.4271234223
+  C2(first 15 sites) = 0.4301186038
+  C2(first 16 sites) = 0.4311107071
+  C2(first 17 sites) = 0.4301186038
+
+(D) even n: tanh limit vs 1_R and vs region n//2+1 (m=3, n=32):
+  1_R (16 sites)      = 0.4311107071
+  region 17 sites     = 0.4301186038
+  tanh limit          = 0.2771922742
+  rel(limit, 17-site) = 3.555e-01
+
+(E) direct checks of the C2(first k) = C2(first n-k) identity:
+    (complement leaves Xi invariant; reflection gives Xi -> -R Xi R)
+  n=17  m=2 k=8 : max|Xi-Xi_comp|=0.0e+00  C2(k)=0.3030232945 C2(comp)=0.3030232945  C2(refl first-k)=0.3030232945  C2(n-k)=0.3030232945
+  n=17  m=3 k=9 : max|Xi-Xi_comp|=0.0e+00  C2(k)=0.2961633861 C2(comp)=0.2961633861  C2(refl first-k)=0.2961633861  C2(n-k)=0.2961633861
+  n=32  m=3 k=15: max|Xi-Xi_comp|=0.0e+00  C2(k)=0.4301186038 C2(comp)=0.4301186038  C2(refl first-k)=0.4301186038  C2(n-k)=0.4301186038
+  n=33  m=3 k=17: max|Xi-Xi_comp|=0.0e+00  C2(k)=0.4373981496 C2(comp)=0.4373981496  C2(refl first-k)=0.4373981496  C2(n-k)=0.4373981496

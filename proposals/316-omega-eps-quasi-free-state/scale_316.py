@@ -5,10 +5,16 @@ Xi = [T_kappa, chi] with T_kappa the appH-L2763 symmetric shift by m along one
 axis and weight kappa supported on pairs crossing the boundary of the region
 chi, and beta = 1/2 (O - D^{1/2} O D^{-1/2}), O = expm(eps*Xi).
 
-The Shale sum is computed in the one-particle metric of omega_0:
-    Shale(eps) = Tr( D^{1/2} beta^T D^{-1/2} beta ) = ||beta||^2_HS,
-which explore_316.py verifies equals the mean number of quanta of omega_eps in
-the omega_0 Fock space.
+The mean-number sum is
+    Shale(eps) = Tr( D^{1/2} beta^T D^{-1/2} beta ),
+the mean of the number operator of omega_0 in the state omega_0 o alpha_eps
+(appH E2b); explore_316.py verifies this.  CORRECTED 2026-12-28 (review-r2 M1):
+this earlier docstring asserted Shale(eps) = ||beta||^2_HS, which is FALSE.
+By cyclicity Shale(eps) = ||D^{-1/4} beta D^{1/4}||_F^2 = ||D^{1/4} beta^T
+D^{-1/4}||_F^2 exactly, but Shale(eps) != ||beta||_F^2 (ratio 0.2717 at
+d=1,n=24,m=5,eps=0.7; see norms_316.py).  The phrase "one-particle metric"
+has 0 occurrences in the manuscript and the round-3 payload carries no such
+gloss.  Docstring-only correction; every printed number is unchanged.
 
 Refinement: box of fixed physical size, n sites per axis, spacing a = 1/n,
 separation m sites with m = max(1, round(b*n)), b = 0.1.  In one dimension this

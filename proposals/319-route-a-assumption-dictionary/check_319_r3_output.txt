@@ -1,0 +1,46 @@
+PASS label ass:dictionary defined exactly once: ['ch03-matrix-action.tex']
+PASS label eq:dictionary defined exactly once: ['ch03-matrix-action.tex']
+PASS label eq:dict-again defined exactly once: ['ch17-agenda.tex']
+PASS label eq:Dmu-Phi defined exactly once: ['ch03-matrix-action.tex']
+PASS label eq:Smatrix defined exactly once: ['ch03-matrix-action.tex']
+PASS label eq:Smicro defined exactly once: ['ch03-matrix-action.tex']
+PASS label eq:Phi-transform defined exactly once: ['ch03-matrix-action.tex']
+PASS label def:matrix-coords defined exactly once: ['ch03-matrix-action.tex']
+PASS label def:matrix-coords-ext defined exactly once: ['ch03-matrix-action.tex']
+PASS label ass:frame-lock defined exactly once: ['ch03-matrix-action.tex']
+PASS label ass:lorentzian defined exactly once: ['ch04-vierbein-emergence.tex']
+PASS label ass:emergent-op defined exactly once: ['ch08-heat-kernel.tex']
+PASS label def:rhoD defined exactly once: ['ch06-entanglement-equilibrium.tex']
+PASS label eq:g-from-e defined exactly once: ['ch04-vierbein-emergence.tex']
+PASS label sec:ch17-done defined exactly once: ['ch17-agenda.tex']
+PASS label sec:status-A defined exactly once: ['appH-microscopic-proofs.tex']
+PASS label sec:status-D defined exactly once: ['appH-microscopic-proofs.tex']
+PASS label sec:status-F defined exactly once: ['appH-microscopic-proofs.tex']
+PASS label rem:ch3-moyal-check defined exactly once: ['ch03-matrix-action.tex']
+PASS label rem:ch3-trace-quadratic defined exactly once: ['ch03-matrix-action.tex']
+PASS label eq:VEV defined exactly once: ['ch03-matrix-action.tex']
+PASS label eq:split-preview defined exactly once: ['ch03-matrix-action.tex']
+PASS label eq:gauge-eom defined exactly once: ['ch03-matrix-action.tex']
+PASS label eq:LUV-def defined exactly once: ['ch03-matrix-action.tex']
+PASS label sec:ch3-relate defined exactly once: ['ch03-matrix-action.tex']
+PASS anchor '\\paragraph{Missing step.}' occurs 9 times (one per problem; expected 9)
+PASS anchor '(a)~a derivation of Assumption' unique in appH-microscopic-proofs.tex (count 1)
+PASS anchor 'problems without it.' unique in appH-microscopic-proofs.tex (count 1)
+PASS anchor '\\section{Problem B: replica Ward identity}' unique in appH-microscopic-proofs.tex (count 1)
+PASS phrase 'it is the additional structure that Presentation' unique in ch03-matrix-action.tex (count 1)
+PASS phrase 'The existence of such a map is enough for now' unique in ch03-matrix-action.tex (count 1)
+PASS phrase 'this is a matching condition, not an established result' unique in ch03-matrix-action.tex (count 1)
+PASS phrase 'sign of the kinetic term is an independent datum' unique in ch03-matrix-action.tex (count 1)
+PASS phrase 'That derivation is not supplied in full in' unique in ch03-matrix-action.tex (count 1)
+PASS phrase 'they do not exhibit a noncentral condensate of the matrix mo' unique in appH-microscopic-proofs.tex (count 1)
+PASS phrase 'They do not show that the matrix integral selects this backg' unique in appH-microscopic-proofs.tex (count 1)
+PASS phrase 'the continuum limit is \\(N\\to\\infty\\) at fixed modes with \\(' unique in appH-microscopic-proofs.tex (count 1)
+PASS phrase 'a Poisson-dressing identification, not a consequence of Equa' unique in appH-microscopic-proofs.tex (count 1)
+PASS phrase 'is not derivable within this transfer class on real data and' unique in appH-microscopic-proofs.tex (count 1)
+PASS appH line 16 is the Problem A status line (verbatim, CRLF stripped)
+PASS appH sha256 5be30a0035bd9fbe... matches item-229 POST pin 5be30a0035bd9fbe...
+PASS appH byte count 1797401 == pin 1797401
+PASS appH CRLF count 10792 == pin 10792
+PASS appH bare LF count 0 == 0
+PASS appH has no UTF-8 BOM
+TOTAL FAILURES: 0

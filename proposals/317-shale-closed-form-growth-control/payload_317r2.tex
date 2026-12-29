@@ -1,0 +1,23 @@
+\paragraph{Closed form of the first-order mean number and its spectral
+positivity (finite-size identity; growth still uncontrolled; not closure).}
+Let \(\Xi=[T_\kappa,1_R]\) be real antisymmetric and let \(\Delta_\Pi\) be positive definite,
+so that \(\Delta_\Pi^{-1/2}\) exists, as in the identity above. The coefficient
+of \(\epsilon^2\) in the mean number of the first-order
+lift equals
+\begin{align}
+C_2 &= \tfrac12\big[\operatorname{Tr}(\Xi^2)-\operatorname{Tr}\big(\Delta_\Pi^{1/2}\Xi\Delta_\Pi^{-1/2}\Xi\big)\big] \notag\\
+    &= \tfrac14\operatorname{Tr}\Big[\big(\Xi-\Delta_\Pi^{1/2}\Xi\Delta_\Pi^{-1/2}\big)^2\Big] \notag\\
+    &= \tfrac12\Big(\|\Delta_\Pi^{1/4}\Xi\Delta_\Pi^{-1/4}\|_{\mathrm F}^2-\|\Xi\|_{\mathrm F}^2\Big).
+\end{align}
+In the eigenbasis of \(\Delta_\Pi\), with eigenvalues \(\lambda_i>0\) and matrix elements
+\(\Xi_{ik}\),
+\begin{equation}
+C_2=\tfrac12\sum_{i<k}\frac{(\sqrt{\lambda_i}-\sqrt{\lambda_k})^2}{\sqrt{\lambda_i\lambda_k}}\,
+|\Xi_{ik}|^2,
+\end{equation}
+which is manifestly non-negative. Hence \(C_2\ge0\) and
+\(\|\Delta_\Pi^{1/4}\Xi\Delta_\Pi^{-1/4}\|_{\mathrm F}\ge\|\Xi\|_{\mathrm F}\); in particular the
+\(\epsilon^2\) growth recorded above admits no cancellation at leading order. This is a
+finite-size identity: it does not take the continuum limit, does not control the refinement growth
+of \(C_2\), and does not treat \(b_2\neq0\) or orders beyond the first.
+

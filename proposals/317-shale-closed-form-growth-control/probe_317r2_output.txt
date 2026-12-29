@@ -1,0 +1,12 @@
+pdflatex rc 0
+raw pdftotext: '1\r\n\r\nLet Ξ = [Tκ, 1R] be real antisymmetric and let ∆Π be positive definite, so that ∆Π−1/2 exists, as in the identity above. The coefficient of ϵ2 in the mean number of the first-order lift equals\r\n\r\nC2\r\n\r\n=\r\n\r\n1 2\r\n\r\nTr(Ξ2).\r\n\r\nadmits no cancellation at leading order. does not control the refinement growth.\r\n\r\n\x0c'
+flat: '1 Let Ξ = [Tκ, 1R] be real antisymmetric and let ∆Π be positive definite, so that ∆Π−1/2 exists, as in the identity above. The coefficient of ϵ2 in the mean number of the first-order lift equals C2 = 1 2 Tr(Ξ2). admits no cancellation at leading order. does not control the refinement growth. '
+  1  'exists, as in the identity above'
+  1  'as in the identity above'
+  1  'in the identity above'
+  1  'the identity above'
+  1  'identity above'
+  1  'positive definite'
+  1  'admits no cancellation at leading order'
+  1  'does not control the refinement growth'
+scratch removed: True

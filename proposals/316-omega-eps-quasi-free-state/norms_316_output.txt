@@ -1,0 +1,14 @@
+d=1 n=24 m=5 eps=0.70
+  trace D^1/2 b^T D^-1/2 b   = 0.16618332758
+  ||beta||_F^2               = 0.611530809715   ratio 0.2717
+  ||D^1/4 b^T D^-1/4||_F^2   = 0.16618332758   ratio 1.000000
+  ||D^-1/4 b   D^1/4||_F^2   = 0.16618332758   ratio 1.000000
+  Tr(b^T D^-1/2 b)           = 0.66418812119   ratio 0.250205
+  -> the trace is a Hilbert-Schmidt norm of the DELTA-CONJUGATED beta,
+     never of beta itself: the round-2 gloss is deleted in round 3.
+
+review-r2 M1 recorded: trace 0.16618332758, ||beta||_F^2 0.611530809715, ratio 0.2717
+this run:              trace 0.16618332758, ||beta||_F^2 0.611530809715, ratio 0.2717
+REPRODUCES THE REVIEW FIGURES: True
+off-default point d=2 n=6 m=1 eps=0.25: trace 0.05581815346  conjugated ratio 1.000000  plain ratio 0.4747
+NORMS OK
