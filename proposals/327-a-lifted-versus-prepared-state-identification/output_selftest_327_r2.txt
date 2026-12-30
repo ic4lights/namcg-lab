@@ -1,0 +1,14 @@
+self-test: each injected perturbation must make its control FAIL
+FIRED  B1 predicts the r1 bare formula (drop delta g)     -> B1
+FIRED  delta g := 0 (B2 residual vanishes)                -> B2
+FIRED  Xi := 0 ([C0,Xi] vanishes)                         -> C2
+FIRED  C1 commutator sign flipped in the target           -> C1
+FIRED  C3 tolerance 1e-6 -> 1e-20                         -> C3
+FIRED  D3 symbolic density zeroed ({W,C0} vanishes)       -> D3
+FIRED  D6 density difference dw := 0 (teeth void)         -> D6
+FIRED  E1b contraction made antisymmetric                 -> E1b
+FIRED  F1 evaluated at eps = 1                            -> F1
+FIRED  A2 expected stem count 9 -> 1                      -> A2
+FIRED  A3 expected anchor count 1 -> 7                    -> A3
+baseline re-run: 35 checks, 0 failures
+--- selftest summary: 11 perturbations, 0 dead controls; baseline 0 failures ---

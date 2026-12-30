@@ -1,0 +1,42 @@
+PRE pinned: sha1 c676abd35f9cfce817b9fcf0df7046170e57ef8e, sha256 efdfe5ba1fb98698, 1816389 B
+INS  sha1 dfc1acdf7428cc1b5a773a9f0488b7a5ee52e6d1, 3379 B, CRLF=55
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+G2 escape survival src->payload diff: {}
+G2/CTRL CR-eating corruption detected: YES
+G1 one-line stem occurs 9 times; two-line anchor occurs 1 times
+G1/CTRL non-unique anchor splice raised: anchor occurs 9 times (must be exactly once)
+G3 S1 canonical density verbatim in payload: YES
+G3/CTRL S1 canonical density perturbation (b'\\tfrac12'->b'\\tfrac13') found: NO
+G3 S2 boundary caveat verbatim in payload: YES
+G3/CTRL S2 boundary caveat perturbation (b'vanish'->b'vanished') found: NO
+G3 S3 dressed gauge derivative verbatim in payload: YES
+G3/CTRL S3 dressed gauge derivative perturbation (b'\\sigma^\\mu'->b'\\sigma^\\nu') found: NO
+PRE   sha1 c676abd35f9cfce817b9fcf0df7046170e57ef8e  1816389 B
+INS   sha1 dfc1acdf7428cc1b5a773a9f0488b7a5ee52e6d1  3379 B  CRLF=55
+POST  sha1 b5caaeb902ccf6a8ba4cae0da9ea590a0fdff369  1819768 B
+anchor PRE line 3636, POST line 3691
+payload POST lines 3636-3690
+POST sha256 a453e02377ed4506574a53277903dda3fbd5d25c9da77199a1b5c0f2b02d4448, 1819768 B (PRE + 3379 B payload)
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\326-a-darboux-lift-relaxation\appH-spliced-r1.tex

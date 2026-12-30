@@ -1,0 +1,49 @@
+== 324 r1 pin + passage verification ==
+REPO = C:\Users\redgi\Projects\namcg-lab@gpu
+
+-- file pins (sha256[:16], bytes) --
+  OK    chapters\appB-modular.tex  pin=1c86e502a9126662 bytes=8887
+  OK    chapters\appH-microscopic-proofs.tex  pin=21f9e9562a606836 bytes=1811292
+  OK    chapters\ch03-matrix-action.tex  pin=53b0678322551af3 bytes=38966
+  OK    chapters\ch06-entanglement-equilibrium.tex  pin=76319b1dae5402cd bytes=26809
+  OK    chapters\ch08-heat-kernel.tex  pin=bd6f880011878511 bytes=17305
+  OK    chapters\ch17-agenda.tex  pin=d21372c7cf796f05 bytes=40850
+  OK    proposals\304-a-subproblem2-diamond-identification\review-r2.md  pin=bbea68ce9763986b bytes=12572
+  OK    reports\graph\frontier.yaml  pin=75d800868f12d012 bytes=5479653
+  OK    reports\ledger.md  pin=6a820a2dc659350e bytes=1542064
+
+-- controls --
+  POS chapters\appH-microscopic-proofs.tex: fires  (\paragraph{Missing step.}...)
+  POS chapters\ch03-matrix-action.tex: fires  (\label{ass:dictionary}...)
+  POS chapters\ch06-entanglement-equilibrium.tex: fires  (\label{def:rhoD}...)
+  POS chapters\ch08-heat-kernel.tex: fires  (\label{ass:emergent-op}...)
+  POS proposals\304-a-subproblem2-diamond-identification\review-r2.md: fires  (VERDICT: ACCEPT...)
+  POS reports\graph\frontier.yaml: fires  (A.dictionary-free-region-diamond-identif...)
+  POS reports\ledger.md: fires  (## 217 - 304-a-subproblem2-diamond-ident...)
+  NEG chapters\appH-microscopic-proofs.tex: silent  (ZZZ-CONTROL-ABSENT-324-ZZZ)
+  NEG chapters\ch03-matrix-action.tex: silent  (ZZZ-CONTROL-ABSENT-324-ZZZ)
+  NEG chapters\ch06-entanglement-equilibrium.tex: silent  (ZZZ-CONTROL-ABSENT-324-ZZZ)
+  NEG chapters\ch08-heat-kernel.tex: silent  (ZZZ-CONTROL-ABSENT-324-ZZZ)
+  NEG proposals\304-a-subproblem2-diamond-identification\review-r2.md: silent  (ZZZ-CONTROL-ABSENT-324-ZZZ)
+  NEG reports\graph\frontier.yaml: silent  (ZZZ-CONTROL-ABSENT-324-ZZZ)
+  NEG reports\ledger.md: silent  (ZZZ-CONTROL-ABSENT-324-ZZZ)
+
+-- passage checks --
+  PASS  C1-diamond-not-derivation: diamond conformal flow not inner / not a star-product derivation
+  PASS  C1b-free-poisson-exclusion: Free/Poisson lemma records the diamond-branch exclusion
+  PASS  C2-state-not-derived: Psi_F not derived from the matrix integral
+  PASS  C3-flow-not-diamond: rank-4 flow not a causal-diamond flow; interval not a region
+  PASS  C4-no-identification: no identification of the constructed modular data with H_D or U_ent
+  PASS  C5-paragraph-scope: Jordan-cut modular-group paragraph scope: no U_ent, no dictionary derivation
+  PASS  C6-emergent-op-assumption: ass:emergent-op is an assumption; discharge routed to Problem F
+  PASS  C7-missing-step-subproblem2: Missing-step sub-problem 2 stated with both targets
+  PASS  C7b-not-part-of-dictionary: neither sub-problem is part of the statement of ass:dictionary (C7b)
+  PASS  C8-modular-data-definitions: def:rhoD and def:Uent present with H_D=-ln rho_D and U_ent(A,B)
+  PASS  C9-dictionary-local: ass:dictionary is the local identification [Xhat,Phi] <-> i Theta D Phi
+  PASS  C10-demotion-ground: post328 demotion ground recorded verbatim
+  PASS  C11-item217-nogo: item-217 diamond bounded no-go recorded
+  PASS  C12-H5-structural: H5 non-inner generators STRUCTURAL
+  PASS  C13-frontier-untried: frontier edge: none on this edge, state untried
+  PASS  C14-304-review: proposal 304 review: diamond no-go; U_ent avenue
+
+VERIFY 324 r1 PASS: all pins and passage checks green; controls behave.

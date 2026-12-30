@@ -1,0 +1,60 @@
+--- Part A: file pins and verbatim passage checks ---
+PIN appH     sha256=21f9e9562a6068368bf5aae228d3f5394356c1634b52a67d861bd0d1a3e70083 size=1811292
+PIN ch06     sha256=76319b1dae5402cdeb81ddd59b585feaf55b06b740042007044ba18aa6f4d34a size=26809
+PIN ch17     sha256=d21372c7cf796f05a6e8a86c01789332a26bbff1d603347e4444a07fe31f1ab6 size=40850
+PIN frontier sha256=75d800868f12d012d17d9f1977c97c77876bd6d5d54de284a2caaaf2c201745c size=5479653
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/ch06 verbatim x1  | found 1
+OK   A/ch06 verbatim x1  | found 1
+OK   A/ch06 verbatim x1  | found 1
+OK   A/ch06 verbatim x1  | found 1
+OK   A/ch17 verbatim x1  | found 1
+OK   A/ch17 verbatim x1  | found 1
+OK   A/frontier edge name present  | found 18
+--- Part B: finite-matrix Jordan identities ---
+OK   B/[J,J] = (1/4) ad_C  | max residual 2.037e-16
+OK   B/[J,ad] = (1/2)(L_C+R_C)  | max residual 4.405e-16
+OK   B/[ad,ad] = ad_C  | max residual 8.044e-16
+OK   B/CTRL1 coefficient 1/8 fires  | residual 3.295e-01
+OK   B/CTRL2 first slot L_mu fires  | residual 7.140e-01
+OK   B/CTRL3 wrong C fires  | residual 3.223e-03
+--- Part C: symbolic Moyal identities (Weyl-map convention) ---
+OK   C1 [x,G]_star = i theta d_y G (exact)
+OK   C2a odd (theta^1) term of Jordan combination vanishes
+OK   C2b even (theta^2) term = -(1/8) TT (dd f)(dd phi)
+OK   C2c odd (theta^3) term of Jordan combination vanishes
+OK   C3 (J-M)_f = -(1/8) TT (dd f)(dd phi) exact for deg f <= 3
+OK   C4a [sigma,f]_star = i theta ds df exact for deg sigma <= 2
+OK   C4b CTRL deg 3: third-order term nonzero  | theta^3 coeff = I*Derivative(f(x, y), x, (y, 2))/4
+--- Part D: first-order geometry on grids ---
+OK   D1 slice graph residual O(eps^2), generic profile  | max resid 5.420e-03 7.086e-04 8.963e-05; ratios 7.65 7.91
+OK   D1 slice graph residual O(eps^2), gauge-shifted profile b = A - dG  | max resid 4.863e-02 7.286e-03 9.618e-04; ratios 6.67 7.58
+OK   D1/CTRL wrong prediction 2 eps b_1 does not converge at O(eps^2)  | max |resid|/eps = 1.131
+OK   D2a dressed-cut difference supported in boundary layer dist <= eps|zeta|  | max dist 0.050000 <= 0.050000
+OK   D2a/CTRL layer scales with eps (eps/2 run)  | max dist 0.025000 <= 0.025000
+OK   D2b transport formula d/d eps <phi,1_{R_eps}psi>|_0 = -int (zeta.n) phi psi  | formula 0.284743; fd(N=1001) 0.284742 (res 8.79e-07); fd(N=2001) 0.284742 (res 1.10e-06); fd resolution stability 2.21e-07
+--- Part E: item-227 E1 control and graph-lift transport ---
+OK   E1a O orthogonal (scipy expm of antisymmetric)  | ||O^T O - I|| = 8.26e-16
+OK   E1b Dirichlet Laplacian positive definite  | min eig 0.0091
+OK   E1c O^T C_0 O = diag(M^{-1/2}, M^{1/2}), M = O^T Delta O (item 227 E1)  | relative residual 1.82e-14
+OK   E1d/CTRL non-orthogonal O fires  | relative residual 5.14e-03
+OK   E1e/CTRL wrong block diag(M^{-1}, M) fires  | relative residual 6.58e+00
+OK   E2a <u,v>_Sigma = <u,v>_Pi + eps int eta d_2(uv)|_Pi + O(eps^2)  | resid 1.790e-01 4.483e-02 1.115e-02; ratio 4.02
+OK   E2b/CTRL omitted induced density scales as eps^1, not eps^2  | |resid|/eps at 0.1 and 0.05: 0.086, 0.043
+OK   E2c lifted form = constant-block form on density-rescaled data (exact)  | diff 0.00e+00
+--- summary: 50 checks, 0 failures ---

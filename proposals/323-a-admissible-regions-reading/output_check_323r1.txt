@@ -1,0 +1,24 @@
+=== ass:dictionary environment ===
+length (chars): 1848
+keyword hits inside the environment:
+  '\\bcutoff\\b' at 1795: ...'pendix~\\ref{app:status}).\r\n  \\(\\LUV\\) remains the cutoff of the derivative expansion.\r\n\\end{assumption}'...
+
+=== classification ===
+region-cut hits (must be 0): 0
+non-region keyword hits:
+  '\\bcutoff\\b': UV cutoff (LUV), not a region cut
+
+=== positive control (injected sharp-region clause must be caught) ===
+control fires on injected region clause: True
+
+=== where the regions enter (not in ass:dictionary) ===
+def:rhoD (H_D) present: True | references a region D / A_D: True
+def:Uent (U_ent) present: True | references regions A,B / I(A:B): True
+Missing-step sub-problem 2 present: True
+  names H_D: True | names U_ent: True
+  states an exclusion of smoothed regions: False (expected False)
+
+REGION-CLAUSE CHECK PASS
+Reading established: ass:dictionary carries no region-consumption clause;
+the regions enter through the modular data (H_D, U_ent) and the Jordan cut,
+whose identification with the matrix model is Missing-step sub-problem 2 (OPEN).

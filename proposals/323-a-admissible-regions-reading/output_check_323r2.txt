@@ -1,0 +1,47 @@
+=== ass:dictionary environment (ch03, label ass:dictionary) ===
+length (chars): 1848
+word-boundary keyword hits inside the environment:
+  NONREG  '\\bcutoff\\b' token 'cutoff' at 1795: UV cutoff of the derivative expansion (LUV), not a region cut
+
+=== stem occurrences inside the environment (named, not swallowed) ===
+  'shar\\w*' -> 'sharpens' at 813
+  'cut\\w*' -> 'cutoff' at 1795
+
+=== classification (token-based; region-cut hits must be 0) ===
+region-cut hits (must be 0): 0
+non-region keyword hits:
+  '\\bcutoff\\b' token 'cutoff': UV cutoff of the derivative expansion (LUV), not a region cut
+
+=== positive controls (full pipeline: detect AND classify) ===
+  CTRL-A (clause away from any cutoff mention): region-cut hits = 4, tokens = ['1_R', 'cut', 'region', 'sharp'], fires = True
+  CTRL-B (clause ADJACENT to a cutoff mention; F3(a) regression): region-cut hits = 2, tokens = ['regions', 'sharp'], fires = True
+
+=== where the regions enter (not in ass:dictionary) ===
+def:rhoD (H_D) present: True | references a region D / A_D: True
+  negative control (all 4 alternatives renamed away) reports region: False (must be False)
+def:Uent (U_ent) present: True | references regions A,B / I(A:B): True
+  negative control (all 4 alternatives renamed away) reports regions: False (must be False)
+
+=== Missing-step sub-problem 2 (route (b), Presentation-A chains) ===
+Missing-step sub-problem 2 present: True
+  names H_D: True | names U_ent: True
+  states an exclusion of smoothed regions: False (expected False)
+  mentions any 'smooth*' word: False (expected False; the corrected
+    reading names sub-problem 2 as the nearest open target the sources name, and
+    records that it does not itself raise smoothing -- review-r1 F1)
+
+=== source anchors of the corrected reading (F1) ===
+  ch03: 'slowly varying field' inside ass:dictionary: True (expected True)
+  appH: (H2) consumption-domain clause present verbatim: True (expected True)
+
+REGION-CLAUSE CHECK PASS (r2)
+Reading established: the syntax of ass:dictionary contains no region variable and no
+region cut, so 'which regions it consumes' has no answer in its syntax. Its only
+class-restricting hypothesis is the slowly varying field (ch03 L365), and the
+manuscript indexes consumption of the dictionary by that class (appH L3590, (H2)).
+Regions enter through def:rhoD / eq:HD-boost, def:Uent and the Jordan cut; whether a
+region-restricted configuration, sharp or smoothed, lies in the slowly varying field
+class is NOT decided by the assumption and is not examined here. The nearest open
+target the sources name is Missing-step sub-problem 2, which does not mention
+smoothing. Nothing is closed; Problem A stays OPEN / CRITICAL PATH / PROGRAMME
+CONDITIONAL.

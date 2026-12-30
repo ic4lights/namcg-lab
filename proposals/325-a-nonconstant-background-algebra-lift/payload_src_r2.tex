@@ -1,0 +1,78 @@
+\paragraph{The constant-block restriction lift in the Darboux class.}
+For coordinate matrices within Hilbert--Schmidt distance of a Darboux
+tuple, with the positive-definite form \(h\) and its selection taken as
+inputs and the background profile \(b\) smooth, the Presentation-A
+algebra of Definition~\ref{def:rhoD} is constructed on nonconstant
+backgrounds at first order in the background gradient. Write
+\(J^Y_\mu\) for the commuting Jordan operators of the selected tuple
+\(Y\), \(\sigma^\mu\) for the symbols of \(X^\mu\) in its Weyl calculus
+and \(b=A-\partial G\) for the first-order profile of the background, so
+that \(J'_\mu=\sigma^\mu(J^Y)\) and the difference \(J^X_\mu-J'_\mu\) is
+the Moyal remainder of second order in derivatives.
+(i) \emph{Slice.} The slice is the zero set of the dressed slice
+coordinate \(J'_2=\sigma^2(J^Y)\), a graph over \(\Pi\) of first-order
+height \(-\epsilon(\theta_0 b)_2\), well defined by the implicit function
+theorem since \(\partial\sigma^2/\partial y^2=1\) at \(\epsilon=0\); the
+gauge orbit moves the slice to a graph of the same first-order form, with
+\(F=dA\) invariant. Because the cut, the slice coordinate and the slice
+tuple are functions of the one commuting tuple \(J^Y\), their spectral
+projections commute and the fibre of the cut over the slice is well
+defined.
+(ii) \emph{Cut.} The cut is \(1_{\sigma^{-1}(R)}(J^Y)\), the
+constant-block cut with the region relabelled by the symbol. Its
+difference from \(1_R(J^Y)\) is supported within distance
+\(\epsilon\lVert\theta_0 b\rVert_\infty\) of \(\partial R\), and the derivative
+of its form at \(\epsilon=0\) is the boundary transport
+\[
+  \frac{\mathrm d}{\mathrm d\epsilon}
+  \big\langle\phi,1_{R_\epsilon}\psi\big\rangle\Big|_{\epsilon=0}
+  =-\int_{\partial R}(\theta_0 b\cdot n)\,\bar\phi\psi\,d\sigma ,
+  \qquad R_\epsilon=\{y:\,y+\epsilon\,\theta_0 b(y)\in R\},
+\]
+with \(n\) the outward normal.
+(iii) \emph{Momenta.} The Weyl identification of \(Y\) is an isometry up
+to the constant \((2\pi)^{-2}\lvert\mathrm{Pf}\,\theta_0\rvert^{-1}\),
+so the constant-block symplectic form transports. The lifted canonical
+momenta are the constant-block momenta pulled back to the graph with the
+explicit first-order tilt of the normal-derivative data, the lifted
+canonical commutators equal the constant-block ones on the
+graph-evaluated data up to that tilt and the induced density, and the
+one-particle space of the lifted algebra is the graph restriction of the
+constant-block one-particle space with the induced density.
+(iv) \emph{State.} The lifted state is the restriction of the Gaussian
+kernel about \(X\) to the lifted algebra, quasi-free with the restricted
+covariance; its first-order change splits into the change of the state
+at fixed cut and the change of the cut at fixed state, as at the constant
+block, for covariances differentiable in \(\epsilon\). The identification
+of this state with the state prepared by the background dynamics is not
+constructed here.
+(v) \emph{Centre.} The linearised gauge generator acts as the constant
+block Gauss operator plus the background-gradient correction, exactly
+for symbols of degree at most \(2\); the centre of the subalgebra
+commuting with it is the momenta smeared in the closure of the
+projection of the range of the dressed derivative onto the relabelled
+cut, which at the constant block is, formally modulo the generators that
+vanish on the boundary, the normal electric flux through the relabelled
+boundary, and is carried along as at the constant block. The electric
+centre of the connection sector, taken on the noncommuting coordinate
+matrices without this dressing, and a gauge-invariant subalgebra on the
+noncommuting background itself are not constructed here.
+The support obstruction for \(b_2\neq0\) recorded in the paragraph on
+the slice, the momenta and the state on the range of \(P_\omega\) concerns
+the cut of \(X\) and the slice of the constant block and the fibres of
+\(J^X_2\): within the dressed tuple the cut and the slice are functions of
+one commuting tuple and commute exactly, for every background profile.
+The costs are the selection inputs, the Moyal remainder of second order
+in derivatives, and the agreement with the Weyl functional calculus only
+to leading order in derivatives. The slice graph, the relabelling layer
+and its transport, the tilt identity and the lifted commutators are
+checked by grid computation, and the Moyal, Jordan and covariance
+identities by exact symbolic, finite-matrix and lattice computation.
+They do not construct the state prepared by the background dynamics,
+the electric centre or a gauge-invariant subalgebra on the noncommuting
+background itself, general non-Darboux backgrounds, the Lorentzian
+form, orders beyond the first, the \(\mathcal R_b\) cover lift, or the
+identification sub-problem of the missing step recorded below, and they
+do not derive Assumption~\ref{ass:dictionary}, and close nothing in
+Problem~A. Problem~A remains OPEN; its completion remains PROGRAMME
+CONDITIONAL.

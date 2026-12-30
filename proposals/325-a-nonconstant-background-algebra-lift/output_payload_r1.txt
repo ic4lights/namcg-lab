@@ -1,0 +1,31 @@
+PRE pinned: sha1 f4f130e1afbcb35ac0be1d6b03c934ebee9630f4, 1811292 B
+INS  sha1 968af6d8c7a72f1b55f7a603459150b38418c454, 4905 B, CRLF=77
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+G2 escape survival src->payload diff: {}
+G2/CTRL CR-eating corruption detected: YES
+G1 one-line stem occurs 9 times; two-line anchor occurs 1 times
+G1/CTRL non-unique anchor splice raised: anchor occurs 9 times (must be exactly once)
+POST sha1 592801a1998955f14b94de0fdb73d8af1b870615, 1816197 B (PRE + 4905 B payload)
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\325-a-nonconstant-background-algebra-lift\appH-spliced.tex

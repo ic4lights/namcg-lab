@@ -1,0 +1,23 @@
+=== n_checks_322r3.py : re-measurement of the review-r2 snippet numbers ===
+N1/N5  dev = ratio - prefactor split into residual + lattice offset
+OK     N1 (c=0.1, b=0.05) the residual pref*(R-1) is NEGATIVE (-2.698e-04)
+OK     N1 (c=0.1, b=0.05) residual matches the review value -2.698e-04 (-2.698e-04)
+OK     N1 (c=0.1, b=0.05) R-1 = -3.375e-04 ~ -2(A+B) = -3.376e-04
+OK     N5 (c=0.1, b=0.05) B = e^{-(1-2b)/c} carries 73.1% of |R-1| (A carries 26.9%; review-r2 quotes 73.1%); B/A = e^{2b/c} = 2.72
+OK     N1 (c=0.1, b=0.05) lattice offsets ['+1.11e-01', '+6.40e-03', '+3.98e-04', '-8.10e-06'] reproduce the snippet values (worst rel 2.2e-03)
+OK     N1 (0.1,0.05) the offset is POSITIVE for n <= 2^16 and crosses slightly NEGATIVE only at n=2^19 (-8.10e-06)
+OK     N1 (c=0.05, b=0.1) the residual pref*(R-1) is NEGATIVE (-4.417e-07)
+OK     N1 (c=0.05, b=0.1) residual matches the review value -4.417e-07 (-4.417e-07)
+OK     N1 (c=0.05, b=0.1) R-1 = -2.292e-07 ~ -2(A+B) = -2.292e-07
+OK     N5 (c=0.05, b=0.1) B = e^{-(1-2b)/c} carries 98.2% of |R-1| (A carries 1.8%; review-r2 quotes 98.2%); B/A = e^{2b/c} = 54.6
+OK     N1 (c=0.05, b=0.1) lattice offsets ['+6.63e-01', '+3.46e-02', '+2.14e-03', '+2.07e-04'] reproduce the snippet values (worst rel 1.1e-04)
+OK     N1 (0.05,0.1) the offset stays POSITIVE throughout (+6.63e-01 ... +2.07e-04)
+
+N6  b=0 (m=1): end data scales as 1/n^2, h as 1/n
+OK     N6 (c=0.1, b=0) E_g(4n)/E_g(n) = 0.0607 and 0.0620 ~ 1/16 = 0.0625 (review-r2 quotes 0.0607 and 0.0620)
+OK     N6 (c=0.1, b=0) E_g grows one power faster than 1/n: the per-4x drop is 16.48 and 16.12, not 4
+OK     N6 (c=0.1, b=0) h[0] itself is O(1/n): ratios 4.029 and 4.007 ~ 4 (review-r2 quotes 4.03 and 4.01)
+OK     N6 the separation rule degenerates to m=1 at b=0 for every n here
+
+All N1/N5/N6 snippet numbers reproduced.
+Done (N1, N5, N6).

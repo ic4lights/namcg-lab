@@ -1,0 +1,42 @@
+PRE pinned: sha1 f4f130e1afbcb35ac0be1d6b03c934ebee9630f4, 1811292 B
+INS  sha1 29fe0c92c72ae4c016f243f7cf7ac2f0669c8475, 5097 B, CRLF=79
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+G2 escape survival src->payload diff: {}
+G2/CTRL CR-eating corruption detected: YES
+G1 one-line stem occurs 9 times; two-line anchor occurs 1 times
+G1/CTRL non-unique anchor splice raised: anchor occurs 9 times (must be exactly once)
+G3 S1 (F1) verbatim in payload: YES
+G3 S2 (F2) verbatim in payload: YES
+G3 S3a (F3) verbatim in payload: YES
+G3 S3b (F3) verbatim in payload: YES
+G3 S4 (F4) verbatim in payload: YES
+G3/CTRL perturbed S2 found: NO
+PRE   sha1 f4f130e1afbcb35ac0be1d6b03c934ebee9630f4  1811292 B
+INS   sha1 29fe0c92c72ae4c016f243f7cf7ac2f0669c8475  5097 B  CRLF=79
+POST  sha1 c676abd35f9cfce817b9fcf0df7046170e57ef8e  1816389 B
+anchor PRE line 3557, POST line 3636
+payload POST lines 3557-3635
+POST sha1 c676abd35f9cfce817b9fcf0df7046170e57ef8e, 1816389 B (PRE + 5097 B payload)
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\325-a-nonconstant-background-algebra-lift\appH-spliced-r2.tex

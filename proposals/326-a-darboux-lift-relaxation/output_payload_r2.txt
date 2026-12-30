@@ -1,0 +1,46 @@
+PRE pinned: sha1 c676abd35f9cfce817b9fcf0df7046170e57ef8e, sha256 efdfe5ba1fb98698, 1816389 B
+INS  sha1 85b9bdba71efcaece366d3d12decdb8f6e88d0e0, 3850 B, CRLF=66
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+G2 escape survival src->payload diff: {}
+G2/CTRL CR-eating corruption detected: YES
+G1 one-line stem occurs 9 times; two-line anchor occurs 1 times
+G1/CTRL non-unique anchor splice raised: anchor occurs 9 times (must be exactly once)
+G3 S1 canonical density verbatim in payload: YES
+G3/CTRL S1 canonical density perturbation (b'\\tfrac12'->b'\\tfrac13') found: NO
+G3 S2 boundary caveat verbatim in payload: YES
+G3/CTRL S2 boundary caveat perturbation (b'vanish'->b'vanished') found: NO
+G3 S3 dressed gauge derivative verbatim in payload: YES
+G3/CTRL S3 dressed gauge derivative perturbation (b'\\sigma^\\mu'->b'\\sigma^\\nu') found: NO
+G4 S4 definition of V verbatim in payload: YES
+G4/CTRL S4 definition of V perturbation (b'\\theta_0^{\\mu\\nu}'->b'\\theta_0^{\\nu\\mu}') found: NO
+G4 S5 div V = 0 identity verbatim in payload: YES
+G4/CTRL S5 div V = 0 identity perturbation (b'b_\\nu=0'->b'b_\\nu=1') found: NO
+PRE   sha1 c676abd35f9cfce817b9fcf0df7046170e57ef8e  1816389 B
+INS   sha1 85b9bdba71efcaece366d3d12decdb8f6e88d0e0  3850 B  CRLF=66
+POST  sha1 7ce9687920da8d9e2a940f83c8ab94507ddb4cf1  1820239 B
+anchor PRE line 3636, POST line 3702
+payload POST lines 3636-3701
+POST sha256 360180a3619eddab6dee1975050ac4f6e3e40c57618a69b4b1becf6e6ad99d7f, 1820239 B (PRE + 3850 B payload)
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\326-a-darboux-lift-relaxation\appH-spliced-r2.tex

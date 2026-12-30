@@ -1,0 +1,21 @@
+PASS  A1 appH sha256 begins 360180a3 (post-326 pin)   | 360180a3619eddab
+PASS  A2 'Missing step.' stem occurs 9 times   | count=9
+PASS  A3 two-line Missing-step anchor occurs exactly once   | count=1
+PASS  A4 325 payload probe present once
+PASS  A5 326 payload probe present once
+PASS  A6 identification-not-constructed record present once
+PASS  B0 [A,B] != 0 (non-commuting, teeth)   | [A,B]=[[0, -1], [1, 0]]
+PASS  B1 resolvent expansion: O(1) and O(eps) residual vanish   | residual=[[-eps**2/2, 0], [0, -eps**2/2]]
+PASS  B2 O(eps^2) residual nonzero (teeth: truncation not exact)   | d2/d eps^2 residual|0 = [[-1, 0], [0, -1]]
+PASS  C1 state/cut split symbolic: d/dt|0 = Cp + [C0,Xi]   | deriv=[[-2*c12*x + p11, c11*x - c22*x + p12], [c11*x - c22*x + p12, 2*c12*x + p22]]
+PASS  C2 cut-change [C0,Xi] nonzero for generic C0,Xi (teeth)   | [C0,Xi]=[[-2*c12*x, x*(c11 - c22)], [x*(c11 - c22), 2*c12*x]]
+PASS  C3 state/cut split finite difference (2x2 rotation)   | |fd - (Cp+[C0,Xi])| = 1.27e-08
+PASS  C4 two-state reduction: cut change cancels, difference = Cp1 - Cp2   | dCov1-dCov2 = Cp1-Cp2 (cut factor identical)
+PASS  C4b the two state-change factors differ (teeth: not vacuous)   | Cp1-Cp2=[[1/4, -1/8], [-1/8, 1/6]]
+PASS  D1 canonical density div(theta_0 b) = (1/2) theta_0 F   | div-theta-b - (1/2)theta F simplifies to 0
+PASS  D1a Hessian cancellation theta_0^{mu nu} d_mu d_nu G = 0
+PASS  D1b symmetric contraction does NOT vanish (teeth)   | sym Hessian term = 2*th1*Derivative(G(x1, x2, x3, x4), x1, x2) + 2*th2*Derivative(G(x1, x2, x3, x4), x3, x4)
+PASS  D2 orbit-invariance div(theta_0 dlambda) = 0   | antisymmetric theta_0 against the symmetric Hessian of lam
+PASS  E1 eps=0 consistency Q_X|_{eps=0} = Q0
+PASS  E2 lifted state-change factor dQ_X/deps|_0 = -Q0 B Q0   | dQ=[[0, -1/2], [-1/2, 0]]
+--- summary: 20 checks, 0 failures ---

@@ -1,0 +1,78 @@
+PRE   chapters/appH-microscopic-proofs.tex  sha1 f4f130e1afbcb35ac0be1d6b03c934ebee9630f4  1811292 B
+anchor unique at byte 476668 (line 3208), preceded by a blank line
+SRC   sha1 ce8c0c0f7ac5d820a9544f850ad633c7e5b575f2  3186 B  (LF, ASCII, no BOM)
+INS   sha1 fc706a40f83f5bef51eac023916ae78c6314457e  3210 B  CRLF=22
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:35\pi^2}{48}
+CTRL322-FIRED wrong-log2-coefficient
+CTRL322-FIRED convergence-overclaim
+CTRL322-FIRED wrong-R-bound
+CTRL322-FIRED token-count:35\pi^2}{48}
+CTRL322-FIRED token-count:R\le16/(cn)
+CTRL322-FIRED token-count:E_g=g[0]+g[N-1]
+CTRL322-FIRED token-count:sub-polynomial growth result for the smooth cut
+CTRL322-FIRED token-count:not a proof of convergence
+CTRL322-FIRED token-count:two-fold Abel identity
+CTRL322-FIRED token-count:\operatorname{round}(bn)
+CTRL322-FIRED token-count:lattice-end data of \(g\)
+CTRL322-FIRED override passes \operatorname{round} (no false positive)
+CTRL322-FIRED payload really contains the token round
+CTRL322-FIRED prose 'researcher' still fires
+CTRL322-FIRED prose 'gatekeeper' still fires
+CTRL322-FIRED prose 'integrator' still fires
+CTRL322-FIRED prose 'orchestrator' still fires
+CTRL322-FIRED prose 'proposal' still fires
+CTRL322-FIRED prose 'as proposed' still fires
+CTRL322-FIRED prose 'this package' still fires
+CTRL322-FIRED prose 'round' still fires
+CTRL322-FIRED prose 'ROUND' (case-insensitive) still fires
+CTRL322-PASS braced round exempt (negative control: must NOT fire)
+CTRL322 all round-1 controls fired
+escape-survival: identical backslash-command multiset and count (201 backslashes, item-144 guard)
+PRE   sha1 f4f130e1afbcb35ac0be1d6b03c934ebee9630f4  1811292 B
+INS   sha1 fc706a40f83f5bef51eac023916ae78c6314457e  3210 B  CRLF=22
+POST  sha1 57a9dbf0b0adab8b9c025e4fc333a43f4ca2967f  1814502 B
+anchor PRE line 3208, POST line 3230
+payload POST lines 3208-3229
+wrote spliced candidate (proposal folder, not the manuscript): C:\Users\redgi\Projects\namcg-lab@gpu\proposals\322-a-smooth-cut-c2-subpoly-bound\appH-spliced-r1.tex
+compile certificate (cert322r1): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+57a9dbf0b0adab8b9c025e4fc333a43f4ca2967f chapters/appH-microscopic-proofs.tex (1814502 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt
+Output written: 712 pages, 4953476 bytes
+probe 'uniform sub-polynomial bound for the tanh smooth-cut family': 1
+probe 'sub-polynomial growth result for the smooth cut': 1
+probe 'lattice-end data': 3
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+CERT PASS
+PAYLOAD sha1 fc706a40f83f5bef51eac023916ae78c6314457e  3210 B
+PAYLOAD sha256 3de49b2de9925e36fe7d849485589865fa1795bb9c732c0f35785f5f8b5f4156
+SPLICE  sha1 57a9dbf0b0adab8b9c025e4fc333a43f4ca2967f  1814502 B
+SPLICE  sha256 cec237385f46ac44a11174ac63998359b809878ebb04d7066b739647171f226f

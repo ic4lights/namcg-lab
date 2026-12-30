@@ -1,0 +1,104 @@
+--- Part A: file pins and verbatim passage checks ---
+PIN appH     sha256=21f9e9562a6068368bf5aae228d3f5394356c1634b52a67d861bd0d1a3e70083 size=1811292
+PIN ch06     sha256=76319b1dae5402cdeb81ddd59b585feaf55b06b740042007044ba18aa6f4d34a size=26809
+PIN ch17     sha256=d21372c7cf796f05a6e8a86c01789332a26bbff1d603347e4444a07fe31f1ab6 size=40850
+PIN frontier sha256=75d800868f12d012d17d9f1977c97c77876bd6d5d54de284a2caaaf2c201745c size=5479653
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/appH verbatim x1  | found 1
+OK   A/ch06 verbatim x1  | found 1
+OK   A/ch06 verbatim x1  | found 1
+OK   A/ch06 verbatim x1  | found 1
+OK   A/ch06 verbatim x1  | found 1
+OK   A/ch17 verbatim x1  | found 1
+OK   A/ch17 verbatim x1  | found 1
+OK   A/frontier edge name present  | found 18
+--- Part B: finite-matrix Jordan identities ---
+OK   B/[J,J] = (1/4) ad_C  | max residual 2.037e-16
+OK   B/[J,ad] = (1/2)(L_C+R_C)  | max residual 4.405e-16
+OK   B/[ad,ad] = ad_C  | max residual 8.044e-16
+OK   B/CTRL1 coefficient 1/8 fires  | residual 3.295e-01
+OK   B/CTRL2 first slot L_mu fires  | residual 7.140e-01
+OK   B/CTRL3 wrong C fires  | residual 3.223e-03
+--- Part C: symbolic Moyal identities (Weyl-map convention) ---
+OK   C1 [x,G]_star = i theta d_y G (exact)
+OK   C2a odd (theta^1) term of Jordan combination vanishes
+OK   C2b even (theta^2) term = -(1/8) TT (dd f)(dd phi)
+OK   C2c odd (theta^3) term of Jordan combination vanishes
+OK   C3 (J-M)_f = -(1/8) TT (dd f)(dd phi) exact for deg f <= 3
+OK   C4a [sigma,f]_star = i theta ds df exact for deg sigma <= 2
+OK   C4b CTRL deg 3: third-order term nonzero  | theta^3 coeff = I*Derivative(f(x, y), x, (y, 2))/4
+--- Part D: first-order geometry on grids ---
+OK   D1 slice graph residual O(eps^2), generic profile  | max resid 5.420e-03 7.086e-04 8.963e-05; ratios 7.65 7.91
+OK   D1 slice graph residual O(eps^2), gauge-shifted profile b = A - dG  | max resid 4.863e-02 7.286e-03 9.618e-04; ratios 6.67 7.58
+OK   D1/CTRL wrong prediction 2 eps b_1 does not converge at O(eps^2)  | max |resid|/eps = 1.131
+OK   D2a dressed-cut difference supported in boundary layer dist <= eps|zeta|  | max dist 0.050000 <= 0.050000
+OK   D2a/CTRL layer scales with eps (eps/2 run)  | max dist 0.025000 <= 0.025000
+OK   D2b transport formula d/d eps <phi,1_{R_eps}psi>|_0 = -int (zeta.n) phi psi  | formula 0.284743; fd(N=1001) 0.284742 (res 8.79e-07); fd(N=2001) 0.284742 (res 1.10e-06); fd resolution stability 2.21e-07
+--- Part E: item-227 E1 control and graph-lift transport ---
+OK   E1a O orthogonal (scipy expm of antisymmetric)  | ||O^T O - I|| = 8.26e-16
+OK   E1b Dirichlet Laplacian positive definite  | min eig 0.0091
+OK   E1c O^T C_0 O = diag(M^{-1/2}, M^{1/2}), M = O^T Delta O (item 227 E1)  | relative residual 1.82e-14
+OK   E1d/CTRL non-orthogonal O fires  | relative residual 5.14e-03
+OK   E1e/CTRL wrong block diag(M^{-1}, M) fires  | relative residual 6.58e+00
+OK   E2a <u,v>_Sigma = <u,v>_Pi + eps int eta d_2(uv)|_Pi + O(eps^2)  | resid 1.790e-01 4.483e-02 1.115e-02; ratio 4.02
+OK   E2b/CTRL omitted induced density scales as eps^1, not eps^2  | |resid|/eps at 0.1 and 0.05: 0.086, 0.043
+OK   E2c lifted form = constant-block form on density-rescaled data (exact)  | diff 0.00e+00
+--- Part A2: verbatim passages imported by the round-2 corrections ---
+PIN appH     sha256=21f9e9562a6068368bf5aae228d3f5394356c1634b52a67d861bd0d1a3e70083 size=1811292
+PIN ch03     sha256=53b0678322551af31232b8bca5878bb31f2266d7d16920f401b71eb99da254cc size=38966
+PIN ch06     sha256=76319b1dae5402cdeb81ddd59b585feaf55b06b740042007044ba18aa6f4d34a size=26809
+OK   A2/appH verbatim  | found 1
+OK   A2/ch03 verbatim  | found 1
+OK   A2/appH verbatim  | found 1
+OK   A2/appH verbatim  | found 1
+OK   A2/appH verbatim  | found 1
+OK   A2/appH verbatim  | found 1
+OK   A2/appH verbatim  | found 1
+OK   A2/appH verbatim  | found 1
+OK   A2/appH verbatim  | found 1
+OK   A2/appH verbatim  | found 1
+OK   A2/appH verbatim  | found 1
+OK   A2/appH verbatim  | found 1
+OK   A2/appH verbatim  | found 1
+OK   A2/ch06 verbatim  | found 1
+OK   A2/appH verbatim  | found 1
+OK   A2/ch06 carries no Pf or trace-density record  | Pf count 0
+--- Part F1: dressed commutator [J'_mu, ad^X_1] (review F1) ---
+OK   F1a mu=1: [J'_mu,ad^X_1] = -i theta^{ab}(d_a sigma^1)(d_b sigma^mu)
+OK   F1a mu=2: [J'_mu,ad^X_1] = -i theta^{ab}(d_a sigma^1)(d_b sigma^mu)
+OK   F1a mu=3: [J'_mu,ad^X_1] = -i theta^{ab}(d_a sigma^1)(d_b sigma^mu)
+OK   F1a mu=4: [J'_mu,ad^X_1] = -i theta^{ab}(d_a sigma^1)(d_b sigma^mu)
+OK   F1b mu=1: commutator vanishes identically (antisymmetry of theta_0)
+OK   F1c eps=0 limit = -i theta_0^{1 mu} (constant block i Theta^{mu 1})  | mu=1: 0, mu=2: -I*theta1, mu=3: 0, mu=4: 0
+OK   F1d mu=3,4: O(eps) coefficient = -i(theta_1 d_2 c^3 - theta_2 d_4 c^1) and -i(theta_1 d_2 c^4 + theta_2 d_3 c^1)
+OK   F1e/CTRL the removed claim (commutator zero) fires for mu=3,4  | |[J'_mu,ad^X_1]| at the sample point: mu=3 1.153e-02, mu=4 8.032e-03
+OK   F1f/CTRL constant block (c=0): the O(eps) coefficients vanish  | mu=3 0, mu=4 0
+--- Part F3: the regularity hypothesis (review F3) ---
+OK   F3a difference set inside the GLOBAL layer dist <= eps ||zeta||_inf  | max dist 1.2901 <= eps*sup 1.9940 (sup 199.4)
+OK   F3a/CTRL a collar-restricted sup bound is violated  | max dist 1.2901 > eps*sup_collar 0.0100 (collar sup 1.000)
+OK   F3a pointwise containment d(y) <= eps|zeta(y)| on the difference set  | max(d - eps|zeta|) -1.263e-05
+OK   F3b/CTRL C^inf profile with finite sup norm: the zero set of sigma^2 = y2 - eps b_1 is multi-valued over Pi at eps = 0.01  | sign changes per y1: [10, 10, 10]; sup|b_1| 2028.0, sup|d_2 b_1| 4680.0, eps*sup|d_2 b_1| 46.8
+OK   F3b the profile is C^inf with finite sup norm (the hypothesis F3 called weakest is satisfied, yet the graph claim fails)  | sup|b_1| 2028.0 < 1e4
+--- Part F6: what sets the D2b residual (review F6) ---
+OK   F6 the D2b residual splits into an O(h^2) truncation part (ratio ~9 per tripling of h) and a grid-quadrature floor  | fd 0.28474069 0.28474183 0.28474196; gaps 1.14e-06 -> 1.30e-07 (ratio 8.8); residuals 2.24e-06 1.10e-06 9.70e-07; C 1.428e-01; truncation at h=1e-3 1.43e-07; quadrature floor 9.57e-07; formula 0.284743
+--- Part F7: transport with the Jacobian for a variable profile ---
+OK   F7a d/deps[w(u-eps zeta) det(I+eps grad zeta)^-1]|_0 = -div(zeta w)
+OK   F7a/CTRL the transport-only term -zeta.grad w is not the whole story  | difference -(Derivative(z1(y1, y2), y1) + Derivative(z2(y1, y2), y2))*w(y1, y2); concrete value 0.3654 at the sample point
+OK   F7b variable-profile transport with the exact Jacobian (tr A = 0.5 != 0)  | formula -0.550573; fd(inv) -0.550570 (res 3.04e-06)
+OK   F7b/CTRL omitting the Jacobian fires  | fd(none) 0.387049 (res 9.38e-01)
+OK   F7b/CTRL inverting the Jacobian sign fires  | fd(sign) 1.324673 (res 1.88e+00)
+--- summary: 86 checks, 0 failures ---

@@ -1,0 +1,848 @@
+# -*- coding: utf-8 -*-
+"""
+verify_326_r2.py -- package 326-a-darboux-lift-relaxation, round 2.
+
+Round 2 responds to review-r1 (ACCEPT WITH REQUIRED REVISIONS).  The
+mathematical content of round 1 is unchanged; the changes are:
+
+  M2  B4b REBUILT so it can fail.  The round-1 version differentiated a
+      bare Symbol (identically zero) and compared an expression with
+      itself.  The rebuilt control asserts that the claimed orbit-shift
+      formula -i eps theta_0^{ab} theta_0^{mu c} (d_a d_c lam) d_b
+      (i) evaluates to 0 for constant lam and (ii) is a NONZERO operator
+      for a lam with Hessian picked by the gauge index (lam = y2*y4,
+      d_1 d_3 lam = 1, mu = 2), and agrees there with the shift
+      D^{G+lam} - D^G computed directly from the symbol definitions.
+  M1  B2b/B2c NEW: div V^(mu) = 0 for the dressed derivative's own
+      coefficient V^(mu)_beta = theta_0^{alpha beta} theta_0^{mu nu}
+      d_alpha b_nu, for all four mu (the identity the corrected payload
+      now records), with a control showing a generic coefficient matrix
+      does not vanish (the Hessian-symmetry mechanism is what kills it).
+  m1  D1g/D1h NEW: the projection case the dressed centre statement
+      needs, range(D) not contained in V (H = R^9, dim V = 5, rank D =
+      3): centre momenta = P_V(range D) exactly, dim centre = rank D,
+      both controls fire.  The D1a label is corrected to
+      "commutant nontrivial" (in the round-1 model range(D) subset V, so
+      the projection there is the identity).
+  M3  Part A gains two verbatim pins of the two manuscript records the
+      stale-passages note now enumerates: appH "a first-order
+      construction of a commuting dressing of the Jordan" (L9961) and
+      ch06 "selection-based first-order construction" (L169).
+
+Everything else (Part A pins, Part B orbit laws, Part C Moyal, Part D
+centre/adjoint/transport, Part E selection audit) is as in round 1.
+
+Problem A, route (b), Missing-step sub-problem 1, frontier edge
+A.route-b.constant-block-restriction-lift (rank_post335 = 1, attempted-partial).
+
+Conventions: Euclidean, constant block theta_0^{12}=th1, theta_0^{34}=th2;
+theta_0 antisymmetric. sigma^mu = y^mu + eps (theta_0 b)^mu; b = A - dG.
+D^G_mu f = i theta_0^{ab} (d_a sigma^mu)(d_b f)   [corpus appH L2290 form].
+
+Every check prints a line; controls are marked /CTRL and MUST fire.
+Run:  python -I -B proposals/326-a-darboux-lift-relaxation/verify_326_r2.py
+Exit 0 iff 0 failures.  Output is deterministic (fixed seeds).
+"""
+import hashlib
+import os
+import sys
+
+import numpy as np
+import sympy as sp
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+RESULTS = []
+
+
+def report(name, ok, detail=""):
+    RESULTS.append((name, bool(ok)))
+    print("%-76s %s  %s" % (name, "PASS" if ok else "FAIL", detail))
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+# ---------------------------------------------------------------- Part A
+def part_A():
+    print("--- Part A: live pins and verbatim corpus records ---")
+    pins = {
+        "chapters/appH-microscopic-proofs.tex":
+            "efdfe5ba1fb98698c65b4996c0653b25c4dec29988c7b48f6d515c203ffa65d4",
+        "chapters/ch06-entanglement-equilibrium.tex":
+            "76319b1dae5402cdeb81ddd59b585feaf55b06b740042007044ba18aa6f4d34a",
+        "chapters/ch17-agenda.tex":
+            "d21372c7cf796f05a6e8a86c01789332a26bbff1d603347e4444a07fe31f1ab6",
+    }
+    for rel, want in pins.items():
+        got = sha256(os.path.join(ROOT, rel))
+        report("A/pin %s" % os.path.basename(rel), got == want,
+               "sha256 %s" % got[:16])
+
+    appH = open(os.path.join(ROOT, "chapters",
+                             "appH-microscopic-proofs.tex"), "rb").read()
+    ch06 = open(os.path.join(ROOT, "chapters",
+                             "ch06-entanglement-equilibrium.tex"), "rb").read()
+
+    passages = [
+        ("appH", appH, b"the second giving the Darboux tuples near \\(x\\)"),
+        ("appH", appH,
+         b"For square-integrable \\(A\\) and \\(\\partial G\\) its minimiser is unique"),
+        ("appH", appH,
+         b"so to first order \\(Y-X\\) depends on \\(A\\) only through \\(F\\), hence only on"),
+        ("appH", appH,
+         b"exactly for \\(\\sigma^\\mu\\) of degree at most \\(2\\)"),
+        ("appH", appH,
+         b"A linearised gauge transformation \\(\\delta a^\\mu=\\mathrm i[X^\\mu,u]\\)"),
+        ("appH", appH,
+         b"To first order the symbol of \\(X\\) in the Weyl calculus of "
+         b"\\(e^{\\mathrm i\\epsilon G}xe^{-\\mathrm i\\epsilon G}\\) is "
+         b"\\(y+\\epsilon\\,\\theta_0(A-\\partial G)\\)"),
+        ("appH", appH, b"moves the slice \\(x^2=0\\) of the tuple to such a graph"),
+        ("appH", appH,
+         b"Its centre is generated by the momenta smeared in the closure of "
+         b"the projection of that range onto \\(V\\)."),
+        ("appH", appH,
+         b"the normal electric flux through \\(\\partial R\\): the electric centre "
+         b"named in Section~\\ref{sec:status-B}"),
+        ("appH", appH,
+         b"It moves each element \\(E(1_R\\partial\\psi)\\) of the centre to "
+         b"\\(E(O_\\epsilon1_R\\partial\\psi)\\): the centre is carried along, "
+         b"not fixed."),
+        ("appH", appH,
+         b"\\(\\mathrm{ad}_\\mu\\) with \\(\\mathrm i\\Theta^{\\mu\\nu}\\partial_\\nu\\)"),
+        ("appH", appH,
+         b"The positive-definite form \\(h\\) and the selection by \\(S_h\\) are inputs."),
+        ("appH", appH,
+         b"Since \\(S_{ch}=cS_h\\) for \\(c>0\\), the selection depends on \\(h\\) "
+         b"only up to a positive factor"),
+        ("appH", appH,
+         b"For coordinate matrices within Hilbert--Schmidt distance of a Darboux"),
+        ("appH", appH,
+         b"with the positive-definite form \\(h\\) and its selection taken as"),
+        ("appH", appH, b"and is carried along as at the constant block"),
+        # M3 records (round 2): the two manuscript passages the
+        # stale-passages note enumerates.
+        ("appH", appH,
+         b"a first-order construction of a commuting dressing of the Jordan"),
+        ("ch06", ch06,
+         b"Section~\\ref{sec:status-A} records, under a selection taken as an"),
+        ("ch06", ch06, b"selection-based first-order construction"),
+    ]
+    for tag, blob, pat in passages:
+        n = blob.count(pat)
+        report("A/verbatim %s: %r" % (tag, pat[:46]), n == 1, "found %d" % n)
+
+    anchor = (b"\\paragraph{Missing step.}\r\n"
+              b"Either route of the Problem~A item of Section~"
+              b"\\ref{sec:ch17-done}:")
+    n_anchor = appH.count(anchor)
+    n_stem = appH.count(b"\\paragraph{Missing step.}")
+    report("A/anchor two-line occurs once", n_anchor == 1, "found %d" % n_anchor)
+    report("A/CTRL one-line stem occurs 9 times (control)", n_stem == 9,
+           "found %d" % n_stem)
+
+
+# ---------------------------------------------------------------- Part B
+def part_B():
+    print("--- Part B: orbit-covariance identities (selection removed) ---")
+    th1, th2 = sp.symbols("th1 th2", nonzero=True)
+    T = sp.zeros(4, 4)
+    T[0, 1] = th1; T[1, 0] = -th1
+    T[2, 3] = th2; T[3, 2] = -th2
+    y = sp.symbols("y1:5", real=True)
+    lam = sp.Function("lam")(*y)
+    bG = [sp.Function(("bG%d" % i))(*y) for i in range(4)]
+    eps = sp.symbols("eps", positive=True)
+    I = sp.I
+
+    def th0(M, i, j):
+        return T[i, j]
+
+    # B1a: the IFT condition is NOT orbit-invariant. The dressed slice
+    # coordinate is sigma^G_2 = y_2 + eps (theta_0 bG)_2; under G -> G+lam it
+    # becomes sigma^G_2 - eps (theta_0 dlam)_2. Its y_2-derivative (the IFT
+    # nondegeneracy) changes by -eps d_2 (theta_0 dlam)_2 = eps th1 d_0 d_1 lam
+    # (only the 12-block contributes: row 2 of theta_0 has a single nonzero
+    # entry theta_0^{21} = -th1). This is O(eps) and generically nonzero: the
+    # slice MOVES (B5 law), and the nondegeneracy 1 + O(eps) != 0 is an open
+    # condition preserved under the shift for small eps (B1b).
+    sigma2_G = y[1] + eps * sum(T[1, a] * bG[a] for a in range(4))
+    sigma2_Gl = sigma2_G - eps * sum(T[1, a] * sp.diff(lam, y[a])
+                                     for a in range(4))
+    ift_corr = sp.simplify(sp.diff(sigma2_Gl, y[1]) - sp.diff(sigma2_G, y[1]))
+    claimed = eps * th1 * sp.diff(lam, y[0], y[1])
+    report("B1a IFT-condition orbit correction = eps th1 d_0 d_1 lam "
+           "(O(eps), generically nonzero)",
+           sp.simplify(ift_corr - claimed) == 0 and claimed != 0,
+           "-> %s" % ift_corr)
+
+    # B2: div(theta_0 d lam) = theta_0^{ab} d_a d_b lam = 0.
+    e2 = sum(T[a, b] * sp.diff(lam, y[a], y[b])
+             for a in range(4) for b in range(4))
+    report("B2 div(theta_0 d lam) = 0 (relabelled Jacobian orbit-invariant)",
+           sp.simplify(e2) == 0, "-> %s" % sp.simplify(e2))
+
+    # B2b (round 2, review-r1 M1): div V^(mu) = 0 for the dressed
+    # derivative's own coefficient.  From sigma^mu = y^mu + eps (theta_0
+    # b)^mu:  D^G_mu = i theta_0^{mu b} d_b + i eps V^(mu)_beta d_b,
+    # V^(mu)_beta = theta_0^{alpha beta} theta_0^{mu nu} d_alpha b_nu
+    # (the payload's definition of V).  Then
+    #   div V^(mu) = theta_0^{mu nu} theta_0^{alpha beta} d_al d_be b_nu = 0
+    # for all four mu, by the antisymmetry of theta_0^{alpha beta}
+    # against the symmetric Hessian -- the B2 mechanism.  This is the
+    # identity the corrected payload records ("whose second term
+    # vanishes here").
+    divVm = []
+    for mu in range(4):
+        dv = sum(T[al, be] * T[mu, nu] * sp.diff(bG[nu], y[al], y[be])
+                 for al in range(4) for be in range(4) for nu in range(4))
+        divVm.append(sp.simplify(dv))
+    report("B2b div V^(mu) = 0 for the dressed coefficient, all four mu "
+           "(payload M1 correction)",
+           all(d == 0 for d in divVm), "-> %s" % [str(d) for d in divVm])
+
+    # B2c/CTRL: with a generic (non-Hessian) coefficient matrix the
+    # contraction theta_0^{al be} M_{al be} does NOT vanish -- the
+    # vanishing in B2b is the Hessian-symmetry mechanism, not a trivial
+    # contraction identity.
+    Mg = [[sp.Function(("Mg%d%d" % (al, be)))(*y) for be in range(4)]
+          for al in range(4)]
+    ctrl = sum(T[al, be] * Mg[al][be] for al in range(4) for be in range(4))
+    report("B2c/CTRL generic coefficient matrix: contraction != 0 (fires)",
+           sp.simplify(ctrl) != 0, "-> %s" % sp.simplify(ctrl))
+
+    # B3: div(theta_0 (A - dG)) = theta_0^{ab} d_a A_b = (1/2) theta_0 F.
+    A = [sp.Function(("A%d" % i))(*y) for i in range(4)]
+    Gf = sp.Function("G")(*y)
+    lhs = sum(T[a, b] * (sp.diff(A[a], y[b]) - sp.diff(Gf, y[a], y[b]))
+              for a in range(4) for b in range(4))
+    F = [[sp.diff(A[a], y[b]) - sp.diff(A[b], y[a]) for b in range(4)]
+         for a in range(4)]
+    rhs = sp.Rational(1, 2) * sum(T[a, b] * F[a][b]
+                                  for a in range(4) for b in range(4))
+    report("B3 div(theta_0 (A-dG)) = (1/2) theta_0 F  (density canonical, orbit-free)",
+           sp.simplify(lhs - rhs) == 0, "-> %s" % sp.simplify(lhs - rhs))
+
+    # B3b/CTRL: dropping the 1/2 fires.
+    report("B3b/CTRL dropping the factor 1/2 fires",
+           sp.simplify(lhs - 2 * rhs) != 0,
+           "-> %s" % sp.simplify(lhs - 2 * rhs))
+
+    # B4: dressed gauge derivative shift, computed from the symbol definitions.
+    # sigma^G_mu = y_mu + eps (theta_0 bG)_mu ; sigma^{G+lam}_mu = sigma^G_mu
+    #   - eps (theta_0 d lam)_mu.   D_mu f = i theta_0^{ab} (d_a sigma^mu)(d_b f).
+    ffun = sp.Function("f")(*y)
+    mu = 2
+    dsigG = [sp.diff(y[mu] + eps * sum(T[mu, c] * bG[c] for c in range(4)), y[a])
+             for a in range(4)]
+    dsGl = [dsigG[a]
+            - eps * sp.diff(sum(T[mu, c] * sp.diff(lam, y[c]) for c in range(4)),
+                            y[a])
+            for a in range(4)]
+    DGl = sum(I * sum(T[a, b] * dsGl[a] * sp.diff(ffun, y[b])
+                      for b in range(4)) for a in range(4))
+    DG0 = sum(I * sum(T[a, b] * dsigG[a] * sp.diff(ffun, y[b])
+                      for b in range(4)) for a in range(4))
+    # claimed shift: -i eps theta_0^{ab} theta_0^{mu c} (d_a d_c lam) d_b f
+    claimed = sum(-I * eps * T[a, b] * T[mu, c]
+                  * sp.diff(lam, y[a], y[c]) * sp.diff(ffun, y[b])
+                  for a in range(4) for b in range(4) for c in range(4))
+    report("B4 D^{G+lam}_mu - D^G_mu = -i eps theta_0 th_0 (dd lam) d  (2nd order)",
+           sp.simplify((DGl - DG0) - claimed) == 0,
+           "-> %s" % sp.simplify((DGl - DG0) - claimed))
+
+    # B4b/CTRL (round-2 rebuild; review-r1 M2).  The round-1 version
+    # differentiated a bare Symbol and compared an expression with itself
+    # (vacuous).  The claimed shift formula must have teeth:
+    #   (i)  constant lam: the formula's second-derivative factor
+    #        vanishes, so the formula evaluates to 0;
+    #   (ii) lam with Hessian picked by the gauge index (lam = y2*y4, so
+    #        d_1 d_3 lam = 1 and T[mu=2, c] selects c = 3): the formula
+    #        is a NONZERO operator and agrees with the shift
+    #        D^{G+lam} - D^G computed directly from the symbol
+    #        definitions.  A structurally wrong formula (wrong
+    #        contraction, missing d_b f, first derivatives of lam) fails
+    #        (ii).
+    lam2 = y[1] * y[3]
+    dsig2 = [sp.diff(y[mu] + eps * sum(T[mu, c] * bG[c] for c in range(4)),
+                     y[a]) for a in range(4)]
+    dsGl2 = [dsig2[a]
+             - eps * sp.diff(sum(T[mu, c] * sp.diff(lam2, y[c])
+                                 for c in range(4)), y[a])
+             for a in range(4)]
+    DGl2 = sum(I * sum(T[a, b] * dsGl2[a] * sp.diff(ffun, y[b])
+                       for b in range(4)) for a in range(4))
+    DG02 = sum(I * sum(T[a, b] * dsig2[a] * sp.diff(ffun, y[b])
+                       for b in range(4)) for a in range(4))
+    shift2 = sp.expand(DGl2 - DG02)
+    claimed2 = sp.expand(sum(-I * eps * T[a, b] * T[mu, c]
+                             * sp.diff(lam2, y[a], y[c]) * sp.diff(ffun, y[b])
+                             for a in range(4) for b in range(4)
+                             for c in range(4)))
+    ok_nz = claimed2 != 0
+    ok_agree = sp.simplify(shift2 - claimed2) == 0
+    lamc = sp.Symbol("lc")
+    claimed_c = sp.expand(sum(-I * eps * T[a, b] * T[mu, c]
+                              * sp.diff(lamc, y[a], y[c]) * sp.diff(ffun, y[b])
+                              for a in range(4) for b in range(4)
+                              for c in range(4)))
+    ok_c = sp.simplify(claimed_c) == 0
+    report("B4b/CTRL shift formula: 0 for constant lam; nonzero and equal "
+           "to the direct shift for dd lam != 0",
+           ok_c and ok_nz and ok_agree,
+           "const -> %s; dd-lam formula %s; agree %s"
+           % (claimed_c, claimed2, ok_agree))
+
+    # ---- numerical: B5 slice height shift, B6 cut layer ----
+    rng = np.random.default_rng(3261)
+    th1_v, th2_v = 0.8, 0.5
+    Tnp = np.array([[0, th1_v, 0, 0], [-th1_v, 0, 0, 0],
+                    [0, 0, 0, th2_v], [0, 0, -th2_v, 0]], dtype=float)
+
+    # Profile with y2 coupling in the slice component so that the O(eps^2)
+    # correction to the height-shift law is exercised (a profile with no
+    # y2-dependence in (theta_0 b)_2 makes the law exact to machine
+    # precision and the ratio test vacuous).
+    def bGfun(yv):
+        y1, y2, y3, y4 = yv
+        return np.array([np.sin(0.7 * y1) * np.cos(0.5 * y3)
+                         + 0.3 * np.sin(0.5 * y2),
+                         0.3 * np.cos(0.9 * y4),
+                         np.cos(0.4 * y2) * np.sin(0.6 * y1),
+                         0.2 * np.sin(0.5 * y3 + y4)])
+
+    # lam = sin(0.6 y1 + 0.5 y2) sin(0.4 y3): d_0 d_1 lam != 0 so the
+    # IFT correction (B1a) and the O(eps^2) height deviation are nonzero.
+    def dlamfun(yv):
+        y1, y2, y3 = yv[0], yv[1], yv[2]
+        return np.array([0.6 * np.cos(0.6 * y1 + 0.5 * y2) * np.sin(0.4 * y3),
+                         0.5 * np.cos(0.6 * y1 + 0.5 * y2) * np.sin(0.4 * y3),
+                         0.4 * np.sin(0.6 * y1 + 0.5 * y2) * np.cos(0.4 * y3),
+                         0.0])
+
+    def b_of(yv, mode):
+        # mode 0: b = bG ; mode 1: b = bG - dlam  (orbit point G+lam)
+        return bGfun(yv) - (dlamfun(yv) if mode == 1 else 0.0)
+
+    def solve_height(eps_, mode, y13):
+        y2 = 0.0
+        for _ in range(80):
+            yv = np.array([y13[0], y2, y13[1], y13[2]])
+            f = yv[1] + eps_ * (Tnp @ b_of(yv, mode))[1]
+            h = 1e-7
+            yvp = yv.copy(); yvp[1] += h
+            df = 1 + eps_ * ((Tnp @ b_of(yvp, mode))[1]
+                             - (Tnp @ b_of(yv, mode))[1]) / h
+            y2n = y2 - f / df
+            if abs(y2n - y2) < 1e-15:
+                y2 = y2n
+                break
+            y2 = y2n
+        return y2
+
+    devs = {}
+    for eps_ in (0.02, 0.01):
+        max_res = 0.0
+        max_dev = 0.0
+        for _ in range(60):
+            y13 = rng.uniform(-1.5, 1.5, size=3)
+            hG = solve_height(eps_, 0, y13)
+            hGl = solve_height(eps_, 1, y13)
+            yv = np.array([y13[0], hG, y13[1], y13[2]])
+            pred = eps_ * (Tnp @ dlamfun(yv))[1]
+            yv2 = np.array([y13[0], hGl, y13[1], y13[2]])
+            max_res = max(max_res,
+                          abs(yv2[1] + eps_ * (Tnp @ b_of(yv2, 1))[1]))
+            max_dev = max(max_dev, abs((hGl - hG) - pred))
+        devs[eps_] = (max_res, max_dev)
+    report("B5 slice graph equation residual < 1e-12 at both eps",
+           all(devs[e][0] < 1e-12 for e in devs),
+           "max res %.2e / %.2e" % (devs[0.02][0], devs[0.01][0]))
+    ratio = devs[0.02][1] / max(devs[0.01][1], 1e-300)
+    report("B5 height shift h_{G+lam}-h_G = eps (th0 dlam)_2 + O(eps^2) "
+           "(dev ratio ~ 4)",
+           2.0 < ratio < 8.0 and devs[0.02][1] < 5e-3,
+           "dev %.2e / %.2e, ratio %.2f"
+           % (devs[0.02][1], devs[0.01][1], ratio))
+
+    # B1b: openness of the IFT nondegeneracy under the orbit shift. For the
+    # profile above, 1 + eps d_2 (theta_0 b_{G+lam})_2 stays in [0.99, 1.01]
+    # on a grid at eps = 0.02, for both orbit points: the slice ingredient
+    # applies at every orbit point in the regime (hypothesis stability).
+    min_mod = 1e9
+    eps_o = 0.02
+    for _ in range(4000):
+        yv = rng.uniform(-1.5, 1.5, size=4)
+        for mode in (0, 1):
+            h = 1e-7
+            yvp = yv.copy(); yvp[1] += h
+            yvm = yv.copy(); yvm[1] -= h
+            d2b = ((Tnp @ b_of(yvp, mode))[1]
+                   - (Tnp @ b_of(yvm, mode))[1]) / (2 * h)
+            min_mod = min(min_mod, abs(1.0 + eps_o * d2b))
+    report("B1b/OPEN IFT nondegeneracy |1 + eps d_2 (th0 b_{G+lam})_2| > 0.9 "
+           "on grid, both orbit points",
+           min_mod > 0.9, "min %.4f" % min_mod)
+
+    # B6: cut relabelling symmetric difference inside the layer.
+    # sigma_{G+lam}(y) - sigma_G(y) = -eps (theta_0 dlam)(y): a vector of
+    # length eps ||theta_0 dlam(y)||_2. If the two indicators differ, the
+    # point's sigma_G lies within that distance of \partial R, i.e.
+    # d = | ||sigma_G|| - 1 | < eps ||theta_0 dlam(y)||_2 (strict; the
+    # pointwise layer width, sharper than the uniform eps ||theta_0 dlam||_inf).
+    def bvec_all(Y):
+        y1, y2, y3, y4 = Y[:, 0], Y[:, 1], Y[:, 2], Y[:, 3]
+        return np.column_stack([
+            np.sin(0.7 * y1) * np.cos(0.5 * y3) + 0.3 * np.sin(0.5 * y2),
+            0.3 * np.cos(0.9 * y4),
+            np.cos(0.4 * y2) * np.sin(0.6 * y1),
+            0.2 * np.sin(0.5 * y3 + y4)])
+
+    def dlam_all(Y):
+        y1, y2, y3 = Y[:, 0], Y[:, 1], Y[:, 2]
+        return np.column_stack([
+            0.6 * np.cos(0.6 * y1 + 0.5 * y2) * np.sin(0.4 * y3),
+            0.5 * np.cos(0.6 * y1 + 0.5 * y2) * np.sin(0.4 * y3),
+            0.4 * np.sin(0.6 * y1 + 0.5 * y2) * np.cos(0.4 * y3),
+            np.zeros_like(y1)])
+
+    eps_ = 0.02
+    Y = rng.uniform(-1.6, 1.6, size=(300000, 4))
+    sG = Y + eps_ * (bvec_all(Y) @ Tnp.T)
+    disp = eps_ * (dlam_all(Y) @ Tnp.T)          # sigma_G - sigma_{G+lam}
+    sGl = sG - disp
+    nG = np.sum(sG ** 2, axis=1)
+    nGl = np.sum(sGl ** 2, axis=1)
+    cross = ((nG < 1.0) != (nGl < 1.0))
+    n_chk = int(np.count_nonzero(cross))
+    d = np.abs(np.sqrt(nG[cross]) - 1.0)
+    lw = np.linalg.norm(disp[cross], axis=1)
+    out_layer = int(np.count_nonzero(d > lw + 1e-12))
+    max_ratio = float(np.max(d / lw)) if n_chk else 0.0
+    report("B6 cut symmetric difference inside the eps||th0 dlam|| layer "
+           "(pointwise containment)",
+           out_layer == 0 and n_chk > 40,
+           "%d crossings of 300000, max d/layer-width %.3f"
+           % (n_chk, max_ratio))
+
+
+# ---------------------------------------------------------------- Part C
+def moyal_star(sig, f, th, ndim_terms=6):
+    """Moyal product sig star f in 2D, theta^{12}=th, series to th^{ndim_terms}."""
+    x1, x2 = sp.symbols("x1 x2", real=True)
+    X1, X2, Y1, Y2 = sp.symbols("X1 X2 Y1 Y2", real=True)
+    sg = sig.subs({x1: X1, x2: X2})
+    ff = f.subs({x1: Y1, x2: Y2})
+    prod = sg * ff
+    out = prod.subs({X1: x1, X2: x2, Y1: x1, Y2: x2})
+    fac = sp.Integer(1)
+    for n in range(1, ndim_terms + 1):
+        prod = sp.diff(prod, X1, Y2) - sp.diff(prod, X2, Y1)
+        fac = sp.expand(fac * sp.I * th / 2 / n)
+        out = sp.expand(out + fac *
+                        prod.subs({X1: x1, X2: x2, Y1: x1, Y2: x2}))
+    return sp.expand(out)
+
+
+def part_C():
+    print("--- Part C: dressed gauge derivative and Moyal exactness ---")
+    x1, x2 = sp.symbols("x1 x2", real=True)
+    th = sp.symbols("th", nonzero=True)
+
+    def comm(sig, f):
+        return sp.expand(moyal_star(sig, f, th) - moyal_star(f, sig, th))
+
+    def poisson(sig, f):
+        return sp.I * th * (sp.diff(sig, x1) * sp.diff(f, x2)
+                            - sp.diff(sig, x2) * sp.diff(f, x1))
+
+    # C1: exactness for deg sigma <= 2, general cubic f.
+    sig2 = x1 ** 2 + sp.Rational(1, 2) * x1 * x2 + x2 ** 2 + 3 * x1 - x2 + 7
+    fcub = x1 ** 3 + x1 ** 2 * x2 + x2 ** 3 + x1 * x2 + x1 + x2 + 1
+    r1 = sp.simplify(comm(sig2, fcub) - poisson(sig2, fcub))
+    report("C1 Moyal commutator = i th (d sigma)(d f) exactly, deg sigma <= 2",
+           r1 == 0, "residual %s" % r1)
+
+    # C1b/CTRL: deg-3 sigma fires.
+    sig3 = x1 ** 3 + x2
+    r3 = sp.simplify(comm(sig3, fcub) - poisson(sig3, fcub))
+    report("C1b/CTRL deg-3 sigma: exactness fails", r3 != 0,
+           "residual %s" % sp.expand(r3))
+
+    # C2: first-order expansion of the dressed derivative.
+    # sigma^mu = y^mu + eps (theta_0 b)^mu  =>
+    # D^G_mu f = i theta_0^{ab} (d_a sigma^mu)(d_b f)
+    #          = i theta_0^{mu b} d_b f + i eps theta_0^{ab} (d_a (theta_0 b)^mu) d_b f
+    #          + O(Moyal remainder, second order in derivatives)
+    eps_v = 0.03
+    th1_v, th2_v = 0.8, 0.5
+    Tnp = np.array([[0, th1_v, 0, 0], [-th1_v, 0, 0, 0],
+                    [0, 0, 0, th2_v], [0, 0, -th2_v, 0]], dtype=float)
+
+    def bvec(yv):
+        y1, y2, y3, y4 = yv
+        return np.array([np.sin(0.7 * y1) * np.cos(0.5 * y3),
+                         0.3 * np.cos(0.9 * y4),
+                         np.cos(0.4 * y2) * np.sin(0.6 * y1),
+                         0.2 * np.sin(0.5 * y3 + y4)])
+
+    yv = np.array([0.3, -0.2, 0.7, 0.1])
+    h = 1e-6
+    dsig = np.zeros((4, 4))   # dsig[a, mu] = d_a sigma^mu
+    for a in range(4):
+        ypp = yv.copy(); ypp[a] += h
+        ymm = yv.copy(); ymm[a] -= h
+        sp_ = ypp + eps_v * (Tnp @ bvec(ypp))   # sigma^mu(ypp)
+        sm_ = ymm + eps_v * (Tnp @ bvec(ymm))   # sigma^mu(ymm)
+        dsig[a, :] = (sp_ - sm_) / (2 * h)   # = delta^mu_a + eps d_a (th0 b)^mu
+    k = np.array([0.9, -0.4, 0.6, 0.2])
+    gradf = 1j * k * np.exp(1j * k @ yv)
+    mu = 1
+    D_full = 1j * sum(Tnp[a, b] * dsig[a, mu] * gradf[b]
+                      for a in range(4) for b in range(4))
+    D_const = 1j * sum(Tnp[mu, b] * (1j * k[b]) * np.exp(1j * k @ yv)
+                       for b in range(4))
+    db = np.zeros((4, 4))
+    for a in range(4):
+        ypp = yv.copy(); ypp[a] += h
+        ymm = yv.copy(); ymm[a] -= h
+        db[:, a] = (bvec(ypp) - bvec(ymm)) / (2 * h)
+    # correction = i eps theta_0^{ab} d_a (theta_0 b)^mu d_b f
+    #            = i eps theta_0^{ab} theta_0^{mu v} (d_a b_v)(d_b f),
+    # with db[v, a] = d_a b_v.  The einsum contracts the SECOND theta_0 on
+    # the mu index (the gauge-component slot), not on a free derivative
+    # index; mu is kept FREE in the output and then selected (an earlier
+    # version let einsum sum over mu, which is wrong).
+    D_corr = 1j * eps_v * np.einsum('ab,mv,va,b->m',
+                                    Tnp, Tnp, db, gradf)[mu]
+    report("C2 D^G_mu = const + eps-correction (numerical, eps=%.2f)" % eps_v,
+           abs(D_full - (D_const + D_corr)) < 1e-6 * max(1, abs(D_full)),
+           "|D_full-(const+corr)| %.2e" % abs(D_full - (D_const + D_corr)))
+
+    # C2b/CTRL: the WRONG contraction (Tnp@db)[a,mu] must differ.
+    D_corr_wrong = 1j * eps_v * sum(Tnp[a, b] * (Tnp @ db)[a, mu] * gradf[b]
+                                    for a in range(4) for b in range(4))
+    report("C2b/CTRL wrong contraction (Tnp@db)[a,mu] fires",
+           abs(D_corr - D_corr_wrong) > 1e-8 * max(1, abs(D_corr)),
+           "|corr-wrong| %.2e" % abs(D_corr - D_corr_wrong))
+
+    # C3: eps -> 0 recovers the constant-block Gauss operator: recompute
+    # D_full with the dressing switched off and compare to D_const.
+    dsig0 = np.zeros((4, 4))
+    for a in range(4):
+        ypp = yv.copy(); ypp[a] += h
+        ymm = yv.copy(); ymm[a] -= h
+        dsig0[a, :] = (ypp - ymm) / (2 * h)      # sigma = y, no dressing
+    D_full0 = 1j * sum(Tnp[a, b] * dsig0[a, mu] * gradf[b]
+                       for a in range(4) for b in range(4))
+    report("C3 eps=0: D^G_mu reduces to i theta_0^{mu b} d_b",
+           abs(D_full0 - D_const) < 1e-9 * max(1, abs(D_const)),
+           "|D_full0-D_const| %.2e" % abs(D_full0 - D_const))
+
+    # C4: Moyal remainder of the dressed commutator. General structure:
+    # D^n(g(x) f(y))|_{y=x} = (-1)^n D^n(f(x) g(y))|_{y=x} (x<->y swap flips
+    # the sign of D = d_x1 d_y2 - d_x2 d_y1), so the Moyal commutator is ODD
+    # in th: [f,g]_* = 2 sum_{n odd} (i th/2)^n/n! D^n(f(x)g(y))|. Hence the
+    # remainder [sig,f]_* - i th (d sig)(d f) has no th^1 term (Poisson
+    # exact) and no th^2 term (universal cancellation), and starts at th^3
+    # with coefficient linear in the dressing. Test profile with BOTH
+    # coordinates in the b-profile (a sin(x2)-only profile is degenerate:
+    # all x1-derivatives beyond first order vanish and the remainder dies).
+    epsn = sp.Symbol("epsn", positive=True)
+    sig = x1 + epsn * sp.sin(0.7 * x1) * sp.cos(0.5 * x2)
+    fc = x1 ** 3 + x2 ** 3 + x1 ** 2 * x2
+    rr = sp.expand(comm(sig, fc) - poisson(sig, fc))
+    c1 = rr.coeff(th, 1)
+    c2 = sp.simplify(rr.coeff(th, 2))
+    c3 = sp.simplify(rr.coeff(th, 3))
+    report("C4a remainder has no th^1 term (Poisson exact at first order)",
+           c1 == 0, "th^1 coeff %s" % (c1,))
+    report("C4b/CTRL remainder has no th^2 term (universal odd-Moyal "
+           "cancellation)",
+           c2 == 0, "th^2 coeff %s" % (c2,))
+    report("C4c remainder starts at th^3, linear in the dressing",
+           c3 != 0, "th^3 coeff / epsn %s"
+           % (sp.simplify(c3 / epsn),))
+    rr2 = sp.expand(comm(sig.subs(epsn, 2 * epsn), fc)
+                    - poisson(sig.subs(epsn, 2 * epsn), fc))
+    report("C4d th^3 coefficient is linear in epsn (c3(2 eps) = 2 c3(eps))",
+           sp.simplify(rr2.coeff(th, 3) - 2 * c3) == 0,
+           "residual %s" % sp.simplify(rr2.coeff(th, 3) - 2 * c3))
+    rr0 = sp.expand(comm(x1, fc) - poisson(x1, fc))
+    report("C4e/CTRL undressed symbol (sigma = x1): remainder vanishes",
+           rr0 == 0, "residual %s" % (rr0,))
+
+
+# ---------------------------------------------------------------- Part D
+def part_D():
+    print("--- Part D: structural centre (CCR linear algebra) and flux ---")
+    rng = np.random.default_rng(3262)
+    from scipy.linalg import null_space
+
+    # D1: finite model. Real one-particle space: fields f in V=R^m, momenta
+    # g in V=R^m, symplectic form omega((f,g),(f',g')) = <f,g'> - <g,f'>.
+    # Gauge derivative D: R^3 -> R^m (rank 2; range(D) subset V here, so the
+    # projection onto V is the identity -- the projection case is D1g).
+    m = 7
+    U, _ = np.linalg.qr(rng.normal(size=(m, 2)))
+    D = U @ rng.normal(size=(2, 3))
+    rankD = int(np.linalg.matrix_rank(D))
+    comp = null_space(D.T)                      # (range D)^perp in V
+    report("D1a rank D = 2 < dim V = 7 (commutant nontrivial)",
+           rankD == 2 and comp.shape[1] == m - 2,
+           "rank %d, comp dim %d" % (rankD, comp.shape[1]))
+
+    # commutant condition: W(f,g) commutes with all E(D lam) iff <f, D lam>=0
+    # for all lam iff f in (range D)^perp. Test a basis vector of comp:
+    lams = rng.normal(size=(3, 5))
+    val = float(np.max(np.abs(comp.T @ (D @ lams))))
+    report("D1b commutant: <comp, range D> = 0 (fields in the complement)",
+           val < 1e-12, "max %.2e" % val)
+    # control: a vector outside comp does not commute
+    f_out = rng.normal(size=m)
+    f_out -= comp @ (comp.T @ f_out)            # project OUT of comp
+    val_out = float(np.max(np.abs(f_out @ (D @ lams))))
+    report("D1c/CTRL field outside the complement fires", val_out > 1e-3,
+           "max %.2e" % val_out)
+
+    # centre: E(g) central iff g in closure(range D): orthogonal to comp.
+    g_in = D @ rng.normal(size=3)
+    g_out = rng.normal(size=m)
+    g_out -= D @ np.linalg.lstsq(D, g_out, rcond=None)[0]
+    g_out = g_out / np.linalg.norm(g_out)
+    v_in = float(np.max(np.abs(comp.T @ g_in)))
+    v_out = float(np.max(np.abs(comp.T @ g_out)))
+    report("D1d centre: E(g), g in range D, orthogonal to comp",
+           v_in < 1e-12, "max %.2e" % v_in)
+    report("D1e/CTRL g outside range D not orthogonal to comp (fires)",
+           v_out > 1e-3, "max %.2e" % v_out)
+    # centre dimension = rank D
+    report("D1f centre dimension = rank D = %d" % rankD, rankD == 2,
+           "dim %d" % rankD)
+
+    # D1g (round 2, review-r1 m1 / gatekeeper check 7): the projection
+    # case the dressed centre statement needs, range(D) NOT contained in
+    # V.  H = R^9, V 5-dimensional (fields and momenta smeared in V),
+    # D: R^3 -> R^9 of rank 3.  The corpus theorem's centre is the
+    # momenta in the closure of P_V(range D); here finite-dimensional,
+    # so the closure is trivial and the centre must equal P_V(range D)
+    # exactly, with dim centre = rank D.
+    H = 9
+    Qv, _ = np.linalg.qr(rng.normal(size=(H, 5)))    # orthonormal basis of V
+    Dm = rng.normal(size=(H, 3))
+    PV_D = Qv @ (Qv.T @ Dm)                          # P_V(range D)
+    out_res = float(np.linalg.norm(Dm - PV_D))       # > 0: range(D) not in V
+    rankDm = int(np.linalg.matrix_rank(Dm))
+    rankPV = int(np.linalg.matrix_rank(PV_D))
+    Qw, _ = np.linalg.qr(PV_D)                       # orthonormal basis of W
+    w_res = float(np.max(np.linalg.norm(PV_D - Qw @ (Qw.T @ PV_D), axis=0)))
+    K = null_space(Qw.T @ Qv)                        # (5 x 2) coords of V cap W^perp
+    Kb = Qv @ K                                      # (9 x 2) commutant fields
+    c_val = float(np.max(np.abs(Kb.T @ Qw)))         # centre condition: 0
+    ok_g = (out_res > 1e-8 and rankDm == 3 and rankPV == 3
+            and w_res < 1e-12 and c_val < 1e-12 and Kb.shape == (H, 2))
+    report("D1g projection case: range(D) not subset V; centre = "
+           "P_V(range D), dim = rank D = %d" % rankDm,
+           ok_g,
+           "out %.2e, w-res %.2e, commutant pairing %.2e"
+           % (out_res, w_res, c_val))
+
+    # D1h/CTRL: (a) a field of V outside the commutant (a W direction)
+    # does not commute with some E(D lam); (b) a momentum of V outside
+    # P_V(range D) (a K direction) is not orthogonal to the commutant
+    # fields, hence not central.
+    f_val = float(np.linalg.norm(Qw.T @ Dm))         # (a) fails to commute
+    g_val = float(np.max(np.abs(Kb[:, 0] @ Kb)))     # (b) not orthogonal
+    report("D1h/CTRL projection case: field outside commutant and "
+           "momentum outside centre fire",
+           f_val > 1e-3 and g_val > 1e-3,
+           "field pairing %.2e, momentum pairing %.2e" % (f_val, g_val))
+
+    # D2: formal adjoint of the variable-coefficient dressed derivative (2D toy,
+    # theta_0^{12}=th; D^G_1 = i th d_2 + i eps (V1 d_1 + V2 d_2)).
+    y1, y2 = sp.symbols("y1 y2", real=True)
+    eps_ = sp.symbols("eps", positive=True)
+    I = sp.I
+    th = sp.symbols("th", nonzero=True)
+    V1 = sp.Function("V1")(y1, y2)
+    V2 = sp.Function("V2")(y1, y2)
+    w = sp.Function("w")(y1, y2)
+    psi = sp.Function("psi")(y1, y2)
+
+    def DG(f):
+        return I * th * sp.diff(f, y2) + I * eps_ * (V1 * sp.diff(f, y1)
+                                                     + V2 * sp.diff(f, y2))
+
+    # integration by parts: w DG psi = div-terms + boundary; the formal adjoint
+    # of DG = i L (L = th d_2 + eps (V1 d_1 + V2 d_2), real coefficients) with
+    # respect to the flat pairing is (DG)^dagger = -DG - i eps (div V) * w,
+    # i.e. the divV term carries the density w (a previous version dropped it).
+    adj = (-DG(w)
+           - I * eps_ * (sp.diff(V1, y1) + sp.diff(V2, y2)) * w)
+    # verify: w*DG(psi) + psi*conj-free adj(w) is a total divergence + boundary:
+    # compute w*DG(psi) - (-DG(w) - i eps divV)*psi and check it is a divergence.
+    diff_expr = sp.expand(w * DG(psi) - adj * psi)
+    div_form = sp.diff(sp.Symbol("F1"), y1) + sp.diff(sp.Symbol("F2"), y2)
+    # solve for F1, F2 by matching (linear in the derivatives of w, psi, V):
+    # diff_expr should equal d_1(F1) + d_2(F2) with
+    # F1 = i th? ... construct: w*(i th psi_2) + i eps w V1 psi_1 - (-i th w_2) psi
+    #   - i eps (-... ) ... do it directly:
+    # d_1( i eps V1 w psi ) = i eps V1 w psi_1 + i eps V1 w_1 psi + i eps (d_1 V1) w psi
+    # d_2( i th w psi + i eps V2 w psi ) = i th w psi_2 + i th w_2 psi
+    #   + i eps V2 w psi_2 + i eps V2 w_2 psi + i eps (d_2 V2) w psi
+    F1 = I * eps_ * V1 * w * psi
+    F2 = I * th * w * psi + I * eps_ * V2 * w * psi
+    div_check = sp.expand(sp.diff(F1, y1) + sp.diff(F2, y2) - diff_expr)
+    report("D2 formal adjoint: w DG psi - adj(w) psi = div(F), "
+           "adj = -D^G - i eps div V",
+           sp.simplify(div_check) == 0,
+           "-> %s" % sp.simplify(div_check))
+
+    # D2b/CTRL: omitting div V fires (for a GENERIC variable-coefficient V;
+    # for the dressed derivative's own V the divergence vanishes, B2b).
+    adj_noDiv = -DG(w)
+    diff2 = sp.expand(w * DG(psi) - adj_noDiv * psi)
+    F1b = I * eps_ * V1 * w * psi
+    F2b = I * th * w * psi + I * eps_ * V2 * w * psi
+    report("D2b/CTRL omitting div V: not a pure divergence (fires)",
+           sp.simplify(sp.diff(F1b, y1) + sp.diff(F2b, y2) - diff2) != 0,
+           "residual %s"
+           % sp.simplify(sp.diff(F1b, y1) + sp.diff(F2b, y2) - diff2))
+
+    # D2c: periodic-domain quadrature verification (no boundary term).
+    N = 256
+    L = 2 * np.pi
+    xs = np.linspace(0, L, N, endpoint=False)
+    XX, YY = np.meshgrid(xs, xs, indexing="ij")
+    thv, epsv = 0.8, 0.05
+    wv = 2 + np.cos(XX) + np.sin(YY)
+    pv = np.sin(2 * XX) * np.cos(YY) + 0.5 * np.cos(XX + YY)
+    V1v = np.sin(XX + YY)
+    V2v = np.cos(XX) * np.sin(2 * YY)
+    dV1 = np.cos(XX + YY)
+    dV2 = -np.sin(XX) * np.sin(2 * YY)
+    # analytic derivatives
+    dw1, dw2 = -np.sin(XX), np.cos(YY)
+    dp1 = 2 * np.cos(2 * XX) * np.cos(YY) - 0.5 * np.sin(XX + YY)
+    dp2 = -np.sin(2 * XX) * np.sin(YY) - 0.5 * np.sin(XX + YY)
+    DGpsi = 1j * thv * dp2 + 1j * epsv * (V1v * dp1 + V2v * dp2)
+    DGw = 1j * thv * dw2 + 1j * epsv * (V1v * dw1 + V2v * dw2)
+    divV = dV1 + dV2
+    adjw = -DGw - 1j * epsv * divV * wv   # adjoint carries the density w
+    cell = (L / N) ** 2
+    # complex comparison: DG = i L is purely imaginary for real data, so a
+    # real cast would discard both sides and make the check vacuous.
+    lhs = complex(np.sum(wv * DGpsi)) * cell
+    rhs = complex(np.sum(adjw * pv)) * cell
+    report("D2c periodic quadrature: int w DG psi = int adj(w) psi "
+           "(band-limited, exact, complex)",
+           abs(lhs - rhs) < 1e-10 * max(1.0, abs(lhs)) and abs(lhs) > 1e-6,
+           "|lhs-rhs| %.2e, |lhs| %.2e" % (abs(lhs - rhs), abs(lhs)))
+
+    # D3: orbit-shift cut transport (1D slice toy of 325 ingredient (ii)).
+    # The orbit shift b -> b - dlam moves the relabelling map by
+    # eps*zeta with zeta = -theta_0 dlam (scalar profile here, c_shift playing
+    # the role of the theta_0 contraction). The cut at the shifted orbit point
+    # is R_eps = {y : y + eps zeta(y) in R}, R = (-1, 1). Verify the corpus
+    # boundary transport formula at first order:
+    #   int_{R_eps} w = int_R w + eps * ( -zeta(1) w(1) + zeta(-1) w(-1) )
+    #             + O(eps^2)      [= -int_{dR} (zeta.n) w, n the outward normal].
+    # Endpoints of R_eps solved exactly (Newton; g(y) = y + eps zeta(y) is
+    # monotone since eps |zeta'| < 1), integral by fine trapezoid on the exact
+    # interval. dev(eps)/eps^2 bounded, and dev(0.02)/dev(0.01) ~ 4.
+    trapezoid = getattr(np, "trapezoid", None) or np.trapz
+
+    def wfun(t):
+        return (np.exp(-t ** 2 / 2)
+                * (np.exp(-(t - 0.4) ** 2 / 2) + 0.3 * np.exp(-(t + 0.7) ** 2)))
+
+    c_shift = 0.7
+
+    def zeta_q(t):
+        # zeta = -c * d/dt [ sin(0.6 t) sin(0.3 t) ]  (orbit-shift profile)
+        return -c_shift * (0.6 * np.cos(0.6 * t) * np.sin(0.3 * t)
+                           + 0.3 * np.sin(0.6 * t) * np.cos(0.3 * t))
+
+    def dzeta_q(t):
+        # zeta' = -c * dlam'' ; dlam'' = 0.36 cos(0.6t)cos(0.3t)
+        #                          - 0.45 sin(0.6t)sin(0.3t)
+        return -c_shift * (0.36 * np.cos(0.6 * t) * np.cos(0.3 * t)
+                           - 0.45 * np.sin(0.6 * t) * np.sin(0.3 * t))
+
+    def endpoint(eps_, edge):
+        y = float(edge)
+        for _ in range(60):
+            f = y + eps_ * zeta_q(y) - edge
+            df = 1.0 + eps_ * dzeta_q(y)
+            ynew = y - f / df
+            if abs(ynew - y) < 1e-15:
+                return ynew
+            y = ynew
+        return y
+
+    devs = {}
+    for eps_ in (0.02, 0.01):
+        ylo = endpoint(eps_, -1.0)
+        yhi = endpoint(eps_, +1.0)
+        # monotonicity guard: g(y) = y + eps zeta(y) increasing on [ylo, yhi]
+        assert 1.0 - eps_ * np.max(np.abs(dzeta_q(np.linspace(ylo, yhi, 401)))) > 0.0
+        tgrid = np.linspace(ylo, yhi, 40001)
+        lhs = float(trapezoid(wfun(tgrid), tgrid))
+        tbase = np.linspace(-1.0, 1.0, 40001)
+        base = float(trapezoid(wfun(tbase), tbase))
+        formula = eps_ * (-zeta_q(1.0) * wfun(1.0)
+                          + zeta_q(-1.0) * wfun(-1.0))
+        devs[eps_] = abs(lhs - base - formula)
+    ratio = devs[0.02] / max(devs[0.01], 1e-300)
+    report("D3 orbit-shift cut transport: first-order boundary formula for "
+           "zeta=-th0 dlam",
+           devs[0.02] < 1e-3 and 2.0 < ratio < 8.0,
+           "dev %.2e / %.2e, ratio %.2f" % (devs[0.02], devs[0.01], ratio))
+
+
+# ---------------------------------------------------------------- Part E
+def part_E():
+    print("--- Part E: selection-independence audit (reading checks) ---")
+    appH = open(os.path.join(ROOT, "chapters",
+                             "appH-microscopic-proofs.tex"), "rb").read()
+    sel_inputs = appH.count(
+        b"the positive-definite form \\(h\\) and its selection taken as")
+    sel_cost = appH.count(b"The costs are the selection inputs")
+    report("E1 payload states selection as input (once)", sel_inputs == 1,
+           "found %d" % sel_inputs)
+    report("E2 payload lists selection as a cost (once)", sel_cost == 1,
+           "found %d" % sel_cost)
+    canon = [b"its minimiser is unique",
+             b"depends on \\(A\\) only through \\(F\\)",
+             b"the selection depends on \\(h\\) only up to a positive factor"]
+    for c in canon:
+        report("E3 canonicity record present: %r" % c[:34], appH.count(c) >= 1,
+               "found %d" % appH.count(c))
+    report("E4 transport formula is b-parametrised (theta_0 b)",
+           appH.count(b"(\\theta_0 b\\cdot n)") >= 1,
+           "found %d" % appH.count(b"(\\theta_0 b\\cdot n)"))
+    # the ingredients are functions of b only: the slice height, the layer, the
+    # transport all carry theta_0 b / theta_0 b)_2, never h or the minimiser.
+    report("E5 slice height carries theta_0 b (not h)",
+           appH.count(b"height \\(-\\epsilon(\\theta_0 b)_2\\)") == 1,
+           "found %d" % appH.count(b"height \\(-\\epsilon(\\theta_0 b)_2\\)"))
+
+
+def main():
+    part_A()
+    part_B()
+    part_C()
+    part_D()
+    part_E()
+    nfail = sum(1 for _, ok in RESULTS if not ok)
+    print("--- summary: %d checks, %d failures ---" % (len(RESULTS), nfail))
+    return 1 if nfail else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
