@@ -1,0 +1,21 @@
+\paragraph{A uniform sub-polynomial bound for the tanh smooth-cut family from the lattice-end data (not closure).}
+Keep the box lattice, the regulator \(\Delta_\Pi\), the separation rule \(m=\max(1,\operatorname{round}(bn))\) and the closed form of the two preceding paragraphs, and take the smooth profile \(\chi_s[y]=\tfrac12(1-\tanh((y-n/2)/(cn)))\) at fixed physical width \(\delta_s=cn\), with \(g[y]=(\chi[y]-\chi[y+m])^2\) and \(N=n-m\). Define the lattice-end data \(E_g=g[0]+g[N-1]\), \(E_{\mathrm Dg}=|Dg[0]|+|Dg[N-2]|\) and \(R=E_{\mathrm Dg}+\|D^2g\|_1\). The two-fold Abel identity, exact for every \(g\) with no smoothness or support hypothesis, is
+\[
+\begin{aligned}
+\hat g(q)&=\frac{g[N-1]w^N-g[0]}{w-1}-\frac{Dg[N-2]w^N-Dg[0]w}{(w-1)^2}\\
+&\quad+\frac{1}{(w-1)^2}\sum_{y=0}^{N-3}D^2g[y]\,w^{y+2},\qquad w=e^{\mathrm i q\theta},
+\end{aligned}
+\]
+where \(\hat g(q)=\sum_y g[y]w^y\) and \(G(q)=\operatorname{Im}[e^{\mathrm i q\theta(1+m/2)}\hat g(q)]\). Since \(|w-1|=2|\sin(q\theta/2)|\ge2q/(n+1)\) on \(1\le q\le n+1\), the envelope
+\[
+|G(q)|\le\frac{E_g(n+1)}{2q}+\frac{R(n+1)^2}{4q^2}
+\]
+holds on the folded range, and the reflection \(G(2(n+1)-q)=(-1)^{m+1}G(q)\) extends it. For the tanh class \(\|D\chi\|_\infty\le1/(2cn)\), \(\|Dh\|_1\le2\,\mathrm{TV}(\chi)\le2\) and \(\|D^2\chi\|_1\le2/(cn)\) give, through the exact identity \(D^2(h^2)[y]=Dh[y]^2+Dh[y+1]^2+2h[y+1]D^2h[y]\), the bounds \(\|D^2g\|_1\le12/(cn)\), \(E_{\mathrm Dg}\le4/(cn)\) and \(R\le16/(cn)\); the end data \(E_g=(\chi[0]-\chi[m])^2+(\chi[N-1]-\chi[n-1])^2\) is exponentially small in \(1/c\) for \(b<1/2\), because \(\chi\) approaches its endpoint values only exponentially away from the ramp. Combining the envelope with the triangle bound, the diagonal weight bounds \(S_p\le(\pi^2p/4)H_p\) and \(T_q\le(2\pi^2/3)q+(8\pi^2/3)q(1+\ln(q/2))\), and the reflection bound \(T_{2(n+1)-r}\le r^5\theta^4/32\), yields
+\[
+C_2(n)\le\frac{E_g^2}{2}\,\Sigma_2+\frac{R^2(n+1)^2}{8}\,\Sigma_4,\qquad \Sigma_k:=\sum_p\frac{S_p}{p^k}+\sum_q\frac{T_q^{\mathrm{fold}}}{q^k},
+\]
+the \(q\)-sums running over the folded range. Since \(\sum_pS_p/p^2\le(\pi^2/8)\ln^2(n+1)+O(\ln n)\) and \(\sum_qT_q^{\mathrm{fold}}/q^2\le(4\pi^2/3)\ln^2(n+1)+O(\ln n)\) while \(R^2(n+1)^2\le1024/c^2\), the right side is
+\[
+\frac{35\pi^2}{48}\,E_g^2\ln^2(n+1)+O\bigl(E_g^2\ln n\bigr)+K_0(c),
+\]
+with \(K_0(c)\) independent of \(n\). This is a sub-polynomial growth result for the smooth cut, uniform in the refinement at each fixed \((c,b)\), and it locates the growth entirely in the lattice-end data of \(g\), as the preceding paragraph anticipated. It is a bound on the growth of \(C_2\), not a proof of convergence and not an identification of a limit; the constants are explicit but loose numerically. It does not resolve the sharp-region tension, which remains conditional, and it does not treat \(b_2\neq0\) or orders beyond the first. It is a lattice-level statement about the matrix model of Definition~\ref{def:rhoD}; the passage to the dictionary of Assumption~\ref{ass:dictionary} and the status of the target in Section~\ref{sec:status-A} are untouched by it, and nothing here closes Problem~A. PROGRAMME CONDITIONAL.

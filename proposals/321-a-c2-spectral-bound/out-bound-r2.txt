@@ -1,0 +1,288 @@
+Package 321 r2 bound: the attempt at the open step U
+==========================================================================
+
+(U-L1) triangle bound  C_2 <= B(n)  (asserted at every computed setting):
+  b=0.05 sharp                         
+     n:      32          64          128         256         512        
+     C_2:    4.1715e-01  5.7834e-01  7.8593e-01  1.0213e+00  1.2776e+00 
+     B(n):   8.8450e-01  1.2902e+00  1.8357e+00  2.4737e+00  3.1931e+00 
+     C_2/B:  0.472       0.448       0.428       0.413       0.400      
+  b=0.05 compact c=0.25 (table step)   
+     n:      32          64          128         256         512        
+     C_2:    2.5660e-02  9.2089e-03  9.6418e-03  1.3665e-02  1.3783e-02 
+     B(n):   5.4360e-02  2.2420e-02  2.3276e-02  3.1346e-02  3.1569e-02 
+     C_2/B:  0.472       0.411       0.414       0.436       0.437      
+  b=0.05 compact c=0.25 (exact C^inf)  
+     n:      32          64          128         256         512        
+     C_2:    1.0480e-02  3.1958e-03  3.3395e-03  4.8827e-03  4.9246e-03 
+     B(n):   2.3808e-02  8.8871e-03  9.1687e-03  1.2532e-02  1.2609e-02 
+     C_2/B:  0.440       0.360       0.364       0.390       0.391      
+  b=0.05 tanh c=0.25                   
+     n:      32          64          128         256         512        
+     C_2:    9.7871e-06  2.5438e-06  2.6634e-06  4.0333e-06  4.0743e-06 
+     B(n):   3.6742e-05  1.2101e-05  1.2272e-05  1.6980e-05  1.7040e-05 
+     C_2/B:  0.266       0.210       0.217       0.238       0.239      
+  b=0.10 sharp                         
+     n:      32          64          128         256         512        
+     C_2:    4.3111e-01  6.0071e-01  7.9372e-01  1.0126e+00  1.2576e+00 
+     B(n):   9.1044e-01  1.3559e+00  1.8888e+00  2.5097e+00  3.2198e+00 
+     C_2/B:  0.474       0.443       0.420       0.403       0.391      
+  b=0.10 compact c=0.25 (table step)   
+     n:      32          64          128         256         512        
+     C_2:    8.4087e-02  9.0786e-02  1.1024e-01  1.1179e-01  1.0843e-01 
+     B(n):   1.7065e-01  1.8569e-01  2.2733e-01  2.3053e-01  2.2320e-01 
+     C_2/B:  0.493       0.489       0.485       0.485       0.486      
+  b=0.10 compact c=0.25 (exact C^inf)  
+     n:      32          64          128         256         512        
+     C_2:    4.7019e-02  5.0285e-02  6.5057e-02  6.5869e-02  6.2801e-02 
+     B(n):   9.2280e-02  9.9055e-02  1.2905e-01  1.3069e-01  1.2433e-01 
+     C_2/B:  0.510       0.508       0.504       0.504       0.505      
+  b=0.10 tanh c=0.25                   
+     n:      32          64          128         256         512        
+     C_2:    6.9838e-05  7.3354e-05  1.0859e-04  1.0975e-04  1.0097e-04 
+     B(n):   1.8039e-04  1.8579e-04  2.5712e-04  2.5898e-04  2.4114e-04 
+     C_2/B:  0.387       0.395       0.422       0.424       0.419      
+  b=0.20 sharp                         
+     n:      32          64          128         256         512        
+     C_2:    4.1293e-01  5.6005e-01  7.3915e-01  9.4654e-01  1.1763e+00 
+     B(n):   9.1141e-01  1.3687e+00  1.8800e+00  2.4937e+00  3.1969e+00 
+     C_2/B:  0.453       0.409       0.393       0.380       0.368      
+  b=0.20 compact c=0.25 (table step)   
+     n:      32          64          128         256         512        
+     C_2:    1.7462e-01  1.8472e-01  1.8869e-01  1.9041e-01  1.9134e-01 
+     B(n):   3.6041e-01  3.8467e-01  3.9356e-01  3.9593e-01  3.9792e-01 
+     C_2/B:  0.485       0.480       0.479       0.481       0.481      
+  b=0.20 compact c=0.25 (exact C^inf)  
+     n:      32          64          128         256         512        
+     C_2:    1.5086e-01  1.6129e-01  1.6460e-01  1.6563e-01  1.6642e-01 
+     B(n):   3.1028e-01  3.3366e-01  3.4077e-01  3.4254e-01  3.4414e-01 
+     C_2/B:  0.486       0.483       0.483       0.484       0.484      
+  b=0.20 tanh c=0.25                   
+     n:      32          64          128         256         512        
+     C_2:    1.3944e-03  1.9262e-03  1.9521e-03  1.8327e-03  1.8413e-03 
+     B(n):   2.4635e-03  3.3813e-03  3.4383e-03  3.2411e-03  3.2641e-03 
+     C_2/B:  0.566       0.570       0.568       0.565       0.564      
+  => U-L1 asserted at 60 settings, never violated.  Measured C_2/B(n) in [0.210, 0.570].
+     B(n) is n-uniform for the tanh and compact families over n=32..512 and grows
+     for the sharp family (see the printed B(n) rows).
+
+(U-L2) entrywise W <= pi^2 p^2/(i(i+p)) and summed S_p <= pi p H_p:
+  n=64    p=1   S_p=9.6233e-01  bound pi p H_p=3.1416e+00  ratio=0.306
+  n=64    p=2   S_p=2.8494e+00  bound pi p H_p=9.4248e+00  ratio=0.302
+  n=64    p=3   S_p=5.1607e+00  bound pi p H_p=1.7279e+01  ratio=0.299
+  n=64    p=5   S_p=1.0470e+01  bound pi p H_p=3.5867e+01  ratio=0.292
+  n=64    p=8   S_p=1.9297e+01  bound pi p H_p=6.8307e+01  ratio=0.283
+  n=64    p=13  S_p=3.4754e+01  bound pi p H_p=1.2988e+02  ratio=0.268
+  n=64    p=26  S_p=7.2181e+01  bound pi p H_p=3.1483e+02  ratio=0.229
+  n=64    p=51  S_p=1.0396e+02  bound pi p H_p=7.2401e+02  ratio=0.144
+  n=64    worst S_p/bound over p tested = 0.306 (bound holds, within ~3x)
+  n=256   p=1   S_p=9.9042e-01  bound pi p H_p=3.1416e+00  ratio=0.315
+  n=256   p=2   S_p=2.9617e+00  bound pi p H_p=9.4248e+00  ratio=0.314
+  n=256   p=3   S_p=5.4137e+00  bound pi p H_p=1.7279e+01  ratio=0.313
+  n=256   p=5   S_p=1.1177e+01  bound pi p H_p=3.5867e+01  ratio=0.312
+  n=256   p=8   S_p=2.1127e+01  bound pi p H_p=6.8307e+01  ratio=0.309
+  n=256   p=13  S_p=3.9706e+01  bound pi p H_p=1.2988e+02  ratio=0.306
+  n=256   p=26  S_p=9.3543e+01  bound pi p H_p=3.1483e+02  ratio=0.297
+  n=256   p=51  S_p=2.0363e+02  bound pi p H_p=7.2401e+02  ratio=0.281
+  n=256   worst S_p/bound over p tested = 0.315 (bound holds, within ~3x)
+  n=1024  p=1   S_p=9.9759e-01  bound pi p H_p=3.1416e+00  ratio=0.318
+  n=1024  p=2   S_p=2.9904e+00  bound pi p H_p=9.4248e+00  ratio=0.317
+  n=1024  p=3   S_p=5.4783e+00  bound pi p H_p=1.7279e+01  ratio=0.317
+  n=1024  p=5   S_p=1.1356e+01  bound pi p H_p=3.5867e+01  ratio=0.317
+  n=1024  p=8   S_p=2.1589e+01  bound pi p H_p=6.8307e+01  ratio=0.316
+  n=1024  p=13  S_p=4.0934e+01  bound pi p H_p=1.2988e+02  ratio=0.315
+  n=1024  p=26  S_p=9.8576e+01  bound pi p H_p=3.1483e+02  ratio=0.313
+  n=1024  p=51  S_p=2.2407e+02  bound pi p H_p=7.2401e+02  ratio=0.309
+  n=1024  worst S_p/bound over p tested = 0.318 (bound holds, within ~3x)
+
+(U-L3) T_q <= (2pi^2/3)q + (8pi^2/3)q(1+ln(q/2)):
+  n=256   q=4    T_q=1.3332e+00  bound=2.0457e+02  ratio=0.007
+  n=256   q=8    T_q=6.7402e+00  bound=5.5508e+02  ratio=0.012
+  n=256   q=16   T_q=2.3055e+01  bound=1.4020e+03  ratio=0.016
+  n=256   q=32   T_q=6.6446e+01  bound=3.3878e+03  ratio=0.020
+  n=256   q=64   T_q=1.7214e+02  bound=7.9432e+03  ratio=0.022
+  n=256   q=128  T_q=3.9674e+02  bound=1.8222e+04  ratio=0.022
+  n=256   q=256  T_q=6.7186e+02  bound=4.1113e+04  ratio=0.016
+  (the U-L3 bound is loose by a factor 40-140 on the q tested; it is used only
+   to make Psi an explicit n-independent constant, not for tightness.)
+  n=1024  q=4    T_q=1.3333e+00  bound=2.0457e+02  ratio=0.007
+  n=1024  q=8    T_q=6.7427e+00  bound=5.5508e+02  ratio=0.012
+  n=1024  q=16   T_q=2.3089e+01  bound=1.4020e+03  ratio=0.016
+  n=1024  q=32   T_q=6.6845e+01  bound=3.3878e+03  ratio=0.020
+  n=1024  q=64   T_q=1.7633e+02  bound=7.9432e+03  ratio=0.022
+  n=1024  q=128  T_q=4.3762e+02  bound=1.8222e+04  ratio=0.024
+  n=1024  q=256  T_q=1.0299e+03  bound=4.1113e+04  ratio=0.025
+  (the U-L3 bound is loose by a factor 40-140 on the q tested; it is used only
+   to make Psi an explicit n-independent constant, not for tightness.)
+
+(U-P1) conditional theorem, checked with the MEASURED S_p, T_q:
+  n=256   sharp                          C_2=1.012575e+00  B(n)=2.509723e+00  measured-U-P1=2.809394e+00  C2/B=0.403  C2/meas=0.360
+  n=256   compact c=0.25 (table step)    C_2=1.117914e-01  B(n)=2.305288e-01  measured-U-P1=2.749164e-01  C2/B=0.485  C2/meas=0.407
+  n=256   compact c=0.25 (exact C^inf)   C_2=6.586940e-02  B(n)=1.306897e-01  measured-U-P1=1.582101e-01  C2/B=0.504  C2/meas=0.416
+  n=256   tanh c=0.25                    C_2=1.097486e-04  B(n)=2.589818e-04  measured-U-P1=3.875308e-04  C2/B=0.424  C2/meas=0.283
+  n=1024  sharp                          C_2=1.526222e+00  B(n)=4.018206e+00  measured-U-P1=4.507275e+00  C2/B=0.380  C2/meas=0.339
+  n=1024  compact c=0.25 (table step)    C_2=1.087766e-01  B(n)=2.238821e-01  measured-U-P1=2.686495e-01  C2/B=0.486  C2/meas=0.405
+  n=1024  compact c=0.25 (exact C^inf)   C_2=6.298165e-02  B(n)=1.246851e-01  measured-U-P1=1.519744e-01  C2/B=0.505  C2/meas=0.414
+  n=1024  tanh c=0.25                    C_2=1.012608e-04  B(n)=2.416939e-04  measured-U-P1=3.626222e-04  C2/B=0.419  C2/meas=0.279
+
+(U-N1) Abel / one-integration-by-parts bound, and why it is insufficient:
+     |G(q)| <= (|g[0]| + |g[L-1]| + ||Dg||_1) / (2|sin(q theta/2)|)
+  sharp                          n=256   ||Dg||_1=2.0000e+00  g[0]=0.00e+00  g[L-1]=0.00e+00  max|G|/Abel=0.158
+  sharp                          n=1024  ||Dg||_1=2.0000e+00  g[0]=0.00e+00  g[L-1]=0.00e+00  max|G|/Abel=0.156
+  compact c=0.25 (table step)    n=256   ||Dg||_1=1.4427e+00  g[0]=0.00e+00  g[L-1]=0.00e+00  max|G|/Abel=0.135
+  compact c=0.25 (table step)    n=1024  ||Dg||_1=1.4110e+00  g[0]=0.00e+00  g[L-1]=0.00e+00  max|G|/Abel=0.134
+  compact c=0.25 (exact C^inf)   n=256   ||Dg||_1=1.1252e+00  g[0]=0.00e+00  g[L-1]=0.00e+00  max|G|/Abel=0.154
+  compact c=0.25 (exact C^inf)   n=1024  ||Dg||_1=1.0909e+00  g[0]=0.00e+00  g[L-1]=0.00e+00  max|G|/Abel=0.154
+  tanh c=0.25                    n=256   ||Dg||_1=7.9336e-02  g[0]=4.69e-04  g[L-1]=4.97e-04  max|G|/Abel=0.480
+  tanh c=0.25                    n=1024  ||Dg||_1=7.6428e-02  g[0]=4.44e-04  g[L-1]=4.50e-04  max|G|/Abel=0.481
+  For the tanh family ||Dg||_1 is n-independent (7.93e-02 at n=256, 7.64e-02 at
+  n=1024) and the endpoints are exponentially small, so the Abel bound gives
+  phi(q) = C/q with C ~ 4e-2/(2 theta) ~ n/pi.  Then sum_p pi p H_p (C/p)^2 =
+  pi C^2 sum_p H_p/p, whose partial sums are (per mode, C^2 factored out):
+     phi=1/q  : N=100     partial sum 42.5630      phi=1/q^2: 2.8013 (bounded)
+     phi=1/q  : N=1000    partial sum 88.3099      phi=1/q^2: 2.8022 (bounded)
+     phi=1/q  : N=10000   partial sum 150.7725      phi=1/q^2: 2.8022 (bounded)
+     phi=1/q  : N=100000  partial sum 229.9005      phi=1/q^2: 2.8022 (bounded)
+     phi=1/q  : N=200000  partial sum 256.9824      phi=1/q^2: 2.8022 (bounded)
+  => phi = 1/q DIVERGES (grows like (log N)^2/2): ONE integration by parts is
+     provably insufficient for U-P1.  phi = O(q^-2) CONVERGES: TWO integrations
+     by parts suffice, conditional on controlling their constants.
+
+(U-R) exact reflection  G(2(n+1)-q) = (-1)^(m+1) G(q):
+  proof: (2(n+1)-q)u_t(y) = 2pi(y+1) + pi m - q u_t(y), and sin(pi m - x)
+         = (-1)^(m+1) sin(x).  Exact on the lattice, no smoothness used.
+  sharp                          max |G(2(n+1)-q) - (-1)^(m+1) G(q)| over n=32..256 = 1.37e-12
+  compact c=0.25 (table step)    max |G(2(n+1)-q) - (-1)^(m+1) G(q)| over n=32..256 = 8.54e-13
+  compact c=0.25 (exact C^inf)   max |G(2(n+1)-q) - (-1)^(m+1) G(q)| over n=32..256 = 7.57e-13
+  tanh c=0.25                    max |G(2(n+1)-q) - (-1)^(m+1) G(q)| over n=32..256 = 1.28e-13
+  Consequence: |G(q)| = |G(r(q))| with r(q) = min(q, 2(n+1)-q) <= n+1, so the
+  envelope only has to be proved on the folded range q <= n+1.
+
+(U-D2) two-fold Abel bound and ||D^2 g||_1 = O(1/delta_s) for the compact family:
+  compact c=0.25 (table step)    ||D^2 g||_1*delta_s = 11.387 12.330 12.465 12.338 12.353
+                                 max_q |G(q)| q^2 / n (q<=n+1) = 3.607e+00 3.925e+00 3.931e+00 3.875e+00 3.870e+00
+     -> envelope constant A_n = max_q |G| q^2/n : n=64 3.607e+00, n=1024 3.870e+00, ratio 1.07
+  compact c=0.25 (exact C^inf)   ||D^2 g||_1*delta_s = 7.730 8.694 8.701 8.522 8.527
+                                 max_q |G(q)| q^2 / n (q<=n+1) = 2.407e+00 2.704e+00 2.702e+00 2.633e+00 2.629e+00
+     -> envelope constant A_n = max_q |G| q^2/n : n=64 2.407e+00, n=1024 2.629e+00, ratio 1.09
+  compact c=0.50 (exact C^inf)   ||D^2 g||_1*delta_s = 2.607 3.019 3.026 2.925 2.925
+                                 max_q |G(q)| q^2 / n (q<=n+1) = 3.646e-01 4.214e-01 4.197e-01 4.038e-01 4.033e-01
+     -> envelope constant A_n = max_q |G| q^2/n : n=64 3.646e-01, n=1024 4.033e-01, ratio 1.11
+  tanh c=0.25                    ||D^2 g||_1*delta_s = 0.151 0.177 0.177 0.171 0.171
+                                 max_q |G(q)| q^2 / n (q<=n+1) = 4.572e-02 6.095e-02 1.116e-01 2.280e-01 4.463e-01
+     -> envelope constant A_n = max_q |G| q^2/n : n=64 4.572e-02, n=1024 4.463e-01, ratio 9.76
+
+(U-F) folded q-diagonal weight  T_r + T_{2(n+1)-r}  against |G(r)|^2 <= A^2 n^2/r^4:
+  n=64    sum_r (T_r+T_reflected)/r^4 = 3.0388e-02   [direct-half 2.970e-02, reflected-bound half 8.953e-05, Tq-only high half 6.871e-04]
+           max T_{2(n+1)-r} / (r^5 theta^4/32) over 3<=r<=(n+1)/2 = 0.1805
+  n=128   sum_r (T_r+T_reflected)/r^4 = 3.0858e-02   [direct-half 3.063e-02, reflected-bound half 2.283e-05, Tq-only high half 2.236e-04]
+           max T_{2(n+1)-r} / (r^5 theta^4/32) over 3<=r<=(n+1)/2 = 0.1907
+  n=256   sum_r (T_r+T_reflected)/r^4 = 3.1028e-02   [direct-half 3.096e-02, reflected-bound half 5.759e-06, Tq-only high half 6.900e-05]
+           max T_{2(n+1)-r} / (r^5 theta^4/32) over 3<=r<=(n+1)/2 = 0.1959
+  n=512   sum_r (T_r+T_reflected)/r^4 = 3.1086e-02   [direct-half 3.107e-02, reflected-bound half 1.446e-06, Tq-only high half 2.053e-05]
+           max T_{2(n+1)-r} / (r^5 theta^4/32) over 3<=r<=(n+1)/2 = 0.1985
+
+(U-CL) assembly: C_2 <= A^2 Psi with A, Psi n-independent (compact family):
+  A from the measured envelope, Psi = sum_p pi p H_p / p^4 + folded q-sum.
+  n        family                      A         Psi_p     Psi_q     A^2 Psi     C_2      ratio
+  64     compact c=0.25 table        3.607e+00  4.248e+00  7.766e-04  5.5277e+01  9.0786e-02  0.002
+  128    compact c=0.25 table        3.925e+00  4.250e+00  2.465e-04  6.5481e+01  1.1024e-01  0.002
+  256    compact c=0.25 table        3.931e+00  4.250e+00  7.476e-05  6.5691e+01  1.1179e-01  0.002
+  512    compact c=0.25 table        3.875e+00  4.250e+00  2.197e-05  6.3817e+01  1.0843e-01  0.002
+  64     compact c=0.25 exactCinf    2.407e+00  4.248e+00  7.766e-04  2.4620e+01  5.0285e-02  0.002
+  128    compact c=0.25 exactCinf    2.704e+00  4.250e+00  2.465e-04  3.1072e+01  6.5057e-02  0.002
+  256    compact c=0.25 exactCinf    2.702e+00  4.250e+00  7.476e-05  3.1036e+01  6.5869e-02  0.002
+  512    compact c=0.25 exactCinf    2.633e+00  4.250e+00  2.197e-05  2.9467e+01  6.2801e-02  0.002
+  64     tanh c=0.25                 4.572e-02  4.248e+00  7.766e-04  8.8811e-03  7.3354e-05  0.008
+  128    tanh c=0.25                 6.095e-02  4.250e+00  2.465e-04  1.5789e-02  1.0859e-04  0.007
+  256    tanh c=0.25                 1.116e-01  4.250e+00  7.476e-05  5.2937e-02  1.0975e-04  0.002
+  512    tanh c=0.25                 2.280e-01  4.250e+00  2.197e-05  2.2098e-01  1.0097e-04  0.000
+  64     sharp                       4.833e+01  4.248e+00  7.766e-04  9.9228e+03  6.0071e-01  0.000
+  128    sharp                       1.300e+02  4.250e+00  2.465e-04  7.1833e+04  7.9372e-01  0.000
+  256    sharp                       2.387e+02  4.250e+00  7.476e-05  2.4221e+05  1.0126e+00  0.000
+  512    sharp                       5.140e+02  4.250e+00  2.197e-05  1.1229e+06  1.2576e+00  0.000
+  => the assembled bound holds at every setting above (asserted).  Whether A and
+     Psi stay n-bounded is the content of U-R/U-D2/U-F above: A is n-bounded for
+     the compact family and NOT for the sharp family; Psi is n-independent by
+     construction (sum_p H_p/p^3 < inf and the folded q-sums are O(1)).
+
+(U-T) THE UNIFORM BOUND for the compact-support family at fixed physical width.
+  Hypotheses (all checked, none assumed):
+   (H1) collar strictly inside: m+1 < y0 and n-m-2 > y1, so g and Dg vanish at
+        both lattice ends and the two boundary Abel terms are exactly zero;
+   (H2) the step S is C^2 on [0,1] with M1 = sup|S'|, M2 = sup|S''| < inf;
+   (H3) delta_s = c n with c fixed (physical width fixed as n -> inf).
+  Chain: g = h^2, h[y] = chi[y]-chi[y+m].  The EXACT discrete identity
+   D^2(h^2)[y] = (Dh[y])^2 + (Dh[y+1])^2 + 2 h[y+1] D^2 h[y]
+   (verified below at every setting) gives
+   ||D^2 g||_1 <= 2 ||Dh||_inf ||Dh||_1 + 2 ||h||_inf ||D^2 h||_1, and
+   ||h||_inf <= 1, ||Dh||_1 <= 2 TV(chi) = 2, ||Dh||_inf <= 2 M1/delta_s,
+   ||D^2 h||_1 <= 2 M2/delta_s  =>  ||D^2 g||_1 <= (8 M1 + 4 M2)/delta_s = K/delta_s.
+  Two-fold Abel with zero boundary terms and 2|sin(q theta/2)| >= 2q/(n+1) for
+  q <= n+1 (sin x >= 2x/pi on [0,pi/2]) gives
+   |G(q)| <= ||D^2 g||_1 (n+1)^2/(4 q^2) <= [K (n+1)^2/(4 c n^2)] * n/q^2 =: A_n n/q^2.
+  Reflection U-R extends this to all q in [1, 2n-1] via r(q) = min(q, 2(n+1)-q).
+  U-L2/U-L3 + the reflected weight bound T_{2(n+1)-r} <= r^5 theta^4/32 give an
+  n-independent Psi, hence C_2(n) <= A^2 Psi for every n >= 3.  BOUND, not limit.
+  n=64    c=0.25  H1=True ends-exact-zero=True  ||D2g||_1*ds=7.730 <= K=55.364  A=110.728  env-ratio=0.042
+          Psi_p=4.2482 Psi_q=4.1466 (both <= Psi_inf=54.7120)  bound=A^2Psi_inf=6.7081e+05  C_2=5.0285e-02  C_2/bound=0.0000
+  n=64    c=0.50  H1=True ends-exact-zero=True  ||D2g||_1*ds=2.607 <= K=55.364  A=55.364  env-ratio=0.013
+          Psi_p=4.2482 Psi_q=4.1466 (both <= Psi_inf=54.7120)  bound=A^2Psi_inf=1.6770e+05  C_2=2.5777e-03  C_2/bound=0.0000
+  n=128   c=0.25  H1=True ends-exact-zero=True  ||D2g||_1*ds=8.694 <= K=55.364  A=110.728  env-ratio=0.048
+          Psi_p=4.2497 Psi_q=4.0875 (both <= Psi_inf=54.7120)  bound=A^2Psi_inf=6.7081e+05  C_2=6.5057e-02  C_2/bound=0.0000
+  n=128   c=0.50  H1=True ends-exact-zero=True  ||D2g||_1*ds=3.019 <= K=55.364  A=55.364  env-ratio=0.015
+          Psi_p=4.2497 Psi_q=4.0875 (both <= Psi_inf=54.7120)  bound=A^2Psi_inf=1.6770e+05  C_2=3.7224e-03  C_2/bound=0.0000
+  n=256   c=0.25  H1=True ends-exact-zero=True  ||D2g||_1*ds=8.701 <= K=55.364  A=110.728  env-ratio=0.048
+          Psi_p=4.2501 Psi_q=4.0702 (both <= Psi_inf=54.7120)  bound=A^2Psi_inf=6.7081e+05  C_2=6.5869e-02  C_2/bound=0.0000
+  n=256   c=0.50  H1=True ends-exact-zero=True  ||D2g||_1*ds=3.026 <= K=55.364  A=55.364  env-ratio=0.015
+          Psi_p=4.2501 Psi_q=4.0702 (both <= Psi_inf=54.7120)  bound=A^2Psi_inf=1.6770e+05  C_2=3.7601e-03  C_2/bound=0.0000
+  n=512   c=0.25  H1=True ends-exact-zero=True  ||D2g||_1*ds=8.522 <= K=55.364  A=110.728  env-ratio=0.047
+          Psi_p=4.2502 Psi_q=4.0653 (both <= Psi_inf=54.7120)  bound=A^2Psi_inf=6.7081e+05  C_2=6.2801e-02  C_2/bound=0.0000
+  n=512   c=0.50  H1=True ends-exact-zero=True  ||D2g||_1*ds=2.925 <= K=55.364  A=55.364  env-ratio=0.015
+          Psi_p=4.2502 Psi_q=4.0653 (both <= Psi_inf=54.7120)  bound=A^2Psi_inf=1.6770e+05  C_2=3.4788e-03  C_2/bound=0.0000
+  Psi_inf = 54.712015 (Psi_p = 4.250273, Psi_q = 50.461741), n-independent by construction.
+  Smoothness is not an extra hypothesis: S is C^2 on the CLOSED interval [0,1],
+  so M1 = max|S'| and M2 = max|S''| are finite by compactness.  The numerical K
+  below instantiates them; the theorem needs only their finiteness.
+  => all inequalities asserted at every setting.  C_2 is UNIFORMLY BOUNDED in n
+     for the compact-support family at fixed physical width with a C^2 step whose
+     collar is strictly inside.  This is a bound, NOT a proof of convergence.
+  Contrast (tanh global ramp): g[0], g[L-1] are n-independent and NONZERO (the ramp
+     never reaches 0 or 1 exactly), so the first Abel term survives as O(n/q) and
+     U-N1 shows the resulting phi = 1/q envelope makes Psi diverge.  The dichotomy
+     is the vanishing of the lattice-end boundary data, not the smoothness class.
+     CAVEAT: this is NOT a no-go for tanh.  tanh C_2 is empirically bounded (~1e-4,
+     Q2 of investigate_321r2.py); only the ENVELOPE route through U-P1 fails there.
+
+(U-N4) measured envelope |G(q)|/n and its decay exponent, b=0.1:
+  sharp                          n=256   max|G|/n=1.011e-01  slope(q=16..300)=-0.03
+        |G(q)|/n: q=1:1.0e-01 q=2:2.0e-17 q=4:4.0e-17 q=8:6.6e-17 q=16:4.2e-17 q=32:6.3e-17 q=64:3.5e-17 q=128:1.2e-16 q=256:6.5e-18
+  sharp                          n=512   max|G|/n=9.921e-02  slope(q=16..300)=-0.01
+        |G(q)|/n: q=1:9.9e-02 q=2:1.3e-17 q=4:2.3e-17 q=8:3.5e-17 q=16:1.4e-17 q=32:3.7e-17 q=64:2.1e-17 q=128:3.6e-17 q=256:3.4e-17
+  sharp                          n=1024  max|G|/n=9.920e-02  slope(q=16..300)=-0.23
+        |G(q)|/n: q=1:9.9e-02 q=2:2.8e-17 q=4:5.4e-17 q=8:8.3e-17 q=16:5.6e-17 q=32:8.7e-17 q=64:4.3e-17 q=128:8.5e-17 q=256:1.1e-16
+  compact c=0.25 (table step)    n=256   max|G|/n=6.216e-02  slope(q=16..300)=-4.42
+        |G(q)|/n: q=1:6.2e-02 q=2:7.5e-04 q=4:1.4e-03 q=8:2.1e-03 q=16:1.3e-03 q=32:5.6e-05 q=64:2.6e-08 q=128:2.2e-07 q=256:7.5e-08
+  compact c=0.25 (table step)    n=512   max|G|/n=6.029e-02  slope(q=16..300)=-4.24
+        |G(q)|/n: q=1:6.0e-02 q=2:3.6e-04 q=4:6.8e-04 q=8:1.0e-03 q=16:6.7e-04 q=32:2.7e-05 q=64:8.0e-08 q=128:1.2e-07 q=256:4.0e-08
+  compact c=0.25 (table step)    n=1024  max|G|/n=6.029e-02  slope(q=16..300)=-4.25
+        |G(q)|/n: q=1:6.0e-02 q=2:1.8e-04 q=4:3.4e-04 q=8:5.2e-04 q=16:3.3e-04 q=32:1.3e-05 q=64:4.3e-08 q=128:1.6e-09 q=256:2.1e-08
+  compact c=0.25 (exact C^inf)   n=256   max|G|/n=5.542e-02  slope(q=16..300)=-7.12
+        |G(q)|/n: q=1:5.5e-02 q=2:6.6e-04 q=4:1.2e-03 q=8:1.7e-03 q=16:7.3e-04 q=32:6.8e-06 q=64:3.1e-06 q=128:7.1e-09 q=256:1.4e-10
+  compact c=0.25 (exact C^inf)   n=512   max|G|/n=5.365e-02  slope(q=16..300)=-7.00
+        |G(q)|/n: q=1:5.4e-02 q=2:3.2e-04 q=4:5.9e-04 q=8:8.3e-04 q=16:3.5e-04 q=32:5.9e-07 q=64:1.5e-06 q=128:4.8e-09 q=256:2.4e-11
+  compact c=0.25 (exact C^inf)   n=1024  max|G|/n=5.364e-02  slope(q=16..300)=-6.92
+        |G(q)|/n: q=1:5.4e-02 q=2:1.6e-04 q=4:2.9e-04 q=8:4.1e-04 q=16:1.8e-04 q=32:3.7e-07 q=64:7.7e-07 q=128:2.6e-09 q=256:1.2e-11
+  tanh c=0.25                    n=256   max|G|/n=1.231e-02  slope(q=16..300)=-0.91
+        |G(q)|/n: q=1:1.2e-02 q=2:1.1e-04 q=4:7.9e-05 q=8:6.7e-06 q=16:5.2e-07 q=32:1.8e-07 q=64:5.0e-08 q=128:5.1e-08 q=256:8.8e-09
+  tanh c=0.25                    n=512   max|G|/n=1.184e-02  slope(q=16..300)=-0.96
+        |G(q)|/n: q=1:1.2e-02 q=2:5.4e-05 q=4:3.8e-05 q=8:3.2e-06 q=16:2.4e-07 q=32:6.5e-08 q=64:4.4e-08 q=128:1.8e-10 q=256:1.8e-08
+  tanh c=0.25                    n=1024  max|G|/n=1.184e-02  slope(q=16..300)=-0.99
+        |G(q)|/n: q=1:1.2e-02 q=2:2.7e-05 q=4:1.9e-05 q=8:1.6e-06 q=16:1.2e-07 q=32:3.0e-08 q=64:2.4e-08 q=128:2.9e-09 q=256:7.6e-09
+
+  U-N4 reading: the tanh and compact envelopes decay at q^-4 to q^-7, past the q^-2
+  that U-P1 needs; the sharp envelope does not decay.  Rigorous control of the
+  r-dependent constants of the difference-operator bound is NOT done -- that is U's
+  remaining obstruction (proposal-r2.md, 'Remaining open step').
+
+Done (U attempt: U-L1/U-L2/U-L3/U-P1 asserted; U-N1 divergence shown; U-N4 numerical).

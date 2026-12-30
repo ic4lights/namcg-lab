@@ -1,0 +1,81 @@
+PRE   chapters/appH-microscopic-proofs.tex  sha1 7f8eb7e16ceaa95ea97631bae9e01908091c1a23  1804399 B
+anchor unique at byte 469775 (line 3167), preceded by a blank line
+SRC   sha1 a4efa18e727bd0d61d918899921bfbe2630277d8  6850 B  (LF, ASCII, no BOM)
+INS   sha1 4282fc053025101d23db92e15f7aa8102fb353cb  6893 B  CRLF=41
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:40M_1+4M_2
+CTRL321-FIRED mb-tv-equality
+CTRL321-FIRED mc-false-fourth-bound
+CTRL321-FIRED mc-old-constant
+CTRL321-FIRED ma-fold-n
+CTRL321-FIRED mb-physical-width
+CTRL321-FIRED ma-floor-separation
+CTRL321-FIRED mc-second-order-citation
+CTRL321-FIRED token-count:40M_1+4M_2
+CTRL321-FIRED token-count:2(M_2+8M_1)/\delta_s
+CTRL321-FIRED token-count:\operatorname{round}(bn)
+CTRL321-FIRED token-count:collar width in lattice sites
+CTRL321-FIRED token-count:The bound is a statement about the compactly supported family
+CTRL321-FIRED override passes \operatorname{round} (no false positive)
+CTRL321-FIRED payload really contains the token round
+CTRL321-FIRED prose 'researcher' still fires
+CTRL321-FIRED prose 'gatekeeper' still fires
+CTRL321-FIRED prose 'integrator' still fires
+CTRL321-FIRED prose 'orchestrator' still fires
+CTRL321-FIRED prose 'proposal' still fires
+CTRL321-FIRED prose 'as proposed' still fires
+CTRL321-FIRED prose 'this package' still fires
+CTRL321-FIRED prose 'round' still fires
+CTRL321-FIRED prose 'ROUND' (case-insensitive) still fires
+CTRL321-PASS braced round exempt (negative control: must NOT fire)
+CTRL321 all round-3 controls fired
+escape-survival: identical backslash-command multiset and count (468 backslashes, item-144 guard)
+PRE   sha1 7f8eb7e16ceaa95ea97631bae9e01908091c1a23  1804399 B
+INS   sha1 4282fc053025101d23db92e15f7aa8102fb353cb  6893 B  CRLF=41
+POST  sha1 f4f130e1afbcb35ac0be1d6b03c934ebee9630f4  1811292 B
+anchor PRE line 3167, POST line 3208
+payload POST lines 3167-3207
+wrote spliced candidate (proposal folder, not the manuscript): C:\Users\redgi\Projects\namcg-lab@gpu\proposals\321-a-c2-spectral-bound\appH-spliced-r3.tex
+compile certificate (cert321r3): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+f4f130e1afbcb35ac0be1d6b03c934ebee9630f4 chapters/appH-microscopic-proofs.tex (1811292 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt
+Output written: 712 pages, 4946128 bytes
+probe 'Exact lattice reduction of the first-order mean number': 1
+probe 'compactly supported cuts (not closure)': 1
+probe 'collar width in lattice sites': 1
+probe 'smooth profile of the preceding paragraph': 1
+probe 'is provably insufficient for this argument': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+CERT PASS
+PAYLOAD sha1 4282fc053025101d23db92e15f7aa8102fb353cb  6893 B
+PAYLOAD sha256 ca4d0ed55c6d1e0ed6c17869b5eb0c1a9ca1b8deb415edde50c291b9eb602ffd
+SPLICE  sha1 f4f130e1afbcb35ac0be1d6b03c934ebee9630f4  1811292 B
+SPLICE  sha256 21f9e9562a6068368bf5aae228d3f5394356c1634b52a67d861bd0d1a3e70083

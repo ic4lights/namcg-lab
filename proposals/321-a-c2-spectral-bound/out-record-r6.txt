@@ -1,0 +1,138 @@
+Package 321 round 6: verification of the three record corrections
+==========================================================================
+
+(0) inputs this round reads: asserted against the pins recorded in
+    proposal-r5.md / review-r4.md (an earlier record), not self-referentially
+    MATCH       criterion_check_321r5.py       10108 B  8acf1a81cba5c0502ee9df700cb821136b272e293f295c27c790ce3aa02370e1
+    MATCH       explore_321r2.py               14976 B  3106efc316a20e1d2c10f1c6243bb9f35463d47510c331b5c14f0deaf1e4044c
+    MATCH       mc_321r3.py                    20333 B  37c37728aa6488e7f662d28fde034a0ca27a49df3ef9d4200c3223b9f270c667
+    MATCH       out-criterion-r5.txt            4439 B  2fb0d4726cca37de9bf2b62bb59e5a2ea154f1889596e0260341cc1ac0ff0b3b
+    MATCH       out-pins-r5.txt                 8651 B  a4610e69031d1ddcf5b176d3dba621574b7a0158ae514fc4452b6034af9a2828
+    MATCH       payload_src_r3.tex              6850 B  8e71c16d714f19a78a4030f3bbe0fe5a93231eae0cae8eef8baa1bb7093c7c22
+    MATCH       pin_check_321r5.py             14818 B  0fb44717bd466ae7b8dd113d9c438882ff2f7c966ac64229775e64e93f45f58d
+    MATCH       review-r4.md                   42588 B  20690be55d984f1a87a5b996a564fdd2434586c7102fdb07ee1bfd11f4a30431
+    MATCH       proposal-r5.md                 86371 B  5a50ba3193f3302e367546f5494fe4314e033d759e3ab8ebb29eb364eef98e34  (size + hash prefix as pinned by review-r5.md)
+    recorded      review-r5.md                   25602 B  9dc451451b376f3000983e1ce75364a524cc37ed0bf667d803f53ba5c577d913  (first pinned in proposal-r6.md)
+
+(1) Minor 2: J == Q is not a biconditional in "y_0 integer"
+    grid: n = 16..399, c in {0.05,...,0.77}, delta_s >= 1, H1 true;
+    pack builder + pack non-gluing step (M_1 = 1.40)
+    settings scanned: 27439
+    J == Q at 689;  J < Q at 26750
+    fire classes: both 21446;  exact-only 0;  conservative-only 445;  neither 5548
+    exact-form vs measured disagreements: 2;  conservative-form vs measured: 447
+    => the r5 headline counts reproduce exactly (asserted): necessity holds
+       pointwise (0 exact-only) and sufficiency fails 445 times.
+    mathematically integer y_0 (exact: n(100-ci) % 200 == 0): 704
+    float-integral y_0 (float(y_0).is_integer()): 683
+
+    integer-y_0 decomposition:
+      integer-y_0 AND J == Q              : 689
+      integer-y_0 AND J != Q              : 15
+      non-integer-y_0 AND J == Q          : 0
+      float-integral y_0 AND J == Q       : 683
+      non-float-integral y_0 AND J == Q   : 6
+
+    => 704 = 689 + 15 asserted;  no non-integer-y_0 setting gives J == Q.
+
+    the 15 integer-y_0 settings with J != Q, individually:
+      n=50   c=0.56  y_0 = 10.999999999999998  (integer 11, float sits 1.776e-15 below)
+              floor drops a site: u* = 0.9999999999999999 ~ 1, J = 0.04999999999999993, Q = 0.05514759475218656, bound = 0.04999999999999999
+      n=75   c=0.68  y_0 = 11.999999999999996  (integer 12, float sits 3.553e-15 below)
+              floor drops a site: u* = 0.9999999999999999 ~ 1, J = 0.04999999999999993, Q = 0.05200488499898226, bound = 0.02745098039215686
+      n=100  c=0.56  y_0 = 21.999999999999996  (integer 22, float sits 3.553e-15 below)
+              floor drops a site: u* = 0.9999999999999999 ~ 1, J = 0.04999999999999993, Q = 0.05174357689504372, bound = 0.024999999999999994
+      n=150  c=0.56  y_0 = 32.99999999999999  (integer 33, float sits 7.105e-15 below)
+              floor drops a site: u* = 0.9999999999999998 ~ 1, J = 0.050000000000000044, Q = 0.05097485422740511, bound = 0.016666666666666663
+      n=150  c=0.68  y_0 = 23.999999999999993  (integer 24, float sits 7.105e-15 below)
+              floor drops a site: u* = 0.9999999999999999 ~ 1, J = 0.04999999999999993, Q = 0.05074801546916341, bound = 0.01372549019607843
+      n=175  c=0.68  y_0 = 27.999999999999993  (integer 28, float sits 7.105e-15 below)
+              floor drops a site: u* = 0.9999999999999999 ~ 1, J = 0.04999999999999993, Q = 0.050609764419855874, bound = 0.01176470588235294
+      n=200  c=0.55  y_0 = 44.99999999999999  (integer 45, float sits 7.105e-15 below)
+              floor drops a site: u* = 0.9999999999999999 ~ 1, J = 0.04999999999999993, Q = 0.05067633358377166, bound = 0.012727272727272724
+      n=200  c=0.56  y_0 = 43.99999999999999  (integer 44, float sits 7.105e-15 below)
+              floor drops a site: u* = 0.9999999999999999 ~ 1, J = 0.04999999999999993, Q = 0.05066038971392117, bound = 0.012499999999999997
+      n=300  c=0.56  y_0 = 65.99999999999999  (integer 66, float sits 1.421e-14 below)
+              floor drops a site: u* = 0.9999999999999998 ~ 1, J = 0.050000000000000044, Q = 0.050392902696792974, bound = 0.008333333333333331
+      n=300  c=0.68  y_0 = 47.999999999999986  (integer 48, float sits 1.421e-14 below)
+              floor drops a site: u* = 0.9999999999999999 ~ 1, J = 0.04999999999999993, Q = 0.05030976490942396, bound = 0.006862745098039215
+      n=325  c=0.68  y_0 = 51.999999999999986  (integer 52, float sits 1.421e-14 below)
+              floor drops a site: u* = 0.9999999999999999 ~ 1, J = 0.04999999999999993, Q = 0.05028135900582742, bound = 0.006334841628959275
+      n=350  c=0.56  y_0 = 76.99999999999999  (integer 77, float sits 1.421e-14 below)
+              floor drops a site: u* = 0.9999999999999999 ~ 1, J = 0.04999999999999993, Q = 0.05032514619758777, bound = 0.007142857142857142
+      n=350  c=0.68  y_0 = 55.999999999999986  (integer 56, float sits 1.421e-14 below)
+              floor drops a site: u* = 0.9999999999999999 ~ 1, J = 0.04999999999999993, Q = 0.050257616640328906, bound = 0.00588235294117647
+      n=360  c=0.55  y_0 = 80.99999999999999  (integer 81, float sits 1.421e-14 below)
+              floor drops a site: u* = 0.9999999999999999 ~ 1, J = 0.04999999999999993, Q = 0.05032116388865704, bound = 0.007070707070707069
+      n=375  c=0.68  y_0 = 59.999999999999986  (integer 60, float sits 1.421e-14 below)
+              floor drops a site: u* = 0.9999999999999999 ~ 1, J = 0.04999999999999993, Q = 0.05023749236718911, bound = 0.005490196078431372
+    float y_0 below the integer at 15 of the 15, above at 0.
+    gap range 1.776e-15 .. 1.421e-14;  max (1 - u*) = 2.22e-16;  delta_s = c*n not exactly
+    representable at 15 of the 15 (asserted): the same float evaluation of
+    y_0 = n/2 - (cn)/2 that produces the branch-shift corners, rounding the
+    other way (below the integer instead of above).
+    NONE of the 15 is an exact-vs-measured disagreement (asserted per setting):
+      J <= bound (exact form says (L1) holds, measurement agrees): 1
+      J >  bound (exact form says (L1) fails; the shifted stencil also
+                 measures sup > bound, so they agree):              14
+      of these, conservative-only fires: 1;  both forms fire: 14
+    (review-r5 records "all have J <= bound"; measured here it holds at 1 of
+     the 15, the other 14 firing in both forms.  The load-bearing claim -- none
+     is an exact-vs-measured disagreement -- holds at all 15, so the correction
+     wording and the "2 corners" count are unaffected either way.)
+
+    the 6 integer-y_0 settings inside the 689 whose float y_0 is not
+    float-integral (landing an ulp ABOVE the integer):
+      n=100  c=0.58  y_0 = 21.000000000000004  (integer 21, +3.553e-15);  |u* - (1-1/ds)| = 1.110e-16
+      n=180  c=0.70  y_0 = 27.000000000000007  (integer 27, +7.105e-15);  |u* - (1-1/ds)| = 1.110e-16
+      n=200  c=0.57  y_0 = 43.00000000000001  (integer 43, +7.105e-15);  |u* - (1-1/ds)| = 1.110e-16
+      n=200  c=0.58  y_0 = 42.00000000000001  (integer 42, +7.105e-15);  |u* - (1-1/ds)| = 1.110e-16
+      n=340  c=0.70  y_0 = 51.000000000000014  (integer 51, +1.421e-14);  |u* - (1-1/ds)| = 1.110e-16
+      n=360  c=0.70  y_0 = 54.000000000000014  (integer 54, +1.421e-14);  |u* - (1-1/ds)| = 1.110e-16
+    => 689 = 683 (float-integral) + 6 (ulp above), as review-r5 records.
+
+(2) Minor 1: S(t) = 2t is in (star) as r5 stated it, and the criterion fails
+    S(t) = 2t: S(0) = 0; nondecreasing; |S'| = 2 = M_1 (Lipschitz).
+    It violates the range condition: S(1) = 2 > 1.  Criterion as written
+    (1 - S(u*) > M_1/delta_s) uses the left-end jump 1 - S(u*), which is the
+    absolute value of the first difference only when S(u*) <= 1.
+    my grid, 27439 H1-true settings:
+      exact-form disagreements with the measured (L1) outcome: 27150 of 27439
+      conservative-form disagreements: 27150 of 27439
+    controls on the same grid:
+      the S = 0.9t disagreement: n=25 c=0.28  y_0 = 9.0  delta_s = 7.000000000000001
+        J = 0.22857142857142865 > bound = 0.12857142857142856 while measured sup = 0.12857142857142856 (the shifted stencil
+        lands on the bound): the same float-corner family, not a criterion
+        failure; y_0 integral and delta_s inexact.
+      S(t) = 0.9 t (in range, S(1) = 0.9): exact-form disagreements 1 of 27439
+      pack step (in range, S(1) = 0.95):  exact-form disagreements 2 of 27439
+    => the out-of-range step breaks the criterion at 98.9% of settings while
+       both in-range controls stay at the documented floating-point corners.
+       The range condition 0 <= S <= 1 is the real hypothesis dependency, and
+       H2 already states it (payload_src_r3.tex line 27: "S(0)=0, S(1)=1 and
+       0<=S<=1"; proposal-r3.md L334), so correction 1 records an existing
+       hypothesis rather than adding one.
+
+(3) Trivial (a): witness n = 38, c = 0.66 in exact arithmetic
+    exact:  delta_s = 0.66 x 38 = 627/25 = 25.08
+            y_0 = 6.46   y_1 = 31.54   y_1 - y_0 = 25.08
+    asserted: 31.54 - 6.46 = 25.08 = delta_s exactly; the r5 parenthetical's
+              "25.1" is the %.1f rendering of the same value.
+    float builder: y_0 = 6.459999999999999  y_1 = 31.54  delta_s = 25.080000000000002
+    u* = 0.978468900  J = 0.052310277  bound = 0.055821372  Q = 0.056172003  sup = 0.055707270  m = 4
+    H1: m+1 = 5 < y_0 = 6.46  and  n-m-2 = 32 > y_1 = 31.54
+    all six printed witness values re-confirmed against the floats; the r5
+    inequalities J <= bound < Q, sup < Q and H1 hold.
+
+(4) Minor 3: the A/B construction counts are survivor counts in the record
+    review-r4.md L70 (fire counts, verbatim fragment):
+      "2. **(L1) is what gluing serves.** `A` fires at **13 of 15** (worst ratio 25.70), `B` at **15 of 15** (worst ratio **220"
+    review-r4.md L186 (survivor counts, verbatim fragment; the source line
+    carries two em dashes, rendered here as -- so the capture stays ASCII):
+      "The survivor count is construction- and grid-dependent -- 3 of 12 for the researcher's step, 2 of 15 for my `A`, 0 of 15 for my `B` -- which is why R4-D"
+    => 13 of 15 (A fires), 15 of 15 (B fires); complements 2 of 15 and 0 of 15
+       are survivors.  15 - 13 = 2 and 15 - 15 = 0 asserted; the pack step's
+       9 fires of 12 leave 3 survivors.  Correction 3 states the counts in one
+       frame with the complements labelled.
+
+ALL ROUND-6 RECORD CHECKS COMPLETE

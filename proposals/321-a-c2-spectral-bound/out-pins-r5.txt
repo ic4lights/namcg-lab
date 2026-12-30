@@ -1,0 +1,83 @@
+Package 321 round 5: pin and byte-identity check (record-only round)
+==========================================================================
+
+(1) folder files vs pins recorded in proposal-r4.md / review-r4.md
+    MATCH       appH-spliced-r2.tex                  1810518 B  c7ccd143142fb61518a92744aeb4463e247f6a9e0e4fbac182a43673289d3367
+    MATCH       appH-spliced-r3.tex                  1811292 B  21f9e9562a6068368bf5aae228d3f5394356c1634b52a67d861bd0d1a3e70083
+    MATCH       bound_321r2.py                         29826 B  ede6bf3c73d4fd41709afe13cffe95752d72fdd75bbbacb697a3a15eca9d1672
+    MATCH       bound_321r3.py                         33084 B  4da2addd283097fee12137dea04689adc3304f3f8d495ed256f8d413acce95a8
+    MATCH       check_321r4_m1.py                      18967 B  4ffaeec0f296a52b74b823dd08e4d3cbd44e0325258abd5415a1b0bad18c8993
+    PIN-NONE    criterion_check_321r5.py               10108 B  8acf1a81cba5c0502ee9df700cb821136b272e293f295c27c790ce3aa02370e1   (not in the r4 pin table; hash recorded in proposal-r5.md)
+    MATCH       explore_321.py                          7190 B  cca2f1c072a0fc2c28abbc7f652778e7b00fd2473ca0f356ae58abb07228b264
+    MATCH       explore_321r2.py                       14976 B  3106efc316a20e1d2c10f1c6243bb9f35463d47510c331b5c14f0deaf1e4044c
+    MATCH       investigate_321.py                      5617 B  592f4acdb40003050cc649cb0c8e3d99ea1c664d6b3f45062938b0e5f5bbd6bb
+    MATCH       investigate_321r2.py                    8940 B  ff636171c9f5a343301d34bbfc5da2d52996996910eef534c5bd418dc6c6bd33
+    MATCH       ma_321r3.py                             5312 B  c60ece140144ae002311d48a29af8969f8544f6d8167ffa64af9fb2a78d3a1b2
+    MATCH       make_payload_r2.py                      3041 B  73cc7f33d09940802cc06afefe35fa3e42af80ef4695e49bc25909338ab1b0b4
+    MATCH       make_payload_r3.py                     10303 B  323483c1c827f2048e7a1ddb8c3a621649be126cb5cd8b354aaaccebe2ca1020
+    MATCH       make_payload_src_r3.py                  7467 B  e2444b00199b8a53b547af18e877cc6e334860178a8cf2da16652d2c7f36efa7
+    MATCH       mc_321r3.py                            20333 B  37c37728aa6488e7f662d28fde034a0ca27a49df3ef9d4200c3223b9f270c667
+    MATCH       out-bound-r2.txt                       23380 B  822d3f66bbd6586e2cca9a0845bc91e9455c3b649c7277dd4e25ea9e838d3cec
+    MATCH       out-bound-r3.txt                       26057 B  7d9a35face3aff002e901bb8b5af2471e7e7d61c61f64841dd9873fd578d1e6d
+    MATCH       out-check-r4.txt                       16996 B  02036f946389b089cdd3b2374f9bdd8903ae7f4be9a73a7cbcc4122d37e524c1
+    PIN-NONE    out-criterion-r5.txt                    4439 B  2fb0d4726cca37de9bf2b62bb59e5a2ea154f1889596e0260341cc1ac0ff0b3b   (not in the r4 pin table; hash recorded in proposal-r5.md)
+    MATCH       out-explore-r2.txt                      9116 B  3922298fdc5b92ec4dd473d3819d1d152157438ae1dd1f05c3e50792c2c9842b
+    MATCH       out-explore-r3.txt                      9116 B  3922298fdc5b92ec4dd473d3819d1d152157438ae1dd1f05c3e50792c2c9842b
+    MATCH       out-investigate-r2.txt                  3896 B  726e4a4bf615588528d8b2b1fdb3c8566f05e626897dc1d34c8bd64cea3433bc
+    MATCH       out-investigate-r3.txt                  3896 B  726e4a4bf615588528d8b2b1fdb3c8566f05e626897dc1d34c8bd64cea3433bc
+    MATCH       out-ma-r3.txt                           2707 B  e955ce01827707e21f329ebb99bd90669b23cc90ad2d2c9f2e01d540cf5ca372
+    MATCH       out-mc-r3.txt                           8787 B  78a772c34a2f5aec47cfa488d4a8f4692877e102ab03ae1fb98ed8c99f46fecd
+    MATCH       out-payload-r3.txt                      3841 B  3d21aea6bc033d18e9d711e0ef162d949d5c09c21969b1f8eff76a68394812c6
+    MATCH       out-verify-r2-offdefault.txt            9117 B  2e20df1d442ab4c1935a47116156e879e8436081d5174ed777d1dcc9a5e2379b
+    MATCH       out-verify-r2.txt                       9225 B  4f526274e224af7695ca95a5dcec581e2a936387f3ac7d9fe20bc8e1d7856c27
+    MATCH       out-verify-r3-offdefault.txt           10933 B  0dff399e8d3bbdf09c53e1eea7f6df304cf20921d9d3e66bdda8cf67459ace17
+    MATCH       out-verify-r3.txt                      11039 B  d32bdf7ece73c503a3b54414cdd52cbaf53a728cbd34bfa448a6471aa43f1276
+    MATCH       payload_src_r2.tex                      6076 B  50604627cd72211abb0a11a0322c061f4f4b6a5e562b75870c32f4d2927c26a5
+    MATCH       payload_src_r3.tex                      6850 B  8e71c16d714f19a78a4030f3bbe0fe5a93231eae0cae8eef8baa1bb7093c7c22
+    PIN-NONE    pin_check_321r5.py                     14818 B  0fb44717bd466ae7b8dd113d9c438882ff2f7c966ac64229775e64e93f45f58d   (this script; hash recorded in proposal-r5.md)
+    MATCH       proposal-r1.md                         31061 B  e2efcd533fbc87a3d01c8de55b65d9b412e54ac6e3bb25eb493cc96f2e26392b
+    MATCH       proposal-r2.md                         59293 B  091de3e9535128a7db28c2a6eb045cd81cfb55dcdbe137f2bd28d90d3ba3b24a
+    MATCH       proposal-r3.md                         57121 B  1cbabea8fb5040df943b121ad570500b0a1a020deb5e041cfaaed72ea61ad58c
+    MATCH       proposal-r4.md                         69567 B  36093e8646abd2bb1e367a9f96dcdce1555d25aa930576959ace593ff00a7f81
+    MATCH       review-r1-provisional.md               30464 B  a734b20662bc930529efc21f5b20002e7b64827a01b657ed0442524f43b1a1de
+    MATCH       review-r1.md                           36100 B  94f3de3b5236d5be4606725454c09b5a2433acb1ba81bb4fbc4e67ad1f9c4b76
+    MATCH       review-r2.md                           39152 B  944821cd3e6aebdc2fd24926965525095cbe4544a75056628acd61c6f2941f8b
+    MATCH       review-r3.md                           38959 B  983f42b12dc14fa6761d0a1a50083ab86b861ff22f32c49a9128fcc884269ab6
+    PIN-NONE    review-r4.md                           42588 B  20690be55d984f1a87a5b996a564fdd2434586c7102fdb07ee1bfd11f4a30431   (not in the r4 pin table; hash recorded in proposal-r5.md)
+    MATCH       sme-consult-r1.md                      26728 B  ccdc19bf6bb2115714abd53ca9f150554dccbe84bb74228330adbdc91e275e58
+    MATCH       verify_321.py                          12050 B  52dc0d98d1e24f97cea290fcc61f69e60b0edcd810db8bcbb1e49e19b6a6e89b
+    MATCH       verify_321r2.py                        22027 B  ff7e968f217352687182abb8d6121271e11e4f862f1beaa93cbf8c4aa562556e
+    MATCH       verify_321r3.py                        28186 B  22d42ce8f3efebbb7812abb6cf2ff26e59d74144c59fc85f8ad03d0fddcd2f7f
+    => 46 files listed: 42 pins asserted, all MATCH; 4 reported without prior pins.
+
+(2) manuscript PRE and the four certified payload pins
+    PRE   1804399 B  ca2732c748b4580af5df33ccd8143958d9c2dbd923dd78c1994b98da58f97aa4
+          sha1 7f8eb7e16ceaa95ea97631bae9e01908091c1a23  CRLF 10795  bareLF 0  bareCR 0  BOM False
+          anchor occurs once at byte 469775 (line 3167), preceded by a CRLF blank line
+    SRC   6850 B  8e71c16d714f19a78a4030f3bbe0fe5a93231eae0cae8eef8baa1bb7093c7c22
+          LF 39  content fragments 40  ASCII True  (no trailing LF)
+    INS   6893 B  ca4d0ed55c6d1e0ed6c17869b5eb0c1a9ca1b8deb415edde50c291b9eb602ffd  (recomputed via kit to_crlf_payload)
+          sha1 4282fc053025101d23db92e15f7aa8102fb353cb  CRLF 41
+    POST  1811292 B  21f9e9562a6068368bf5aae228d3f5394356c1634b52a67d861bd0d1a3e70083  (recomputed via kit splice_before)
+          sha1 f4f130e1afbcb35ac0be1d6b03c934ebee9630f4  byte-identical to appH-spliced-r3.tex on disk: True
+          PRE + INS = POST bytes: 1804399 + 6893 = 1811292  True
+
+(3) splice invariants
+    CRLF 10795 + 41 = 10836 == POST CRLF;  bare LF 0;  bare CR 0
+    backslash delta POST - PRE = 98638 - 98170 = 468  (item-144 escape guard)
+    payload occurs verbatim exactly once in POST at byte 469775 (lines 3167-3207);
+    anchor moves to byte 476668 (line 3208)
+    payload: PROGRAMME CONDITIONAL 1 (the single scoped closer);  \label 0;  \cite 0
+    census  Status:          PRE  11  POST  11  delta 0
+    census  Priority:        PRE  11  POST  11  delta 0
+    census  Completion:      PRE  11  POST  11  delta 0
+    census  CRITICAL PATH    PRE  12  POST  12  delta 0
+    census  PROGRAMME COND.  PRE 102  POST 103  delta 1  (the payload closer)
+
+    this script:  pin_check_321r5.py
+    this capture: out-pins-r5.txt (hash recorded in proposal-r5.md after the run)
+
+ALL PIN CHECKS PASS  (46 folder files listed: 42 pins asserted + PRE; 0 mismatches;
+                     INS and POST recomputed through the kit and byte-identical to the
+                     certified pins and to the bytes on disk; certificate inputs pinned,
+                     so no re-certification is needed for the round-5 record notes)

@@ -1,0 +1,35 @@
+Package 321 r3: M-A, the reflection fold measured under both readings
+==============================================================================
+envelope   |G(q)| <= ||D^2 g||_1 (n+1)^2/(4 q^2) <= A n/q^2,  A = K/(2c),
+           K = 40 M_1 + 4 M_2 (the round-3 collar-end-corrected constant)
+fold       r(q) = min(q, 2(n+1)-q);  |G(q)| = |G(r(q))| exactly
+intended   bound at q is  A n / r(q)^2          (n unchanged)
+literal    bound at q is  A r(q) / q^2          (n -> r(q) everywhere)
+
+  worst ratios over the WHOLE reflected range q = 1 .. 2n-1
+  n     c    step                        A        |G(q)-G(r(q))|_max   intended max   literal max
+  32    0.25 linear S(t)=t                80.000   7.24e-15             0.0134          13.5
+  32    0.25 exact C^inf mollifier       238.729   1.65e-14             0.0093           8.1
+  32    0.50 linear S(t)=t                40.000   1.68e-15             0.0077           6.6
+  32    0.50 exact C^inf mollifier       119.364   6.49e-15             0.0031           7.8
+  64    0.25 linear S(t)=t                80.000   2.42e-14             0.0182         108.5
+  64    0.25 exact C^inf mollifier       238.729   4.49e-14             0.0101          65.9
+  64    0.50 linear S(t)=t                40.000   4.50e-15             0.0084          52.3
+  64    0.50 exact C^inf mollifier       119.364   2.07e-14             0.0031          63.7
+  128   0.25 linear S(t)=t                80.000   9.16e-14             0.0184        1010.8
+  128   0.25 exact C^inf mollifier       238.729   1.81e-13             0.0113         607.5
+  128   0.50 linear S(t)=t                40.000   1.92e-14             0.0094         489.5
+  128   0.50 exact C^inf mollifier       119.364   7.96e-14             0.0035         596.2
+  256   0.25 linear S(t)=t                80.000   3.35e-13             0.0198        8103.8
+  256   0.25 exact C^inf mollifier       238.729   6.79e-13             0.0113        4878.9
+  256   0.50 linear S(t)=t                40.000   9.40e-14             0.0098        3894.9
+  256   0.50 exact C^inf mollifier       119.364   2.91e-13             0.0035        4782.7
+
+  => PC-8a the reflection identity holds to 6.79e-13 at every q of every setting
+  => PC-8b the intended reading holds with worst ratio 0.0198 <= 1
+  => PC-8c the literal reading FAILS, worst ratio 8103.8 (review-r2 M-A measured 184.9 at n=64)
+     The round-2 clause is therefore false as written, not merely
+     ambiguous; the round-3 payload ships 'with \(q\) replaced by \(r(q)\)'.
+
+M-A CHECK COMPLETE.  This is a bound on the compact-support family:
+not a convergence proof, not a limit, and it closes nothing in Problem A.

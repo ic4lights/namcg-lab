@@ -1,0 +1,118 @@
+Package 321 r2 verify: DEFAULTS
+==========================================================================
+settings: n=16,b=0.10,c=0.25, n=24,b=0.05,c=0.15, n=32,b=0.20,c=0.40, n=20,b=0.15,c=0.30, n=64,b=0.10,c=0.25, n=128,b=0.10,c=0.25
+
+C0/B2 compact-support control, asserted in BOTH directions:
+  n=16   c=0.25  r1: last=+1.000 tail.max=+1.000 FIRES  |  r2: last=+0.0 tail.max=+0.0 passes
+  n=24   c=0.15  r1: last=+1.000 tail.max=+1.000 FIRES  |  r2: last=+0.0 tail.max=+0.0 passes
+  n=32   c=0.40  r1: last=+1.000 tail.max=+1.000 FIRES  |  r2: last=+0.0 tail.max=+0.0 passes
+  n=20   c=0.30  r1: last=+1.000 tail.max=+1.000 FIRES  |  r2: last=+0.0 tail.max=+0.0 passes
+  n=64   c=0.25  r1: last=+1.000 tail.max=+1.000 FIRES  |  r2: last=+0.0 tail.max=+0.0 passes
+  n=128  c=0.25  r1: last=+1.000 tail.max=+1.000 FIRES  |  r2: last=+0.0 tail.max=+0.0 passes
+  => control fires on the r1 builders and passes on the r2 builders, at every
+     setting.  r1's control was vacuous (it asserted out_right.min()==0 on a
+     profile that was identically 1 there).
+
+C1/E1 lattice Wronskian factorization (off-default pairs):
+  n=16  m=3  (i=1,k=2): max|Wron - formula| = 4.16e-17
+  n=16  m=3  (i=2,k=9): max|Wron - formula| = 3.33e-16
+  n=24  m=5  (i=3,k=7): max|Wron - formula| = 2.54e-16
+  n=32  m=6  (i=1,k=31): max|Wron - formula| = 4.38e-16
+  n=20  m=4  (i=5,k=6): max|Wron - formula| = 1.16e-16
+  n=40  m=7  (i=2,k=39): max|Wron - formula| = 6.38e-16
+  n=17  m=2  (i=1,k=16): max|Wron - formula| = 4.10e-16
+  n=25  m=9  (i=4,k=20): max|Wron - formula| = 5.27e-16
+  n=33  m=4  (i=1,k=32): max|Wron - formula| = 3.02e-16
+  n=53  m=2  (i=7,k=52): max|Wron - formula| = 8.22e-16
+  worst E1 error: 8.22e-16
+  PC-1 sign-flip control fires: True
+
+C2/E2 Xi factorization through G, against BOTH g and the built matrix (m9):
+  n=16  m=2  (i=1,k=2): Xi_built=-5.579981e-02  |err|/max|Xi|=1.58e-17
+  n=16  m=2  (i=1,k=15): Xi_built=+1.665132e-02  |err|/max|Xi|=1.27e-16
+  n=24  m=1  (i=1,k=2): Xi_built=-4.633105e-03  |err|/max|Xi|=7.41e-18
+  n=24  m=1  (i=1,k=23): Xi_built=+4.576183e-03  |err|/max|Xi|=1.48e-17
+  n=32  m=6  (i=1,k=2): Xi_built=-1.188585e-01  |err|/max|Xi|=3.33e-17
+  n=32  m=6  (i=1,k=31): Xi_built=+4.067256e-07  |err|/max|Xi|=4.05e-16
+  n=20  m=3  (i=1,k=2): Xi_built=-7.969342e-02  |err|/max|Xi|=3.65e-17
+  n=20  m=3  (i=1,k=19): Xi_built=-3.010023e-03  |err|/max|Xi|=5.09e-16
+  n=64  m=6  (i=1,k=2): Xi_built=-3.016391e-02  |err|/max|Xi|=2.12e-17
+  n=64  m=6  (i=1,k=63): Xi_built=+1.415857e-06  |err|/max|Xi|=3.54e-17
+  n=128 m=13 (i=1,k=2): Xi_built=-3.749108e-02  |err|/max|Xi|=1.94e-17
+  n=128 m=13 (i=1,k=127): Xi_built=-1.306242e-08  |err|/max|Xi|=1.15e-15
+  worst |Xi_built - formula| / max|Xi| = 1.15e-15 ; worst relative error over the
+  non-degenerate pairs (|Xi_ik| > 1e-4 max) = 7.72e-13 ; largest max|Xi| = 4.3849e-01
+  n=16 : antisymmetry max|Xi+Xi^T| = 0.0e+00   max|Xi[y,y+m] - g/2| = 7.59e-19
+  n=24 : antisymmetry max|Xi+Xi^T| = 0.0e+00   max|Xi[y,y+m] - g/2| = 5.15e-19
+  n=32 : antisymmetry max|Xi+Xi^T| = 0.0e+00   max|Xi[y,y+m] - g/2| = 5.55e-17
+  PC-2 drop-G(i+k) control fires: True
+
+C3/E3 spectral weight identity:
+  lattice identity exact at n=16,32,64; continuum (k-i)^2/(ki) exact in the limit
+  PC-3 continuum-formula-on-lattice control fires: True
+
+C4/M4 band_fracs invariant: tot must equal C_2 = (1/2) sum_{i<k} W |Xi_ik|^2:
+  n=16   sharp    C_2(trace)=2.929624e-01  band_fracs tot=2.929624e-01  c2_spec(0.25)=2.929624e-01  ratios 1.000000 1.000000  sum(fr)=1.000000
+  n=16   compact  C_2(trace)=1.241315e-01  band_fracs tot=1.241315e-01  c2_spec(0.25)=1.241315e-01  ratios 1.000000 1.000000  sum(fr)=1.000000
+  n=16   tanh     C_2(trace)=2.395562e-04  band_fracs tot=2.395562e-04  c2_spec(0.25)=2.395562e-04  ratios 1.000000 1.000000  sum(fr)=1.000000
+  n=24   sharp    C_2(trace)=3.215321e-01  band_fracs tot=3.215321e-01  c2_spec(0.25)=3.215321e-01  ratios 1.000000 1.000000  sum(fr)=1.000000
+  n=24   compact  C_2(trace)=1.531290e-02  band_fracs tot=1.531290e-02  c2_spec(0.25)=1.531290e-02  ratios 1.000000 1.000000  sum(fr)=1.000000
+  n=24   tanh     C_2(trace)=1.156659e-06  band_fracs tot=1.156659e-06  c2_spec(0.25)=1.156659e-06  ratios 1.000000 1.000000  sum(fr)=1.000000
+  n=32   sharp    C_2(trace)=4.129319e-01  band_fracs tot=4.129319e-01  c2_spec(0.25)=4.129319e-01  ratios 1.000000 1.000000  sum(fr)=1.000000
+  n=32   compact  C_2(trace)=9.933794e-02  band_fracs tot=9.933794e-02  c2_spec(0.25)=9.933794e-02  ratios 1.000000 1.000000  sum(fr)=1.000000
+  n=32   tanh     C_2(trace)=1.394385e-03  band_fracs tot=1.394385e-03  c2_spec(0.25)=1.394385e-03  ratios 1.000000 1.000000  sum(fr)=1.000000
+  n=20   sharp    C_2(trace)=3.315344e-01  band_fracs tot=3.315344e-01  c2_spec(0.25)=3.315344e-01  ratios 1.000000 1.000000  sum(fr)=1.000000
+  n=20   compact  C_2(trace)=1.161897e-01  band_fracs tot=1.161897e-01  c2_spec(0.25)=1.161897e-01  ratios 1.000000 1.000000  sum(fr)=1.000000
+  n=20   tanh     C_2(trace)=5.484886e-04  band_fracs tot=5.484886e-04  c2_spec(0.25)=5.484886e-04  ratios 1.000000 1.000000  sum(fr)=1.000000
+  => band_fracs tot == c2_trace == c2_spec(0.25) exactly; fractions sum to 1.
+     (r1 returned sum(vals) = 2*C_2, which is why its Q1 numbers were doubled.)
+
+C5/PC-4 re-specified on the CORRECTED profile + B1 load-bearing control:
+  b=0.10 n=256: tanh C_2=1.0975e-04 bands=0.000 0.000 0.000 0.058 0.385 0.557
+            compact C_2=1.1179e-01 bands=0.000 0.000 0.068 0.602 0.182 0.148
+            r1 BROKEN compact C_2=6.9206e-01  (r1/r2 ratio 6.191)
+            PC-4' corrected-compact low-r weight exceeds tanh: True
+  b=0.20 n=256: tanh C_2=1.8327e-03 bands=0.000 0.001 0.001 0.029 0.428 0.541
+            compact C_2=1.9041e-01 bands=0.000 0.000 0.016 0.365 0.383 0.236
+            r1 BROKEN compact C_2=8.6188e-01  (r1/r2 ratio 4.527)
+            PC-4' corrected-compact low-r weight exceeds tanh: True
+  => the B1 fix changes C_2 by a factor > 1.5 at both separations, so the
+     correction is load-bearing, not cosmetic.
+
+C6/U-L1 triangle bound C_2 <= B(n), with PC-5 teeth:
+  n=16   b=0.10 sharp    C_2=2.9296e-01 B(n)=5.7464e-01 C2/B=0.510 | drop-G(p)=9.9101e-02 drop-G(q)=2.1020e-01 PC-5 fires=True
+  n=24   b=0.05 sharp    C_2=3.2153e-01 B(n)=6.5867e-01 C2/B=0.488 | drop-G(p)=1.6467e-01 drop-G(q)=1.6467e-01 PC-5 fires=True
+  n=32   b=0.20 sharp    C_2=4.1293e-01 B(n)=9.1141e-01 C2/B=0.453 | drop-G(p)=1.6908e-01 drop-G(q)=3.5714e-01 PC-5 fires=True
+  n=20   b=0.15 sharp    C_2=3.3153e-01 B(n)=6.7894e-01 C2/B=0.488 | drop-G(p)=1.3538e-01 drop-G(q)=2.3883e-01 PC-5 fires=True
+  n=64   b=0.10 sharp    C_2=6.0071e-01 B(n)=1.3559e+00 C2/B=0.443 | drop-G(p)=2.6939e-01 drop-G(q)=4.7659e-01 PC-5 fires=True
+  n=128  b=0.10 sharp    C_2=7.9372e-01 B(n)=1.8888e+00 C2/B=0.420 | drop-G(p)=3.9303e-01 drop-G(q)=6.5949e-01 PC-5 fires=True
+  => U-L1 holds at every setting; PC-5 fires for the sharp family (dropping
+     either sine term alone breaks the bound), so the assertion has teeth.
+
+C7/U-T uniform bound for the compact family, with PC-6 teeth:
+  n=32   c=0.40 H1=True ends0=True ||D2g||_1*ds=3.492<=K=55.364 A=69.21 bound=2.6204e+05 C_2=6.9471e-03 C2/bound=2.65e-08
+        PC-6a collar-at-end c=0.95: H1=False ends0=False -> control fires=True
+  n=64   c=0.25 H1=True ends0=True ||D2g||_1*ds=7.730<=K=55.364 A=110.73 bound=6.7081e+05 C_2=5.0285e-02 C2/bound=7.50e-08
+        PC-6a collar-at-end c=0.95: H1=False ends0=False -> control fires=True
+  n=128  c=0.25 H1=True ends0=True ||D2g||_1*ds=8.694<=K=55.364 A=110.73 bound=6.7081e+05 C_2=6.5057e-02 C2/bound=9.70e-08
+        PC-6a collar-at-end c=0.95: H1=False ends0=False -> control fires=True
+  PC-6b envelope constant A_n = max_q |G(q)| q^2 / n (q <= n+1), b=0.1:
+        n=64    sharp A_n=4.8325e+01   compact A_n=2.4072e+00
+        n=128   sharp A_n=1.3001e+02   compact A_n=2.7039e+00
+        n=256   sharp A_n=2.3872e+02   compact A_n=2.7023e+00
+        n=512   sharp A_n=5.1400e+02   compact A_n=2.6330e+00
+        n=1024  sharp A_n=1.0062e+03   compact A_n=2.6293e+00
+        sharp A_n grows by x20.8 from n=64 to n=1024 -> control fires=True
+  => H1, exact vanishing of the lattice-end data, the discrete identity, the
+     constant K and C_2 <= A^2 Psi_inf all asserted at every legal setting;
+     PC-6a (collar at the end) and PC-6b (sharp family) show the hypotheses
+     are load-bearing, so the theorem is not vacuous.
+
+C8 recomputed compact numbers (r1 reported these as void under B1):
+  b=0.05 compact c=0.25: C_2(16)=1.1295e-02 C_2(256)=1.5032e-02 C_2(1024)=1.2796e-02 alpha(16..1024)=+0.108 alpha(32..1024)=+0.028
+  b=0.10 compact c=0.25: C_2(16)=1.2413e-01 C_2(256)=1.0585e-01 C_2(1024)=1.0878e-01 alpha(16..1024)=+0.056 alpha(32..1024)=+0.046
+  b=0.20 compact c=0.25: C_2(16)=1.5973e-01 C_2(256)=1.8969e-01 C_2(1024)=1.9186e-01 alpha(16..1024)=+0.036 alpha(32..1024)=+0.022
+  => the corrected compact-support profile at fixed physical width is BOUNDED,
+     not divergent.  r1's A1 (divergence) is WITHDRAWN; its premise is reversed.
+
+ALL CHECKS PASS (DEFAULTS).  C0 fires both ways; PC-1, PC-2, PC-3, PC-4', PC-5, PC-6 fire.

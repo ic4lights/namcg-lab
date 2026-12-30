@@ -3164,6 +3164,47 @@ The area-law value \(m/2\) is reduced by an order of magnitude only for \(\delta
 The sharp-region tension with the dictionary requirement of Problem~A is conditional on the dictionary consuming only sharp regions, which is not established.
 None of this controls the growth, derives a bound or a cancellation mechanism, or takes the continuum limit of the sum; it treats \(b_2=0\) and first order only, and closes nothing in Problem~A.
 
+\paragraph{Exact lattice reduction of the first-order mean number of the region cut, and a uniform bound under refinement for compactly supported cuts (not closure).}
+Let the box lattice have \(n\) sites, spacing \(a=1/n\) and physical length \(1\), and let \(\Delta_\Pi\) be the tridiagonal graph Laplacian, with eigenvalues \(\lambda_k=2-2\cos(k\theta)=4\sin^2(k\theta/2)\), \(\theta=\pi/(n+1)\), and orthonormal eigenvectors \(v_k(y)=\sqrt{2/(n+1)}\,\sin(k\theta(y+1))\). For a region cut \(\chi[y]\in[0,1]\) at separation \(m=\max(1,\operatorname{round}(bn))\), the weight \(w[y]=-\tfrac12(\chi[y]-\chi[y+m])\) and the symmetric matrix \(T[y,y+m]=T[y+m,y]=w[y]\) give the real antisymmetric commutator \(\Xi=[T,\operatorname{diag}\chi]\), supported on the offsets \(\pm m\) and satisfying \(\Xi[y,y+m]=\tfrac12 g[y]\) with \(g[y]=(\chi[y]-\chi[y+m])^2\). The first-order mean number of the quasi-free state \(\omega_\epsilon\) then has the closed form
+\[
+C_2=\tfrac12\operatorname{Tr}(\Xi^2)-\tfrac12\operatorname{Tr}(D^{1/2}\Xi D^{-1/2}\Xi)
+=\tfrac12\sum_{i<k}W(\lambda_i/\lambda_k)\,|\Xi_{ik}|^2 ,
+\]
+with \(D=\Delta_\Pi+\epsilon\,\mathbf 1\) and \(W(r)=(1-\sqrt r)^2/\sqrt r\); its hypotheses are real antisymmetry of \(\Xi\) and positive definiteness of \(D\), and it is an identity, not an approximation. The cut dependence factors through one scalar sequence. A Wronskian computation gives the eigenvector product across the cut as a sum of two travelling waves, and summing it against \(g\) yields
+\[
+G(q):=\sum_{y=0}^{n-m-1}g[y]\,\sin\!\bigl(q\,u_t(y)\bigr),\qquad u_t(y)=(y+1+m/2)\,\theta ,
+\]
+\[
+\Xi_{ik}=\frac{1}{n+1}\Bigl[\sin\!\bigl(\tfrac{(i+k)m\theta}{2}\bigr)G(i-k)-\sin\!\bigl(\tfrac{(i-k)m\theta}{2}\bigr)G(i+k)\Bigr] .
+\]
+The weight is likewise exact,
+\[
+W(\lambda_i/\lambda_k)=\frac{\bigl(\sin(i\theta/2)-\sin(k\theta/2)\bigr)^2}{\sin(i\theta/2)\,\sin(k\theta/2)} ,
+\]
+and reduces to \((k-i)^2/(ki)\) when \(\lambda_k=(\pi k)^2\). Two consequences are used below. First, \(|\sin|\le1\) gives the triangle bound
+\[
+C_2\ \le\ B(n):=\frac12\sum_{i<k}W(\lambda_i/\lambda_k)\,\frac{\bigl(|G(k-i)|+|G(k+i)|\bigr)^2}{(n+1)^2} ,
+\]
+which consumes the same combination of \(G\) at \(k-i\) and \(k+i\) as \(\Xi_{ik}\) itself, rather than \(|G|\) alone. Second, an exact reflection identity, obtained from \((2(n+1)-q)u_t(y)=2\pi(y+1)+\pi m-qu_t(y)\) and \(\sin(\pi m-x)=(-1)^{m+1}\sin x\) with no smoothness input,
+\[
+G\bigl(2(n+1)-q\bigr)=(-1)^{m+1}\,G(q) ,
+\]
+gives \(|G(q)|=|G(r(q))|\) with \(r(q)=\min(q,2(n+1)-q)\le n+1\), so the envelope of \(|G|\) need only be controlled on the folded range. Writing \(S_p=\sum_{i=1}^{n-p}W(\lambda_i/\lambda_{i+p})\) and \(T_q=\sum_{i<k,\ i+k=q}W(\lambda_i/\lambda_k)\), concavity of the sine on \([0,\pi]\) gives \(S_p\le\pi p\,H_p\) uniformly in \(n\), with \(H_p=\sum_{j\le p}j^{-1}\), and \(T_q\le\tfrac{2\pi^2}{3}q+\tfrac{8\pi^2}{3}q\bigl(1+\log(q/2)\bigr)\); for the reflected half, \(T_{2(n+1)-r}\le r^5\theta^4/32\) when \(3\le r\le(n+1)/2\). These three estimates combine into the following uniform bound.
+Let the collar width in lattice sites be \(\delta_s=cn\) with \(c\in(0,1)\) fixed, so that the physical width \(\delta_s/n=c\) is fixed under refinement, and let the cut have compact support with a monotone step \(S\) satisfying \(S(0)=0\), \(S(1)=1\) and \(0\le S\le1\) that is twice continuously differentiable on the closed interval \([0,1]\), so that \(M_1=\sup|S'|\) and \(M_2=\sup|S''|\) are finite by compactness, and suppose the collar lies strictly inside the box, \(m+1<y_0\) and \(n-m-2>y_1\). Then \(g\) and its first difference vanish at both lattice ends, the boundary terms of the two-fold Abel summation are exactly zero, and with \(h[y]=\chi[y]-\chi[y+m]\) the exact discrete identity
+\[
+D^2(h^2)[y]=(Dh[y])^2+(Dh[y+1])^2+2\,h[y+1]\,D^2h[y]
+\]
+gives \(\|D^2g\|_1\le2\|Dh\|_\infty\|Dh\|_1+2\|h\|_\infty\|D^2h\|_1\), and with the four bounds below this is \(\|D^2g\|_1\le K/\delta_s\) with \(K=40M_1+4M_2\), using \(\|h\|_\infty\le1\), \(\|Dh\|_1\le2\,\mathrm{TV}(\chi)\le2\) for a cut with \(\chi[y]\in[0,1]\), \(\|Dh\|_\infty\le2M_1/\delta_s\) and \(\|D^2h\|_1\le2(M_2+8M_1)/\delta_s\). The fourth of these carries the collar-end term that \(M_2\) alone does not see: \(M_2\) bounds the bulk of the second difference of \(\chi\), while at each collar end \(D\chi\) jumps by at most \(M_1/\delta_s\) and at most four lattice sites have a three-point stencil straddling a collar end, which contributes \(8M_1/\delta_s\) in total. Since \(\sin x\ge2x/\pi\) on \([0,\pi/2]\) gives \(|\sin(q\theta/2)|\ge q/(n+1)\), two-fold Abel summation yields the envelope
+\[
+|G(q)|\ \le\ \|D^2g\|_1\,\frac{(n+1)^2}{4q^2}\ \le\ A\,\frac{n}{q^2},\qquad A=\frac{K}{2c},
+\]
+valid for \(q\le n+1\) and, by the reflection identity, for every \(q\in[1,2n-1]\) with \(q\) replaced by \(r(q)\). Combining with \(B(n)\), the three weight estimates and \(n^2/(n+1)^2\le1\) gives \(C_2(n)\le A^2(\Psi_p+\Psi_q)\) with
+\[
+\Psi_p=\sum_{p\ge1}\frac{\pi H_p}{p^3},\qquad
+\Psi_q=\sum_{r\ge3}\frac{(2\pi^2/3)+(8\pi^2/3)\bigl(1+\log(r/2)\bigr)}{r^3}+\frac{\pi^2}{256}+\frac{8\pi^2(5+4\log3)}{16} ,
+\]
+both convergent, hence \(C_2(n)\le A^2\Psi\) for every \(n\ge3\) with \(\Psi=\Psi_p+\Psi_q\) independent of \(n\). One integration by parts is provably insufficient for this argument: the first Abel term survives as \(O(n/q)\), and the constant the resulting envelope produces is infinite, \(\sum_p H_p/p\) on the \(p\)-diagonal and \(\sum_q T_q/q^2\) on the \(q\)-diagonal with \(T_q\) growing like \(q\log q\), so the second-order Abel step and the vanishing of the lattice-end data are both needed. The dichotomy between cut families is therefore located in the boundary data of \(g\) at the two lattice ends, and not in the smoothness class of the cut: a family whose ramp attains its endpoint values only in the limit retains nonzero end data of size independent of \(n\), and the first Abel term then survives as \(O(n/q)\). That observation is a guide to which families the estimate applies to; it is not asserted here as a theorem about any family, and no claim is made that the estimate fails outside the compactly supported family. The bound is a statement about the compactly supported family defined above; it does not apply to the smooth profile of the preceding paragraph, whose ramp attains its endpoint values only in the limit. The result above is a bound on \(C_2\) uniform in the refinement, not a proof of convergence of \(C_2(n)\) to a continuum value, and it does not identify the limit. It is a lattice-level statement about the matrix model of Definition~\ref{def:rhoD}; the passage to the dictionary of Assumption~\ref{ass:dictionary} and the status of the target in Section~\ref{sec:status-A} are untouched by it, and nothing here closes Problem~A. PROGRAMME CONDITIONAL.
+
 \paragraph{Overall sign of the tree-level transfer of the quartic term on a constant background (not closure).}
 Let \(\bar X^\mu\) be Hermitian with \([\bar X^\mu,\bar X^\nu]=\mathrm i\bar\Theta^{\mu\nu}\), where \(\bar\Theta\) is constant, real and non-degenerate, in the irreducible Weyl representation of Remark~\ref{rem:ch3-trace-quadratic}, with the matrix indices contracted by \(\eta\) as in Equation~\eqref{eq:Smatrix}, and with the transverse coordinates of Definition~\ref{def:matrix-coords-ext} vanishing in the background.
 For a Hermitian Hilbert--Schmidt fluctuation \(\varphi\) along a transverse direction of Definition~\ref{def:matrix-coords-ext}, which has \(\eta_{II}=+1\), the second-order part of the quartic term of Equation~\eqref{eq:Smatrix}, with its printed coefficient, is

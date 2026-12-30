@@ -1,0 +1,110 @@
+Package 321 r3: the M-C repair (option (a): the collar-end boundary term is carried)
+==============================================================================
+
+(0) step endpoints, monotonicity, range and M_1, M_2.
+    S(0)=0, S(1)=1, 0<=S<=1 and monotonicity are the round-3 H2
+    conditions.  The first two are what make chi[y] = C((y1-y)/ds) the
+    pack's compact_chi exactly (L1); 0<=S<=1 is what the round-2 chain
+    already used through ||h||_inf <= 1; monotonicity is what makes
+    TV(chi) <= 1 true, hence ||Dh||_1 <= 2 TV(chi) <= 2.  All are
+    checked here on a 200001-point grid for every step of the pack:
+  linear S(t)=t              C^2=True  mono=True  range01=True  S(0)=0.0e+00 S(1)=1.000000000000  M1=1.000000 M2=0.000012  K_old=8.0000 K_new=40.0000
+  quintic 6t^5-15t^4+10t^3   C^2=True  mono=True  range01=True  S(0)=0.0e+00 S(1)=1.000000000000  M1=1.875000 M2=5.773659  K_old=38.0946 K_new=98.0946
+  cubic 3t^2-2t^3            C^2=True  mono=True  range01=True  S(0)=0.0e+00 S(1)=1.000000000000  M1=1.500000 M2=5.999941  K_old=35.9998 K_new=83.9998
+  exact C^inf mollifier      C^2=True  mono=True  range01=True  S(0)=0.0e+00 S(1)=1.000000000000  M1=2.000000 M2=9.841064  K_old=55.3643 K_new=119.3643
+  400-point table (m10)      C^2=False mono=True  range01=True  S(0)=0.0e+00 S(1)=1.000000000000  M1=2.605341 M2=4926.062160  K_old=19725.0914 K_new=19808.4623
+  => all five pack steps satisfy the three conditions round 3 ADDS to H2
+     (monotone, S(0)=0, S(1)=1, 0<=S<=1), so the clarification states what
+     the round-2 chain already used and narrows nothing.  The C^2 clause of
+     H2 is unchanged from round 2 and is satisfied by four of the five steps
+     (linear, quintic, cubic, exact mollifier); the 400-point table step is
+     C^2 only up to the table (m10) and (L2) is not asserted for it.
+  => the linear step has M_2 = 0 analytically (S''(t) = 0 identically; the symmetric
+     second difference measures it at 5.6e-11, the cancellation roundoff of a finite
+     difference), and the 1.2e-5 above is the np.gradient artefact) and M_1 = 1:
+     a C^inf member of H2 whose entire second difference is collar-end.
+     The 400-point table step is C^2 only up to the table (m10); (L2)
+     is not asserted for it and section (3) says so where it appears.
+
+(1) M-C reproduced: the OLD bound fails on S(t)=t; the NEW bound holds.
+    n     c   ||D2chi||_1*ds  ||D2h||_1*ds   OLD 2M2*ds  NEW 2(M2+8M1)  PC-7a  PC-7b
+    32    0.25      2.0000        4.0000     0.0000      16.0000       True     True
+    32    0.50      2.0000        4.0000     0.0000      16.0000       True     True
+    64    0.25      2.0000        4.0000     0.0000      16.0000       True     True
+    64    0.50      2.0000        4.0000     0.0000      16.0000       True     True
+    128   0.25      2.0000        4.0000     0.0000      16.0000       True     True
+    128   0.50      2.0000        4.0000     0.0000      16.0000       True     True
+    256   0.25      2.0000        4.0000     0.0000      16.0000       True     True
+    256   0.50      2.0000        4.0000     0.0000      16.0000       True     True
+  => PC-7a fires at all 8 settings and reproduces the review's measured
+     4/delta_s exactly (and ||D^2 chi||_1 = 2/delta_s, the two collar-end
+     jumps); PC-7b passes at all of them with a factor-4 margin (4 against 16).
+
+(2) structural claims (L1)-(L4), asserted at every C^2 step and setting:
+    asserted at 84 (n, c, step) settings: L1, L2 (count and magnitude),
+    L3 (|E| <= 4, max observed |E| = 4, and each term <= 2M_1/ds) and L4.
+    No dead assertion: each is checked on a set that is non-empty at every setting.
+
+(3) the full chain with K = 40 M_1 + 4 M_2 (L5), asserted everywhere:
+    n     c    step                        ||D2g||_1*ds    K_new    ratio   H1  ends0
+    32    0.25  linear S(t)=t                  2.5000    40.000  0.0625   True   True
+    32    0.25  exact C^inf mollifier          6.7866   119.364  0.0569   True   True
+    32    0.50  linear S(t)=t                  1.2500    40.000  0.0312   True   True
+    32    0.50  exact C^inf mollifier          2.4990   119.364  0.0209   True   True
+    64    0.25  linear S(t)=t                  2.7500    40.000  0.0687   True   True
+    64    0.25  exact C^inf mollifier          7.7304   119.364  0.0648   True   True
+    64    0.50  linear S(t)=t                  1.3750    40.000  0.0344   True   True
+    64    0.50  exact C^inf mollifier          2.6067   119.364  0.0218   True   True
+    128   0.25  linear S(t)=t                  3.1250    40.000  0.0781   True   True
+    128   0.25  exact C^inf mollifier          8.6944   119.364  0.0728   True   True
+    128   0.50  linear S(t)=t                  1.5625    40.000  0.0391   True   True
+    128   0.50  exact C^inf mollifier          3.0194   119.364  0.0253   True   True
+    256   0.25  linear S(t)=t                  3.1875    40.000  0.0797   True   True
+    256   0.25  exact C^inf mollifier          8.7006   119.364  0.0729   True   True
+    256   0.50  linear S(t)=t                  1.5938    40.000  0.0398   True   True
+    256   0.50  exact C^inf mollifier          3.0256   119.364  0.0253   True   True
+    512   0.25  linear S(t)=t                  3.1562    40.000  0.0789   True   True
+    512   0.25  exact C^inf mollifier          8.5218   119.364  0.0714   True   True
+    512   0.50  linear S(t)=t                  1.5781    40.000  0.0395   True   True
+    512   0.50  exact C^inf mollifier          2.9252   119.364  0.0245   True   True
+    => the chain is asserted at 100 (n, c, step) settings with H1 true;
+       worst ||D^2g||_1*delta_s / K_new = 0.1299, so the bound holds with margin.
+       The linear ramp -- the member that falsified the round-2 chain -- is
+       covered: its ||D^2g||_1*delta_s is 2.5-3.2 against K_new = 40.
+
+(4) envelope |G(q)| <= A n/q^2 and C_2 <= A^2 Psi with A = K_new/(2c):
+    n     c    step                         A_new       A_old    env-ratio   C_2/bound
+    64    0.25  linear S(t)=t              8.0000e+01  1.6000e+01     0.0182     1.257e-08
+    64    0.25  exact C^inf mollifier      2.3873e+02  1.1073e+02     0.0101     1.613e-08
+    64    0.50  linear S(t)=t              4.0000e+01  8.0000e+00     0.0084     2.864e-09
+    64    0.50  exact C^inf mollifier      1.1936e+02  5.5364e+01     0.0031     3.307e-09
+    128   0.25  linear S(t)=t              8.0000e+01  1.6000e+01     0.0184     1.701e-08
+    128   0.25  exact C^inf mollifier      2.3873e+02  1.1073e+02     0.0113     2.086e-08
+    128   0.50  linear S(t)=t              4.0000e+01  8.0000e+00     0.0094     3.867e-09
+    128   0.50  exact C^inf mollifier      1.1936e+02  5.5364e+01     0.0035     4.775e-09
+    256   0.25  linear S(t)=t              8.0000e+01  1.6000e+01     0.0198     1.713e-08
+    256   0.25  exact C^inf mollifier      2.3873e+02  1.1073e+02     0.0113     2.112e-08
+    256   0.50  linear S(t)=t              4.0000e+01  8.0000e+00     0.0098     3.897e-09
+    256   0.50  exact C^inf mollifier      1.1936e+02  5.5364e+01     0.0035     4.824e-09
+    512   0.25  linear S(t)=t              8.0000e+01  1.6000e+01     0.0194     1.604e-08
+    512   0.25  exact C^inf mollifier      2.3873e+02  1.1073e+02     0.0110     2.014e-08
+    512   0.50  linear S(t)=t              4.0000e+01  8.0000e+00     0.0094     3.653e-09
+    512   0.50  exact C^inf mollifier      1.1936e+02  5.5364e+01     0.0034     4.463e-09
+  Psi_inf = 54.712015 (unchanged from round 2: the repair changes K, not the weights).
+
+(5) slack of the shipped collar-end constant (the (L6) refinement):
+    step                        max ||D2chi||_1*ds    M2+8M1 (shipped)   M2+6M1 (L6)
+    linear S(t)=t                  2.0000               8.000             6.000
+    quintic 6t^5-15t^4+10t^3       3.7490              20.774            17.024
+    cubic 3t^2-2t^3                2.9996              18.000            15.000
+    exact C^inf mollifier          3.9995              25.841            21.841
+    400-point table (m10)          5.2079            4946.905          4941.694
+    => the shipped 8 M_1 covers every measured value with margin; the (L6)
+       refinement to 6 M_1 (K = 32 M_1 + 4 M_2) is recorded, not shipped.
+
+M-C REPAIR COMPLETE.  The OLD inequality ||D^2h||_1 <= 2M_2/delta_s is
+false on S(t)=t (PC-7a fires, measured 4/delta_s against a bound of 0);
+the NEW ||D^2h||_1 <= 2(M_2+8M_1)/delta_s holds on every C^2 step of the
+pack (PC-7b), and K = 40 M_1 + 4 M_2 re-asserts the envelope and the
+assembled bound C_2 <= A^2 Psi at every setting.  This is still a BOUND on
+the compact-support family: not a convergence proof, not a limit.

@@ -1,0 +1,73 @@
+Package 321 r2 investigate: bands (M4), tanh convergence (m7), continuum limits
+==========================================================================
+
+(M4) self-check: band_fracs C_2 == c2_trace, and r1's value was 2x this:
+  n=128  m=13  band_fracs C2=1.08590499e-04  c2_trace=1.08590499e-04  ratio=1.000000 (must be 1)
+  n=128  m=13  band_fracs C2=1.10243438e-01  c2_trace=1.10243438e-01  ratio=1.000000 (must be 1)
+  n=64   m=6   band_fracs C2=6.00708461e-01  c2_trace=6.00708461e-01  ratio=1.000000 (must be 1)
+
+(Q1) band distribution of C_2 in log bins of r = lam_i/lam_k, n=128, b=0.1, m=13:
+  sharp                C2=7.937246e-01
+      bands (r low->high): 0.242 0.147 0.222 0.199 0.123 0.068   sum=1.0000
+      top blocks: (1,10) (1,8) (1,12) (1,6) (1,30)
+  compact c=0.25       C2=1.102434e-01
+      bands (r low->high): 0.000 0.002 0.360 0.336 0.178 0.125   sum=1.0000
+      top blocks: (1,8) (1,10) (1,6) (1,12) (1,14)
+  compact exact-C^inf  C2=6.505671e-02
+      bands (r low->high): 0.000 0.000 0.304 0.375 0.186 0.134   sum=1.0000
+      top blocks: (1,8) (1,10) (1,6) (1,12) (1,4)
+  tanh c=0.25          C2=1.085905e-04
+      bands (r low->high): 0.000 0.000 0.000 0.061 0.395 0.544   sum=1.0000
+      top blocks: (1,4) (2,5) (1,2) (3,6) (1,6)
+
+  same at n=256, b=0.1, m=26:
+  sharp                C2=1.012575e+00  bands: 0.196 0.153 0.153 0.296 0.125 0.078
+  compact c=0.25       C2=1.117914e-01  bands: 0.000 0.000 0.068 0.602 0.182 0.148
+  tanh c=0.25          C2=1.097486e-04  bands: 0.000 0.000 0.000 0.058 0.385 0.557
+
+(Q2) tanh c=0.25, b=0.1 -- m7: bounded at ~1e-4 over n=64..512,
+     consistent with the continuum 1.03e-4, NOT monotone:
+     n=16..512: 16:2.395562e-04 32:6.983800e-05 64:7.335448e-05 128:1.085905e-04 256:1.097486e-04 512:1.009657e-04
+     n=64..512: min=7.335448e-05 max=1.097486e-04  max/min=1.496  (non-monotone: True)
+     scatter over n=16..256: factor 3.43
+
+     corrected compact c=0.25, b=0.1 (the r1 values here were VOID, B1):
+       n=64    m=6   C2(table step)=9.078563e-02  C2(exact C^inf)=5.028498e-02
+       n=128   m=13  C2(table step)=1.102434e-01  C2(exact C^inf)=6.505671e-02
+       n=256   m=26  C2(table step)=1.117914e-01  C2(exact C^inf)=6.586940e-02
+       n=512   m=51  C2(table step)=1.084266e-01  C2(exact C^inf)=6.280094e-02
+       n=1024  m=102 C2(table step)=1.087766e-01  C2(exact C^inf)=6.298165e-02
+
+(Q3) continuum C_2 (mode cutoff K) vs lattice C_2:
+  b=0.10  compact c=0.25 (table step)
+     C2_cont: K=200:1.091134e-01  K=400:1.095380e-01  K=800:1.097466e-01  K=1600:1.098500e-01
+     n=256   C2_lattice=1.117914e-01
+     n=512   C2_lattice=1.084266e-01
+     n=1024  C2_lattice=1.087766e-01
+  b=0.10  compact c=0.25 (exact C^inf)
+     C2_cont: K=200:6.341082e-02  K=400:6.363359e-02  K=800:6.374347e-02  K=1600:6.379805e-02
+     n=256   C2_lattice=6.586940e-02
+     n=512   C2_lattice=6.280094e-02
+     n=1024  C2_lattice=6.298165e-02
+  b=0.10  tanh c=0.25
+     C2_cont: K=150:1.024455e-04  K=300:1.028729e-04  K=600:1.030974e-04
+     n=256   C2_lattice=1.097486e-04
+     n=512   C2_lattice=1.009657e-04
+     n=1024  C2_lattice=1.012608e-04
+  b=0.20  compact c=0.25 (table step)
+     C2_cont: K=200:1.910641e-01  K=400:1.916913e-01  K=800:1.920015e-01  K=1600:1.921558e-01
+     n=256   C2_lattice=1.904056e-01
+     n=512   C2_lattice=1.913431e-01
+     n=1024  C2_lattice=1.918604e-01
+  b=0.20  compact c=0.25 (exact C^inf)
+     C2_cont: K=200:1.662605e-01  K=400:1.667917e-01  K=800:1.670548e-01  K=1600:1.671857e-01
+     n=256   C2_lattice=1.656315e-01
+     n=512   C2_lattice=1.664195e-01
+     n=1024  C2_lattice=1.669583e-01
+  b=0.20  tanh c=0.25
+     C2_cont: K=150:1.856424e-03  K=300:1.863472e-03  K=600:1.868023e-03
+     n=256   C2_lattice=1.832736e-03
+     n=512   C2_lattice=1.841258e-03
+     n=1024  C2_lattice=1.880833e-03
+
+Done.

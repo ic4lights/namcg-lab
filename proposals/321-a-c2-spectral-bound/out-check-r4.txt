@@ -1,0 +1,246 @@
+check_321r4_m1.py -- round-4 independent check of the M-1 attribution
+record-only: no payload byte, script byte or manuscript byte changes.
+
+(0) the counterexample step and its constants (analytic, then measured)
+    S(t) = 0.9(3t^2-2t^3) + 0.05 t
+    S(0) = 0.000000    S(1) = 0.950000    (gluing would need S(1) = 1)
+    S'(t) = 5.4 t(1-t) + 0.05;  min on [0,1] = 0.050000 > 0  => strictly monotone
+    range of S on [0,1]:  [0.000000, 0.950000]  subset [0,1]
+    M_1 analytic 1.400000   measured 1.400000
+    M_2 analytic 5.400000   measured 5.400000
+    => inside the class except for gluing: monotone yes, 0<=S<=1 yes,
+       C^2 yes, S(0)=0 yes, S(1)=1 NO.  This is the step review-r3 M-1 used.
+
+(1) PC-9a: the four lattice-end data are EXACTLY 0.0 with H1 true, for
+    BOTH the gluing and the non-gluing step.  The Abel boundary terms
+    therefore vanish from H1 alone (PC-9a must PASS):
+    n     c    step                    H1    g[0]   g[L-1]  Dg[0]   Dg[-1]
+    19    0.15  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    19    0.15  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    19    0.25  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    19    0.25  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    19    0.50  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    19    0.50  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    32    0.15  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    32    0.15  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    32    0.25  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    32    0.25  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    32    0.50  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    32    0.50  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    64    0.15  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    64    0.15  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    64    0.25  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    64    0.25  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    64    0.50  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    64    0.50  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    128   0.15  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    128   0.15  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    128   0.25  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    128   0.25  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    128   0.50  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    128   0.50  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    256   0.15  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    256   0.15  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    256   0.25  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    256   0.25  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    256   0.50  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    256   0.50  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    512   0.15  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    512   0.15  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    512   0.25  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    512   0.25  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    512   0.50  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    512   0.50  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    1024  0.15  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    1024  0.15  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    1024  0.25  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    1024  0.25  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    1024  0.50  gluing linear S=t       True  0.0  0.0  0.0  0.0
+    1024  0.50  NON-GLUING S(1)=0.95    True  0.0  0.0  0.0  0.0
+    => PC-9a PASSES at all 42 settings; the end data are exactly 0.0, not
+       merely small.  The non-gluing step is included, so the vanishing of
+       the Abel boundary terms cannot depend on S(0)=0, S(1)=1.
+
+    The derivation behind PC-9a (why H1 alone suffices, for ANY step):
+    u(y) = (y1-y)/delta_s.  chi[y] = 1 whenever u(y) >= 1 and 0 whenever
+    u(y) <= 0, independently of the values S takes inside the collar.  With
+    L = n-m and m = m_of(n, 0.1):
+      g[0]   = (chi[0]   - chi[m])^2     = 0  iff  m     <= y0
+      g[1]   = (chi[1]   - chi[m+1])^2   = 0  iff  m+1   <= y0
+      g[L-2] = (chi[L-2] - chi[L-2+m])^2 = 0  iff  n-m-2 >= y1
+      g[L-1] = (chi[L-1] - chi[L-1+m])^2 = 0  iff  n-m-1 >= y1
+    H1 is m+1 < y0 and n-m-2 > y1, which implies all four; Dg[0] = g[1]-g[0]
+    and Dg[-1] = g[L-1]-g[L-2] vanish with them.  No value of S enters.
+
+(2) PC-9b / PC-9c: the collar-end first-difference bound (L1),
+    sup|D chi| <= M_1/delta_s.  It HOLDS for a gluing step (PC-9b, with
+    equality attained) and FAILS for the non-gluing step (PC-9c, must FIRE):
+    n     c    step                    sup|Dchi|    M_1/ds    ratio   (L1)
+    64    0.15  gluing linear S=t         0.104167   0.104167   1.0000   True
+    64    0.15  NON-GLUING S(1)=0.95      0.143799   0.145833   0.9860   True
+    64    0.25  gluing linear S=t         0.062500   0.062500   1.0000   True
+    64    0.25  NON-GLUING S(1)=0.95      0.087061   0.087500   0.9950   True
+    64    0.50  gluing linear S=t         0.031250   0.031250   1.0000   True
+    64    0.50  NON-GLUING S(1)=0.95      0.054144   0.043750   1.2376   False
+    128   0.15  gluing linear S=t         0.052083   0.052083   1.0000   True
+    128   0.15  NON-GLUING S(1)=0.95      0.072662   0.072917   0.9965   True
+    128   0.25  gluing linear S=t         0.031250   0.031250   1.0000   True
+    128   0.25  NON-GLUING S(1)=0.95      0.054144   0.043750   1.2376   False
+    128   0.50  gluing linear S=t         0.015625   0.015625   1.0000   True
+    128   0.50  NON-GLUING S(1)=0.95      0.051434   0.021875   2.3512   False
+    256   0.15  gluing linear S=t         0.026042   0.026042   1.0000   True
+    256   0.15  NON-GLUING S(1)=0.95      0.050333   0.036458   1.3806   False
+    256   0.25  gluing linear S=t         0.015625   0.015625   1.0000   True
+    256   0.25  NON-GLUING S(1)=0.95      0.051434   0.021875   2.3512   False
+    256   0.50  gluing linear S=t         0.007812   0.007812   1.0000   True
+    256   0.50  NON-GLUING S(1)=0.95      0.050555   0.010937   4.6221   False
+    512   0.15  gluing linear S=t         0.013021   0.013021   1.0000   True
+    512   0.15  NON-GLUING S(1)=0.95      0.050333   0.018229   2.7611   False
+    512   0.25  gluing linear S=t         0.007812   0.007812   1.0000   True
+    512   0.25  NON-GLUING S(1)=0.95      0.050555   0.010937   4.6221   False
+    512   0.50  gluing linear S=t         0.003906   0.003906   1.0000   True
+    512   0.50  NON-GLUING S(1)=0.95      0.050236   0.005469   9.1861   False
+    => PC-9b PASSES at every one of the 12 gluing settings (worst ratio
+       1.0000: equality is attained on the linear step, where the Lipschitz
+       bound is sharp).  PC-9c FIRES at 9 of the 12 non-gluing settings.
+       The 3 that do not fire are n=64 c=0.15, n=64 c=0.25 and n=128
+       c=0.15, and the reason is recorded rather than hidden: at a narrow
+       collar the lattice slope of the ramp, M_1/delta_s, already exceeds
+       the non-gluing gap 1 - S(1 - 1/delta_s), so the jump is not the
+       largest first difference and (L1) survives by accident.  The
+       criterion is therefore
+         (L1) fails  iff  1 - S(1 - 1/delta_s) > M_1/delta_s,
+       which for this step holds once delta_s is large enough that the gap
+       approaches 1 - S(1) = 0.05 while M_1/delta_s -> 0.  Gluing is what
+       makes the left-hand side vanish for EVERY delta_s, which is why it
+       is a hypothesis and not a coincidence.
+    the review-r3 M-1 setting n=256, c=0.25: sup|D chi| = 0.051434 against
+    M_1/delta_s = 0.021875, ratio 2.3512.  The failure is the jump from the
+    constant 1 down to S(1 - 1/delta_s), measured analytically as
+      1 - S(63/64) = 0.051433563   against   M_1/delta_s = 1.40/64 = 0.021875000
+    so (L1) fails by the non-gluing gap 1 - S(1) = 0.05 plus the slope
+    term, and K = 40 M_1 + 4 M_2 would NOT be justified for this step.
+
+(3) PC-9d / PC-9e: the downstream bound ||Dh||_inf <= 2 M_1/delta_s, on
+    which the shipped 8 M_1 collar-end term rests.  It holds for a gluing
+    step and FAILS for the non-gluing step:
+    n     c    step                    ||Dh||_inf   2M_1/ds    ratio   bound
+    64    0.15  gluing linear S=t          0.104167   0.208333   0.5000   True
+    64    0.15  NON-GLUING S(1)=0.95       0.143799   0.291667   0.4930   True
+    64    0.25  gluing linear S=t          0.062500   0.125000   0.5000   True
+    64    0.25  NON-GLUING S(1)=0.95       0.079150   0.175000   0.4523   True
+    64    0.50  gluing linear S=t          0.031250   0.062500   0.5000   True
+    64    0.50  NON-GLUING S(1)=0.95       0.054144   0.087500   0.6188   True
+    128   0.15  gluing linear S=t          0.052083   0.104167   0.5000   True
+    128   0.15  NON-GLUING S(1)=0.95       0.072662   0.145833   0.4983   True
+    128   0.25  gluing linear S=t          0.031250   0.062500   0.5000   True
+    128   0.25  NON-GLUING S(1)=0.95       0.054144   0.087500   0.6188   True
+    128   0.50  gluing linear S=t          0.015625   0.031250   0.5000   True
+    128   0.50  NON-GLUING S(1)=0.95       0.051434   0.043750   1.1756   False
+    256   0.15  gluing linear S=t          0.026042   0.052083   0.5000   True
+    256   0.15  NON-GLUING S(1)=0.95       0.050333   0.072917   0.6903   True
+    256   0.25  gluing linear S=t          0.015625   0.031250   0.5000   True
+    256   0.25  NON-GLUING S(1)=0.95       0.051434   0.043750   1.1756   False
+    256   0.50  gluing linear S=t          0.007812   0.015625   0.5000   True
+    256   0.50  NON-GLUING S(1)=0.95       0.050555   0.021875   2.3111   False
+    512   0.15  gluing linear S=t          0.013021   0.026042   0.5000   True
+    512   0.15  NON-GLUING S(1)=0.95       0.050333   0.036458   1.3806   False
+    512   0.25  gluing linear S=t          0.007812   0.015625   0.5000   True
+    512   0.25  NON-GLUING S(1)=0.95       0.050555   0.021875   2.3111   False
+    512   0.50  gluing linear S=t          0.003906   0.007812   0.5000   True
+    512   0.50  NON-GLUING S(1)=0.95       0.050236   0.010937   4.5930   False
+    => PC-9d PASSES at every one of the 12 gluing settings.  PC-9e FIRES at
+       6 of the 12 non-gluing settings; the 6 that do not fire are exactly
+       the settings where (L1) itself survived in section (2) or where the
+       factor 2 absorbs the excess.  The 8 M_1 collar-end term is therefore
+       a consequence of the GLUING conditions through (L1): the corrected
+       attribution of review-r3 M-1.
+       Note for the record: on the gluing linear step ||Dh||_inf is exactly
+       0.5000 x 2 M_1/delta_s at every setting, which is the factor-2 margin
+       review-r3 measured against the shipped 8 M_1 and the (L6) refinement.
+
+(4) PC-9f: the two OTHER attributions of proposal-r3.md L331-333 are
+    correct.  ||h||_inf <= 1 needs 0 <= S <= 1; TV(chi) <= 1 needs
+    monotonicity.  Both hold for the non-gluing step, so neither can be the
+    step M-1 is about:
+    n     c    step                    ||h||_inf   TV(chi)   (L1 fails?)
+    64    0.25  gluing linear S=t         0.375000   1.000000   False
+    64    0.25  NON-GLUING S(1)=0.95      0.501270   1.000000   False
+    64    0.50  gluing linear S=t         0.187500   1.000000   False
+    64    0.50  NON-GLUING S(1)=0.95      0.259534   1.000000   True
+    128   0.25  gluing linear S=t         0.406250   1.000000   False
+    128   0.25  NON-GLUING S(1)=0.95      0.538043   1.000000   True
+    128   0.50  gluing linear S=t         0.203125   1.000000   False
+    128   0.50  NON-GLUING S(1)=0.95      0.280537   1.000000   True
+    256   0.25  gluing linear S=t         0.406250   1.000000   False
+    256   0.25  NON-GLUING S(1)=0.95      0.538579   1.000000   True
+    256   0.50  gluing linear S=t         0.203125   1.000000   False
+    256   0.50  NON-GLUING S(1)=0.95      0.280604   1.000000   True
+    => PC-9f PASSES at all 12 settings: ||h||_inf <= 1 and TV(chi) <= 1 both
+       hold for the non-gluing step.  0 <= S <= 1 is what ||h||_inf <= 1
+       uses; monotonicity is what TV(chi) <= 1 uses; neither uses gluing.
+
+(5) PC-9g: the shipped chain with K = 40 M_1 + 4 M_2 still holds at every
+    C^2 gluing setting of this grid.  The correction is to the REASON the
+    gluing conditions are stated, not to the constant or the payload:
+    n     c    step                    ||D2g||_1*ds    K_new    ratio
+    32    0.25  linear S(t)=t                 2.5000    40.000  0.0625
+    32    0.25  quintic 6t^5-15t^4+10t^3        5.0709    98.095  0.0517
+    32    0.25  cubic 3t^2-2t^3               3.4805    84.000  0.0414
+    32    0.25  exact C^inf mollifier         6.7866   119.364  0.0569
+    32    0.50  linear S(t)=t                 1.2500    40.000  0.0312
+    32    0.50  quintic 6t^5-15t^4+10t^3        1.7544    98.095  0.0179
+    32    0.50  cubic 3t^2-2t^3               0.9393    84.000  0.0112
+    32    0.50  exact C^inf mollifier         2.4990   119.364  0.0209
+    64    0.25  linear S(t)=t                 2.7500    40.000  0.0687
+    64    0.25  quintic 6t^5-15t^4+10t^3        5.6593    98.095  0.0577
+    64    0.25  cubic 3t^2-2t^3               3.6041    84.000  0.0429
+    64    0.25  exact C^inf mollifier         7.7304   119.364  0.0648
+    64    0.50  linear S(t)=t                 1.3750    40.000  0.0344
+    64    0.50  quintic 6t^5-15t^4+10t^3        1.7575    98.095  0.0179
+    64    0.50  cubic 3t^2-2t^3               0.9540    84.000  0.0114
+    64    0.50  exact C^inf mollifier         2.6067   119.364  0.0218
+    128   0.25  linear S(t)=t                 3.1250    40.000  0.0781
+    128   0.25  quintic 6t^5-15t^4+10t^3        6.5612    98.095  0.0669
+    128   0.25  cubic 3t^2-2t^3               4.1950    84.000  0.0499
+    128   0.25  exact C^inf mollifier         8.6944   119.364  0.0728
+    128   0.50  linear S(t)=t                 1.5625    40.000  0.0391
+    128   0.50  quintic 6t^5-15t^4+10t^3        2.0577    98.095  0.0210
+    128   0.50  cubic 3t^2-2t^3               1.1189    84.000  0.0133
+    128   0.50  exact C^inf mollifier         3.0194   119.364  0.0253
+    256   0.25  linear S(t)=t                 3.1875    40.000  0.0797
+    256   0.25  quintic 6t^5-15t^4+10t^3        6.5671    98.095  0.0669
+    256   0.25  cubic 3t^2-2t^3               4.1958    84.000  0.0500
+    256   0.25  exact C^inf mollifier         8.7006   119.364  0.0729
+    256   0.50  linear S(t)=t                 1.5938    40.000  0.0398
+    256   0.50  quintic 6t^5-15t^4+10t^3        2.0586    98.095  0.0210
+    256   0.50  cubic 3t^2-2t^3               1.1198    84.000  0.0133
+    256   0.50  exact C^inf mollifier         3.0256   119.364  0.0253
+    512   0.25  linear S(t)=t                 3.1562    40.000  0.0789
+    512   0.25  quintic 6t^5-15t^4+10t^3        6.4029    98.095  0.0653
+    512   0.25  cubic 3t^2-2t^3               4.0545    84.000  0.0483
+    512   0.25  exact C^inf mollifier         8.5218   119.364  0.0714
+    512   0.50  linear S(t)=t                 1.5781    40.000  0.0395
+    512   0.50  quintic 6t^5-15t^4+10t^3        1.9860    98.095  0.0202
+    512   0.50  cubic 3t^2-2t^3               1.0780    84.000  0.0128
+    512   0.50  exact C^inf mollifier         2.9252   119.364  0.0245
+    => PC-9g PASSES at all 40 C^2 gluing settings; worst ratio 0.0797.
+
+(6) m-1: the unsourced number.  C_2/bound values read from the round-3
+    captures, with no recomputation:
+    out-bound-r3.txt     16 values   min 2.864e-09 (L240)   max 2.112e-08 (L250)
+    => the minimum over the 16 assembled settings is 2.864e-09 and the
+       maximum is 2.112e-08.  proposal-r3.md L56 quoted 2.6e-09, which is a
+       |G(q)|/n value at out-bound-r3.txt L299 (q=128, n=1024): a different
+       quantity.  m-1 correction: 2.6e-09 -> 2.864e-09.
+    every occurrence of the string 2.6e-09 in out-bound-r3.txt:
+      L299  |G(q)|/n: q=1:5.4e-02 q=2:1.6e-04 q=4:2.9e-04 q=8:4.1e-04 q=16:1.8e-04 q=32:3.7e-07 q=64:7.7e-07
+    exactly one occurrence, at L299, and it is a |G(q)|/n entry, not a
+    C_2/bound entry.  CLAUDE.md rule 7 is engaged; the correction is m-1.
+
+ALL ROUND-4 CHECKS PASS.  PC-9a PASSES (the Abel end data vanish from H1
+alone, including for the non-gluing step); PC-9b, PC-9d, PC-9f and PC-9g
+PASS; PC-9c and PC-9e FIRE ((L1) and ||Dh||_inf <= 2 M_1/delta_s both fail
+without gluing).  The corrected attribution of S(0)=0, S(1)=1 is (L1), the
+collar-end first-difference bound, not the Abel boundary terms.  No payload
+byte changes; K = 40 M_1 + 4 M_2 and the shipped bound are unaffected.

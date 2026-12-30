@@ -1,0 +1,74 @@
+=== f1_rate_check_322r2.py : independent check of review-r1 F1 ===
+V0/V1 algebraic identities
+OK     V0 (1-tanh u)/2 == 1/(exp(2u)+1)  [sympy simplify -> 0]
+OK     V1 h[0] = (B-A)/((1+A)(1+B))  [sympy simplify -> 0]
+OK     V0b reflection chi_bar(1-x) = 1 - chi_bar(x)  [sympy -> 0]
+OK     V0n logistic form == tanh definition (worst rel 8.96e-09; the residual is the cancellation of 1-tanh(u) in the reference form, not an error in the rewrite)
+OK     V0bn reflection numerically (max abs 5.00e-16)
+OK     V1n h[0] identity numerically (max ABS diff 2.50e-16; cancellation-limited since chi_bar(0), chi_bar(b) ~ 1)
+
+V2 corrected rate E_g ~ e^{-2(1-2b)/c}, m/n = b exactly, n = 1e6
+    c      b      measured     prefactor    resid-corr   dev/resid 
+    0.1    0.05   0.79889903   0.79915280   0.79888305    +2.00e-05
+    0.1    0.1    1.49418162   1.49529014   1.49415175    +2.00e-05
+    0.05   0.05   1.49534990   1.49529014   1.49529009    +4.00e-05
+    0.05   0.1    1.92748503   1.92740837   1.92740793    +4.00e-05
+OK     V2 measured ratio == 2(1-e^{-2b/c})^2/((1+A)^2(1+B)^2) to 4.0e-05 (the derived O(e^{-1/c}) residual accounts for the whole deviation from the bare prefactor)
+OK     V2b the bare prefactor 2(1-e^{-2b/c})^2 is matched to 7.4e-04 relative (well inside the O(e^{-1/c}) residual)
+
+V3 refinement at fixed (c,b), lattice m = max(1, round(bn))
+    c=0.1 b=0.05  prefactor 0.799153
+      n=    256  ratio 0.910127  dev +1.11e-01
+      n=   4096  ratio 0.805286  dev +6.13e-03
+      n=  65536  ratio 0.799281  dev +1.28e-04
+      n= 524288  ratio 0.798875  dev -2.78e-04
+OK     V3  |dev| collapses by >100x from n=2^8 to 2^19 (1.11e-01 -> 2.78e-04)
+OK     V3  |dev| < 1e-3 at n=2^19 (2.78e-04), so the ratio converges to the derived prefactor
+OK     V3  E_g/e^{-(1-2b)/c} = 1.12e-04 << 1 at n=256 (r1 rate excluded)
+OK     V3  E_g/e^{-(1-2b)/c} = 9.86e-05 << 1 at n=524288 (r1 rate excluded)
+    c=0.05 b=0.1  prefactor 1.927408
+      n=    256  ratio 2.590480  dev +6.63e-01
+      n=   4096  ratio 1.961967  dev +3.46e-02
+      n=  65536  ratio 1.929545  dev +2.14e-03
+      n= 524288  ratio 1.927615  dev +2.07e-04
+OK     V3  |dev| collapses by >100x from n=2^8 to 2^19 (6.63e-01 -> 2.07e-04)
+OK     V3  |dev| < 1e-3 at n=2^19 (2.07e-04), so the ratio converges to the derived prefactor
+OK     V3  E_g/e^{-(1-2b)/c} = 2.92e-07 << 1 at n=256 (r1 rate excluded)
+OK     V3  E_g/e^{-(1-2b)/c} = 2.17e-07 << 1 at n=524288 (r1 rate excluded)
+
+V4 refutation of E_g ~ e^{-(1-2b)/c}
+      c=0.1 b=0.05  ratios 1.123e-04 9.938e-05 9.864e-05 9.859e-05
+OK     V4  E_g/e^{-(1-2b)/c} decreases with n at c=0.1 b=0.05
+      c=0.1 b=0.1  ratios 5.842e-04 5.060e-04 5.015e-04 5.013e-04
+OK     V4  E_g/e^{-(1-2b)/c} decreases with n at c=0.1 b=0.1
+      c=0.05 b=0.05  ratios 2.897e-08 2.310e-08 2.279e-08 2.277e-08
+OK     V4  E_g/e^{-(1-2b)/c} decreases with n at c=0.05 b=0.05
+      c=0.05 b=0.1  ratios 2.915e-07 2.208e-07 2.171e-07 2.169e-07
+OK     V4  E_g/e^{-(1-2b)/c} decreases with n at c=0.05 b=0.1
+OK     V4b all four (c,b): E_g/e^{-(1-2b)/c} < 1e-3 and -> 0, so the round-1 exponent is not the rate
+OK     V4c the two candidate rates differ by exactly e^{-(1-2b)/c} (c=0.1 b=0.05, got 1.234098e-04)
+OK     V4c the two candidate rates differ by exactly e^{-(1-2b)/c} (c=0.05 b=0.1, got 1.125352e-07)
+
+V5 the load-bearing claim (E_g bounded uniformly in n) uses no rate
+OK     V5  E_g <= 2 at c=0.05 b=0.05 over n=16..4096 (max 7.9376e-14)
+OK     V5  E_g <= 2 at c=0.05 b=0.1 over n=16..4096 (max 1.3794e-11)
+OK     V5  E_g <= 2 at c=0.05 b=0.2 over n=16..4096 (max 2.0726e-09)
+OK     V5  E_g <= 2 at c=0.1 b=0.05 over n=16..4096 (max 1.6828e-07)
+OK     V5  E_g <= 2 at c=0.1 b=0.1 over n=16..4096 (max 3.3843e-06)
+OK     V5  E_g <= 2 at c=0.1 b=0.2 over n=16..4096 (max 4.6238e-05)
+OK     V5  E_g <= 2 at c=0.25 b=0.05 over n=16..4096 (max 4.5638e-04)
+OK     V5  E_g <= 2 at c=0.25 b=0.1 over n=16..4096 (max 3.0332e-03)
+OK     V5  E_g <= 2 at c=0.25 b=0.2 over n=16..4096 (max 1.1430e-02)
+OK     V5  E_g <= 2 at c=0.5 b=0.05 over n=16..4096 (max 2.0139e-03)
+OK     V5  E_g <= 2 at c=0.5 b=0.1 over n=16..4096 (max 9.5702e-03)
+OK     V5  E_g <= 2 at c=0.5 b=0.2 over n=16..4096 (max 2.7311e-02)
+OK     V5b sup E_g over the grid 2.7311e-02 <= 2 (chi in [0,1]); the sub-polynomial conclusion is independent of the rate
+
+V6 payload and package-internal consistency
+OK     V6  payload sentence present verbatim and RATE-FREE (no exponent to correct; F1 is proposal-document-only)
+OK     V6b no exponential RATE in the payload (found ['e^{\\mathrm i q\\theta}', 'e^{\\mathrm i q\\theta(1+m/2)}'], all phase factors)
+OK     V6c c2_tanh_bound_322.py L33 already states E_g = O(exp(-2(1-2b)/c)); round 2 restores proposal/script consistency
+OK     V6d proposal-r1.md carries the wrong rate exactly twice (L180 and L279), the two locations review-r1 names
+
+All F1 rate checks passed.
+Done (V0-V6).

@@ -1,0 +1,63 @@
+Package 321 round 5: exact (L1)-failure criterion cross-check (m-A)
+==========================================================================
+
+(1) y_0 = n(1-c)/2 on the pack grid n in {64,128,256,512} x c in {0.15,0.25,0.50}
+    n=64   c=0.15 y0=27.2   c=0.25 y0=24.0 (int)   c=0.50 y0=16.0 (int)
+    n=128  c=0.15 y0=54.4   c=0.25 y0=48.0 (int)   c=0.50 y0=32.0 (int)
+    n=256  c=0.15 y0=108.8   c=0.25 y0=96.0 (int)   c=0.50 y0=64.0 (int)
+    n=512  c=0.15 y0=217.6   c=0.25 y0=192.0 (int)   c=0.50 y0=128.0 (int)
+    => y_0 is an integer at 8 of the 12 settings (c in {0.25,0.50}); the four
+       c=0.15 settings have y_0 = 27.2, 54.4, 108.8, 217.6.  At an integer y_0
+       the two criteria coincide (u* = 1 - 1/delta_s exactly); at the other four
+       they can differ (u* in (1 - 1/delta_s, 1)).
+    On all 12 pack-grid settings u(y_0) evaluates to exactly 1.0 at an integer
+    y_0 (delta_s exactly representable) or y_0 is non-integral: the floating-point
+    branch-shift corner of section (3) cannot occur on the pack grid.
+
+(2) direction scan: n = 16..399, c = 0.05..0.77, delta_s >= 1, H1 true;
+    pack builder, pack counterexample step; per-setting invariants asserted:
+      1 - 1/delta_s <= u* < 1   and   J = 1 - S(u*) <= Q = 1 - S(1 - 1/delta_s)
+    settings scanned: 27439   (J == Q at 689, J < Q at 26750)
+    both criteria fire: 21446   exact-only: 0   conservative-only: 445   neither: 5548
+    exact-form vs measured disagreements: 2
+    conservative-form vs measured disagreements: 447
+    => exact-fires IMPLIES conservative-fires at every one of the 27439 settings
+       (0 counterexamples): the conservative form is NECESSARY for failure.
+       conservative-fires WITHOUT (L1) failing: 445 settings (all one direction)
+       => the conservative form is NOT SUFFICIENT.  This is the direction of
+          the gatekeeper's 143/11,266 measurement (review-r4 m-A), reproduced
+          here on the pack's own builder and step.
+
+(3) the 2 exact-vs-measured disagreements are floating-point branch-shift
+    corners, not failures of the criterion:
+    n=100 c=0.28: delta_s = 28.000000000000004 (c*n not exactly representable), y_0 = 36.0
+       builder u(y_0) = (y_1 - 36)/delta_s = 0.9999999999999999  (< 1: the branch moved
+       one site left; the measured sup 0.04999999999999993 belongs to the shifted stencil)
+       real arithmetic at the IDEAL stencil: u(y_0) = 1 exactly, ramp
+       starts at floor(y_0)+1, u* = 0.9642857142857142, jump J = 0.05514759475218667 > bound = 0.04999999999999999 -> (L1)
+       FAILS; both criterion forms (J and Q, equal here) predict it.
+       The shifted real-arithmetic stencil has jump 1 - S(1) = 0.05 =
+       M_1/delta_s exactly; double rounding in S(1-) places the measured
+       jump a few ulps below the bound, so the measurement says "holds".
+    n=200 c=0.14: delta_s = 28.000000000000004 (c*n not exactly representable), y_0 = 86.0
+       builder u(y_0) = (y_1 - 86)/delta_s = 0.9999999999999999  (< 1: the branch moved
+       one site left; the measured sup 0.04999999999999993 belongs to the shifted stencil)
+       real arithmetic at the IDEAL stencil: u(y_0) = 1 exactly, ramp
+       starts at floor(y_0)+1, u* = 0.9642857142857142, jump J = 0.05514759475218667 > bound = 0.04999999999999999 -> (L1)
+       FAILS; both criterion forms (J and Q, equal here) predict it.
+       The shifted real-arithmetic stencil has jump 1 - S(1) = 0.05 =
+       M_1/delta_s exactly; double rounding in S(1-) places the measured
+       jump a few ulps below the bound, so the measurement says "holds".
+    => the exact form is an iff for the real-arithmetic (ideal) stencil on the
+       stated subclass; the floating-point builder deviates only at settings
+       where delta_s = c*n is not exactly representable AND y_0 is an integer
+       AND the shifted jump lands within an ulp of the bound.  The pack 12-setting
+       grid cannot hit such a corner (section (1)).
+
+(4) the review-r3 M-1 anchor setting n=256, c=0.25 (y_0 = 96, integer):
+    u* = 63/64 = 0.984375;  1 - S(63/64) = 0.051433563;  measured sup|D chi| = 0.051433563;
+    M_1/delta_s = 1.40/64 = 0.021875000;  |J - sup| = 0.000e+00 (asserted < 1e-12 as in
+    check_321r4_m1.py);  conservative form coincides with the exact form
+    here because y_0 = 96 is an integer (u* = 1 - 1/delta_s exactly).
+
+ALL CRITERION CROSS-CHECKS COMPLETE

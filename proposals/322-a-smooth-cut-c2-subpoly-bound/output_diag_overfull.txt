@@ -1,0 +1,30 @@
+baseline bytes 1811292, spliced bytes 1814458
+=== base: rc=[0, 0, 0, 0], overfull total 1, >2pt 0 ===
+  [ok] 0.245pt near page 324
+      | 
+      |  [324]
+      | Overfull \hbox (0.24516pt too wide) detected at line 3205
+      | \OT1/lmr/m/n/10.95 	[] = [] []\OML/lmm/m/it/10.95 ;  \OT1/lmr/m/n/10.95 	[] = [
+      | ] [] + [] + []\OML/lmm/m/it/10.95 ;
+      |  []
+      | 
+      | 
+=== splice: rc=[0, 0, 0, 0], overfull total 2, >2pt 1 ===
+  [ok] 0.245pt near page 324
+      | 
+      |  [324]
+      | Overfull \hbox (0.24516pt too wide) detected at line 3205
+      | \OT1/lmr/m/n/10.95 	[] = [] []\OML/lmm/m/it/10.95 ;  \OT1/lmr/m/n/10.95 	[] = [
+      | ] [] + [] + []\OML/lmm/m/it/10.95 ;
+      |  []
+      | 
+      | 
+  [BIG] 40.289pt near page 325
+      | 
+      |  [325]
+      | Overfull \hbox (40.28949pt too wide) detected at line 3212
+      | []\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 q\OT1/lmr/m/n/10.95 ) = [] \OMS/lmsy/
+      | m/n/10.95 ^^@ [] \OT1/lmr/m/n/10.95 + [] [] \OML/lmm/m/it/10.95 D[]g\OT1/lmr/m/
+      | n/10.95 [\OML/lmm/m/it/10.95 y\OT1/lmr/m/n/10.95 ] \OML/lmm/m/it/10.95 w[];  w 
+      | \OT1/lmr/m/n/10.95 = \OML/lmm/m/it/10.95 e[];
+      |  []

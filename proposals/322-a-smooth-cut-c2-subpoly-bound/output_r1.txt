@@ -1,0 +1,70 @@
+==============================================================================
+package 322: rigorous sub-polynomial bound on C_2 for the tanh smooth cut
+==============================================================================
+
+(V0) analytic Laplacian eigendecomposition vs numeric eigh:
+  OK at n = (32, 64, 128, 256, 512, 1024)
+
+(V1-V4) exact identities (two-fold Abel, G-reduction, reflection,
+         D^2(h^2), trace==spectral, triangle bound):
+  OK at every (n,c,b) in the identity sub-grid; machine precision held.
+
+(V5-V7) weight bounds: entrywise U-L2, S_p, U-L3 extended, T_ref:
+  OK at n = 64, 256, 1024 (all q in [3,2n-1], all p <= 64).
+
+(V8) tanh-class derivative and end-data bounds (R <= 16/(cn)):
+  OK: sup|Dchi|<=1/(2cn), ||Dh||_1<=2, ||D2chi||_1<=2/(cn),
+      ||D2h||_1<=4/(cn), ||D2g||_1<=12/(cn), E_Dg<=4/(cn), R<=16/(cn).
+
+(V9) MAIN THEOREM: C_2(n) <= K0(c) + K2 E_g^2 ln^2(n+1) + K1 E_g^2 ln(n+1)
+     (K2 = 35 pi^2/48 = 7.1966); asserted via the intermediate form (star)
+     and via the explicit-constant form, at every grid point:
+  OK at all 54 grid points (n,c,b).
+  C_2 / (star) bound and C_2 / explicit bound ranges:
+     C_2/(star) in [2.803e-04, 7.066e-03];  C_2/explicit in [2.964e-12, 4.896e-08]
+
+(V10) growth measurement (numerical, NOT proof) vs item-229 recorded data:
+      item-229 (appH L3157-3159): exponent within 0.1 of zero at b=0.1,
+      delta_s=n/4, n<=128; sign moves with b (-0.24,-0.01,+0.13 for
+      b=0.05,0.1,0.2); C_2_smooth/C_2_sharp <= 1e-3 at delta_s=n/4;
+      sharp exponent +0.46..+0.53.
+      c=0.25 b=0.05: C_2(n=16..128) = 8.245e-06 9.787e-06 2.544e-06 2.663e-06 ; exponent = -0.683
+      c=0.25 b=0.10: C_2(n=16..128) = 2.396e-04 6.984e-05 7.335e-05 1.086e-04 ; exponent = -0.335
+      c=0.25 b=0.20: C_2(n=16..128) = 1.314e-03 1.394e-03 1.926e-03 1.952e-03 ; exponent = +0.218
+      c=0.25 b=0.10: C_2(n=64..1024) = 7.335e-05 1.086e-04 1.097e-04 1.010e-04 1.013e-04 ; exponent = +0.083
+      n=32   sharp C_2=4.3111e-01  tanh(c=1/4) C_2=6.9838e-05  ratio=1.620e-04
+      n=64   sharp C_2=6.0071e-01  tanh(c=1/4) C_2=7.3354e-05  ratio=1.221e-04
+      n=128  sharp C_2=7.9372e-01  tanh(c=1/4) C_2=1.0859e-04  ratio=1.368e-04
+      sharp fitted exponent (n=32..256, b=0.1) = +0.410 (item-229: +0.46..+0.53)
+
+(V11) counterexample teeth:
+  (a) sharp family (R = O(1), hypothesis ||D^2 g||_1 = O(1/(cn)) FAILS):
+      n=64   E_g=0.000e+00 R=4.000e+00 (O(1), not O(1/n))  C_2=6.0071e-01  (star)=1.1162e+04  C_2/(star)=0.000
+      n=128  E_g=0.000e+00 R=4.000e+00 (O(1), not O(1/n))  C_2=7.9372e-01  (star)=4.5006e+04  C_2/(star)=0.000
+      n=256  E_g=0.000e+00 R=4.000e+00 (O(1), not O(1/n))  C_2=1.0126e+00  (star)=1.8072e+05  C_2/(star)=0.000
+      n=512  E_g=0.000e+00 R=4.000e+00 (O(1), not O(1/n))  C_2=1.2576e+00  (star)=7.2427e+05  C_2/(star)=0.000
+      => the (star) bound remains valid but is POLYNOMIAL in n for sharp
+         cuts (the R^2(n+1)^2 term grows like n^2); the sub-polynomial
+         conclusion requires the tanh-class R = O(1/(cn)) bound, which the
+         sharp family falsifies.  Hypothesis is load-bearing.
+  (b) compact C^2-step family (E_g = 0 by H1): bound reduces to K0(c):
+      n=64   E_g=0.000e+00 R=9.680e-01  C_2=1.4752e-01  (star)=6.5370e+02  explicit=1.5916e+05
+      n=128  E_g=0.000e+00 R=4.973e-01  C_2=1.6822e-01  (star)=6.9568e+02  explicit=1.5916e+05
+      n=256  E_g=0.000e+00 R=2.483e-01  C_2=1.6972e-01  (star)=6.9630e+02  explicit=1.5916e+05
+      n=512  E_g=0.000e+00 R=1.240e-01  C_2=1.6622e-01  (star)=6.9575e+02  explicit=1.5916e+05
+      => E_g = 0 confirmed; the E_g^2 log^2 term vanishes and the bound is
+         n-uniform (recovers the item-231 compact-family structure with the
+         tightened U-L2 constant pi^2/4).
+  (c) endpoint-isolation experiment (numerical, NOT part of the bound):
+      n=64    E_g=8.474e-04  C_2=7.3354e-05  C_2^end=8.9420e-09  C_2^end/(E_g^2 ln^2 n)=7.147e-04
+      n=128   E_g=9.962e-04  C_2=1.0859e-04  C_2^end=3.7402e-08  C_2^end/(E_g^2 ln^2 n)=1.596e-03
+      n=256   E_g=9.661e-04  C_2=1.0975e-04  C_2^end=6.6221e-08  C_2^end/(E_g^2 ln^2 n)=2.304e-03
+      n=512   E_g=9.005e-04  C_2=1.0097e-04  C_2^end=8.9225e-08  C_2^end/(E_g^2 ln^2 n)=2.826e-03
+      n=1024  E_g=8.938e-04  C_2=1.0126e-04  C_2^end=1.2425e-07  C_2^end/(E_g^2 ln^2 n)=3.236e-03
+      => C_2^end / (E_g^2 ln^2 n) stays O(1): the endpoint part of C_2
+         grows at most like E_g^2 log^2 n, matching the theorem's leading
+         coefficient structure (the constant is the measured weight-sum
+         factor, smaller than the proven 35 pi^2/48 bound).
+
+All assertions passed.
+Done (V0-V11).
