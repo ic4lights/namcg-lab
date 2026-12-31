@@ -1,0 +1,42 @@
+\paragraph{The second-order cut of the Darboux-class lift (derived; bounded).}
+Keep the notation of the paragraph on the second-order symbol remainder of the
+Darboux-class lift: \(v_1=\theta_0 b\) and \(v_2=h\) are the first- and second-order
+symbols, so that \(\sigma^\mu=y^\mu+\epsilon v_1^\mu+\epsilon^2 v_2^\mu+O(\epsilon^3)\),
+and the cut of item (ii) of the constant-block restriction lift is
+\(1_{\sigma^{-1}(R)}(J^Y)\), the constant-block cut with the region relabelled by the
+symbol. The relabelled region to second order is
+\(R_\epsilon=\{y:\,y+\epsilon v_1(y)+\epsilon^2 v_2(y)\in R\}\), and its cut form is
+\(\langle\phi,1_{R_\epsilon}\psi\rangle=\int_{R_\epsilon}\mu\,dy\) with
+\(\mu=\bar\phi\psi\). Pulling back to \(R\) by
+\(G_\epsilon=\mathrm{id}+\epsilon u_1+\epsilon^2 u_2+O(\epsilon^3)\), the inverse map
+with \(u_1=-v_1\) and \(u_2=(v_1\cdot\nabla)v_1-v_2\), the \(\epsilon\)- and
+\(\epsilon^2\)-coefficients of \(\mu(G_\epsilon)\det\nabla G_\epsilon\) are
+\(-\operatorname{div}(\mu v_1)\) and \(\operatorname{div}W\) with
+\[
+  W=\tfrac12 v_1(v_1\cdot\nabla\mu)+\mu\bigl[\tfrac12(v_1\cdot\nabla)v_1-v_2+\tfrac12 v_1\operatorname{div}v_1\bigr].
+\]
+The divergence theorem then gives the second-order boundary transport of the cut form,
+\[
+  \bigl\langle\phi,1_{R_\epsilon}\psi\big\rangle
+  =\bigl\langle\phi,1_R\psi\big\rangle
+   -\epsilon\int_{\partial R}(v_1\cdot n)\,\mu\,d\sigma
+   +\epsilon^2\int_{\partial R}B_2\,d\sigma+O(\epsilon^3),
+\]
+\[
+\begin{aligned}
+  B_2&=W\cdot n=\tfrac12(v_1\cdot n)(v_1\cdot\nabla\mu)\\
+  &\quad+\bigl[\tfrac12((v_1\cdot\nabla)v_1)\cdot n-(v_2\cdot n)
+   +\tfrac12(v_1\cdot n)\operatorname{div}v_1\bigr]\mu ,
+\end{aligned}
+\]
+with \(n\) the outward normal. The \(\epsilon\) coefficient is the first-order boundary
+transport of item (ii), unchanged; the \(\epsilon^2\) coefficient is new and consumes the
+second-order symbol \(v_2=h\), the same data the operator identity of the preceding
+paragraph records at the operator level. The difference \(1_{R_\epsilon}-1_R\) is
+supported within \(\epsilon\lVert v_1\rVert_\infty+\epsilon^2\lVert v_2\rVert_\infty+O(\epsilon^3)\)
+of \(\partial R\). These extend the relabelling and boundary-transport content of the cut
+form only: the Presentation-A algebra of Definition~\ref{def:rhoD}, the momenta, the state
+and the centre are not extended beyond first order, the order-\(\epsilon^3\) symbol is not
+derived, Assumption~\ref{ass:dictionary} is not derived, and the identification
+sub-problem is not addressed. This second-order cut determination leaves Problem~A OPEN,
+CRITICAL PATH for the matrix-derived label, and its completion PROGRAMME CONDITIONAL.

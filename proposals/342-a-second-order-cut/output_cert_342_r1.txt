@@ -1,0 +1,12 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+e3f7549eb2f5ee9b3bf5e27c771168937a14c566 chapters/appH-microscopic-proofs.tex (1838483 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt
+Output written: 720 pages, 4994165 bytes
+probe 'boundary transport of the cut form': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
