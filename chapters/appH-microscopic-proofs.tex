@@ -3883,6 +3883,47 @@ derived, Assumption~\ref{ass:dictionary} is not derived, and the identification
 sub-problem is not addressed. This second-order cut determination leaves Problem~A OPEN,
 CRITICAL PATH for the matrix-derived label, and its completion PROGRAMME CONDITIONAL.
 
+\paragraph{The second-order dressed derivative, induced density and centre of the
+Darboux-class lift (derived; bounded).}
+Keep the notation of the paragraph on the second-order symbol remainder of the
+Darboux-class lift: \(\sigma^\mu=y^\mu+\epsilon v_1^\mu+\epsilon^2v_2^\mu+O(\epsilon^3)\),
+with \(v_1=\theta_0b\) and \(v_2=h\). The dressed gauge derivative of the orbit
+covariance paragraph, at second order, is \(\mathrm i\,\theta_0^{\alpha\beta}\partial_\alpha\sigma^\mu\,\partial_\beta\),
+with flux vector \(X_\epsilon^{\mu\beta}=\theta_0^{\alpha\beta}\partial_\alpha\sigma^\mu\).
+Then
+\[\operatorname{div}X_\epsilon^\mu=\theta_0^{\alpha\beta}\partial_\alpha\partial_\beta\sigma^\mu=0\]
+at every order in \(\epsilon\): the antisymmetric \(\theta_0\) is contracted with the
+symmetric Hessian of \(\sigma^\mu\). The dressed derivative is therefore exactly
+anti-self-adjoint against the flat density, its formal adjoint being the same
+operator with a minus sign; this refines the first-order vanishing
+\(\operatorname{div}V=0\) of the orbit covariance paragraph to an identity of every
+order. The boundary flux is not constant:
+\[
+X_\epsilon^\mu\cdot n=\theta_0^{\mu\beta}n_\beta+\epsilon\,\theta_0^{\alpha\beta}(\partial_\alpha v_1^\mu)n_\beta+\epsilon^2\,\theta_0^{\alpha\beta}(\partial_\alpha h^\mu)n_\beta+O(\epsilon^3).
+\]
+The centre identification is density-sensitive. Against a density \(\rho\) the formal
+adjoint is the dressed derivative with a minus sign, plus
+\(-\mathrm i\,X_\epsilon^\mu\cdot\nabla\rho/\rho\). Against the cut Jacobian density
+\(J_\epsilon=1-\epsilon\operatorname{div}v_1+O(\epsilon^2)\) this adds the bulk term
+\[\mathrm i\epsilon\,\theta_0^{\mu\beta}\partial_\beta(\operatorname{div}v_1)=\tfrac{\mathrm i\epsilon}{2}\,\theta_0^{\mu\beta}\partial_\beta(\theta_0F),\qquad F=dA,\]
+which is generally nonzero: it carries two factors of \(\theta_0\), and the single
+antisymmetry-against-Hessian mechanism that kills \(\operatorname{div}X_\epsilon\)
+does not cancel it. Against the graph density of the one-particle space the
+correction is \(O(\epsilon^2)\). The second-order Gauss-law centre therefore depends
+on which density the smearing uses. Under the orbit shift \(G\mapsto G+\lambda\) the
+second-order symbol moves by
+\[\delta h^\mu=\mathrm i\,\theta_0^{\mu\alpha}[A_\alpha,\lambda]_\star-\tfrac{\mathrm i}{2}\bigl([w^\mu,\lambda]_\star+[(\theta_0\partial\lambda)^\mu,G]_\star+[(\theta_0\partial\lambda)^\mu,\lambda]_\star\bigr),\]
+with \(\operatorname{div}(\theta_0\partial\lambda)=0\), and the Poisson part of
+\([(\theta_0\partial\lambda)^\mu,\lambda]_\star\) is the total divergence
+\[\mathrm i\,\theta_0^{\mu\gamma}\partial_\alpha\bigl[\theta_0^{\alpha\beta}(\partial_\gamma\lambda)(\partial_\beta\lambda)\bigr].\]
+These second-order refinements of the dressed derivative, the induced density and the
+centre do not construct the state prepared by the background dynamics, the bare
+electric centre, general non-Darboux backgrounds, the order-\(\epsilon^3\) symbol,
+the identification sub-problem of the missing step, or Assumption~\ref{ass:dictionary},
+and they close nothing in Problem~A. This second-order centre and density
+determination leaves Problem~A OPEN, CRITICAL PATH for the matrix-derived label, and
+its completion PROGRAMME CONDITIONAL.
+
 \paragraph{Missing step.}
 Either route of the Problem~A item of Section~\ref{sec:ch17-done}:
 (a)~a derivation of Assumption~\ref{ass:dictionary} from the matrix

@@ -1,0 +1,65 @@
+==============================================================================
+2D MODEL: theta[0,1]=1, slice index s=1, Pi={y1=0}
+==============================================================================
+------------------------------------------------------------------------------
+A  CONVENTION PINNING
+------------------------------------------------------------------------------
+PASS A0  opposite ordering gives b = A + dG, refuting the corpus b = A - dG (control)
+PASS A1  corpus identity [y^mu,G]_* = i (theta_0 dG)^mu holds exactly
+PASS A2[witness A (deg 3)]  sigma = y + eps (theta_0 b) + eps^2 h  (v_1 = theta_0 b, v_2 = h)
+PASS A2[witness B (deg 2)]  sigma = y + eps (theta_0 b) + eps^2 h  (v_1 = theta_0 b, v_2 = h)
+PASS A3  deg sigma <= 2: [sigma,f]_* = i theta d sigma d f exactly (no Moyal tail)
+PASS A3t deg sigma = 3: the n=3 Moyal tail is nonzero (control has teeth)  tail = -3*I/2
+------------------------------------------------------------------------------
+B  SLICE, SECOND-ORDER TILT, GRAPH DENSITY
+------------------------------------------------------------------------------
+PASS B1[witness A]  phi_1 = -g|_Pi and phi_2 = (g d_s g - h^s)|_Pi (340 slice graph)  phi_1=y0**3, phi_2=1/2 - 5*y0**4
+PASS B1[witness B]  phi_1 = -g|_Pi and phi_2 = (g d_s g - h^s)|_Pi (340 slice graph)  phi_1=-y0, phi_2=y0
+PASS B2a tilt identity  eps^0 coefficient = (uv)|_Pi
+PASS B2b tilt identity  eps^1 coefficient = phi_1 d_s(uv)|_Pi
+PASS B2c tilt identity  eps^2 coefficient = [phi_2 d_s(uv) + (1/2)phi_1^2 d_s^2(uv) + (1/2)|grad phi_1|^2 uv]|_Pi
+PASS B2t  the eps^2 coefficient is not reproduced by the first-order tilt alone
+PASS B3a graph density  eps^0 = 1, eps^1 = 0 (first-order induced density is flat)  w_0=1, w_1=0
+PASS B3b graph density  eps^2 = (1/2)|grad phi_1|^2  w_2=2*y0**2 - 2*y0 + 1/2, target=(2*y0 - 1)**2/2
+PASS B3t  the eps^2 graph density has teeth for non-constant phi_1
+PASS B4  density rescaling preserves the pairing exactly: (sqrt w u)(sqrt w p) = w u p
+PASS B5  2D even data: second-order slice coefficient phi_2 = 0 (340 rank-two vanishing)  phi_2=0
+------------------------------------------------------------------------------
+C  RELABELLING JACOBIAN, INVERSE MAP, 342 PULLBACK CONSISTENCY
+------------------------------------------------------------------------------
+PASS C1a det(I+epsA+eps^2B): eps^1 coeff = tr A
+PASS C1a det(I+epsA+eps^2B): eps^2 coeff = tr B + (1/2)((tr A)^2 - tr(A^2))
+PASS C3  F_eps(G_eps(y)) = y + O(eps^3)  (G_eps is the inverse of F_eps)
+PASS C1b Jacobian density  eps^1 coeff = -div v_1  r_1=-2*z1 - 1
+PASS C1b Jacobian density  eps^2 coeff = div u_2 + (1/2)((div v_1)^2 - tr((grad v_1)^2))  r_2 has 5 terms
+PASS C2  div(theta_0 b) = (1/2) theta_0 F, F = dA  (canonicity, corpus L3657)  div(theta_0 b)=-2*z1
+PASS C5  div[(v_1.grad)v_1] = tr((grad v_1)^2) + (v_1.grad)(div v_1)  (342 aux. identity)
+PASS C4a pullback  eps^1 coeff = -div(mu v_1)  (342 record)  p_1=-2*z0**2*z1 - 3*z0**2 - z0*z1**2 - 2*z0*z1 - 3*z1**2*z2 - z1*z2 - 2*z1*z3 - 2*z1 - 2*z2**2 - z3 - 2
+PASS C4b pullback  eps^2 coeff = div W  (342 record; review enhancement c2B==divW)  p_2 - div W = 0
+------------------------------------------------------------------------------
+D  CENTRE: DRESSED DERIVATIVE, ADJOINTS, FLUX  (4D)
+------------------------------------------------------------------------------
+PASS D1a div X_eps: eps^0 coeff = theta_0 dd y = 0
+PASS D1b div X_eps: eps^1 coeff = theta_0 dd (theta_0 b) = 0 (v_1 theta_0-exact)
+PASS D1c div X_eps: eps^2 coeff = theta_0 dd h = 0 IDENTICALLY (antisym x sym; NOT a nonzero obstruction -- corrects the round-1 plan)
+PASS D1t  theta_dd is zero on every polynomial input (the contraction is identically 0), e.g. theta_dd(z0^2 z1 z3^2) = 0
+PASS D2  flat adjoint total-divergence identity g(Df)+f(Dg)+i(divX)fg = i d(Xfg)
+PASS D2b  for the dressed field div X_eps = 0, so (D_eps)^* = -D_eps exactly
+PASS D3a flux  eps^0 = theta_0^{mu beta} n_beta (constant-block normal flux)
+PASS D3b flux  eps^1 coeff = theta_0^{alpha beta}(d_alpha v_1^mu) n_beta
+PASS D3c flux  eps^2 coeff = theta_0^{alpha beta}(d_alpha h^mu) n_beta (NEW correction)
+PASS D4  density-weighted adjoint identity rho g(Df) - f[rho (D)^*_rho g] = i d(rho X fg)
+PASS D5  Jacobian-density correction theta_0 d(div v_1) is generally nonzero (teeth: the dressed derivative is not anti-self-adjoint against the cut density)  theta_0 d(div v_1) = ['-2', '0', '0', '0']
+PASS D5b  the flat-density correction div X_eps = 0 but the Jacobian correction theta_0 d(div v_1) != 0 (the difference is the density gradient)
+==============================================================================
+SECTION E: gauge (orbit) covariance of the lift
+PASS E1  gauge variation of h: h(G+lam)-h(G) = i theta_0[A,lam]_* - (i/2)([w,lam]_* + [(theta_0 dl),G]_* + [(theta_0 dl),lam]_*)
+PASS E1t delta h is not identically zero for this orbit shift (teeth)
+PASS E2  div(theta_0 dl) = 0 (antisymmetry of theta_0 against the Hessian of lambda)
+PASS E4a slice first-order height shift = +(theta_0 dl)^s|_Pi (corpus orbit covariance)
+PASS E4b slice second-order height shift = [ds(g dg) + dg ds(dg) - dh^s]|_Pi (exact; = ds(g dg) - dh^s mod O(lam^2))
+PASS E5  Poisson part of [(theta_0 dl)^mu, lam]_* = i theta_0^{mu gamma} d_alpha[theta_0^{alpha beta}(d_gamma lam)(d_beta lam)] (total divergence)
+PASS E5t the total-divergence form is nonzero for this lambda (teeth)
+==============================================================================
+ALL CHECKS PASS (45 checks)
+EXIT 0
