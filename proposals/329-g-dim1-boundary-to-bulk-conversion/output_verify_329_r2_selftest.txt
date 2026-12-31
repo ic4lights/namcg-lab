@@ -1,0 +1,70 @@
+========================================================================
+verify_329_r1.py -- Problem G-derived, Missing-step item (iv)
+========================================================================
+Self-test: injected perturbations (each must FIRE):
+  [selftest] C1 sign flip: FIRED (good)
+  [selftest] C2b wrong K^2 coefficient: FIRED (good)
+  [selftest] C1 wrong boundary dim: FIRED (good)
+  [selftest] R3-B Sigma2 wrong target: FIRED (good)
+  [selftest] R4 wrong [Gtau]: FIRED (good)
+  [selftest] C2 wrong Rnn sign: FIRED (good)
+  [selftest] C2 wrong vacuum Lam target: FIRED (good)
+Self-test: 7/7 perturbations fired (all must fire).
+
+------------------------------------------------------------------------
+BATTERY: 42/42 checks passed, 0 failed.
+  [PASS] C2-control-offdiagK [flat (M=0,Lam=0)]
+  [PASS] C2-GaussCodazzi [flat (M=0,Lam=0)]
+  [PASS] C2-Hamiltonian-vacuum [flat (M=0,Lam=0)]
+  [PASS] C2b-Sigma-traceless [flat (M=0,Lam=0)]
+  [PASS] C2a-Sigma-KminusKh [flat (M=0,Lam=0)]
+  [PASS] C2-control-offdiagK [de Sitter (M=0,Lam=L)]
+  [PASS] C2-GaussCodazzi [de Sitter (M=0,Lam=L)]
+  [PASS] C2-Hamiltonian-vacuum [de Sitter (M=0,Lam=L)]
+  [PASS] C2b-Sigma-traceless [de Sitter (M=0,Lam=L)]
+  [PASS] C2a-Sigma-KminusKh [de Sitter (M=0,Lam=L)]
+  [PASS] C2-control-offdiagK [Schwarzschild (Lam=0)]
+  [PASS] C2-GaussCodazzi [Schwarzschild (Lam=0)]
+  [PASS] C2-Hamiltonian-vacuum [Schwarzschild (Lam=0)]
+  [PASS] C2b-Sigma-traceless [Schwarzschild (Lam=0)]
+  [PASS] C2a-Sigma-KminusKh [Schwarzschild (Lam=0)]
+  [PASS] C2-control-offdiagK [SdS general (M,L)]
+  [PASS] C2-GaussCodazzi [SdS general (M,L)]
+  [PASS] C2-Hamiltonian-vacuum [SdS general (M,L)]
+  [PASS] C2b-Sigma-traceless [SdS general (M,L)]
+  [PASS] C2a-Sigma-KminusKh [SdS general (M,L)]
+  [PASS] C1-trace-adjusted-trace=-2K
+  [PASS] C1-K=-4piGtau
+  [PASS] C3-substitute-C1-into-C2
+  [PASS] C4-conversion-K/6
+  [PASS] C4-tau2-as-(K/6)tau
+  [PASS] C5-traceless-part-trace-zero
+  [PASS] C5-K-unfixed
+  [PASS] R3-A-K=2
+  [PASS] R3-B-K=2
+  [PASS] R3-A-R3=2
+  [PASS] R3-B-R3=2
+  [PASS] R3-tau=-1/(2piG)
+  [PASS] R3-tauA=tauB
+  [PASS] R3-A-Sigma2=2/3
+  [PASS] R3-B-Sigma2=1/6
+  [PASS] R3-A-Lam_eff=0
+  [PASS] R3-B-Lam_eff=-1/4
+  [PASS] R3-Sigma2-distinguishes
+  [PASS] R4-[Gtau]=[K]=1
+  [PASS] R4-[G^2tau^2]=2
+  [PASS] R4-[SigmaSigma]=2
+  [PASS] R4-[GTnn]=2
+------------------------------------------------------------------------
+SELFTEST: ALL PERTURBATIONS FIRED
+INVARIANTS (expected values):
+  C2 Gauss-Codazzi   R3 - K^2 + KijKij = R4 - 2 Rnn        : exact (4 cases)
+  C2 Hamiltonian(vac) Lam = R3/2 - K^2/2 + KijKij/2        : reproduces Lam
+  C2b Sigma traceless Lam = R3/2 - K^2/3 + Sigma^2/2       : exact
+  C1 trace condition  K = -4 pi G tau                      : exact
+  C3 converted        Lam = R3/2 - (16pi^2/3)G^2tau^2 + Sigma^2/2 + 8piG T_nn
+  C4 conversion       K/6 = -(2pi/3) G tau                 : exact
+  R3 counterexample   K=2,R3=2,tau=-1/(2piG); Sig^2 2/3 vs 1/6; Lam 0 vs -1/4
+  R4 dimensions       [tau]=3,[G]=-2,[K]=1; all C3 terms dim 2
+========================================================================
+RESULT: ALL CHECKS PASS

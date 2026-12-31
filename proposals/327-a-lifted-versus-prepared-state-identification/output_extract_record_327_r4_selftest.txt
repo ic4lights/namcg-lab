@@ -1,0 +1,16 @@
+self-test: each injected mutation must make its guard FAIL
+FIRED  heading re-split across two lines (the r3 defect)          -> heading is one line
+FIRED  wrapped-heading fragment present (the r3 defect, body view) -> no wrapped-heading fragment left over
+FIRED  heading length 133 -> 135                                  -> heading length == 133
+FIRED  a second '## ' line injected                               -> exactly one '## ' line
+FIRED  one body character altered                                 -> body byte-identical to r3 body
+FIRED  trailing LF removed                                        -> trailing LF, no blank tail
+FIRED  em-dash injected (non-ASCII)                               -> pure ASCII
+FIRED  CR injected                                                -> CR-free
+FIRED  BOM prepended                                              -> no BOM
+FIRED  ordinal 234 inserted in the heading                        -> no ordinal in the heading
+FIRED  D8 caveat moved after the Status line                      -> D8 caveat before the final Status:
+FIRED  trace identity re-injected into the record                 -> no trace identity in the record
+FIRED    corrupted form still pins False
+baseline re-run: 13 guards, 0 failures
+--- selftest summary: 12 mutations, 0 dead controls; baseline 0 failures ---

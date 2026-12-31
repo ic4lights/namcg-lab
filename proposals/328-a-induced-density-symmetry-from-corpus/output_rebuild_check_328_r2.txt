@@ -1,0 +1,4 @@
+PASS  GUARDS         | builder post-guards on the in-memory rebuild: no CR; regex literal intact; A17/A18/A19/D3b/D6/D7 once each; compiles
+PASS  REBUILD        | in-memory rebuild 34b4a8889917cc92 / 36706 B
+PASS  ONDISK         | on-disk verify_328_r2.py 34b4a8889917cc92 / 36706 B
+--- rebuild check: IDENTICAL, 0 failures ---

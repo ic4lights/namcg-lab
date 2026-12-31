@@ -1,0 +1,5 @@
+FIRED  C1 duplicated D5 anchor (anchor D5->D6,D7 occurs 2 times (expect exactly 1))
+FIRED  C2 removed D3 anchor (anchor D3->D3b occurs 0 times (expect exactly 1))
+FIRED  C3 backslash-survival guard on a mangled copy
+FIRED  C4 compile guard on a de-indented copy
+--- builder selftest: 4 positive controls, 0 dead ---

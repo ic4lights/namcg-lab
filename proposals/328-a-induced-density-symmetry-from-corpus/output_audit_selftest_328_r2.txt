@@ -1,0 +1,6 @@
+FIRED  T1 dropped r1 check caught
+FIRED  T2 status flip caught
+FIRED  T3 wrong extra set caught
+FIRED  T4 non-subsequence caught
+FIRED  T5 subsequence detector accepts a true subsequence
+--- audit selftest: 5 controls, 0 dead ---

@@ -1,0 +1,7 @@
+fence payload bytes (CRLF) = 1999
+guards                     = [] CLEAN
+closer-token count         = 1
+process-language words     = none
+non-ASCII bytes            = 0
+positive controls injected = 21 ; dead = 0 
+RESULT: PASS

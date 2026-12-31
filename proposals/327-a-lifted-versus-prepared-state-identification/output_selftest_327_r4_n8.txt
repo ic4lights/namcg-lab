@@ -1,0 +1,7 @@
+self-test: each injected perturbation must make its control FAIL
+FIRED  E2 run in n=2, where the trace form DOES hold (must fire) -> E2
+FIRED  2x2 collapse sign flipped (E4 must fire)       -> E4
+FIRED  E8 run on the indefinite C_0 (must fire)       -> E8
+FIRED  E12 fed a symmetric weight (teeth must fire)   -> E12
+baseline re-run: 13 checks, 0 failures
+--- selftest summary: 4 perturbations, 0 dead controls; baseline 0 failures ---

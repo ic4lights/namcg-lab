@@ -1,0 +1,9 @@
+PASS  PIN-r1           | verify_328_r1.py d80a93f075270ab5 / 26021 B (expect d80a93f075270ab5 / 26021 B; the r1 pack is untouched)
+PASS  RUN-exit         | r1 exit 0, r2 exit 0 (expect 0, 0)
+PASS  RUN-superset     | every r1 check appears in r2 with the same status; mismatched or missing: none
+PASS  RUN-extra        | checks added by r2 = ['A17', 'A18', 'A19', 'D3b', 'D6', 'D7'] (expect ['A17', 'A18', 'A19', 'D3b', 'D6', 'D7'])
+PASS  RUN-count        | r1 34 checks, r2 40 checks (expect 34, 40)
+      r1 summary: --- summary: 34 checks, 0 failures ---
+      r2 summary: --- summary: 40 checks, 0 failures ---
+PASS  TEXT-subsequence | all 535 r1 code lines occur in r2 in order (r2 has 694): insertions only, no code line deleted or edited
+--- audit summary: 6 assertions, 0 failures ---

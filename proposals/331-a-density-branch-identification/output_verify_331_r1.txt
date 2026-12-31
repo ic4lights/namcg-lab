@@ -1,0 +1,15 @@
+[OK] C1  div(theta0 b) = (1/2) theta0 F  [exact identity]           got=True  expected=True 
+[OK] C2  first-order coeff of det(DT_eps) = (1/2) theta0 F          got=True  expected=True   | coeff=-Derivative(A0(y1, y2, y3, y4), y2) + Derivative(A1(y1, y2, y3, y4), y1) - Derivative(A2(y1, y2, y3, y4), y4) + Derivative(A3(y1, y2, y3, y4), y3)
+[OK] C3  w^2 = 1 + eps^2 |grad (theta0 b)_2|^2 ; coeff of eps^1 is 0 got=True  expected=True   | w^2=eps**2*Derivative(A0(y1, y2, y3, y4), y1)**2 - 2*eps**2*Derivative(A0(y1, y2, y3, y4), y1)*Derivative(G(y1, y2, y3, y4), (y1, 2)) + eps**2*Derivative(A0(y1, y2, y3, y4), y3)**2 - 2*eps**2*Derivative(A0(y1, y2, y3, y4), y3)*Derivative(G(y1, y2, y3, y4), y1, y3) + eps**2*Derivative(A0(y1, y2, y3, y4), y4)**2 - 2*eps**2*Derivative(A0(y1, y2, y3, y4), y4)*Derivative(G(y1, y2, y3, y4), y1, y4) + eps**2*Derivative(G(y1, y2, y3, y4), (y1, 2))**2 + eps**2*Derivative(G(y1, y2, y3, y4), y1, y3)**2 + eps**2*Derivative(G(y1, y2, y3, y4), y1, y4)**2 + 1
+[OK] C4a d/deps sqrt(1+s eps^2)|_0 = 0  (w first-order coeff 0)     got=True  expected=True 
+[OK] C4b d2/deps2 sqrt(1+s eps^2)|_0 = s  (w second-order coeff s/2) got=True  expected=True 
+[OK] C5  (D-2) W = d/deps|_0 sqrt(1+(1/2)theta0F eps) = (1/4) theta0 F got=True  expected=True   | W=-Derivative(A0(y1, y2, y3, y4), y2)/2 + Derivative(A1(y1, y2, y3, y4), y1)/2 - Derivative(A2(y1, y2, y3, y4), y4)/2 + Derivative(A3(y1, y2, y3, y4), y3)/2
+[OK] C6a div(theta0 d lambda) = 0  (D-2 orbit invariant)            got=True  expected=True 
+[OK] C6b (theta0 d lambda)_2 not identically 0  (D-1 orbit dependent) got=True  expected=True   | (theta0 dlam)_2=-Derivative(lam(y1, y2, y3, y4), y1)
+[OK] C7  branch separation: (D-1) first coeff 0 != (D-2) first coeff (1/2)theta0 F got=True  expected=True 
+[OK] P1  perturbed (D-2) coeff (+1) is detected                     got=False expected=False
+[OK] P2  perturbed (D-1) coeff (set to (1/2)theta0F) is detected    got=False expected=False
+[OK] P3  wrong square-root factor (1/2 instead of 1/4) is detected  got=False expected=False
+
+TOTAL: 12 checks, 0 mismatches vs expected
+VERDICT: ALL CHECKS MATCH EXPECTED

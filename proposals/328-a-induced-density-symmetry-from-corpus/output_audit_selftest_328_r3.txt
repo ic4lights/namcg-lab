@@ -1,0 +1,8 @@
+FIRED  T1 dropped r2 check caught
+FIRED  T2 status flip caught
+FIRED  T3 wrong extra set caught
+FIRED  T4 non-subsequence caught
+FIRED  T5 subsequence detector accepts a true subsequence
+FIRED  T6 pin detector fires on a wrong pin
+FIRED  T7 pin detector accepts the true r2 pin
+--- audit selftest: 7 controls, 0 dead ---

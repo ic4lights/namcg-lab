@@ -1,0 +1,7 @@
+PASS  GUARDS-verify  | verify: builder post-guards on the in-memory rebuild: no problems reported
+PASS  REBUILD-verify | in-memory rebuild 223a15d08ce392d5 / 56103 B
+PASS  ONDISK-verify  | on-disk verify_328_r3.py 223a15d08ce392d5 / 56103 B
+PASS  GUARDS-proposal | proposal: builder post-guards on the in-memory rebuild: no problems reported
+PASS  REBUILD-proposal | in-memory rebuild 537ef30ae6b40f65 / 105420 B
+PASS  ONDISK-proposal | on-disk proposal-r3.md 537ef30ae6b40f65 / 105420 B
+--- rebuild check: IDENTICAL, 0 failures ---

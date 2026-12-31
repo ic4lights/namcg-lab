@@ -1,0 +1,14 @@
+PASS  E1   | n=3 generic: residual identically 0
+PASS  E2   | n=3 generic: trace-form residual != 0 (teeth)
+PASS  E3   | n=2 generic: trace form holds, residual 0
+PASS  E4   | {J,C_0} = +tr(C_0) J (sign is +)
+PASS  E5   | -tr(C_0) J fails (teeth)
+PASS  E6   | {S,C_0}_ij = (lam_i+lam_j) S_ij on a diagonal C_0
+PASS  E7   | U^T C_0 U = diag(3,1,5); U orthogonal; eigenbasis identity holds
+PASS  E8   | det = 192 = prod_(i<j)(lam_i+lam_j) != 0 and all lam_i > 0 => S = 0
+PASS  E9   | tr(C_0) = 1 != 0 but kernel dim 2: S != 0 with {S,C_0} = 0 (teeth)
+PASS  E10   | n=2: determinant = tr(C_0) = a+b != 0 => S = 0 only
+PASS  E11   | {S,C_0} != tr(C_0) S exactly (teeth); e.g. (1,2) entry 99/20 vs 9
+PASS  E12   | non-symmetric W => {W,C_0} not symmetric (teeth); symmetric W => symmetric
+PASS  E13   | C_0 symmetric, eigenvalues [1, 3, 5] all positive
+--- summary: 13 checks, 0 failures ---

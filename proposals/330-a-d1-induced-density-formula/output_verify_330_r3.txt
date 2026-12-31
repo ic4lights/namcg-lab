@@ -1,0 +1,74 @@
+[PASS] P1: L3565 A needle b'first-order profile of the background'
+[PASS] P2: L3568 A needle b'The slice is the zero set'
+[PASS] P3: L3570 A needle b'height'
+[PASS] P4: L3578 A needle b'constant-block cut with the region relabelled'
+[PASS] P5: L3586 A needle b'theta_0 b(y)'
+[PASS] P6: L3596 A needle b'graph restriction of the'
+[PASS] P7: L3657 A needle b'F=dA'
+[PASS] P8: L3654 A needle b'orbit-invariant'
+[PASS] P9: L2650 A needle b'To first order the symbol of'
+[PASS] P10: L2288 A needle b'second order in derivatives'
+[PASS] P11: L2905 A needle b'symplectic form'
+[PASS] P12: L131 A needle b'trace density'
+[PASS] P15: L3671 A needle b'flat density'
+[PASS] P16: L3663 A needle b'graph restriction'
+[PASS] P17: L10126 L needle b'(D-1)/(D-2) first-order distinction'
+[PASS] P18: L10145 L needle b'Problem A remains Status: OPEN'
+[PASS] P20: L3585 A needle b'int_{\\partial R}(\\theta_0 b\\cdot n)'
+[PASS] P21: L3586 A needle b'R_\\epsilon=\\{y:\\,y+\\epsilon\\,\\theta_0 b(y)\\in R\\}'
+[PASS] P22: L130 A needle b'\\operatorname{Tr}W_\\Theta(f)W_\\Theta(g)'
+[PASS] P23: L2243 A needle b'positive-definite form'
+[PASS] P24: L2243 A needle b'such as'
+[PASS] P25: L2576 A needle b'w=\\delta'
+[PASS] P31: L2424 A needle b'h=\\sqrt\\xi\\,w'
+[PASS] P32: L2579 A needle b'h=\\sqrt\\xi\\,w'
+[PASS] P33: L2531 A needle b'Gaussian operator'
+[PASS] P34: L2339 A needle b'Weights of the quadratic operator'
+[PASS] P35: L2576 A needle b'Keep the notation of the preceding paragraph'
+[PASS] P26: L2908 A needle b'symmetric map such as'
+[PASS] P27: L2908 A needle b'changes \\(\\sigma\\) at first order'
+[PASS] P36: L693 328 needle b'cut-relabeling Jacobian'
+[PASS] P37: L698 328 needle b'basis/multiplication link'
+[PASS] P38: L703 328 needle b'multiplication/basis link is absent'
+[PASS] P39: L552 327 needle b'relabelling Jacobian density'
+[PASS] P19: no explicit (D-1) formula token in L3557-3700; hits=[]
+[PASS] P28: anchor L3694-L3702 byte count = 432 (expect 432)
+[PASS] P29: anchor sha256(16) = 3fcf1239a6d3089f (expect 3fcf1239a6d3089f)
+[PASS] P30: anchor occurrences = 1 (expect 1)
+[PASS] P40: proposal-r1.md sha256 match (3a2e0764d91c6315...)
+[PASS] P41: proposal-r2.md sha256 match (aa2308158729c448...)
+[PASS] P42: review-r1.md sha256 match (6c374ec1ca43ab62...)
+[PASS] P43: review-r2.md sha256 match (424231abd73cd634...)
+[PASS] P44: verify_330_r1.py sha256 match (61a6c928daabf582...)
+[PASS] P45: verify_330_r2.py sha256 match (6926bdf6276819a9...)
+[PASS] S1: (T_eps(y))_2 - sigma^2(y) = 0 identically
+[PASS] S2: dressed slice -> Pi under T_eps; worst |(T_eps)_2|=2.22e-16
+[PASS] S3: height 2-term expansion residual O(eps^3); ratios=[7.85, 7.92, 7.96]
+[PASS] S4: slice height 0.0140 and flow-image height -0.0140 opposite signs
+[PASS] S5: T_eps(slice) normal displacement O(eps^2); worst=8.67e-19
+[PASS] D1: det(I + grad eta grad eta^T) = 1 + |grad eta|^2 (n=3)
+[PASS] D2: surface-measure identity mesh vs formula; rel err=2.53e-06
+[PASS] D3a: (D-1) first-order coefficient 0: (w-1)/eps=[0.0488, 0.0244, 0.0122, 0.0061], ratios=[2.0, 2.0, 2.0]
+[PASS] D3b: (D-1) 2nd-order coeff (1/2)|grad zeta2|^2=1.2200; r(eps)=[1.2188, 1.2197, 1.2199, 1.22], resid ratios=[3.99, 4.0, 4.0]
+[PASS] D4: constant profile: w=1 exactly (control fires D3 convergence)
+[PASS] J1: div(theta0 A) - (1/2) theta0^{mu nu} F_{mu nu} = 0 (general const antisym theta0)
+[PASS] J2: symmetric theta0: identity fails (residual nonzero) -- control fires
+[PASS] J3: div(theta0 d lambda) = 0 (orbit invariance of the (D-2) density)
+[PASS] J4: det(I+eps M) = 1 + eps tr M + O(eps^2)
+[PASS] J5: numeric div(theta0 b)=-1.999465197373 vs (1/2)theta0 F=-1.999465197373
+[PASS] C1: profile 1: (D-1) O(eps^2) coeff c1=0.000000=0, (D-2) coeff c2=-1.000000!=-0
+[PASS] C2: profile1 (c1=0.0000, c2=-1.0000); profile2 (c1=0.5800, c2=0.0000) separate
+[PASS] C3: orbit shift G->G+lambda (lambda=y1*y3): c2 -1.0000->-1.0000 (invariant), c1 0.0000->0.5800 (generally dependent)
+[PASS] C4: agree iff c2=0: profile2 c2=0.0000 agree; profile1 c2=-1.0000 disagree
+[PASS] C5: separation holds across theta0[0][1] in {-2,-1,-0.5,0.5,1,2}: profile1 (c1=0, c2=-a01), profile2 (c2=0, c1>0)
+[PASS] C6: default: c2 -1.00->-1.00/-1.00 invariant under both; c1 0.00->0.58 (generic, moves) / 0.00 (special, fixed); a01=2: c2 -2.00->-2.00/-2.00 invariant under both; c1 0.00->2.08 (generic, moves) / 0.00 (special, fixed)
+[PASS] D5: graph density 1st coeff 0.0 != relabelling Jacobian -1.0000 (constructed from profile 1)
+[PASS] M1: sqrt(1+eps a) = 1 + (eps/2) a + O(eps^2)
+[PASS] M2: W=0: dC_lift/deps|_0 = C_1 + [C_0,Xi] (density term {W,C_0} vanishes)
+[PASS] M3: (D-2) reading: sqrt(1+eps*(1/2)theta0 F) = 1+eps*(1/4)theta0 F; diff=1.53e-10
+[PASS] M4: (D-2) branch adds {0.1750*I, C_0} != 0 vs the (D-1) branch; ||delta||=4.2197 -- the two branches are distinguishable
+[PASS] L1: ledger.md bare-CR count = 4 (expect 4; cite LF lines)
+[PASS] L2: appH bare-LF count = 0 (expect 0; CRLF)
+[PASS] L3: appH CRLF lines = 10981 (expect 10981); split elements = 10982 (expect 10982, last empty)
+
+--- summary: 72 checks, 0 failures ---

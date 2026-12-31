@@ -1,0 +1,9 @@
+positive control: mistyped anchors absent  OK
+no placeholder left - already spliced; verifying instead
+  no placeholder left                            OK
+  record block present verbatim                  OK
+  exactly one latex fence                        OK
+  latex fence byte-identical to r3               OK
+  CR-free                                        OK
+proposal-r4.md (verified, not rewritten) : 64992 B  sha256 4245206817082310
+--- summary: 5 guards, 0 failures ---

@@ -1,0 +1,13 @@
+PASS  G1 one latex fence, byte-identical to r3             | r4 fences=1 r3 fences=1 identical=True
+PASS  G2 every trace-identity block is scope-marked        | 5 block(s); unmarked start lines: []
+PASS  G3 every 'nonzero trace' block is corrected or scoped | 9 block(s); unmarked start lines: []
+PASS  G4 claim row 22 carries 'within the model'           | rows found=1
+PASS  G5 no process-language words                         | none
+PASS  G6 corrected statements present                      | all present
+positive controls (each must make its guard FAIL):
+FIRED  CTRL-1 DRAFT altered by one byte               -> G1
+FIRED  CTRL-2 markers stripped from a trace block     -> G2
+FIRED  CTRL-3 unscoped 'nonzero trace' block injected -> G3
+FIRED  CTRL-4 row-22 qualifier removed                -> G4
+FIRED  CTRL-5 process language injected               -> G5
+--- summary: 6 guards, 0 failures; 5 controls, 0 dead ---

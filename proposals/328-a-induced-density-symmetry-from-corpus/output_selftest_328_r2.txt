@@ -1,0 +1,49 @@
+PASS  A1   | appH 360180a3619eddab / 1820239 B (pin 360180a3619eddab / 1820239)
+PASS  A2   | ch17 d21372c7cf796f05 / 40850 B (pin d21372c7cf796f05 / 40850)
+PASS  A3   | anchor 'graph restriction of the' at [3596] (expect [3596])
+PASS  A4   | anchor '...with the induced density.' at [3597] (expect [3597])
+PASS  A5   | div identity at [3657] (expect [3657])
+PASS  A6   | 'graph basis' occurrences in chapters/*.tex = 0 (expect 0)
+PASS  A7   | 'induced density' in L3556-3700 at [3595, 3597, 3664] (expect [3595,3597,3664])
+PASS  A8   | b=A-dG anchor at [3565] (expect [3565])
+PASS  A9   | Darboux-tuple definition at [2225] (expect [2225])
+PASS  A10  | tuple-data anchor at [2649] (expect [2649])
+PASS  A11  | caveat fragment at [3720] (expect [3720])
+PASS  A12  | Problem A status label line in [16, 8437, 10642] (expect 16; sentence shared by Problems A/E/N)
+PASS  A13  | real Xi at [2902] (expect one of [2902]); real orthogonal O at [2905] (expect one of [2905])
+PASS  A14  | frontier edge present=True rank1=True untried=True
+PASS  A15  | ledger '## 327-...' heading count = 1 (expect 1)
+PASS  A16  | 'basis' in Darboux-lift region L3556-3700 = 0 (expect 0); in appH overall = 52 (>0: the region is specifically basis-free)
+PASS  A17  | verify_328_r1.py d80a93f075270ab5 / 26021 B (pin d80a93f075270ab5 / 26021; the r1 pack is untouched)
+PASS  A18  | basis synonyms, substring hits in Darboux-lift region L3556-3700: {'orthonormal': 0, 'eigenbasis': 0, 'span': 0, 'frame': 0, 'complete set': 0, 'resolution of the identity': 0} (expect all 0); occurrences across appH: {'orthonormal': 32, 'eigenbasis': 12, 'span': 112, 'frame': 425, 'complete set': 0, 'resolution of the identity': 0}
+PASS  A19  | 'basis' across appH: lines=52 substring=61 word=49; in L3556-3700: lines=0 substring=0 word=0 - the absence is method-independent and A16's 52 is the LINE count
+PASS  B1   | 2D symbolic: div(theta_0 b) - (1/2) theta_0 F = 0 (expect 0)
+PASS  B2   | teeth: symmetric theta_0 gives div - (1/2)theta_0 F = y1 != 0 (antisymmetry load-bearing)
+PASS  B3   | orbit invariance div(theta_0 dlam) = 0 (expect 0)
+PASS  B4   | d/deps det(I+eps D zeta)|_0 = theta*(-Derivative(A1(y1, y2), y2) + Derivative(A2(y1, y2), y1)) = (1/2) theta_0 F (residual 0)
+PASS  B5a  | 4D theta_0 antisymmetric
+PASS  B5   | 4D point check: div(theta_0 b) = -0.718124535261 vs (1/2) theta_0 F = -0.718124535261 (residual 0)
+PASS  C1   | ([P,Q])^* + [P,Q] residual = 0.00e+00 (commutator of self-adjoint is skew-adjoint)
+PASS  C2   | i*theta_0*1 skew-adjoint: theta_0=2 -> 0.0e+00 (ok); theta_0=2+3i -> 6.000e+00 (teeth fires)
+PASS  C3   | (1/2) theta_0 F = 0.9099999999999999 real (imag 0.0); reality of b: A,dG real => b real (chain recorded)
+PASS  D0   | real basis orthonormality residual = 2.23e-16
+PASS  D1   | real basis + real rho: W real symmetric (sym resid 5.6e-17, imag 0.0e+00)
+PASS  D2   | real basis + complex rho: W symmetric (resid 5.6e-17) but NOT real (imag 1.524e-01) - transpose symmetry needs no real rho; a real covariance factor does
+PASS  D3   | complex basis + real rho: W Hermitian (resid 6.2e-17) but NOT symmetric (asym 4.900e-01) - the transpose symmetry the 327 model needs fails in a complex basis
+PASS  D3b  | complex basis + BILINEAR pairing + real rho: W symmetric (resid 6.2e-17) but NOT Hermitian (resid 2.084e+00) and NOT real (imag 1.042e+00) - D3's transpose-asymmetry is caused by the sesquilinear pairing, not by complexness alone
+PASS  D4   | W symmetric => W^T C_0+C_0 W = {W,C_0} (resid 8.9e-16); Hermitian-not-symmetric W => differs (resid 9.800e-01) and is not real (imag 7.933e-01)
+PASS  D5   | M_rho symmetric for unweighted (resid 0.0e+00) and rho-weighted (resid 0.0e+00) real inner products - symmetry from commutativity, the weighting is how rho enters, not why it is symmetric
+PASS  D6   | W (real basis, generic rho) symmetric (resid 5.6e-17) but NOT diagonal (max off-diagonal 2.829e-01); with constant rho the Gram matrix IS diagonal (off-diagonal 4.5e-16) - symmetry is not inherited from diagonality
+PASS  D7   | exact rationals: T1 (symmetric, non-diagonal) unweighted 0 / weighted -124, and the weighted residual equals u^T[T1,diag(rho)]v; T2 = diag(1/rho)S unweighted -47/2 / weighted 0 with diag(rho)T2 = S symmetric; multiplication operator M_sigma unweighted 0 / weighted 0 with [M_sigma,diag(rho)] = 0 - the two products have DIFFERENT symmetry classes and only a multiplication operator is symmetric for both
+PASS  E1   | graph density w=sqrt(1+eps^2|grad eta|^2): dw/deps|_0 = 0, w = 1 + (eps^2/2)|grad eta|^2 + O(eps^4) (provenance-conditional: formula is 325's, not the corpus's)
+PASS  E2   | relabeling Jacobian: d/deps det(I+eps D zeta)|_0 = 91/100 = (1/2) theta_0 F = 91/100 (G terms cancel; NON-trivial at first order)
+PASS  E3   | contrast: graph-density first-order coefficient 0 vs relabeling-Jacobian coefficient 91/100 != 0; the two densities differ at first order unless F=0
+--- summary: 40 checks, 0 failures ---
+FIRED  S1 B1 factor-1/2 dropped
+FIRED  S2 B3 variable theta_0
+FIRED  S3 D3 real basis (clause breaks)
+FIRED  S4 E2 F=0 (coefficient should vanish)
+FIRED  S5 A6 counterfeit presence
+FIRED  S6 D7 operator made diagonal (commutes with diag(rho))
+FIRED  S7 D6 constant rho (Gram becomes diagonal)
+--- selftest summary: 7 perturbations, 0 dead controls ---

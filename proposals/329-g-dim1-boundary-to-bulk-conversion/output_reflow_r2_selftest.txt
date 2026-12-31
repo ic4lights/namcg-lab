@@ -1,0 +1,10 @@
+========================================================================
+reflow_r2.py -- line-width normalisation for proposal-r2.md
+========================================================================
+input: proposal-r2.md bytes=53739 sha256=ca6174d5d1b00a9d962a935c49518c4d7978cdd54c9755badd4d41714b4e84f4
+
+Positive controls (each must FIRE):
+  [CTRL-MARKER] absent marker found 0 time(s): fired (good)
+  [CTRL-DUP] duplicated marker found 2 time(s) in a corrupted copy: fired (good)
+  [CTRL-WIDTH] 93-char line flagged over 88: fired (good)
+  CONTROLS: ALL FIRED

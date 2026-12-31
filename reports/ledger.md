@@ -9985,3 +9985,430 @@ Milestone code: none (fresh assessment against MILESTONE.md triggers 1-5 by gate
 Status labels: NO CHANGE proposed or made. Problem A remains Status: OPEN / Priority: CRITICAL PATH for the matrix-derived label / Completion: PROGRAMME CONDITIONAL. Spacetime and the metric remain emergent.
 Carried to the author (open questions, unchanged): protocol-3(a) literal full scan UNDISCHARGED (last literal scan ordinal 222 / gk310), carried through ordinal 233; the structural-issue author decision (purpose-built chunked scan agent or accepted substitute protocol) remains open; the D1 / G-derived versus D / G naming discrepancy between CLAUDE.md rule 1 / Chapter 17 and the problem-ledger appendix remains open; the author-confirmed reversed-direction route note is on the frontier as reversed_route_B_post331; the ch06 L169 'selection-based' record is flagged for the author and the sibling chain (no ch06 edit; editing it would trigger protocol 3(c)). Protocol 3(c) NOT triggered by the payload (one additive paragraph; no definition, assumption, scope statement or status passage changed).
 Counters: accepted=3 (this run: ordinal 231 / package 321-a-c2-spectral-bound, ordinal 232 / package 325-a-nonconstant-background-algebra-lift, ordinal 233 / package 326-a-darboux-lift-relaxation), stalled_in_a_row=0. BASE=d7b6931e99d6efb40c78e219e8d5720a4674391b (unchanged; no agent commits). Next free ledger ordinal 234; next proposal ID 327.
+## 327-a-lifted-versus-prepared-state-identification - ACCEPTED (corrected conditional sub-lemma; no manuscript edit; not integrated)
+Date 2026-12-30. Problem A route-(b) Missing-step sub-problem 1, STATE clause;
+frontier edge A.route-b.lifted-versus-prepared-state-identification
+(rank_post336 2, state untried, closure_relevance gate). Rounds 3. r1
+researcher delivered a conditional first-order reduction localising the STATE
+clause to one object; r1 gatekeeper ACCEPT WITH REQUIRED REVISIONS | MILESTONE
+none | FLAGS RESEARCHER-DECISION | PROGRESS first | OPEN 0 blocking / 2 major
+(F1 the lifted side differentiated only D_X and silently held the gauge term g
+fixed, contradicting appH L2577-2578, the corpus kernel-change record
+L2588-2597 and the pack's own docstring; F2 the induced density of the lifted
+one-particle space was unassigned between state-side and cut-side). r2
+researcher closed both majors and all eight remaining findings: F1 by stating
+the full resolvent law d/deps (M_0 + eps V)^{-1}|_0 = -Q_0 V Q_0 with
+V = delta D_X + delta g, matching the shape of the corpus record
+delta Q = -Q_x delta P Q_x, and re-classifying the r1 formula as the
+delta g = 0, N_chi = 0 instance (an extra assumption); F2 by resolving the
+RESEARCHER-DECISION as READING A - the induced density is cut-side, modelled
+as P_e = M_e O_e giving the split dC^state/deps|_0 + [C_0,Xi] + {W,C_0} with
+both cut terms functions of (Xi, W, C_0) only, hence shared and cancelling,
+and (H3) extended to "same cut dressing with generator Xi AND same
+relabelling Jacobian density"; the state-independence of W is corpus-anchored
+(appH L3596-3597 one-particle-space data; L3657-3659 determined by the
+background curvature alone), while the explicit additive form {W,C_0} is
+model-conditional and the corpus does not write the density factor into the
+restricted covariance. Minors F3-F10 closed: the absence claim scoped to the
+Darboux-lift construction with appH L7093-7113 and L6843-6847 named as leads
+for avenues (ii)-(iii) and the reason they do not supply dC^prep given (they
+are Poisson-limit replica data on radial-block backgrounds, and L7113 states
+the wedge chart uses ass:dictionary); C_0 versus Q_{X,g} recorded as part of
+(H2), not notation; Gaussian order added to the scope limits; the displayed
+derivative disambiguated as dC^state/deps|_0 with corpus spellings; the DRAFT
+closer, anchor and marker line corrected as a record only. r2 gatekeeper
+ACCEPT WITH REQUIRED REVISIONS | MILESTONE none | FLAGS none | PROGRESS
+improving | OPEN 0 blocking / 0 major, both r1 majors confirmed closed by
+independent re-derivation. r3 applied the seven record-only corrections; no
+new result and no new research, the only formula added being the general
+non-symmetric form stated in the gatekeeper's own S1 snippet and now proved in
+the pack: N1 the symmetry clause - {W,C_0}
+requires W symmetric, a density weights the one-particle inner product so it
+acts as a symmetric multiplication operator in the graph basis, and for a
+weight not assumed symmetric the correct first-order term of M_e^T C_e M_e is
+W^T C_0 + C_0 W, which is symmetric and reduces to {W,C_0} when W = W^T, the
+headline cancellation being unaffected because it rests only on W being
+shared; N2 the line citation for the Q_{X,g}-with-G=G_X-and-xi=1 sentence
+corrected from appH L2582-2583 to L2578; N3 the overstated Reading-B clause
+replaced - D6 excludes a density that DIFFERS between the two states, not the
+booking of a shared density on the state side, the matching condition being
+unchanged when W is shared, and Reading A being what the corpus forces because
+W is one-particle-space data determined by the background curvature alone;
+N4 the typo exi^{-1} to xi^{-1}; N6 the r1/r2 control mapping corrected (r1
+D1/D1a/D1b are the r2 pack E1/E1a/E1b; D3 and D6 are new teeth for the
+round-2 density model); N7 the differentiability of delta D_X and delta g
+re-recorded as a standing requirement of the lifted side already implied by
+the first-order Darboux setting. Pack verify_327_r3.py: 48 checks / 0
+failures, a strict superset of the r2 pack's 35; self-test 24 injected
+perturbations / 0 dead controls. New Part G exercises a non-symmetric W and
+establishes the general form W^T C_0 + C_0 W, with the r2 anticommutator form
+off by (W^T - W) C_0 as teeth; new Part H pins the N2 and N5 facts to live
+bytes. No manuscript edit, no payload, no splice, no compile certificate, no
+build; recorded by slug, ordinal-free; ordinal 234 stays free. Open,
+unchanged: dC^prep/delta eps|_0 is not computed; omega_prep is not constructed
+on nonconstant backgrounds in the Darboux-lift setting; the full identification
+omega_lift = omega_prep is not established; sub-problem 1's STATE clause stays
+OPEN; (H1) is unproved and is the corpus absence; (H2)'s constant-block
+identification and (H3)'s exhaustiveness of the cut-side first-order data
+remain inputs. Problem A is not advanced toward deriving ass:dictionary; the
+construction closes nothing.
+Forward-looking caveat recorded (D8): this package's hypothesis labels
+(H1)-(H3) collide with the corpus rank-4 hypotheses (H1)-(H4) at appH
+L3735, 33 lines after the proposed anchor at L3702; all 11 occurrences of the
+form (H<n>) in appH are on that line, (ST1)-(ST3) occur 0 times across the 30
+.tex files under chapters/, while (S1)/(S2) are not free (13/9 occurrences in
+appH). Any future integration must spell the hypotheses out in words or rename
+them. Not a defect this round: no manuscript text is proposed.
+Status: Problem A remains Status: OPEN / Priority: CRITICAL PATH for the
+matrix-derived label / Completion: PROGRAMME CONDITIONAL. No status, priority
+or completion-label change proposed or made. Milestone: none.
+## 328-a-induced-density-symmetry-from-corpus - ACCEPTED (bounded corpus-absence + localisation; no manuscript edit; not integrated)
+Date 2026-12-30. Problem A route-(b) Missing-step sub-problem 1, the symmetry clause of the
+327 conditional sub-lemma; frontier edge A.route-b.induced-density-symmetry-from-corpus
+(state untried at dispatch). Rounds 3. r1 researcher delivered a corpus-scoped absence claim
+plus a one-directional (sufficiency-only) localisation; r1 gatekeeper ACCEPT WITH REQUIRED
+REVISIONS | MILESTONE none | FLAGS none | PROGRESS first | OPEN 0/2 (review-r1.md, sha256
+08829941c88136f1 / 27,668 B); r2 researcher addressed the findings (proposal-r2.md, sha256
+d483ba18ce6e781c / 71,014 B; verify_328_r2.py 40 checks / 0 failures, selftest 7/7
+perturbations, audit 6/0); r2 gatekeeper ACCEPT WITH REQUIRED REVISIONS | MILESTONE none |
+FLAGS none | PROGRESS improving | OPEN 0/3 (review-r2.md, sha256 a1c2559d79971470 / 31,438 B),
+three findings: F8 (required) the review-r1 F6 ledger-citation "corrections" were a
+line-numbering artifact and are RETRACTED - reports/ledger.md carries exactly 4 bare CR bytes
+(offsets 239278, 487516, 684912, 732712; 0 CRLF pairs), so a splitlines()/universal-newline
+reader reports 10,068 lines where LF / grep -n / wc -l report 10,064 and every citation after
+LF line 2522 shifts by +4; the r1 original LF citations were correct; the LF convention
+(grep -n / editor numbering, never splitlines()) is recorded citing 327 review-r4.md L26 and
+frontier.yaml L142; F9 (required) the operator-class characterization corrected - for symmetric
+T, symmetry for both real inner products holds iff [T,diag(rho)]=0; every multiplication
+operator is in this class; with DISTINCT rho values these are the only ones; with REPEATED rho
+values the class also contains symmetric blocks on equal-rho index sets (D7's own rho =
+diag(1,2,1,3,1,2) has equal-rho sets), so the r2 "i.e. the multiplication operators themselves"
+equivalence was false; F10 (optional) the attribution of the density-symmetry phrase corrected
+to 327 proposal-r4.md L556-557 (0 occurrences in 327 review-r4 and the ledger N1 text). r3
+researcher applied F8/F9/F10 with the exact replacement snippets, restored the retracted
+citations and added checks A20-A24 (12 LF-citation needles verified on live ledger bytes, the
+4 bare-CR offsets, the convention sources, the F10 attribution, 11/11 restored citations
+present, 0 stale +4 citations outside retraction paragraphs) and D8 (the F9 characterization
+with machine evidence and off-default probes); proposal-r3.md sha256 537ef30ae6b40f65 /
+105,420 B / 1,502 lines; verify_328_r3.py 46 checks / 0 failures, --selftest 11 injected
+perturbations all FIRED (0 dead); audit_superset_328_r3.py 7 assertions / 0 (selftest 7
+controls T1-T7, 0 dead); rebuild_check_328_r3.py IDENTICAL (in-memory rebuild == on-disk for
+proposal and verify); manifest_328_r3.py 36 files / 21 baseline pins / 0 failures. r3
+gatekeeper bare ACCEPT | MILESTONE none | FLAGS none | PROGRESS improving | OPEN 0/0
+(review-r3.md, sha256 af4d4fad7d0a7447 / 29,660 B): F8/F9/F10 all CLOSED on the gatekeeper's
+own measurements (raw-byte ledger measurements reproducing the 4 bare CRs, the 10,068-vs-
+10,064 count and the +4 shift; all 12 A20 needles on their cited LF lines; independent
+off-default D7/D8 re-derivations including rho = diag(5,1,5,3,5,9) with a dense symmetric
+block on {0,2,4} - commutator exactly 0, symmetric for both products, not a multiplication
+operator - and a hand re-derivation of D7's exact rationals -124 and -47/2); both
+researcher-flagged items adjudicated (the corroboration citations review-r2.md L55 and 319
+review-r1.md L46 are genuine and carry the cited content - 319 review-r1.md sha256
+4998409c23b36959 / 30,158 B, not pack-pinned, honestly recorded, no rule-7 issue; the
+Xi-notation observation is cosmetic, correctly recorded, no action); one new minor OPTIONAL
+finding N1 - see below.
+Claim (bounded, corpus-scoped, per the package): the corpus records no data from which the
+symmetry clause follows without additionally supplying (L-1) density-acts-as-multiplication or
+(L-2) a real graph basis - a corpus-absence claim over the recorded corpus at HEAD 2de51a3,
+not a proof of non-derivability, not a refutation, not a no-go over any theory class; the
+clause does not move from posited to derived and the package does not assert it cannot be
+derived. The positive content is one-directional (sufficiency-only): a reduction lemma
+(multiplication-operator symmetry trichotomy) reducing the clause to (L-1)+(L-2), a re-derived
+corpus divergence identity div(theta_0 b) = (1/2) theta_0 F (already in the corpus at appH
+L3657), a conditional reality chain for the first-order density, and the demonstration that the
+two density objects the edge conflates are distinct at first order. The record carries four
+things and no result, per the gatekeeper's disposition: (i) the retraction of the review-r1 F6
+citation corrections as the splitlines()/bare-CR artifact, with the LF-convention rule citing
+327 review-r4.md L26 and frontier.yaml L142; (ii) the F7 narrowing - post-N1 the symmetry
+clause is NOT gating for the sub-lemma's split (the headline cancellation rests only on W being
+shared; 327 record N1), so the frontier edge's named_as (L5980, "(H1)" misattribution) and
+rank_reason (L5997, "a NAMED hypothesis of the conditional sub-lemma") are wrong on both
+counts - advisory for the planner, no author decision required, correction queued for the
+pathfinder pass; (iii) the (D-1)/(D-2) first-order distinction (provenance-conditional on 325)
+is a LEAD for future work, not a result; (iv) no status, priority or completion change.
+N1 (minor, optional, non-blocking; not propagated into this record): the r3 proposal's
+Verification-scripts section records the supersession of the unedited D7 gloss, and the D7/D8
+verification instructions live in re-check items 1-2; the r3 L848-849 cross-reference mis-points
+to re-check item 10. The corrected snippet (re-point to "re-check items 1 and 2 below") is
+retained in review-r3.md for a future text pass; it must not be repeated in this record or in
+future dispatches as stated in r3.
+Standing caveat (unchanged): the reduction is sufficiency-only - (L-1) and (L-2) are not
+supplied by the corpus, the clause is neither derived nor refuted, and nothing in this package
+is derived toward the missing step. Problem A is not advanced toward deriving ass:dictionary;
+the construction closes nothing. Evidence classes: the corpus-absence claim is established over
+the current corpus text at HEAD 2de51a3 (an absence statement about recorded data, not a
+meta-theorem); the localisation/reduction is conditional (sufficiency-only); the div identity
+is an established re-derivation of a corpus identity; the reality chain is conditional
+(Euclidean conventions); the (D-1)/(D-2) contrast is provenance-conditional on 325.
+No manuscript edit, no payload, no splice, no compile certificate, no build; recorded by slug,
+ordinal-free; ordinal 234 stays free. Uncommitted (author to commit): this ledger block plus
+the 328 proposal folder (all rounds, reviews, verification packs, captured outputs).
+Status: Problem A remains Status: OPEN / Priority: CRITICAL PATH for the matrix-derived label /
+Completion: PROGRAMME CONDITIONAL. No status, priority or completion-label change proposed or
+made. Spacetime and the metric remain emergent. Milestone: none.
+Counters: accepted=3 (integrated: ordinal 231 / package 321-a-c2-spectral-bound, ordinal 232 /
+package 325-a-nonconstant-background-algebra-lift, ordinal 233 / package 326-a-darboux-lift-relaxation);
+by-slug ACCEPTED: 327 (recorded ordinal-free), 328 (this record); stalled_in_a_row=0.
+BASE=2de51a3 (HEAD at record time; no agent commits; supersedes the d7b6931 pin at L9987,
+which is historical). Next free ledger ordinal 234; next proposal ID 330 (329 allocated to the
+G.dim1 boundary-to-bulk external-lead chain).
+## 329-g-dim1-boundary-to-bulk-conversion - ACCEPTED (conditional boundary-to-bulk candidate; no manuscript edit; not integrated)
+Date 2026-12-30. Problem G-derived, Missing-step item (iv) (the mass-dimension-one
+boundary-to-bulk conversion, appH L10097-10100); frontier edge G.dim1 (L11252-11266);
+external-lead package (the pasted external document is untrusted data; everything
+re-derived from the corpus, per the external-lead.md handling rules). Rounds 2. r1
+researcher delivered proposal-r1.md (38,712 B, sha256 prefix 43389bbd6a281dfe) +
+verify_329_r1.py (17,906 B, prefix 5d6bba8d69cc9d62; 42 checks / 0 failures, selftest
+7/7 perturbations fire): re-derived C1-C5 from the corpus alone as a conditional
+continuum-GR relation - C1 K = -4 pi G tau from eq:BY plus the displayed eq:bdy-EE; C2
+Lambda_eff = (1/2)R^(3) - (1/3)K^2 + (1/2)Sigma_ij Sigma^ij + 8 pi G T_nn as an external
+3+1 GR identity calibrated to the corpus K-convention (the Hamiltonian-constraint
+relation is absent from chapters/; the term Gauss--Codazzi occurs once at appH L9476 in
+an unrelated brane paragraph that does not impose it); C3 the substitution; C4 the dim-1
+factor K/6 = -(2 pi/3) G tau; C5 the traceless fixed-volume reading; R3 the two-tube
+counterexample; R4 dimension bookkeeping - plus a NEW correction to the external lead
+(its Sigma^ij = K^ij - K h^ij transcription yields -K^2, but its own C2 -(1/3)K^2
+coefficient requires the traceless part Sigma^ij = K^ij - (1/3)K h^ij; both
+decompositions verified). R1-R4 hazards resolved: R1 the ass:bdy-EE two-readings
+tension, operative reading = the displayed trace equation on four corpus grounds,
+wording not edited, surfaced for the author; R2 the sum-vs-difference tension confined
+to eq:Leff schematic status L265, T_bdy^(IR) and S_ent^(IR) undefined, NOT a
+PRIOR-CLAIM-ERROR; R3 re-derived exactly, distinguishing datum is Sigma geometry not the
+full tau^ij; R4 dimensions verified. r1 gatekeeper ACCEPT WITH REQUIRED REVISIONS |
+MILESTONE none | FLAGS none | PROGRESS first | OPEN 0/0 (review-r1.md, sha256
+02012bd29c2794114fef017819648905eb760a4035e3d764c85903bb6c9afb7f / 23,603 B): math
+sound, reproduced by three routes; five required MINOR text corrections M1-M5 (blocking
+0, major 0) plus informational I1-I5, exact snippets supplied. r2 researcher delivered
+proposal-r2.md (53,739 B, sha256 ca6174d5d1b00a9d962a935c49518c4d7978cdd54c9755badd4d41714b4e84f4):
+text-only revision applying M1-M5 with the exact snippets (each re-verified against the
+tree, not copied), incorporating I1-I5, no payload, no new results; generated by
+patch_r2_text.py (32,845 B, prefix 58a39c3f81d10814) + reflow_r2.py (9,032 B, prefix
+07f1b4be964ae520), deterministic and idempotent; two self-found defects fixed (25 [G1
+ok] lines not 24; an over-long sha256 line within the width guard). The verify pack is
+unedited and re-runs 42/42 + 7/7 (exit 0). r2 gatekeeper bare ACCEPT | MILESTONE none |
+FLAGS none | PROGRESS improving | OPEN 0/0 (review-r2.md, sha256
+5b008c353ca3fddb3e6b5550af7b24ab41c9ea978a85a75b2aef15f4c3e3baba / 23,923 B): M1-M5
+all CLOSED against the review-r1 snippets (not the researcher message), I1-I5 recorded
+accurately, the math re-derived by a third independent code path (the gatekeeper's own
+finite-difference tensor implementation at non-special angles) + hand re-derivation +
+the pack (42/42, 7/7 byte-identical), the generator chain reproduces proposal-r2.md
+byte-for-byte in a fresh temp directory outside the repo, both corpus K-anchors
+confirmed, every corpus quote / line number / grep claim checked, and the full r1-to-r2
+diff (454 lines, 15 hunks) contains no change to any mathematical statement; four
+informational items N1-N4, none required (N1 the L62-63 'vacuum Hamiltonian constraint'
+label is a leftover - the formula carries 8 pi G T_nn and the script verifies T=0; N2
+Decisions Taken item 3 carries a spent historical reason; N3 patch_r2_text.py
+CTRL-BACKSLASH verifies a str.replace property rather than proving G4 detects
+authoring-time backslash loss, the submitted text is correct and regeneration matches
+byte-for-byte; N4 reflow_r2.py is a line-width pass over the six reflow targets A-F, not
+all 24 corrected paragraphs).
+Claim (one sentence, conditional): a mass-dimension-one boundary-to-bulk conversion for
+eq:Leff (C1-C5) re-derived from the corpus as a conditional continuum-GR relation - a
+candidate conversion for Missing-step item (iv), assuming ass:bdy-EE in its displayed
+reading A, the external 3+1 identity C2 (calibrated to the corpus K-convention, not a
+corpus derivation) and eq:EFE-Leff, computing nothing from the matrix theory; plus the
+Sigma-convention correction to the external lead; item (iv) is NOT discharged (the R2
+sum-vs-difference structure is unreconciled). Evidence classes: C1 established
+corpus-internal (conditional on item (iii)); C2 established 3+1 GR identity but external
+input calibrated to the corpus (not matrix-derived); C3/C4 established algebraic
+consequences; R3 established computation with bounded scope (rules out any conversion
+whose only boundary-stress input is the trace tau; does not rule out Sigma, R^(3) or T_nn
+routes, and rules out no route the manuscript keeps open); R4 established; the Sigma
+correction established (corrects the external lead, not the corpus; no merged claim is
+wrong). The record carries the gatekeeper's carried-forward items and no closure: (i) R1
+(the ass:bdy-EE two readings; operative = displayed trace equation; wording not edited)
+surfaced for the author; (ii) R2 (sum-vs-difference confined to eq:Leff schematic status;
+T_bdy^(IR)/S_ent^(IR) undefined; not a PRIOR-CLAIM-ERROR) surfaced for the author;
+(iii) the ranked open avenues (1 resolve R2; 2 settle R1 reading B; 3 derive item (iii)
+eq:bdy-EE; 4 items (i)-(ii) + Problem A, the true upstream gate per appH L10040-10042;
+5 evaluate C3 on an actual boundary; 6 extend C2 beyond the SdS family); (iv) no status,
+priority or completion change.
+Standing caveat (unchanged): the conversion is conditional on an undischarged assumption
+(item (iii)) and an external GR identity (C2); it computes nothing from the matrix theory;
+Missing-step item (iv) is not discharged and ch17 item 7 is not met; Problem G-derived is
+not advanced toward a matrix-derived closure. No manuscript edit, no payload, no splice,
+no compile certificate, no build; recorded by slug, ordinal-free; ordinal 234 stays free.
+Uncommitted (author to commit): this ledger block plus the 329 proposal folder
+(external-lead.md, both proposal rounds, both reviews, the verify pack, the generators
+and captured outputs).
+Frontier bookkeeping (for the pathfinder pass, not this package's action): G.dim1
+prior_attempts is empty and its closure_note pointer appH L8393-8395 is stale (that
+region is a heat-kernel table; item (iv) is at L10097-10100) - confirmed stale by
+gatekeeper r1 I4 and r2.
+Status: Problem G-derived remains Status: OPEN / Priority: CRITICAL PATH for the
+matrix-derived label / Completion: PROGRAMME CONDITIONAL. No status, priority or
+completion-label change proposed or made. Spacetime and the metric remain emergent.
+Milestone: none.
+Counters: accepted=3 (integrated: ordinal 231 / package 321-a-c2-spectral-bound, ordinal
+232 / package 325-a-nonconstant-background-algebra-lift, ordinal 233 / package
+326-a-darboux-lift-relaxation); by-slug ACCEPTED: 327, 328, 329 (this record);
+stalled_in_a_row=0. BASE=2de51a3 (HEAD; no agent commits). Next free ledger ordinal 234;
+next proposal ID 330.
+## 330-a-d1-induced-density-formula - ACCEPTED (conditional clarification; by-slug record; ordinal-free; not integrated)
+
+Date 2026-12-30. Problem A (ass:dictionary), route-(b) sub-problem 1, the (D-1)/(D-2) density
+distinction; edge 328 avenue 1 (frontier next_A1_lead, rank 2). BASE 2de51a3.
+
+Claim (bounded, conditional clarification; per the gatekeeper's disposition): the two "induced
+densities" of route-(b) sub-problem 1 are the induced densities of the two faces of one recorded
+relabelling flow T_eps(y) = y + eps*theta_0*b(y) - the slice face is the flow preimage
+T_eps^{-1}(Pi), the region face is the flow image Jacobian det(DT_eps). Under reading (S) (an
+input: the induced density is the one induced by the recorded ambient flat label-space measure,
+appH L126-133, L3671; the symplectic form L2905 carries no density) the graph-restriction density
+is w = sqrt(1+|grad eta|^2), whose first-order coefficient is exactly 0, versus (D-2)'s
++- (1/2) theta_0 F (sign a convention the corpus transport resolves against the forward sign).
+The 327 symmetry clause is branch-conditional: vacuous at first order on the (S)/(D-1) branch;
+not vacuous on the branch 327's (H3) and 328's accepted record name, (D-2) - a statement within
+327's model, with the basis/multiplication link 328 names absent (328 proposal-r3.md L693-699,
+L703; 328 labels it "(L-1)" (density-acts-as-multiplication), distinct from this package's
+(L-1); the (L-2) label (real graph basis) is shared with 328's record). The conflation in 327's
+sub-lemma wording (both records anchored to W) is resolved. No closure: nothing derives
+ass:dictionary; (L-1) (no corpus formula for (D-1)) stands; the named missing step
+dC^prep/delta eps|_0 (327 row 17) is untouched.
+
+Record carries: (i) the corrected classification tally 10 established / 5 conditional / 1 input /
+2 unresolved = 18 (adjudicated at review-r2; the review-r1 17-row suggestion withdrawn as the
+reviewer's own arithmetic error); (ii) the N1 qualifier - (D-1)'s O(eps^2) coefficient is
+GENERALLY orbit-dependent (non-invariance: the generic shift moves it, C3/C6; the special shift
+lambda=y2 leaves it fixed, ST8/C6), not universally moving; (D-2)'s first-order coefficient is
+orbit-invariant (theorem); (iii) the N2 support re-scoping - appH L2243 is the index-set
+selection form (delta one recorded example); L2576's w=delta is the Euclidean-section Gaussian
+weight, related by h=sqrt(xi) w (L2424, L2579), a secondary support, not literally the selection
+form; (iv) the N3 caveat beside the (D-2) branch (above); (v) GK-11 cited as corroboration only
+(the first-order vanishing is not metric-independent), with the review-r2 corrected vanishing
+condition (block-diagonal in the slice/normal split); (vi) no status, priority or completion
+change.
+
+Standing caveat: the headline is conditional on reading (S), an input and not a corpus sentence;
+the vacuity statement is branch-conditional in both directions; the (D-2) sign is a convention.
+Evidence classes: face identification established (flow identity + corpus readings); (D-1)
+formula conditional on (S); (D-2) established up to sign convention; div identity an established
+re-derivation of a corpus identity (appH L3657); 327 consequence conditional on 327's model.
+No manuscript edit, no payload, no splice, no compile certificate, no build; recorded by slug,
+ordinal-free; ordinal 234 stays free. Status: Problem A remains Status: OPEN / Priority:
+CRITICAL PATH for the matrix-derived label / Completion: PROGRAMME CONDITIONAL. Spacetime and
+the metric remain emergent. Milestone: none.
+Counters: accepted=3 (integrated: ordinal 231 / package 321-a-c2-spectral-bound, ordinal
+232 / package 325-a-nonconstant-background-algebra-lift, ordinal 233 / package
+326-a-darboux-lift-relaxation); by-slug ACCEPTED: 327, 328, 329, 330 (this record);
+stalled_in_a_row=0. BASE=2de51a3 (HEAD; no agent commits). Next free ledger ordinal 234;
+next proposal ID 331.
+## 331-a-density-branch-identification - ACCEPTED (conditional branch identification; by-slug record; ordinal-free; not integrated)
+
+Date 2026-12-30. Problem A (ass:dictionary), route-(b) sub-problem 1, the (D-1)/(D-2) density
+branch identification - the relation-to-(D-2) branch of 330 review rank 1 (frontier next_A1_lead,
+328 avenue 1). BASE 2de51a3.
+
+Claim (bounded, conditional; per the gatekeeper's disposition): under reading (S) (an input,
+carried from 330: the induced density is the one induced by the recorded ambient flat label-space
+measure), the lifted restriction map's density factor is the graph-restriction density (D-1),
+w = sqrt(1+|grad eta|^2) with eta = -eps*(theta_0 b)_2, whose first-order eps-coefficient is
+exactly 0 and whose second-order coefficient is (1/2)|grad (theta_0 b)_2|^2, versus the
+relabelling-Jacobian density (D-2), det(DT_eps) = 1 + eps*(1/2)*theta_0*F with F = dA, whose
+first-order coefficient is +-(1/2) theta_0 F and which is orbit-invariant (theorem). Under the
+square-root pairing convention M_e = sqrt(density) (330 proposal-r3 L431), (D-1) gives W = 0 and
+(D-2) gives W = +-(1/4) theta_0 F; the branch separation is sign-independent. Assigning the branch
+to (D-1) makes the 327 sub-lemma symmetry clause vacuous at first order. The 327 row-10 conflation
+- joining (D-1)'s one-particle-space attachment predicate (appH L3596-3597) with (D-2)'s
+background-curvature-only property (appH L3657-3659) - is localised: the two clauses belong to two
+distinct density objects. No closure: nothing derives ass:dictionary (appH L16-17); (L-1) (no
+corpus formula for (D-1)) stands, including the "derive a formula for (D-1)" half of 330 review
+rank 1, which this package states explicitly is not done; the named missing step
+dC^prep/delta eps|_0 (327 row 17) is untouched.
+
+Record carries: (i) the M1 qualifier - the (D-2) first-order coefficient is +-(1/2) theta_0 F, the
+sign a convention (the forward map det(DT_eps) gives +, the pullback det(DT_eps)^{-1} that the
+corpus cut transport realises gives -; appH L3582-3586); (ii) the M2 qualifier - (D-1)'s O(eps^2)
+coefficient is GENERALLY orbit-dependent (the 330 N1 corrected form: a generic shift moves it,
+verify C6b/Q6; the special shift lambda = y_2 leaves it fixed, verify Q5), not universally moving;
+(D-2)'s first-order coefficient is orbit-invariant (theorem, appH L3653-3655); (iii) the
+partial-discharge statement (proposal-r2 L442-445) - the branch question is only partially
+discharged: the relation-to-(D-2)/conflation half is resolved conditionally, the "derive a formula
+for (D-1)" half is not done; (iv) the 327 row-10 clarification stays record-level (no 327 file
+edited; it would need its own round); (v) no status, priority or completion change.
+
+Standing caveat: the headline is conditional on reading (S), an input and not a corpus sentence,
+and on the corpus's structural attachment of the two density objects; the (D-2) sign is a
+convention; (D-1)'s orbit-dependence is the N1 "generally / not universally moving" form; the
+(D-2) branch stays a modelling choice conditional on the absent basis/multiplication link (N3).
+Evidence classes: the symbolic identities for both densities, the square-root pairing and the
+orbit structure are established (verify_331_r1.py C1-C7 re-run 12/0;
+verify_331_r2_signorbit.py Q1-Q6 11/0; re-derived independently by the gatekeeper for general
+theta_0 and generic A, G, lambda, h, plus an exact 2D transport check); the branch assignment to
+(D-1) and the vacuity of the 327 clause at first order are conditional on reading (S) + the
+structural attachment; the named missing step dC^prep/delta eps|_0, (L-1) (no corpus formula for
+(D-1)), (L-2) (real graph basis) and N3 remain open. No manuscript edit, no payload, no splice,
+no compile certificate, no build; recorded by slug, ordinal-free; ordinal 234 stays free. Status:
+Problem A remains Status: OPEN / Priority: CRITICAL PATH for the matrix-derived label /
+Completion: PROGRAMME CONDITIONAL. Spacetime and the metric remain emergent. Milestone: none.
+Counters: accepted=3 (integrated: ordinal 231 / package 321-a-c2-spectral-bound, ordinal
+232 / package 325-a-nonconstant-background-algebra-lift, ordinal 233 / package
+326-a-darboux-lift-relaxation); by-slug ACCEPTED: 327, 328, 329, 330, 331 (this record);
+stalled_in_a_row=0. BASE=2de51a3 (HEAD; no agent commits). Next free ledger ordinal 234;
+next proposal ID 332.
+## 332-a-graph-restriction-density-reading - ACCEPTED (conditional partial derivation of the reading question; by-slug record; ordinal-free; not integrated)
+
+Date 2026-12-30. Problem A (ass:dictionary), route-(b) sub-problem 1, the induced-density /
+branch-identification line - the reading question (331 review-r2 ranked avenue 1). BASE
+2de51a3. Gatekeeper r1: bare ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS: first |
+OPEN: 0/0; review persisted verbatim at proposals/332-a-graph-restriction-density-reading/
+review-r1.md (24,631 B, sha256(16) a15acbb4989da79d).
+
+Claim (bounded, conditional; per the gatekeeper's disposition): reading (S) - that the
+graph-restriction pairing consumes the flat-label-space-induced metric density (D-1),
+w = sqrt(1+|grad eta|^2) - is a PARTIAL derivation from the matrix theory, not a supplied
+input. The ambient-pairing half is grounded: the ambient pairing on label space is fixed to
+the flat Lebesgue pairing up to the trace constant by the exact Weyl pairing (appH L130-131),
+the Weyl isometry (L3589-3591) and the flat-density integration by parts (L3671); the induced
+density on the dressed-slice graph follows by the matrix-determinant lemma
+det(I_n + v v^T) = 1 + |v|^2 (general n); the structural attachment (331 claims 7-8)
+localises "the induced density" to the one-particle-space record (L3596-3597, L3664) and
+excludes the relabelling-Jacobian density (attached to the cut transport, L3586,
+L3653-3658) and the boundary-entropy "induced density" (L5329, L6612 ff., a different object
+in Problems B/G). One named interpretive residue remains; the conclusion is tagged
+conditional. Two supporting results: the sigma-consistency tension and the density-free core
+of the 327 cancellation.
+
+Record carries: (i) the conditional tag on reading (S) (claim row 8) - the linking step,
+reading "with the induced density" as "with the density induced by the ambient pairing", is
+one named interpretive residue and not a corpus sentence; the conclusion stays PROGRAMME
+CONDITIONAL; (ii) the (D-1)/(D-2) separation re-verified independently by the gatekeeper
+(general theta_0 with all six independent entries, general symmetric W, n=5 rank-1 update,
+4x4 symbolic symmetric C_0; 23 checks, 5 positive controls; gk332_math.py run from a temp
+directory outside the repo): (D-1) first-order eps-coefficient exactly 0 and W = 0 under the
+square-root pairing; (D-2) div(theta_0 b) = (1/2) theta_0 F for general theta_0, forward
+W = +(1/4) theta_0 F, pullback W = -(1/4) theta_0 F, separation sign-independent - the (D-2)
+sign is a convention (forward +, pullback -), per the 331 M1 qualifier; (iii) the
+sigma-consistency tension - the (D-2) density factor is a nonzero symmetric multiplication map
+changing sigma at first order by 2(<f1,Wg2> - <g1,Wf2>) (appH L2908; the formula fails
+without the symmetry hypothesis, gatekeeper control K5d), while the (D-1) factor is the
+identity at first order; this DISFAVOURS (D-2) but does not rule it out - the corpus permits
+the induced density to contribute to the lifted CCR (L3593-3595); real orthogonal maps
+preserve sigma exactly (L2905); (iv) the density-free core scoped - the 327 cancellation
+rests only on W being shared (327 rows 11-12, 23) and W^T C_0 + C_0 W is symmetric for every
+W once C_0 is symmetric (row 8/G3); both facts are density-branch-independent; the full
+symmetry clause (W = W^T as an operator statement) still requires 328's (L-1)/(L-2) and is
+NOT discharged here; (v) no closure and no label change - nothing derives ass:dictionary; the
+named missing step (327 row 17) is untouched; (L-1) is partially addressed (the formula for
+(D-1) is derived, the corpus does not record it); (L-2) and N3 remain open.
+
+Standing caveat: the headline is conditional on one named interpretive residue (the linking
+step) and on the corpus's structural attachment of the two density objects. Evidence classes:
+the symbolic identities (the 18-check pack re-run green byte-identical, Python 3.11.9 /
+sympy 1.14.0; the gatekeeper's independent 23-check re-derivation with 5 positive controls)
+are established; reading (S) as the forced reading of the one-particle-space record (row 8),
+the sigma-tension as a disfavouring constraint (row 7) and the partial (L-1) address (row 9)
+are conditional; the finite-N t Hooft identity (appH L134-138) is corpus text, not
+independently verified, not load-bearing. Every cited anchor was verified live against
+current bytes by the gatekeeper (appH L16-17, L129-131, L2905, L2908, L2909-2913,
+L3568-3571, L3586, L3589-3595, L3653-3658, L3663-3664, L3670-3672, L3702-3732; 327
+proposal-r4 rows 6, 8, 10-13, 15-17, 21, 23; 330 proposal-r3 L431/L448). No manuscript
+edit, no payload, no splice, no compile certificate, no build; recorded by slug, ordinal-free;
+ordinal 234 stays free. Status: Problem A remains Status: OPEN / Priority: CRITICAL PATH for
+the matrix-derived label / Completion: PROGRAMME CONDITIONAL. Spacetime and the metric remain
+emergent. Milestone: none.
+
+Counters: accepted=3 (integrated: ordinal 231 / package 321-a-c2-spectral-bound, ordinal
+232 / package 325-a-nonconstant-background-algebra-lift, ordinal 233 / package
+326-a-darboux-lift-relaxation); by-slug ACCEPTED: 327, 328, 329, 330, 331, 332 (this record);
+stalled_in_a_row=0. BASE=2de51a3 (HEAD; no agent commits). Next free ledger ordinal 234;
+next proposal ID 333.

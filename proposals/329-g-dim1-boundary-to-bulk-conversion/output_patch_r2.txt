@@ -1,0 +1,38 @@
+========================================================================
+patch_r2_text.py -- round-2 text corrections for package 329
+========================================================================
+source: proposal-r1.md  bytes=38712  sha256=43389bbd6a281dfe659dd86590241e1fdd85eac77f10d86c3b909723a6661fb5
+
+Applying edits:
+  [G1 ok] M2-result-opening: replaced 1 occurrence
+  [G1 ok] M1-result-item2: replaced 1 occurrence
+  [G1 ok] I1I5-c2-section: replaced 1 occurrence
+  [G1 ok] M4a-what-this-is: replaced 1 occurrence
+  [G1 ok] M4c-candidate-conversion: replaced 1 occurrence
+  [G1 ok] M4b-drop-in-boundary-data: replaced 1 occurrence
+  [G1 ok] M5-r1-grounds: replaced 1 occurrence
+  [G1 ok] I3-r2-scope-note: replaced 1 occurrence
+  [G1 ok] I1-claim-classification: replaced 1 occurrence
+  [G1 ok] M3-delete-literature-appeal: replaced 1 occurrence
+  [G1 ok] M5-consistency-decisions-item2: replaced 1 occurrence
+  [G1 ok] I1-pack-description: replaced 1 occurrence
+  [G1 ok] I2-selftest-scope: replaced 1 occurrence
+  [G1 ok] outputs-round2: replaced 1 occurrence
+  [G1 ok] reproduction-pack: replaced 1 occurrence
+  [G1 ok] script-unchanged-note: replaced 1 occurrence
+  [G1 ok] proposed-changes-round2: replaced 1 occurrence
+  [G1 ok] source-reading-round2: replaced 1 occurrence
+  [G1 ok] gatekeeper-instructions-round2: replaced 1 occurrence
+  [G1 ok] gatekeeper-recheck-item2: replaced 1 occurrence
+  [G1 ok] gatekeeper-recheck-item5: replaced 1 occurrence
+  [G1 ok] milestone-round2: replaced 1 occurrence
+  [G1 ok] remaining-open-step-round2: replaced 1 occurrence
+  [G1 ok] decisions-round2: replaced 1 occurrence
+  [G1 ok] title -> round 2 + revision map inserted
+
+G4 backslash accounting: source=10 expected=22 got=22
+G2 reverse-application recovers proposal-r1.md byte-for-byte: ok
+
+wrote proposal-r2.md: bytes=53733 sha256=7d3507c28ad62c07e93c6cda6ec9fd7c8d2080f3f995bb9d228d8f5e75d88c08
+lines: 801
+RESULT: PATCH APPLIED, ALL GUARDS PASS

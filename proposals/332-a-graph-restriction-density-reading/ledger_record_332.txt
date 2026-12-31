@@ -1,0 +1,67 @@
+## 332-a-graph-restriction-density-reading - ACCEPTED (conditional partial derivation of the reading question; by-slug record; ordinal-free; not integrated)
+
+Date 2026-12-30. Problem A (ass:dictionary), route-(b) sub-problem 1, the induced-density /
+branch-identification line - the reading question (331 review-r2 ranked avenue 1). BASE
+2de51a3. Gatekeeper r1: bare ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS: first |
+OPEN: 0/0; review persisted verbatim at proposals/332-a-graph-restriction-density-reading/
+review-r1.md (24,631 B, sha256(16) a15acbb4989da79d).
+
+Claim (bounded, conditional; per the gatekeeper's disposition): reading (S) - that the
+graph-restriction pairing consumes the flat-label-space-induced metric density (D-1),
+w = sqrt(1+|grad eta|^2) - is a PARTIAL derivation from the matrix theory, not a supplied
+input. The ambient-pairing half is grounded: the ambient pairing on label space is fixed to
+the flat Lebesgue pairing up to the trace constant by the exact Weyl pairing (appH L130-131),
+the Weyl isometry (L3589-3591) and the flat-density integration by parts (L3671); the induced
+density on the dressed-slice graph follows by the matrix-determinant lemma
+det(I_n + v v^T) = 1 + |v|^2 (general n); the structural attachment (331 claims 7-8)
+localises "the induced density" to the one-particle-space record (L3596-3597, L3664) and
+excludes the relabelling-Jacobian density (attached to the cut transport, L3586,
+L3653-3658) and the boundary-entropy "induced density" (L5329, L6612 ff., a different object
+in Problems B/G). One named interpretive residue remains; the conclusion is tagged
+conditional. Two supporting results: the sigma-consistency tension and the density-free core
+of the 327 cancellation.
+
+Record carries: (i) the conditional tag on reading (S) (claim row 8) - the linking step,
+reading "with the induced density" as "with the density induced by the ambient pairing", is
+one named interpretive residue and not a corpus sentence; the conclusion stays PROGRAMME
+CONDITIONAL; (ii) the (D-1)/(D-2) separation re-verified independently by the gatekeeper
+(general theta_0 with all six independent entries, general symmetric W, n=5 rank-1 update,
+4x4 symbolic symmetric C_0; 23 checks, 5 positive controls; gk332_math.py run from a temp
+directory outside the repo): (D-1) first-order eps-coefficient exactly 0 and W = 0 under the
+square-root pairing; (D-2) div(theta_0 b) = (1/2) theta_0 F for general theta_0, forward
+W = +(1/4) theta_0 F, pullback W = -(1/4) theta_0 F, separation sign-independent - the (D-2)
+sign is a convention (forward +, pullback -), per the 331 M1 qualifier; (iii) the
+sigma-consistency tension - the (D-2) density factor is a nonzero symmetric multiplication map
+changing sigma at first order by 2(<f1,Wg2> - <g1,Wf2>) (appH L2908; the formula fails
+without the symmetry hypothesis, gatekeeper control K5d), while the (D-1) factor is the
+identity at first order; this DISFAVOURS (D-2) but does not rule it out - the corpus permits
+the induced density to contribute to the lifted CCR (L3593-3595); real orthogonal maps
+preserve sigma exactly (L2905); (iv) the density-free core scoped - the 327 cancellation
+rests only on W being shared (327 rows 11-12, 23) and W^T C_0 + C_0 W is symmetric for every
+W once C_0 is symmetric (row 8/G3); both facts are density-branch-independent; the full
+symmetry clause (W = W^T as an operator statement) still requires 328's (L-1)/(L-2) and is
+NOT discharged here; (v) no closure and no label change - nothing derives ass:dictionary; the
+named missing step (327 row 17) is untouched; (L-1) is partially addressed (the formula for
+(D-1) is derived, the corpus does not record it); (L-2) and N3 remain open.
+
+Standing caveat: the headline is conditional on one named interpretive residue (the linking
+step) and on the corpus's structural attachment of the two density objects. Evidence classes:
+the symbolic identities (the 18-check pack re-run green byte-identical, Python 3.11.9 /
+sympy 1.14.0; the gatekeeper's independent 23-check re-derivation with 5 positive controls)
+are established; reading (S) as the forced reading of the one-particle-space record (row 8),
+the sigma-tension as a disfavouring constraint (row 7) and the partial (L-1) address (row 9)
+are conditional; the finite-N t Hooft identity (appH L134-138) is corpus text, not
+independently verified, not load-bearing. Every cited anchor was verified live against
+current bytes by the gatekeeper (appH L16-17, L129-131, L2905, L2908, L2909-2913,
+L3568-3571, L3586, L3589-3595, L3653-3658, L3663-3664, L3670-3672, L3702-3732; 327
+proposal-r4 rows 6, 8, 10-13, 15-17, 21, 23; 330 proposal-r3 L431/L448). No manuscript
+edit, no payload, no splice, no compile certificate, no build; recorded by slug, ordinal-free;
+ordinal 234 stays free. Status: Problem A remains Status: OPEN / Priority: CRITICAL PATH for
+the matrix-derived label / Completion: PROGRAMME CONDITIONAL. Spacetime and the metric remain
+emergent. Milestone: none.
+
+Counters: accepted=3 (integrated: ordinal 231 / package 321-a-c2-spectral-bound, ordinal
+232 / package 325-a-nonconstant-background-algebra-lift, ordinal 233 / package
+326-a-darboux-lift-relaxation); by-slug ACCEPTED: 327, 328, 329, 330, 331, 332 (this record);
+stalled_in_a_row=0. BASE=2de51a3 (HEAD; no agent commits). Next free ledger ordinal 234;
+next proposal ID 333.

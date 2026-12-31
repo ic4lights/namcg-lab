@@ -1,0 +1,6 @@
+verify_327_r3.py   33252 B  sha256 c5f9be0778030249
+verify_327_r4.py   36213 B  sha256 2bf0260bfcd0ea80
+r3 -> r4 executable code: IDENTICAL
+CTRL-A one-character code change injected -> DETECTED
+CTRL-B docstring-only change injected     -> NOT detected (correct)
+--- summary: 3 guard(s), 0 failure(s) ---

@@ -1,0 +1,7 @@
+      P1 drift caught: range dependencies-citation: line 175 does not start with 'slug, `report
+      P1 drift caught: range header-disposition: line 23 does not end with 'being free is a cor
+FIRED  P1 boundary drift caught (prefix and suffix) 2 of 2 drifts caught
+FIRED  P2 overlapping ranges caught ranges header-disposition and overlap-copy overlap
+FIRED  P3 mangled citation caught ["stale +4 ledger citations outside a retraction paragraph: [('L9992', '| finding | requir
+FIRED  P4 deleted section heading caught ["section '## Milestone assessment' occurs 0 times (expect exactly 1)"]
+--- proposal builder selftest: 4 positive controls, 0 dead ---

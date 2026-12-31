@@ -1,0 +1,280 @@
+=== proposal-r1.md -> proposal-r2.md ===
+proposal-r1.md       19971 B  sha256(16) b3e9ebada38a1414  lines 334
+proposal-r2.md       31635 B  sha256(16) 4f32ce3e42a5bbf6  lines 490
+
+=== unified diff (context 1) ===
+--- proposal-r1.md
++++ proposal-r2.md
+@@ -1,2 +1,47 @@
+-# Proposal 331-a-density-branch-identification, round 1
++# Proposal 331-a-density-branch-identification, round 2
++
++## Round-2 revision (this round)
++
++Round 1 returned **ACCEPT WITH REQUIRED REVISIONS, OPEN 0/0** (`review-r1.md`, sha256(16)
++`213ebb5c0d1ae02d`): two MINOR, record-accuracy, wording-only findings, no blocking or major
++findings, no new physics required. Both are applied here. **No numerical or structural claim
++changes and no physics changes:** every edited line carries one of the two qualifiers, the claim
++table keeps its 13 rows and its class tags, and the verification pack is unchanged and re-run.
++
++| Site | Finding | r1 line | Change |
++|---|---|---|---|
++| S0 title | - | L1 | "round 1" -> "round 2" |
++| S1 Result (D-2) bullet | M1 | L16-17 | `½ theta_0 F` -> `+-½ theta_0 F`; forward/pullback and "sign a convention" carried |
++| S2 Result (D-1) bullet | M2 | L14 | "it is orbit-dependent" -> "generally orbit-dependent", a non-invariance statement with the special-shift exception |
++| S3 Evidence class | M1 | L42-43 | "(the (D-2) coefficient up to the sign convention)" added |
++| S4 Research section 1 orbit sentence | M2 | L113-114 | "so `w` changes" -> non-invariance statement + special-shift exception |
++| S5 Research section 1 (D-2) expansion | M1 | L124-125 | forward/pullback parenthetical |
++| S6 Research section 2 (D-2) bullet | M1 | L136-137 | the review's corrected snippet |
++| S7 Research section 2 separation | M1 | L139-140 | `+-` on both branch factors |
++| S8 claim row 2 | M1 | L193 | forward/pullback parenthetical |
++| S9 claim row 4 | M1 | L195 | `W = +-¼ theta_0 F`; sign a convention |
++| S10 claim row 5 | M2 | L196 | "generally" + special-shift exception; evidence attribution kept |
++| S11 verify C5 detail | M1 | L252 | forward value named; pullback sign added |
++| S12 gatekeeper re-check line | M1 | L328-329 | `+-`; sign a convention |
++
++S1, S6, S9 and S11 are the four sites the review names for M1; S2, S4 and S10 are the three
++it names for M2. S3, S5, S7, S8 and S12 are the same M1 qualifier at the remaining statements
++of the (D-2) value, and S10 keeps row 5's evidence attribution (verify C6a, C6b) intact. No
++site is left stating the (D-2) value as settled or the (D-1) orbit-dependence as universal. No
++value, no classification tag and no dependency changes; the confinement is machine-checked by
++`diff_r1_r2_331.py`, which fails if any removed r1 line falls
++outside these blocks, and the only other edits are pure insertions (this section, the round-2
++reading list, the round-2 verification entries, decisions 5-9, one clause in "Remaining open
++step" and the round-2 gatekeeper block).
++
++The qualifiers are carried verbatim from the sources they come from:
++
++- 330 record, `reports/ledger.md` L10257-10258: "(D-2)'s +- (1/2) theta_0 F (sign a convention
++  the corpus transport resolves against the forward sign)"; L10282: "the (D-2) sign is a
++  convention". 330 `review-r3.md` L94 (F3, re-derived by the reviewer): with
++  `R_eps = T_eps^{-1}(R)` the corpus transport realises the **pullback**,
++  `det(DT_eps)^{-1} = 1 - eps (1/2) theta_0 F + O(eps^2)`.
++- 330 record, `reports/ledger.md` L10270-10272 (N1 corrected form): "(D-1)'s O(eps^2)
++  coefficient is GENERALLY orbit-dependent (non-invariance: the generic shift moves it, C3/C6;
++  the special shift lambda=y2 leaves it fixed, ST8/C6), not universally moving".
+ 
+@@ -13,6 +58,11 @@
+   first-order `eps`-coefficient is exactly `0`; its second-order coefficient is
+-  `½|grad (theta_0 b)_2|^2`; it is orbit-dependent.
++  `½|grad (theta_0 b)_2|^2`; it is **generally** orbit-dependent — a non-invariance
++  statement, not universal movement: a generic shift moves it, while the special shift
++  `lambda = y_2` leaves it fixed (330 record N1 corrected form).
+ - **(D-2) relabelling-Jacobian density** `det(DT_eps)`, with the relabelling flow
+-  `T_eps(y) = y + eps theta_0 b(y)`. Its first-order `eps`-coefficient is `½ theta_0 F`
+-  (`F = dA`); it is orbit-invariant.
++  `T_eps(y) = y + eps theta_0 b(y)`. Its first-order `eps`-coefficient is
++  `+-½ theta_0 F` (`F = dA`) — `+` for the forward map `det(DT_eps)` and `-` for the
++  pullback `det(DT_eps)^{-1}` that the corpus cut transport realises; **the sign is a
++  convention** (330 record: "(D-2)'s +- ½ theta_0 F, sign a convention"). It is
++  orbit-invariant.
+ 
+@@ -41,4 +91,6 @@
+ 
+-**Evidence class.** The symbolic identities for both densities and the square-root convention
+-are **established** (verify_331_r1.py, checks C1-C7, all run). The branch assignment (D-1) is
++**Evidence class.** The symbolic identities for both densities and the square-root pairing
++convention are **established** (verify_331_r1.py, checks C1-C7, all run; the (D-2) coefficient
++up to the sign convention, with the pullback sign chain re-derived in
++verify_331_r2_signorbit.py). The branch assignment (D-1) is
+ a **conditional result**, resting on the corpus's structural attachment of the two density
+@@ -81,2 +133,9 @@
+ 
++Read in full in round 2 (the revision round): `review-r1.md`; `proposal-r1.md`;
++`verify_331_r1.py` and `output_verify_331_r1.txt`; the 330 ledger record
++(`reports/ledger.md` L10246-10294); 330 `review-r3.md` in full; 330 `proposal-r3.md`
++L36-105, L392-421, L424-473 and L536-565; and appH L3580-3590, L3594-3599 and L3651-3666
++re-read live against the current bytes (1,820,239 B, 10,981 CR, 10,981 CRLF, 0 bare LF).
++`python scripts/make_digest.py --check` prints `DIGEST CURRENT` (re-run this round).
++
+ The constant-block covariance identity at appH L2898-2917 was read in a prior session and is
+@@ -113,3 +172,8 @@
+ `½|grad (theta_0 b)_2|^2` (verify C4b). Orbit-dependence: under the gauge orbit shift
+-`G -> G + lambda`, `eta -> eta + eps (theta_0 d lambda)_2`, so `w` changes (verify C6b).
++`G -> G + lambda`, `eta -> eta + eps (theta_0 d lambda)_2`. This is a **non-invariance**
++statement, not universal movement (330 record N1): verify C6b establishes that
++`(theta_0 d lambda)_2` is not identically `0`, so a generic shift moves the coefficient,
++while the special shift `lambda = y_2` leaves it fixed (330 record ST8/C6; the
++special-shift direction and a constructive generic shift are re-checked in
++verify_331_r2_signorbit.py Q5, Q6).
+ 
+@@ -124,3 +188,6 @@
+ L3657), so `det(DT_eps) = 1 + ½ theta_0 F eps + O(eps^2)`. First-order coefficient: `½ theta_0
+-F` (verify C2). Orbit-invariance: `div(theta_0 d lambda) = 0` by antisymmetry of `theta_0`
++F` (verify C2) — this is the **forward** map; the corpus cut transport realises the
++**pullback** `det(DT_eps)^{-1} = 1 - ½ theta_0 F eps + O(eps^2)`, so the sign of the
++(D-2) first-order coefficient is a convention (330 record; verify_331_r2_signorbit.py Q1-Q4).
++Orbit-invariance: `div(theta_0 d lambda) = 0` by antisymmetry of `theta_0`
+ against the Hessian of `lambda` (verify C6a; corpus appH L3653-3655), so the first-order
+@@ -136,6 +203,11 @@
+ - Under (D-2): `M_e = sqrt(det DT_eps) = sqrt(1 + ½ theta_0 F eps) = 1 + ¼ theta_0 F eps +
+-  O(eps^2)`, so `W = ¼ theta_0 F` (verify C5).
+-
+-The two branches carry different first-order cut-side factors (`0` vs `¼ theta_0 F` after the
+-square root; `0` vs `½ theta_0 F` before it), so they are distinguishable (verify C7). This is
++  O(eps^2)`, so `W = ¼ theta_0 F` (verify C5) for the **forward** flow `T_eps(y) = y + eps theta_0
++  b(y)`; the corpus cut transport uses the **pullback** `det(DT_eps)^{-1}`, giving
++  `W = -¼ theta_0 F`. **The sign is a convention** (330 record: "(D-2)'s +- ½ theta_0 F,
++  sign a convention"); the (D-2) branch is otherwise unchanged and remains conditional on
++  N3.
++
++The two branches carry different first-order cut-side factors (`0` vs `+-¼ theta_0 F` after
++the square root; `0` vs `+-½ theta_0 F` before it), so they are distinguishable (verify C7;
++the separation is sign-independent). This is
+ the branch distinction recorded by 330 — a branch distinction, not a mistake on either side.
+@@ -192,6 +264,6 @@
+ | 1 | (D-1) `w` has first-order `eps`-coefficient exactly 0; second-order `½\|grad (theta_0 b)_2\|^2` | **Established** (symbolic identity; verify C3, C4a, C4b) |
+-| 2 | (D-2) `det(DT_eps)` has first-order `eps`-coefficient `½ theta_0 F` | **Established** (verify C1, C2) |
++| 2 | (D-2) forward `det(DT_eps)` has first-order `eps`-coefficient `½ theta_0 F`; the pullback `det(DT_eps)^{-1}` gives `-½ theta_0 F` (sign a convention) | **Established** (verify C1, C2; pullback Q1, Q2) |
+ | 3 | `div(theta_0 b) = ½ theta_0 F` exactly (`F = dA`) | **Established** (verify C1; corpus appH L3657) |
+-| 4 | Square-root convention: (D-1) gives `W = 0`; (D-2) gives `W = ¼ theta_0 F` | **Established** (verify C5; 330 proposal-r3 L431) |
+-| 5 | (D-2) orbit-invariant; (D-1) orbit-dependent | **Established** (verify C6a, C6b; corpus appH L3653-3655) |
++| 4 | Square-root convention: (D-1) gives `W = 0`; (D-2) gives `W = +-¼ theta_0 F` (`+` forward, `-` pullback; sign a convention) | **Established** (verify C5; 330 proposal-r3 L431; sign convention per the 330 record) |
++| 5 | (D-2) first-order coefficient orbit-invariant; (D-1)'s `O(eps^2)` coefficient **generally** orbit-dependent (non-invariance, not universal movement: a generic shift moves it; the special shift `lambda = y_2` leaves it fixed) | **Established** (verify C6a, C6b; special shift per 330 N1, re-checked Q5/Q6; appH L3653-3655) |
+ | 6 | The two branches carry different first-order factors, hence are distinguishable | **Established** (verify C7) |
+@@ -234,2 +306,13 @@
+   (superseded by verify_331_r1.py; retained for provenance).
++- `proposals/331-a-density-branch-identification/verify_331_r2_signorbit.py` — **new this
++  round**, 11 checks (Q1-Q6 supporting the two round-2 qualifiers; PC1-PC4 injected-error
++  positive controls). No new physics: it verifies the sign-convention chain behind M1 and the
++  "generally orbit-dependent" form behind M2.
++- `proposals/331-a-density-branch-identification/output_verify_331_r2_signorbit.txt` —
++  captured output (1699 bytes).
++- `proposals/331-a-density-branch-identification/diff_r1_r2_331.py` — **new this round**:
++  prints the r1 -> r2 line diff and machine-checks that every removed r1 line lies inside one
++  of the round-2 site blocks, that the load-bearing invariants survive, that the claim table
++  keeps its 13 rows and class tags, and that no status string changed. Five positive
++  controls.
+ 
+@@ -242,4 +325,17 @@
+   `got=False expected=False` (they fire).
++- Round-2 re-run of the unchanged pack: `python -I verify_331_r1.py` -> exit 0, output
++  byte-identical to the pinned r1 capture (2,158 B, sha256(16) `1ae1229d3748778f`), so the r1
++  capture is also the r2 capture; `TOTAL: 12 checks, 0 mismatches`, P1-P3 all fire.
++- Supplementary round-2 pack: `python -I verify_331_r2_signorbit.py` -> `TOTAL: 11 checks, 0
++  mismatches vs expected`, `VERDICT: ALL CHECKS MATCH EXPECTED`, exit 0; PC1-PC4 each report
++  `got=False expected=False`.
++- Diff guard: `python -I diff_r1_r2_331.py` -> `VERDICT: GUARD PASS`, every CTRL-* line
++  `FIRED`, exit 0.
+ - Pins (sha256, first 16 hex chars): `verify_331_r1.py` = `5378c3b1ff1969da`;
+   `output_verify_331_r1.txt` = `1ae1229d3748778f`.
++- Round-2 pins (sha256, first 16 hex chars): `verify_331_r2_signorbit.py` =
++  `361f51687be3d4aa`; `output_verify_331_r2_signorbit.txt` = `a6607abe8d29a8cf`;
++  `diff_r1_r2_331.py` = `a10eb1e75e900607`. The diff-guard capture
++  `output_diff_r1_r2_331.txt` is deliberately not pinned: its content quotes the r2 hash, so
++  pinning it would be circular; re-run the command to regenerate it.
+ 
+@@ -251,4 +347,11 @@
+ - C3: coefficient of `eps^1` in `w^2` = `0`.
+-- C5: `W` under (D-2) = `¼ theta_0 F`.
++- C5: `W` under (D-2) = `¼ theta_0 F` **for the forward flow**; the pack computes the
++  forward value (verify C5). The pullback `det(DT_eps)^{-1}` gives `-¼ theta_0 F` (Q4b);
++  the sign is a convention.
+ - C6a: `div(theta_0 d lambda) = 0`.
++- Q3: the transport chain `d/deps|_0 [(u o T_eps^{-1}) det(DT_eps)^{-1}] = -div(u zeta)` with
++  `div zeta = 1 - y_3` on the checked profile — the corpus minus sign at appH L3585.
++- Q5/Q6: the special shift `lambda = y_2` leaves `(theta_0 (b - d lambda))_2` fixed (generic
++  `A`, `G`); the generic shift `lambda = y_1 y_3` moves the `O(eps^2)` coefficient
++  (`1/2 -> 0`) on the exhibited profile.
+ 
+@@ -275,2 +378,31 @@
+ 
++Round 2 (the two required revisions):
++
++5. **M1: carried the sign as a convention, not resolved it.** Rejected alternative: keeping
++   the flat `+` value and adding only a footnote. Reason: the 330 record the package inherits
++   from states the (D-2) coefficient as `+- (1/2) theta_0 F` with "sign a convention", and the
++   corpus cut transport realises the pullback (minus) sign (330 review-r3 L94); stating `+`
++   flatly would make an inherited conventional value look settled. The forward value is kept
++   wherever the object is the forward Jacobian `det(DT_eps)` as defined, so no identity is
++   weakened.
++6. **M2: stated (D-1)'s orbit-dependence as non-invariance, with the special-shift
++   exception.** Rejected alternative: keeping "orbit-dependent" and citing only verify C6b.
++   Reason: C6b establishes that `(theta_0 d lambda)_2` is not identically `0`, which supports
++   non-invariance but not universal movement; the 330 N1 corrected form is the accurate
++   statement, and the special-shift exception is carried from that record and re-checked
++   (Q5, Q6).
++7. **Applied both qualifiers at the remaining occurrences of the same assertion (S3, S5, S7,
++   S8, S12) as well as at the sites the review names.** Rejected alternative: editing only
++   the seven named sites. Reason: that would leave the (D-2) value stated as settled two lines
++   below the corrected bullet and in claim row 2 directly above the corrected row 4 — the
++   same record-accuracy defect M1 names, in the same section. No value, classification or
++   dependency changes; the confinement is machine-checked by `diff_r1_r2_331.py`.
++8. **Changed no classification tag.** The convention and the non-invariance qualifier are
++   carried inside the claim text, not by re-tagging rows 2, 4 or 5. Reason: the review states
++   that only the qualifiers change; re-tagging would be a structural change to the claim table
++   that no finding requires.
++9. **Kept every r1 passage outside the thirteen site blocks S0-S12 byte-identical**, and made
++   all other round-2 material pure insertions. Reason: the round is wording-only, so the diff must show
++   no rewritten section; `diff_r1_r2_331.py` enforces this and reports the insertions.
++
+ ## Milestone assessment
+@@ -308,2 +440,7 @@
+ supply (328's "(L-1)", N3). This remains open.
++
++The branch question is only **partially** discharged: the relation-to-(D-2) / conflation half
++is resolved conditionally (the clause is vacuous at first order under (D-1)), while the
++"derive a formula for (D-1)" half — 330 review rank 1's other half — is not done and
++remains open.
+ 
+@@ -321,2 +458,4 @@
+ - Do **not** assert a status-label change for Problem A.
++- Do **not** read the round-2 qualifiers as new physics, or as a resolution of the (D-2) sign:
++  the sign stays a convention, and (D-1)'s orbit-dependence stays a non-invariance statement.
+ 
+@@ -328,3 +467,4 @@
+ - The square-root convention `M_e = sqrt(density)` (330 proposal-r3 L431) and the resulting
+-  `W = ¼ theta_0 F` under (D-2) (verify C5).
++  `W = +-¼ theta_0 F` under (D-2) (verify C5; sign a convention: forward `+`, pullback
++  `-`).
+ - The symbolic identities C1-C7 and the positive controls P1-P3 (re-run verify_331_r1.py).
+@@ -332,3 +472,19 @@
+ 
++**What to re-check (round 2).**
++
++- That the r1 -> r2 diff changes only the thirteen site blocks S0-S12 and adds pure insertions
++  (the round-2 revision section, the round-2 reading list, the round-2 verification entries,
++  decisions 5-9, one clause in "Remaining open step" and the round-2 gatekeeper block).
++  `python -I diff_r1_r2_331.py` prints the diff and enforces the confinement.
++- The M1 qualifier against the 330 record: `reports/ledger.md` L10257-10258 and L10282, and
++  330 `review-r3.md` L94 (the F3 pullback sign chain).
++- The M2 qualifier against the 330 record: `reports/ledger.md` L10270-10272 (N1 corrected
++  form).
++- The supplementary pack `verify_331_r2_signorbit.py` (Q1-Q6, PC1-PC4) and the unchanged
++  round-1 pack re-run.
++
+ **Not independently verified.** The 328 "(L-1)" basis/multiplication-link absence is cited from
+ the 328/330 records and not re-derived here.
++
++The 330 record's constructive exhibits (C3/C6, ST8/C6) are carried as records, not
++re-derived; Q5/Q6 re-check only the special-shift direction and one generic shift.
+
+=== pure-insertion blocks in r2 (new material) ===
+  r2 L134-140  [## Source reading]  7 lines, first: 'Read in full in round 2 (the revision round): `review-r1.md`; `proposal-r1.md`;'
+  r2 L307-317  [## Verification scripts]  11 lines, first: '- `proposals/331-a-density-branch-identification/verify_331_r2_signorbit.py` — *'
+  r2 L326-333  [## Verification scripts]  8 lines, first: '- Round-2 re-run of the unchanged pack: `python -I verify_331_r1.py` -> exit 0, '
+  r2 L336-340  [## Verification scripts]  5 lines, first: '- Round-2 pins (sha256, first 16 hex chars): `verify_331_r2_signorbit.py` ='
+  r2 L352-356  [## Verification scripts]  5 lines, first: '- Q3: the transport chain `d/deps|_0 [(u o T_eps^{-1}) det(DT_eps)^{-1}] = -div('
+  r2 L378-406  [## Decisions Taken]  29 lines, first: 'Round 2 (the two required revisions):'
+  r2 L442-446  [## Remaining open step]  5 lines, first: 'The branch question is only **partially** discharged: the relation-to-(D-2) / co'
+  r2 L459-460  [## Special instructions for the gatekeeper]  2 lines, first: '- Do **not** read the round-2 qualifiers as new physics, or as a resolution of t'
+  r2 L473-485  [## Special instructions for the gatekeeper]  13 lines, first: '**What to re-check (round 2).**'
+  r2 L488-490  [## Special instructions for the gatekeeper]  3 lines, first: "The 330 record's constructive exhibits (C3/C6, ST8/C6) are carried as records, n"
+
+=== guards ===
+[OK] G-A  pass
+[OK] G-B  pass
+[OK] G-C  pass
+[OK] G-D  pass
+[OK] G-E  pass
+[OK] G-F  pass
+
+=== positive controls (each must FIRE) ===
+[FIRED] CTRL-1  G-B
+[FIRED] CTRL-2  G-C
+[FIRED] CTRL-3  G-D
+[FIRED] CTRL-4  G-E
+[FIRED] CTRL-5  G-F
+
+TOTAL: 6 guards, 0 violations; 5 controls, 0 missed
+VERDICT: GUARD PASS

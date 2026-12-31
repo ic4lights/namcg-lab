@@ -1,0 +1,19 @@
+========================================================================
+reflow_r2.py -- line-width normalisation for proposal-r2.md
+========================================================================
+input: proposal-r2.md bytes=53733 sha256=7d3507c28ad62c07e93c6cda6ec9fd7c8d2080f3f995bb9d228d8f5e75d88c08
+  [ok] A-m1-result-item2: 9 lines -> 10 lines, longest 87 <= 88
+  [ok] B-what-this-is: 9 lines -> 10 lines, longest 88 <= 88
+  [ok] C-r1-lead-in: 2 lines -> 2 lines, longest 84 <= 88
+  [ok] D-decisions-item1: 6 lines -> 7 lines, longest 87 <= 88
+  [ok] E-decisions-item2: 5 lines -> 5 lines, longest 86 <= 88
+  [ok] F-milestone: 7 lines -> 6 lines, longest 88 <= 88
+
+G4: target paragraph start lines [65, 73, 97, 105, 322, 323, 608, 613, 614, 618, 680, 686]
+G4: all non-target content byte-identical: ok
+G6: lines over 92 chars not inherited from proposal-r1.md: 0
+G6: information only -- lines over 88: 133 before reflow, 115 after (r1 baseline: 85 of 601); max line 245 chars (r1 max 292)
+
+wrote proposal-r2.md: bytes=53739 sha256=ca6174d5d1b00a9d962a935c49518c4d7978cdd54c9755badd4d41714b4e84f4
+lines: 803
+RESULT: REFLOW APPLIED, ALL GUARDS PASS

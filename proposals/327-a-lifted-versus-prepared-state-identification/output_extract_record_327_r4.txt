@@ -1,0 +1,18 @@
+form 1 (r3 fence)                    5733 B  df235a4c69f67f8d  PIN MATCH
+form 2 (r3 fence + LF)               5734 B  438ae212a655ccfc  PIN MATCH
+form 3 (N9 + LF)                     5734 B  34968bf2e9027263  PIN MATCH
+  heading is one line                                  True
+  heading length == 133                                133
+  exactly one '## ' line                               1
+  body byte-identical to r3 body                       True
+  trailing LF, no blank tail                           True
+  pure ASCII                                           True
+  CR-free                                              True
+  no BOM                                               True
+  no ordinal in the heading                            True
+  D8 caveat before the final Status:                   caveat@5004 status@5521
+  no trace identity in the record                      True
+  single Milestone line                                1
+  no wrapped-heading fragment left over                True
+wrote ledger_record_327_r4.txt : 5734 B  34968bf2e9027263  roundtrip OK
+--- summary: 13 guards, 0 failures ---

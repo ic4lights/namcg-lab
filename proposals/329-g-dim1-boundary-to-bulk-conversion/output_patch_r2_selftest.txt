@@ -1,0 +1,12 @@
+========================================================================
+patch_r2_text.py -- round-2 text corrections for package 329
+========================================================================
+source: proposal-r1.md  bytes=38712  sha256=43389bbd6a281dfe659dd86590241e1fdd85eac77f10d86c3b909723a6661fb5
+
+Positive controls (each must FIRE):
+  [CTRL-ANCHOR] wrong-case anchor found 0 time(s): fired (good)
+  [CTRL-ANCHOR-2] merged old+new anchor found 0 time(s): fired (good)
+  [CTRL-BACKSLASH] M1 anchor has 4 backslashes; stripping them reduces to 0: fired (good)
+  CONTROLS: ALL FIRED
+
+--selftest mode: controls only; no file written.

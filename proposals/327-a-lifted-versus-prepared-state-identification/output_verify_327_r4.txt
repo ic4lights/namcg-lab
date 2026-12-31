@@ -1,0 +1,49 @@
+PASS  A1   | 360180a3619eddab
+PASS  A2   | stem count=9
+PASS  A3   | two-line anchor count=1
+PASS  A4   | 325 payload probe count=1
+PASS  A5   | 326 payload probe count=1
+PASS  A6   | state-fence record count=1
+PASS  A7   | gauge-term definition count=1
+PASS  A8   | corpus delta P record count=1
+PASS  A9   | density-curvature record count=1
+PASS  A10   | induced-density record count=1
+PASS  A11   | C_0 definition count=1
+PASS  A12   | constant-block support count=1
+PASS  B0   | [V,M] != 0 (teeth)
+PASS  B1   | V = delta D + delta g; residual = 0
+PASS  B2   | residual = -Q_0 (delta g) Q_0 != 0 (teeth)
+PASS  B3   | O(1)=O(eps)=0; O(eps^2) = -V Q_0 V Q_0 != 0 (teeth)
+PASS  B4   | -Q[N,M]Q = [N,Q]; [N,M] != 0 (teeth)
+PASS  C1   | d/dt|0 = Cp + [C0,Xi]
+PASS  C2   | [C0,Xi] != 0 (teeth)
+PASS  C3   | |fd - (Cp+[C0,Xi])| = 1.27e-08
+PASS  C4   | cut factor identical; difference = Cp1 - Cp2
+PASS  C4b   | Cp1 - Cp2 != 0 (teeth)
+PASS  D1   | d/deps|0 = Cp + [C0,Xi] + {W,C0} (W symmetric)
+PASS  D2   | [C0,Xi] and {W,C0} both symmetric (W symmetric)
+PASS  D3   | {W,C0} != 0 (teeth)
+PASS  D4   | W=0 recovers Cp+[C0,Xi]
+PASS  D5   | density term shared; difference = Cp1 - Cp2
+PASS  D6   | differing density leaves -{dW,C0} != 0 (teeth)
+PASS  D7   | |fd-target| = 1.36e-08 ; density-omitted residual = 1.80e+00 (teeth)
+PASS  E1   | div(theta_0 b) = (1/2) theta_0 F
+PASS  E1a   | theta_0^{mu nu} d_mu d_nu G = 0 (G drops out)
+PASS  E1b   | contraction = 2*th1*Derivative(G(x1, x2, x3, x4), x1, x2) + 2*th2*Derivative(G(x1, x2, x3, x4), x3, x4) (teeth)
+PASS  E2   | orbit-invariance div(theta_0 d lambda) = 0
+PASS  F1   | Q_X|_{eps=0} = Q_0
+PASS  F2   | lifted factor = -Q_0 (delta D + delta g) Q_0
+PASS  G1   | d/deps|0 = Cp + [C0,Xi] + W^T C_0 + C_0 W (generic W)
+PASS  G2   | r2 form off by (W^T-W)C_0 != 0; {W,C0}-{W,C0}^T = -tr(C_0)(W^T-W) != 0 (teeth)
+PASS  G3   | W^T C_0 + C_0 W symmetric for every W (C_0 symmetric)
+PASS  G4   | forms coincide iff W = W^T; r2 is the symmetric instance
+PASS  G5   | cancellation holds for non-symmetric W; difference = Cp1 - Cp2
+PASS  G6   | |fd - (Cp+[C0,Xi]+W^T C_0+C_0 W)| = 7.36e-09 ; r2-form residual = 5.51e+00 (teeth)
+PASS  G7   | shared density: matching condition unchanged; differing: off by T1-T2
+PASS  H1   | sentence at line [2578] (expected [2578])
+PASS  H2   | L2582 is the D_x = L Pi display
+PASS  H3   | (H<n>) count=11 at line(s) [3735]
+PASS  H4   | anchor L3702; collision offset = 33
+PASS  H5   | (ST1)-(ST3) occurrences=0 across 30 .tex files
+PASS  H6   | (S1)=13 (S2)=9 in appH
+--- summary: 48 checks, 0 failures ---

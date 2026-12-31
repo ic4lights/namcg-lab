@@ -1,0 +1,77 @@
+## 327-a-lifted-versus-prepared-state-identification - ACCEPTED (corrected conditional sub-lemma; no manuscript edit; not integrated)
+Date 2026-12-30. Problem A route-(b) Missing-step sub-problem 1, STATE clause;
+frontier edge A.route-b.lifted-versus-prepared-state-identification
+(rank_post336 2, state untried, closure_relevance gate). Rounds 3. r1
+researcher delivered a conditional first-order reduction localising the STATE
+clause to one object; r1 gatekeeper ACCEPT WITH REQUIRED REVISIONS | MILESTONE
+none | FLAGS RESEARCHER-DECISION | PROGRESS first | OPEN 0 blocking / 2 major
+(F1 the lifted side differentiated only D_X and silently held the gauge term g
+fixed, contradicting appH L2577-2578, the corpus kernel-change record
+L2588-2597 and the pack's own docstring; F2 the induced density of the lifted
+one-particle space was unassigned between state-side and cut-side). r2
+researcher closed both majors and all eight remaining findings: F1 by stating
+the full resolvent law d/deps (M_0 + eps V)^{-1}|_0 = -Q_0 V Q_0 with
+V = delta D_X + delta g, matching the shape of the corpus record
+delta Q = -Q_x delta P Q_x, and re-classifying the r1 formula as the
+delta g = 0, N_chi = 0 instance (an extra assumption); F2 by resolving the
+RESEARCHER-DECISION as READING A - the induced density is cut-side, modelled
+as P_e = M_e O_e giving the split dC^state/deps|_0 + [C_0,Xi] + {W,C_0} with
+both cut terms functions of (Xi, W, C_0) only, hence shared and cancelling,
+and (H3) extended to "same cut dressing with generator Xi AND same
+relabelling Jacobian density"; the state-independence of W is corpus-anchored
+(appH L3596-3597 one-particle-space data; L3657-3659 determined by the
+background curvature alone), while the explicit additive form {W,C_0} is
+model-conditional and the corpus does not write the density factor into the
+restricted covariance. Minors F3-F10 closed: the absence claim scoped to the
+Darboux-lift construction with appH L7093-7113 and L6843-6847 named as leads
+for avenues (ii)-(iii) and the reason they do not supply dC^prep given (they
+are Poisson-limit replica data on radial-block backgrounds, and L7113 states
+the wedge chart uses ass:dictionary); C_0 versus Q_{X,g} recorded as part of
+(H2), not notation; Gaussian order added to the scope limits; the displayed
+derivative disambiguated as dC^state/deps|_0 with corpus spellings; the DRAFT
+closer, anchor and marker line corrected as a record only. r2 gatekeeper
+ACCEPT WITH REQUIRED REVISIONS | MILESTONE none | FLAGS none | PROGRESS
+improving | OPEN 0 blocking / 0 major, both r1 majors confirmed closed by
+independent re-derivation. r3 applied the seven record-only corrections; no
+new result and no new research, the only formula added being the general
+non-symmetric form stated in the gatekeeper's own S1 snippet and now proved in
+the pack: N1 the symmetry clause - {W,C_0}
+requires W symmetric, a density weights the one-particle inner product so it
+acts as a symmetric multiplication operator in the graph basis, and for a
+weight not assumed symmetric the correct first-order term of M_e^T C_e M_e is
+W^T C_0 + C_0 W, which is symmetric and reduces to {W,C_0} when W = W^T, the
+headline cancellation being unaffected because it rests only on W being
+shared; N2 the line citation for the Q_{X,g}-with-G=G_X-and-xi=1 sentence
+corrected from appH L2582-2583 to L2578; N3 the overstated Reading-B clause
+replaced - D6 excludes a density that DIFFERS between the two states, not the
+booking of a shared density on the state side, the matching condition being
+unchanged when W is shared, and Reading A being what the corpus forces because
+W is one-particle-space data determined by the background curvature alone;
+N4 the typo exi^{-1} to xi^{-1}; N6 the r1/r2 control mapping corrected (r1
+D1/D1a/D1b are the r2 pack E1/E1a/E1b; D3 and D6 are new teeth for the
+round-2 density model); N7 the differentiability of delta D_X and delta g
+re-recorded as a standing requirement of the lifted side already implied by
+the first-order Darboux setting. Pack verify_327_r3.py: 48 checks / 0
+failures, a strict superset of the r2 pack's 35; self-test 24 injected
+perturbations / 0 dead controls. New Part G exercises a non-symmetric W and
+establishes the general form W^T C_0 + C_0 W, with the r2 anticommutator form
+off by (W^T - W) C_0 as teeth; new Part H pins the N2 and N5 facts to live
+bytes. No manuscript edit, no payload, no splice, no compile certificate, no
+build; recorded by slug, ordinal-free; ordinal 234 stays free. Open,
+unchanged: dC^prep/delta eps|_0 is not computed; omega_prep is not constructed
+on nonconstant backgrounds in the Darboux-lift setting; the full identification
+omega_lift = omega_prep is not established; sub-problem 1's STATE clause stays
+OPEN; (H1) is unproved and is the corpus absence; (H2)'s constant-block
+identification and (H3)'s exhaustiveness of the cut-side first-order data
+remain inputs. Problem A is not advanced toward deriving ass:dictionary; the
+construction closes nothing.
+Forward-looking caveat recorded (D8): this package's hypothesis labels
+(H1)-(H3) collide with the corpus rank-4 hypotheses (H1)-(H4) at appH
+L3735, 33 lines after the proposed anchor at L3702; all 11 occurrences of the
+form (H<n>) in appH are on that line, (ST1)-(ST3) occur 0 times across the 30
+.tex files under chapters/, while (S1)/(S2) are not free (13/9 occurrences in
+appH). Any future integration must spell the hypotheses out in words or rename
+them. Not a defect this round: no manuscript text is proposed.
+Status: Problem A remains Status: OPEN / Priority: CRITICAL PATH for the
+matrix-derived label / Completion: PROGRAMME CONDITIONAL. No status, priority
+or completion-label change proposed or made. Milestone: none.

@@ -1,0 +1,14 @@
+[OK] Q1  forward: d/deps det(I+eps M)|_0 = tr M  (generic 4x4)              got=True  expected=True   | coeff=m00 + m11 + m22 + m33
+[OK] Q2  pullback: d/deps det(I+eps M)^{-1}|_0 = -tr M  (generic 4x4)       got=True  expected=True   | coeff=-m00 - m11 - m22 - m33
+[OK] Q3  transport: d/deps|_0 [(u o T_eps^{-1}) det(DT_eps)^{-1}] = -div(u zeta) got=True  expected=True   | div zeta=1 - y3; reproduces the corpus minus sign at appH L3585
+[OK] Q4a forward square root: W = +(1/4) theta_0 F                          got=True  expected=True   | W=-Derivative(A0(y1, y2, y3, y4), y2)/2 + Derivative(A1(y1, y2, y3, y4), y1)/2 - Derivative(A2(y1, y2, y3, y4), y4)/2 + Derivative(A3(y1, y2, y3, y4), y3)/2
+[OK] Q4b pullback square root: W = -(1/4) theta_0 F                         got=True  expected=True   | W=Derivative(A0(y1, y2, y3, y4), y2)/2 - Derivative(A1(y1, y2, y3, y4), y1)/2 + Derivative(A2(y1, y2, y3, y4), y4)/2 - Derivative(A3(y1, y2, y3, y4), y3)/2
+[OK] Q5  special shift lambda=y2: (theta_0 (b - d lambda))_2 = (theta_0 b)_2 (generic A, G) got=True  expected=True 
+[OK] Q6  generic shift lambda=y1*y3 moves the O(eps^2) coefficient (exhibited) got=True  expected=True   | before=1/2 after=0
+[OK] PC1 pullback coefficient asserted equal to the forward one             got=False expected=False
+[OK] PC2 special shift asserted to move (theta_0 (b - d lambda))_2          got=False expected=False
+[OK] PC3 generic shift asserted NOT to move the O(eps^2) coefficient        got=False expected=False
+[OK] PC4 transport identity asserted with the opposite sign                 got=False expected=False
+
+TOTAL: 11 checks, 0 mismatches vs expected
+VERDICT: ALL CHECKS MATCH EXPECTED

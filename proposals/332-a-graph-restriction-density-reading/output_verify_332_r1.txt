@@ -1,0 +1,21 @@
+[OK] V1  det(I_3 + grad eta grad eta^T) - (1 + |grad eta|^2) = 0  (induced metric density) got=True  expected=True   | det(I+vv^T)=1+v.v => w=sqrt(1+|grad eta|^2)
+[OK] V2a coeff of eps^1 in w^2 = 1+|grad eta|^2 is 0                  got=True  expected=True   | w^2=eps**2*Derivative(A0(y1, y2, y3, y4), y1)**2 - 2*eps**2*Derivative(A0(y1, y2, y3, y4), y1)*Derivative(G(y1, y2, y3, y4), (y1, 2)) + eps**2*Derivative(A0(y1, y2, y3, y4), y3)**2 - 2*eps**2*Derivative(A0(y1, y2, y3, y4), y3)*Derivative(G(y1, y2, y3, y4), y1, y3) + eps**2*Derivative(A0(y1, y2, y3, y4), y4)**2 - 2*eps**2*Derivative(A0(y1, y2, y3, y4), y4)*Derivative(G(y1, y2, y3, y4), y1, y4) + eps**2*Derivative(G(y1, y2, y3, y4), (y1, 2))**2 + eps**2*Derivative(G(y1, y2, y3, y4), y1, y3)**2 + eps**2*Derivative(G(y1, y2, y3, y4), y1, y4)**2 + 1
+[OK] V2b d/deps sqrt(1+s eps^2)|_0 = 0  (w first-order coeff 0 => W_{D-1}=0) got=True  expected=True 
+[OK] V2c d2/deps2 sqrt(1+s eps^2)|_0 = s  (w second-order coeff s/2)  got=True  expected=True 
+[OK] V3a div(theta0 b) - (1/2) theta0 F = 0  (corpus identity, appH L3657) got=True  expected=True 
+[OK] V3b first-order coeff of det(DT_eps) = (1/2) theta0 F  (forward) got=True  expected=True   | coeff=-Derivative(A0(y1, y2, y3, y4), y2) + Derivative(A1(y1, y2, y3, y4), y1) - Derivative(A2(y1, y2, y3, y4), y4) + Derivative(A3(y1, y2, y3, y4), y3)
+[OK] V4a symmetric map 1+eps W changes sigma at 1st order by 2(<f1,W g2>-<g1,W f2>) got=True  expected=True   | change=2*f11*g21*w1 + 2*f12*g22*w2 + 2*f13*g23*w3 - 2*f21*g11*w1 - 2*f22*g12*w2 - 2*f23*g13*w3
+[OK] V4b the first-order sigma change is nonzero for W != 0 (appH L2908) got=True  expected=True 
+[OK] V4c identity density factor (W=0, the (D-1) branch at 1st order) preserves sigma got=True  expected=True 
+[OK] V4d real orthogonal map preserves sigma exactly (appH L2905)     got=True  expected=True 
+[OK] V5a (D-1) W = d/deps|_0 sqrt(w) = 0                              got=True  expected=True   | W=0
+[OK] V5b (D-2) forward W = (1/4) theta0 F                             got=True  expected=True   | W=-Derivative(A0(y1, y2, y3, y4), y2)/2 + Derivative(A1(y1, y2, y3, y4), y1)/2 - Derivative(A2(y1, y2, y3, y4), y4)/2 + Derivative(A3(y1, y2, y3, y4), y3)/2
+[OK] V5c (D-2) pullback W = -(1/4) theta0 F (sign a convention)       got=True  expected=True   | W=Derivative(A0(y1, y2, y3, y4), y2)/2 - Derivative(A1(y1, y2, y3, y4), y1)/2 + Derivative(A2(y1, y2, y3, y4), y4)/2 - Derivative(A3(y1, y2, y3, y4), y3)/2
+[OK] V5d branch separation is sign-independent: (D-1) W=0 != (D-2) W=+-1/4 theta0F got=True  expected=True 
+[OK] PC1 perturbed induced density (det(I+vv^T) set to 1+2 v.v) is detected got=False expected=False
+[OK] PC2 perturbed (D-2) coeff (+1) is detected                       got=False expected=False
+[OK] PC3 wrong square-root factor (1/2 instead of 1/4) is detected    got=False expected=False
+[OK] PC4 vacuous sigma-change claim (sigma unchanged under W != 0) is detected got=False expected=False
+
+TOTAL: 18 checks, 0 mismatches vs expected
+VERDICT: ALL CHECKS MATCH EXPECTED
