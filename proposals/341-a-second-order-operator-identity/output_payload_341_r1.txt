@@ -1,0 +1,44 @@
+== kit selftest ==
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+
+== PRE pin ==
+PRE sha1 cc74e9944073b8fec6b2aa48bd0888b09c5d2a3d  1832117 B  -- pin OK
+
+== payload ==
+INS sha1 d06dd6c9c21f9753c92adc984a8f7c77ec6aed04  3671 B  CRLF=61
+escape-survival: OK (backslash multiset identical)
+
+== payload guards + controls ==
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+
+== splice ==
+PRE   sha1 cc74e9944073b8fec6b2aa48bd0888b09c5d2a3d  1832117 B
+INS   sha1 d06dd6c9c21f9753c92adc984a8f7c77ec6aed04  3671 B  CRLF=61
+POST  sha1 acc516e794a51139d61d240848982612eb60e75d  1835788 B
+anchor PRE line 3782, POST line 3843
+payload POST lines 3782-3842
+
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\341-a-second-order-operator-identity\appH-spliced-341-r1.tex (1835788 B)
+GENERATE OK

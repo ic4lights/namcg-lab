@@ -1,0 +1,14 @@
+PASS  A1   | appH sha256(16)=360180a3619eddab bytes=1820239 (expect 360180a3619eddab / 1820239)
+PASS  A2   | A2 count=1 :: 325 payload: lifted/prepared identification not constructed (route gating)
+PASS  A3   | A3 count=1 :: 325 closer: prepared state not constructed (route gating)
+PASS  A4   | A4 count=1 :: constant block: prepared state = vacuum (the only constructed prepared state)
+PASS  A5   | A5 count=1 :: Problem B: prepared-state identification is an input there too
+PASS  A6   | A6 count=1 :: Poisson limit: prepared state = half-space Gaussian integral
+PASS  A7   | A7 count=8 :: the Poisson-limit prepared-state chart uses ass:dictionary (route (i) gate)
+PASS  A8   | A8 count=2 :: route (a) carrier: matter term S_matter unspecified (route (ii)/(a) gate)
+PASS  A9   | A9 count=1 :: kernel-change record delta Q = -Q_x delta P Q_x (the LHS shape)
+PASS  A10  | A10 count=1 :: 326 closer (lowercase 'they'): prepared state not constructed (route gating; case-correct companion of A3, which pins the capital-T 325 closer)
+PASS  B1   | resolvent: O(eps) residual=0 and O(eps^2)=-V Q0 V Q0 (teeth signB1: flipped correction leaves O(eps)!=0)
+PASS  B2   | state/cut split: d/deps[O^T C O]|0 = dC/ds|0 + [C0,Xi] (teeth symB2: wrong transpose gives {C0,Xi} and fails)
+PASS  B3   | matching: shared cut factor cancels; d1-d2 = dC1_state - dC2_state
+--- summary: 13 checks, 0 failures ---

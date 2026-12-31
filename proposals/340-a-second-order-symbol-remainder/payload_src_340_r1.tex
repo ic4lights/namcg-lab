@@ -1,0 +1,74 @@
+\paragraph{The second-order symbol remainder of the Darboux-class lift (derived; bounded).}
+Keep the notation of the paragraph on the constant-block restriction lift in the Darboux
+class: \(X^\mu=x^\mu+\epsilon\theta_0^{\mu\alpha}A_\alpha\), the selected tuple
+\(Y=e^{\mathrm i\epsilon G}xe^{-\mathrm i\epsilon G}\), \(b=A-\partial G\), and
+\(E=\exp_\star(\mathrm i\epsilon G)\), so that the symbol of \(X^\mu\) in the Weyl
+calculus of \(Y\) is \(\sigma^\mu=E^{-1}\star X^\mu\star E\). Expanding the star
+conjugation to second order,
+\[
+  \sigma^\mu=y^\mu+\epsilon(\theta_0b)^\mu+\epsilon^2h^\mu+O(\epsilon^3)
+\]
+reproduces the first-order profile of that paragraph, by the exact identity
+\([x^\mu,G]_\star=\mathrm i(\theta_0\partial G)^\mu\), and determines the remainder it
+leaves. With \(w^\mu=(\theta_0\partial G)^\mu\),
+\[
+  h^\mu=\mathrm i\,\theta_0^{\mu\alpha}[A_\alpha,G]_\star-\frac{\mathrm i}{2}[w^\mu,G]_\star .
+\]
+Let \(\mathrm{Tail}(f,h)\) be the sum of the odd terms of order at least three of the
+Moyal expansion of \([f,h]_\star\), that is
+\[
+  \mathrm{Tail}(f,h)=[f,h]_\star-\mathrm i\,\theta_0^{\alpha\beta}
+  (\partial_\alpha f)(\partial_\beta h) .
+\]
+The remainder then splits into a classical part and the Moyal tail,
+\[
+  h^\mu=\tfrac12(w\cdot\partial)w^\mu-\theta_0^{\mu\alpha}(w\cdot\partial)A_\alpha+R^\mu ,
+\]
+\[
+  R^\mu=\mathrm i\,\theta_0^{\mu\alpha}\,\mathrm{Tail}(A_\alpha,G)
+        -\frac{\mathrm i}{2}\,\mathrm{Tail}(w^\mu,G) .
+\]
+\(R^\mu\) is of the same kind as the \(N_\chi\) of the paragraph on the Moyal remainder
+in the replica data. Every term of order \(n\) pairs the \(n\)-th derivatives of both
+factors, so \(R^\mu\) vanishes when \(\deg A\le2\) or \(\deg G\le2\), and can be nonzero
+only if \(\deg A\ge3\) and \(\deg G\ge3\), or \(\deg G\ge4\); the criterion is necessary
+and not sufficient, since a profile can cancel the surviving terms.
+
+The slice is the zero set of the dressed slice coordinate \(\sigma^s\), with
+\(\partial\sigma^s/\partial y^s=1+O(\epsilon)\), hence a graph over
+\(\Pi=\{y^s=0\}\) whose height is determined to second order by \(g=(\theta_0b)^s\):
+\[
+  y^s=-\epsilon\,g|_\Pi+\epsilon^2\bigl(g\,\partial_sg-h^s\bigr)\big|_\Pi+O(\epsilon^3).
+\]
+The first term is the first-order height of that paragraph. The second differs from the
+coefficient \(g\,\partial_sg|_\Pi\) obtained from the first-order symbol alone by
+\(-h^s|_\Pi\), so the orbit-covariance height recorded there with an \(O(\epsilon^2)\)
+remainder is determined at that order.
+
+The vanishing of the second-order coefficient for profiles even in the slice coordinate
+is a property of the rank-two model, not of evenness alone. When every nonzero pair of
+\(\theta_0^{\mu\nu}\) contains the slice index exactly once, every odd term of order at
+least three of \([f,h]_\star\) is odd in \(y^s\) for \(f,h\) even, and the Poisson term
+is odd as well, so \(h^s|_\Pi=0\) and \(\partial_sg|_\Pi=0\) and the exact slice is
+\(O(\epsilon^3)\). In dimension four with \(\theta_0^{01}=\theta_0^{23}=1\) and slice
+index \(s=2\) the pair \((0,1)\) contributes no slice derivative, the argument fails, and
+for data even in \(z^2\) the Poisson part of \([f,h]_\star\) on \(\Pi\) reduces to
+\[
+  2\mathrm i\sum_{\alpha<\beta,\ \alpha,\beta\neq s}\theta_0^{\alpha\beta}
+  (\partial_\alpha f)(\partial_\beta h)\big|_\Pi ,
+\]
+which is not zero in general. For \(G=(z^0)^2+(z^2)^2\) and \(A_3=z^0z^1\), with the
+remaining components of \(A\) zero, one has \(\partial_sg|_\Pi=0\) while
+\(h^s|_\Pi=2(z^0)^2\neq0\) and \(R=0\), so the failure is classical rather than a
+Moyal-remainder effect.
+
+These are statements about the symbol of the dressed coordinate matrices. The operator
+identity \(J'_\mu=\sigma^\mu(J^Y)\) carries the Moyal remainder \((\mathcal J-\mathcal M)_f\)
+recorded in the paragraph on the replica data, which is exact for a symbol of degree at
+most \(3\), and \(h^\mu\) has degree at most \(\deg A+\deg G-2\); the cut, the
+momenta, the state and the centre are not extended beyond first order by this
+computation. It does not construct the Presentation-A algebra of
+Definition~\ref{def:rhoD} beyond first order in the background gradient, does not derive
+Assumption~\ref{ass:dictionary}, and closes nothing in Problem~A.
+Problem~A remains OPEN; its completion remains
+PROGRAMME CONDITIONAL.

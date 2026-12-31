@@ -1,0 +1,83 @@
+## 337-g-1loop-eom-boundary-stationarity - ACCEPTED AND INTEGRATED (bounded negative on G.1loop-eom avenue; structural-data insertion for G-derived Missing-step item (iii))
+
+Date 2026-12-31. Problem G-derived (sec:status-G), Missing-step item (iii) stationarity
+edge eq:bdy-EE, avenue (2) G.1loop-eom: boundary stationarity read as one-loop EOM
+stationarity on the product background M x K (Kumar-Steinacker 2312.01317 template).
+BASE cd4bc37. Gatekeeper r2: bare ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS:
+improving | OPEN: 0/0; review persisted verbatim at
+proposals/337-g-1loop-eom-boundary-stationarity/review-r2.md (13,334 B, sha256(16)
+7071aa14dfaa4a80). Proposal proposal-r2.md (28,516 B, sha256(16) d9a52e912ad193aa).
+Rounds: r1 AWRR with RESEARCHER-DECISION (two wording defects), r2 bare ACCEPT.
+Integrated by integrator (agent a26482893b854b0d9, sonnet, 172s, 55141 tokens, 34 tool
+uses); build_check PASS pages=716; change left uncommitted for the author.
+
+Claim (bounded negative): the G.1loop-eom route cannot derive eq:bdy-EE within the corpus.
+The obstruction is a bulk/boundary type mismatch: the K-dependent two-derivative one-loop
+functional is a bulk (4d) functional whose variation is a 4d field equation on M, while
+eq:bdy-EE is a 3d boundary trace built from the boundary stress eq:BY and the boundary
+entropy density eq:Sent-exp; the product-background computation supplies no boundary
+(partial M only via ass:dictionary, missing step (i), Problem-A-gated). Both recorded
+caveats confirmed: (a) fibre K not required to solve EOMs (appH L9799) so KS stationarity
+is not inheritable; (b) C_{mu nu lambda}=0 (ch03 L150-153) removes the KS anharmonicity
+source. All five relaxations explored reduce to item (i)/Problem A or fail to produce a
+boundary condition. Item (iii) remains OPEN; Problem G remains OPEN / CRITICAL PATH /
+PROGRAMME CONDITIONAL; no label changed.
+
+Manuscript change integrated (1 file, 28 lines added):
+
+Change (chapters/appH-microscopic-proofs.tex L10108-L10135, 2052 bytes inserted): one
+structural-data paragraph anchored after the 336 "Tube geometry" paragraph (L10106) and
+before the "Relative entropy" paragraph (now L10136). The paragraph establishes the
+bulk/boundary type mismatch, confirms both caveats, and closes with the scoped status
+sentence "Problem G remains open and PROGRAMME CONDITIONAL". CRLF preserved (appH now
+11015 CRLF, +34 lines).
+
+Build verification: 3 pdflatex passes OK, bibtex 0 warnings, page count 716, overfull
+hbox max 0.25pt (pre-existing at appH L3205, identical to baseline), 0 undefined
+citations/references, git diff --check clean. Encoding: pure CRLF, UTF-8 without BOM.
+Backup at scratch/integrator-backup/337-g-1loop-eom-boundary-stationarity/.
+
+Record carries: (i) the bulk variational type of the recorded K-dependent two-derivative
+one-loop functional (appH L9788-9792) versus the 3d boundary-trace nature of eq:bdy-EE
+(ch12 eq:BY/eq:Sent-exp); (ii) the absence of any boundary in the product-background
+construction (appH L9778-9799, L10005-10050); (iii) caveat (a) (K not required to solve
+the EOMs, appH L9799; SME R3 lead); (iv) caveat (b) (C_{mu nu lambda}=0 per-statement,
+anharmonicity from a YM-type term, SME record); (v) the trace identity and reading algebra
+(re-verifying 336); (vi) the flat direction (appH L9910); (vii) the two r1 wording defects
+corrected in r2: the dictionary/missing-step conflation and the gating-direction reversal;
+(viii) the pack 14 PASS 0 FAIL, byte-identical on re-run; (ix) no closure and no label
+change -- item (iii) stays OPEN, items (i), (ii), (iv) untouched, the reading question R1
+remains author-gated.
+
+Ranked open avenues after this bounded result (gatekeeper r2): (1) item (i) / Problem A
+-- derive the Presentation-A cut / partial M identification, replacing the retained
+ass:dictionary; the single hypothesis the decisive obstruction depends on; most promising,
+upstream gate for (iii), (iv) and the matrix-derived G route. (2) Items (i)-(ii) boundary
+entropy density -- the interacting condensate sector carrying alpha_1, alpha_2 so S_ent
+entering eq:BY is derived rather than assumed (downstream of 1). (3) S4 microscopic-dynamics
+input (336 avenue 1) -- the true content of item (iii); gated by 1-2. (4) Boundary-
+augmented / non-product / finite-fibre constructions -- outside this no-go hypotheses and
+outside the corpus. The proposal correctly does not propose the no-go-widening avenues,
+consistent with the 2026-11-20 derivation-first directive.
+
+Standing caveat: the corpus-absence claim is scoped to the integrated corpus at the pinned
+HEAD, not a proof that no such record can exist; the bulk/boundary mismatch is a type
+argument whose premises are verified but whose conclusion is bounded to the product-
+background, Poisson-limit, one-loop, C_{mu nu lambda}=0, no-boundary hypotheses; route (a)
+being gated is not route (a) being closed. Evidence classes: the bulk variational type,
+the absence of boundary, both caveats, the trace identity and reading algebra are
+established (verified live against the pinned bytes); the identification of NAMCG cubic
+C_{mu nu lambda} term with the KS anharmonicity source is conditional (SME-lead framing;
+arXiv not re-reached); the derivation of eq:bdy-EE is not delivered. Every cited anchor
+was verified live against current bytes by the gatekeeper (appH L3702-3732, L9778-9802,
+L10005-10022, L10030-10050, L10087-10113; ch12 L135-224; ch03 L138-172; ch17 L740-752;
+frontier gate_1_problem_A, gate_2_problem_G_item_iii, G.1loop-eom; ledger tail). appH pin
+(pre-edit) 1,823,854 B (post-336); post-337 integration adds 2052 B. No status/priority/
+completion label changed. Spacetime and the metric remain emergent. Milestone: none.
+
+Counters: accepted=5 (integrated: ordinal 235 / package 337-g-1loop-eom-boundary-
+stationarity, ordinal 234 / package 336-g-derived-stationarity-edge, ordinal 231 / package
+321-a-c2-spectral-bound, ordinal 232 / package 325-a-nonconstant-background-algebra-lift,
+ordinal 233 / package 326-a-darboux-lift-relaxation); by-slug ACCEPTED: 327, 328, 329,
+330, 331, 332, 333, 334, 335; stalled_in_a_row=0. BASE=cd4bc37 (HEAD; no agent commits).
+Next free ledger ordinal 236; next proposal ID 338.

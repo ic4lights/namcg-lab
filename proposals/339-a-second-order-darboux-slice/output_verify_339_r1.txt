@@ -1,0 +1,32 @@
+========================================================================
+Proposal 339 r1 -- second-order slice height of the Darboux-class lift
+H = -eps*g|_Pi + eps^2*(g partial_2 g)|_Pi + O(eps^3),  g = (theta_0 b)_2
+========================================================================
+[PASS] S/g_gauss: H1 = -g|_Pi  (H1=-exp(-y1**2/2))
+[PASS] S/g_gauss: H2 = g*g_y2|_Pi  (H2=0)
+[PASS] S/g_gauss: H2 identically 0 (even profile; control vacuous)
+[PASS] S/g_poly: H1 = -g|_Pi  (H1=-y1)
+[PASS] S/g_poly: H2 = g*g_y2|_Pi  (H2=3*y1/10)
+[PASS] S/g_poly: control sign-flipped H2 violates O(eps^2) eq  (c2_wrong=-3*y1/5)
+[PASS] S/g_shift: H1 = -g|_Pi  (H1=-exp(-y1**2/2 + 3*y1/10 - 13/200))
+[PASS] S/g_shift: H2 = g*g_y2|_Pi  (H2=exp(-y1**2 + 3*y1/5 - 13/100)/5)
+[PASS] S/g_shift: control sign-flipped H2 violates O(eps^2) eq  (c2_wrong=-2*exp(-y1**2 + 3*y1/5 - 13/100)/5)
+[PASS] A: 1st-order residual ratio ~4 (O(eps^2))  (ratio=4.0661)
+[PASS] A: 2nd-order residual ratio ~8 (O(eps^3))  (ratio=8.1322)
+[PASS] A: 2nd-order residual = -eps^3 a b^2/(1+eps b) EXACTLY  (max|resid-closedform|=1.50e-18)
+[PASS] A: 2nd-order residual/eps^3 -> |a b^2| as eps -> 0  (r2/eps^3(0.001)=0.112045, |a b^2|=0.112000)
+[PASS] A: control sign-flipped H2 leaves O(eps^2) residual (ratio ~4)  (ratio=4.0333)
+[PASS] N/eps=0.16: 2nd-order residual bounded by C eps^3  (r2/eps^3=0.3523)
+[PASS] N/eps=0.08: 2nd-order residual bounded by C eps^3  (r2/eps^3=0.3845)
+[PASS] N/eps=0.04: 2nd-order residual bounded by C eps^3  (r2/eps^3=0.3999)
+[PASS] N/eps=0.02: 2nd-order residual bounded by C eps^3  (r2/eps^3=0.4073)
+[PASS] N/eps=0.01: 2nd-order residual bounded by C eps^3  (r2/eps^3=0.4108)
+[PASS] N: 1st-order residual ratios ~4 (O(eps^2))  (ratios=['4.46', '4.28', '4.16', '4.08'])
+[PASS] N: 2nd-order residual ratios ~8 (O(eps^3))  (ratios=['7.33', '7.69', '7.86', '7.93'])
+[PASS] C(i): first-order-only predictor fires (nonzero O(eps^2) residual)  (|res|=5.299e-04 ~ eps^2 |g g_y2|=4.804e-04)
+[PASS] C(ii): sign-flipped H2 fails (residual ~ 2 eps^2 |g g_y2|)  (|res_wrong|=1.010e-03)
+[PASS] C(iii): even-in-y2 profile gives H2 = 0 (325 D1 eps^3 scaling)  (H2_even=-0.000e+00, dg/dy2|_0=-0.000e+00)
+[PASS] C(iii-b): even-profile residual ratio ~8 (O(eps^3), H2=0)  (ratios=['7.94', '7.98'])
+------------------------------------------------------------------------
+ALL CHECKS PASS
+EXIT 0

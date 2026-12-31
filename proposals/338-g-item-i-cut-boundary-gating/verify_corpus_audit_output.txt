@@ -1,0 +1,31 @@
+== Claim 1: missing step (i) is gated by Problem A ==
+PASS | appH: 'which is gated by Problem~A' (item (i) gating, L10125)
+PASS | appH: 'therefore depends on Problem~A' (matrix-derived route, L10040-41)
+== Claim 2: the cut / dM identification is not derived ==
+PASS | appH: 'identification of the cut with' present (L10035-36)
+PASS | appH: 'which is not derived' present (L10036)
+== Claim 3: slice/momenta/state/algebra not constructed; part of Problem A ==
+PASS | ch06: 'are not constructed; constructing them is part of Problem~A' (L162-164)
+PASS | ch06: 'not of the algebra' (only projections, not the algebra, L170)
+PASS | ch06: 'Darboux tuple' (restricted first-order construction, L167)
+== Claim 4: cut-region id uses ass:emergent-op; time-slice uses ass:lorentzian ==
+PASS | ch06: 'uses Assumption~\ref{ass:emergent-op}' (L171-172)
+PASS | ch06: 'uses Assumption~\ref{ass:lorentzian}' (L172-173)
+== Claim 5: ass:emergent-op is assumed and not derived ==
+PASS | appH: 'is assumed and not derived' (ass:emergent-op, L5988)
+== Claim 6: labels referenced in the proposed paragraph exist ==
+PASS | label eq:Sent-exp defined in ch12
+PASS | label sec:ch6-modular defined in ch06
+PASS | label ass:emergent-op defined in ch08
+PASS | label ass:lorentzian defined in ch04
+PASS | label sec:status-A defined in appH
+PASS | label sec:status-G defined in appH
+== Claim 7: proposed insertion anchor is unique ==
+PASS | anchor 'Relative entropy of a cut state against a Gaussian reference' occurs exactly once in appH
+   anchor count = 1
+== Claim 8: the proposed payload introduces no new \ref to an undefined label ==
+PASS | every label cited by the payload is defined somewhere in chapters/
+   payload labels = eq:Sent-exp, sec:ch6-modular, ass:emergent-op, ass:lorentzian
+
+TOTAL CHECKS: 18 | FAILURES: 0
+AUDIT PASSED

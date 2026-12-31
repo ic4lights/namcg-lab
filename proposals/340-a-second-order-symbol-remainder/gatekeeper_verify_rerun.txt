@@ -1,0 +1,137 @@
+==========================================================================
+2D MODEL: theta[0,1]=1, slice index s=1, Pi={y1=0}
+==========================================================================
+PASS S1[P1 (g quadratic, a general)]  first-order record: eps^1 coeff = (theta_0 b)^mu, b = A - dG
+PASS S2[P1 (g quadratic, a general)]  h = i theta^{mu alpha}[a_alpha,g]_* - (i/2)[(theta_0 dg)^mu,g]_*
+       R = ['0', '0']   (degree criterion allows R != 0: False)
+PASS S3[P1 (g quadratic, a general)]  deg g=2, deg a=2: R = 0 necessarily (h exactly classical)
+PASS S3t[P1 (g quadratic, a general)]  R = i theta^{mu alpha}tail(a_alpha,g) - (i/2)tail((theta_0 dg)^mu,g)
+PASS S4[P1 (g quadratic, a general)]  IFT slice: O(eps^0) residual = 0
+PASS S4[P1 (g quadratic, a general)]  IFT slice: O(eps^1) residual = 0  =>  H1 = -G1|_Pi
+PASS S4[P1 (g quadratic, a general)]  IFT slice: O(eps^2) residual = 0  =>  H2 = G1 d_s G1|_Pi - h^s|_Pi
+       H1 = -y0
+       H2 = y0
+       h^s|_Pi = -y0
+PASS S1[P2 (g cubic, a deg 2)]  first-order record: eps^1 coeff = (theta_0 b)^mu, b = A - dG
+PASS S2[P2 (g cubic, a deg 2)]  h = i theta^{mu alpha}[a_alpha,g]_* - (i/2)[(theta_0 dg)^mu,g]_*
+       R = ['0', '0']   (degree criterion allows R != 0: False)
+PASS S3[P2 (g cubic, a deg 2)]  deg g=3, deg a=2: R = 0 necessarily (h exactly classical)
+PASS S3t[P2 (g cubic, a deg 2)]  R = i theta^{mu alpha}tail(a_alpha,g) - (i/2)tail((theta_0 dg)^mu,g)
+PASS S4[P2 (g cubic, a deg 2)]  IFT slice: O(eps^0) residual = 0
+PASS S4[P2 (g cubic, a deg 2)]  IFT slice: O(eps^1) residual = 0  =>  H1 = -G1|_Pi
+PASS S4[P2 (g cubic, a deg 2)]  IFT slice: O(eps^2) residual = 0  =>  H2 = G1 d_s G1|_Pi - h^s|_Pi
+       H1 = -2*y0
+       H2 = 0
+       h^s|_Pi = -2*y0**2
+PASS S1[P3 (g cubic in y1, a deg 3)]  first-order record: eps^1 coeff = (theta_0 b)^mu, b = A - dG
+PASS S2[P3 (g cubic in y1, a deg 3)]  h = i theta^{mu alpha}[a_alpha,g]_* - (i/2)[(theta_0 dg)^mu,g]_*
+       R = ['0', '0']   (degree criterion allows R != 0: True)
+PASS S3t[P3 (g cubic in y1, a deg 3)]  R = i theta^{mu alpha}tail(a_alpha,g) - (i/2)tail((theta_0 dg)^mu,g)
+PASS S4[P3 (g cubic in y1, a deg 3)]  IFT slice: O(eps^0) residual = 0
+PASS S4[P3 (g cubic in y1, a deg 3)]  IFT slice: O(eps^1) residual = 0  =>  H1 = -G1|_Pi
+PASS S4[P3 (g cubic in y1, a deg 3)]  IFT slice: O(eps^2) residual = 0  =>  H2 = G1 d_s G1|_Pi - h^s|_Pi
+       H1 = y0**2
+       H2 = 4*y0**2
+       h^s|_Pi = -2*y0**2
+PASS S1[P4 (g degree 5, a degree 4)]  first-order record: eps^1 coeff = (theta_0 b)^mu, b = A - dG
+PASS S2[P4 (g degree 5, a degree 4)]  h = i theta^{mu alpha}[a_alpha,g]_* - (i/2)[(theta_0 dg)^mu,g]_*
+       R = ['3*y1**2/2', '-3*y0*y1']   (degree criterion allows R != 0: True)
+PASS S3t[P4 (g degree 5, a degree 4)]  R = i theta^{mu alpha}tail(a_alpha,g) - (i/2)tail((theta_0 dg)^mu,g)
+PASS S4[P4 (g degree 5, a degree 4)]  IFT slice: O(eps^0) residual = 0
+PASS S4[P4 (g degree 5, a degree 4)]  IFT slice: O(eps^1) residual = 0  =>  H1 = -G1|_Pi
+PASS S4[P4 (g degree 5, a degree 4)]  IFT slice: O(eps^2) residual = 0  =>  H2 = G1 d_s G1|_Pi - h^s|_Pi
+       H1 = 3*y0
+       H2 = -8*y0**3
+       h^s|_Pi = -y0**3
+PASS S1[P5 (g degree 4, a degree 2)]  first-order record: eps^1 coeff = (theta_0 b)^mu, b = A - dG
+PASS S2[P5 (g degree 4, a degree 2)]  h = i theta^{mu alpha}[a_alpha,g]_* - (i/2)[(theta_0 dg)^mu,g]_*
+       R = ['0', '0']   (degree criterion allows R != 0: True)
+PASS S3t[P5 (g degree 4, a degree 2)]  R = i theta^{mu alpha}tail(a_alpha,g) - (i/2)tail((theta_0 dg)^mu,g)
+PASS S4[P5 (g degree 4, a degree 2)]  IFT slice: O(eps^0) residual = 0
+PASS S4[P5 (g degree 4, a degree 2)]  IFT slice: O(eps^1) residual = 0  =>  H1 = -G1|_Pi
+PASS S4[P5 (g degree 4, a degree 2)]  IFT slice: O(eps^2) residual = 0  =>  H2 = G1 d_s G1|_Pi - h^s|_Pi
+       H1 = 0
+       H2 = 0
+       h^s|_Pi = 0
+PASS S1[P6 (g degree 3, a degree 3)]  first-order record: eps^1 coeff = (theta_0 b)^mu, b = A - dG
+PASS S2[P6 (g degree 3, a degree 3)]  h = i theta^{mu alpha}[a_alpha,g]_* - (i/2)[(theta_0 dg)^mu,g]_*
+       R = ['1/2', '-1/2']   (degree criterion allows R != 0: True)
+PASS S3t[P6 (g degree 3, a degree 3)]  R = i theta^{mu alpha}tail(a_alpha,g) - (i/2)tail((theta_0 dg)^mu,g)
+PASS S4[P6 (g degree 3, a degree 3)]  IFT slice: O(eps^0) residual = 0
+PASS S4[P6 (g degree 3, a degree 3)]  IFT slice: O(eps^1) residual = 0  =>  H1 = -G1|_Pi
+PASS S4[P6 (g degree 3, a degree 3)]  IFT slice: O(eps^2) residual = 0  =>  H2 = G1 d_s G1|_Pi - h^s|_Pi
+       H1 = y0**3
+       H2 = 1/2 - 5*y0**4
+       h^s|_Pi = 3*y0**4 - 1/2
+PASS S3teeth  at least one profile has a nonzero Moyal remainder R (controls have teeth)
+--------------------------------------------------------------------------
+PASS S5   exact slice coefficient = 339 constructed coefficient - h^s|_Pi
+       339 coefficient g d_s g|_Pi = 0
+       exact coefficient           = y0
+       shift -h^s|_Pi              = y0
+--------------------------------------------------------------------------
+PARITY: data even in the slice coordinate
+PASS S7h[E1]  hypothesis: g and the partner component a_0 are even in y1
+PASS S7[E1]  2D even data: d_s G1|_Pi = 0 AND h^s|_Pi = 0  =>  exact slice O(eps^3)  d_sG1|_Pi=0, h^s|_Pi=0
+PASS S7h[E2]  hypothesis: g and the partner component a_0 are even in y1
+PASS S7[E2]  2D even data: d_s G1|_Pi = 0 AND h^s|_Pi = 0  =>  exact slice O(eps^3)  d_sG1|_Pi=0, h^s|_Pi=0
+PASS S7h[E3]  hypothesis: g and the partner component a_0 are even in y1
+PASS S7[E3]  2D even data: d_s G1|_Pi = 0 AND h^s|_Pi = 0  =>  exact slice O(eps^3)  d_sG1|_Pi=0, h^s|_Pi=0
+PASS S7g0  generic coefficient sets are non-empty (guard against an empty-tuple bug)
+PASS S7gh  hypothesis: the generic 2D data are even in y1 (built from even monomials)
+PASS S7g  GENERIC 2D even data (degree <= 4): h^s|_Pi = 0 and d_s G1|_Pi = 0 identically  h^s|_Pi=0, d_sG1|_Pi=0
+PASS S7n  negative control: odd partner component a_0 gives h^s|_Pi != 0  h^s|_Pi=-2*y0
+PASS S7d  h^s is independent of a_s as a polynomial, and h^0 is not (teeth)  h^1 difference=0, h^0 difference=-6*y0*y1**2
+==========================================================================
+4D MODEL: theta[0,1]=theta[2,3]=1, slice index s=2, Pi={y2=0}
+==========================================================================
+PASS S6[4D]  first-order record: eps^1 coeff = (theta_0 b)^mu
+PASS S6[4D]  h formula (exact Moyal commutators)
+PASS S6[4D]  deg g=3, deg a=2: Moyal remainder R = 0 by the degree criterion  R = ['0', '0', '0', '0']
+PASS S6b[4D] deg-3 g, deg-3 a: first-order record still exact
+PASS S6b[4D] deg-3 g, deg-3 a: h formula (exact Moyal commutators)
+       S6b note: R = 0 here although the degree criterion allows R != 0 (both theta blocks contribute equal and opposite T_3 terms); this is a profile coincidence, not a structural cancellation - see S6c.
+PASS S6c[4D] single-block teeth profile: first-order record exact
+PASS S6c[4D] single-block teeth profile: h formula (exact Moyal commutators)
+PASS S6c[4D] Moyal remainder R != 0 (the 4D control has teeth)  R = ['3/2', '0', '0', '0']
+PASS S6c[4D] hand value R^0 = 3/2, h^0 = 3/2 - 9 z0^2 z1^2, other components 0  R^0 = 3/2, h^0 = -9*z0**2*z1**2 + 3/2
+PASS S6[4D]  IFT slice: O(eps^0),O(eps^1),O(eps^2) residuals all vanish
+       H1 = -z0
+       H2 = 0
+       h^s|_Pi = -z0
+--------------------------------------------------------------------------
+4D EVEN DATA DOES NOT FORCE h^s|_Pi = 0 (refines the 325 D1 / 339 mechanism)
+PASS S8h[4D]  hypothesis: g and the partner component a_3 are even in z2
+       G1 (first-order slice coefficient) = z0*z1
+       d_s G1|_Pi = 0   (the 325 D1 / 339 vanishing mechanism)
+       h^s|_Pi    = 2*z0**2
+       Moyal remainder R  = ['0', '0', '0', '0']  (R = 0: the failure is classical)
+       339 constructed-slice coefficient = 0
+       exact slice coefficient           = -2*z0**2
+PASS S8   4D even data: d_s G1|_Pi = 0 but h^s|_Pi != 0, so the exact slice is O(eps^2)
+PASS S8b[4D] the 4D parity failure is not a Moyal-remainder effect: R = 0 here  R = ['0', '0', '0', '0']
+PASS S8c[4D] hand value h^s|_Pi = 2 z0^2 from the cross-block Poisson term alone  h^s|_Pi = 2*z0**2
+PASS S8e[4D] minimal profile G=z0^2+z2^2, A_3=z0*z1: d_s G1|_Pi=0, h^s|_Pi=2 z0^2, R=0  G1=z0*z1, h^s|_Pi=2*z0**2, R=['0', '0', '0', '0']
+PASS S8dh0[4D] generic coefficient sets are non-empty (guard against an empty-tuple bug)
+PASS S8dh[4D]  hypothesis: the generic 4D data are even in z2 (built from even monomials)
+PASS S8d[4D] GENERIC 4D even data (degree <= 2): h^s|_Pi is a nonzero polynomial  h^s|_Pi has 20 terms; matches the hand formula; R = 0
+==========================================================================
+CONTROLS
+==========================================================================
+PASS C1   sign-flipped h leaves an O(eps^2) residual (control fires)  wrong H2 residual = -4*y0**2
+PASS C1b  the correct H2 cancels it
+PASS C2   first-order-only predictor (339 without -h) fails when h^s|_Pi != 0  residual = -2*y0**2
+PASS C3   opposite ordering E*X*E^{-1} gives b = A + dG, not the corpus b = A - dG
+PASS C4   corpus identity [y^mu,g]_* = i (theta_0 dg)^mu holds exactly (appH L2463)
+==========================================================================
+GAUGE COVARIANCE (orbit shift g -> g + lambda, a fixed; corpus L3644-3648)
+==========================================================================
+       corpus first-order height shift: +(theta_0 dlambda)_s|_Pi = -1
+       actual first-order height shift: -1
+PASS G1   first-order height shift = +(theta_0 dlambda)_s|_Pi (corpus L3644-3648)
+PASS G2   second-order height satisfies the same IFT identity for the shifted data
+       second-order height shift = 0
+==========================================================================
+ALL CHECKS PASS  (76 checks)
+EXIT 0
+EXITCODE=0

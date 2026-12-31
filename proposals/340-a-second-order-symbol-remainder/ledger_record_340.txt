@@ -1,0 +1,105 @@
+## 340-a-second-order-symbol-remainder - ACCEPTED AND INTEGRATED (bounded positive derivation: the O(eps^2) symbol remainder h of the Darboux-class Presentation-A lift is determined in closed form; closes 339 scope limit)
+
+Date 2026-12-31. Problem A (sec:status-A), route (b) sub-problem 1, the "orders beyond
+the first" clause of the Darboux-class lift. BASE cd4bc37. Gatekeeper r2: bare ACCEPT |
+MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/0; review persisted
+verbatim at proposals/340-a-second-order-symbol-remainder/review-r2.md (30,046 B,
+sha256(16) 9824150dcd903737). Proposal proposal-r2.md (55,239 B, sha256(16)
+f83343cbf6de12c6). Rounds: r1 AWRR (B1/B2 blocking formula errors in the payload, M1
+major, M2/M3/M4 minor), r2 bare ACCEPT. Integrated by integrator (agent a82fa560ab7a4f9d1,
+sonnet, 111s, 42173 tokens, 19 tool uses); build_check PASS pages=718; change left
+uncommitted for the author.
+
+Claim (bounded positive derivation): for the Darboux-class Presentation-A lift, with
+X^mu = x^mu + eps theta_0^{mu alpha} A_alpha, E = exp_star(i eps G) and sigma^mu =
+E^{-1} star X^mu star E, the O(eps^2) symbol remainder h of the dressed coordinate symbol
+is DETERMINED in closed form by the Darboux data, h^mu = i theta_0^{mu alpha}[A_alpha,G]_star
+- (i/2)[w^mu,G]_star with w^mu = (theta_0 partial G)^mu. This closes the scope limit 339
+left open (H_2^full = g partial_2 g|_Pi - h|_Pi) by determining h and the exact
+second-order slice height y^s = -eps g|_Pi + eps^2(g partial_s g - h^s)|_Pi + O(eps^3).
+Three further established facts: h = 0 in general is FALSE (verified counterexamples,
+including one with Moyal tail R = 0); a degree criterion for the Moyal tail R^mu
+(necessary, not sufficient); and a 2D rank-two parity vanishing whose 4D analogue fails
+(a rank-two phenomenon, not parity). The derivation is concrete and derivation-grade: the
+star-conjugation expansion of the dressed coordinate to second order, re-derived
+independently by the gatekeeper by a third route (the conjugation ODE).
+
+Manuscript change integrated (1 file, 80 lines added):
+
+Change (chapters/appH-microscopic-proofs.tex, before the Problem A Missing-step anchor at
+PRE line 3702, inside the Problem A block after the orbit-covariance closer): one new
+paragraph, payload_src_340_r2.tex (INS 4,643 B, CRLF=80), spliced by the payload_kit
+canonical splice_before. POST sha256(16) 450af4f242324e11 / 1,832,117 B = PRE 1,827,474 B
++ INS 4,643 B exactly; byte-identical to the gatekeeper certificate
+appH-spliced-340-r2.tex. The paragraph states the determined remainder, its
+classical/tail split, the degree criterion, the exact second-order slice height, the 2D
+parity vanishing and the 4D failure, and closes with the scoped status sentence "This
+determination leaves Problem A OPEN and its completion PROGRAMME CONDITIONAL." CRLF
+preserved (appH pure CRLF, +80 lines).
+
+Build verification: 3 pdflatex passes OK, bibtex 0 warnings, page count 718, overfull
+hbox max 0.25pt (pre-existing, none above the 2pt threshold), 0 undefined
+citations/references, 0 multiply-defined, git diff --check clean. Encoding: pure CRLF,
+UTF-8 without BOM. Backup at scratch/integrator-backup/340-a-second-order-symbol-remainder/.
+
+Record carries: (i) the determination of the O(eps^2) symbol remainder h by the
+star-conjugation expansion (the corpus records the first-order symbol at appH L2650 and
+leaves the O(eps^2) remainder undetermined at appH L3645-3646; 340 determines it); (ii)
+the exact second-order slice/orbit-covariance coefficient g partial_s g|_Pi - h^s|_Pi,
+closing 339 Sec. 3 scope limit; (iii) the honest negative that h = 0 in general is FALSE,
+with a verified counterexample (G = (z^0)^2 + (z^2)^2, A_3 = z^0 z^1 gives h^s|_Pi =
+2(z^0)^2 != 0 with R = 0), so the "background perturbation is exactly linear in eps"
+avenue is false as a general statement; (iv) the degree criterion for the Moyal tail R^mu
+(vanishes when deg A <= 2 or deg G <= 2; necessary, not sufficient); (v) the 2D rank-two
+parity vanishing and the 4D failure (theta_0^{01} = theta_0^{23}, s = 2), so the 325 D1
+eps^3 residual scaling is a rank-two-model property, not a parity property; (vi) the
+verification pack 96 checks 0 failures (76 round-1 checks intact plus 20 new checks
+covering the corrections S-1..S-4), and the compile certificate CERT PASS (718 pages, no
+overfull hbox above 2pt); (vii) the round-1 corrections B1 (4D Poisson-reduction display)
+and B2 (degree bound max(deg A + deg G - 2, 2 deg G - 3)) proved, M1/M2/M3/M4 fixed, and
+the round-1 regime number "deg A + deg G <= 5" honestly WITHDRAWN rather than recomputed;
+(viii) no closure and no label change -- Problem A stays OPEN / CRITICAL PATH for the
+matrix-derived label / PROGRAMME CONDITIONAL, missing step (i) stays OPEN and gated by
+Problem A, and the "nor orders beyond the first" clause at appH L10137 remains accurate
+because the algebra as a whole is still not constructed beyond first order.
+
+Ranked open avenues after this bounded positive result (gatekeeper r2, scoped observations
+only, no research originated): (1) most promising -- operator-level second order: turn the
+derived symbol into a derived operator identity J'_mu = sigma^mu(J^Y) using the corpus
+records at appH L2283-2287 and L2474-2477, recomputing the degree regime from
+max(deg A + deg G - 2, 2 deg G - 3) <= 3; this is the step that would move the package
+from a symbol datum toward the Problem A target. (2) Extend the symbol determination to
+O(eps^3) and to the momenta/state ingredients -- the natural next order on the edge
+A.beyond-first-order-algebra-all-orders. (3) Carry the second-order coefficient into the
+orbit-covariance/centre chain rather than the slice alone. (4) Second-order cut (the
+boundary-transport formula at appH L3577-3588 is first order and gates the missing-step
+(i) chain). (5) Second-order canonical momenta and induced density, and second-order gauge
+covariance of the cut and centre forms (331/332 are a different order; the
+327/333/334/335 line is bounded negatives and should not be re-attacked without new
+structure). (6) The Theta error control (object (b), route (a)) -- a distinct object; do
+not merge it with this line under the conflation guard.
+
+Standing caveat: the result is bounded to the SYMBOL of the dressed coordinate matrices at
+one order (eps^2) of one ingredient (the slice/orbit height); it does not extend the cut,
+momenta, state or centre beyond first order, does not construct the Presentation-A algebra
+of def:rhoD beyond first order, and does not derive ass:dictionary. Evidence classes: the
+h determination, the two proved corrections (B1, B2), the slice height, the degree
+criterion and the parity results are established derivations (verified by the 96-check
+pack and re-derived by the gatekeeper by a third route); the operator-level second order,
+the second-order cut/momenta/state/centre and the Theta error control are not established;
+Problem A and missing step (i) are open. Every cited anchor was verified live against
+current bytes by the gatekeeper (appH L16-17, L2463, L2650, L3557-3572, L3645-3646,
+L3702, L10136-10137; ch17 L700-765; frontier A.beyond-first-order-algebra-all-orders; 339
+ledger_record and proposal). appH pin (pre-edit) 1,827,474 B sha1 359c2219; post-340
+integration adds 4,643 B to 1,832,117 B (sha256(16) 450af4f242324e11). No
+status/priority/completion label changed. Spacetime and the metric remain emergent.
+Milestone: none.
+
+Counters: accepted=7 (integrated: ordinal 237 / package 340-a-second-order-symbol-remainder,
+ordinal 236 / package 338-g-item-i-cut-boundary-gating, ordinal 235 / package
+337-g-1loop-eom-boundary-stationarity, ordinal 234 / package 336-g-derived-stationarity-edge,
+ordinal 231 / package 321-a-c2-spectral-bound, ordinal 232 / package
+325-a-nonconstant-background-algebra-lift, ordinal 233 / package
+326-a-darboux-lift-relaxation); by-slug ACCEPTED: 327, 328, 329, 330, 331, 332, 333, 334,
+335, 339; stalled_in_a_row=0. BASE=cd4bc37 (HEAD; no agent commits). Next free ledger
+ordinal 238; next proposal ID 341.

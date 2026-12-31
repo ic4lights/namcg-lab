@@ -1,0 +1,91 @@
+--- proposal-r2.md
++++ proposal-r3.md
+@@ -1,4 +1,48 @@
+-# Proposal 338-g-item-i-cut-boundary-gating, round 2
++# Proposal 338-g-item-i-cut-boundary-gating, round 3
++
++## Revision note (round 3)
++
++This is `proposal-r3.md`, the round-3 revision of `proposal-r2.md` (31,106 B,
++sha256_16 `869eefc3088f76b8`), in response to `review-r2.md` (20,003 B, sha256_16 `c7d5c919439a28f5`),
++verdict `ACCEPT WITH REQUIRED REVISIONS | MILESTONE: none | FLAGS: none |
++PROGRESS: improving | OPEN: 0/0`. The one required finding, **F1-r2 (minor,
++documentation-only)**, is applied exactly as the review's "Corrected snippet" gives
++it. **No new mathematics, no new assumption, no new claim, and no status, priority
++or completion-classification change** enters; spacetime and the metric remain
++emergent; no structural change is proposed.
++
++**F1-r2 applied -- two edits, both documentation-only, both within the finding's
++"Required action".** (1) The stale-passage claim in "Proposed changes"
++(`proposal-r2.md` L268-269, "Stale passages elsewhere: none.") is replaced, verbatim,
++by the gatekeeper's corrected snippet. It names the second deferred stale record --
++`chapters/appH-microscopic-proofs.tex` L10021-10028, inside this same Problem~G
++section, ~108 lines above the anchor -- alongside
++`chapters/ch06-entanglement-equilibrium.tex` L162-170, states that both were flagged
++by the 326 review (M3), and records that both were left unedited because an edit to
++either triggers a protocol 3(c) full scan. (2) The author/orchestrator bookkeeping
++handoff -- the "Open bookkeeping item" bullet in "Special instructions for the
++gatekeeper" -- is extended to name both deferred stale records, per the finding's
++third clause ("add it to the author bookkeeping handoff"); it previously named only
++ch06. Every fact in both edits is quoted or verified by the review; neither edit adds
++a claim.
++
++**F2-r2 (non-gating, observational) -- no change made.** The review notes that the
++Status-label recommendation normalises Problem A's priority and that the ledger's
++verbatim qualifier is "CRITICAL PATH for the matrix-derived label" (appH L16-17); its
++Required action is "None required. Noted for accuracy." No label is changed or
++recommended, so there is no manuscript effect; the verbatim qualifier is recorded
++here for the gatekeeper.
++
++**Payload, certificate and audit are unchanged and not re-run.** The LaTeX block
++proposed for integration is byte-identical to `payload_src_r2.tex`; the splice hashes,
++the out-of-repo compile certificate (`out-cert-r2.txt`) and the 45-check corpus audit
++(`verify_corpus_audit.py`) are untouched. Per the finding ("Proposal document only: no
++payload change, so the shipped certificate, splice hashes and 45-check audit remain
++valid and need no re-run"), they are not re-run. Everything outside the two
++documentation edits above and this note is byte-identical to `proposal-r2.md`; the
++title line is advanced to round 3 and the round-2 revision note below is kept
++unchanged as history.
++
+ 
+ ## Revision note (round 2)
+ 
+@@ -265,8 +309,16 @@
+ equation is removed or replaced. The paragraph closes with the scoped status sentence
+ and changes no label.
+ 
+-Stale passages elsewhere: none. The 337 insertion already records "gated by Problem A";
+-this paragraph does not contradict it, it consolidates the dependency chain.
++Stale passages elsewhere: none in the immediate neighbourhood of the anchor (the 337
++insertion at appH L10108-10134 already records "gated by Problem~A"; this paragraph
++consolidates that dependency chain and does not contradict it). Two deferred stale
++records remain, both flagged by the 326 review (M3) and both left unedited because an
++edit to either triggers a protocol 3(c) full scan: `chapters/ch06-entanglement-equilibrium.tex`
++L162-170, and `chapters/appH-microscopic-proofs.tex` L10021-10028 -- the latter inside
++this same Problem~G section, ~108 lines above the anchor, and carrying the same
++superseded characterisation ("on nonconstant backgrounds it is not constructed"; "a
++first-order construction ... not of the algebra") that the 325/326 lift supersedes.
++Neither is touched by this package; both are recorded for the author.
+ 
+ Right-margin discipline: the payload contains no inline formula that cannot fit a line
+ (the longest math atoms are `\(\partial M\)` and `\eqref{eq:Sent-exp}`); the integrator
+@@ -444,11 +496,14 @@
+   unchanged from round 1 (finding F4 deliberately not applied — see "Decisions
+   Taken"); if you prefer the varied closer it is a one-sentence edit that changes no
+   claim, but the shipped certificate covers the text as it stands.
+-- **Open bookkeeping item, not a finding against this proposal.** ch06 L162-170 is now
+-  unqualifiedly inaccurate in light of the integrated 325/326 lift (your F1 note). This
+-  proposal does not edit ch06 and does not claim to; the audit records the ch06 strings
+-  as `record`-tier, explicitly not support. Scheduling that edit is an
+-  author/orchestrator decision because it would trigger a protocol 3(c) full scan.
++- **Open bookkeeping item, not a finding against this proposal.** Two deferred stale
++  records remain, both flagged by the 326 review (M3): ch06 L162-170, now
++  unqualifiedly inaccurate in light of the integrated 325/326 lift (your F1 note), and
++  appH L10021-10028 -- inside this same Problem~G section, ~108 lines above the
++  anchor, with the same superseded characterisation. This proposal edits neither and
++  does not claim to; the audit records the ch06 strings as `record`-tier, explicitly
++  not support. Scheduling that edit is an author/orchestrator decision because an edit
++  to either triggers a protocol 3(c) full scan.
+ - Please re-check the three prose re-scopings (Result item 1, Step 3, Remaining open
+   step) against your corrected snippet: they were not in your required-action list, and
+   I propagated F1 to them so the proposal does not contradict its own payload. They

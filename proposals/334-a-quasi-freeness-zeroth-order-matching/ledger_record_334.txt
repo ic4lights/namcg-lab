@@ -1,0 +1,87 @@
+## 334-a-quasi-freeness-zeroth-order-matching - ACCEPTED (bounded negative on avenue 2: the quasi-freeness and zeroth-order-matching sub-lemma does not land; the 327 gate structure is now fully mapped; by-slug record; ordinal-free; not integrated)
+
+Date 2026-12-30. Problem A (ass:dictionary), route-(b) sub-problem, avenue 2 of the
+chain-4 head edge A.route-b.lifted-versus-prepared-state-identification - the
+quasi-freeness plus zeroth-order-matching sub-lemma, the upstream gate for the whole 327
+reduction (333 proposal-r2 L314-318). BASE cd4bc37. Gatekeeper r1: bare ACCEPT |
+MILESTONE: none | FLAGS: none | PROGRESS: first | OPEN: 0/0; review persisted verbatim
+at proposals/334-a-quasi-freeness-zeroth-order-matching/review-r1.md (23,243 B,
+sha256(16) d58b9a37206144fc). Proposal proposal-r1.md (24,912 B, sha256(16)
+0ff92ba5ed1440eb).
+
+Claim (bounded negative; per the gatekeeper's disposition "record by slug"): avenue 2
+does NOT land as a positive lemma on the current corpus. The outcome is a precise
+corpus-absence plus gate obstruction, explicitly NOT a no-go: no class bounds the
+existence of omega_prep or of the identification. (H2) shared zeroth order is an input
+the corpus never derives - 327 proposal-r4 row 14 (L382) classifies it as an input, and
+the zero-identification-hits audit (check A10) finds no record equating the restricted
+lifted covariance with the constant-block vacuum covariance; (H1) quasi-free/
+differentiable requires an omega_prep the corpus records as not constructed (appH
+L3602-3604, L3627, L3695; 327 row 13, L381). The algebraic backbone is sound, so the
+obstruction is about the hypotheses, not the algebra. Even a full derivation here would
+not close Problem A (ceiling appH L3719-3721).
+
+Record carries: (i) the distinctness judgment, which the gatekeeper was asked to make
+explicitly - 334 is NOT a restatement of the accepted 333 negative. 333 bounded the
+computability of the first-order missing step dC^prep/deps|_0 (327 row 17); 334 bounds
+the logically prior zeroth-order hypothesis itself (327 row 14), a separate discharge.
+The gate structure of the 327 reduction is therefore now fully mapped: (H1) by 333,
+(H2) by 334, (H3) by avenue 1 and the reading question. The gatekeeper independently
+corroborated the zero-hit audit across all chapters: the only near-hit is appH L2547
+("the rotated state is the vacuum of the rotated slice Hamiltonian"), a different object
+in the computable-class curved-surface computation, naming neither Q_{X,g} nor C_0;
+claim 5 as scoped survives (finding F1, record-only); (ii) the constant-block bridge
+analysis - the lifted C_0 is the restriction of Q_{X,g} (appH L3598-3600, L2577) while
+the prepared C_0 is the constant-block vacuum covariance (L3096, L4487-4489), and their
+identification is ass:dictionary content, so deriving it here would be circular; (iii)
+the gatekeeper independent re-derivation of B1-B3, 18 checks 0 failures, on more general
+input than the pack (n=3 fully generic symbolic exact resolvent identity, n=4 numeric
+exact derivative, n=4 full exponential series plus a numeric central difference with
+maxerr 5.8e-10 against the genuine truncated matrix exponential, n=3 generic shared-cut
+cancellation), the corrupt teeth replicating for the right reason; (iv) the pack re-runs
+13 checks 0 failures and the selftest 13 perturbations 13 fired 0 dead with the baseline
+restored 13/0, both byte-identical (Python 3.11.9 / sympy 1.14.0, proposal-r1.md L270);
+(v) two pack-hygiene facts for later packages - the coeff trap is two-faced
+(MutableDenseMatrix.coeff raises, but ImmutableDenseMatrix.coeff, the output of sp.expand,
+silently returns 0, a vacuous-green failure mode; the pack entry-wise extraction is
+sound) and the B2 first-order truncation O = I + eps Xi is harmless for the first-order
+statement (findings F3, F4); (vi) no closure and no label change - the (H2)
+identification stays unresolved, (H1) stays the gating hypothesis, the named missing
+step (327 row 17) stays named-missing, and nothing here discharges it.
+
+Avenue ranking carried forward (gatekeeper r1; it does not originate): 1. avenue 1 - the
+cut-level Xi-clause sub-lemma, the next dispatch: the only remaining dispatchable
+positive-aimed avenue on this edge whose lifted-side data [C_0,Xi] is computable from the
+lifted algebra, success criterion a lemma or a named obstruction, derivation-grade either
+way; 2. route (a) supplies (Hilbert space, Weyl map, continuum limit, per-order error,
+Presentation-A carrier) - the true upstream gate for both (H1) and (H2) and for the whole
+route-(b) chain, author-held, on the record, not dispatchable within-core; 3. avenue 3 -
+dictionary-free response identity, positive-aimed but the corpus records every available
+identity as invoking ass:dictionary, so the precise-obstruction fallback is at least as
+likely; 4. avenue 4 - universal matter-sector bound, recorded and skipped per the
+2026-11-20 directive. Also gated, not dispatchable: the reading question (S), the
+upstream gate for the (H3) density clause, within-core/STRUCTURAL with undischarge
+protocol-3(a) scan debt. This ordering discharges the 333 review-r2 lean toward avenue 2
+on upstream-gating grounds and agrees with the proposal's own post-discharge ranking.
+
+Standing caveat: the corpus-absence claims are scoped to the integrated corpus at the
+pinned HEAD, not a proof that no such record can exist; the gate analysis is an analysis
+of the corpus structure rather than a corpus sentence; route (a) being gated is not route
+(a) being closed. Evidence classes: the algebraic backbone and the corpus-absence audits
+are established (verified live against the pinned bytes and independently re-derived);
+the gate analysis is conditional; the (H2) identification and (H1) are unresolved. Every
+cited anchor was verified live against current bytes by the gatekeeper (appH L16-17,
+L2547, L2577, L2593, L2909-2913, L3096, L3598-3604, L3627-3634, L3694-3700, L3702-3735,
+L4487-4489, L4964, L6843, L6853, L7113; ch17 L688-693, L705, L720-752; 327 proposal-r1
+L186-204 and proposal-r4 rows 13-17 at L381-L385; 333 proposal-r2 L314-318 and
+review-r2; frontier edge record). appH pin 1,820,239 B sha256(16) 360180a3619eddab
+CRLF 10981 bareLF 0. No manuscript edit, no payload, no splice, no compile certificate,
+no build; recorded by slug, ordinal-free; ordinal 234 stays free. Status: Problem A
+remains Status: OPEN / Priority: CRITICAL PATH for the matrix-derived label / Completion:
+PROGRAMME CONDITIONAL. Spacetime and the metric remain emergent. Milestone: none.
+
+Counters: accepted=3 (integrated: ordinal 231 / package 321-a-c2-spectral-bound,
+ordinal 232 / package 325-a-nonconstant-background-algebra-lift, ordinal 233 / package
+326-a-darboux-lift-relaxation); by-slug ACCEPTED: 327, 328, 329, 330, 331, 332, 333, 334
+(this record); stalled_in_a_row=0. BASE=cd4bc37 (HEAD; no agent commits). Next free
+ledger ordinal 234; next proposal ID 335.

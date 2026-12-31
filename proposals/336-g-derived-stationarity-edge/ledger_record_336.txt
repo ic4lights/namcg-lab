@@ -1,0 +1,80 @@
+## 336-g-derived-stationarity-edge - ACCEPTED AND INTEGRATED (structural data for G-derived Missing-step item (iii); ch12 flat-anchor correction)
+
+Date 2026-12-30. Problem G-derived (sec:status-G), Missing-step item (iii) stationarity
+edge eq:bdy-EE. BASE cd4bc37. Gatekeeper r1: bare ACCEPT | MILESTONE: none | FLAGS: none
+| PROGRESS: first | OPEN: 0/0; review persisted verbatim at
+proposals/336-g-derived-stationarity-edge/review-r1.md (13,142 B, sha256(16)
+160acc7dc392f1d8). Proposal proposal-r1.md (60,190 B, sha256(16) 94d3c79c9dc056bd).
+Integrated by integrator (agent a545e41648d16ae83, sonnet, 295s, 107138 tokens, 41 tool
+uses); build_check PASS pages=716; changes left uncommitted for the author.
+
+Claim (structural-data + bounded-negative): eq:bdy-EE (G-derived Missing-step item (iii))
+is not derivable from the corpus -- the 13-occurrence label census finds no derivation and
+Problem B exact criterion makes every first-law route vacuous. Full structural data now
+established and integrated: reading algebra (displayed A vs literal B are different tube
+scalars, -Pf+3Q=0 vs P=0; only A fixes K via C1), verified SdS tube geometry reproducing
+every recorded 329 value, exact content of the ch12 trace-condition exercise (local
+solvability + asymptotic M-suppression, not identical M-independence). Item (iii) remains
+OPEN; Problem G remains OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL; no label changed.
+
+Manuscript changes integrated (2 files, 7 insertions, 1 deletion):
+
+Change 1 (chapters/appH-microscopic-proofs.tex, 3615 bytes inserted before the
+Relative-entropy paragraph at L10102): two structural-data paragraphs establishing the
+reading algebra, tube reduction, first-law vacuity identity and exercise content. Anchored
+before \paragraph{Relative entropy of a cut state against a Gaussian reference}. CRLF
+preserved (appH now 10987 CRLF, +6 lines).
+
+Change 2 (chapters/ch12-hbev.tex L196, within-line replacement): the flat anchor
+K=2/r_B+O(r_B^{-3}) is false for M!=0; corrected to K=2/r_B-M/r_B^{2}+O(r_B^{-4}) with
+the parenthetical (exactly 2/r_B for M=0). The r_B^{-3} coefficient vanishes, so the
+remainder is genuinely O(r_B^{-4}). The AdS anchor 3/ell+O(r_B^{-2}) is correct and
+untouched. CRLF preserved (ch12 401 CRLF, unchanged since replacement is within-line).
+
+Build verification: 3 pdflatex passes OK, bibtex 0 warnings, page count 716, overfull
+hbox max 0.25pt (pre-existing at appH L3205, unrelated to this package), 0 undefined
+citations/references, git diff --check clean. Encoding: both files pure CRLF, UTF-8
+without BOM. Backup at scratch/integrator-backup/336-g-derived-stationarity-edge/.
+
+Record carries: (i) the corpus-absence census (13 occurrences of eq:bdy-EE/ass:bdy-EE on
+11 lines across 4 files; 210 tationar hits; S_HBEV ch12-only); (ii) the reading-algebra
+verification (A and B independent, A and B implies pi=0, counterexamples pi=diag(0,1,-1)
+and pi=h; C1: h_ij pi^ij = -K/(4 pi G) - tau = 0 implies K = -4 pi G_eff tau); (iii) the
+SdS tube geometry independently re-derived by the gatekeeper (flat series coefficients
+[0, 2, -M, 0, M^3/2, 5M^4/4], partial K/partial M and partial K/partial Lambda residuals
+0, AdS and SdS values matching the 329 baselines); (iv) the ch12 correction candidate
+ruled routine not M3 (non-load-bearing motivational parenthetical, occurs once, no
+derivation/theorem/exercise depends on it); (v) the pack 31/31 checks 11/11 perturbations
+fired, both byte-identical on re-run; (vi) the first-law vacuity identity established at
+qubit level but its transfer to the boundary variation class is conditional on item (i)
+(the cut/dM identification, Problem-A gate); (vii) no closure and no label change -- item
+(iii) stays OPEN, items (i), (ii), (iv) untouched, the reading question R1 remains
+author-gated.
+
+Ranked open avenues after this bounded result (gatekeeper r3, proposal section 9): (1)
+the S4 microscopic-dynamics input -- the true content of item (iii), gated upstream by
+item (i)/Problem A; (2) G.1loop-eom, the nearest dispatchable positive-aimed lead (untried,
+with two recorded caveats); (3) cut-state computation for Sigma(epsilon) (needs item (i));
+(4) the reading question R1 (author-gated). The proposal correctly does not propose the
+no-go-widening avenues (wider census, first-law variants), consistent with the 2026-11-20
+derivation-first directive.
+
+Standing caveat: the corpus-absence claim is scoped to the integrated corpus at the pinned
+HEAD, not a proof that no such record can exist; the first-law vacuity transfer is
+conditional on the Problem-A gate; route (a) being gated is not route (a) being closed.
+Evidence classes: the reading algebra, tube geometry, exercise content and corpus census
+are established (verified live against the pinned bytes and independently re-derived); the
+first-law vacuity transfer is conditional; the derivation of eq:bdy-EE is not delivered.
+Every cited anchor was verified live against current bytes by the gatekeeper (appH
+L3737-3796, L9984-10138; ch12 L60-279, L315-379; ch17 L495-519, L713-757; ch16 L98-107;
+ch06 L464-478; frontier gate_2/next_G1/G.dim1/G.1loop-eom/G.interact). appH pin (pre-edit)
+1,820,239 B sha256(16) 360180a3619eddab CRLF 10981 bareLF 0; post-edit 1,823,854 B
+(gatekeeper-verified). No status/priority/completion label changed. Spacetime and the
+metric remain emergent. Milestone: none.
+
+Counters: accepted=4 (integrated: ordinal 234 / package 336-g-derived-stationarity-edge,
+ordinal 231 / package 321-a-c2-spectral-bound, ordinal 232 / package
+325-a-nonconstant-background-algebra-lift, ordinal 233 / package
+326-a-darboux-lift-relaxation); by-slug ACCEPTED: 327, 328, 329, 330, 331, 332, 333, 334,
+335; stalled_in_a_row=0. BASE=cd4bc37 (HEAD; no agent commits). Next free ledger ordinal
+235; next proposal ID 337.

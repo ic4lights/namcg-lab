@@ -1,0 +1,33 @@
+PRE   sha1 bec0a084a92cd1b5a61dc4af9dfb07407267faf8  1825906 B
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+escape-survival (src -> payload) differences: none
+CTRL-escape-survival FIRED (injected \rho -> CR+"ho" corruption detected)
+PRE   sha1 bec0a084a92cd1b5a61dc4af9dfb07407267faf8  1825906 B
+INS   sha1 d3d886c38386192b0a765d304daecc9fb51451d4  1568 B  CRLF=3
+POST  sha1 359c2219411f38a47a99b99af3e929c70187b301  1827474 B
+anchor PRE line 10136, POST line 10139
+payload POST lines 10136-10138
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\338-g-item-i-cut-boundary-gating\appH-spliced-r2.tex 1827474 B  sha1 359c2219411f38a47a99b99af3e929c70187b301
+GENERATE OK

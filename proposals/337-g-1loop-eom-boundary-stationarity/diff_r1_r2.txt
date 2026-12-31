@@ -1,0 +1,61 @@
+--- proposal-r1.md
++++ proposal-r2.md
+@@ -1,4 +1,35 @@
+-# Proposal 337-g-1loop-eom-boundary-stationarity, round 1
++# Proposal 337-g-1loop-eom-boundary-stationarity, round 2
++
++## Revision note (round 2)
++
++Round 2 applies exactly the two wording corrections specified in the round-1
++gatekeeper review (`review-r1.md`; verdict ACCEPT WITH REQUIRED REVISIONS, FLAGS:
++RESEARCHER-DECISION). Both corrected sentences are inside the proposed insertion in
++the "Proposed changes" section. Apart from this note and the title's round number,
++the rest of the file is byte-identical to round 1: no mathematics, assumption,
++claim, status, priority or completion label is changed, and the verification
++script and its captured output are unchanged.
++
++- **Correction 1 — the "supplies no boundary" sentence of the insertion.** The old
++  wording "... available only through Assumption~\ref{ass:dictionary}, which is
++  missing step~(i), and ..." left "which" dangling and conflated the retained
++  assumption `ass:dictionary` with missing step (i). The corrected sentence states
++  that the boundary `dM` is available only through the infrared dictionary of
++  `ass:dictionary`; that deriving the identification of a Presentation-A boundary
++  cut with `dM` that would replace this dictionary is missing step (i), which is
++  gated by Problem A; and that the reduction of the cut entropy to `eq:Sent-exp`
++  is a dictionary identification that is not derived.
++- **Correction 2 — the closing sentence of the insertion.** The old wording
++  "... remains the microscopic-dynamics input of missing step (i), and ..." reads
++  as "an input to (i)" and reverses the central dependency. The corrected sentence
++  states that missing step (iii) remains the microscopic-dynamics input, gated
++  upstream by missing step (i), and that Problem G remains open and PROGRAMME
++  CONDITIONAL, matching the corpus gating direction (appH L10040–10042), the 336
++  record, and the frontier gate `gate_1_problem_A`.
++
++The review's third finding (minor, optional: hard-coded controls C2, D2, E2 and the
++commuting-symbol check E1 in `verify_337_r1.py`) required no action and is left
++unchanged; the round-1 verification output remains valid as captured.
+ 
+ ## Result
+ 
+@@ -263,7 +294,9 @@
+ \(h_{ij}\pi^{ij}=0\) on a boundary, built from the boundary stress~\eqref{eq:BY}, whose
+ last term is the boundary entropy density of~\eqref{eq:Sent-exp}. The
+ product-background computation supplies no boundary: \(\partial M\) is available only
+-through Assumption~\ref{ass:dictionary}, which is missing step~(i), and the reduction of
++through the infrared dictionary of Assumption~\ref{ass:dictionary}, and deriving the
++identification of a Presentation-A boundary cut with \(\partial M\) that would replace
++this dictionary is missing step~(i), which is gated by Problem~A; the reduction of
+ the cut entropy to~\eqref{eq:Sent-exp} is a dictionary identification that is not
+ derived. Two recorded obstructions apply. The factorisation is for a fuzzy space~\(K\)
+ not required to solve the equations of motion, so the template's stationarity cannot be
+@@ -271,8 +304,8 @@
+ in~\eqref{eq:Smatrix}, so the anharmonicity source of the template, which comes from its
+ Yang--Mills-type term, is absent. The one-loop equation of motion therefore supplies the
+ bulk induced dynamics but not the boundary stationarity~\eqref{eq:bdy-EE}; missing
+-step~(iii) remains the microscopic-dynamics input of missing step~(i), and Problem~G
+-remains open and PROGRAMME CONDITIONAL.
++step~(iii) remains the microscopic-dynamics input, gated upstream by missing step~(i),
++and Problem~G remains open and PROGRAMME CONDITIONAL.
+ ```
+ 
+ **Labels referenced (all verified to exist):** `eq:bdy-EE` (ch12 L190), `eq:BY`

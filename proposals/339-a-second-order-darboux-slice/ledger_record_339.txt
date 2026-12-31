@@ -1,0 +1,81 @@
+## 339-a-second-order-darboux-slice - ACCEPTED (by-slug record: positive derivation of the second-order slice height coefficient for the Darboux-class Presentation-A lift)
+
+Date 2026-12-31. Problem A (ass:dictionary), route-(b) sub-problem 1, the "orders beyond
+the first" clause of Missing step (i), frontier edge A.beyond-first-order-algebra-all-
+orders, object (a) route-(b) dressed tuple, slice ingredient only. BASE cd4bc37.
+Gatekeeper r1: bare ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS: first | OPEN: 0/0;
+review persisted verbatim at proposals/339-a-second-order-darboux-slice/review-r1.md
+(14,893 B, sha256(16) 6d58f3221b3b22b9). Proposal proposal-r1.md (22,098 B, sha256(16)
+2ec0ed84e92acc6a).
+
+Claim (positive derivation; by-slug record per the gatekeeper disposition): for the
+Darboux-class Presentation-A lift, with g := (theta_0 b)_2 and the dressed slice
+coordinate sigma^2 = y^2 + eps*g, the zero set is a graph over Pi = {y^2 = 0} with
+second-order epsilon-expansion y^2 = -eps*g|_Pi + eps^2*(g*partial_2 g)|_Pi + O(eps^3),
+i.e. H_2 = g*partial_2 g|_Pi = (1/2)*partial_2(g^2)|_Pi, vanishing for profiles even in
+y^2. This explains the previously unexplained eps^3 residual scaling of 325 check D1.
+The derivation is concrete and derivation-grade: the implicit function theorem applied to
+the integrated first-order symbol fixes the slice O(eps^2) height coefficient, which the
+corpus leaves to the remainder.
+
+Record carries: (i) the derivation of H_2 via the implicit function theorem on the
+first-order symbol (appH L3557-3576, the Darboux-class lift and its slice ingredient);
+(ii) the explanation of 325 D1: the test profile b_1 = exp(-(((y1-0.3)^2)+y2^2)/2)*(1+0.3*y1)
+is even in y^2, so partial_2 b_1|_0 = 0 and H_2 = 0, giving an O(eps^3) first-order
+residual with ratio 8, matching the observed 7.65/7.91 (325 proposal-r1 L243-247);
+(iii) the honest scope limit: this is the second-order shape of the zero set of the
+first-order symbol -- if the full symbol carries an undetermined O(eps^2) remainder
+eps^2*h, the exact matrix-model slice has H_2^full = g*partial_2 g|_Pi - h|_Pi; the
+corpus does not determine h (the symbol expansion is recorded only to first order, appH
+L3564-3567 and 325 L218-220); (iv) the verification pack 25/25 PASS (symbolic on 3
+profiles with sign-flip control, analytic linear profile with exact residual identity
+-eps^3*a*b^2/(1+eps*b), numerical general profile with residual ratios converging to
+eps^3, even-profile control reproducing H_2=0); (v) the gatekeeper independent
+re-derivation four ways (successive substitution in 4D, general O(eps^3) coefficient,
+hand algebraic verification of the linear-profile identity, 2D-model cross-check against
+325 convention); (vi) the non-duplication check against 331/332 (331 density coefficient
+uses only the first-order height; H_2 enters the induced density at O(eps^3) only, a
+different object); (vii) no closure and no label change -- Problem A remains OPEN /
+CRITICAL PATH for the matrix-derived label / PROGRAMME CONDITIONAL, Missing step (i)
+remains OPEN and its "nor orders beyond the first" clause remains accurate, and the
+Missing step sentence at appH L10137 is left intact.
+
+Ranked avenues after this bounded positive result (gatekeeper r1): (1) most promising --
+the O(eps^2) symbol remainder h; if the matrix theory determines h (in particular if
+h = 0, i.e. the background perturbation is exactly linear in eps), the derived H_2 becomes
+the complete second-order slice of the exact matrix model, converting a conditional
+constructed-slice statement into an exact one and relaxing the "first-order symbol only"
+hypothesis from within the core. (2) Second-order cut -- the boundary-transport formula
+(appH L3577-3588) is first order; the Missing step cut/partial M identification consumes
+the cut, so its second-order term gates the (i)-relevant chain. (3) Second-order momenta
+and induced density -- H_2 enters the induced density at O(eps^3) through grad H_1 . grad
+H_2; adjacent to the occupied 331/332 density line but a distinct order. (4) Second-order
+state and centre -- needed before the prepared-state identification can be revisited (the
+327/333/334/335 line is currently bounded negatives; do not re-attack without new
+structure). (5) Second-order gauge covariance of the slice/cut form. (6) The Theta error
+control -- object (b) of the frontier edge, a distinct route-(a) object; per the
+conflation guard it must not be merged with this line.
+
+Standing caveat: the derivation is bounded to the zero set of the first-order symbol and
+the smoothness assumption the corpus already invokes for the first-order graph; it does
+not extend cut/momenta/state/centre beyond first order; the undetermined remainder h is
+an open mathematical question, correctly framed by the proposal as a research step. No
+manuscript edit proposed in round 1; the DRAFT remains not-for-integration and, if a
+manuscript record is warranted later, it must go through a normal proposal round with the
+payload_kit splice and an out-of-repo compile certificate. Evidence classes: the IFT
+derivation, the D1 explanation and the pack are established (verified live against the
+pinned bytes and independently re-derived by the gatekeeper four ways); the scope limit
+on the remainder h is open; the second-order cut/momenta/state/centre are not established.
+Every cited anchor was verified live against current bytes by the gatekeeper (appH
+L10-49, L3545-3609, L10120-10164; ch17 L686-765; frontier L5205-5259; 325 proposal-r1
+L213-287 and verify_325_r1.py L32-50, L273-313; 331 proposal-r2 L45-84). No
+status/priority/completion label changed. Spacetime and the metric remain emergent.
+Milestone: none.
+
+Counters: accepted=6 (integrated: ordinal 236 / package 338-g-item-i-cut-boundary-gating,
+ordinal 235 / package 337-g-1loop-eom-boundary-stationarity, ordinal 234 / package
+336-g-derived-stationarity-edge, ordinal 231 / package 321-a-c2-spectral-bound, ordinal
+232 / package 325-a-nonconstant-background-algebra-lift, ordinal 233 / package
+326-a-darboux-lift-relaxation); by-slug ACCEPTED: 327, 328, 329, 330, 331, 332, 333, 334,
+335, 339; stalled_in_a_row=0. BASE=cd4bc37 (HEAD; no agent commits). Next free ledger
+ordinal 237; next proposal ID 340.

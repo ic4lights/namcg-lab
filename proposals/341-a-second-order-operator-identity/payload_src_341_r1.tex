@@ -1,0 +1,60 @@
+\paragraph{The operator identity of the dressed coordinate at second order (derived; bounded).}
+Keep the notation of the paragraph on the second-order symbol remainder of the Darboux-class
+lift: \(X^\mu=x^\mu+\epsilon\theta_0^{\mu\alpha}A_\alpha\), the selected tuple
+\(Y=e^{\mathrm i\epsilon G}xe^{-\mathrm i\epsilon G}\), \(b=A-\partial G\),
+\(w^\mu=(\theta_0\partial G)^\mu\), and the symbol \(\sigma^\mu\) of \(X^\mu\) in the Weyl
+calculus of \(Y\), expanded to second order as
+\(\sigma^\mu=y^\mu+\epsilon(\theta_0b)^\mu+\epsilon^2h^\mu+O(\epsilon^3)\).
+Let \((\mathcal J-\mathcal M)_f\) be the sum of the even terms of order at least two of the
+Moyal expansion, as recorded in the paragraph on the replica data, and let
+\(J'_\mu=\sigma^\mu(J^Y)\) be the dressed operator of the Jordan-cut paragraph. The
+structural operator identity recorded there,
+\[
+  J^X_\mu-J'_\mu=(\mathcal J-\mathcal M)_{\sigma^\mu},
+\]
+is exact, and the replica-data record gives the closed form
+\[
+  (\mathcal J-\mathcal M)_f=
+  -\tfrac18\,\theta_0^{\alpha\beta}\theta_0^{\gamma\delta}\,
+  (\partial_\alpha\partial_\gamma f)\,\partial_\beta\partial_\delta
+\]
+exactly for \(f\) of degree at most \(3\); in general the closed form is only the first
+term of the full even-order sum, which contains only even orders because the \(n\)-th Moyal
+term of \(\phi\star f\) is \((-1)^n\) times the \(n\)-th term of \(f\star\phi\).
+By linearity in the symbol and \((\mathcal J-\mathcal M)_{y^\mu}=0\), the second-order
+symbol expansion gives the operator identity
+\[
+  J^X_\mu-J'_\mu
+  =\epsilon\,(\mathcal J-\mathcal M)_{(\theta_0b)^\mu}
+   +\epsilon^2\,(\mathcal J-\mathcal M)_{h^\mu}+O(\epsilon^3),
+\]
+and in the degree regime \(\deg A\le3\), \(\deg G\le3\), \(\deg A+\deg G\le5\) both
+remainders are the displayed operator with \(f=(\theta_0b)^\mu\) and \(f=h^\mu\):
+\[
+  J^X_\mu-J'_\mu
+  =-\frac{\epsilon}{8}\,\theta_0^{\alpha\beta}\theta_0^{\gamma\delta}\,
+   \bigl(\partial_\alpha\partial_\gamma(\theta_0b)^\mu\bigr)\partial_\beta\partial_\delta
+   -\frac{\epsilon^2}{8}\,\theta_0^{\alpha\beta}\theta_0^{\gamma\delta}\,
+   \bigl(\partial_\alpha\partial_\gamma h^\mu\bigr)\partial_\beta\partial_\delta
+  +O(\epsilon^3).
+\]
+The regime for the \(\epsilon^2\) remainder alone is
+\(\max(\deg A+\deg G-2,\ 2\deg G-3)\le3\), that is \(\deg A+\deg G\le5\) and
+\(\deg G\le3\); the full displayed identity requires in addition \(\deg A\le3\), from the
+degree of \((\theta_0b)^\mu\). The regime is sufficient but not necessary, and outside it
+the closed form is not exact in general: the next even term, which pairs the fourth
+derivatives of the symbol, is not zero in general. At order \(\epsilon\) the identity
+reduces to the first-order difference recorded in the paragraph on the Weyl functional
+calculus of the Jordan operators, where \(J^X\) and \(J'_G\) share the term
+\(\mathcal M_{x+\epsilon\theta_0A}\) and differ by
+\(\epsilon\,(\mathcal J-\mathcal M)_{\theta_0b}\), so the identity is consistent with the
+first-order construction.
+
+These are operator identities for the dressed coordinate of the Darboux-class lift, exact
+on polynomial symbols, where every Moyal term is finite. The cut, the momenta, the state
+and the centre are not extended beyond first order by this computation; the
+Presentation-A algebra of Definition~\ref{def:rhoD} is not constructed beyond first order
+in the background gradient, Assumption~\ref{ass:dictionary} is not derived, and this step
+closes nothing in Problem~A.
+This operator determination leaves Problem~A OPEN, CRITICAL PATH for the matrix-derived
+label, and its completion PROGRAMME CONDITIONAL.

@@ -1,0 +1,433 @@
+==========================================================================
+GROUP A: structure of (J-M)_f   [2D model, theta[0,1]=1, phi = y0^2 y1^2]
+==========================================================================
+PASS A1 jm == even-sum  deg f=1
+PASS A1 jm == even-sum  deg f=2
+PASS A1 jm == even-sum  deg f=3
+PASS A1 jm == even-sum  deg f=4
+PASS A1 jm == even-sum  deg f=5
+PASS A1 jm == even-sum  deg f=5
+PASS A1 jm == even-sum  deg f=5
+PASS A1 jm == even-sum  deg f=4
+PASS A1 jm == even-sum  deg f=4
+PASS A2 odd cancellation n=1
+PASS A2 odd cancellation n=3
+PASS A3 T_2 == closed form  deg f=1
+PASS A3 T_2 == closed form  deg f=2
+PASS A3 T_2 == closed form  deg f=3
+PASS A3 T_2 == closed form  deg f=4
+PASS A3 T_2 == closed form  deg f=5
+PASS A3 T_2 == closed form  deg f=5
+PASS A3 T_2 == closed form  deg f=5
+PASS A3 T_2 == closed form  deg f=4
+PASS A3 T_2 == closed form  deg f=4
+PASS A4 deg f=0 exact: jm == closed
+PASS A4 deg f=0 exact: jm == closed
+PASS A4 deg f=1 exact: jm == closed
+PASS A4 deg f=1 exact: jm == closed
+PASS A4 deg f=2 exact: jm == closed
+PASS A4 deg f=2 exact: jm == closed
+PASS A4 deg f=3 exact: jm == closed
+PASS A4 deg f=3 exact: jm == closed
+PASS A5a deg-4: jm - closed == T_4  T_4 = 1/4
+PASS A5b deg-4 TOOTH: T_4 != 0 (closed form not exact in general)  T_4 = 1/4
+PASS A5c deg-4: T_4 == 1/16 * d0 d1 f  (2D coefficient check)  T_4 = 1/4
+
+==========================================================================
+GROUP B: second-order symbol sigma(eps)   [two independent routes]
+==========================================================================
+PASS B1 [y^0,G]_* == i(theta_0 dG)^0  degG=1
+PASS B1 [y^1,G]_* == i(theta_0 dG)^1  degG=1
+PASS B1 [y^0,G]_* == i(theta_0 dG)^0  degG=2
+PASS B1 [y^1,G]_* == i(theta_0 dG)^1  degG=2
+PASS B1 [y^0,G]_* == i(theta_0 dG)^0  degG=3
+PASS B1 [y^1,G]_* == i(theta_0 dG)^1  degG=3
+PASS B1 [y^0,G]_* == i(theta_0 dG)^0  degG=4
+PASS B1 [y^1,G]_* == i(theta_0 dG)^1  degG=4
+PASS B2a R1 (2,2) mu=0: direct c0 == y^mu
+PASS B2a R1 (2,2) mu=0: direct c1 == (theta_0 b)^mu
+PASS B2a R1 (2,2) mu=0: direct c2 == h^mu
+PASS B2b R1 (2,2) mu=0: ODE route == direct route
+PASS B2a R1 (2,2) mu=1: direct c0 == y^mu
+PASS B2a R1 (2,2) mu=1: direct c1 == (theta_0 b)^mu
+PASS B2a R1 (2,2) mu=1: direct c2 == h^mu
+PASS B2b R1 (2,2) mu=1: ODE route == direct route
+PASS B2a R2 (3,1) mu=0: direct c0 == y^mu
+PASS B2a R2 (3,1) mu=0: direct c1 == (theta_0 b)^mu
+PASS B2a R2 (3,1) mu=0: direct c2 == h^mu
+PASS B2b R2 (3,1) mu=0: ODE route == direct route
+PASS B2a R2 (3,1) mu=1: direct c0 == y^mu
+PASS B2a R2 (3,1) mu=1: direct c1 == (theta_0 b)^mu
+PASS B2a R2 (3,1) mu=1: direct c2 == h^mu
+PASS B2b R2 (3,1) mu=1: ODE route == direct route
+PASS B2a R3 (1,3) mu=0: direct c0 == y^mu
+PASS B2a R3 (1,3) mu=0: direct c1 == (theta_0 b)^mu
+PASS B2a R3 (1,3) mu=0: direct c2 == h^mu
+PASS B2b R3 (1,3) mu=0: ODE route == direct route
+PASS B2a R3 (1,3) mu=1: direct c0 == y^mu
+PASS B2a R3 (1,3) mu=1: direct c1 == (theta_0 b)^mu
+PASS B2a R3 (1,3) mu=1: direct c2 == h^mu
+PASS B2b R3 (1,3) mu=1: ODE route == direct route
+PASS B3 E^{-1}*E == 1 + O(eps^3)  coeffs: {0: '1', 1: '0', 2: '0'}
+PASS B4a rev ordering c1 == (theta_0 (A+dG))^mu  mu=0
+PASS B4b rev ordering c1 != (theta_0 b)^mu  mu=0 (TOOTH)
+PASS B4a rev ordering c1 == (theta_0 (A+dG))^mu  mu=1
+PASS B4b rev ordering c1 != (theta_0 b)^mu  mu=1 (TOOTH)
+
+==========================================================================
+GROUP C: operator identity and degree regime
+==========================================================================
+PASS C1a jm linear (sum)
+PASS C1b jm linear (scalar)
+PASS C1c (J-M)_{y^mu} = 0 (affine symbol annihilated)
+PASS C1d (J-M)_f annihilates affine inputs (L2283)
+PASS C2 R1 (2,2) mu=0: D_0 = (J-M)_{y} = 0
+PASS C2 R1 (2,2) mu=0: D_1 == (J-M)_{(theta_0 b)^mu}
+PASS C2 R1 (2,2) mu=0: D_2 == (J-M)_{h^mu}
+PASS C2 R1 (2,2) mu=1: D_0 = (J-M)_{y} = 0
+PASS C2 R1 (2,2) mu=1: D_1 == (J-M)_{(theta_0 b)^mu}
+PASS C2 R1 (2,2) mu=1: D_2 == (J-M)_{h^mu}
+PASS C2 R2 (3,1) mu=0: D_0 = (J-M)_{y} = 0
+PASS C2 R2 (3,1) mu=0: D_1 == (J-M)_{(theta_0 b)^mu}
+PASS C2 R2 (3,1) mu=0: D_2 == (J-M)_{h^mu}
+PASS C2 R2 (3,1) mu=1: D_0 = (J-M)_{y} = 0
+PASS C2 R2 (3,1) mu=1: D_1 == (J-M)_{(theta_0 b)^mu}
+PASS C2 R2 (3,1) mu=1: D_2 == (J-M)_{h^mu}
+PASS C2 R3 (1,3) mu=0: D_0 = (J-M)_{y} = 0
+PASS C2 R3 (1,3) mu=0: D_1 == (J-M)_{(theta_0 b)^mu}
+PASS C2 R3 (1,3) mu=0: D_2 == (J-M)_{h^mu}
+PASS C2 R3 (1,3) mu=1: D_0 = (J-M)_{y} = 0
+PASS C2 R3 (1,3) mu=1: D_1 == (J-M)_{(theta_0 b)^mu}
+PASS C2 R3 (1,3) mu=1: D_2 == (J-M)_{h^mu}
+
+-- C3 regime grid (2D): degA <= 3, degG <= 3, degA+degG <= 5 --
+   (0,0)  deg(theta_0 b) = [0, 0],  deg h = [0, 0]
+PASS C3 (0,0) degrees within regime (<=3)
+PASS C3 (0,0) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (0,0) mu=0: sigma c2 == h^mu
+PASS C3 (0,0) mu=0: eps part exact (jm == closed)
+PASS C3 (0,0) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (0,0) mu=0: full identity closed form
+PASS C3 (0,0) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (0,0) mu=1: sigma c2 == h^mu
+PASS C3 (0,0) mu=1: eps part exact (jm == closed)
+PASS C3 (0,0) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (0,0) mu=1: full identity closed form
+   (0,1)  deg(theta_0 b) = [0, 0],  deg h = [0, 0]
+PASS C3 (0,1) degrees within regime (<=3)
+PASS C3 (0,1) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (0,1) mu=0: sigma c2 == h^mu
+PASS C3 (0,1) mu=0: eps part exact (jm == closed)
+PASS C3 (0,1) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (0,1) mu=0: full identity closed form
+PASS C3 (0,1) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (0,1) mu=1: sigma c2 == h^mu
+PASS C3 (0,1) mu=1: eps part exact (jm == closed)
+PASS C3 (0,1) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (0,1) mu=1: full identity closed form
+   (0,2)  deg(theta_0 b) = [1, 1],  deg h = [1, 1]
+PASS C3 (0,2) degrees within regime (<=3)
+PASS C3 (0,2) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (0,2) mu=0: sigma c2 == h^mu
+PASS C3 (0,2) mu=0: eps part exact (jm == closed)
+PASS C3 (0,2) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (0,2) mu=0: full identity closed form
+PASS C3 (0,2) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (0,2) mu=1: sigma c2 == h^mu
+PASS C3 (0,2) mu=1: eps part exact (jm == closed)
+PASS C3 (0,2) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (0,2) mu=1: full identity closed form
+   (0,3)  deg(theta_0 b) = [2, 2],  deg h = [3, 3]
+PASS C3 (0,3) degrees within regime (<=3)
+PASS C3 (0,3) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (0,3) mu=0: sigma c2 == h^mu
+PASS C3 (0,3) mu=0: eps part exact (jm == closed)
+PASS C3 (0,3) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (0,3) mu=0: full identity closed form
+PASS C3 (0,3) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (0,3) mu=1: sigma c2 == h^mu
+PASS C3 (0,3) mu=1: eps part exact (jm == closed)
+PASS C3 (0,3) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (0,3) mu=1: full identity closed form
+   (1,0)  deg(theta_0 b) = [1, 1],  deg h = [0, 0]
+PASS C3 (1,0) degrees within regime (<=3)
+PASS C3 (1,0) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (1,0) mu=0: sigma c2 == h^mu
+PASS C3 (1,0) mu=0: eps part exact (jm == closed)
+PASS C3 (1,0) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (1,0) mu=0: full identity closed form
+PASS C3 (1,0) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (1,0) mu=1: sigma c2 == h^mu
+PASS C3 (1,0) mu=1: eps part exact (jm == closed)
+PASS C3 (1,0) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (1,0) mu=1: full identity closed form
+   (1,1)  deg(theta_0 b) = [1, 1],  deg h = [0, 0]
+PASS C3 (1,1) degrees within regime (<=3)
+PASS C3 (1,1) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (1,1) mu=0: sigma c2 == h^mu
+PASS C3 (1,1) mu=0: eps part exact (jm == closed)
+PASS C3 (1,1) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (1,1) mu=0: full identity closed form
+PASS C3 (1,1) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (1,1) mu=1: sigma c2 == h^mu
+PASS C3 (1,1) mu=1: eps part exact (jm == closed)
+PASS C3 (1,1) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (1,1) mu=1: full identity closed form
+   (1,2)  deg(theta_0 b) = [1, 1],  deg h = [1, 1]
+PASS C3 (1,2) degrees within regime (<=3)
+PASS C3 (1,2) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (1,2) mu=0: sigma c2 == h^mu
+PASS C3 (1,2) mu=0: eps part exact (jm == closed)
+PASS C3 (1,2) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (1,2) mu=0: full identity closed form
+PASS C3 (1,2) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (1,2) mu=1: sigma c2 == h^mu
+PASS C3 (1,2) mu=1: eps part exact (jm == closed)
+PASS C3 (1,2) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (1,2) mu=1: full identity closed form
+   (1,3)  deg(theta_0 b) = [2, 2],  deg h = [3, 3]
+PASS C3 (1,3) degrees within regime (<=3)
+PASS C3 (1,3) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (1,3) mu=0: sigma c2 == h^mu
+PASS C3 (1,3) mu=0: eps part exact (jm == closed)
+PASS C3 (1,3) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (1,3) mu=0: full identity closed form
+PASS C3 (1,3) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (1,3) mu=1: sigma c2 == h^mu
+PASS C3 (1,3) mu=1: eps part exact (jm == closed)
+PASS C3 (1,3) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (1,3) mu=1: full identity closed form
+   (2,0)  deg(theta_0 b) = [2, 2],  deg h = [0, 0]
+PASS C3 (2,0) degrees within regime (<=3)
+PASS C3 (2,0) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (2,0) mu=0: sigma c2 == h^mu
+PASS C3 (2,0) mu=0: eps part exact (jm == closed)
+PASS C3 (2,0) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (2,0) mu=0: full identity closed form
+PASS C3 (2,0) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (2,0) mu=1: sigma c2 == h^mu
+PASS C3 (2,0) mu=1: eps part exact (jm == closed)
+PASS C3 (2,0) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (2,0) mu=1: full identity closed form
+   (2,1)  deg(theta_0 b) = [2, 2],  deg h = [1, 1]
+PASS C3 (2,1) degrees within regime (<=3)
+PASS C3 (2,1) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (2,1) mu=0: sigma c2 == h^mu
+PASS C3 (2,1) mu=0: eps part exact (jm == closed)
+PASS C3 (2,1) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (2,1) mu=0: full identity closed form
+PASS C3 (2,1) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (2,1) mu=1: sigma c2 == h^mu
+PASS C3 (2,1) mu=1: eps part exact (jm == closed)
+PASS C3 (2,1) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (2,1) mu=1: full identity closed form
+   (2,2)  deg(theta_0 b) = [2, 2],  deg h = [2, 2]
+PASS C3 (2,2) degrees within regime (<=3)
+PASS C3 (2,2) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (2,2) mu=0: sigma c2 == h^mu
+PASS C3 (2,2) mu=0: eps part exact (jm == closed)
+PASS C3 (2,2) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (2,2) mu=0: full identity closed form
+PASS C3 (2,2) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (2,2) mu=1: sigma c2 == h^mu
+PASS C3 (2,2) mu=1: eps part exact (jm == closed)
+PASS C3 (2,2) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (2,2) mu=1: full identity closed form
+   (2,3)  deg(theta_0 b) = [2, 2],  deg h = [3, 3]
+PASS C3 (2,3) degrees within regime (<=3)
+PASS C3 (2,3) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (2,3) mu=0: sigma c2 == h^mu
+PASS C3 (2,3) mu=0: eps part exact (jm == closed)
+PASS C3 (2,3) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (2,3) mu=0: full identity closed form
+PASS C3 (2,3) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (2,3) mu=1: sigma c2 == h^mu
+PASS C3 (2,3) mu=1: eps part exact (jm == closed)
+PASS C3 (2,3) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (2,3) mu=1: full identity closed form
+   (3,0)  deg(theta_0 b) = [3, 3],  deg h = [0, 0]
+PASS C3 (3,0) degrees within regime (<=3)
+PASS C3 (3,0) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (3,0) mu=0: sigma c2 == h^mu
+PASS C3 (3,0) mu=0: eps part exact (jm == closed)
+PASS C3 (3,0) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (3,0) mu=0: full identity closed form
+PASS C3 (3,0) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (3,0) mu=1: sigma c2 == h^mu
+PASS C3 (3,0) mu=1: eps part exact (jm == closed)
+PASS C3 (3,0) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (3,0) mu=1: full identity closed form
+   (3,1)  deg(theta_0 b) = [3, 3],  deg h = [2, 2]
+PASS C3 (3,1) degrees within regime (<=3)
+PASS C3 (3,1) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (3,1) mu=0: sigma c2 == h^mu
+PASS C3 (3,1) mu=0: eps part exact (jm == closed)
+PASS C3 (3,1) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (3,1) mu=0: full identity closed form
+PASS C3 (3,1) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (3,1) mu=1: sigma c2 == h^mu
+PASS C3 (3,1) mu=1: eps part exact (jm == closed)
+PASS C3 (3,1) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (3,1) mu=1: full identity closed form
+   (3,2)  deg(theta_0 b) = [3, 3],  deg h = [3, 3]
+PASS C3 (3,2) degrees within regime (<=3)
+PASS C3 (3,2) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C3 (3,2) mu=0: sigma c2 == h^mu
+PASS C3 (3,2) mu=0: eps part exact (jm == closed)
+PASS C3 (3,2) mu=0: eps^2 part exact (jm == closed)
+PASS C3 (3,2) mu=0: full identity closed form
+PASS C3 (3,2) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C3 (3,2) mu=1: sigma c2 == h^mu
+PASS C3 (3,2) mu=1: eps part exact (jm == closed)
+PASS C3 (3,2) mu=1: eps^2 part exact (jm == closed)
+PASS C3 (3,2) mu=1: full identity closed form
+
+-- C4 4D model: theta[0,1]=theta[2,3]=1 --
+   4D (2,2)  deg(theta_0 b) max = 2,  deg h max = 2
+PASS C4 4D (2,2) degrees within regime (<=3)
+PASS C4 4D (2,2) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (2,2) mu=0: sigma c2 == h^mu
+PASS C4 4D (2,2) mu=0: eps part exact
+PASS C4 4D (2,2) mu=0: eps^2 part exact
+PASS C4 4D (2,2) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (2,2) mu=1: sigma c2 == h^mu
+PASS C4 4D (2,2) mu=1: eps part exact
+PASS C4 4D (2,2) mu=1: eps^2 part exact
+PASS C4 4D (2,2) mu=2: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (2,2) mu=2: sigma c2 == h^mu
+PASS C4 4D (2,2) mu=2: eps part exact
+PASS C4 4D (2,2) mu=2: eps^2 part exact
+PASS C4 4D (2,2) mu=3: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (2,2) mu=3: sigma c2 == h^mu
+PASS C4 4D (2,2) mu=3: eps part exact
+PASS C4 4D (2,2) mu=3: eps^2 part exact
+   4D (1,3)  deg(theta_0 b) max = 2,  deg h max = 3
+PASS C4 4D (1,3) degrees within regime (<=3)
+PASS C4 4D (1,3) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (1,3) mu=0: sigma c2 == h^mu
+PASS C4 4D (1,3) mu=0: eps part exact
+PASS C4 4D (1,3) mu=0: eps^2 part exact
+PASS C4 4D (1,3) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (1,3) mu=1: sigma c2 == h^mu
+PASS C4 4D (1,3) mu=1: eps part exact
+PASS C4 4D (1,3) mu=1: eps^2 part exact
+PASS C4 4D (1,3) mu=2: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (1,3) mu=2: sigma c2 == h^mu
+PASS C4 4D (1,3) mu=2: eps part exact
+PASS C4 4D (1,3) mu=2: eps^2 part exact
+PASS C4 4D (1,3) mu=3: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (1,3) mu=3: sigma c2 == h^mu
+PASS C4 4D (1,3) mu=3: eps part exact
+PASS C4 4D (1,3) mu=3: eps^2 part exact
+   4D (2,1)  deg(theta_0 b) max = 2,  deg h max = 1
+PASS C4 4D (2,1) degrees within regime (<=3)
+PASS C4 4D (2,1) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (2,1) mu=0: sigma c2 == h^mu
+PASS C4 4D (2,1) mu=0: eps part exact
+PASS C4 4D (2,1) mu=0: eps^2 part exact
+PASS C4 4D (2,1) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (2,1) mu=1: sigma c2 == h^mu
+PASS C4 4D (2,1) mu=1: eps part exact
+PASS C4 4D (2,1) mu=1: eps^2 part exact
+PASS C4 4D (2,1) mu=2: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (2,1) mu=2: sigma c2 == h^mu
+PASS C4 4D (2,1) mu=2: eps part exact
+PASS C4 4D (2,1) mu=2: eps^2 part exact
+PASS C4 4D (2,1) mu=3: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (2,1) mu=3: sigma c2 == h^mu
+PASS C4 4D (2,1) mu=3: eps part exact
+PASS C4 4D (2,1) mu=3: eps^2 part exact
+   4D (3,2)  deg(theta_0 b) max = 3,  deg h max = 3
+PASS C4 4D (3,2) degrees within regime (<=3)
+PASS C4 4D (3,2) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (3,2) mu=0: sigma c2 == h^mu
+PASS C4 4D (3,2) mu=0: eps part exact
+PASS C4 4D (3,2) mu=0: eps^2 part exact
+PASS C4 4D (3,2) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (3,2) mu=1: sigma c2 == h^mu
+PASS C4 4D (3,2) mu=1: eps part exact
+PASS C4 4D (3,2) mu=1: eps^2 part exact
+PASS C4 4D (3,2) mu=2: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (3,2) mu=2: sigma c2 == h^mu
+PASS C4 4D (3,2) mu=2: eps part exact
+PASS C4 4D (3,2) mu=2: eps^2 part exact
+PASS C4 4D (3,2) mu=3: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (3,2) mu=3: sigma c2 == h^mu
+PASS C4 4D (3,2) mu=3: eps part exact
+PASS C4 4D (3,2) mu=3: eps^2 part exact
+   4D (1,2)  deg(theta_0 b) max = 1,  deg h max = 1
+PASS C4 4D (1,2) degrees within regime (<=3)
+PASS C4 4D (1,2) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (1,2) mu=0: sigma c2 == h^mu
+PASS C4 4D (1,2) mu=0: eps part exact
+PASS C4 4D (1,2) mu=0: eps^2 part exact
+PASS C4 4D (1,2) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (1,2) mu=1: sigma c2 == h^mu
+PASS C4 4D (1,2) mu=1: eps part exact
+PASS C4 4D (1,2) mu=1: eps^2 part exact
+PASS C4 4D (1,2) mu=2: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (1,2) mu=2: sigma c2 == h^mu
+PASS C4 4D (1,2) mu=2: eps part exact
+PASS C4 4D (1,2) mu=2: eps^2 part exact
+PASS C4 4D (1,2) mu=3: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (1,2) mu=3: sigma c2 == h^mu
+PASS C4 4D (1,2) mu=3: eps part exact
+PASS C4 4D (1,2) mu=3: eps^2 part exact
+   4D (0,3)  deg(theta_0 b) max = 2,  deg h max = 3
+PASS C4 4D (0,3) degrees within regime (<=3)
+PASS C4 4D (0,3) mu=0: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (0,3) mu=0: sigma c2 == h^mu
+PASS C4 4D (0,3) mu=0: eps part exact
+PASS C4 4D (0,3) mu=0: eps^2 part exact
+PASS C4 4D (0,3) mu=1: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (0,3) mu=1: sigma c2 == h^mu
+PASS C4 4D (0,3) mu=1: eps part exact
+PASS C4 4D (0,3) mu=1: eps^2 part exact
+PASS C4 4D (0,3) mu=2: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (0,3) mu=2: sigma c2 == h^mu
+PASS C4 4D (0,3) mu=2: eps part exact
+PASS C4 4D (0,3) mu=2: eps^2 part exact
+PASS C4 4D (0,3) mu=3: sigma c1 == (theta_0 b)^mu
+PASS C4 4D (0,3) mu=3: sigma c2 == h^mu
+PASS C4 4D (0,3) mu=3: eps part exact
+PASS C4 4D (0,3) mu=3: eps^2 part exact
+
+-- C5/C6/C7/C8 regime-boundary teeth --
+   C5 (4,1): (theta_0 b)^0 = y0**2*y1**2,  h^0 = 2*y0**2*y1
+PASS C5a (4,1): deg h <= 3 (eps^2 regime holds)
+PASS C5b (4,1): eps^2 part exact
+PASS C5c (4,1) TOOTH: eps part NOT exact; jm - closed == T_4 != 0  jm-closed = 1/4
+   C6 (3,3): h^0 = -9*y0**2*y1**2 + 3/2
+PASS C6a (3,3): eps part exact (deg b = 3)
+PASS C6b (3,3): deg h^0 = 4 (outside the eps^2 regime)
+PASS C6c (3,3) TOOTH: eps^2 part NOT exact; jm - closed == T_4 = -9/4  jm-closed = -9/4
+   C7 (1,4): h^0 = 2*y0**3*y1**2 - 2*y0**2*y1 + y0
+PASS C7a (1,4): eps part exact (deg b = 3)
+PASS C7b (1,4): deg h^0 = 5 (w-branch bound 2degG-3 = 5 attained)
+PASS C7c (1,4) TOOTH: eps^2 part NOT exact; jm - closed == T_4 != 0  jm-closed = 3*y0/2
+   C8 witness (3,3): h^0 = -3*y1**2,  h^1 = 0
+PASS C8a witness: deg h <= 3 by cancellation (outside regime)
+PASS C8b witness: identity still exact (regime sufficient, not necessary)
+PASS C10a TOOTH: w-term sign flip gives a different h (sign pinned)
+PASS C10b TOOTH: w-term factor-2 error gives a different h (factor pinned)
+
+==========================================================================
+GROUP D: first-order consistency with the corpus records
+==========================================================================
+PASS D1 R1 (2,2) mu=0: jm(theta_0 A) - jm(theta_0 b) == jm(theta_0 dG)
+PASS D1 R1 (2,2) mu=1: jm(theta_0 A) - jm(theta_0 b) == jm(theta_0 dG)
+PASS D1 R2 (3,1) mu=0: jm(theta_0 A) - jm(theta_0 b) == jm(theta_0 dG)
+PASS D1 R2 (3,1) mu=1: jm(theta_0 A) - jm(theta_0 b) == jm(theta_0 dG)
+PASS D1 R3 (1,3) mu=0: jm(theta_0 A) - jm(theta_0 b) == jm(theta_0 dG)
+PASS D1 R3 (1,3) mu=1: jm(theta_0 A) - jm(theta_0 b) == jm(theta_0 dG)
+PASS D2 R1 (2,2) mu=0: O(eps) difference == record difference
+PASS D2 R1 (2,2) mu=1: O(eps) difference == record difference
+PASS D2 R2 (3,1) mu=0: O(eps) difference == record difference
+PASS D2 R2 (3,1) mu=1: O(eps) difference == record difference
+PASS D2 R3 (1,3) mu=0: O(eps) difference == record difference
+PASS D2 R3 (1,3) mu=1: O(eps) difference == record difference
+PASS D3 4D first-order symbol record: c1 == (theta_0 (A-dG))^mu
+
+==========================================================================
+ALL CHECKS PASSED (383)
+SCRIPT_EXIT=0

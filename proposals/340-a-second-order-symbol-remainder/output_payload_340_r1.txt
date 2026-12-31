@@ -1,0 +1,6 @@
+PRE   chapters/appH-microscopic-proofs.tex  sha1 359c2219411f38a47a99b99af3e929c70187b301  1827474 B
+ANCHOR  PRE line 3702  count 1  (one-line stem count 9)
+INS   payload sha1 0e50a0a5a0f0c4c7e5fefe73bbd632be01cd5c8c  4390 B  CRLF=75
+POST  sha1 c99beccebc5b925051cea2790fd425743ecd4672  1831864 B  (POST line of anchor 3777)
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\340-a-second-order-symbol-remainder\appH-spliced-340-r1.tex (1831864 B)
+guards: kit CLEAN with every positive control FIRED; X1..X6 fired

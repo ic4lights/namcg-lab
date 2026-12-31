@@ -1,0 +1,59 @@
+== Needle checks: corpus citations the payload relies on (and the superseded record) ==
+PASS | [support] appH: 'which is gated by Problem~A' (item (i) gating, L10125)
+PASS | [support] appH: 'therefore depends on Problem~A' (matrix-derived route, L10040-41)
+PASS | [support] appH L10035-36: 'requires a dictionary-type identification of the cut with \(\partial M\), which is not derived' (unique)
+PASS | [support] appH L3560-3562: algebra of def:rhoD constructed at first order in the background gradient
+PASS | [support] appH L3638-3641: the construction runs 'with no selection input'
+PASS | [support] appH L3659-3661: selection inputs buy canonicity 'and not constructibility'
+PASS | [support] appH L3627-3630: does not construct the prepared state / electric centre / non-Darboux / beyond first order
+PASS | [support] appH L3631-3633: nor 'the identification sub-problem of the missing step', and 'close nothing in Problem~A' (unique)
+PASS | [support] appH L3695-3697 (326 paragraph): the same scope limit restated
+PASS | [support] appH L3711-3714: route (b) first sub-problem
+PASS | [support] appH L3725-3726: Problem G needs the cut/dM identification without ass:dictionary
+PASS | [record] ch06 L162-164 still reads '... are not constructed; constructing them is part of Problem~A' -- SUPERSEDED by the 325/326 lift; documented, NOT relied on
+PASS | [record] ch06 L167-168 still reads 'selection-based first-order construction' -- characterisation weakened by 326 (M3); documented, NOT relied on
+PASS | [support] ch06: 'uses Assumption~\ref{ass:emergent-op}' (L171-172)
+PASS | [support] ch06: 'uses Assumption~\ref{ass:lorentzian}' (L172-173)
+PASS | [support] appH: 'is assumed and not derived' (ass:emergent-op, L5988)
+== Labels referenced by the proposal and by the payload ==
+PASS | label ass:emergent-op defined in ch08
+PASS | label ass:lorentzian defined in ch04
+PASS | label def:rhoD defined in ch06
+PASS | label eq:Sent-exp defined in ch12
+PASS | label sec:ch6-modular defined in ch06
+PASS | label sec:status-A defined in appH
+PASS | label sec:status-G defined in appH
+== Insertion anchor ==
+PASS | anchor 'Relative entropy of a cut state against a Gau...' occurs exactly once in appH
+   anchor count = 1
+PASS | the anchor's inner text also occurs exactly once (no near-duplicate paragraph)
+== Payload \ref set (parsed from payload_src_r2.tex, not hard-coded) ==
+PASS | payload source payload_src_r2.tex exists
+   payload labels = ass:emergent-op, ass:lorentzian, def:rhoD, eq:Sent-exp, sec:ch6-modular, sec:status-A
+PASS | payload \ref set == the six labels the payload is expected to cite
+PASS | every payload label is defined in the chapter named above
+== F1 guard: the payload carries the corrected sentence and not the superseded wording ==
+PASS | payload satisfies the F1 contract (no superseded wording, corrected sentence present)
+== The payload block in proposal-r2.md is byte-identical to payload_src_r2.tex ==
+PASS | proposal-r2.md exists
+PASS | exactly one latex block in proposal-r2.md is the payload
+PASS | payload block == payload_src_r2.tex (+ the fence newline)
+PASS | the payload block is pure ASCII, LF-only, no BOM
+== Splice round-trip: appH-spliced-r2.tex vs the current PRE bytes ==
+PASS | appH-spliced-r2.tex exists
+PASS | anchor occurs exactly once in PRE and once in POST
+PASS | POST == PRE[:j] + payload + PRE[j:]  (additive splice; nothing else moved)
+PASS | the payload sits immediately before the anchor in POST
+PASS | POST minus the payload recovers PRE exactly
+PASS | len(POST) - len(PRE) == len(payload)
+   PRE 1825906 B, payload 1568 B, POST 1827474 B; anchor at PRE offset 1646696, POST offset 1648264
+== Self-test: negative controls (no check may be vacuously true) ==
+PASS | all 16 needle checks are falsifiable (decoy mutation of every occurrence removes each)
+PASS | every support needle occurs exactly once in its source (pins the intended passage)
+PASS | self-test: the F1 guard FIRES on a payload re-introducing 'selection-based'
+PASS | self-test: the F1 guard FIRES on a payload missing the corrected sentence
+PASS | self-test: the splice equality is falsifiable (dropping one payload byte breaks it)
+PASS | self-test: the round-trip is falsifiable (a one-byte corruption inside the payload breaks both the splice equality and the recovery)
+
+TOTAL CHECKS: 45 | FAILURES: 0
+AUDIT PASSED

@@ -1,0 +1,90 @@
+## 333-a-prepared-state-first-order-derivative - ACCEPTED (bounded negative: the named missing step is not computable from the corpus within the Darboux-lift class; the dependency loop is exposed; by-slug record; ordinal-free; not integrated)
+
+Date 2026-12-30. Problem A (ass:dictionary), route-(b) sub-problem: the named missing
+step dC^prep/deps|_0 - the first-order epsilon derivative of the prepared state's
+covariance on the lifted algebra, recorded unresolved at 327 proposal-r4 row 17 (L385,
+"unresolved - the named missing step; not computed"). BASE cd4bc37. Gatekeeper r1:
+ACCEPT WITH REQUIRED REVISIONS | MILESTONE: none | FLAGS: none | PROGRESS: first |
+OPEN: 0/0 (one required finding F1, two recommended F2/F3); gatekeeper r2: bare ACCEPT
+| MILESTONE: none | FLAGS: none | PROGRESS: improving | OPEN: 0/0. Reviews persisted
+verbatim at proposals/333-a-prepared-state-first-order-derivative/review-r1.md
+(18,889 B, sha256(16) 1543c15a6c7d126e) and review-r2.md (19,063 B, sha256(16)
+e8ec37221ebac409).
+
+Claim (bounded negative; per the gatekeeper's disposition "record by slug"): the named
+missing step dC^prep/deps|_0 is NOT computable from the matrix theory and the corpus
+records at the pinned HEAD within the Darboux-lift class. This is a corpus-absence plus
+gate result, explicitly NOT a no-go theorem: no class bounds existence, and the frontier
+record is preserved (frontier.yaml L6044: "It is NOT an accepted bounded no-go and no
+class bounds it"). The lifted side dC^lift/deps|_0 IS computable - the resolvent law,
+the state/cut split d/deps[O^T C O]|_0 = Cp + [C0,Xi] (appH L2909-2913) and the
+kernel-change record delta Q = -Q_x delta P Q_x (L2593); the prepared side is not,
+because the corpus constructs no prepared state omega_prep in the Darboux-lift class.
+
+Record carries: (i) the corpus absences, verified live against the pinned bytes - the
+325 payload "not constructed here" (L3602-3604) and both closers (L3627-3634 "and
+close nothing in Problem A"; L3694-3700 "or close anything in Problem A", pinned by
+pack checks A3 and A10); the only prepared-state constructions are constant-block
+(half-space vacuum L4488; first-law half-space states L4964) and/or live in the
+ass:dictionary Poisson chart (L6843, L6853, L7113); S_matter is an unspecified
+placeholder and the carrier's origin half has no candidate (L3734-3735); (ii) the
+dependency-loop finding - all four relaxation routes of (H1) (half-space Green's
+function; perturbative response; symmetry/Ward identity; computable sector/truncation;
+327 proposal-r1 L191-197) are gated and converge on the matrix-to-continuum supply
+(ass:dictionary content), route (a)'s obstructed target, so the missing step, the
+prepared state, the matter supply and route (a) form a loop whose upstream gate is
+route (a); "route (a) obstructed" is NOT "route (a) closed"; (iii) the F1-corrected
+shared-cut hypothesis spelling - the third 327 hypothesis is "same cut dressing Xi AND
+same relabelling Jacobian density W" (327 proposal-r4 row 15, L383; DRAFT (H2)/(H3)
+clause L549-553), not Xi alone; the r1 omission had propagated into avenue 1's scope,
+now corrected: a cut-matching lemma on Xi alone would not fully discharge (H3), and the
+density clause is conditional on the reading question per 331/332 (the two clauses
+belong to two distinct density objects; under (S) W = 0 and the clause is vacuous at
+first order, under (D-2) W = +/- (1/4) theta_0 F with the branch gated on N3); (iv) the
+gatekeeper's independent 22-check re-derivation of the lifted-side identities (B1-B3)
+green on more general matrices than the pack, extended to the density clause: a shared
+symmetric W term {W,C0} cancels while differing densities leave the residual
+{W1-W2, C0}, generically nonzero - the algebraic content of 327 rows 11-12 and the
+precise reason avenue 1 needs its scope note; (v) no closure and no label change -
+nothing derives ass:dictionary; the named missing step stays named-missing; the ceiling
+at L3719-3721 holds (even a full derivation here would not close Problem A).
+
+Avenue ranking (gatekeeper r2, unchanged from r1; per the 2026-11-20 derivation-first
+directive): 1. avenue 2 - quasi-freeness plus zeroth-order-matching sub-lemma,
+attacking (H1) ("unresolved - the corpus absence; the gating hypothesis", 327 row 13)
+and (H2): the upstream route-(b)-side target and the gate for the whole 327 reduction;
+2. avenue 1 - cut-level identification sub-lemma, narrowest and most near-term, now
+correctly scoped to the Xi clause; 3. avenue 3 - dictionary-free response identity
+(highest value if it lands; the corpus records every available identity as invoking
+ass:dictionary, so the precise-obstruction fallback is at least as likely); 4. avenue 4
+- universal matter-sector bound, recorded and skipped (S_matter a placeholder; the only
+plausible outcome is a bound in a not-yet-named class). Gated, not dispatchable, but on
+the record: the reading question (S) - the upstream gate for the (H3) density clause and
+for (L-1), within-core/STRUCTURAL with undischarge protocol-3(a) scan debt (frontier
+gated_not_queued entry 1; 331 review-r2 L158 and 332 review-r1 L118 rank it first) - and
+route (a)'s five supplies, the upstream gate for the whole route-(b) chain per the
+dependency loop, author-held.
+
+Standing caveat: the headline is a bounded negative within a stated class and corpus,
+not a no-go; the dependency loop is an analysis of the corpus records rather than a
+corpus sentence; the 327 reduction remains a conditional sub-lemma whose (H3) density
+clause is conditional on the reading question. Evidence classes: the symbolic identities
+(r2 pack 13 checks 0 failures re-run byte-identical, selftest 6/6 controls fired 0 dead,
+r1 files byte-intact and re-running green 12/0 and 5/5; the gatekeeper's independent
+22-check re-derivation; Python 3.11.9 / sympy 1.14.0, proposal-r2 L407) are
+established; the corpus absences are established against the pinned bytes; the gate
+analysis and the dependency loop are conditional; avenue 4 is skipped per the directive.
+Every cited anchor was verified live against current bytes by the gatekeeper (appH
+L16-17, L2593, L2909-2913, L3595-3700, L3702-3735; ch17 L690-769; 327 proposal-r4 rows
+13/15/17 and DRAFT L540-580; 331 review-r2 L155-165; 332 review-r1 L27-38 and L110-124;
+frontier.yaml L217/L235/L6044). appH pin 1,820,239 B sha256(16) 360180a3619eddab. No
+manuscript edit, no payload, no splice, no compile certificate, no build; recorded by
+slug, ordinal-free; ordinal 234 stays free. Status: Problem A remains Status: OPEN /
+Priority: CRITICAL PATH for the matrix-derived label / Completion: PROGRAMME
+CONDITIONAL. Spacetime and the metric remain emergent. Milestone: none.
+
+Counters: accepted=3 (integrated: ordinal 231 / package 321-a-c2-spectral-bound,
+ordinal 232 / package 325-a-nonconstant-background-algebra-lift, ordinal 233 / package
+326-a-darboux-lift-relaxation); by-slug ACCEPTED: 327, 328, 329, 330, 331, 332, 333
+(this record); stalled_in_a_row=0. BASE=cd4bc37 (HEAD; no agent commits). Next free
+ledger ordinal 234; next proposal ID 334.

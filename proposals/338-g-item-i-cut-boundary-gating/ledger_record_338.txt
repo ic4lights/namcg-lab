@@ -1,0 +1,89 @@
+## 338-g-item-i-cut-boundary-gating - ACCEPTED AND INTEGRATED (bounded determination: G-derived Missing-step item (i) is not dispatchable within-core; consolidating conditional paragraph)
+
+Date 2026-12-31. Problem G-derived (sec:status-G), Missing-step item (i), the Presentation-A
+cut / partial M identification. BASE cd4bc37. Gatekeeper r3: bare ACCEPT | MILESTONE: none
+| FLAGS: none | PROGRESS: improving | OPEN: 0/0; review persisted verbatim at
+proposals/338-g-item-i-cut-boundary-gating/review-r3.md (14,828 B, sha256(16)
+6efff1d150ab6f77). Proposal proposal-r3.md (34,812 B, sha256(16) 2908edd8afd700cc).
+Rounds: r1 AWRR (F1 major: payload contradicts 325/326 record), r2 AWRR (F1-r2 minor:
+documentation-only), r3 bare ACCEPT. Integrated by integrator (agent a75dc3c0c22f15326,
+sonnet, 137s, 41297 tokens, 23 tool uses); build_check PASS pages=716; change left
+uncommitted for the author.
+
+Claim (bounded determination): G-derived Missing-step item (i) -- a derivation, not a
+retained dictionary, of the Presentation-A boundary cut / partial M identification under
+which the cut entropy becomes the local density eq:Sent-exp -- is not dispatchable
+within-core. It requires (a) the Presentation-A algebra construction (Problem A route-(b)
+sub-problem 1, constructed only at first order in the background gradient within the
+Darboux class by 325/326, not in general), (b) discharge of ass:emergent-op (assumed, not
+derived; its discharge is part of Problem F), (c) discharge of ass:lorentzian, or a derived
+identification. The bounded determination holds only within its stated hypotheses: the
+Presentation-A dictionary route, the current core supply list, and the (iii)/(iv) dependency
+chain. Item (i) remains OPEN; Problem G remains OPEN / CRITICAL PATH / PROGRAMME
+CONDITIONAL; no label changed.
+
+Manuscript change integrated (1 file, 3 lines added):
+
+Change (chapters/appH-microscopic-proofs.tex L10136-L10138, 1568 bytes inserted): one
+consolidating conditional paragraph anchored after the 337 paragraph (L10134) and before
+the "Relative entropy" paragraph (now L10139). The paragraph establishes the dependency
+chain, acknowledges the first-order Darboux-class construction (325/326) and states what
+remains unconstructed, and closes with the scoped status sentence "Problem G remains open
+and PROGRAMME CONDITIONAL". CRLF preserved (appH now 11,018 CRLF, +3 lines).
+
+Build verification: 3 pdflatex passes OK, bibtex 0 warnings, page count 716, overfull
+hbox max 0.25pt (pre-existing at appH L3205, none above 2pt threshold), 0 undefined
+citations/references, git diff --check clean. Encoding: pure CRLF, UTF-8 without BOM.
+Backup at scratch/integrator-backup/338-g-item-i-cut-boundary-gating/.
+
+Record carries: (i) the dependency trace: item (i) requires ass:dictionary discharged
+(Problem A), ass:emergent-op discharged (Problem F), ass:lorentzian discharged, or a
+derived cut / partial M identification; (ii) the route attribution corrected to Problem A
+route-(b) sub-problem 1 rather than route (a) outright (appH L3711-3714, L3725-3727);
+(iii) the F1 correction: the payload's algebra-supply sentence now acknowledges the
+first-order Darboux-class construction (appH L3560-3562) and states the scope limits
+(L3627-3633: not the state prepared by the background dynamics, not general non-Darboux
+backgrounds, not orders beyond the first, not the identification sub-problem); (iv) the
+F1-r2 correction: the stale-passage claim now names both deferred stale records (ch06
+L162-170 and appH L10021-10028), both flagged by 326 M3 and deferred because an edit to
+either triggers a protocol 3(c) full scan; (v) the pack 45 checks 0 failures (expanded
+from 18 with unique substrings and support-needle uniqueness checks); (vi) the compile
+certificate CERT PASS (716 pages, no new overfull hbox above 2pt); (vii) no closure and
+no label change -- item (i) stays OPEN, items (iii)/(iv) remain gated by it.
+
+Author bookkeeping (now correctly recorded twice in the package): the deferred 326-M3
+stale-record edit has two sites -- ch06 L162-170 and appH L10021-10028 -- the second
+inside the Problem G section that 338 inserts into. Whichever chain fixes it should fix
+both in one protocol-3(c) pass.
+
+Ranked open avenues after this bounded determination (gatekeeper r3): (1) most promising
+-- advance Problem A route-(b) sub-problem 1 (appH L3711-3714): a construction of the
+Presentation-A algebra beyond the first-order Darboux class, reaching the state prepared
+by the background dynamics and general non-Darboux backgrounds, would simultaneously
+weaken the ass:emergent-op and ass:lorentzian dependencies and move the (i) gate. Still
+the only route that improves (i) from inside the core. (2) Author-held route (a) --
+discharge ass:dictionary directly (Problem A completion condition). (3) Discharge
+ass:emergent-op / ass:lorentzian without a full algebra construction (Problem F-side):
+relaxes the gating hypotheses rather than the target. (4) B, C, D1, N -- independent
+critical-path items whose closure does not depend on (i).
+
+Standing caveat: the bounded determination is scope-limited and holds only within its
+stated hypotheses; route (a) being gated is not route (a) being closed; the 325/326
+first-order lift closes nothing in Problem A. Evidence classes: the dependency trace, the
+route attribution, the 325/326 scope limits and the corpus-absence records are established
+(verified live against the pinned bytes); the dispatchability determination is conditional
+on the supply list being current; the cut / partial M identification is not derived. Every
+cited anchor was verified live against current bytes by the gatekeeper (appH L13-18,
+L3550-3759, L5986-5989, L9930-10144; ch06 L115-194; ch12 L133-162; ch17 L488-517,
+L700-774; frontier gate_1_problem_A; ledger 325/326/337 entries). appH pin (pre-edit)
+1,825,906 B sha256(16) bec0a084a92cd1b5; post-338 integration adds 1,568 B. No
+status/priority/completion label changed. Spacetime and the metric remain emergent.
+Milestone: none.
+
+Counters: accepted=6 (integrated: ordinal 236 / package 338-g-item-i-cut-boundary-gating,
+ordinal 235 / package 337-g-1loop-eom-boundary-stationarity, ordinal 234 / package
+336-g-derived-stationarity-edge, ordinal 231 / package 321-a-c2-spectral-bound, ordinal
+232 / package 325-a-nonconstant-background-algebra-lift, ordinal 233 / package
+326-a-darboux-lift-relaxation); by-slug ACCEPTED: 327, 328, 329, 330, 331, 332, 333, 334,
+335; stalled_in_a_row=0. BASE=cd4bc37 (HEAD; no agent commits). Next free ledger ordinal
+237; next proposal ID 339.

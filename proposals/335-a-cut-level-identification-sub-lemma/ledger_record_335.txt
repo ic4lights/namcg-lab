@@ -1,0 +1,97 @@
+## 335-a-cut-level-identification-sub-lemma - ACCEPTED (bounded negative on avenue 1: the cut-level Xi-clause identification is not derivable from the corpus at HEAD cd4bc37)
+
+Date 2026-12-30. Problem A (ass:dictionary), route-(b) sub-problem, avenue 1 of the
+chain-4 head edge A.route-b.lifted-versus-prepared-state-identification - the
+cut-level identification sub-lemma, the next dispatch after avenue 2 (334). BASE
+cd4bc37. Gatekeeper r3: bare ACCEPT | MILESTONE: none | FLAGS: none | PROGRESS:
+improving | OPEN: 0/0; review persisted verbatim at
+proposals/335-a-cut-level-identification-sub-lemma/review-r3.md (10,830 B,
+sha256(16) 987ee3d1b98d165f). Proposal proposal-r3.md (73,690 B, sha256(16)
+a34422a3775e8382). Rounds: r1 AWRR (three major findings F1-F3), r2 AWRR (five
+minor findings F9-F13), r3 bare ACCEPT.
+
+Claim (bounded negative; per the gatekeeper disposition record by slug): avenue 1
+does NOT land as a positive cut-matching lemma. The outcome is a precise corpus-absence
+plus hypothesis-spelling obstruction, explicitly NOT a no-go: no class bounds the
+existence of the identification. The Xi clause of the 327 shared-cut hypothesis (H3) -
+that omega_prep carries the same cut dressing Xi as omega_lift - is not derivable from
+the matrix theory and corpus records. Primary component: corpus absence (the corpus does
+not construct the prepared state in the Darboux-lift class, appH L3602-3604, L3627-3628,
+L3695-3696). Secondary component: the 327 hypothesis-spelling gap (C9), where the 327
+records use lifted cut algebra in the singular while the corpus records the cut depends
+on the orbit representative (appH L3642-3643, L2289, L2292). The gatekeeper judged this
+an incompleteness in a conditional input hypothesis, NOT a prior-claim error; no M3
+trigger. Even a full derivation here would not close Problem A (ceiling appH
+L3719-3721).
+
+Record carries: (i) the 327 spelling gap (C9) as a record-level forward item - row 13,
+DRAFT L547/L551-552 and row 15 all use the lifted cut algebra / the same cut dressing
+in the singular, while appH L3642-3643, L2289 and L2292 record that the cut depends on
+the orbit representative; any future integration of the 327 DRAFT must add a
+representative (or gauge) clause; (ii) the S_h-minimiser correction (F2 from r1) - the
+corpus does supply a gauge-fixing: the S_h selection is the gauge in which the
+Faddeev-Popov operator is symmetric (appH L2445), unique at first order for square-
+integrable A and partial G (L2266), depends on A only through F (L2278), but carries
+four recorded defects (input status L2295-2296, h-dependence L2279, Lorentzian failure
+L2280, gauge copies away from the first-order minimiser untreated L2446) and buys
+canonicity ... and not constructibility (L3659-3661); r1 claim that the corpus
+supplies no gauge-fixing was wrong and is retracted; (iii) the orbit-dependence analysis
+- the lifted cut IS the joint projection of the dressing of the selected tuple (L2289),
+the cut is equivariant (Ad_U image) not invariant (L2292), and the S_h-representative
+clause would convert the secondary obstruction into a definite hypothesis or remove it,
+but is bounded by the four recorded defects; (iv) the algebraic backbone verified
+independently by the gatekeeper across three rounds: the state/cut split algebra
+(dC + Xi^T C_0 + C_0 Xi, collapse residual (Xi^T+Xi)C_0), the 327 model factor
+dC + [C_0,Xi] + {W,C_0} derived from P_e = M_e O_e (not assumed), the B5 cancellation
+residual correctly spelled +{W-W,C_0} (F9 correction in r3), and the orbit-invariance
+of the first-order Jacobian density for constant theta_0 (L3653-3655, L2241); (v) the
+pack at r3: 61 checks 0 failures, 62 perturbations 62 fired 0 dead, both byte-identical
+to r2 captures (the only script change is the unprinted F9 docstring fix), Python 3.11.9
+/ sympy 1.14.0; (vi) the five r2 corrections applied in r3: F9 sign fix (B5 docstring
+and proposal text), F10 D1-D5 qualification (D2/D5 hold, D1/D4 superseded), F11 C4b
+constant theta_0 qualifier, F12 dispatchability split (items 1-2 gated on author-held
+route-(a) supply, item 3 requires no such supply and is the most promising within-core
+relaxation), F13 ch03 prose clause; (vii) no closure and no label change - the Xi clause
+of (H3) stays unresolved, the density W clause stays gated on the reading question, the
+named missing step (327 row 17) stays named-missing, and nothing here discharges it.
+
+Avenue ranking carried forward (gatekeeper r3): 1. avenue 1 is now bounded and
+discharged on its second disjunct (a named obstruction); 2. the S_h-representative clause
+is the most promising within-core item this review surfaces - it would convert the
+secondary obstruction into a definite hypothesis or remove it, bounded by the four
+recorded defects (appH L2279, L2280, L2295-2296, L2446), and was ranked by the r1 review
+as the most promising within-core item this review surfaces; 3. a corpus or derived
+statement of the restricted lifted covariance with the density factor, replacing
+P_e = M_e O_e (327 r4 L898-900), would take C2/C3 from model-conditional to corpus-grade
+and directly answers F1; 4. avenue 3 (dictionary-free response identity) remains
+upstream-gated on route (a) and the corpus records every available identity as invoking
+ass:dictionary, so the precise-obstruction fallback is at least as likely; 5. route (a)
+supplies remain the true upstream gate for both (H1) and (H2) and for the whole route-(b)
+chain, author-held, on the record, not dispatchable within-core. Also gated, not
+dispatchable: the reading question (S), the upstream gate for the (H3) density clause,
+within-core/STRUCTURAL with undischarge protocol-3(a) scan debt.
+
+Standing caveat: the corpus-absence claims are scoped to the integrated corpus at the
+pinned HEAD, not a proof that no such record can exist; the gate analysis is an analysis
+of the corpus structure rather than a corpus sentence; route (a) being gated is not route
+(a) being closed. Evidence classes: the algebraic backbone and the corpus-absence audits
+are established (verified live against the pinned bytes and independently re-derived);
+the gate analysis and the spelling-gap measurement are conditional; the Xi clause of (H3)
+and the density W clause are unresolved. Every cited anchor was verified live against
+current bytes by the gatekeeper (appH L16-17, L2241, L2266, L2278-2280, L2289, L2292,
+L2295-2296, L2445-2446, L2593, L2902, L2909-2913, L3096, L3577, L3596-3604, L3627-3634,
+L3642-3645, L3653-3661, L3681-3684, L3695-3700, L3709-3712, L3719-3721, L3734-3735,
+L4487-4489, L4964, L5012-5013, L5094; ch17 L688-693, L705, L720-752; 327 proposal-r1
+L65, L191-197, L203-204, L301 and proposal-r4 L374-385, L470, L541-577, L897-900; 333
+proposal-r2 L188-198 and review-r2; frontier edge record). appH pin 1,820,239 B
+sha256(16) 360180a3619eddab CRLF 10981 bareLF 0. No manuscript edit, no payload, no
+splice, no compile certificate, no build; recorded by slug, ordinal-free; ordinal 234
+stays free. Status: Problem A remains Status: OPEN / Priority: CRITICAL PATH for the
+matrix-derived label / Completion: PROGRAMME CONDITIONAL. Spacetime and the metric remain
+emergent. Milestone: none.
+
+Counters: accepted=3 (integrated: ordinal 231 / package 321-a-c2-spectral-bound,
+ordinal 232 / package 325-a-nonconstant-background-algebra-lift, ordinal 233 / package
+326-a-darboux-lift-relaxation); by-slug ACCEPTED: 327, 328, 329, 330, 331, 332, 333,
+334, 335 (this record); stalled_in_a_row=0. BASE=cd4bc37 (HEAD; no agent commits).
+Next free ledger ordinal 234; next proposal ID 336.

@@ -1,0 +1,8 @@
+PRE   chapters/appH-microscopic-proofs.tex  sha1 359c2219411f38a47a99b99af3e929c70187b301  1827474 B
+SRC   r1 sha1 deebb2a079c75a025c73f22a45d17cee970433d0  4314 B (untouched);  r2 sha1 1ff7d5acd594bdfd1c4cbdc64935b87533aea49f  4561 B
+DELTA r1 -> r2: S-1  4313 -> 4474 B  (+161); S-2  4474 -> 4492 B  (+18); S-3  4492 -> 4548 B  (+56); S-4  4548 -> 4561 B  (+13)
+ANCHOR  PRE line 3702  count 1  (one-line stem count 9)
+INS   payload sha1 d22d1a1bf3b80db0ec99f7a4ba0c97eab34ec951  4643 B  CRLF=80
+POST  sha1 cc74e9944073b8fec6b2aa48bd0888b09c5d2a3d  1832117 B  (POST line of anchor 3782)
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\340-a-second-order-symbol-remainder\appH-spliced-340-r2.tex (1832117 B)
+guards: kit CLEAN with every positive control FIRED; X0,X1..X10 fired

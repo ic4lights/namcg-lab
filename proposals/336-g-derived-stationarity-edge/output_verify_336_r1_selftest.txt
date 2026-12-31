@@ -1,0 +1,13 @@
+[fired] A1: factor-2 error in the Jacobi/volume-variation identity -> targeted check A1 FAILED
+[fired] A2: claim an unprojected (non-traceless) variation preserves the volume -> targeted check A2 FAILED
+[fired] A3: claim reading A implies reading B (counterexample diag(0,1,-1)) -> targeted check A3 FAILED
+[fired] A4: claim the tube invariant-tensor space is 3-dimensional -> targeted check A4e FAILED
+[fired] B1: sign-flipped K closed form -> targeted check B1 FAILED
+[fired] B2: drop the -M/r_B^2 mass term from the flat expansion -> targeted check B2b FAILED
+[fired] B3: C1 coefficient error K = -2 pi G tau -> targeted check B3 FAILED
+[fired] B4: wrong dK/dLambda formula -(r_B/3 + M/6)/sqrt f -> targeted check B4a FAILED
+[fired] B5: C2 identity broken by a spurious K/3 term -> targeted check B5 FAILED
+[fired] C1: first law with the unprojected variation direction -> targeted check C1b FAILED
+[fired] C2: scalar-criterion rank claim broken (rank 2) -> targeted check C2-n2 FAILED
+SELFTEST: 11/11 perturbations fired.
+SELFTEST: ALL PERTURBATIONS FIRED
