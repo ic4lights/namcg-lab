@@ -675,8 +675,12 @@ def ZF_recursions(wit, K, Nser, f=None):
         L = len(Zk)
         out = []
         for j in range(L - 1):
-            a = Zk[j + 1]
+            # d_eps is a LITERAL partial derivative: for G = sum_j eps^j G_j,
+            # [eps^j] d_eps G = (j+1) G_{j+1}.  The (j+1) factor is 1 at j=0
+            # (so Z_1, Z_2, F^(1), F^(2)(0) are unaffected) but 2 at j=1, which
+            # is exactly what makes the k=3 boundary coefficient correct.
             if scalar:
+                a = (j + 1) * Zk[j + 1]
                 b = sp.Integer(0)
                 for p in range(j + 1):
                     q = j - p
@@ -684,6 +688,7 @@ def ZF_recursions(wit, K, Nser, f=None):
                         b = expand(b + diff(Zk[p] * Vs[q][mu], ys[mu]))
                 out.append(expand(a - b))
             else:
+                a = [(j + 1) * Zk[j + 1][mu] for mu in range(d)]
                 b = [sp.Integer(0)] * d
                 for p in range(j + 1):
                     q = j - p
@@ -794,8 +799,9 @@ for wit in (W2C, W2Q):
 wit = W2C
 vl = s_list(wit, 3)
 us = inverse_map_u(wit, vl, 3)
+# c_1 = [eps^1](f(G_eps) det grad G_eps) = div(f u_1) = grad(f).u_1 + f div(u_1).
 c1 = expand(diff(wit.mu, wit.ys[0]) * us[0][0] + diff(wit.mu, wit.ys[1]) * us[0][1]
-            + diff(us[0][0], wit.ys[0]) + diff(us[0][1], wit.ys[1]))
+            + wit.mu * (diff(us[0][0], wit.ys[0]) + diff(us[0][1], wit.ys[1])))
 check("D3a  c_1 = -div(mu v_1)  (342 first pullback coefficient, L3856)",
       expand(c1 + div_vec([wit.mu * wit.v1[0], wit.mu * wit.v1[1]], wit.ys)) == 0)
 Zs, Fs, Vs = ZF_recursions(wit, 2, Nser=3)
@@ -920,14 +926,22 @@ for wit, N in ((W2C, 4), (W2Q, 4), (W3, 3), (W4, 4)):
             if expand(contraction) != 0:
                 ok = False
     check(f"F1[{wit.tag}]  theta_0^{{ab}} d_a d_b s_n^mu = 0, n <= {N} (343 all-orders identity on the symbol data)", ok)
+    # 343 flux correspondence (L3901-3903): the boundary flux of the dressed
+    # derivative is X_eps^mu.n = theta_0^{mu b}n_b + eps theta_0^{ab}(d_a v_1^mu)n_b
+    # + eps^2 theta_0^{ab}(d_a h^mu)n_b + O(eps^3).  For the symbol produced by
+    # eq.(1), sigma = y + eps s_1 + eps^2 s_2 + ..., the eps^1, eps^2 flux
+    # coefficients are theta_0^{ab} d_a s_1^mu and theta_0^{ab} d_a s_2^mu.  The
+    # correspondence holds because s_1 = v_1 and s_2 = h (the A1/A2 teeth); this
+    # check states that equality in 343's flux form (it is implied by, not
+    # independent of, A1/A2).  beta is bound explicitly (the earlier draft left it free).
     s1, s2 = sl[0], sl[1]
     hf = h_formula(wit)
     ok1 = all(expand(sum(wit.theta[al][be] * diff(s1[mu], wit.ys[al]) for al in range(wit.d))
                      - sum(wit.theta[al][be] * diff(wit.v1[mu], wit.ys[al]) for al in range(wit.d))) == 0
-              for mu in range(wit.d))
+              for mu in range(wit.d) for be in range(wit.d))
     ok2 = all(expand(sum(wit.theta[al][be] * diff(s2[mu], wit.ys[al]) for al in range(wit.d))
                      - sum(wit.theta[al][be] * diff(hf[mu], wit.ys[al]) for al in range(wit.d))) == 0
-              for mu in range(wit.d))
+              for mu in range(wit.d) for be in range(wit.d))
     check(f"F2[{wit.tag}]  343 flux eps^1, eps^2 coefficients carry v_1 = s_1 and h = s_2 (L3901-3903)",
           ok1 and ok2)
 
@@ -966,16 +980,19 @@ print("-" * 78)
 th = sp.symbols("th")
 rr = sp.symbols("rr")
 ok = True
-for (m, n) in [(0, 0), (2, 0), (0, 2), (2, 2), (4, 0), (2, 4), (1, 2), (3, 1)]:
-    direct = sp.integrate(rr ** (m + n + 1) * sp.cos(th) ** m * sp.sin(th) ** n,
-                          (rr, 0, 1), (th, 0, 2 * sp.pi))
-    direct = sp.simplify(direct)
+for (m, n) in [(0, 0), (2, 0), (0, 2), (2, 2), (4, 0), (2, 4), (1, 2), (3, 1), (4, 2)]:
+    # boundary integral: oint_{unit circle} y1^m y2^n ds = int_0^{2pi} cos^m sin^n dtheta
+    dbound = sp.simplify(sp.integrate(sp.cos(th) ** m * sp.sin(th) ** n, (th, 0, 2 * sp.pi)))
+    # area integral: int_{unit disc} y1^m y2^n dA = int_0^{2pi}int_0^1 r^{m+n+1}cos^m sin^n dr dtheta
+    darea = sp.simplify(sp.integrate(rr ** (m + n + 1) * sp.cos(th) ** m * sp.sin(th) ** n,
+                                     (rr, 0, 1), (th, 0, 2 * sp.pi)))
     if m % 2 or n % 2:
-        good = (direct == 0)
+        good = (dbound == 0) and (darea == 0)
     else:
-        good = (sp.simplify(direct - circle_monomial(m, n)) == 0)
+        good = (sp.simplify(dbound - circle_monomial(m, n)) == 0) and \
+               (sp.simplify(darea - disc_monomial(m, n)) == 0)
     ok = ok and good
-check("G1a  circle monomial closed form == sympy polar integral (teeth on the helper)", ok)
+check("G1a  circle AND disc monomial closed forms == sympy polar integrals (teeth on both helpers)", ok)
 
 ok = True
 for (m, n) in [(0, 0), (2, 0), (2, 2), (4, 2), (1, 1)]:

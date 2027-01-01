@@ -1,0 +1,56 @@
+== X0  round-1 source pin ==
+PASS X0a r1 source sha1 and length match the pin  sha1 4f2841b34b384f45f426b253d6c8979c76d369cb len 5129
+PASS X0b the correction is not already applied (r1 does not contain NEW)
+
+== X1  the edit target is unique and the surgery has teeth ==
+PASS X1a OLD occurs exactly once in r1  count=1
+PASS X1b CLAUSE occurs exactly once in r1  count=1
+PASS X1c CTRL a corrupted OLD (space dropped after the comma) does not match
+
+== X2  perform the edit ==
+PASS X2a byte accounting len(post) == len(r1) - len(OLD) + len(NEW)  5129 - 213 + 172 = 5088
+PASS X2b OLD absent from post; NEW present exactly once
+PASS X2c post == r1[:i] + NEW + r1[i+len(OLD):] (independent slice recomputation)
+PASS X2d content equivalence: ws_norm(post) == ws_norm(r1 with CLAUSE deleted)  the reflow introduces no content change; the clause is the only content deletion
+PASS X2e CTRL ws_norm(post) != ws_norm(r1) (the false content is gone; detector distinguishes)
+PASS X2f CTRL the clause-restored mutant reproduces r1 content exactly (ws_norm mutant == ws_norm r1)
+
+== X3  the false clause is gone; the true statements survive ==
+PASS X3a CTRL the detector FIRES on r1 (the false clause is present there)  count=1
+PASS X3b the detector does NOT fire on r2 (FORBIDDEN absent)
+PASS X3c CTRL the detector FIRES on the clause-restored mutant (guard has teeth)
+PASS X3d the true first clause survives exactly once
+PASS X3e the payload's own R5 (the true kernel statement, D_X on gauge directions) is untouched
+PASS X3f the boundedness/scope sentence is untouched
+
+== X4  hygiene of the edited source (LF convention, matching the pinned r1 source) ==
+PASS X4a pure LF: 0 CR bytes (the kit normalizes to CRLF at splice time)
+PASS X4b no BOM
+PASS X4c ASCII only
+PASS X4d ends with the closer, no trailing newline (r1 convention)
+PASS X4e starts with \paragraph{
+PASS X4f line count unchanged: 3-line window replaced by 3-line window  101 -> 101
+PASS X4g every source line <= 80 characters (r1 file convention)  max 80
+PASS X4h no trailing whitespace on any line
+PASS X4i inline math balanced per line (allow_inline_split=False convention)
+PASS X4j no \label and no \cite
+PASS X4k display balance  8 / 8
+PASS X4l exactly one \ref{ass:dictionary} (the single pre-existing ref)
+
+== X5  right-margin discipline (the edit shortens; nothing lengthens) ==
+PASS X5a the longest inline math body is under max_inline=90  max inline body 67 B
+PASS X5b the edited window is strictly shorter than the r1 window (pure deletion + reflow)  211 -> 170
+PASS X5c no inline math body is split across lines in the window
+
+== X6  escape survival of the edit (item-144 guard, computed delta + teeth) ==
+PASS X6a backslash-command delta equals {} exactly (the clause carries no commands; the reflow adds none)  got {}
+PASS X6b CTRL an eaten backslash in the window changes the delta (detector has teeth)  corrupt delta {'\\epsilon': -1}
+
+== X7  artifact on disk ==
+PASS X7a the written file equals the computed bytes
+r1 sha1 4f2841b34b384f45f426b253d6c8979c76d369cb  5129 B  (input pin)
+r2 sha1 95fdb6c7eca3b43b782b46b027ef0101da208094  5088 B  LF=101
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\346-state-of-gaussian-action-about-x\payload_src_346_r2.tex
+
+ALL CHECKS PASS (35 checks)
+EXIT 0

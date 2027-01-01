@@ -1,0 +1,343 @@
+
+== PIN  repository pins asserted by the dispatch ==   [0.0s]
+  [PASS] size chapters/appH-microscopic-proofs.tex
+  [PASS] sha1 chapters/appH-microscopic-proofs.tex
+  [PASS] CRLF count chapters/appH-microscopic-proofs.tex
+  [PASS] no BOM chapters/appH-microscopic-proofs.tex
+  [PASS] anchor occurs exactly once
+  [PASS] anchor offset 580010
+  [PASS] anchor line 4255
+  [PASS] anchor preceded by a CRLF blank line
+  [CTRL FIRED] PIN perturbation rejected
+  [CTRL FIRED] anchor uniqueness is load-bearing (a one-byte edit destroys it)
+  [CTRL FIRED] anchor count changes when the anchor is altered
+
+== G1  cut part is a projection-valued measure (exact, every order in eps) ==   [0.0s]
+  [PASS] G1a P(R1)P(R1)=P(cap) eps=0
+  [PASS] G1a P(R1)P(R2)=P(cap) eps=0
+  [PASS] G1a P(R1)P(R3)=P(cap) eps=0
+  [PASS] G1a P(R1)P(R4)=P(cap) eps=0
+  [PASS] G1a idempotent R1 eps=0
+  [PASS] G1a self-adjoint R1 eps=0
+  [PASS] G1a complement R1 eps=0
+  [PASS] G1a P(R2)P(R1)=P(cap) eps=0
+  [PASS] G1a P(R2)P(R2)=P(cap) eps=0
+  [PASS] G1a P(R2)P(R3)=P(cap) eps=0
+  [PASS] G1a P(R2)P(R4)=P(cap) eps=0
+  [PASS] G1a idempotent R2 eps=0
+  [PASS] G1a self-adjoint R2 eps=0
+  [PASS] G1a complement R2 eps=0
+  [PASS] G1a P(R3)P(R1)=P(cap) eps=0
+  [PASS] G1a P(R3)P(R2)=P(cap) eps=0
+  [PASS] G1a P(R3)P(R3)=P(cap) eps=0
+  [PASS] G1a P(R3)P(R4)=P(cap) eps=0
+  [PASS] G1a idempotent R3 eps=0
+  [PASS] G1a self-adjoint R3 eps=0
+  [PASS] G1a complement R3 eps=0
+  [PASS] G1a P(R4)P(R1)=P(cap) eps=0
+  [PASS] G1a P(R4)P(R2)=P(cap) eps=0
+  [PASS] G1a P(R4)P(R3)=P(cap) eps=0
+  [PASS] G1a P(R4)P(R4)=P(cap) eps=0
+  [PASS] G1a idempotent R4 eps=0
+  [PASS] G1a self-adjoint R4 eps=0
+  [PASS] G1a complement R4 eps=0
+  [PASS] G1a P(empty)=0 P(R^d)=I eps=0
+  [PASS] G1a additivity on a disjoint pair eps=0
+  [PASS] G1a P(R1)P(R1)=P(cap) eps=1/10
+  [PASS] G1a P(R1)P(R2)=P(cap) eps=1/10
+  [PASS] G1a P(R1)P(R3)=P(cap) eps=1/10
+  [PASS] G1a P(R1)P(R4)=P(cap) eps=1/10
+  [PASS] G1a idempotent R1 eps=1/10
+  [PASS] G1a self-adjoint R1 eps=1/10
+  [PASS] G1a complement R1 eps=1/10
+  [PASS] G1a P(R2)P(R1)=P(cap) eps=1/10
+  [PASS] G1a P(R2)P(R2)=P(cap) eps=1/10
+  [PASS] G1a P(R2)P(R3)=P(cap) eps=1/10
+  [PASS] G1a P(R2)P(R4)=P(cap) eps=1/10
+  [PASS] G1a idempotent R2 eps=1/10
+  [PASS] G1a self-adjoint R2 eps=1/10
+  [PASS] G1a complement R2 eps=1/10
+  [PASS] G1a P(R3)P(R1)=P(cap) eps=1/10
+  [PASS] G1a P(R3)P(R2)=P(cap) eps=1/10
+  [PASS] G1a P(R3)P(R3)=P(cap) eps=1/10
+  [PASS] G1a P(R3)P(R4)=P(cap) eps=1/10
+  [PASS] G1a idempotent R3 eps=1/10
+  [PASS] G1a self-adjoint R3 eps=1/10
+  [PASS] G1a complement R3 eps=1/10
+  [PASS] G1a P(R4)P(R1)=P(cap) eps=1/10
+  [PASS] G1a P(R4)P(R2)=P(cap) eps=1/10
+  [PASS] G1a P(R4)P(R3)=P(cap) eps=1/10
+  [PASS] G1a P(R4)P(R4)=P(cap) eps=1/10
+  [PASS] G1a idempotent R4 eps=1/10
+  [PASS] G1a self-adjoint R4 eps=1/10
+  [PASS] G1a complement R4 eps=1/10
+  [PASS] G1a P(empty)=0 P(R^d)=I eps=1/10
+  [PASS] G1a additivity on a disjoint pair eps=1/10
+  [PASS] G1a P(R1)P(R1)=P(cap) eps=1/100
+  [PASS] G1a P(R1)P(R2)=P(cap) eps=1/100
+  [PASS] G1a P(R1)P(R3)=P(cap) eps=1/100
+  [PASS] G1a P(R1)P(R4)=P(cap) eps=1/100
+  [PASS] G1a idempotent R1 eps=1/100
+  [PASS] G1a self-adjoint R1 eps=1/100
+  [PASS] G1a complement R1 eps=1/100
+  [PASS] G1a P(R2)P(R1)=P(cap) eps=1/100
+  [PASS] G1a P(R2)P(R2)=P(cap) eps=1/100
+  [PASS] G1a P(R2)P(R3)=P(cap) eps=1/100
+  [PASS] G1a P(R2)P(R4)=P(cap) eps=1/100
+  [PASS] G1a idempotent R2 eps=1/100
+  [PASS] G1a self-adjoint R2 eps=1/100
+  [PASS] G1a complement R2 eps=1/100
+  [PASS] G1a P(R3)P(R1)=P(cap) eps=1/100
+  [PASS] G1a P(R3)P(R2)=P(cap) eps=1/100
+  [PASS] G1a P(R3)P(R3)=P(cap) eps=1/100
+  [PASS] G1a P(R3)P(R4)=P(cap) eps=1/100
+  [PASS] G1a idempotent R3 eps=1/100
+  [PASS] G1a self-adjoint R3 eps=1/100
+  [PASS] G1a complement R3 eps=1/100
+  [PASS] G1a P(R4)P(R1)=P(cap) eps=1/100
+  [PASS] G1a P(R4)P(R2)=P(cap) eps=1/100
+  [PASS] G1a P(R4)P(R3)=P(cap) eps=1/100
+  [PASS] G1a P(R4)P(R4)=P(cap) eps=1/100
+  [PASS] G1a idempotent R4 eps=1/100
+  [PASS] G1a self-adjoint R4 eps=1/100
+  [PASS] G1a complement R4 eps=1/100
+  [PASS] G1a P(empty)=0 P(R^d)=I eps=1/100
+  [PASS] G1a additivity on a disjoint pair eps=1/100
+  [PASS] G1a P(R1)P(R1)=P(cap) eps=1/1000
+  [PASS] G1a P(R1)P(R2)=P(cap) eps=1/1000
+  [PASS] G1a P(R1)P(R3)=P(cap) eps=1/1000
+  [PASS] G1a P(R1)P(R4)=P(cap) eps=1/1000
+  [PASS] G1a idempotent R1 eps=1/1000
+  [PASS] G1a self-adjoint R1 eps=1/1000
+  [PASS] G1a complement R1 eps=1/1000
+  [PASS] G1a P(R2)P(R1)=P(cap) eps=1/1000
+  [PASS] G1a P(R2)P(R2)=P(cap) eps=1/1000
+  [PASS] G1a P(R2)P(R3)=P(cap) eps=1/1000
+  [PASS] G1a P(R2)P(R4)=P(cap) eps=1/1000
+  [PASS] G1a idempotent R2 eps=1/1000
+  [PASS] G1a self-adjoint R2 eps=1/1000
+  [PASS] G1a complement R2 eps=1/1000
+  [PASS] G1a P(R3)P(R1)=P(cap) eps=1/1000
+  [PASS] G1a P(R3)P(R2)=P(cap) eps=1/1000
+  [PASS] G1a P(R3)P(R3)=P(cap) eps=1/1000
+  [PASS] G1a P(R3)P(R4)=P(cap) eps=1/1000
+  [PASS] G1a idempotent R3 eps=1/1000
+  [PASS] G1a self-adjoint R3 eps=1/1000
+  [PASS] G1a complement R3 eps=1/1000
+  [PASS] G1a P(R4)P(R1)=P(cap) eps=1/1000
+  [PASS] G1a P(R4)P(R2)=P(cap) eps=1/1000
+  [PASS] G1a P(R4)P(R3)=P(cap) eps=1/1000
+  [PASS] G1a P(R4)P(R4)=P(cap) eps=1/1000
+  [PASS] G1a idempotent R4 eps=1/1000
+  [PASS] G1a self-adjoint R4 eps=1/1000
+  [PASS] G1a complement R4 eps=1/1000
+  [PASS] G1a P(empty)=0 P(R^d)=I eps=1/1000
+  [PASS] G1a additivity on a disjoint pair eps=1/1000
+
+== G1b  pullback sigma_eps^{-1} is a Boolean homomorphism (set level) ==   [0.2s]
+  [PASS] G1b pullback^intersection R1,R1 eps=1/10
+  [PASS] G1b pullback^complement R1 eps=1/10
+  [PASS] G1b pullback^intersection R1,R2 eps=1/10
+  [PASS] G1b pullback^complement R1 eps=1/10
+  [PASS] G1b pullback^intersection R1,R3 eps=1/10
+  [PASS] G1b pullback^complement R1 eps=1/10
+  [PASS] G1b pullback^intersection R2,R1 eps=1/10
+  [PASS] G1b pullback^complement R2 eps=1/10
+  [PASS] G1b pullback^intersection R2,R2 eps=1/10
+  [PASS] G1b pullback^complement R2 eps=1/10
+  [PASS] G1b pullback^intersection R2,R3 eps=1/10
+  [PASS] G1b pullback^complement R2 eps=1/10
+  [PASS] G1b pullback^intersection R3,R1 eps=1/10
+  [PASS] G1b pullback^complement R3 eps=1/10
+  [PASS] G1b pullback^intersection R3,R2 eps=1/10
+  [PASS] G1b pullback^complement R3 eps=1/10
+  [PASS] G1b pullback^intersection R3,R3 eps=1/10
+  [PASS] G1b pullback^complement R3 eps=1/10
+  [PASS] G1b pullback^intersection R1,R1 eps=1/100
+  [PASS] G1b pullback^complement R1 eps=1/100
+  [PASS] G1b pullback^intersection R1,R2 eps=1/100
+  [PASS] G1b pullback^complement R1 eps=1/100
+  [PASS] G1b pullback^intersection R1,R3 eps=1/100
+  [PASS] G1b pullback^complement R1 eps=1/100
+  [PASS] G1b pullback^intersection R2,R1 eps=1/100
+  [PASS] G1b pullback^complement R2 eps=1/100
+  [PASS] G1b pullback^intersection R2,R2 eps=1/100
+  [PASS] G1b pullback^complement R2 eps=1/100
+  [PASS] G1b pullback^intersection R2,R3 eps=1/100
+  [PASS] G1b pullback^complement R2 eps=1/100
+  [PASS] G1b pullback^intersection R3,R1 eps=1/100
+  [PASS] G1b pullback^complement R3 eps=1/100
+  [PASS] G1b pullback^intersection R3,R2 eps=1/100
+  [PASS] G1b pullback^complement R3 eps=1/100
+  [PASS] G1b pullback^intersection R3,R3 eps=1/100
+  [PASS] G1b pullback^complement R3 eps=1/100
+  [PASS] G1b pullback^intersection R1,R1 eps=1/1000
+  [PASS] G1b pullback^complement R1 eps=1/1000
+  [PASS] G1b pullback^intersection R1,R2 eps=1/1000
+  [PASS] G1b pullback^complement R1 eps=1/1000
+  [PASS] G1b pullback^intersection R1,R3 eps=1/1000
+  [PASS] G1b pullback^complement R1 eps=1/1000
+  [PASS] G1b pullback^intersection R2,R1 eps=1/1000
+  [PASS] G1b pullback^complement R2 eps=1/1000
+  [PASS] G1b pullback^intersection R2,R2 eps=1/1000
+  [PASS] G1b pullback^complement R2 eps=1/1000
+  [PASS] G1b pullback^intersection R2,R3 eps=1/1000
+  [PASS] G1b pullback^complement R2 eps=1/1000
+  [PASS] G1b pullback^intersection R3,R1 eps=1/1000
+  [PASS] G1b pullback^complement R3 eps=1/1000
+  [PASS] G1b pullback^intersection R3,R2 eps=1/1000
+  [PASS] G1b pullback^complement R3 eps=1/1000
+  [PASS] G1b pullback^intersection R3,R3 eps=1/1000
+  [PASS] G1b pullback^complement R3 eps=1/1000
+
+== G1c CONTROL  non-pullback relabelling breaks multiplicativity ==   [1.8s]
+  [CTRL FIRED] G1c non-pullback relabelling is non-multiplicative
+  [PASS] G1c' genuine pullback multiplicative on the same grid
+
+== G1d CONTROL  noncommuting generators break the PVM structure ==   [1.9s]
+  [PASS] G1d [sigma_x, sigma_z] != 0
+  [CTRL FIRED] G1d product of two single-operator spectral projections is not a projection
+
+== G6  injectivity of R |-> P_eps(R): positive and negative regimes (B1) ==   [1.9s]
+  [PASS] G6.0 sigma_eps|SPEC6 is injective
+  [PASS] G6.0 region count is 2^|X|
+  [PASS] G6-POS  R |-> P_eps(R) is injective when the support exhausts X
+  [PASS] G6-POS  the map is not constant (non-vacuity)
+  [PASS] G6-POS  an explicit distinct pair has distinct images (non-vacuity)
+  [PASS] G6.0 the dropped support point has exactly one lost image
+  [CTRL FIRED] G6-POS  shrinking the support while keeping X breaks injectivity
+  [PASS] G6.0 off-support codomain points exist
+  [PASS] G6.0 the two extra points have ambient preimages
+  [PASS] G6-NEG  R |-> P_eps(R) is NOT injective when X exceeds the support
+  [PASS] G6-NEG  the colliding pair is genuinely distinct as sets
+  [PASS] G6-NEG  their difference lies entirely off the spectral support
+  [PASS] G6-NEG  the map is still not constant (non-vacuity)
+  [PASS] G6.0 the enlarged support is still injective onto Xneg
+  [CTRL FIRED] G6-NEG  enlarging the support to cover the difference restores injectivity
+         POS: |X|=16 regions=65536 images=65536
+         NEG: |X|=18 regions=262144 images=65536 collisions=196608
+         NEG sym-diff of the first colliding pair: [(Fraction(-19493, 23520), Fraction(571, 784))]
+
+== G2  momentum part: slice-tangent lift, exact CCR at every order ==   [34.0s]
+  [PASS] G2.0 Gamma_eps independent of x^s (d=3 s=2 N=3)
+  [PASS] G2.i T_a(x^s - Gamma_eps) = 0  (d=3 s=2 N=3)
+  [PASS] G2.ii [T_a,T_b] = 0  (d=3 s=2 N=3)
+  [PASS] G2.iii [z^a,Pi_b] = i delta_ab  (d=3 s=2 N=3)
+  [PASS] G2.0 Gamma_eps independent of x^s (d=4 s=0 N=4)
+  [PASS] G2.i T_a(x^s - Gamma_eps) = 0  (d=4 s=0 N=4)
+  [PASS] G2.ii [T_a,T_b] = 0  (d=4 s=0 N=4)
+  [PASS] G2.iii [z^a,Pi_b] = i delta_ab  (d=4 s=0 N=4)
+  [PASS] G2.0 Gamma_eps independent of x^s (d=4 s=3 N=2)
+  [PASS] G2.i T_a(x^s - Gamma_eps) = 0  (d=4 s=3 N=2)
+  [PASS] G2.ii [T_a,T_b] = 0  (d=4 s=3 N=2)
+  [PASS] G2.iii [z^a,Pi_b] = i delta_ab  (d=4 s=3 N=2)
+  [PASS] G2.0 Gamma_eps independent of x^s (d=2 s=1 N=5)
+  [PASS] G2.i T_a(x^s - Gamma_eps) = 0  (d=2 s=1 N=5)
+  [PASS] G2.ii [T_a,T_b] = 0  (d=2 s=1 N=5)
+  [PASS] G2.iii [z^a,Pi_b] = i delta_ab  (d=2 s=1 N=5)
+  [PASS] G2.0 Gamma_eps independent of x^s (d=5 s=2 N=3)
+  [PASS] G2.i T_a(x^s - Gamma_eps) = 0  (d=5 s=2 N=3)
+  [PASS] G2.ii [T_a,T_b] = 0  (d=5 s=2 N=3)
+  [PASS] G2.iii [z^a,Pi_b] = i delta_ab  (d=5 s=2 N=3)
+  [PASS] G2.0 Gamma_eps independent of x^s (d=3 s=0 N=1)
+  [PASS] G2.i T_a(x^s - Gamma_eps) = 0  (d=3 s=0 N=1)
+  [PASS] G2.ii [T_a,T_b] = 0  (d=3 s=0 N=1)
+  [PASS] G2.iii [z^a,Pi_b] = i delta_ab  (d=3 s=0 N=1)
+
+== G2 controls ==   [34.1s]
+  [CTRL FIRED] G2 wrong tilt sign breaks tangency
+  [PASS] G2 correct tilt sign restores tangency
+  [CTRL FIRED] G2 Gamma depending on x^s violates the slice-graph hypothesis
+
+== G3  cut/momentum defect is a boundary normal flux ==   [34.4s]
+  [PASS] G3a [M_chi, Pi_0] = i d_0 chi   (exact operator identity)
+  [PASS] G3a [M_chi, Pi_1] = i d_1 chi   (exact operator identity)
+  [PASS] G3a' density-symmetrised lift: defect still i d_0 chi
+  [PASS] G3a' density-symmetrised lift: defect still i d_1 chi
+  [CTRL FIRED] G3a' rescaled lift c*Pi gives a defect c*i d chi, not i d chi
+  [CTRL FIRED] G3a' a nonzero d chi exists for the chosen cutoff
+  [PASS] G3a'' mollified step has unit total flux for every lambda
+
+== G3b  s_1 = v_1 = theta_0 b ==   [34.8s]
+  [PASS] G3b  s_1 = 1!(theta_0 A - w) = theta_0 b = v_1
+
+== G7  defect normal data vs transport normal data (B2) ==   [34.8s]
+  [PASS] G7.0  v_1 = theta_0 b = (b_1, -b_0)
+  [PASS] G7.0  transport datum is a SCALAR, defect datum is a COVECTOR (d=2 slots)
+  [PASS] G7a  slot k=0 alone is solvable:  b = (0, -1)
+  [PASS] G7b  slot k=1 alone is solvable:  b = (+1, 0)
+  [PASS] G7c  BOTH slots simultaneously: no solution (the two data differ)
+  [CTRL FIRED] G7  the coincidence solver is not vacuously empty (each single slot solves)
+  [CTRL FIRED] G7  the two slot solutions are different backgrounds
+  [CTRL FIRED] G7  the two defect components are not proportional in th (genuine covector)
+  [CTRL FIRED] G7  the defect datum is not a scalar rescaling of the transport datum
+  [PASS] G7d  defect datum is nonzero for every th
+  [CTRL FIRED] G7  a scalar rescaling of the transport datum cannot fix the index mismatch
+
+== G8  O(eps) transport with nonconstant v_1 = theta_0 b (m3) ==   [34.8s]
+  [PASS] G8a  det D Ginv - (1 - eps div v_1) is O(eps^2)  (d=2)
+  [PASS] G8a' div v_1 is nonzero, so the Jacobian is load-bearing  (d=2)
+  [PASS] G8b  O(eps) integrand coefficient = -div(mu v_1), pointwise  (d=2)
+  [PASS] G8c  explicit face sum = Gauss  Int_{dR} mu v_1.n ds = Int div(mu v_1)  (d=2)
+  [PASS] G8d  eps-coefficient of the pulled-back integral = -Int_{dR} mu v_1.n  (d=2)
+  [PASS] G8e  the eps-coefficient is nonzero (check is not vacuous)  (d=2)
+  [PASS] G8f  box = shift-only + Jacobian term (decomposition is exact)  (d=2)
+  [PASS] G8f' the induced Jacobian is load-bearing at O(eps)  (d=2)
+  [PASS] G8f'' the shift-only part alone is nonzero  (d=2)
+         d=2  div v_1 = -c0 + c1
+         d=2  Int_{dR} mu v_1.n ds = -32*a1/15 - 16*c0/3 + 8*c1 + 8*e0/3
+  [PASS] G8a  det D Ginv - (1 - eps div v_1) is O(eps^2)  (d=3)
+  [PASS] G8a' div v_1 is nonzero, so the Jacobian is load-bearing  (d=3)
+  [PASS] G8b  O(eps) integrand coefficient = -div(mu v_1), pointwise  (d=3)
+  [PASS] G8c  explicit face sum = Gauss  Int_{dR} mu v_1.n ds = Int div(mu v_1)  (d=3)
+  [PASS] G8d  eps-coefficient of the pulled-back integral = -Int_{dR} mu v_1.n  (d=3)
+  [PASS] G8e  the eps-coefficient is nonzero (check is not vacuous)  (d=3)
+  [PASS] G8f  box = shift-only + Jacobian term (decomposition is exact)  (d=3)
+  [PASS] G8f' the induced Jacobian is load-bearing at O(eps)  (d=3)
+  [PASS] G8f'' the shift-only part alone is nonzero  (d=3)
+         d=3  div v_1 = -c0 + c1 - e1
+         d=3  Int_{dR} mu v_1.n ds = 8*a0 + 8*a1*c0/9 - 8*a1/3 - 8*c0 + 8*c1 + 16*e0/9 - 16*e1/3
+
+== G4  shared log rho_eps reproduces 345 B_1 = 0 and B_2 ==   [209.4s]
+  [PASS] G4a  log rho_eps = (eps^2/2)|grad H1|^2 + eps^3 gradH1.gradH2 + O(eps^4)
+  [PASS] G4a' the eps^2 coefficient is nonzero (check is not vacuous)
+  [PASS] G4b  B_1 = 0  (345)
+  [PASS] G4c  B_2 = -(i/2) theta_0 d_t |grad H1|^2  (345)
+  [PASS] G4c' B_2 is nonzero (check is not vacuous)
+  [CTRL FIRED] G4  using rho instead of log rho changes B at O(eps^4)
+  [PASS] G4  log rho and rho agree at O(eps^2) and O(eps^3), differ at O(eps^4)
+  [PASS] G4d  momentum shift -(i/2) d_t log rho_eps starts at eps^2
+  [PASS] G4d' its eps^2 coefficient is -(i/4) d_t |grad H1|^2
+  [PASS] G4d'' the shift is nonzero at eps^2 (check is not vacuous)
+
+== G9  truncation X_eps -> theta_0: order-consistent through eps^2 (m4) ==   [209.6s]
+  [PASS] G9.0  div X_1^mu = 0, so the full flux stays divergence-free
+  [CTRL FIRED] G9.0' the divergence test is not vacuous (a diagonal perturbation has div != 0)
+  [PASS] G9a  truncation leaves B_1 unchanged
+  [PASS] G9a  truncation leaves B_2 unchanged
+  [CTRL FIRED] G9a' the truncation DOES change B_3 (the limitation is real)
+  [PASS] G9b  B_3 from the full flux matches the independent re-derivation
+  [PASS] G9b' B_3 is nonzero (check is not vacuous)
+  [PASS] G9c  B_1 = 0 and B_2 = -(i/2) theta_0 d |grad H1|^2 with the full flux too
+
+== G5  bilinear formal adjoint of the dressed derivative (343/345) ==   [209.7s]
+  [PASS] G5a  div X = 0 for X = curl A
+  [CTRL FIRED] G5a  the divergence test is not vacuous (a shifted X has div != 0)
+  [PASS] G5b  u D(v) rho - Ddag(u) v rho = i div(u v X rho)   (pointwise)
+  [CTRL FIRED] G5  div X != 0 invalidates the stated adjoint
+  [CTRL FIRED] G5  the minus sign in front of D is load-bearing
+
+== G10  symmetrisation shift: formal adjoint under the bilinear pairing (m5) ==   [209.8s]
+  [PASS] G10a  rho^{-1/2}(-i d)rho^{1/2} = -i d - (i/2)(d log rho)   (exact)
+  [PASS] G10a' the shift -(i/2) d log rho is nonzero (check is not vacuous)
+  [PASS] G10b  <S f,g>_rho + <f,S g>_rho = -i d(rho f g):  formal adjoint is -S
+  [PASS] G10c  the plain lift leaves exactly the residual i (d rho) f g
+  [CTRL FIRED] G10  the plain lift is NOT skew for the bilinear pairing (residual != 0)
+  [CTRL FIRED] G10  the plain-lift residual is nonzero (non-vacuity of G10c)
+  [PASS] G10d  rho^{1/2}(-i d)rho^{-1/2} = S + i (d log rho)
+  [CTRL FIRED] G10d  the two conjugation directions differ (H2b is not vacuous)
+
+checks / controls run : 299
+failures              : 0
+elapsed               : 209.9s
+RESULT                : ALL CHECKS AND CONTROLS PASS

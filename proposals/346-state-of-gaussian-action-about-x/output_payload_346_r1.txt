@@ -1,0 +1,45 @@
+== kit selftest ==
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+
+== PRE pin ==
+PRE sha1 3254a1a4e25bb9b0fe9a03922bc2403126744d1b  1854298 B  -- pin OK
+anchor unique; PRE line 4152; preceded by blank line
+
+== payload ==
+INS sha1 3f9b5f721e824f4ff8249fc24f1f38ff9c68a546  5234 B  CRLF=103
+escape-survival: OK (backslash multiset identical)
+
+== payload guards + controls ==
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+
+== splice ==
+PRE   sha1 3254a1a4e25bb9b0fe9a03922bc2403126744d1b  1854298 B
+INS   sha1 3f9b5f721e824f4ff8249fc24f1f38ff9c68a546  5234 B  CRLF=103
+POST  sha1 7501a3802a6b64f01094e13ac16ba4f248acd51e  1859532 B
+anchor PRE line 4152, POST line 4255
+payload POST lines 4152-4254
+
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\346-state-of-gaussian-action-about-x\appH-spliced-346-r1.tex (1859532 B)
+GENERATE OK

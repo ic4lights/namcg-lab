@@ -1,0 +1,15 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+ca706e5fd7478bd3c3d3c29fa65512ff85fd4d38 chapters/appH-microscopic-proofs.tex (1864076 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt
+Output written: 728 pages, 5038661 bytes
+probe 'The Presentation-A algebra on nonconstant backgrounds: assembly': 1
+probe 'algebra-assembly paragraph leaves': 1
+probe 'isomorphism of Boolean algebras': 1
+probe 'unit surface density on the': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS

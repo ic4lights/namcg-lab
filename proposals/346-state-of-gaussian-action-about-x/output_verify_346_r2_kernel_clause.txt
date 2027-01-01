@@ -1,0 +1,39 @@
+verify_346_r2_kernel_clause.py -- round-2 confirmation of review-r1 Finding 1
+sympy 1.14.0
+
+== S0  star self-tests (exact) ==
+PASS S0a [y^0, f]_* = i theta_0^{01} d_1 f = i d_1 f exactly (corpus L3713)
+PASS S0b [y^1, f]_* = i theta_0^{10} d_0 f = -i d_0 f exactly
+PASS S0c [y^0, y^1]_* = i exactly
+PASS S0d associativity (f star g) star h = f star (g star h) on one triple
+
+== K1  the gauge direction T_y u (nonzero: no vacuous truth) ==
+PASS K1a (T_y u)_0 = [y^0,(y^0)^4]_* = 0 exactly
+PASS K1b (T_y u)_1 = [y^1,(y^0)^4]_* = -4i (y^0)^3 exactly (review value)  got -4*I*y0**3
+PASS K1c tooth: T_y u != 0
+
+== K2/K3/M  witness w=delta, X = y, u = (y^0)^4 ==
+PASS K2[w=delta] TRUE record: D_y (T_y u) = 0 exactly (gauge directions in ker D, appH L1365/L2358)  got [[0], [0]]
+PASS K3a[w=delta] P_y (T_y u) = (0, 24i y^0) exactly (review value)  got [[0], [24*I*y0]]
+PASS K3b[w=delta] FALSE clause refuted: P_y does NOT annihilate the gauge direction
+PASS M2[w=delta] tooth: the wrong-sign mutant (0, -24i y^0) is distinguished
+PASS M1[w=delta] tooth: D with the middle term dropped equals the weighted Laplacian at Darboux and does NOT annihilate the gauge direction (the kernel record needs the middle term)  D_nomid got [[0], [24*I*y0]]
+PASS M3[w=delta] tooth: the clause-restored claim 'P_y kills gauge directions' contradicts K3a
+
+== K2/K3/M  witness w=(3,1), X = y, u = (y^0)^4 ==
+PASS K2[w=(3,1)] TRUE record: D_y (T_y u) = 0 exactly (gauge directions in ker D, appH L1365/L2358)  got [[0], [0]]
+PASS K3a[w=(3,1)] P_y (T_y u) = (0, 24i y^0) exactly (review value)  got [[0], [24*I*y0]]
+PASS K3b[w=(3,1)] FALSE clause refuted: P_y does NOT annihilate the gauge direction
+PASS M2[w=(3,1)] tooth: the wrong-sign mutant (0, -24i y^0) is distinguished
+PASS M1[w=(3,1)] tooth: D with the middle term dropped equals the weighted Laplacian at Darboux and does NOT annihilate the gauge direction (the kernel record needs the middle term)  D_nomid got [[0], [24*I*y0]]
+PASS M3[w=(3,1)] tooth: the clause-restored claim 'P_y kills gauge directions' contradicts K3a
+
+== K4  TRUE first clause (stays): Darboux c=0 and P_y = weighted Laplacian ==
+PASS K4a c^{lk} = [y^l,y^k]_* - i theta_0^{lk} = 0 for all l,k (Darboux tuple)
+PASS K4b[w=delta] the c-term of P drops: P_full (T_y u) = P_lap (T_y u)
+PASS K4b[w=(3,1)] the c-term of P drops: P_full (T_y u) = P_lap (T_y u)
+PASS K4c the central part of [y^l,y^k]_* commutes with everything on the witness (the payload's central-part drop)
+
+== summary ==
+checks: 23 total, 23 PASS, 0 FAIL
+ALL CHECKS PASS

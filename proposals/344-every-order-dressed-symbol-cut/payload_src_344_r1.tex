@@ -1,0 +1,102 @@
+\paragraph{The dressed symbol and the dressed cut at every perturbative order
+(formal continuation; bounded).}
+The second-order dressed cut is recorded in the paragraph on the second-order cut of
+the Darboux-class lift, and the second-order dressed derivative in the paragraph on
+the second-order dressed derivative, induced density and centre. This paragraph
+continues the dressed symbol and the dressed cut to every perturbative order within
+the constant-\(\theta_0\) Darboux class. Keep the notation of the paragraph on the
+second-order symbol remainder: \(X^\mu=x^\mu+\epsilon\theta_0^{\mu\alpha}A_\alpha\),
+\(E=\exp_\star(\mathrm i\epsilon G)\), \(\sigma^\mu=E^{-1}\star X^\mu\star E\),
+\(b=A-\partial G\), \(v_1=\theta_0b\), \(v_2=h\), so that
+\(\sigma^\mu=y^\mu+\epsilon v_1^\mu+\epsilon^2v_2^\mu+O(\epsilon^3)\). Write
+\(\mathcal Dg=\mathrm i[g,G]_\star\) for the star-commutator derivation and
+\(w^\mu=(\theta_0\partial G)^\mu=\theta_0^{\mu\alpha}\partial_\alpha G\). Every
+object below is a formal power series in \(\epsilon\); no existence, convergence or
+self-adjointness is established.
+
+Conjugation gives the formal series
+\[
+  \sigma^\mu=\sum_{k\ge0}\frac{\epsilon^k}{k!}\,\mathcal D^k
+  \bigl(y^\mu+\epsilon(\theta_0A)^\mu\bigr),
+\]
+and since \(\mathcal Dy^\mu=-w^\mu\) the coefficients of
+\(\sigma^\mu=y^\mu+\sum_{n\ge1}\epsilon^ns_n^\mu\) obey the symbol formula
+\[
+  s_n^\mu=\frac{\mathcal D^{\,n-1}}{n!}\bigl(n(\theta_0A)^\mu-w^\mu\bigr),
+  \qquad n\ge1 .
+\]
+For \(n=1\) this is \(s_1=v_1=\theta_0b\), for \(n=2\) it is \(s_2=v_2=h\), the
+recorded second-order symbol, and for \(n=3\) it is \(s_3=\tfrac16\mathcal D^2(3\theta_0A-w)\);
+on polynomial symbols each \(s_n\) is a finite polynomial that retains
+all Moyal terms.
+
+Let \(R\subset\mathbb R^d\) have smooth boundary and outward normal \(n\), let
+\(R_\epsilon=\{y:\sigma_\epsilon(y)\in R\}\), and let \(I(\epsilon)=\int_{R_\epsilon}f\,dy\)
+for a fixed smooth test density \(f\), which in the cut form is \(f=\bar\phi\psi\).
+The transport velocity \(V_\epsilon=(D_y\sigma_\epsilon)^{-1}\partial_\epsilon\sigma_\epsilon\),
+expanded as \(V_\epsilon=\sum_{m\ge0}\epsilon^mV_m\), has coefficients
+\[
+  V_m=(m+1)s_{m+1}-\sum_{k=1}^{m}(D_ys_k)\,V_{m-k},
+  \qquad V_0=v_1,\quad V_1=2v_2-(v_1\cdot\nabla)v_1 .
+\]
+For a smooth \(F(\epsilon,y)\) supported in one fixed compact set for small
+\(\epsilon\), put \(Q[F](\epsilon)=\int F(\epsilon,y)\,1_R(\sigma_\epsilon(y))\,dy\) over
+\(\mathbb R^d\). The chain rule
+\[\partial_\epsilon[\eta(\sigma_\epsilon(y))]=V_\epsilon\cdot\nabla_y[\eta(\sigma_\epsilon(y))]\]
+holds for smooth \(\eta\); integration by parts and approximation of the indicator
+then give
+\[
+  \frac{d}{d\epsilon}Q[F]=Q\bigl[\partial_\epsilon F-\operatorname{div}(FV_\epsilon)\bigr] .
+\]
+Set \(F^{(0)}=f\) and iterate \(F^{(k+1)}=\partial_\epsilon F^{(k)}-\operatorname{div}(F^{(k)}V_\epsilon)\),
+and define the boundary flux vectors
+\[
+  Z_1=-fV_\epsilon,\qquad Z_{k+1}=\partial_\epsilon Z_k-(\operatorname{div}Z_k)\,V_\epsilon ,
+\]
+written \(Z_k\) because \(W_k=e^{\mathrm ik\cdot X/2}\) already denotes the Weyl
+operator of this appendix. By induction \(F^{(k)}=\operatorname{div}Z_k\) for \(k\ge1\), and
+therefore
+\[
+  [\epsilon^k]\,I(\epsilon)=\frac{1}{k!}\int_{\partial R}Z_k(0,y)\cdot n\,d\sigma ,
+  \qquad k\ge1 .
+\]
+The symbol formula, the transport recursion, the boundary recursion and the cut
+extraction together determine every coefficient of the fixed-test-function dressed
+cut without inverting \(\sigma_\epsilon\).
+
+At \(k=1,2\) this reproduces the recorded cut. The case \(k=1\) gives the
+first-order boundary transport \(-\int_{\partial R}(v_1\cdot n)\,f\,d\sigma\) of
+item (ii), and the case \(k=2\) gives \(Z_2(0)=2W\) with \(W\) the vector of the
+second-order cut paragraph, so that \([\epsilon^2]I=\int_{\partial R}W\cdot n\,d\sigma=\int_{\partial R}B_2\,d\sigma\).
+The symbol data also carry the every-order
+identity of the second-order dressed derivative paragraph,
+\[\operatorname{div}X_\epsilon^\mu=\theta_0^{\alpha\beta}\partial_\alpha\partial_\beta\sigma^\mu=0,\]
+that is \(\theta_0^{\alpha\beta}\partial_\alpha\partial_\beta s_n^\mu=0\) for every \(n\),
+the antisymmetric \(\theta_0\) against the symmetric Hessian.
+
+If the test density itself depends on the background,
+\(f_\epsilon=f_0+\epsilon f_1+\epsilon^2f_2+O(\epsilon^3)\) with common compact
+support, the first application of the transport identity term by term gives
+\[
+  [\epsilon^2]\,I(f_\epsilon)=\int_Rf_2\,dy-\int_{\partial R}f_1\,(v_1\cdot n)\,d\sigma
+  +\int_{\partial R}W[f_0]\cdot n\,d\sigma ,
+\]
+with \(W[f_0]\) the second-order cut vector at density \(f_0\). This separates the
+change of the fixed cut, the mixed change and the change of the cut; it does not
+compute the background dependence of a state. The boundary recursion and the cut
+extraction require \(\partial_\epsilon f=0\): for a background-dependent
+\(f_\epsilon\) one has \(F^{(k)}\ne\operatorname{div}Z_k\), and the displayed split
+is an order-\(\epsilon^2\) statement, not an every-order recursion.
+
+These are formal statements about the symbol of the dressed coordinate matrices and
+the spectral cut \(1_{\sigma^{-1}(R)}(J^Y)\) of the commuting tuple \(J^Y\). They
+do not extend the cut of the bare noncommuting coordinates \(X\), and they do not
+control the difference between the two operators recorded in the
+paragraph on the operator identity of the dressed coordinate. The Presentation-A algebra of Definition~\ref{def:rhoD}, the momenta, the
+state and the centre are not extended beyond first order; the order-\(\epsilon^3\)
+symbol is given only as a formal coefficient whose actual existence is not
+established; Assumption~\ref{ass:dictionary} is not derived; and the identification
+sub-problem is not addressed. This every-order formal continuation leaves
+Problem~A OPEN, CRITICAL PATH for the matrix-derived label, and its completion
+PROGRAMME CONDITIONAL.
+

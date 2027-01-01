@@ -1,0 +1,16 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+959d93ec045cfa4a1e8ab65ee827cb6933182a70 chapters/appH-microscopic-proofs.tex (1866410 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt
+Output written: 728 pages, 5041141 bytes
+probe 'Slice generators and relations': 1
+probe 'homomorphism of Boolean algebras': 1
+probe 'the defect is not the transport': 1
+probe 'carried by a finite set': 1
+probe 'paragraph leaves Problem': 3
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS

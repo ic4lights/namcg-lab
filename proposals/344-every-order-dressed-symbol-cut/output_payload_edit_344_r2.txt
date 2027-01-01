@@ -1,0 +1,52 @@
+== X0  the edit target is unique and the edit is not already applied ==
+PASS X0a r1 contains OLD exactly once  count=1
+PASS X0b r1 does not contain NEW
+PASS X0c CTRL a corrupted OLD (comma dropped in the display) does not match
+
+== X1  perform the edit ==
+PASS X1a byte accounting len(post) == len(r1) - len(OLD) + len(NEW)  6016 - 195 + 81 = 5902
+PASS X1b OLD absent from post
+PASS X1c NEW present exactly once in post
+PASS X1d post == r1[:i] + NEW + r1[i+len(OLD):] (independent slice recomputation)
+PASS X1e the two unchanged snippet lines survive immediately before the new display
+PASS X1f the trailing appositive survives immediately after the new display
+
+== X2  duplication against appH L3894-3896 is removed (control fires on r1 and on a mutant) ==
+PASS X2a appH holds the div X_eps display exactly once  b'\\[\\operatorname{div}X_\\epsilon^\\mu=\\theta_0^{\\alpha\\beta}\\partial_\\alpha\\partial_\\beta\\sigma^\\mu=0\\]'
+PASS X2b CTRL the detector FIRES on r1 (the duplicate is present there)
+PASS X2c the detector does NOT fire on r2 (the duplicate is removed)
+PASS X2d CTRL the detector FIRES on a mutant r2 with OLD restored (control has teeth)
+PASS X2e the coefficient-wise identity is present in r2
+PASS X2f the payload still names the paragraph it consumes (consume-by-reference kept)
+
+== X3  hygiene of the edited payload (pure CRLF, no BOM, closer intact) ==
+PASS X3a pure CRLF: 0 bare LF
+PASS X3b pure CRLF: 0 bare CR
+PASS X3c no BOM
+PASS X3d ASCII only
+PASS X3e ends CRLF CRLF (blank-line join preserved)
+PASS X3f starts with \paragraph{
+PASS X3g no triple CRLF
+PASS X3h no trailing whitespace on any line
+PASS X3i closer token 'formal continuation leaves' occurs exactly once
+PASS X3j no \label and no \cite
+PASS X3k display balance  9 / 9
+PASS X3l inline balance per line (allow_inline_split=False)
+PASS X3m line count drops by exactly one (two lines collapse to one)  102 -> 101
+
+== X4  the replacement is narrower (right-margin argument) ==
+PASS X4a the new display is no longer than the appH L3894 display (which compiles clean)  new 79 B vs appH 100 B
+PASS X4b the new display is shorter than the OLD display it replaces  new 79 B vs old 101 B
+PASS X4c the longest inline math body is under max_inline=90  max inline body 78 B
+PASS X4d the longest source line is no longer than in r1 (cosmetic; TeX reflows)  135 vs 135
+
+== X5  escape survival of the edit (item-144 guard, computed delta + per-command teeth) ==
+PASS X5a backslash-command delta equals the expected delta exactly  got {'\\theta': -1, '\\beta': -2, '\\alpha': -2, '\\partial': -2, '\\mu': -2, '\\epsilon': -1, '\\operatorname': -1, '\\sigma': -1, '\\qquad': 1, '\\ge': 1}
+PASS X5b CTRL the eaten-backslash corruption changes the delta (detector has teeth)  corrupt delta {'\\theta': -1, '\\beta': -2, '\\alpha': -2, '\\partial': -2, '\\mu': -2, '\\epsilon': -1, '\\operatorname': -1, '\\sigma': -1, '\\ge': 1}
+PASS X5c CTRL every one-backslash-eaten mutant of the new display is caught (7/7 teeth fire)  dead teeth: []
+
+== X6  artifact on disk ==
+PASS X6a payload_src_344_r2.tex on disk equals the computed bytes  disk sha1 731e2fd94d453231235f79f8a20f2dd2132a8af0
+
+ALL CHECKS PASS (36 checks)
+EXIT 0

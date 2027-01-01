@@ -1,0 +1,179 @@
+==============================================================================
+345 r1 verification pack: momenta/state/centre beyond first order
+==============================================================================
+PASS S0a disc monomial integrals vs scipy
+PASS S0b square monomial integrals vs scipy
+PASS S0c circle boundary integral vs scipy  exact=2*pi
+PASS S0d square boundary integral vs scipy  exact=8
+PASS S0e compose_series vs direct xreplace substitution (constant 1/2 retained)
+PASS S0e-t tooth: sp.Integer(Rational(1,2)) truncates to 0 (guard rationale)
+PASS S0e-u tooth: .subs cascade differs from xreplace (trap is real)
+PASS S0f ser_det vs direct determinant
+PASS S0g ser_log1p/ser_sqrt_series/ser_recip/ser_exp vs direct
+------------------------------------------------------------------------------
+A  SYMBOL ANCHORS  (344 closed form vs corpus records vs direct conjugation)
+------------------------------------------------------------------------------
+PASS A1[2D-C cubic]  [y^mu,G]_* = i (theta_0 dG)^mu exact (corpus L3713)
+PASS A2[2D-C cubic]  s_1 = theta_0 b = v_1 (corpus first-order symbol)
+PASS A3[2D-C cubic]  s_2 = h = i theta_0[A,G]_* - (i/2)[w,G]_* (corpus L3716)
+PASS A1[2D-Q quadratic]  [y^mu,G]_* = i (theta_0 dG)^mu exact (corpus L3713)
+PASS A2[2D-Q quadratic]  s_1 = theta_0 b = v_1 (corpus first-order symbol)
+PASS A3[2D-Q quadratic]  s_2 = h = i theta_0[A,G]_* - (i/2)[w,G]_* (corpus L3716)
+PASS A1[3D]  [y^mu,G]_* = i (theta_0 dG)^mu exact (corpus L3713)
+PASS A2[3D]  s_1 = theta_0 b = v_1 (corpus first-order symbol)
+PASS A3[3D]  s_2 = h = i theta_0[A,G]_* - (i/2)[w,G]_* (corpus L3716)
+PASS A1[4D off-default]  [y^mu,G]_* = i (theta_0 dG)^mu exact (corpus L3713)
+PASS A2[4D off-default]  s_1 = theta_0 b = v_1 (corpus first-order symbol)
+PASS A3[4D off-default]  s_2 = h = i theta_0[A,G]_* - (i/2)[w,G]_* (corpus L3716)
+PASS A4[2D-C cubic]  sigma = E^-1 * X * E direct conjugation: s_1..s_3 independent of the symbol formula
+PASS A4[2D-Q quadratic]  sigma = E^-1 * X * E direct conjugation: s_1..s_3 independent of the symbol formula
+------------------------------------------------------------------------------
+B  GRAPH-HEIGHT RECURSION  sigma^s(z, Gamma_eps) = 0
+------------------------------------------------------------------------------
+PASS B1[2D-C cubic]  H_1 = -g|_Pi, H_2 = (g d_s g - h^s)|_Pi (corpus L3742)  H1=y0**3, H2=1/2 - 5*y0**4
+PASS B1[2D-Q quadratic]  H_1 = -g|_Pi, H_2 = (g d_s g - h^s)|_Pi (corpus L3742)  H1=-y0, H2=y0
+PASS B1[3D]  H_1 = -g|_Pi, H_2 = (g d_s g - h^s)|_Pi (corpus L3742)  H1=-x0**2, H2=x0**3 + x0**2*x1 + 1/2
+PASS B1[4D off-default]  H_1 = -g|_Pi, H_2 = (g d_s g - h^s)|_Pi (corpus L3742)  H1=0, H2=1/2
+PASS B1[synthetic]  H_1 = -g|_Pi, H_2 = (g d_s g - h^s)|_Pi (corpus L3742)  H1=-y0, H2=y0**2 - y0
+PASS B3[2D-C cubic]  H_3 nonzero (new every-order data)  H_3=15*y0**5 - 11*y0/2
+PASS B3[2D-Q quadratic]  H_3 nonzero (new every-order data)  H_3=-y0
+PASS B3[3D]  H_2 nonzero (new every-order data)  H_2=x0**3 + x0**2*x1 + 1/2
+PASS B3[4D off-default]  H_2 nonzero (new every-order data)  H_2=1/2
+PASS B3[synthetic]  H_3 nonzero (new every-order data)  H_3=-y0**3 + y0**2
+PASS B4t  tooth fires: naive H_2 = -h^s|_Pi differs from the recursion (reparametrisation term g d_s g|_Pi is nonzero somewhere)
+PASS B2s[2D-C cubic]  sigma_eps(Gamma_K) = 0 mod eps^3 and [eps^4] = rho_4 nonzero (first undetermined order)  rho_4=3*y0**8 + 25*y0**6 - 21*y0**2/2
+PASS B2a[2D-C cubic]  oracle: true root of the truncated symbol exists near Gamma_3 with |t*-Gamma_3| = O(eps^4) (ratio 15.6 ~ 16)  diff(0.08)=6.16e-05 diff(0.04)=3.94e-06
+PASS B2b[2D-C cubic]  sharp residual (t*-Gamma_3) d_t sigma|_Gamma3 + eps^4 rho_4 = O(eps^5) at fine eps (ratio 32.0 ~ 32)  sharp(0.01)=3.06e-11 sharp(0.005)=9.56e-13
+PASS B2s[2D-Q quadratic]  sigma_eps(Gamma_K) = 0 mod eps^3 and [eps^4] = rho_4 nonzero (first undetermined order)  rho_4=-3*y0/2
+PASS B2a[2D-Q quadratic]  oracle: true root of the truncated symbol exists near Gamma_3 with |t*-Gamma_3| = O(eps^4) (ratio 15.4 ~ 16)  diff(0.08)=2.28e-05 diff(0.04)=1.48e-06
+PASS B2b[2D-Q quadratic]  sharp residual (t*-Gamma_3) d_t sigma|_Gamma3 + eps^4 rho_4 = O(eps^5) at fine eps (ratio 31.9 ~ 32)  sharp(0.01)=5.96e-11 sharp(0.005)=1.87e-12
+------------------------------------------------------------------------------
+C  INVERSE-MAP RECURSION  sigma_eps(G_eps) = z, two routes
+------------------------------------------------------------------------------
+PASS C1[2D-C cubic]  u_1 = -v_1, u_2 = (v_1.grad)v_1 - s_2 (corpus 342 L3853-3858)
+PASS C1[2D-Q quadratic]  u_1 = -v_1, u_2 = (v_1.grad)v_1 - s_2 (corpus 342 L3853-3858)
+PASS C1[3D]  u_1 = -v_1, u_2 = (v_1.grad)v_1 - s_2 (corpus 342 L3853-3858)
+PASS C1[4D off-default]  u_1 = -v_1, u_2 = (v_1.grad)v_1 - s_2 (corpus 342 L3853-3858)
+PASS C1[synthetic]  u_1 = -v_1, u_2 = (v_1.grad)v_1 - s_2 (corpus 342 L3853-3858)
+PASS C2[2D-C cubic]  substitution residual sigma_eps(G_eps) - z = O(eps^4) (independent xreplace route)
+PASS C2[2D-Q quadratic]  substitution residual sigma_eps(G_eps) - z = O(eps^4) (independent xreplace route)
+PASS C2[3D]  substitution residual sigma_eps(G_eps) - z = O(eps^3) (independent xreplace route)
+PASS C2[4D off-default]  substitution residual sigma_eps(G_eps) - z = O(eps^3) (independent xreplace route)
+PASS C2[synthetic]  substitution residual sigma_eps(G_eps) - z = O(eps^4) (independent xreplace route)
+PASS C3[2D-C cubic]  V-composition route: n u_n = -[eps^(n-1)] V_eps(G_eps), n = 1..3
+PASS C3[2D-Q quadratic]  V-composition route: n u_n = -[eps^(n-1)] V_eps(G_eps), n = 1..3
+PASS C3[3D]  V-composition route: n u_n = -[eps^(n-1)] V_eps(G_eps), n = 1..2
+PASS C3[4D off-default]  V-composition route: n u_n = -[eps^(n-1)] V_eps(G_eps), n = 1..2
+PASS C3[synthetic]  V-composition route: n u_n = -[eps^(n-1)] V_eps(G_eps), n = 1..3
+PASS C3x[2D-C]  explicit n=2: 2u_2 = -V_1 - J(V_0)u_1
+PASS C3x[2D-C]  explicit n=3: 3u_3 = -V_2 - J(V_1)u_1 - (1/2)Hess(V_0)(u_1,u_1) - J(V_0)u_2
+PASS C4t[2D-C]  tooth: u_2 with +s_2 differs from the recursion by 2 s_2
+------------------------------------------------------------------------------
+D  H-u REPARAMETRICISATION  (same dressed slice, two parameters)
+------------------------------------------------------------------------------
+PASS D1[2D-C cubic]  H_1 = u_1^s|_Pi; H_2 = u_2^s|_Pi - sum_(al!=s)(d_al u_1^s)|_Pi v_1^al|_Pi
+PASS D1[2D-Q quadratic]  H_1 = u_1^s|_Pi; H_2 = u_2^s|_Pi - sum_(al!=s)(d_al u_1^s)|_Pi v_1^al|_Pi
+PASS D1[3D]  H_1 = u_1^s|_Pi; H_2 = u_2^s|_Pi - sum_(al!=s)(d_al u_1^s)|_Pi v_1^al|_Pi
+PASS D1[4D off-default]  H_1 = u_1^s|_Pi; H_2 = u_2^s|_Pi - sum_(al!=s)(d_al u_1^s)|_Pi v_1^al|_Pi
+PASS D1[synthetic]  H_1 = u_1^s|_Pi; H_2 = u_2^s|_Pi - sum_(al!=s)(d_al u_1^s)|_Pi v_1^al|_Pi
+PASS D2[2D-C cubic]  composition identity H_n = sum_(m<=n) [eps^(n-m)] u_m^s(zeta,0) (Gamma_eps = u_eps^s(zeta,0)), n = 1..3
+PASS D2[2D-Q quadratic]  composition identity H_n = sum_(m<=n) [eps^(n-m)] u_m^s(zeta,0) (Gamma_eps = u_eps^s(zeta,0)), n = 1..3
+PASS D2[3D]  composition identity H_n = sum_(m<=n) [eps^(n-m)] u_m^s(zeta,0) (Gamma_eps = u_eps^s(zeta,0)), n = 1..2
+PASS D2[4D off-default]  composition identity H_n = sum_(m<=n) [eps^(n-m)] u_m^s(zeta,0) (Gamma_eps = u_eps^s(zeta,0)), n = 1..2
+PASS D2[synthetic]  composition identity H_n = sum_(m<=n) [eps^(n-m)] u_m^s(zeta,0) (Gamma_eps = u_eps^s(zeta,0)), n = 1..3
+PASS D3t  tooth fires: all-alpha contraction (s-slot NOT pinned) differs from H_2
+------------------------------------------------------------------------------
+E  INDUCED ONE-PARTICLE DENSITY  rho_eps = sqrt(1 + |grad Gamma_eps|^2)
+------------------------------------------------------------------------------
+PASS E1[2D-C cubic]  rho_eps expansion: rho_0 = 1, rho_1 = 0, rho_2 = (1/2)|grad H_1|^2, rho_3 = grad H_1 . grad H_2 (vs direct sqrt series)
+PASS E2t[2D-C cubic]  tooth: rho_1 = 0 structurally; rho_2 = (1/2)|grad H_1|^2 nonzero here (H_1 nonzero)
+PASS E1[2D-Q quadratic]  rho_eps expansion: rho_0 = 1, rho_1 = 0, rho_2 = (1/2)|grad H_1|^2, rho_3 = grad H_1 . grad H_2 (vs direct sqrt series)
+PASS E2t[2D-Q quadratic]  tooth: rho_1 = 0 structurally; rho_2 = (1/2)|grad H_1|^2 nonzero here (H_1 nonzero)
+PASS E1[3D]  rho_eps expansion: rho_0 = 1, rho_1 = 0, rho_2 = (1/2)|grad H_1|^2, rho_3 = grad H_1 . grad H_2 (vs direct sqrt series)
+PASS E2t[3D]  tooth: rho_1 = 0 structurally; rho_2 = (1/2)|grad H_1|^2 nonzero here (H_1 nonzero)
+PASS E1[4D off-default]  rho_eps expansion: rho_0 = 1, rho_1 = 0, rho_2 = (1/2)|grad H_1|^2, rho_3 = grad H_1 . grad H_2 (vs direct sqrt series)
+PASS E2t[4D off-default]  tooth: rho_1 = 0 structurally; rho_2 = (1/2)|grad H_1|^2 nonzero here (H_1 vanishes identically, so rho_2 = 0 is forced)
+PASS E1[synthetic]  rho_eps expansion: rho_0 = 1, rho_1 = 0, rho_2 = (1/2)|grad H_1|^2, rho_3 = grad H_1 . grad H_2 (vs direct sqrt series)
+PASS E2t[synthetic]  tooth: rho_1 = 0 structurally; rho_2 = (1/2)|grad H_1|^2 nonzero here (H_1 nonzero)
+------------------------------------------------------------------------------
+F  INVERSE-MAP JACOBIAN  J_eps = det grad G_eps
+------------------------------------------------------------------------------
+PASS F1[2D-C cubic]  J_1 = -div v_1 (corpus L3907: J_eps = 1 - eps div v_1 + ...)  J_1=-y1**2
+PASS F2[2D-C cubic]  J_eps two routes: ser_det vs exp(tr log(id+N)), k = 0..3
+PASS F1[2D-Q quadratic]  J_1 = -div v_1 (corpus L3907: J_eps = 1 - eps div v_1 + ...)  J_1=2 - y1
+PASS F2[2D-Q quadratic]  J_eps two routes: ser_det vs exp(tr log(id+N)), k = 0..3
+PASS F1[3D]  J_1 = -div v_1 (corpus L3907: J_eps = 1 - eps div v_1 + ...)  J_1=2*x1*x2
+PASS F2[3D]  J_eps two routes: ser_det vs exp(tr log(id+N)), k = 0..2
+PASS F1[4D off-default]  J_1 = -div v_1 (corpus L3907: J_eps = 1 - eps div v_1 + ...)  J_1=2*z1*z2 - z3**2
+PASS F2[4D off-default]  J_eps two routes: ser_det vs exp(tr log(id+N)), k = 0..2
+PASS F1[synthetic]  J_1 = -div v_1 (corpus L3907: J_eps = 1 - eps div v_1 + ...)  J_1=-y0 - y1
+PASS F2[synthetic]  J_eps two routes: ser_det vs exp(tr log(id+N)), k = 0..3
+PASS F3t teeth: J_1 = -div v_1 sign pinned (+div v_1 differs) AND diagonal-only product differs from det (off-diagonal terms real)
+------------------------------------------------------------------------------
+G  DRESSED FLUX, div X_eps = 0, DENSITY-WEIGHTED ADJOINT BULK TERMS
+------------------------------------------------------------------------------
+PASS G1[2D-C cubic]  boundary flux X_eps^mu.n reproduces the 343 corpus expansion theta_0^mubeta n_beta + eps theta_0^ab(d_a v_1^mu)n_b + eps^2 ...(d_a h^mu)n_b (two constant n-vectors; witness v_1, h from the star data, not from s_1, s_2)
+PASS G2[2D-C cubic]  div X_eps^mu = theta_0^ab d_a d_b sigma^mu = 0 coefficient-wise, n = 0..3 (antisymmetric theta against the symmetric Hessian; structural 343 record L3894 confirmed on this data)
+PASS G4a[2D-C cubic]  div v_1 = (1/2) theta_0 F, F = dA (corpus L3657, L3908)  div v_1=y1**2, (1/2)theta_0F=y1**2
+PASS G1[2D-Q quadratic]  boundary flux X_eps^mu.n reproduces the 343 corpus expansion theta_0^mubeta n_beta + eps theta_0^ab(d_a v_1^mu)n_b + eps^2 ...(d_a h^mu)n_b (two constant n-vectors; witness v_1, h from the star data, not from s_1, s_2)
+PASS G2[2D-Q quadratic]  div X_eps^mu = theta_0^ab d_a d_b sigma^mu = 0 coefficient-wise, n = 0..3 (antisymmetric theta against the symmetric Hessian; structural 343 record L3894 confirmed on this data)
+PASS G4a[2D-Q quadratic]  div v_1 = (1/2) theta_0 F, F = dA (corpus L3657, L3908)  div v_1=y1 - 2, (1/2)theta_0F=y1 - 2
+PASS G1[3D]  boundary flux X_eps^mu.n reproduces the 343 corpus expansion theta_0^mubeta n_beta + eps theta_0^ab(d_a v_1^mu)n_b + eps^2 ...(d_a h^mu)n_b (two constant n-vectors; witness v_1, h from the star data, not from s_1, s_2)
+PASS G2[3D]  div X_eps^mu = theta_0^ab d_a d_b sigma^mu = 0 coefficient-wise, n = 0..2 (antisymmetric theta against the symmetric Hessian; structural 343 record L3894 confirmed on this data)
+PASS G4a[3D]  div v_1 = (1/2) theta_0 F, F = dA (corpus L3657, L3908)  div v_1=-2*x1*x2, (1/2)theta_0F=-2*x1*x2
+PASS G1[4D off-default]  boundary flux X_eps^mu.n reproduces the 343 corpus expansion theta_0^mubeta n_beta + eps theta_0^ab(d_a v_1^mu)n_b + eps^2 ...(d_a h^mu)n_b (two constant n-vectors; witness v_1, h from the star data, not from s_1, s_2)
+PASS G2[4D off-default]  div X_eps^mu = theta_0^ab d_a d_b sigma^mu = 0 coefficient-wise, n = 0..2 (antisymmetric theta against the symmetric Hessian; structural 343 record L3894 confirmed on this data)
+PASS G4a[4D off-default]  div v_1 = (1/2) theta_0 F, F = dA (corpus L3657, L3908)  div v_1=-2*z1*z2 + z3**2, (1/2)theta_0F=-2*z1*z2 + z3**2
+PASS G1[SYN]  flux n=3 coefficient theta_0^ab(d_a s_3^mu) nonzero (new every-order data; SYN has no star data to cross-check against)
+PASS G4b-J[2D-C cubic]  bulk vs J_eps: B_1 = i theta_0^mubeta d_beta(div v_1) (corpus L3908) and B_2 explicit from j_1, j_2
+PASS G4b-graph[2D-C cubic]  bulk vs graph density: B_1 = 0 (graph density starts at eps^2, corpus L3911) and B_2 = -(i/2) theta_0^mubeta d_beta|grad H_1|^2
+PASS G6[2D-C cubic]  flat density rho = 1: bulk term identically zero
+PASS G3[2D-C cubic]  product rule sum_beta rho d_beta X^mubeta = X^mubeta d_beta rho coefficient-wise n = 0..3 for rho in {J_eps, rho_graph} (equivalent to div X_eps = 0; the bulk-term mechanism)
+PASS G4b-J[2D-Q quadratic]  bulk vs J_eps: B_1 = i theta_0^mubeta d_beta(div v_1) (corpus L3908) and B_2 explicit from j_1, j_2
+PASS G4b-graph[2D-Q quadratic]  bulk vs graph density: B_1 = 0 (graph density starts at eps^2, corpus L3911) and B_2 = -(i/2) theta_0^mubeta d_beta|grad H_1|^2
+PASS G6[2D-Q quadratic]  flat density rho = 1: bulk term identically zero
+PASS G3[2D-Q quadratic]  product rule sum_beta rho d_beta X^mubeta = X^mubeta d_beta rho coefficient-wise n = 0..3 for rho in {J_eps, rho_graph} (equivalent to div X_eps = 0; the bulk-term mechanism)
+PASS G4b-J[3D]  bulk vs J_eps: B_1 = i theta_0^mubeta d_beta(div v_1) (corpus L3908) and B_2 explicit from j_1, j_2
+PASS G4b-graph[3D]  bulk vs graph density: B_1 = 0 (graph density starts at eps^2, corpus L3911) and B_2 = -(i/2) theta_0^mubeta d_beta|grad H_1|^2
+PASS G6[3D]  flat density rho = 1: bulk term identically zero
+PASS G3[3D]  product rule sum_beta rho d_beta X^mubeta = X^mubeta d_beta rho coefficient-wise n = 0..2 for rho in {J_eps, rho_graph} (equivalent to div X_eps = 0; the bulk-term mechanism)
+PASS G4b-J[4D off-default]  bulk vs J_eps: B_1 = i theta_0^mubeta d_beta(div v_1) (corpus L3908) and B_2 explicit from j_1, j_2
+PASS G4b-graph[4D off-default]  bulk vs graph density: B_1 = 0 (graph density starts at eps^2, corpus L3911) and B_2 = -(i/2) theta_0^mubeta d_beta|grad H_1|^2
+PASS G6[4D off-default]  flat density rho = 1: bulk term identically zero
+PASS G3[4D off-default]  product rule sum_beta rho d_beta X^mubeta = X^mubeta d_beta rho coefficient-wise n = 0..2 for rho in {J_eps, rho_graph} (equivalent to div X_eps = 0; the bulk-term mechanism)
+PASS G4b-J[synthetic]  bulk vs J_eps: B_1 = i theta_0^mubeta d_beta(div v_1) (corpus L3908) and B_2 explicit from j_1, j_2
+PASS G4b-graph[synthetic]  bulk vs graph density: B_1 = 0 (graph density starts at eps^2, corpus L3911) and B_2 = -(i/2) theta_0^mubeta d_beta|grad H_1|^2
+PASS G6[synthetic]  flat density rho = 1: bulk term identically zero
+PASS G3[synthetic]  product rule sum_beta rho d_beta X^mubeta = X^mubeta d_beta rho coefficient-wise n = 0..3 for rho in {J_eps, rho_graph} (equivalent to div X_eps = 0; the bulk-term mechanism)
+PASS G4t tooth: B_1(J) = i theta_0^mubeta d_beta(div v_1) is nonzero for at least one witness (the bulk term is real data, not vacuous)
+------------------------------------------------------------------------------
+H  STATE CUT PART: 344 EXTRACTION ON KERNEL-DENSITY MODELS + FIXED-f TOOTH
+------------------------------------------------------------------------------
+PASS H1[2D-C cubic/mu=1/disc]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[2D-C cubic/mu=1/square]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[2D-C cubic/mu=1-(y0^2+y1^2)/2/disc]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[2D-C cubic/mu=1-(y0^2+y1^2)/2/square]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[2D-C cubic/mu=y0*y1^2+y0/disc]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[2D-C cubic/mu=y0*y1^2+y0/square]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[2D-Q quadratic/mu=1/disc]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[2D-Q quadratic/mu=1/square]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[2D-Q quadratic/mu=1-(y0^2+y1^2)/2/disc]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[2D-Q quadratic/mu=1-(y0^2+y1^2)/2/square]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[2D-Q quadratic/mu=y0*y1^2+y0/disc]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[2D-Q quadratic/mu=y0*y1^2+y0/square]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[synthetic/mu=1/disc]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[synthetic/mu=1/square]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[synthetic/mu=1-(y0^2+y1^2)/2/disc]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[synthetic/mu=1-(y0^2+y1^2)/2/square]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[synthetic/mu=y0*y1^2+y0/disc]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H1[synthetic/mu=y0*y1^2+y0/square]  [eps^k]I = (1/k!)oint Z_k(0).n d sigma, k=1..3 (direct pullback f(G_eps)J_eps with exact region integrals vs 344 boundary recursion)
+PASS H2[2D-C cubic/disc]  fixed-f tooth: [eps^2]I(f_0+eps f_1) - Zroute_2(f_0) = -oint f_1 v_1.n d sigma exactly (f_0 = 1, f_1 = y0): the 344 honest negative partial_eps f = 0 is quantified  corr=oint f_1 v_1.n=-pi/2
+PASS H2[2D-C cubic/square]  fixed-f tooth: [eps^2]I(f_0+eps f_1) - Zroute_2(f_0) = -oint f_1 v_1.n d sigma exactly (f_0 = 1, f_1 = y0): the 344 honest negative partial_eps f = 0 is quantified  corr=oint f_1 v_1.n=-8/3
+PASS H2[2D-Q quadratic/disc]  fixed-f tooth: [eps^2]I(f_0+eps f_1) - Zroute_2(f_0) = -oint f_1 v_1.n d sigma exactly (f_0 = 1, f_1 = y0): the 344 honest negative partial_eps f = 0 is quantified  corr=oint f_1 v_1.n=0
+PASS H2[2D-Q quadratic/square]  fixed-f tooth: [eps^2]I(f_0+eps f_1) - Zroute_2(f_0) = -oint f_1 v_1.n d sigma exactly (f_0 = 1, f_1 = y0): the 344 honest negative partial_eps f = 0 is quantified  corr=oint f_1 v_1.n=0
+PASS H2[synthetic/disc]  fixed-f tooth: [eps^2]I(f_0+eps f_1) - Zroute_2(f_0) = -oint f_1 v_1.n d sigma exactly (f_0 = 1, f_1 = y0): the 344 honest negative partial_eps f = 0 is quantified  corr=oint f_1 v_1.n=pi/4
+PASS H2[synthetic/square]  fixed-f tooth: [eps^2]I(f_0+eps f_1) - Zroute_2(f_0) = -oint f_1 v_1.n d sigma exactly (f_0 = 1, f_1 = y0): the 344 honest negative partial_eps f = 0 is quantified  corr=oint f_1 v_1.n=4/3
+PASS H2t tooth fires: the missed fixed-f term oint f_1 v_1.n d sigma is nonzero for at least one witness/region
+==============================================================================
+SUMMARY: ALL CHECKS PASS (149 checks)
+EXIT=0

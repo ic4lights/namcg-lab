@@ -1,0 +1,124 @@
+\paragraph{The dressed slice, momenta, density, flux and cut extraction at every
+perturbative order (formal continuation; bounded).}
+The dressed symbol and the dressed cut are recorded at every perturbative order in
+the paragraph on the dressed symbol and the dressed cut, within the
+constant-\(\theta_0\) Darboux class. This paragraph continues the Presentation-A
+ingredients of that class beyond first order: the dressed slice and its graph
+height, the inverse map, the induced one-particle density and the inverse-map
+Jacobian, the boundary flux and the density-weighted adjoint bulk terms, and the
+state-cut part of the extraction. Keep the notation of that paragraph:
+\(X^\mu=x^\mu+\epsilon\theta_0^{\mu\alpha}A_\alpha\),
+\(E=\exp_\star(\mathrm i\epsilon G)\),
+\(\sigma^\mu=y^\mu+\sum_{n\ge1}\epsilon^ns_n^\mu\), \(v_1=\theta_0b\),
+\(w^\mu=(\theta_0\partial G)^\mu\), \(V_\epsilon=\sum_{m\ge0}\epsilon^mV_m\),
+\(Z_1=-fV_\epsilon\),
+\(Z_{k+1}=\partial_\epsilon Z_k-(\operatorname{div}Z_k)V_\epsilon\), and
+\([\epsilon^k]I=(1/k!)\int_{\partial R}Z_k(0)\cdot n\,d\sigma\). Every object
+below is a formal power series in \(\epsilon\) with polynomial coefficients; no
+existence, convergence or self-adjointness is established.
+
+Fix a slice coordinate \(s\), write \(\Pi=\{y^s=0\}\) and
+\(z=(y^\alpha)_{\alpha\ne s}\), and put \(g=v_1^s|_\Pi\), \(h=s_2^s|_\Pi\). The
+dressed slice \(\{\sigma^s=0\}\) is a graph
+\(y^s=\Gamma_\epsilon(z)=\sum_{n\ge1}\epsilon^nH_n(z)\) with
+\[
+  H_n(z)=-\bigl[\epsilon^n\bigr]\sum_{k=1}^{n}\epsilon^k
+  s_k^s\bigl(z,\Gamma_{n-1}(z)\bigr).
+\]
+This reproduces the recorded \(H_1=-g|_\Pi\) and \(H_2=(g\,\partial_sg-h^s)|_\Pi\);
+the reparametrisation term \(g\,\partial_sg|_\Pi\) is exactly what the naive
+\(H_2=-h^s|_\Pi\) misses. At order \(K\) the truncated symbol vanishes to order
+\(K\), \(\sigma_\epsilon(\Gamma_K)=0\bmod\epsilon^K\), with first undetermined
+coefficient \(\rho_{K+1}=[\epsilon^{K+1}]\sigma_\epsilon(\Gamma_K)\ne0\). A
+two-scale numerical oracle confirms a true root \(t^\ast\) of the truncated
+symbol near \(\Gamma_K\) with
+\[
+  |t^\ast-\Gamma_K|=O(\epsilon^{K+1}),\qquad
+  (t^\ast-\Gamma_K)\,\partial_t\sigma_\epsilon|_{\Gamma_K}
+  +\epsilon^{K+1}\rho_{K+1}=O(\epsilon^{K+2}).
+\]
+
+The inverse map \(\sigma_\epsilon\circ G_\epsilon=\mathrm{id}\),
+\(G_\epsilon=y+\sum_{n\ge1}\epsilon^n u_n\), gives
+\[
+  u_n=-s_n-\sum_{k=1}^{n-1}\bigl[\epsilon^{n-k}\bigr]s_k(G_\epsilon),
+\]
+reproducing \(u_1=-v_1\) and \(u_2=(v_1\cdot\nabla)v_1-s_2\). Differentiating the
+identity gives the transport form
+\(\partial_\epsilon G_\epsilon=-V_\epsilon\circ G_\epsilon\), the composition and
+not the pointwise product with \(\partial_\epsilon G_\epsilon\), hence
+\[
+  n\,u_n=-\bigl[\epsilon^{n-1}\bigr]\bigl(V_\epsilon\circ G_\epsilon\bigr),
+\]
+with the explicit second and third orders
+\[
+  2u_2=-V_1-(\partial v_1)\,u_1,\qquad
+  3u_3=-V_2-(\partial V_1)\,u_1-\tfrac12(\operatorname{Hess}V_0)(u_1,u_1)
+  -(\partial V_0)\,u_2 .
+\]
+The same dressed slice admits the graph parametrisation
+\(\Gamma_\epsilon(z)=u_\epsilon^s(\zeta(z),0)\), where the \(s\)-slot is pinned to
+\(0\) and \(\zeta^\alpha=y^\alpha+\sum_{k\ge1}\epsilon^ks_k^\alpha(y,\Gamma_\epsilon(y))\)
+for \(\alpha\ne s\); coefficient-wise
+\[
+  H_n=\sum_{m=1}^{n}\bigl[\epsilon^{n-m}\bigr]u_m^s(\zeta,0),
+\]
+whose second order is
+\[
+  H_2=u_2^s|_\Pi+\sum_{\alpha\ne s}(\partial_\alpha u_1^s)|_\Pi\,v_1^\alpha|_\Pi .
+\]
+Contracting over all \(\alpha\) instead of \(\alpha\ne s\) adds the spurious term
+\((\partial_su_1^s)|_\Pi\,v_1^s|_\Pi\).
+
+The induced one-particle density
+\(\rho_\epsilon=(1+|\nabla\Gamma_\epsilon|^2)^{1/2}\) starts at order
+\(\epsilon^2\),
+\[
+  \rho_\epsilon=1+\tfrac{\epsilon^2}{2}|\nabla H_1|^2
+  +\epsilon^3\,\nabla H_1\cdot\nabla H_2+O(\epsilon^4),
+\]
+and the inverse-map Jacobian \(J_\epsilon=\det\nabla G_\epsilon\) obeys
+\(J_\epsilon=1-\epsilon\operatorname{div}v_1+O(\epsilon^2)\) with
+\(j_1=-\operatorname{div}v_1=-\tfrac12\theta_0F\), \(F=dA\). The boundary flux
+\(X_\epsilon^{\mu\beta}=\theta_0^{\alpha\beta}\partial_\alpha\sigma^\mu\) has
+coefficients \(\theta_0^{\alpha\beta}\partial_\alpha s_n^\mu\) that reproduce the
+recorded expansion at \(n=0,1,2\) and give the \(n=3\) coefficient; and
+\(\operatorname{div}X_\epsilon^\mu=0\) holds coefficient-wise, being the
+antisymmetric \(\theta_0\) contracted against the symmetric Hessian of
+\(\sigma^\mu\). The
+density-weighted adjoint bulk term
+\(B^\mu=-\mathrm iX_\epsilon^{\mu\beta}\partial_\beta\log\rho\) against
+\(J_\epsilon\) gives
+\[
+  B_1=\mathrm i\epsilon\,\theta_0^{\mu\beta}\partial_\beta(\operatorname{div}v_1)
+  =\tfrac{\mathrm i\epsilon}{2}\theta_0^{\mu\beta}\partial_\beta(\theta_0F),
+\]
+and against the graph density \(B_1=0\) and
+\(B_2=-\tfrac{\mathrm i}{2}\theta_0^{\mu\beta}\partial_\beta|\nabla H_1|^2\);
+against the flat density \(B\equiv0\).
+
+Finally the state-cut part of the extraction. For polynomial test densities over
+the disc and the square, the direct pullback \(\int_R(\mu\circ G_\epsilon)J_\epsilon\,dy\)
+agrees with the boundary recursion \((1/k!)\int_{\partial R}Z_k(0)\cdot n\,d\sigma\)
+at every order \(k=1,2,3\) reached; both sides are linear in the density, so the
+identity holds for every linear combination of the checked densities. For a
+background-dependent density \(f_\epsilon=f_0+\epsilon f_1\) the fixed-density
+recursion is exact at order \(\epsilon^2\) only up to the boundary term it drops:
+\[
+  [\epsilon^2]I(f_0+\epsilon f_1)=\frac{1}{2!}\int_{\partial R}Z_2(0,f_0)\cdot n\,d\sigma
+  -\int_{\partial R}f_1\,(v_1\cdot n)\,d\sigma ,
+\]
+which quantifies the recorded honest negative that the extraction requires
+\(\partial_\epsilon f=0\).
+
+These are formal statements about the symbol of the dressed coordinate matrices and
+the spectral cut \(1_{\sigma^{-1}(R)}(J^Y)\) of the commuting tuple \(J^Y\). They
+do not extend the cut of the bare noncommuting coordinates \(X\), they do not
+construct the state of the Gaussian action about \(X\), they do not extend the
+electric centre beyond first order, they do not construct the Presentation-A algebra on nonconstant
+backgrounds, and they do not address the identification sub-problem. The
+order-\(\epsilon^3\) symbol is given only as a formal coefficient whose actual
+existence is not established; Assumption~\ref{ass:dictionary} is not derived. This
+beyond-first-order data paragraph leaves Problem~A OPEN, CRITICAL PATH for the
+matrix-derived label, and its completion PROGRAMME CONDITIONAL.
+

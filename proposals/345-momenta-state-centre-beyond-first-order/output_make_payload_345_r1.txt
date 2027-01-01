@@ -1,0 +1,45 @@
+== kit selftest ==
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+
+== PRE pin ==
+PRE sha1 30f44f5f148ff222ca9ffe6156f280194557d798  1847715 B  -- pin OK
+anchor unique; PRE line 4028; preceded by blank line
+
+== payload ==
+INS sha1 f81e4002fee2e65754ad0af195210f28be06fa9f  6583 B  CRLF=124
+escape-survival: OK (backslash multiset identical)
+
+== payload guards + controls ==
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+
+== splice ==
+PRE   sha1 30f44f5f148ff222ca9ffe6156f280194557d798  1847715 B
+INS   sha1 f81e4002fee2e65754ad0af195210f28be06fa9f  6583 B  CRLF=124
+POST  sha1 3254a1a4e25bb9b0fe9a03922bc2403126744d1b  1854298 B
+anchor PRE line 4028, POST line 4152
+payload POST lines 4028-4151
+
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\345-momenta-state-centre-beyond-first-order\appH-spliced-345-r1.tex (1854298 B)
+GENERATE OK

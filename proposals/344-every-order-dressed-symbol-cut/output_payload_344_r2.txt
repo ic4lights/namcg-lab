@@ -1,0 +1,48 @@
+== kit selftest ==
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+
+== PRE pin ==
+PRE sha1 a6488e6fc6a06fc63c1ee5874bcf66b7e50eee2d  1841813 B  -- pin OK
+anchor unique; PRE line 3927; preceded by blank line
+
+== payload ==
+INS sha1 731e2fd94d453231235f79f8a20f2dd2132a8af0  5902 B  CRLF=101
+INS == source bytes (already canonical CRLF): True
+escape-survival: OK (backslash multiset identical)
+duplication guard: OK (appH L3894 display absent; coefficient-wise form present;
+                   CTRL fired on the round-1 payload)
+
+== payload guards + controls ==
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+
+== splice ==
+PRE   sha1 a6488e6fc6a06fc63c1ee5874bcf66b7e50eee2d  1841813 B
+INS   sha1 731e2fd94d453231235f79f8a20f2dd2132a8af0  5902 B  CRLF=101
+POST  sha1 30f44f5f148ff222ca9ffe6156f280194557d798  1847715 B
+anchor PRE line 3927, POST line 4028
+payload POST lines 3927-4027
+
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\344-every-order-dressed-symbol-cut\appH-spliced-344-r2.tex (1847715 B)
+GENERATE OK

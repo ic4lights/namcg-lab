@@ -3924,6 +3924,334 @@ and they close nothing in Problem~A. This second-order centre and density
 determination leaves Problem~A OPEN, CRITICAL PATH for the matrix-derived label, and
 its completion PROGRAMME CONDITIONAL.
 
+\paragraph{The dressed symbol and the dressed cut at every perturbative order
+(formal continuation; bounded).}
+The second-order dressed cut is recorded in the paragraph on the second-order cut of
+the Darboux-class lift, and the second-order dressed derivative in the paragraph on
+the second-order dressed derivative, induced density and centre. This paragraph
+continues the dressed symbol and the dressed cut to every perturbative order within
+the constant-\(\theta_0\) Darboux class. Keep the notation of the paragraph on the
+second-order symbol remainder: \(X^\mu=x^\mu+\epsilon\theta_0^{\mu\alpha}A_\alpha\),
+\(E=\exp_\star(\mathrm i\epsilon G)\), \(\sigma^\mu=E^{-1}\star X^\mu\star E\),
+\(b=A-\partial G\), \(v_1=\theta_0b\), \(v_2=h\), so that
+\(\sigma^\mu=y^\mu+\epsilon v_1^\mu+\epsilon^2v_2^\mu+O(\epsilon^3)\). Write
+\(\mathcal Dg=\mathrm i[g,G]_\star\) for the star-commutator derivation and
+\(w^\mu=(\theta_0\partial G)^\mu=\theta_0^{\mu\alpha}\partial_\alpha G\). Every
+object below is a formal power series in \(\epsilon\); no existence, convergence or
+self-adjointness is established.
+
+Conjugation gives the formal series
+\[
+  \sigma^\mu=\sum_{k\ge0}\frac{\epsilon^k}{k!}\,\mathcal D^k
+  \bigl(y^\mu+\epsilon(\theta_0A)^\mu\bigr),
+\]
+and since \(\mathcal Dy^\mu=-w^\mu\) the coefficients of
+\(\sigma^\mu=y^\mu+\sum_{n\ge1}\epsilon^ns_n^\mu\) obey the symbol formula
+\[
+  s_n^\mu=\frac{\mathcal D^{\,n-1}}{n!}\bigl(n(\theta_0A)^\mu-w^\mu\bigr),
+  \qquad n\ge1 .
+\]
+For \(n=1\) this is \(s_1=v_1=\theta_0b\), for \(n=2\) it is \(s_2=v_2=h\), the
+recorded second-order symbol, and for \(n=3\) it is \(s_3=\tfrac16\mathcal D^2(3\theta_0A-w)\);
+on polynomial symbols each \(s_n\) is a finite polynomial that retains
+all Moyal terms.
+
+Let \(R\subset\mathbb R^d\) have smooth boundary and outward normal \(n\), let
+\(R_\epsilon=\{y:\sigma_\epsilon(y)\in R\}\), and let \(I(\epsilon)=\int_{R_\epsilon}f\,dy\)
+for a fixed smooth test density \(f\), which in the cut form is \(f=\bar\phi\psi\).
+The transport velocity \(V_\epsilon=(D_y\sigma_\epsilon)^{-1}\partial_\epsilon\sigma_\epsilon\),
+expanded as \(V_\epsilon=\sum_{m\ge0}\epsilon^mV_m\), has coefficients
+\[
+  V_m=(m+1)s_{m+1}-\sum_{k=1}^{m}(D_ys_k)\,V_{m-k},
+  \qquad V_0=v_1,\quad V_1=2v_2-(v_1\cdot\nabla)v_1 .
+\]
+For a smooth \(F(\epsilon,y)\) supported in one fixed compact set for small
+\(\epsilon\), put \(Q[F](\epsilon)=\int F(\epsilon,y)\,1_R(\sigma_\epsilon(y))\,dy\) over
+\(\mathbb R^d\). The chain rule
+\[\partial_\epsilon[\eta(\sigma_\epsilon(y))]=V_\epsilon\cdot\nabla_y[\eta(\sigma_\epsilon(y))]\]
+holds for smooth \(\eta\); integration by parts and approximation of the indicator
+then give
+\[
+  \frac{d}{d\epsilon}Q[F]=Q\bigl[\partial_\epsilon F-\operatorname{div}(FV_\epsilon)\bigr] .
+\]
+Set \(F^{(0)}=f\) and iterate \(F^{(k+1)}=\partial_\epsilon F^{(k)}-\operatorname{div}(F^{(k)}V_\epsilon)\),
+and define the boundary flux vectors
+\[
+  Z_1=-fV_\epsilon,\qquad Z_{k+1}=\partial_\epsilon Z_k-(\operatorname{div}Z_k)\,V_\epsilon ,
+\]
+written \(Z_k\) because \(W_k=e^{\mathrm ik\cdot X/2}\) already denotes the Weyl
+operator of this appendix. By induction \(F^{(k)}=\operatorname{div}Z_k\) for \(k\ge1\), and
+therefore
+\[
+  [\epsilon^k]\,I(\epsilon)=\frac{1}{k!}\int_{\partial R}Z_k(0,y)\cdot n\,d\sigma ,
+  \qquad k\ge1 .
+\]
+The symbol formula, the transport recursion, the boundary recursion and the cut
+extraction together determine every coefficient of the fixed-test-function dressed
+cut without inverting \(\sigma_\epsilon\).
+
+At \(k=1,2\) this reproduces the recorded cut. The case \(k=1\) gives the
+first-order boundary transport \(-\int_{\partial R}(v_1\cdot n)\,f\,d\sigma\) of
+item (ii), and the case \(k=2\) gives \(Z_2(0)=2W\) with \(W\) the vector of the
+second-order cut paragraph, so that \([\epsilon^2]I=\int_{\partial R}W\cdot n\,d\sigma=\int_{\partial R}B_2\,d\sigma\).
+The symbol data also carry the every-order
+identity of the second-order dressed derivative paragraph,
+\[\theta_0^{\alpha\beta}\partial_\alpha\partial_\beta s_n^\mu=0,\qquad n\ge1,\]
+the antisymmetric \(\theta_0\) against the symmetric Hessian.
+
+If the test density itself depends on the background,
+\(f_\epsilon=f_0+\epsilon f_1+\epsilon^2f_2+O(\epsilon^3)\) with common compact
+support, the first application of the transport identity term by term gives
+\[
+  [\epsilon^2]\,I(f_\epsilon)=\int_Rf_2\,dy-\int_{\partial R}f_1\,(v_1\cdot n)\,d\sigma
+  +\int_{\partial R}W[f_0]\cdot n\,d\sigma ,
+\]
+with \(W[f_0]\) the second-order cut vector at density \(f_0\). This separates the
+change of the fixed cut, the mixed change and the change of the cut; it does not
+compute the background dependence of a state. The boundary recursion and the cut
+extraction require \(\partial_\epsilon f=0\): for a background-dependent
+\(f_\epsilon\) one has \(F^{(k)}\ne\operatorname{div}Z_k\), and the displayed split
+is an order-\(\epsilon^2\) statement, not an every-order recursion.
+
+These are formal statements about the symbol of the dressed coordinate matrices and
+the spectral cut \(1_{\sigma^{-1}(R)}(J^Y)\) of the commuting tuple \(J^Y\). They
+do not extend the cut of the bare noncommuting coordinates \(X\), and they do not
+control the difference between the two operators recorded in the
+paragraph on the operator identity of the dressed coordinate. The Presentation-A algebra of Definition~\ref{def:rhoD}, the momenta, the
+state and the centre are not extended beyond first order; the order-\(\epsilon^3\)
+symbol is given only as a formal coefficient whose actual existence is not
+established; Assumption~\ref{ass:dictionary} is not derived; and the identification
+sub-problem is not addressed. This every-order formal continuation leaves
+Problem~A OPEN, CRITICAL PATH for the matrix-derived label, and its completion
+PROGRAMME CONDITIONAL.
+
+\paragraph{The dressed slice, momenta, density, flux and cut extraction at every
+perturbative order (formal continuation; bounded).}
+The dressed symbol and the dressed cut are recorded at every perturbative order in
+the paragraph on the dressed symbol and the dressed cut, within the
+constant-\(\theta_0\) Darboux class. This paragraph continues the Presentation-A
+ingredients of that class beyond first order: the dressed slice and its graph
+height, the inverse map, the induced one-particle density and the inverse-map
+Jacobian, the boundary flux and the density-weighted adjoint bulk terms, and the
+state-cut part of the extraction. Keep the notation of that paragraph:
+\(X^\mu=x^\mu+\epsilon\theta_0^{\mu\alpha}A_\alpha\),
+\(E=\exp_\star(\mathrm i\epsilon G)\),
+\(\sigma^\mu=y^\mu+\sum_{n\ge1}\epsilon^ns_n^\mu\), \(v_1=\theta_0b\),
+\(w^\mu=(\theta_0\partial G)^\mu\), \(V_\epsilon=\sum_{m\ge0}\epsilon^mV_m\),
+\(Z_1=-fV_\epsilon\),
+\(Z_{k+1}=\partial_\epsilon Z_k-(\operatorname{div}Z_k)V_\epsilon\), and
+\([\epsilon^k]I=(1/k!)\int_{\partial R}Z_k(0)\cdot n\,d\sigma\). Every object
+below is a formal power series in \(\epsilon\) with polynomial coefficients; no
+existence, convergence or self-adjointness is established.
+
+Fix a slice coordinate \(s\), write \(\Pi=\{y^s=0\}\) and
+\(z=(y^\alpha)_{\alpha\ne s}\), and put \(g=v_1^s|_\Pi\), \(h=s_2^s|_\Pi\). The
+dressed slice \(\{\sigma^s=0\}\) is a graph
+\(y^s=\Gamma_\epsilon(z)=\sum_{n\ge1}\epsilon^nH_n(z)\) with
+\[
+  H_n(z)=-\bigl[\epsilon^n\bigr]\sum_{k=1}^{n}\epsilon^k
+  s_k^s\bigl(z,\Gamma_{n-1}(z)\bigr).
+\]
+This reproduces the recorded \(H_1=-g|_\Pi\) and \(H_2=(g\,\partial_sg-h^s)|_\Pi\);
+the reparametrisation term \(g\,\partial_sg|_\Pi\) is exactly what the naive
+\(H_2=-h^s|_\Pi\) misses. At order \(K\) the truncated symbol vanishes to order
+\(K\), \(\sigma_\epsilon(\Gamma_K)=0\bmod\epsilon^K\), with first undetermined
+coefficient \(\rho_{K+1}=[\epsilon^{K+1}]\sigma_\epsilon(\Gamma_K)\ne0\). A
+two-scale numerical oracle confirms a true root \(t^\ast\) of the truncated
+symbol near \(\Gamma_K\) with
+\[
+  |t^\ast-\Gamma_K|=O(\epsilon^{K+1}),\qquad
+  (t^\ast-\Gamma_K)\,\partial_t\sigma_\epsilon|_{\Gamma_K}
+  +\epsilon^{K+1}\rho_{K+1}=O(\epsilon^{K+2}).
+\]
+
+The inverse map \(\sigma_\epsilon\circ G_\epsilon=\mathrm{id}\),
+\(G_\epsilon=y+\sum_{n\ge1}\epsilon^n u_n\), gives
+\[
+  u_n=-s_n-\sum_{k=1}^{n-1}\bigl[\epsilon^{n-k}\bigr]s_k(G_\epsilon),
+\]
+reproducing \(u_1=-v_1\) and \(u_2=(v_1\cdot\nabla)v_1-s_2\). Differentiating the
+identity gives the transport form
+\(\partial_\epsilon G_\epsilon=-V_\epsilon\circ G_\epsilon\), the composition and
+not the pointwise product with \(\partial_\epsilon G_\epsilon\), hence
+\[
+  n\,u_n=-\bigl[\epsilon^{n-1}\bigr]\bigl(V_\epsilon\circ G_\epsilon\bigr),
+\]
+with the explicit second and third orders
+\[
+  2u_2=-V_1-(\partial v_1)\,u_1,\qquad
+  3u_3=-V_2-(\partial V_1)\,u_1-\tfrac12(\operatorname{Hess}V_0)(u_1,u_1)
+  -(\partial V_0)\,u_2 .
+\]
+The same dressed slice admits the graph parametrisation
+\(\Gamma_\epsilon(z)=u_\epsilon^s(\zeta(z),0)\), where the \(s\)-slot is pinned to
+\(0\) and \(\zeta^\alpha=y^\alpha+\sum_{k\ge1}\epsilon^ks_k^\alpha(y,\Gamma_\epsilon(y))\)
+for \(\alpha\ne s\); coefficient-wise
+\[
+  H_n=\sum_{m=1}^{n}\bigl[\epsilon^{n-m}\bigr]u_m^s(\zeta,0),
+\]
+whose second order is
+\[
+  H_2=u_2^s|_\Pi+\sum_{\alpha\ne s}(\partial_\alpha u_1^s)|_\Pi\,v_1^\alpha|_\Pi .
+\]
+Contracting over all \(\alpha\) instead of \(\alpha\ne s\) adds the spurious term
+\((\partial_su_1^s)|_\Pi\,v_1^s|_\Pi\).
+
+The induced one-particle density
+\(\rho_\epsilon=(1+|\nabla\Gamma_\epsilon|^2)^{1/2}\) starts at order
+\(\epsilon^2\),
+\[
+  \rho_\epsilon=1+\tfrac{\epsilon^2}{2}|\nabla H_1|^2
+  +\epsilon^3\,\nabla H_1\cdot\nabla H_2+O(\epsilon^4),
+\]
+and the inverse-map Jacobian \(J_\epsilon=\det\nabla G_\epsilon\) obeys
+\(J_\epsilon=1-\epsilon\operatorname{div}v_1+O(\epsilon^2)\) with
+\(j_1=-\operatorname{div}v_1=-\tfrac12\theta_0F\), \(F=dA\). The boundary flux
+\(X_\epsilon^{\mu\beta}=\theta_0^{\alpha\beta}\partial_\alpha\sigma^\mu\) has
+coefficients \(\theta_0^{\alpha\beta}\partial_\alpha s_n^\mu\) that reproduce the
+recorded expansion at \(n=0,1,2\) and give the \(n=3\) coefficient; and
+\(\operatorname{div}X_\epsilon^\mu=0\) holds coefficient-wise, being the
+antisymmetric \(\theta_0\) contracted against the symmetric Hessian of
+\(\sigma^\mu\). The
+density-weighted adjoint bulk term
+\(B^\mu=-\mathrm iX_\epsilon^{\mu\beta}\partial_\beta\log\rho\) against
+\(J_\epsilon\) gives
+\[
+  B_1=\mathrm i\epsilon\,\theta_0^{\mu\beta}\partial_\beta(\operatorname{div}v_1)
+  =\tfrac{\mathrm i\epsilon}{2}\theta_0^{\mu\beta}\partial_\beta(\theta_0F),
+\]
+and against the graph density \(B_1=0\) and
+\(B_2=-\tfrac{\mathrm i}{2}\theta_0^{\mu\beta}\partial_\beta|\nabla H_1|^2\);
+against the flat density \(B\equiv0\).
+
+Finally the state-cut part of the extraction. For polynomial test densities over
+the disc and the square, the direct pullback \(\int_R(\mu\circ G_\epsilon)J_\epsilon\,dy\)
+agrees with the boundary recursion \((1/k!)\int_{\partial R}Z_k(0)\cdot n\,d\sigma\)
+at every order \(k=1,2,3\) reached; both sides are linear in the density, so the
+identity holds for every linear combination of the checked densities. For a
+background-dependent density \(f_\epsilon=f_0+\epsilon f_1\) the fixed-density
+recursion is exact at order \(\epsilon^2\) only up to the boundary term it drops:
+\[
+  [\epsilon^2]I(f_0+\epsilon f_1)=\frac{1}{2!}\int_{\partial R}Z_2(0,f_0)\cdot n\,d\sigma
+  -\int_{\partial R}f_1\,(v_1\cdot n)\,d\sigma ,
+\]
+which quantifies the recorded honest negative that the extraction requires
+\(\partial_\epsilon f=0\).
+
+These are formal statements about the symbol of the dressed coordinate matrices and
+the spectral cut \(1_{\sigma^{-1}(R)}(J^Y)\) of the commuting tuple \(J^Y\). They
+do not extend the cut of the bare noncommuting coordinates \(X\), they do not
+construct the state of the Gaussian action about \(X\), they do not extend the
+electric centre beyond first order, they do not construct the Presentation-A algebra on nonconstant
+backgrounds, and they do not address the identification sub-problem. The
+order-\(\epsilon^3\) symbol is given only as a formal coefficient whose actual
+existence is not established; Assumption~\ref{ass:dictionary} is not derived. This
+beyond-first-order data paragraph leaves Problem~A OPEN, CRITICAL PATH for the
+matrix-derived label, and its completion PROGRAMME CONDITIONAL.
+
+\paragraph{The state of the Gaussian action about the dressed coordinates: the
+kernel at every order (formal continuation; bounded).}
+This paragraph continues the Presentation-A ingredients of the
+constant-\(\theta_0\) Darboux class beyond first order, supplying the state
+clause that the paragraphs on the dressed symbol, the constant-block
+restriction and the beyond-first-order momenta each left formal: the state of
+the Gaussian action about the dressed coordinates \(X\), namely its kernel
+\(Q_X\). Keep the notation of those paragraphs and of the recorded Gaussian
+kernel: \(X^\mu=x^\mu+\epsilon\theta_0^{\mu\alpha}A_\alpha\) with \(F=dA\), the
+background gauge term about \(X\) with weights \(w\) and \(\xi=1\), and \(Q_X\)
+the kernel of the Gaussian action about \(X\) with that gauge term. Write
+\(a^\mu=\theta_0^{\mu\alpha}A_\alpha\), so that the symbol of \(X^\mu\) is
+\(\sigma^\mu=y^\mu+\epsilon a^\mu\) in the Weyl calculus of the constant block
+\(x\), and \([f,g]_\star=f\star g-g\star f\) for the Moyal bracket. Every
+object below is a formal power series in \(\epsilon\) with polynomial
+coefficients; no existence, convergence, positivity or self-adjointness is
+established, and the overall kinetic sign is the recorded datum, not rederived
+here.
+
+The gauge-fixed Gaussian operator about \(X\) -- the operator \(P_X\) whose
+inverse is \(Q_X\), obtained from the recorded \(S_2\) by removing the middle
+term with the background gauge term -- has the exact form
+\[
+  P_Xa_k=\sum_lw_l\bigl([X_l,[X_l,a_k]]-2\,[c^{lk},a_l]\bigr),
+  \qquad
+  c^{lk}=[X_l,X_k]-\mathrm i\,\theta_0^{lk}\mathbf{1}.
+\]
+The central part of \([X_l,X_k]\) drops from the commutator, so \(c^{lk}\)
+carries the noncommutative defect; for a Darboux tuple \(c^{lk}=0\) and \(P_X\)
+reduces to the weighted Laplacian \(\sum_lw_l\,\mathrm{ad}^2_{X_l}\). Since
+\(X\) is linear in \(\epsilon\), \(P_X\) is a polynomial of degree two in
+\(\epsilon\), exactly:
+\[
+  c^{lk}=\mathrm i\epsilon\,(z^{lk}-z^{kl})+\epsilon^2[a^l,a^k]_\star,
+  \qquad
+  z^{lk}=(\theta_0\partial a^k)^l,
+\]
+and the sandwich identity holds exactly,
+\[
+  z^{lk}-z^{kl}=(\theta_0^{T}F\theta_0)^{lk},
+  \qquad
+  (\theta_0^{T}F\theta_0)^{lk}=\theta_0^{\mu l}F_{\mu\nu}\theta_0^{\nu k},
+\]
+pinning the transpose convention. Hence
+\(P_X=P_0+\epsilon P_1+\epsilon^2P_2\), with
+\(P_0=\sum_lw_l\,\mathrm{ad}^2_{y^l}\) and
+\[
+  (P_1\phi)_k=\sum_lw_l\bigl([y^l,[a^l,\phi_k]]_\star
+  +[a^l,[y^l,\phi_k]]_\star\bigr)
+  -2\mathrm i\sum_lw_l\,[(\theta_0^{T}F\theta_0)^{lk},\phi_l]_\star,
+\]
+\[
+  (P_2\phi)_k=\sum_lw_l\,[a^l,[a^l,\phi_k]]_\star
+  -2\sum_lw_l\,[\,[a^l,a^k]_\star,\phi_l]_\star.
+\]
+The first-order operator \(P_1\) is the Laplacian cross term plus a
+field-strength potential built from the same \(K\)-sandwich
+\(\theta_0^{T}(\cdot)\theta_0\) as the recorded selection tensor \(K_w\).
+
+On a plane wave \(e^{\mathrm i k\cdot y}\) the constant block gives
+\(\mathrm{ad}_{y^l}e^{\mathrm i k\cdot y}=p_l\,e^{\mathrm i k\cdot y}\) with
+\(p=-\theta_0k\), so \(P_0\) acts as multiplication by
+\(L(k)=\sum_lp_l^2=k^{T}K_wk\), \(K_w=\theta_0^{T}w\theta_0\), reproducing the
+recorded plane-wave data. The kernel expands as
+\(Q_X=\sum_{n\ge0}\epsilon^nQ_n\) with \(Q_0=P_0^{-1}=L^{-1}\) on plane waves
+and the state recursion
+\[
+  Q_n=-Q_0\bigl(P_1Q_{n-1}+P_2Q_{n-2}\bigr),\qquad Q_{<0}=0,
+\]
+whose first two orders are
+\[
+  Q_1=-Q_0P_1Q_0,\qquad
+  Q_2=Q_0P_1Q_0P_1Q_0-Q_0P_2Q_0,
+\]
+and \(P_XQ_X=1\) holds through the computed order. This is the all-orders
+formal state data of the Gaussian action about \(X\), generated by the two
+operator families \(P_1\) and \(P_2\).
+
+The covariance is exact at the operator level: each term of \(P_X\) intertwines
+\(\mathrm{Ad}_U\), so \(P_{UXU^*}\circ\mathrm{Ad}_U=\mathrm{Ad}_U\circ P_X\) and
+hence \(Q_{UXU^*}=\mathrm{Ad}_UQ_X\mathrm{Ad}_U^*\), the recorded covariance,
+now with a term-by-term mechanism. Finally the gauge variation of the recorded
+\(S_2\) operator \(D_X\) along the gauge direction \((T_Xu)_l=[X_l,u]\) is
+exactly
+\[
+  (D_XT_Xu)_k=\sum_lw_l\bigl([X_l,[c^{lk},u]]-[c^{lk},[X_l,u]]\bigr),
+\]
+a pure Jacobi identity with the central part dropped: it vanishes for a Darboux
+tuple and is \(O(\epsilon)\) for a dressed \(X\) with \(F\ne0\), which
+quantifies the recorded off-shell character of the Gaussian integral about a
+nonconstant background at the level of the operator data.
+
+These are formal statements about the kernel of the Gaussian action about the
+dressed coordinates \(X\). They do not construct the state prepared by the
+background dynamics, they do not extend the electric centre beyond first order,
+they do not construct the Presentation-A algebra on nonconstant backgrounds,
+they do not extend the cut of the bare noncommuting coordinates, they do not
+address the identification sub-problem, and Assumption~\ref{ass:dictionary} is
+not derived. The Lorentzian section is not treated and the positivity of
+\(P_X\) is not claimed. This state-of-the-Gaussian-action paragraph leaves
+Problem~A OPEN, CRITICAL PATH for the matrix-derived label, and its completion
+PROGRAMME CONDITIONAL.
+
 \paragraph{Missing step.}
 Either route of the Problem~A item of Section~\ref{sec:ch17-done}:
 (a)~a derivation of Assumption~\ref{ass:dictionary} from the matrix

@@ -1,0 +1,218 @@
+verify_346_r1.py -- proposal 346 state of the Gaussian action about X
+sympy 1.14.0
+
+== T0 star-product self-test ==
+PASS 2D-default-th01: T0 [y^0,f]_* = i(theta_0 df)^0
+PASS 2D-default-th01: T0 [y^1,f]_* = i(theta_0 df)^1
+PASS 2D-default-th01: T0 [y^0,y^1]_* = i theta_0^{01}
+PASS 2D-default-th01: T0 wrong-sign [y,f] control [tooth]
+PASS 2D-default-th01: T0 [f,g]_* antisymmetric
+PASS 2D-default-th01: T0 [f,g]_* = O(theta) (vanishes at theta=0)
+PASS 4D-default-th01-th23: T0 [y^0,f]_* = i(theta_0 df)^0
+PASS 4D-default-th01-th23: T0 [y^1,f]_* = i(theta_0 df)^1
+PASS 4D-default-th01-th23: T0 [y^2,f]_* = i(theta_0 df)^2
+PASS 4D-default-th01-th23: T0 [y^3,f]_* = i(theta_0 df)^3
+PASS 4D-default-th01-th23: T0 [y^0,y^1]_* = i theta_0^{01}
+PASS 4D-default-th01-th23: T0 [y^0,y^2]_* = i theta_0^{02}
+PASS 4D-default-th01-th23: T0 [y^0,y^3]_* = i theta_0^{03}
+PASS 4D-default-th01-th23: T0 [y^1,y^2]_* = i theta_0^{12}
+PASS 4D-default-th01-th23: T0 [y^1,y^3]_* = i theta_0^{13}
+PASS 4D-default-th01-th23: T0 [y^2,y^3]_* = i theta_0^{23}
+PASS 4D-default-th01-th23: T0 wrong-sign [y,f] control [tooth]
+PASS 4D-default-th01-th23: T0 [f,g]_* antisymmetric
+PASS 4D-default-th01-th23: T0 [f,g]_* = O(theta) (vanishes at theta=0)
+PASS 4D-offpairing-th03-th12: T0 [y^0,f]_* = i(theta_0 df)^0
+PASS 4D-offpairing-th03-th12: T0 [y^1,f]_* = i(theta_0 df)^1
+PASS 4D-offpairing-th03-th12: T0 [y^2,f]_* = i(theta_0 df)^2
+PASS 4D-offpairing-th03-th12: T0 [y^3,f]_* = i(theta_0 df)^3
+PASS 4D-offpairing-th03-th12: T0 [y^0,y^1]_* = i theta_0^{01}
+PASS 4D-offpairing-th03-th12: T0 [y^0,y^2]_* = i theta_0^{02}
+PASS 4D-offpairing-th03-th12: T0 [y^0,y^3]_* = i theta_0^{03}
+PASS 4D-offpairing-th03-th12: T0 [y^1,y^2]_* = i theta_0^{12}
+PASS 4D-offpairing-th03-th12: T0 [y^1,y^3]_* = i theta_0^{13}
+PASS 4D-offpairing-th03-th12: T0 [y^2,y^3]_* = i theta_0^{23}
+PASS 4D-offpairing-th03-th12: T0 wrong-sign [y,f] control [tooth]
+PASS 4D-offpairing-th03-th12: T0 [f,g]_* antisymmetric
+PASS 4D-offpairing-th03-th12: T0 [f,g]_* = O(theta) (vanishes at theta=0)
+
+== T1 exact reduction (R1) ==
+PASS 2D-default-th01: T1 D + gauge-Hessian = reduced P_X (w=delta, constant block)
+PASS 2D-default-th01: T1 wrong-sign gauge-Hessian control [tooth]
+PASS 2D-default-th01: T1 Darboux tuple c^{lk}=0 (central commutator drops)
+PASS 4D-default-th01-th23: T1 D + gauge-Hessian = reduced P_X (w=delta, constant block)
+PASS 4D-default-th01-th23: T1 wrong-sign gauge-Hessian control [tooth]
+PASS 4D-default-th01-th23: T1 Darboux tuple c^{lk}=0 (central commutator drops)
+PASS 4D-offpairing-th03-th12: T1 D + gauge-Hessian = reduced P_X (w=delta, constant block)
+PASS 4D-offpairing-th03-th12: T1 wrong-sign gauge-Hessian control [tooth]
+PASS 4D-offpairing-th03-th12: T1 Darboux tuple c^{lk}=0 (central commutator drops)
+
+== T1b trace cyclicity mechanism (random Hermitian matrices) ==
+PASS T1b Tr([X_k,a_k][X_l,a_l]) = -Tr(a_k[X_k,[X_l,a_l]]) (random Hermitian)
+PASS T1b wrong-sign cyclicity control [tooth]
+
+== T2 eps-polynomial structure (R2) ==
+PASS 2D-default-th01: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 0, P_3+=0)
+PASS 2D-default-th01: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 0)
+PASS 2D-default-th01: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 0)
+PASS 2D-default-th01: T2 explicit P_1 (cross term + field-strength potential) (profile 0)
+PASS 2D-default-th01: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 0)
+PASS 2D-default-th01: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 1, P_3+=0)
+PASS 2D-default-th01: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 1)
+PASS 2D-default-th01: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 1)
+PASS 2D-default-th01: T2 wrong-sandwich-orientation control (profile 1) [tooth]
+PASS 2D-default-th01: T2 explicit P_1 (cross term + field-strength potential) (profile 1)
+PASS 2D-default-th01: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 1)
+PASS 2D-default-th01: T2 dropped-potential P_1 control (profile 1) [tooth]
+PASS 2D-default-th01: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 2, P_3+=0)
+PASS 2D-default-th01: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 2)
+PASS 2D-default-th01: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 2)
+PASS 2D-default-th01: T2 wrong-sandwich-orientation control (profile 2) [tooth]
+PASS 2D-default-th01: T2 explicit P_1 (cross term + field-strength potential) (profile 2)
+PASS 2D-default-th01: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 2)
+PASS 2D-default-th01: T2 dropped-potential P_1 control (profile 2) [tooth]
+PASS 2D-default-th01: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 3, P_3+=0)
+PASS 2D-default-th01: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 3)
+PASS 2D-default-th01: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 3)
+PASS 2D-default-th01: T2 wrong-sandwich-orientation control (profile 3) [tooth]
+PASS 2D-default-th01: T2 explicit P_1 (cross term + field-strength potential) (profile 3)
+PASS 2D-default-th01: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 3)
+PASS 2D-default-th01: T2 dropped-potential P_1 control (profile 3) [tooth]
+PASS 2D-default-th01: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 4, P_3+=0)
+PASS 2D-default-th01: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 4)
+PASS 2D-default-th01: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 4)
+PASS 2D-default-th01: T2 wrong-sandwich-orientation control (profile 4) [tooth]
+PASS 2D-default-th01: T2 explicit P_1 (cross term + field-strength potential) (profile 4)
+PASS 2D-default-th01: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 4)
+PASS 2D-default-th01: T2 dropped-potential P_1 control (profile 4) [tooth]
+PASS 4D-default-th01-th23: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 0, P_3+=0)
+PASS 4D-default-th01-th23: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 0)
+PASS 4D-default-th01-th23: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 0)
+PASS 4D-default-th01-th23: T2 wrong-sandwich-orientation control (profile 0) [tooth]
+PASS 4D-default-th01-th23: T2 explicit P_1 (cross term + field-strength potential) (profile 0)
+PASS 4D-default-th01-th23: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 0)
+PASS 4D-default-th01-th23: T2 dropped-potential P_1 control (profile 0) [tooth]
+PASS 4D-default-th01-th23: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 1, P_3+=0)
+PASS 4D-default-th01-th23: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 1)
+PASS 4D-default-th01-th23: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 1)
+PASS 4D-default-th01-th23: T2 wrong-sandwich-orientation control (profile 1) [tooth]
+PASS 4D-default-th01-th23: T2 explicit P_1 (cross term + field-strength potential) (profile 1)
+PASS 4D-default-th01-th23: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 1)
+PASS 4D-default-th01-th23: T2 dropped-potential P_1 control (profile 1) [tooth]
+PASS 4D-default-th01-th23: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 2, P_3+=0)
+PASS 4D-default-th01-th23: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 2)
+PASS 4D-default-th01-th23: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 2)
+PASS 4D-default-th01-th23: T2 wrong-sandwich-orientation control (profile 2) [tooth]
+PASS 4D-default-th01-th23: T2 explicit P_1 (cross term + field-strength potential) (profile 2)
+PASS 4D-default-th01-th23: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 2)
+PASS 4D-default-th01-th23: T2 dropped-potential P_1 control (profile 2) [tooth]
+PASS 4D-default-th01-th23: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 3, P_3+=0)
+PASS 4D-default-th01-th23: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 3)
+PASS 4D-default-th01-th23: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 3)
+PASS 4D-default-th01-th23: T2 wrong-sandwich-orientation control (profile 3) [tooth]
+PASS 4D-default-th01-th23: T2 explicit P_1 (cross term + field-strength potential) (profile 3)
+PASS 4D-default-th01-th23: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 3)
+PASS 4D-default-th01-th23: T2 dropped-potential P_1 control (profile 3) [tooth]
+PASS 4D-default-th01-th23: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 4, P_3+=0)
+PASS 4D-default-th01-th23: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 4)
+PASS 4D-default-th01-th23: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 4)
+PASS 4D-default-th01-th23: T2 wrong-sandwich-orientation control (profile 4) [tooth]
+PASS 4D-default-th01-th23: T2 explicit P_1 (cross term + field-strength potential) (profile 4)
+PASS 4D-default-th01-th23: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 4)
+PASS 4D-default-th01-th23: T2 dropped-potential P_1 control (profile 4) [tooth]
+PASS 4D-offpairing-th03-th12: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 0, P_3+=0)
+PASS 4D-offpairing-th03-th12: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 0)
+PASS 4D-offpairing-th03-th12: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 0)
+PASS 4D-offpairing-th03-th12: T2 wrong-sandwich-orientation control (profile 0) [tooth]
+PASS 4D-offpairing-th03-th12: T2 explicit P_1 (cross term + field-strength potential) (profile 0)
+PASS 4D-offpairing-th03-th12: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 0)
+PASS 4D-offpairing-th03-th12: T2 dropped-potential P_1 control (profile 0) [tooth]
+PASS 4D-offpairing-th03-th12: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 1, P_3+=0)
+PASS 4D-offpairing-th03-th12: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 1)
+PASS 4D-offpairing-th03-th12: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 1)
+PASS 4D-offpairing-th03-th12: T2 wrong-sandwich-orientation control (profile 1) [tooth]
+PASS 4D-offpairing-th03-th12: T2 explicit P_1 (cross term + field-strength potential) (profile 1)
+PASS 4D-offpairing-th03-th12: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 1)
+PASS 4D-offpairing-th03-th12: T2 dropped-potential P_1 control (profile 1) [tooth]
+PASS 4D-offpairing-th03-th12: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 2, P_3+=0)
+PASS 4D-offpairing-th03-th12: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 2)
+PASS 4D-offpairing-th03-th12: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 2)
+PASS 4D-offpairing-th03-th12: T2 wrong-sandwich-orientation control (profile 2) [tooth]
+PASS 4D-offpairing-th03-th12: T2 explicit P_1 (cross term + field-strength potential) (profile 2)
+PASS 4D-offpairing-th03-th12: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 2)
+PASS 4D-offpairing-th03-th12: T2 dropped-potential P_1 control (profile 2) [tooth]
+PASS 4D-offpairing-th03-th12: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 3, P_3+=0)
+PASS 4D-offpairing-th03-th12: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 3)
+PASS 4D-offpairing-th03-th12: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 3)
+PASS 4D-offpairing-th03-th12: T2 wrong-sandwich-orientation control (profile 3) [tooth]
+PASS 4D-offpairing-th03-th12: T2 explicit P_1 (cross term + field-strength potential) (profile 3)
+PASS 4D-offpairing-th03-th12: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 3)
+PASS 4D-offpairing-th03-th12: T2 dropped-potential P_1 control (profile 3) [tooth]
+PASS 4D-offpairing-th03-th12: T2 P_X = P_0+eps P_1+eps^2 P_2 (profile 4, P_3+=0)
+PASS 4D-offpairing-th03-th12: T2 c^{lk} = i eps(z^{lk}-z^{kl}) + eps^2[a^l,a^k]_* (profile 4)
+PASS 4D-offpairing-th03-th12: T2 sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (profile 4)
+PASS 4D-offpairing-th03-th12: T2 wrong-sandwich-orientation control (profile 4) [tooth]
+PASS 4D-offpairing-th03-th12: T2 explicit P_1 (cross term + field-strength potential) (profile 4)
+PASS 4D-offpairing-th03-th12: T2 explicit P_2 (Laplacian-in-a + [a,a]_* potential) (profile 4)
+PASS 4D-offpairing-th03-th12: T2 dropped-potential P_1 control (profile 4) [tooth]
+
+== T3 plane-wave data + state recursion (R3) ==
+PASS 2D-default-th01: T3 ad_{y^l} e^{ik.y} = p_l e^{ik.y}, p=-theta_0 k
+PASS 2D-default-th01: T3 L(k)=sum p_l^2 = k^T K_w k (K_w=theta_0^T theta_0)
+PASS 2D-default-th01: T3 P_0 e^{ik.y} = L(k) e^{ik.y}
+PASS 2D-default-th01: T3 wrong-sign p control [tooth]
+PASS 4D-default-th01-th23: T3 ad_{y^l} e^{ik.y} = p_l e^{ik.y}, p=-theta_0 k
+PASS 4D-default-th01-th23: T3 L(k)=sum p_l^2 = k^T K_w k (K_w=theta_0^T theta_0)
+PASS 4D-default-th01-th23: T3 P_0 e^{ik.y} = L(k) e^{ik.y}
+PASS 4D-default-th01-th23: T3 wrong-sign p control [tooth]
+PASS 4D-offpairing-th03-th12: T3 ad_{y^l} e^{ik.y} = p_l e^{ik.y}, p=-theta_0 k
+PASS 4D-offpairing-th03-th12: T3 L(k)=sum p_l^2 = k^T K_w k (K_w=theta_0^T theta_0)
+PASS 4D-offpairing-th03-th12: T3 P_0 e^{ik.y} = L(k) e^{ik.y}
+PASS 4D-offpairing-th03-th12: T3 wrong-sign p control [tooth]
+
+== T3b state recursion eps-collection (concrete matrices) ==
+PASS T3b state recursion P_X Q_X = 1 + O(eps^5) (concrete matrices)
+PASS T3b recursion-without-P2-term control [tooth]
+
+== T4 covariance (R4), random Hermitian X, random orthogonal U ==
+PASS T4 P_{UXU^*}(U phi U^*) = U(P_X phi)U^* (random Hermitian X, orthogonal U)
+PASS T4 un-conjugated-c control [tooth]
+
+== T5 gauge-variation / off-shell identity (R5) ==
+PASS T5 (D T_X u)_k = sum_l w_l([X_l,[c^{lk},u]] - [c^{lk},[X_l,u]]) (random Hermitian)
+PASS T5 wrong-term-sign control [tooth]
+
+== T5b off-shell quantification (symbol level) ==
+PASS 2D-default-th01: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 0)
+PASS 2D-default-th01: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 0)
+PASS 2D-default-th01: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 1)
+PASS 2D-default-th01: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 1)
+PASS 2D-default-th01: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 2)
+PASS 2D-default-th01: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 2)
+PASS 2D-default-th01: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 3)
+PASS 2D-default-th01: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 3)
+PASS 2D-default-th01: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 4)
+PASS 2D-default-th01: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 4)
+PASS 4D-default-th01-th23: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 0)
+PASS 4D-default-th01-th23: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 0)
+PASS 4D-default-th01-th23: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 1)
+PASS 4D-default-th01-th23: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 1)
+PASS 4D-default-th01-th23: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 2)
+PASS 4D-default-th01-th23: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 2)
+PASS 4D-default-th01-th23: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 3)
+PASS 4D-default-th01-th23: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 3)
+PASS 4D-default-th01-th23: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 4)
+PASS 4D-default-th01-th23: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 4)
+PASS 4D-offpairing-th03-th12: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 0)
+PASS 4D-offpairing-th03-th12: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 0)
+PASS 4D-offpairing-th03-th12: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 1)
+PASS 4D-offpairing-th03-th12: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 1)
+PASS 4D-offpairing-th03-th12: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 2)
+PASS 4D-offpairing-th03-th12: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 2)
+PASS 4D-offpairing-th03-th12: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 3)
+PASS 4D-offpairing-th03-th12: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 3)
+PASS 4D-offpairing-th03-th12: T5b c^{lk}|_{eps=0} = 0 (Darboux tuple, profile 4)
+PASS 4D-offpairing-th03-th12: T5b off-shell defect c=O(eps) nonzero iff F!=0 (profile 4)
+
+== summary ==
+checks: 194 total, 194 PASS, 0 FAIL
+ALL CHECKS PASS

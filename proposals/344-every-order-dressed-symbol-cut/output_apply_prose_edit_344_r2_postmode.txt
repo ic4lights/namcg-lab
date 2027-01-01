@@ -1,0 +1,45 @@
+== X0  pre-state ==
+PASS X0a proposal-r2.md is in a recognised surgery state (content-based, not sha1-pinned)  sha1 c629bf8e6600e2850cd2740377f1022fd60bce49 len 79181 mode 'post'
+     sha1 audit trail (not gated on): PRE 6b7c406cdfb981ab37857f758465c570dab41c85 (68527 B); POST ['191576ae731c01e27d400a5838505d3f01c495d1'] ...; current c629bf8e6600e2850cd2740377f1022fd60bce49 (79181 B)
+PASS X0a2 the sha1 is one of the recorded audit-trail states, or is a later edit of a post state  mode 'post' sha1 c629bf8e6600e2850cd2740377f1022fd60bce49
+PASS X0b proposal-r2.md is pure LF, no BOM
+PASS X0c review-r1.md is at the post-addendum state (31,184 B, sha1 8226293d7290ffb0bce589747fc28d7caf4640fa)  sha1 8226293d7290ffb0bce589747fc28d7caf4640fa len 31184
+PASS X0d review-r1.md still holds exactly 6 fenced blocks  got 6
+PASS X0e W1_ORIG occurs exactly once in the supplied snippet 2
+PASS X0f the deviation touches only the W1 span  delta +80 B
+PASS X0g CTRL inverted in post mode: the supplied snippet 2 IS already contiguous
+
+== X1  surgery SKIPPED: the file on disk is already post-edit ==
+PASS X1z the E1 anchor was consumed by the surgery
+PASS X1z2 the E2 anchor was consumed by the surgery
+PASS X1z3 CTRL the pre-edit state is a different sha1 (the surgery really ran)
+
+== X2  post-state assertions ==
+PASS X2b pure LF, no CR introduced
+PASS X2c no BOM
+PASS X2d snippet 2 (with W1) occurs exactly once, contiguously  count 1
+PASS X2e the withdrawn re-wording is gone
+PASS X2f the withdrawn bold wrapper is gone
+PASS X2g the block-coverage table survives
+PASS X2h the C1 row still records the 3D gap
+PASS X2i Decisions 19-27 all present  missing []
+PASS X2j Decisions appear in increasing order 19..27
+PASS X2k the Addendum is disclosed in Source reading
+PASS X2l no stale phrase was reintroduced
+PASS X2m the document tail is preserved (the Special-instructions section is last)
+PASS X2m2 the payload closer and the Problem A status line are untouched
+PASS X2n every inserted line is within the 100-column house style  max 98
+
+== X3  positive controls (each mutation must be detected) ==
+PASS X3a CTRL dropping snippet 2 makes the contiguity test fail
+PASS X3b CTRL re-inserting C1 into the 3D/4D list breaks contiguity (detectable)
+PASS X3c CTRL the un-deviated supplied snippet is absent from the record
+PASS X3d CTRL a second occurrence of an anchor would have been caught
+PASS X3e CTRL the E2 withdrawal is detectable
+PASS X3f CTRL eating a backslash changes the byte count
+PASS X3g CTRL inserting Decisions 26-27 BEFORE Decision 25 breaks the order test X2j
+PASS X3h CTRL a mutant that restores the r1 L196-198 phrase is caught by the staleness test
+
+POST MODE: nothing written. The surgery is already applied; the post-state above is verified against the file as it stands.
+ALL CHECKS PASS (33 checks)
+EXIT 0

@@ -1,0 +1,113 @@
+== P0  the gatekeeper's snippets are extracted from review-r1.md, not retyped ==
+PASS P0a review-r1.md holds exactly 6 fenced blocks (5 for Finding 1, 1 for Finding 2)  got 6
+PASS P0b the last block is the latex one (Finding 2)  last info string 'latex'
+PASS P0c each Finding-1 snippet is found verbatim (whitespace-insensitive) in review-r1.md
+PASS P0d snippets 4 and 5 end with the ellipsis the record expands
+
+== P1  the five Finding-1 corrections are applied ==
+PASS P1a W1_ORIG occurs exactly once in the supplied snippet 2
+PASS P1b W2_ORIG occurs exactly once in the supplied snippet 4
+PASS P1e snippet 1 (r1 L184) applied verbatim
+PASS P1f snippet 2 (r1 L196-198) applied with exactly the W1 substitution
+PASS P1g snippet 3 (r1 L226) applied verbatim
+PASS P1h snippet 4 (r1 L428-429) head applied with exactly the W2 substitution  head 'default: D2 (end-to-end \\([\\epsilon^k]I=\\frac{1}{k!}\\oin'
+PASS P1i snippet 5 (r1 L609-611) applied verbatim up to the ellipsis
+PASS P1j snippet 4 ellipsis expanded with the r1 remainder (A3 / F1 / teeth)
+PASS P1k snippet 5 ellipsis expanded with the r1 remainder (variants fail + G1a)
+PASS P1l the r1 remainder of snippet 4 is the text the ellipsis stands for
+
+== P2  the superseded round-1 sentences are gone ==
+PASS P2 stale r1 phrase 0 absent: 'four witnesses, two regions, exact integra'
+PASS P2 stale r1 phrase 1 absent: 'four witnesses \\(\\times\\) two regions (dis'
+PASS P2 stale r1 phrase 2 absent: 'D2 passes for all four witnesses'
+PASS P2 stale r1 phrase 3 absent: 'W2C/W2Q/W3/W4 \\(\\times\\) disc/square'
+PASS P2 stale r1 phrase 4 absent: 'four witnesses \\(\\times\\) disc/square'
+PASS P2 stale r1 phrase 5 absent: 'all four witnesses \\(\\times\\) two regions'
+PASS P2g the r1 file still contains those phrases (so every check above has a live target)
+PASS P2h CTRL restoring the r1 L184 phrase in a mutant makes the staleness test fire
+
+== P3  the A1 ceiling correction (r1 L207) ==
+PASS P3a the r1 L207 form is present in proposal-r1.md (live target)
+PASS P3b the r1 L207 form is absent from proposal-r2.md
+PASS P3c the corrected ceilings are present in Research item 5
+PASS P3d the corrected ceilings are present in the reproduction pack too
+PASS P3e the script and the persisted output support the correction
+PASS P3f CTRL the r1 form is distinguishable from the corrected form
+
+== P4  no sentence or line still ties D2 or the extraction to four witnesses ==
+     flagged lines: 4  [30, 297, 652, 846]
+     L30   self   the four-witness fact is attributed to D1; the next sentence states D2 on two 2D witnesses
+          recursion, the induction D1) on four witnesses. The **end-to-end cut extraction (D2) is
+     L297  self   sentence boundary: 'D1 verifies ... on all four witnesses.' then 'Extending D2 to 3D/4D ...'
+          range on all four witnesses. Extending D2 to 3D/4D would need ball/sphere boundary helpers and is
+     L652  self   meta-text: the reproduction pack describing this very check
+          sentence and no line of `proposal-r2.md` ties D2 or the extraction to four witnesses except
+     L846  L847   corrective ledger-writer note quoting the superseded r1 phrase
+          end-to-end extraction D2, whose region helpers are 2D. Round 1's "four witnesses x two regions" for D2
+PASS P4a every flagged LINE is covered by a printed allow-list entry (self or adjacent line)  uncovered lines []
+PASS P4b the line net is not vacuous (it flags at least 3 lines)  flagged 4
+     flagged sentence-units: 3
+     the correction itself Round 1 failed only on the *record*: the end-to-end extraction check D2 was described five times as cove
+     meta-text It asserts that (i) each of the five F1-corrected sentences occurs exactly once in `proposal-r2.md`, up 
+     corrective ledger-writer note quoting the superseded r1 phrase Round 1's "four witnesses x two regions" for D2 was wrong and must not be carried into the record.
+PASS P4c every flagged sentence-UNIT is covered by a printed allow-list entry  uncovered units []
+PASS P4d the unit-level net is not vacuous (it flags at least 2 units)  flagged 3
+PASS P4e CTRL a mutant line asserting D2 on four witnesses is NOT covered by the allow-list
+PASS P4f CTRL the mutant is flagged by both nets and uncovered
+PASS P4g CTRL the token net does not fire on a bare 'extraction formula' + D1 sentence
+
+== P5  the fenced payload block equals payload_src_344_r2.tex ==
+PASS P5a proposal-r2.md holds exactly one latex fence  got 1
+PASS P5b the block equals the round-2 payload source (LF/CRLF and trailing blank normalized)  block 5799 B sha1 f1115dad95a1189072a997e53ae4df290095a778 vs payload 5799 B sha1 f1115dad95a1189072a997e53ae4df290095a778
+PASS P5c the block is NOT the round-1 payload source
+PASS P5d the block carries the coefficient-wise display
+PASS P5e the block does NOT carry the duplicated appH L3894 display
+PASS P5f the block ends with the unchanged closer
+PASS P5g the block's backslash count matches the payload source  363 vs 363
+
+== P6  the Finding-2 replacement is the review's snippet ==
+PASS P6a the review's coefficient-wise display appears in proposal-r2.md
+PASS P6b the snippet's three prose lines appear in the payload block
+PASS P6c the superseded r1 gloss is absent from the payload block
+PASS P6d the review's Finding-2 snippet display equals the block's display
+
+== P7  positive controls (each mutation must be detected) ==
+PASS P7a CTRL swapping in the old display makes the P5e test fire
+PASS P7b CTRL eating one backslash makes the P5b equality test fire
+PASS P7c CTRL eating one backslash also changes the P5g backslash count
+PASS P7d CTRL the un-deviated snippet 2 is NOT in the record (W1 is a real difference)
+PASS P7e CTRL a corrupted W1 deviation text is not found
+PASS P7f CTRL the W2 qualifier is load-bearing: the record carries W2_REV and not W2_ORIG
+
+== P8  round-1 files untouched; round-2 artifacts consistent ==
+PASS P8a proposal-r1.md sha1 unchanged  8046623a5f80dfb31b8b260d9c792eafdbf37769
+PASS P8b review-r1.md is at the post-addendum state (31,184 B, sha1 8226293d7290ffb0bce589747fc28d7caf4640fa)  sha1 8226293d7290ffb0bce589747fc28d7caf4640fa len 31184
+PASS P8b1 the part-C Addendum heading is at L177 and the verdict line is intact (top and foot)  addendum lines [177] verdict count 2
+PASS P8b2 every fenced block precedes the Addendum (the addendum added no snippet)  fences [126, 129, 132, 139, 142, 145, 148, 152, 155, 160, 164, 169] max 169 vs addendum [177]
+PASS P8b3 the six supplied snippets are pinned by normalized sha1  pack sha1 d0333047b5217180022772c01b575c22399d1a9a len 1879
+PASS P8b4 CTRL amending one supplied snippet changes the pack sha1
+PASS P8c payload_src_344_r1.tex sha1 unchanged
+PASS P8d verify_344_r1.py sha1 unchanged
+PASS P8e output_verify_344_r2.txt is byte-identical to output_verify_344_r1.txt
+PASS P8f payload_src_344_r2.tex is pure CRLF, no BOM, ends CRLF CRLF
+
+== P9  exit-status propagation on the persisted round-2 outputs ==
+     (this script's own output is excluded: it is being written by this very run, so a self-check would be circular)
+PASS P9a all eight persisted outputs exist  missing []
+     output_verify_344_r1.txt                       EXIT 0
+     output_verify_344_r2.txt                       EXIT 0
+     output_payload_344_r2.txt                      GENERATE OK
+     output_payload_edit_344_r2.txt                 EXIT 0
+     output_apply_prose_edit_344_r2_dry.txt         EXIT 0
+     output_apply_prose_edit_344_r2.txt             EXIT 0
+     output_apply_prose_edit_344_r2_postmode.txt    EXIT 0
+     output_cert_344_r2.txt                         CERT PASS
+PASS P9b every persisted output's verdict line agrees with its EXIT line  []
+PASS P9c the two verify outputs both report 86 checks and EXIT 0
+PASS P9d CTRL a mutant output 'ALL CHECKS PASS ... / EXIT 1' is detected as inconsistent
+PASS P9e CTRL a mutant output 'FAILURES (1 of 86) ... / EXIT 0' is detected as inconsistent
+PASS P9f CTRL a genuinely failing output is reported consistent (it does propagate)
+
+proposal-r2.md: 79181 B sha1 c629bf8e6600e2850cd2740377f1022fd60bce49
+ALL CHECKS PASS (68 checks)
+EXIT 0

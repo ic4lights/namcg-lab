@@ -1,0 +1,110 @@
+==============================================================================
+A  EVERY-ORDER SYMBOL FORMULA  s_n = D^{n-1}(n theta_0 A - w)/n!
+==============================================================================
+PASS A1[2D-C cubic]  [y^mu,G]_* = i (theta_0 dG)^mu exact (corpus L3713)
+PASS A2[2D-C cubic]  s_1 = theta_0 b = v_1 (corpus first-order symbol)
+PASS A3[2D-C cubic]  s_2 = h = i theta_0[A,G]_* - (i/2)[w,G]_* (appH L3716)
+PASS A1[2D-Q quadratic]  [y^mu,G]_* = i (theta_0 dG)^mu exact (corpus L3713)
+PASS A2[2D-Q quadratic]  s_1 = theta_0 b = v_1 (corpus first-order symbol)
+PASS A3[2D-Q quadratic]  s_2 = h = i theta_0[A,G]_* - (i/2)[w,G]_* (appH L3716)
+PASS A1[3D]  [y^mu,G]_* = i (theta_0 dG)^mu exact (corpus L3713)
+PASS A2[3D]  s_1 = theta_0 b = v_1 (corpus first-order symbol)
+PASS A3[3D]  s_2 = h = i theta_0[A,G]_* - (i/2)[w,G]_* (appH L3716)
+PASS A1[4D off-default]  [y^mu,G]_* = i (theta_0 dG)^mu exact (corpus L3713)
+PASS A2[4D off-default]  s_1 = theta_0 b = v_1 (corpus first-order symbol)
+PASS A3[4D off-default]  s_2 = h = i theta_0[A,G]_* - (i/2)[w,G]_* (appH L3716)
+PASS A4a[2D-C cubic]  closed form == nested expansion sum_k (eps^k/k!) D^k(y+eps T), n <= 4
+PASS A4a[2D-Q quadratic]  closed form == nested expansion sum_k (eps^k/k!) D^k(y+eps T), n <= 4
+PASS A4a[3D]  closed form == nested expansion sum_k (eps^k/k!) D^k(y+eps T), n <= 3
+PASS A4a[4D off-default]  closed form == nested expansion sum_k (eps^k/k!) D^k(y+eps T), n <= 3
+PASS A4b[2D-C cubic]  closed form == intertwining recursion E*sigma = X*E, n <= 3
+PASS A4b[2D-Q quadratic]  closed form == intertwining recursion E*sigma = X*E, n <= 3
+PASS A4b[3D]  closed form == intertwining recursion E*sigma = X*E, n <= 2
+PASS A4b[4D off-default]  closed form == intertwining recursion E*sigma = X*E, n <= 2
+PASS A4t1  the (2 theta_0 A + w) variant of (1) does NOT give h (teeth fires)
+PASS A4t2  the Dy = +w variant gives theta_0(A + dG) != theta_0 b (teeth fires)
+PASS A4t3  opposite ordering E*X*E^{-1} gives b = A + dG, refuting the corpus b = A - dG (control)
+------------------------------------------------------------------------------
+B  TRANSPORT RECURSION  (D_y sigma) V = d_eps sigma  and its coefficient form
+------------------------------------------------------------------------------
+PASS B2[2D-C cubic]  recursion == Neumann series inverse of (D_y sigma), m <= 2
+PASS B1[2D-C cubic]  V_0 = v_1 and V_1 = 2h - (v.grad) v (draft B)
+PASS B2t[2D-C cubic]  the 2h + (v.grad)v variant fails (teeth fires)
+PASS B2[2D-Q quadratic]  recursion == Neumann series inverse of (D_y sigma), m <= 2
+PASS B1[2D-Q quadratic]  V_0 = v_1 and V_1 = 2h - (v.grad) v (draft B)
+PASS B2t[2D-Q quadratic]  the 2h + (v.grad)v variant fails (teeth fires)
+PASS B2[3D]  recursion == Neumann series inverse of (D_y sigma), m <= 1
+PASS B1[3D]  V_0 = v_1 and V_1 = 2h - (v.grad) v (draft B)
+PASS B2t[3D]  the 2h + (v.grad)v variant fails (teeth fires)
+PASS B2[4D off-default]  recursion == Neumann series inverse of (D_y sigma), m <= 1
+PASS B1[4D off-default]  V_0 = v_1 and V_1 = 2h - (v.grad) v (draft B)
+PASS B2t[4D off-default]  the 2h + (v.grad)v variant fails (teeth fires)
+PASS B3[2D-C]  (D_y sigma) V_eps = d_eps sigma_eps coefficient-wise, m <= 3 (defining equation)
+------------------------------------------------------------------------------
+C  CHAIN RULE  d_eps[eta(sigma(y))] = V . grad_y[eta(sigma(y))]  (Q[F] core)
+------------------------------------------------------------------------------
+PASS C1[2D-C]  chain rule, coefficients eps^0..eps^2 (sigma mod eps^4, V mod eps^3)
+PASS C1[2D-Q]  chain rule, coefficients eps^0..eps^2
+PASS C1[4D]  chain rule, coefficients eps^0..eps^1
+PASS C1t[2D-C]  the -V chain rule fails at eps^0..eps^1 (teeth fires)
+PASS C2  product rule  F V.grad G = div(F V G) - div(F V) G  (integration-by-parts core)
+PASS C2t  the +div(FV)G variant fails (teeth fires)
+------------------------------------------------------------------------------
+D  EVERY-ORDER BOUNDARY RECURSION  Z_1 = -f V,  Z_{k+1} = dZ_k - (div Z_k) V
+------------------------------------------------------------------------------
+PASS D1[2D-C cubic]  induction F^(k) = div Z_k over the full determined range (k=1: eps^0..eps^4, k=2: ..eps^3, k=3: ..eps^2)
+PASS D1[2D-Q quadratic]  induction F^(k) = div Z_k over the full determined range (k=1: eps^0..eps^4, k=2: ..eps^3, k=3: ..eps^2)
+PASS D1[3D]  induction F^(k) = div Z_k over the full determined range (k=1: eps^0..eps^4, k=2: ..eps^3, k=3: ..eps^2)
+PASS D1[4D off-default]  induction F^(k) = div Z_k over the full determined range (k=1: eps^0..eps^4, k=2: ..eps^3, k=3: ..eps^2)
+PASS D2r[2D-C cubic/disc]  inverse-map residual sigma(G_eps) = z mod eps^4
+PASS D2[2D-C cubic/disc]  end-to-end [eps^k] I = (1/k!) oint Z_k(0).n, k=1..3 (recursion == pullback, exact integrals)
+PASS D2r[2D-C cubic/square]  inverse-map residual sigma(G_eps) = z mod eps^4
+PASS D2[2D-C cubic/square]  end-to-end [eps^k] I = (1/k!) oint Z_k(0).n, k=1..3 (recursion == pullback, exact integrals)
+PASS D2r[2D-Q quadratic/disc]  inverse-map residual sigma(G_eps) = z mod eps^4
+PASS D2[2D-Q quadratic/disc]  end-to-end [eps^k] I = (1/k!) oint Z_k(0).n, k=1..3 (recursion == pullback, exact integrals)
+PASS D2r[2D-Q quadratic/square]  inverse-map residual sigma(G_eps) = z mod eps^4
+PASS D2[2D-Q quadratic/square]  end-to-end [eps^k] I = (1/k!) oint Z_k(0).n, k=1..3 (recursion == pullback, exact integrals)
+PASS D3a  c_1 = -div(mu v_1)  (342 first pullback coefficient, L3856)
+PASS D3b  R_1 = oint Z_1(0).n = -oint mu (v_1.n)  (item (ii) first-order transport, L3583-3587)
+PASS D3t  the sign-flipped variant R_1 = +oint mu (v_1.n) fails (teeth fires)
+PASS D4a  (1/2!) Z_2(0) == W of the recorded second-order cut, term by term (B == W; corroboration of 342, not a re-proposal)
+PASS D4t  the v_2-sign-flipped B variant does NOT equal W_342 (difference 2 mu h; teeth fires)
+PASS D4b  c_2 = div W_342 pointwise (342 divergence identity I_2 = div W)
+PASS D5t  the naive f_eps substitution into the Z extraction gives a DIFFERENT eps^2 coefficient (fixed-f scope tooth fires)  diff = -5*pi/16
+------------------------------------------------------------------------------
+E  TEST-FUNCTION SPLIT  [eps^2] I(f_eps) = int f_2 - oint f_1 v_1.n + oint B[f_0].n
+------------------------------------------------------------------------------
+PASS E1[2D-C cubic/disc]  the split holds (pullback route with f_eps == term-by-term)
+PASS E1t[2D-C cubic/disc]  the +oint f_1 v_1.n variant fails (teeth fires)
+PASS E1[2D-Q quadratic/square]  the split holds (pullback route with f_eps == term-by-term)
+PASS E1t[2D-Q quadratic/square]  the +oint f_1 v_1.n variant fails (teeth fires)
+------------------------------------------------------------------------------
+F  CORRESPONDENCE: 343 div X_eps = 0 and flux; 342 inverse map
+------------------------------------------------------------------------------
+PASS F1[2D-C cubic]  theta_0^{ab} d_a d_b s_n^mu = 0, n <= 4 (343 all-orders identity on the symbol data)
+PASS F2[2D-C cubic]  343 flux eps^1, eps^2 coefficients carry v_1 = s_1 and h = s_2 (L3901-3903)
+PASS F1[2D-Q quadratic]  theta_0^{ab} d_a d_b s_n^mu = 0, n <= 4 (343 all-orders identity on the symbol data)
+PASS F2[2D-Q quadratic]  343 flux eps^1, eps^2 coefficients carry v_1 = s_1 and h = s_2 (L3901-3903)
+PASS F1[3D]  theta_0^{ab} d_a d_b s_n^mu = 0, n <= 3 (343 all-orders identity on the symbol data)
+PASS F2[3D]  343 flux eps^1, eps^2 coefficients carry v_1 = s_1 and h = s_2 (L3901-3903)
+PASS F1[4D off-default]  theta_0^{ab} d_a d_b s_n^mu = 0, n <= 4 (343 all-orders identity on the symbol data)
+PASS F2[4D off-default]  343 flux eps^1, eps^2 coefficients carry v_1 = s_1 and h = s_2 (L3901-3903)
+PASS F3[2D-C cubic]  inverse map: u_1 = -v_1, u_2 = (Dv_1)v_1 - v_2 (342 L3853-3854), u_3 as derived, vs the substitution solve
+PASS F3t[2D-C cubic]  the u_2 sign-flip variant fails (teeth fires)
+PASS F3[2D-Q quadratic]  inverse map: u_1 = -v_1, u_2 = (Dv_1)v_1 - v_2 (342 L3853-3854), u_3 as derived, vs the substitution solve
+PASS F3t[2D-Q quadratic]  the u_2 sign-flip variant fails (teeth fires)
+PASS F3[3D]  inverse map: u_1 = -v_1, u_2 = (Dv_1)v_1 - v_2 (342 L3853-3854), u_3 as derived, vs the substitution solve
+PASS F3t[3D]  the u_2 sign-flip variant fails (teeth fires)
+PASS F3[4D off-default]  inverse map: u_1 = -v_1, u_2 = (Dv_1)v_1 - v_2 (342 L3853-3854), u_3 as derived, vs the substitution solve
+PASS F3t[4D off-default]  the u_2 sign-flip variant fails (teeth fires)
+------------------------------------------------------------------------------
+G  INTEGRAL-HELPER AND DETERMINANT TEETH
+------------------------------------------------------------------------------
+PASS G1a  circle AND disc monomial closed forms == sympy polar integrals (teeth on both helpers)
+PASS G1b  square monomial closed form == sympy direct integral (teeth on the helper)
+PASS G1c  div theorem: int_R div Z == oint Z.n on disc and square for three polynomial fields
+PASS G2  2D det(I+X) = 1 + trX + detX matches the direct determinant (series bookkeeping tooth)
+PASS G3  E * E^{-1} = 1 mod eps^4 (star-exponential normalization tooth)
+==============================================================================
+ALL CHECKS PASS (86 checks)
+EXIT 0

@@ -1,0 +1,45 @@
+== kit selftest ==
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+
+== PRE pin ==
+PRE sha1 c83805d5152d5c2c58ecc1c6548cef8b57923af5  1859491 B  -- pin OK
+anchor unique; PRE line 4255; preceded by blank line
+
+== payload ==
+INS sha1 d083e2292829077984b2cf0bbfe33efff7d9f902  4585 B  CRLF=81
+escape-survival: OK (backslash multiset identical)
+
+== payload guards + controls ==
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+
+== splice ==
+PRE   sha1 c83805d5152d5c2c58ecc1c6548cef8b57923af5  1859491 B
+INS   sha1 d083e2292829077984b2cf0bbfe33efff7d9f902  4585 B  CRLF=81
+POST  sha1 ca706e5fd7478bd3c3d3c29fa65512ff85fd4d38  1864076 B
+anchor PRE line 4255, POST line 4336
+payload POST lines 4255-4335
+
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\347-presentation-a-algebra-assembly\appH-spliced-347-r1.tex (1864076 B)
+GENERATE OK
