@@ -65,6 +65,11 @@ rounds: read earlier `review-r*.md` and `proposal-r*.md` in that folder and `rep
   `NEEDS EVIDENCE` and say what the researcher must supply. You may state the **smallest specific correction**
   that would make a submitted claim defensible, and give corrected LaTeX only when it needs no new physics or
   assumptions (mark any extra assumption explicitly). Do not silently rewrite it into a different claim.
+- **Execution cap (CLAUDE.md, author directive 2026-12-04).** Run every verification or re-derivation script
+  under a hard wall-clock cap: foreground with an explicit `timeout` (default 300 s, never past 600 s) or via
+  `python scripts/run_capped.py --timeout <s> -- ...`. Never hold a review open waiting on background work: give
+  each background run a fixed deadline of at most 10 min, kill it at expiry, record it as non-terminating
+  (exact command + cap) among the confirmatory-only disclosures, and issue the verdict on completed checks.
 - The gatekeeper's `ACCEPT` is a review verdict, not merge approval. Only the author merges.
 
 ## Completion-criterion and status review (mandatory)

@@ -95,6 +95,23 @@ party who can approve a merge.
   use sites -> `scratch/label-index.md`), `scripts/citecheck.py` (BibTeX record vs Crossref/arXiv; sends
   identifiers only). They check mechanics and records, never mathematics or support for a claim.
 
+## Execution timeouts (author directive 2026-12-04)
+
+- **Every computation runs under a hard wall-clock cap.** Default cap 5 minutes; hard maximum 10 minutes per
+  invocation (the Bash tool's own ceiling). Foreground: always pass an explicit `timeout`. Anything that may
+  outrun it runs through `python scripts/run_capped.py --timeout <s> -- CMD...`, which kills the whole process
+  tree at the cap and prints `CAPPED rc=124` (run `--selftest` for its positive controls). A run needing more
+  than 10 minutes must be split into capped pieces, never launched uncapped.
+- **No idle waits on background work.** Do not start a computation with `run_in_background` and stop to wait.
+  Every background task gets a fixed deadline of at most 10 minutes from launch; poll to the deadline; at expiry
+  kill it (TaskStop / process kill) and move on.
+- **A capped run is a result, not a pending step.** Record it as non-terminating with the exact command and cap,
+  then shrink it (numeric substitute, restricted jets/profiles) or drop it with disclosure - as the 165 reviews
+  already disclose confirmatory-only runs. Never leave live background work behind when a proposal, review,
+  ledger entry or final message is written.
+- **Orchestrator.** When a finished subagent re-notifies because a child is still running, TaskStop the task
+  unless that child's result can still arrive within its deadline; route whatever content arrived as usual.
+
 ## Source reading (token-efficient protocol)
 
 1. The orchestrator runs `python scripts/make_digest.py` once per run and again after every integration.

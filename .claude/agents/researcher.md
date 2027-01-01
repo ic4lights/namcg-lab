@@ -150,6 +150,15 @@ so the gatekeeper can re-run it. For every central equation include a **reproduc
 command (interpreter, script path) and the expected invariant output (identity, sign, coefficient, limit value)
 so the gatekeeper can reproduce mechanically before re-deriving. Tool output is not a proof; give the reasoning.
 
+**Execution cap (CLAUDE.md, author directive 2026-12-04).** Every computation you launch carries a hard
+wall-clock cap: default 300 s, hard maximum 600 s, enforced by the Bash tool's `timeout` parameter or by
+`python scripts/run_capped.py --timeout <s> -- ...` (it kills the whole process tree at the cap and prints
+`CAPPED rc=124`; see its `--selftest`). Save capped `.out` records as produced and list capped or dropped runs
+in the reproduction pack with their exact command and cap. A computation that needs more than 10 minutes is
+split into capped pieces or replaced by a numeric or restricted-jets substitute - never left running in the
+background. Finish with no live background work.
+
+
 **Shared tooling (author-approved 2026-11-29).** Build manuscript payloads with `scripts/payload_kit.py`:
 `check_payload` (hygiene guards, each with an injected positive control that must fire), `splice_before` /
 `replace_once` / `append_bib` (exactly-once anchors, byte accounting, POST recomputed by slicing) and

@@ -133,5 +133,30 @@ elif tool == "Bash":
             deny("forbidden command: " + name)
     if re.search(r"\bgit\s+(add|commit)\b", low) and on_protected_branch():
         deny("git add/commit not allowed on main/master or a detached HEAD")
+    # --- Write-target inspection (author directive 2027-01-01) -------------
+    # The Edit branch protects PROTECTED paths and the chapters/bib flag, but a
+    # shell redirect or an interpreter one-liner reaches the same files without
+    # touching those tools, so the author-edits-only control was Edit-tool-only.
+    # Inserted last so every pattern above still runs first. Fail closed: a write
+    # operator followed by a protected token is blocked.
+    _GRANT = ("python scripts/apply_timeout_patch.py",
+              "python scripts/apply_timeout_patch.py --check")
+    _flat = " ".join((cmd or "").split())
+    if _flat in _GRANT and not on_protected_branch():
+        sys.exit(0)          # the single audited exception; chaining defeats it
+    _PROT = tuple(t.lower() for t in PROTECTED) + (".claude/agents/",)
+    _PROT += tuple(m.lower() for m in MANUSCRIPT)
+    _OPS = (r">>", r"(?<![0-9&])>(?!&)", r"\btee\b", r"\bset-content\b",
+            r"\bout-file\b", r"\badd-content\b", r"\bsed\s+-i\b",
+            r"\bremove-item\b", r"\bmove-item\b", r"\bcopy-item\b",
+            r"\bnew-item\b", r"\bopen\s*\(", r"write_text",
+            r"\bgit\s+apply\b", r"\bshutil\.", r"\brm\b", r"\bdel\b",
+            r"\bmv\b")
+    for _t in _PROT:
+        if _t not in low:
+            continue
+        for _o in _OPS:
+            if re.search(_o + r"[^|;&]{0,100}" + re.escape(_t), low):
+                deny("shell write toward a protected path (token %r via %r)" % (_t, _o))
 
 sys.exit(0)

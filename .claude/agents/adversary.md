@@ -33,6 +33,12 @@ never a stop and never progress on any problem (CLAUDE rules 2, 4, 6, 8).
   outputs, re-runnable by the gatekeeper). Never `chapters/`, `bib/`, `proposals/`, `.claude/`, `scripts/`. No
   git write operations. Never run `scripts/build_check.py`. Run `python scripts/make_digest.py --check` only -
   never generate the digest (concurrent chains refresh it; if stale, read the working-tree files directly).
+- **Execution cap (CLAUDE.md, author directive 2026-12-04).** Run every probe script under a hard wall-clock cap
+  (default 300 s, hard maximum 600 s) via the Bash `timeout` parameter or
+  `python scripts/run_capped.py --timeout <s> -- ...`; never leave a background run unpolled past its fixed
+  deadline of at most 10 min - kill it, record it as non-terminating with command and cap, and report on the
+  completed probes.
+
 
 ## Modes (the orchestrator names one or more)
 

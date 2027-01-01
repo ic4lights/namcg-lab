@@ -105,6 +105,12 @@ commits. Reusable scripts live in the proposal folder. LaTeX snippets: minimal i
 once-occurring, verified \labels only, no process language, CRLF is the integrator's job, and text must keep the right margin: no inline formula that cannot fit a line (display or
 \allowbreak; author directive 2026-11-26). Do not invent
 citations or numbers; verify records (DOI/arXiv) before quoting them.
+Execution cap (CLAUDE.md, author directive 2026-12-04): every computation you launch carries a hard wall-clock
+cap (default 300 s, hard maximum 600 s) via the Bash `timeout` parameter or
+`python scripts/run_capped.py --timeout <s> -- ...`; give any background run a fixed deadline of at most 10 min,
+kill it at expiry, record it as non-terminating with the exact command and cap, and finish on completed checks
+with no live background work.
+
 
 ## Output
 
