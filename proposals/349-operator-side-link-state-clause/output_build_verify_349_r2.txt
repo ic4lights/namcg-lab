@@ -1,0 +1,18 @@
+SRC verify_349_r1.py  40959 B  sha1 9a420e5717f60f6b2916763a02a58165000f3423
+GRP groupN_349_r2.py  21231 B  sha1 28a6268f89730dcbee9556887cdc793e38947af3
+GRP normalised: appended one trailing newline
+EDITED  E1a title  (-44 +44 B)
+EDITED  E1b run command  (-82 +82 B)
+EDITED  E2 CLASS note  (-302 +1142 B)
+SPLICED group N (21232 B) before the summary block
+C2 ok() call sites   : r1 33 -> r2 45 (+12)
+C2 ctrl() call sites : r1 13 -> r2 26 (+13)
+C2 CTRL OK   : all 46 round-1 ok()/ctrl() opening lines survive verbatim
+C1 CTRL OK   : verify_349_r2.py compiles
+C3 CTRL OK   : group N spliced once; grid_pair, div_bracket, d2_coeffs, p2_action_aff each defined once; N0a..N4d all present
+C4a CTRL OK  : 4 group-N functions defined exactly once; 18 group-N names assigned
+C4 CTRL OK   : all 18 round-1 helper definitions unchanged in count
+C5 CTRL OK   : output differs from input, header and run command updated
+POST verify_349_r2.py  63031 B  sha1 75d0918d4dffaef5121236b955ed74fe0db9a828  1219 lines
+BUILD PASS
+run_capped: rc=0 wall=0.2s

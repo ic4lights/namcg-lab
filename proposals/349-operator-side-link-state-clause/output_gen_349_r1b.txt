@@ -1,0 +1,131 @@
+== 0. payload-kit selftest ==
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+kit selftest: OK
+
+== 1. source pin ==
+38e9873d3e41c04ebb01e7cdcde1ee0856d00f3f  4917 B  OK
+== 1b. source hygiene guards + injected positive controls ==
+MUST-PASS ok  : source hygiene accepts the live source
+CTRL FIRED   : src bare-lf
+CTRL FIRED   : src bom
+CTRL FIRED   : src closer
+CTRL FIRED   : src control-byte
+CTRL FIRED   : src double-blank
+CTRL FIRED   : src inline-split
+CTRL FIRED   : src non-ascii
+CTRL FIRED   : src start
+CTRL FIRED   : src trailing-ws
+CTRL FIRED   : src undefined-ref
+MUST-PASS ok  : source pin accepts the live source
+CTRL FIRED   : source pin rejects a one-byte perturbation   (sha1 af64b2f79a64f39e412506e5585a6bfdd7d9a883)
+CTRL FIRED   : source pin rejects a truncation   (sha1 536300770aca4dcaf54f03b64b67e89cdcf98fe6)
+
+== 2. PRE pin ==
+dcab5d3544d8f5c7686ae089a3576b635382bc44  1874194 B  11808 CRLF  OK
+MUST-PASS ok  : PRE pin accepts the live appH
+CTRL FIRED   : PRE pin rejects a one-byte perturbation   (sha1 d04d295913c1cd84a6b5d7783178c61c4f542a98)
+CTRL FIRED   : PRE pin rejects a truncation   (sha1 39c6facfdb6230c7195a87999867213242bf944a)
+
+== 3. anchor ==
+offset 594713  line 4492  count 1  preceded by a blank line  OK
+MUST-PASS ok  : anchor pin accepts the live PRE
+CTRL FIRED   : anchor pin rejects a doubled anchor   (anchor occurs 2 times)
+CTRL FIRED   : anchor pin rejects a one-byte deletion elsewhere   (offset 594712)
+MUST-PASS ok  : the two-line anchor is necessary: the one-line form is ambiguous
+
+== 4. payload bytes ==
+9842a5da12190a3bc6bb9c5bad1508ab5fa445e8  5008 B  89 CRLF  escape survival OK
+MUST-PASS ok  : escape survival accepts the normalization
+CTRL FIRED   : escape survival rejects an eaten backslash   (escape survival {'\\theta': (4, 3)})
+CTRL FIRED   : escape survival rejects a substituted command   (escape survival {'\\psi': (0, 1), '\\phi': (33, 32)})
+CTRL FIRED   : escape survival rejects a dropped command   (escape survival {'\\phi': (33, 32)})
+MUST-PASS ok  : INS pin accepts the payload
+CTRL FIRED   : INS pin rejects a one-byte perturbation   (sha1 12f674f3872470b0210260cdec58e7c6729d38f8)
+
+== 5. kit guards (check_payload, with its own positive controls) ==
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+kit check_payload: CLEAN
+payload guards: ['closer']
+CTRL FIRED   : kit guard: payload not ending in the closer   (kit fired on the closer mutation: payload guards failed: ['closer'])
+payload guards: ['label:ass:nope']
+CTRL FIRED   : kit guard: an undefined label   (kit fired on the label mutation: payload guards failed: ['label:ass:nope'])
+payload guards: ['process-language']
+CTRL FIRED   : kit guard: process language   (kit fired on the process mutation: payload guards failed: ['process-language'])
+
+== 6. package-specific guards + injected controls ==
+extra guards: CLEAN
+ECTRL-FIRED ban:348-misstatement-degree-one
+ECTRL-FIRED ban:348-misstatement-linear-grow
+ECTRL-FIRED ban:always
+ECTRL-FIRED ban:ass-derived-claim
+ECTRL-FIRED ban:breakthrough
+ECTRL-FIRED ban:cite
+ECTRL-FIRED ban:correction-term
+ECTRL-FIRED ban:hardcode-chapter
+ECTRL-FIRED ban:never
+ECTRL-FIRED ban:new-label
+ECTRL-FIRED ban:novel
+ECTRL-FIRED ban:obvious
+ECTRL-FIRED ban:packet
+ECTRL-FIRED ban:problem-A-solved
+ECTRL-FIRED ban:process-as-proposed
+ECTRL-FIRED ban:process-researcher
+ECTRL-FIRED ban:pursu
+ECTRL-FIRED ban:remarkable
+ECTRL-FIRED ban:trivial
+package guards: 72 (53 req + 19 ban), injected controls fired: 19
+CTRL FIRED   : req guard has teeth: deleting the Lemma A identity fails the pack   (guards: ['s2:lemmaA'])
+
+== bounded adjacent-duplication guard (varying span) ==
+clean payload: adjacent doubled substring >= 8 bytes: NONE
+CTRL FIRED   : duplication: the 33-byte live span doubling is caught   (caught (3462, 33))
+CTRL FIRED   : duplication: the length-lmin 8-byte boundary doubling is caught   (caught (3462, 8))
+CTRL FIRED   : duplication: the 512-byte span doubling is caught   (caught (3462, 512))
+  fixed-length-8 variant on the same 33-byte corruption: MISSED (documents why the span length varies)
+MUST-PASS ok  : no false positive: a non-adjacent repetition of the head is not flagged
+
+== 7. splice ==
+PRE   sha1 dcab5d3544d8f5c7686ae089a3576b635382bc44  1874194 B
+INS   sha1 9842a5da12190a3bc6bb9c5bad1508ab5fa445e8  5008 B  CRLF=89
+POST  sha1 e8f4b9cd317ff5465cfd6e12360a5895a72d8105  1879202 B
+anchor PRE line 4492, POST line 4581
+payload POST lines 4492-4580
+POST arithmetic: 1874194 + 5008 = 1879202  OK; slice-recomputed POST identical
+POST pin OK (e8f4b9cd317ff5465cfd6e12360a5895a72d8105, 1879202 B, 11897 CRLF); payload at POST lines 4492-4580, anchor at POST line 4581
+MUST-PASS ok  : POST pin accepts the spliced file
+CTRL FIRED   : POST pin rejects a one-byte perturbation   (sha1 381c24e54ed9ce23cd6fec914f58a11914a9c164)
+CTRL FIRED   : POST pin rejects a truncation   (sha1 f06beec29c5b16d9dd4ddb9174e9d0e8f1993dde)
+CTRL FIRED   : splice control: payload not ending in CRLF CRLF   (payload must end with closer CRLF CRLF to keep the blank-line join)
+CTRL FIRED   : splice control: payload already present in PRE   (payload already present in PRE)
+CTRL FIRED   : splice control: anchor absent   (anchor occurs 0 times (must be exactly once))
+CTRL FIRED   : splice control: anchor occurring twice   (anchor occurs 2 times (must be exactly once))
+
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\349-operator-side-link-state-clause\appH-spliced-349-r1.tex (1879202 B, sha1 e8f4b9cd317ff5465cfd6e12360a5895a72d8105)
+
+generator controls fired : 61
+generator controls dead  : 0 
+
+GENERATOR PASS
+run_capped: rc=0 wall=1.0s

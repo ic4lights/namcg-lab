@@ -1,0 +1,217 @@
+# patch_349_r2_neg.py -- asserted, idempotent byte surgery on
+# make_payload_349_r2.py, fixing three VACUOUS NEG guards found by the
+# generator's own dead-control abort on the first round-2 run.
+#
+# THE DEFECT.  Three of the seven NEG regexes were written inside a RAW string
+# as rb"...\(...\)", so the regex engine saw `\(` = "one literal parenthesis",
+# while the payload text is a BACKSLASH followed by a parenthesis.  Those three
+# guards could therefore never match anything, and their injected controls were
+# dead: the round-1 wording could have been put back and the generator would
+# still have printed GENERATOR PASS.  Caught by the 6b dead-control abort, not
+# by reading -- the item-117 failure class, another instance in this repo.
+#
+# THE FIX.  (a) the three regexes carry `\\\(`, which the engine reads as an
+# escaped backslash followed by an escaped parenthesis;  (b) the NEG table
+# becomes a list of (name, regex, literal) TRIPLES, removing the
+# `_LIT_NEG.get(rx)` dict-key coupling that would have returned None silently
+# had only the regex been changed.
+#
+# CONTROLS.  C1/C2 are run against the REAL round-1 bytes
+# (payload_src_349_r1.tex), not against a hand-typed copy: each fixed regex
+# MUST match the round-1 wording and each OLD regex MUST NOT, which together
+# pin both the diagnosis and the repair.  C3 checks the edited generator
+# compiles and that no stale symbol survived.
+#
+# Idempotent: every replacement is asserted to occur exactly once, and a second
+# run reports ALREADY APPLIED.  The caller backs up the pre-edit bytes to
+# make_payload_349_r2.py.v1.bak before running this (MINOR 10 discipline).
+#
+# Run from the repository root:
+#   python -I proposals/349-operator-side-link-state-clause/patch_349_r2_neg.py
+
+import hashlib
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+TARGET = os.path.join(HERE, "make_payload_349_r2.py")
+R1SRC = os.path.join(HERE, "payload_src_349_r1.tex")
+R2SRC = os.path.join(HERE, "payload_src_349_r2.tex")
+
+BS = chr(92).encode()      # one backslash, built without a literal escape
+BS2 = BS * 2               # two: a raw-string regex escape for a literal backslash
+BS3 = BS * 3               # three: BS2 + `\(`, i.e. literal backslash + literal paren
+
+pre = open(TARGET, "rb").read()
+print("PRE  %d B  sha1 %s" % (len(pre), hashlib.sha1(pre).hexdigest()))
+
+# ---------------------------------------------------------------- old blocks
+OLD_NEG = (
+    b'NEG = [\n'
+    b'    ("neg:four-statements-are-new", rb"Four statements are new"),\n'
+    b'    ("neg:scalar-reduction-used-above", rb"scalar reduction of the label index used above"),\n'
+    b'    ("neg:scalar-reduction-short", rb"on the scalar reduction of the label index"),\n'
+    b'    ("neg:T1-unbounded-unqualified",\n'
+    b'     rb"and ' + BS + b'(T_1' + BS + b') is unbounded on the zero-mode subspace' + BS + b'. Moreover"),\n'
+    b'    ("neg:no-relative-bound-unqualified", rb"grows without bound: ' + BS + b'(P_1' + BS + b') admits no"),\n'
+    b'    ("neg:ratio-growth-mislabel",\n'
+    b'     rb"the ratio growth recorded above is a ' + BS + b'(y' + BS + b')-dependence diagnostic rather than"),\n'
+    b'    ("neg:exactly-second-order", rb"exactly second-order differential"),\n'
+    b']\n'
+)
+
+NEW_NEG = (
+    b'# (name, regex searched on the whitespace-normalized view, round-1 wording\n'
+    b'# to inject).  A regex that must match a literal TeX backslash carries three\n'
+    b'# backslashes, so the engine reads an escaped backslash followed by an\n'
+    b'# escaped parenthesis; see the docstring of patch_349_r2_neg.py for the\n'
+    b'# vacuous-guard defect this repairs.\n'
+    b'NEG = [\n'
+    b'    ("neg:four-statements-are-new",\n'
+    b'     rb"Four statements are new", b"Four statements are new."),\n'
+    b'    ("neg:scalar-reduction-used-above",\n'
+    b'     rb"scalar reduction of the label index used above",\n'
+    b'     b"the scalar reduction of the label index used above"),\n'
+    b'    ("neg:scalar-reduction-short",\n'
+    b'     rb"on the scalar reduction of the label index",\n'
+    b'     b"on the scalar reduction of the label index"),\n'
+    b'    ("neg:T1-unbounded-unqualified",\n'
+    b'     rb"and ' + BS3 + b'(T_1' + BS3 + b') is unbounded on the zero-mode subspace' + BS2 + b'. Moreover",\n'
+    b'     b"and ' + BS + b'(T_1' + BS + b') is unbounded on the zero-mode subspace. Moreover"),\n'
+    b'    ("neg:no-relative-bound-unqualified",\n'
+    b'     rb"grows without bound: ' + BS3 + b'(P_1' + BS3 + b') admits no",\n'
+    b'     b"grows without bound: ' + BS + b'(P_1' + BS + b') admits no"),\n'
+    b'    ("neg:ratio-growth-mislabel",\n'
+    b'     rb"the ratio growth recorded above is a ' + BS3 + b'(y' + BS3 + b')-dependence diagnostic rather than",\n'
+    b'     b"the ratio growth recorded above is a ' + BS + b'(y' + BS + b')-dependence diagnostic rather than"),\n'
+    b'    ("neg:exactly-second-order",\n'
+    b'     rb"exactly second-order differential", b"exactly second-order differential"),\n'
+    b']\n'
+)
+
+# idempotent: the dict is deleted on the first run, so its absence is a pass
+_i0 = pre.find(b'_LIT_NEG = {\n')
+if _i0 < 0:
+    OLD_LIT_BLOCK = b""
+else:
+    _i1 = pre.find(b'\n}\n', _i0)
+    assert _i1 > _i0, "end of _LIT_NEG dict not found"
+    OLD_LIT_BLOCK = pre[_i0:_i1 + 3]
+
+OLD_LOOP = (
+    b'for name, rx in NEG:\n'
+    b'    LIT = _LIT_NEG.get(rx)\n'
+    b'    assert LIT is not None, "no injection literal for neg guard " + name\n'
+    b'    INJ[name] = (PL.rstrip(b"\\n") + b"\\n" + LIT + b"\\n\\n").replace(b"\\n", b"\\r\\n")\n'
+)
+NEW_LOOP = (
+    b'for name, rx, LIT in NEG:\n'
+    b'    INJ[name] = (PL.rstrip(b"\\n") + b"\\n" + LIT + b"\\n\\n").replace(b"\\n", b"\\r\\n")\n'
+)
+
+OLD_SET = b'assert set(INJ) == {n for n, _ in NEG} | {n for n, _ in BAN}, \\'
+NEW_SET = b'assert set(INJ) == {n for n, _, _ in NEG} | {n for n, _ in BAN}, \\'
+
+OLD_XG = (
+    b'    for name, rx in NEG:\n'
+    b'        if re.search(rx, v, re.IGNORECASE):\n'
+    b'            bad.append(name)\n'
+)
+NEW_XG = (
+    b'    for name, rx, _lit in NEG:\n'
+    b'        if re.search(rx, v, re.IGNORECASE):\n'
+    b'            bad.append(name)\n'
+)
+
+EDITS = [
+    ("NEG table -> triples", OLD_NEG, NEW_NEG),
+    ("extra_guards NEG loop -> 3-tuples", OLD_XG, NEW_XG),
+    ("delete the _LIT_NEG dict", OLD_LIT_BLOCK, b""),
+    ("6b loop -> tuple unpack", OLD_LOOP, NEW_LOOP),
+    ("INJ coverage assert -> 3-tuples", OLD_SET, NEW_SET),
+]
+
+out = pre
+for tag, old, new in EDITS:
+    if not old:
+        print("ALREADY APPLIED : %s  (nothing to delete)" % tag)
+        continue
+    n = out.count(old)
+    if n == 0:
+        assert new == b"" or out.count(new) >= 1, "%s: neither form present" % tag
+        print("ALREADY APPLIED : %s" % tag)
+        continue
+    assert n == 1, "%s: anchor occurs %d times (expected 1)" % (tag, n)
+    out = out.replace(old, new, 1)
+    print("EDITED        : %s  (-%d +%d B)" % (tag, len(old), len(new)))
+
+# ---------------------------------------------------------------- controls
+def norm(b):
+    return re.sub(rb"\s+", b" ", b)
+
+
+r1n = norm(open(R1SRC, "rb").read())
+r2n = norm(open(R2SRC, "rb").read())
+
+# the three repaired phrases: (regex, round-1 wording as it appears in the file)
+FIXED = [
+    (rb"and " + BS3 + rb"(T_1" + BS3 + rb") is unbounded on the zero-mode subspace"
+     + BS + rb". Moreover",
+     b"and " + BS + b"(T_1" + BS + b") is unbounded on the zero-mode subspace. Moreover"),
+    (rb"grows without bound: " + BS3 + rb"(P_1" + BS3 + rb") admits no",
+     b"grows without bound: " + BS + b"(P_1" + BS + b") admits no"),
+    (rb"the ratio growth recorded above is a " + BS3 + rb"(y" + BS3
+     + rb")-dependence diagnostic rather than",
+     b"the ratio growth recorded above is a " + BS + b"(y" + BS
+     + b")-dependence diagnostic rather than"),
+]
+# the three OLD vacuous regexes, verbatim as they were written
+VACUOUS = [
+    rb"and \(T_1\) is unbounded on the zero-mode subspace\. Moreover",
+    rb"grows without bound: \(P_1\) admits no",
+    rb"the ratio growth recorded above is a \(y\)-dependence diagnostic rather than",
+]
+
+print("\n== C1/C2 controls, witnessed against the REAL round-1 and round-2 bytes ==")
+for j, (rx, lit) in enumerate(FIXED):
+    assert norm(lit) in r1n , \
+        "C1.%d: the literal does not occur in payload_src_349_r1.tex" % j
+    assert re.search(rx, r1n, re.IGNORECASE), \
+        "C1.%d: the FIXED regex does not match the round-1 wording" % j
+    assert not re.search(rx, r2n, re.IGNORECASE), \
+        "C1.%d: the FIXED regex matches the LIVE round-2 payload" % j
+    print("C1 CTRL OK    : fixed regex %d matches the round-1 bytes and not the "
+          "live round-2 bytes" % j)
+for j, rx in enumerate(VACUOUS):
+    assert not re.search(rx, r1n, re.IGNORECASE), \
+        "C2.%d: the OLD regex unexpectedly matched round 1; the diagnosis is wrong" % j
+    print("C2 CTRL OK    : old vacuous regex %d does NOT match the round-1 bytes, "
+          "which is exactly why its control was dead" % j)
+# C2b teeth on the other side: the old regex DOES match a backslash-free copy,
+# proving it was looking for the wrong token rather than being too specific.
+flat = b"and (T_1) is unbounded on the zero-mode subspace. Moreover"
+assert re.search(VACUOUS[0], flat), "C2b: the old regex does not match even a " \
+    "backslash-free copy; the diagnosis is incomplete"
+print("C2b CTRL OK   : the old regex matches only a backslash-free copy, confirming "
+      "it searched for the wrong token")
+
+# C3 the edited generator must compile and carry no stale symbol
+compile(out, TARGET, "exec")
+assert out.count(b"NEG = [") == 1, "NEG table count changed"
+assert b"_LIT_NEG" not in out, "_LIT_NEG survived the edit"
+assert out.count(b"for name, rx, LIT in NEG:") == 1, "6b loop not installed"
+assert out.count(b"for name, rx, _lit in NEG:") == 1, "extra_guards loop not installed"
+assert b"for name, rx in NEG:" not in out, "a 2-tuple NEG loop survived"
+assert out.count(b"{n for n, _, _ in NEG}") == 1, "coverage assert not installed"
+print("C3 CTRL OK    : generator compiles, one NEG table, no _LIT_NEG, loop and "
+      "coverage assert installed")
+
+if out == pre:
+    print("\nPATCH PASS (no byte moved; already applied)")
+    sys.exit(0)
+
+open(TARGET, "wb").write(out)
+print("\nPOST %d B  sha1 %s  (%+d B)"
+      % (len(out), hashlib.sha1(out).hexdigest(), len(out) - len(pre)))
+print("PATCH PASS")

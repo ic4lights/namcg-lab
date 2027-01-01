@@ -1,0 +1,203 @@
+"""patch_349_r1b.py -- the r1b revision of package 349, applied by asserted byte
+surgery, never by hand edit.
+
+WHY THIS REVISION EXISTS.  The round-1 payload source stated the Lemma D
+conclusion as
+
+    with \(Q_{vv}\) a nonzero constant-coefficient operator, so the
+    operator-norm Neumann criterion fails for every \(\epsilon\ne0\).
+
+"Q_vv is a nonzero OPERATOR" does not entail "the t^2 term does not annihilate
+the field".  What the argument needs is \(Q_{vv}\phi\ne0\) for the field of the
+translation family, and the pack already carried that qualifier inside the F3
+check message ("grows at least quadratically whenever Q_vv phi != 0") without
+carrying it into the payload.  This patch aligns the payload with its own pack.
+It changes NO mathematical content: the witness the pack uses satisfies
+\(Q_{vv}\phi\ne0\), and the new check F5 proves that on the record.
+
+WHAT IT DOES.
+  1. backs up the pinned round-1 bytes of the two files it edits, asserting the
+     old sha1 first (the item-118 lesson: an in-place edit of a hash-pinned
+     file must leave the auditable old version behind);
+  2. applies three asserted single-occurrence replacements:
+       payload source : the Lemma D conclusion sentence;
+       verify script  : a new check F5 (Q_vv phi_S nonzero on the recorded
+                        witness, and Q_vv annihilating constants as teeth);
+       generator      : the SRC/INS/POST pins and the one REQ guard that
+                        quoted the old sentence;
+  3. prints every new hash and length so the proposal can record both versions.
+
+Run:  python -I proposals/349-operator-side-link-state-clause/patch_349_r1b.py
+Expected final line: PATCH PASS
+"""
+import hashlib
+import io
+import os
+import sys
+
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+
+SRC = os.path.join(HERE, "payload_src_349_r1.tex")
+VER = os.path.join(HERE, "verify_349_r1.py")
+GEN = os.path.join(HERE, "make_payload_349_r1.py")
+
+SRC_SHA1_OLD = "5ca926ae1636e921575e41205e2ba3578e2d1491"
+SRC_LEN_OLD = 4911
+VER_SHA1_OLD = None  # recorded, not pinned: the verify script is not hash-pinned
+GEN_SHA1_OLD = None
+
+
+def sha1(b):
+    return hashlib.sha1(b).hexdigest()
+
+
+def read(p):
+    with open(p, "rb") as fh:
+        return fh.read()
+
+
+def backup(p, tag):
+    """Copy the old bytes aside under a versioned name; never overwrite a backup."""
+    dst = os.path.join(HERE, os.path.basename(p).replace(".py", ".py." + tag)
+                       if p.endswith(".py") else
+                       os.path.basename(p).replace(".tex", ".tex." + tag))
+    if os.path.exists(dst):
+        print("  backup already exists, not overwritten: %s" % os.path.basename(dst))
+    else:
+        with open(dst, "wb") as fh:
+            fh.write(read(p))
+        print("  backup %s  (%d B, sha1 %s)" % (os.path.basename(dst),
+                                                len(read(p)), sha1(read(p))))
+    return dst
+
+
+def sub1(data, old, new, tag):
+    """Asserted single-occurrence byte replacement."""
+    n = data.count(old)
+    assert n == 1, "%s: expected exactly 1 occurrence, found %d" % (tag, n)
+    out = data.replace(old, new)
+    assert out != data, "%s: replacement was a no-op" % tag
+    print("  %-34s %d B -> %d B  (delta %+d)" % (tag, len(data), len(out),
+                                                 len(out) - len(data)))
+    return out
+
+
+print("== 0. pins of the round-1 bytes ==")
+src0 = read(SRC)
+assert sha1(src0) == SRC_SHA1_OLD, "payload source sha1 %s != pinned %s" % (
+    sha1(src0), SRC_SHA1_OLD)
+assert len(src0) == SRC_LEN_OLD, "payload source %d B != pinned %d" % (
+    len(src0), SRC_LEN_OLD)
+print("  payload source      %d B  sha1 %s  (PIN MATCHED)" % (len(src0), sha1(src0)))
+ver0 = read(VER)
+gen0 = read(GEN)
+print("  verify script       %d B  sha1 %s" % (len(ver0), sha1(ver0)))
+print("  generator           %d B  sha1 %s" % (len(gen0), sha1(gen0)))
+
+print("\n== 1. backups of the pinned bytes ==")
+backup(SRC, "v1.bak")
+backup(VER, "v1.bak")
+backup(GEN, "v1.bak")
+
+print("\n== 2a. payload source: the Lemma D conclusion ==")
+OLD_P = (b"with \\(Q_{vv}\\) a nonzero constant-coefficient operator, so the "
+         b"operator-norm\nNeumann criterion fails for every \\(\\epsilon\\ne0\\).\n")
+NEW_P = (b"with \\(Q_{vv}\\) constant-coefficient; whenever \\(Q_{vv}\\phi\\ne0\\) "
+         b"the\noperator-norm Neumann criterion fails for every "
+         b"\\(\\epsilon\\ne0\\).\n")
+src1 = sub1(src0, OLD_P, NEW_P, "payload: Lemma D conclusion")
+assert src1.count(b"\n") == src0.count(b"\n"), "payload line count moved"
+assert not src1.startswith(b"\xef\xbb\xbf"), "BOM introduced"
+assert b"\r" not in src1, "CR introduced into the LF source"
+assert all(len(ln) <= 98 for ln in src1.split(b"\n")), "a line exceeds 98 chars"
+src1.decode("ascii")
+
+print("\n== 2b. verify script: the new check F5 ==")
+ANCH = b"   gr[-1][1] / gr[0][1] > 6.0)\n"
+F5 = ANCH + b'''
+qvvS = l2(to_grid(diff_apply(QvvL, [sp.Integer(0)] * 4, sp.Integer(0), phS)))
+qvvC = l2(to_grid(diff_apply(QvvL, [sp.Integer(0)] * 4, sp.Integer(0),
+                             sp.Integer(1))))
+phiSn = l2(to_grid(phS))
+ok("F5 the t^2 coefficient of F4 is nonzero on the RECORDED witness: "
+   "||Q_vv phi_S|| = %.4f, %.4f%% of ||phi_S|| = %.4f, while Q_vv annihilates "
+   "every constant field (%.1f).  So the growth measured in F4 is the Q_vv term "
+   "and not a grid artifact, the payload qualifier 'whenever Q_vv phi != 0' is "
+   "satisfied by the witness this pack uses, and F5 has teeth on the constant "
+   "field",
+   (qvvS, 100.0 * qvvS / phiSn, phiSn, qvvC), qvvS > 0.0 and qvvC == 0.0)
+'''
+ver1 = sub1(ver0, ANCH, F5, "verify: check F5")
+compile(ver1.decode("utf-8"), VER, "exec")
+
+print("\n== 2c. generator: the one REQ guard that quoted the old sentence ==")
+gen1 = sub1(gen0, b'("s3:Qvv-nonzero", b"nonzero constant-coefficient operator"),',
+            b'("s3:Qvv-phi-nonzero", b"whenever \\\\(Q_{vv}\\\\phi\\\\ne0\\\\)"),',
+            "generator: REQ guard s3")
+compile(gen1.decode("utf-8"), GEN, "exec")
+
+print("\n== 3. new pins ==")
+with open(SRC, "wb") as fh:
+    fh.write(src1)
+with open(VER, "wb") as fh:
+    fh.write(ver1)
+with open(GEN, "wb") as fh:
+    fh.write(gen1)
+
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+import payload_kit as pk  # noqa: E402
+
+pre = read(os.path.join(ROOT, "chapters", "appH-microscopic-proofs.tex"))
+ANCHOR = (b"\\paragraph{Missing step.}\r\n"
+          b"Either route of the Problem~A item of Section~\\ref{sec:ch17-done}:")
+assert pre.count(ANCHOR) == 1, "anchor not unique in PRE"
+payload = pk.to_crlf_payload(src1)
+post = pk.splice_before(pre, ANCHOR, payload)
+post_lines = post.split(b"\r\n")
+newpins = dict(
+    SRC_SHA1=sha1(src1), SRC_LEN=len(src1),
+    INS_SHA1=pk.sha1(payload), INS_LEN=len(payload), INS_CRLF=payload.count(b"\r\n"),
+    POST_SHA1=pk.sha1(post), POST_LEN=len(post), POST_CRLF=post.count(b"\r\n"),
+    POST_ANCHOR_LINE=pk.line_of(post, post.index(ANCHOR)),
+    POST_PAYLOAD_FIRST=pk.line_of(post, post.index(payload)),
+)
+newpins["POST_PAYLOAD_LAST"] = (newpins["POST_PAYLOAD_FIRST"]
+                                + payload.count(b"\n") - 1)
+print("  payload source : %d B  sha1 %s" % (newpins["SRC_LEN"], newpins["SRC_SHA1"]))
+print("  INS (CRLF)     : %d B  sha1 %s  %d CRLF"
+      % (newpins["INS_LEN"], newpins["INS_SHA1"], newpins["INS_CRLF"]))
+print("  POST           : %d B  sha1 %s  %d CRLF"
+      % (newpins["POST_LEN"], newpins["POST_SHA1"], newpins["POST_CRLF"]))
+print("  payload at POST lines %d-%d, anchor at POST line %d"
+      % (newpins["POST_PAYLOAD_FIRST"], newpins["POST_PAYLOAD_LAST"],
+         newpins["POST_ANCHOR_LINE"]))
+
+print("\n== 4. rewrite the generator pins from the computed values ==")
+repl = [
+    (b'SRC_SHA1 = "5ca926ae1636e921575e41205e2ba3578e2d1491"',
+     b'SRC_SHA1 = "%s"' % newpins["SRC_SHA1"].encode()),
+    (b"SRC_LEN = 4911", b"SRC_LEN = %d" % newpins["SRC_LEN"]),
+    (b'INS_SHA1 = "046dc0954dd0f79647059f7a0da6499c7812e2af"',
+     b'INS_SHA1 = "%s"' % newpins["INS_SHA1"].encode()),
+    (b"INS_LEN = 5002", b"INS_LEN = %d" % newpins["INS_LEN"]),
+    (b"INS_CRLF = 89", b"INS_CRLF = %d" % newpins["INS_CRLF"]),
+    (b'POST_SHA1 = "eee17ebeb63a384d99d4de6416d9e228787046a9"',
+     b'POST_SHA1 = "%s"' % newpins["POST_SHA1"].encode()),
+    (b"POST_LEN = 1879196", b"POST_LEN = %d" % newpins["POST_LEN"]),
+    (b"POST_CRLF = 11897", b"POST_CRLF = %d" % newpins["POST_CRLF"]),
+    (b"POST_ANCHOR_LINE = 4581", b"POST_ANCHOR_LINE = %d" % newpins["POST_ANCHOR_LINE"]),
+    (b"POST_PAYLOAD_FIRST, POST_PAYLOAD_LAST = 4492, 4580",
+     b"POST_PAYLOAD_FIRST, POST_PAYLOAD_LAST = %d, %d"
+     % (newpins["POST_PAYLOAD_FIRST"], newpins["POST_PAYLOAD_LAST"])),
+]
+gen1 = read(GEN)
+for old, new in repl:
+    gen1 = sub1(gen1, old, new, "generator pin %s" % old.split(b" =")[0].decode())
+compile(gen1.decode("utf-8"), GEN, "exec")
+with open(GEN, "wb") as fh:
+    fh.write(gen1)
+
+print("\nPATCH PASS")

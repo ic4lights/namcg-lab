@@ -1,0 +1,19 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+a554e2d283fdae93faeba04b584f90852510503b chapters/appH-microscopic-proofs.tex (1880233 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt
+Output written: 732 pages, 5064909 bytes
+probe 'concentration step': 4
+probe 'without witnessing unboundedness': 1
+probe 'five points are not a recorded limit': 1
+probe 'frozen at a fixed value': 1
+probe 'grows without bound whenever': 1
+probe 'square integrable near': 1
+probe 'PROGRAMME CONDITIONAL': 123
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+run_capped: rc=0 wall=48.8s

@@ -1,0 +1,22 @@
+[0.1s] witness built
+[6.0s] coefficients extracted
+[27.9s] compiled: DIR x2, EXP x6
+[27.9s] grid 24^4 step 1.000 box [-12,12) zero-modes 1
+[30.4s] base arrays
+
+-- Lemma B residual by evaluation route (NG=24, step 1.000) --
+  t=1  EXP 5.123e-15   DIR 7.401e-16   EXP-DIR gap 2.349e-15   WRAP 5.277e-16
+  t=2  EXP 1.190e-13   DIR 8.711e-16   EXP-DIR gap 2.462e-14   WRAP 7.403e-16
+  t=3  EXP 2.115e-13   DIR 9.577e-15   EXP-DIR gap 1.094e-13   WRAP 2.437e-15
+  t=4  EXP 2.506e-11   DIR 2.501e-11   EXP-DIR gap 4.812e-13   WRAP 5.551e-12
+  t=5  EXP 2.364e-08   DIR 2.364e-08   EXP-DIR gap 9.292e-13   WRAP 5.171e-09
+  t=6  EXP 7.546e-06   DIR 7.546e-06   EXP-DIR gap 1.944e-12   WRAP 1.672e-06
+
+-- verdict --
+  max EXP-route residual : 7.546e-06
+  max DIR-route residual : 7.546e-06
+  [PASS] the two independent evaluation routes agree (EXP vs DIR gap < 1e-9)   max gap 1.944e-12
+  [PASS] the DIR-route residual for Lemma B is at the grid level (< 1e-4)   max 7.546e-06
+  => the EXP and DIR routes agree to 1.944e-12, so the residual is a property of the GRID, not of the evaluation; the WRAP column isolates box truncation
+[69.3s] done; failures 0
+run_capped: rc=0 wall=70.4s

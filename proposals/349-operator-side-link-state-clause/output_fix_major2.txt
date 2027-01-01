@@ -1,0 +1,57 @@
+== 0. backups (both hashes recorded) ==
+  BACKUP ALREADY PRESENT, identical to the current bytes: payload_src_349_r2.tex.v1.bak    5959 B 96f9c49fd9ff186415888394fea9f9413625b3cb
+  BACKUP ALREADY PRESENT, identical to the current bytes: make_payload_349_r2.py.v3.bak   34299 B c612866f16dee4d263239aed0a0aa37ba785cdd0
+  [OK] payload source is the pinned round-2 draft (96f9c49fd9ff186415888394fea9f9413625b3cb, 5959 B)
+  [OK] generator is the pinned round-2 version (c612866f16de..., 34299 B)
+
+== 1. recover the old pins; prove the LIVE appH is the pinned PRE ==
+  [OK] old INS reproduced from the old source: 66e5f49b19a6797fdd57da5b437ba4e78b34178b 6065 B 104 CRLF
+  [OK] old POST artefact on disk: 98a56ebff53f725256c0e432ec1e38a50e02619d 1880259 B
+  [OK] LIVE chapters/appH-microscopic-proofs.tex is the pinned PRE: dcab5d3544d8f5c7686ae089a3576b635382bc44 1874194 B 11808 CRLF
+  [OK] old POST minus old INS == LIVE PRE (slice-recomputed, 1874194 B)
+  [OK] ANCHOR read back from the generator: 93 B, offset 594713, count 1
+  [OK] old POST == PRE[:off] + oldINS + ANCHOR + PRE[off+len(ANCHOR):] (splice arithmetic; splice_before CONSUMES the anchor and re-emits it once)
+
+== 2. payload edit (line-count neutral, LF only) ==
+  [OK] the draft four-line span occurs exactly once
+  [OK] payload source is LF-only before the edit
+  [OK] both spans are 4 lines, so the payload line count cannot move
+  [OK] backslash count preserved across the edit (2 == 2)
+  [OK] after the edit the new span occurs once and the draft span is gone
+  [OK] payload source still LF-only after the edit
+  [OK] payload source is still ASCII
+  [OK] no trailing whitespace on any line
+  [OK] longest NEW source line 70 B <= 72 (right-margin discipline at the source level)
+  [OK] line count unchanged: 102 LF
+  [OK] payload re-read from disk equals the edited bytes
+  [OK] payload sha1 moved: 96f9c49fd9ff186415888394fea9f9413625b3cb -> 1578b8a6d30bd450ba3282d01826ad19cd082b03
+  NEW SRC 1578b8a6d30bd450ba3282d01826ad19cd082b03  5933 B  102 LF
+
+== 3. recompute the generator's SRC and POST pins ==
+  [OK] POST arithmetic: 1874194 + 6039 = 1880233
+  [OK] POST contains the new INS once and the anchor once
+  [OK] POST LINE pins unchanged: payload 4492-4595, anchor 4596 (edit was line-neutral)
+  [OK] POST CRLF count unchanged: 11912
+  [OK] INS CRLF count unchanged: 104 (line-count neutral edit)
+  [OK] the eight pin lines were rewritten (SRC x3, INS x2, POST x3)
+  NEW SRC 1578b8a6d30bd450ba3282d01826ad19cd082b03 5933 B 102 LF | NEW INS 40aa39a654a591100ba2af96d098264bdf4ad442 6039 B 104 CRLF | NEW POST a554e2d283fdae93faeba04b584f90852510503b 1880233 B 11912 CRLF
+
+== 4. guard edits: REQ rename, BAN entry, injection literal, comment ==
+  [OK] the ambiguous draft phrase is absent from the edited payload
+  [OK] the new BAN guard is installed exactly once
+  [OK] the old REQ guard name is gone
+  [OK] the new REQ guard is installed exactly once
+  [OK] the banned phrase appears in the BAN regex and in its injection literal
+  [OK] generator re-read from disk equals the edited bytes
+  [OK] generator sha1 moved: c612866f16de... -> 8271a0bccacafe204f6f88cc81811ed7d8b6b7b8
+  [OK] edited generator compiles
+
+== 5. cross-checks ==
+  [OK] LIVE appH STILL untouched after every write (dcab5d3544d8f5c7686ae089a3576b635382bc44)
+  [OK] no backup was written into chapters/
+  [OK] new INS carries no adjacent doubled substring of 8..512 bytes
+  [OK] new INS does not contain the banned phrase
+
+0 failure(s)
+FIX PASS
+run_capped: rc=0 wall=0.2s

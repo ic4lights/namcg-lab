@@ -1,0 +1,228 @@
+== 0. payload-kit selftest ==
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+kit selftest: OK
+
+== 1. source pin ==
+1578b8a6d30bd450ba3282d01826ad19cd082b03  5933 B  102 LF  OK
+== 1b. source hygiene guards + injected positive controls ==
+MUST-PASS ok  : source hygiene accepts the live source
+CTRL FIRED   : src bare-lf
+CTRL FIRED   : src bom
+CTRL FIRED   : src closer
+CTRL FIRED   : src control-byte
+CTRL FIRED   : src double-blank
+CTRL FIRED   : src inline-split
+CTRL FIRED   : src non-ascii
+CTRL FIRED   : src start
+CTRL FIRED   : src trailing-ws
+CTRL FIRED   : src undefined-ref
+MUST-PASS ok  : source pin accepts the live source
+CTRL FIRED   : source pin rejects a one-byte perturbation   (sha1 a18e21a1d5b626c904d0567701c126aab4f29d48)
+CTRL FIRED   : source pin rejects a truncation   (sha1 1865022572b769fbf64bb83dbd0bd504006aff63)
+
+== 2. PRE pin ==
+dcab5d3544d8f5c7686ae089a3576b635382bc44  1874194 B  11808 CRLF  OK
+MUST-PASS ok  : PRE pin accepts the live appH
+CTRL FIRED   : PRE pin rejects a one-byte perturbation   (sha1 d04d295913c1cd84a6b5d7783178c61c4f542a98)
+CTRL FIRED   : PRE pin rejects a truncation   (sha1 39c6facfdb6230c7195a87999867213242bf944a)
+
+== 3. anchor ==
+offset 594713  line 4492  count 1  preceded by a blank line  OK
+MUST-PASS ok  : anchor pin accepts the live PRE
+CTRL FIRED   : anchor pin rejects a doubled anchor   (anchor occurs 2 times)
+CTRL FIRED   : anchor pin rejects a one-byte deletion elsewhere   (offset 594712)
+MUST-PASS ok  : the two-line anchor is necessary: the one-line form is ambiguous
+
+== 4. payload bytes ==
+40aa39a654a591100ba2af96d098264bdf4ad442  6039 B  104 CRLF  escape survival OK
+MUST-PASS ok  : escape survival accepts the normalization
+CTRL FIRED   : escape survival rejects an eaten backslash   (escape survival {'\\theta': (4, 3)})
+CTRL FIRED   : escape survival rejects a substituted command   (escape survival {'\\phi': (37, 36), '\\psi': (0, 1)})
+CTRL FIRED   : escape survival rejects a dropped command   (escape survival {'\\phi': (37, 36)})
+MUST-PASS ok  : INS pin accepts the payload
+CTRL FIRED   : INS pin rejects a one-byte perturbation   (sha1 801e725c5adb79d6fe36d05d25855ffa43972382)
+
+== 5. kit guards (check_payload, with its own positive controls) ==
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+kit check_payload: CLEAN
+payload guards: ['closer']
+CTRL FIRED   : kit guard: payload not ending in the closer   (kit fired on the closer mutation: payload guards failed: ['closer'])
+payload guards: ['label:ass:nope']
+CTRL FIRED   : kit guard: an undefined label   (kit fired on the label mutation: payload guards failed: ['label:ass:nope'])
+payload guards: ['process-language']
+CTRL FIRED   : kit guard: process language   (kit fired on the process mutation: payload guards failed: ['process-language'])
+payload guards: ['closer-count']
+CTRL FIRED   : kit guard: the named-paragraph closer token occurs exactly once   (kit fired on the closer-count mutation: payload guards failed: ['closer-count'])
+
+== 6. package-specific guards ==
+extra guards: CLEAN
+
+== 6a. REQ deletion controls (one per guard) ==
+ECTRL-REQ FIRED class:constant-theta0
+ECTRL-REQ FIRED class:euclidean
+ECTRL-REQ FIRED class:weights-xi
+ECTRL-REQ FIRED class:degree-at-most-two
+ECTRL-REQ FIRED class:scalar-reduction-described
+ECTRL-REQ FIRED class:zero-mode
+ECTRL-REQ FIRED s1:moyal-truncation-a
+ECTRL-REQ FIRED s1:moyal-truncation-y
+ECTRL-REQ FIRED s1:whole-symbol-algebra
+ECTRL-REQ FIRED s1:even-cancel-odd-double
+ECTRL-REQ FIRED s1:fails-at-cubic
+ECTRL-REQ FIRED s1:ad-constant-coefficient
+ECTRL-REQ FIRED s1:P0-constant
+ECTRL-REQ FIRED s1:no-higher-order
+ECTRL-REQ FIRED s1:checked-family-scoping
+ECTRL-REQ FIRED s2:Dv-constant-coefficient
+ECTRL-REQ FIRED s2:lemmaA
+ECTRL-REQ FIRED s2:shift-required
+ECTRL-REQ FIRED s2:unshifted-false
+ECTRL-REQ FIRED s2:triangle-only
+ECTRL-REQ FIRED s2:concentration-ineq
+ECTRL-REQ FIRED s2:unbounded
+ECTRL-REQ FIRED s2:derived-not-measured
+ECTRL-REQ FIRED s3:composition-not-P1
+ECTRL-REQ FIRED s3:1-over-L-y-independent
+ECTRL-REQ FIRED s3:commutes-with-translation
+ECTRL-REQ FIRED s3:lemmaB
+ECTRL-REQ FIRED s3:identity-in-L2
+ECTRL-REQ FIRED s3:vanishing-integral
+ECTRL-REQ FIRED s3:square-integrable
+ECTRL-REQ FIRED s3:zero-mode-subspace-hypothesis
+ECTRL-REQ FIRED s3:affine-Dv-vanishes
+ECTRL-REQ FIRED s3:freezes-denominator
+ECTRL-REQ FIRED s3:relative-bound-hypothesis
+ECTRL-REQ FIRED s3:finite-relative-bound
+ECTRL-REQ FIRED s3:analytic-perturbation
+ECTRL-REQ FIRED s3:this-decomposition
+ECTRL-REQ FIRED s3:P2-order-t-squared
+ECTRL-REQ FIRED s3:Dv2-defined
+ECTRL-REQ FIRED s3:Qvv-defined
+ECTRL-REQ FIRED s3:Qvv-phi-nonzero
+ECTRL-REQ FIRED s3:neumann-fails
+ECTRL-REQ FIRED s3:sufficient-not-necessary
+ECTRL-REQ FIRED s4:affine-separates
+ECTRL-REQ FIRED s4:P1-unbounded-affine
+ECTRL-REQ FIRED s4:T1-scale-invariant
+ECTRL-REQ FIRED s4:Qvv-vanishes-affine
+ECTRL-REQ FIRED s4:criterion-available
+ECTRL-REQ FIRED s4:neither-nor
+ECTRL-REQ FIRED s4:five-measured-ratios
+ECTRL-REQ FIRED s4:y-dependence-witnessed
+ECTRL-REQ FIRED s4:not-witnessing-unboundedness
+ECTRL-REQ FIRED s4:five-points-not-limit
+ECTRL-REQ FIRED s4:affine-constant-ratio-unbounded
+ECTRL-REQ FIRED s4:concentration-supplies
+ECTRL-REQ FIRED den:ass-not-derived
+ECTRL-REQ FIRED den:ass-dictionary-ref
+ECTRL-REQ FIRED den:rhoD-ref
+ECTRL-REQ FIRED den:K0-inclusion
+ECTRL-REQ FIRED den:identification
+ECTRL-REQ FIRED den:centre
+ECTRL-REQ FIRED den:lorentzian
+ECTRL-REQ FIRED den:rules-out-one-route
+ECTRL-REQ FIRED den:relaxation-open
+ECTRL-REQ FIRED den:class-restated
+ECTRL-REQ FIRED status:operator-side-paragraph
+ECTRL-REQ FIRED status:programme-conditional
+REQ deletion controls: 67/67 fired
+
+== 6b. NEG and BAN injected controls ==
+ECTRL-FIRED ban:348-misstatement-degree-one
+ECTRL-FIRED ban:348-misstatement-linear-grow
+ECTRL-FIRED ban:always
+ECTRL-FIRED ban:ass-derived-claim
+ECTRL-FIRED ban:both-directions-ambiguous
+ECTRL-FIRED ban:breakthrough
+ECTRL-FIRED ban:cite
+ECTRL-FIRED ban:correction-term
+ECTRL-FIRED ban:diagnostic-mislabel
+ECTRL-FIRED ban:hardcode-chapter
+ECTRL-FIRED ban:label-index-used-above
+ECTRL-FIRED ban:never
+ECTRL-FIRED ban:new-label
+ECTRL-FIRED ban:novel
+ECTRL-FIRED ban:obvious
+ECTRL-FIRED ban:packet
+ECTRL-FIRED ban:problem-A-solved
+ECTRL-FIRED ban:process-as-proposed
+ECTRL-FIRED ban:process-researcher
+ECTRL-FIRED ban:pursu
+ECTRL-FIRED ban:remarkable
+ECTRL-FIRED ban:trivial
+ECTRL-FIRED neg:T1-unbounded-unqualified
+ECTRL-FIRED neg:exactly-second-order
+ECTRL-FIRED neg:four-statements-are-new
+ECTRL-FIRED neg:no-relative-bound-unqualified
+ECTRL-FIRED neg:ratio-growth-mislabel
+ECTRL-FIRED neg:scalar-reduction-short
+ECTRL-FIRED neg:scalar-reduction-used-above
+package guards: 96 (67 req + 7 neg + 22 ban), injected controls fired: 29
+
+== bounded adjacent-duplication guard (varying span) ==
+clean payload: adjacent doubled substring >= 8 bytes: NONE
+CTRL FIRED   : duplication: the 33-byte live span doubling is caught   (caught (4105, 33))
+CTRL FIRED   : duplication: the length-lmin 8-byte boundary doubling is caught   (caught (4106, 8))
+CTRL FIRED   : duplication: the 512-byte span doubling is caught   (caught (4106, 512))
+  fixed-length-8 variant on the same 33-byte corruption: MISSED (documents why the span length varies)
+MUST-PASS ok  : no false positive: a non-adjacent repetition of the head is not flagged
+
+== 7. splice ==
+PRE   sha1 dcab5d3544d8f5c7686ae089a3576b635382bc44  1874194 B
+INS   sha1 40aa39a654a591100ba2af96d098264bdf4ad442  6039 B  CRLF=104
+POST  sha1 a554e2d283fdae93faeba04b584f90852510503b  1880233 B
+anchor PRE line 4492, POST line 4596
+payload POST lines 4492-4595
+POST arithmetic: 1874194 + 6039 = 1880233  OK; slice-recomputed POST identical
+POST pin OK (a554e2d283fdae93faeba04b584f90852510503b, 1880233 B, 11912 CRLF); payload at POST lines 4492-4595, anchor at POST line 4596
+MUST-PASS ok  : POST pin accepts the spliced file
+CTRL FIRED   : POST pin rejects a one-byte perturbation   (sha1 c84b4172e6638b21d1c37db54267133fcf4c2a98)
+CTRL FIRED   : POST pin rejects a truncation   (sha1 19e516a9f3b28b65a938dc0f5c06203695627a7b)
+CTRL FIRED   : splice control: payload not ending in CRLF CRLF   (payload must end with closer CRLF CRLF to keep the blank-line join)
+CTRL FIRED   : splice control: payload already present in PRE   (payload already present in PRE)
+CTRL FIRED   : splice control: anchor absent   (anchor occurs 0 times (must be exactly once))
+CTRL FIRED   : splice control: anchor occurring twice   (anchor occurs 2 times (must be exactly once))
+
+== 8. round-1 artefacts and the LIVE appH unchanged (nothing edited in place) ==
+R1-PIN ok  : payload_src_349_r1.tex           38e9873d3e41 4917 B
+R1-PIN ok  : payload_src_349_r1.tex.v1.bak    5ca926ae1636 4911 B
+R1-PIN ok  : verify_349_r1.py                 9a420e5717f6 40959 B
+R1-PIN ok  : verify_349_r1.py.v1.bak          98ce4f2b11f9 39697 B
+R1-PIN ok  : make_payload_349_r1.py           273d6aad7fab 25736 B
+R1-PIN ok  : make_payload_349_r1.py.v1.bak    b7b7b3c1bf18 25738 B
+R1-PIN ok  : diag_349_e5.py                   25689a0ebc87 8865 B
+R1-PIN ok  : patch_349_r1b.py                 b2869a498f1e 13906 B
+R1-PIN ok  : proposal-r1.md                   f2e8e2b85ccf 74276 B
+R1-PIN ok  : review-r1.md                     85ccdd1dde24 45977 B
+R1-PIN ok  : appH-spliced-349-r1.tex          e8f4b9cd317f 1879202 B
+LIVE appH untouched: dcab5d3544d8f5c7686ae089a3576b635382bc44  1874194 B  11808 CRLF
+
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\349-operator-side-link-state-clause\appH-spliced-349-r2.tex (1880233 B, sha1 a554e2d283fdae93faeba04b584f90852510503b)
+
+generator controls fired : 150
+generator controls dead  : 0 
+
+GENERATOR PASS
+run_capped: rc=0 wall=1.0s

@@ -1,0 +1,91 @@
+
+== A  Moyal truncation for a quadratic dressing (EXACT, raw series) ==   [0.0s]
+  [PASS] A0 witness degrees: a^l exactly 2 (4/4); the sandwich theta_0^T F theta_0 is ANTISYMMETRIC in (l,k), so exactly 12/16 entries have degree 1 and the 4 diagonal entries vanish identically; L(k) = k^T K_w k a nonzero quadratic form
+  [PASS] A1 [a^l,phi]_star = i theta_0^{mn} (d_m a^l)(d_n phi) EXACTLY for quadratic a (raw series to nmax=3: the even Moyal orders cancel in a commutator, the odd ones double, and the n>=3 terms of a quadratic a vanish)
+  [PASS] A2 [y^l,phi]_star = i theta_0^{ln} d_n phi EXACTLY, so ad_{y^l} is the first-order constant-coefficient operator i theta_0^{ln} d_n on the whole symbol algebra and P_0 = sum_l w_l ad^2_{y^l} is a constant-coefficient second-order differential operator
+  [CTRL FIRED] A-CTRL A1 has teeth: for a CUBIC dressing the nmax=2 truncation misses a term on 1/4 components, so the A1 closed form is a degree-2 statement and the lemma class below is exactly degree <= 2
+
+== B  P_1, P_2 as differential operators with polynomial coefficients (EXACT) ==   [2.1s]
+  B: deg q_1 = [1]  deg r_1 = [0]  s_1 = 0
+  B: deg q_2 = [2]  deg r_2 = [1]  s_2 = 0
+  [PASS] B1 P_1 is exactly a SECOND-order differential operator with AFFINE coefficients: deg q_1 = 1 on 16/16 entries, deg r_1 = 0, s_1 = 0. This is the hypothesis class of Lemma A and it is a consequence of A1/A2, not an assumption
+  [PASS] B2 P_2 is exactly a SECOND-order differential operator whose second-order coefficients are at most QUADRATIC in y: deg q_2 <= 2, deg r_2 <= 1, s_2 = 0 (the degree-2 part comes from (d a^l)(d a^l), a product of two linear functions)
+  [PASS] B3 the extraction is faithful: the extracted (q_1,r_1,s_1) reproduces the raw-Moyal P_1 on a degree-3 test field, so B1 is a statement about the recorded operator and not an artifact of the extraction
+  [PASS] B4 likewise for P_2
+
+== C  standard symbol sigma_{P_1}: degree 1 in y, nonzero gradient (EXACT) ==   [23.5s]
+  [PASS] C1 sigma_{P_1}(y,k) = e^{-ik.y}P_1e^{ik.y} is exactly affine-linear in y (deg_y = 1) with a nonzero gradient in 4/4 coordinate directions
+  [PASS] C2 deg_y sigma_{P_2} <= 2, so the degree-1 part of eps*sigma_{P_1} + eps^2*sigma_{P_2} is exactly eps*(the degree-1 part of sigma_{P_1}) and cannot be cancelled by P_2 at any eps != 0
+  [PASS] C3 cross-check: the coefficient-extracted standard symbol equals proposal 348's independent envelope symbol at its witness k = (1,2,3,4)/10 (residual 0) -- two constructions of sigma_{P_1} agree
+  [CTRL FIRED] C-CTRL C3 has teeth: at the perturbed k = (1,2,3,1/2) the residual is NONZERO
+  [PASS] C4 affine control: for affine dressing q is CONSTANT (deg 0 or 0-valued on 16/16, with at least one nonzero) and sigma_{P_1} is y-INDEPENDENT, so the hypothesis 'nonzero y-gradient' on which every lemma below rests fails exactly on the affine subclass
+  [CTRL FIRED] C-CTRL C1 discriminates: the y-gradient test returns 0/4 nonzero directions for the affine dressing
+
+== D  Lemma A: P phi_t = (P phi + t D_v phi)_t  (EXACT, no inequality) ==   [27.2s]
+  [PASS] D1 D_v has CONSTANT coefficients: deg (v.grad q_1) = 0 or 0-valued on 16/16 (with at least one nonzero) and v.grad r_1 = 0 because r_1 is constant, so D_v is a constant-coefficient second-order operator. The degree-1 growth of the coefficients of P_1 is exactly what the linear-in-t term absorbs
+  [PASS] D2 LEMMA A holds EXACTLY: P_1 phi_t = (P_1 phi + t D_v phi)_t on 4 test fields at v = (1/3,-1/2,2/5,1), t = 3/7 (max residual 0). NOTE the D_v phi term is shifted with phi: control D2b below shows the unshifted form P phi_t = t D_v phi + (P phi)_t is FALSE on the degree-3 test field. Consequence, with no inequality and no asymptotics: ||P_1 phi_t|| = ||P_1 phi + t D_v phi|| >= t||D_v phi|| - ||P_1 phi|| and ||phi_t|| = ||phi||, so P_1 is unbounded on L^2 whenever D_v phi != 0
+  [PASS] D3 Lemma A at a second (v,t) = ((1,0,0,-1), -5/2), including a NEGATIVE t (max residual 0)
+  [CTRL FIRED] D-CTRL D2b discriminates the two candidate statements: the unshifted form P phi_t = t D_v phi + (P phi)_t has residual 0 on the deg<=2 fields and 0.437 on the degree-3 field, so the shift of the D_v phi term is load-bearing and was caught by the degree-3 test field
+  [CTRL FIRED] D-CTRL D2 has teeth: adding y_0^2 to q_{00} puts P_1 outside the affine-coefficient class and the residual becomes nonzero (2/49)
+  [CTRL FIRED] D-CTRL D2 discriminates: for the affine dressing D_v is IDENTICALLY zero (q constant), so Lemma A carries no information there and the unboundedness of P_1 in the affine subclass must come from elsewhere (group G supplies it)
+
+== E  Lemma B (T_1 unbounded) and Lemma C (no relative bound) ==   [27.4s]
+  [PASS] E1 P_0 = -sum_l w_l theta_0^{la} theta_0^{lb} d_a d_b has CONSTANT coefficients (from A2), so P_0 phi_t = (P_0 phi)_t and ||P_0 phi_t|| is t-independent: the denominator of the relative-bound ratio is frozen while the numerator grows
+  [PASS] E2 P_0 e^{ik.y} = L(k) e^{ik.y} with L(k) = k^T K_w k (raw Moyal, ad applied twice at nmax=1) -- the recorded plane-wave datum, re-derived
+  [PASS] E3 1/L is y-independent (4/4 derivatives vanish), so every Moyal or Leibniz correction term of the composition P_0^{-1}P_1 carries a y-derivative of 1/L and vanishes: the composition symbol is the pointwise product sigma_{P_1}/L in the standard AND the Weyl convention alike. This is the premise review-r2 observation (2) found unrecorded in the corpus
+  E: grid 24^4 on [-12,12), step 1.000, ||L||_max 4.9348e+01, zero-mode 1
+  E: box [-12,12) with t<=4 and v=(1,1,-1,1): max |shift| 4, Gaussian reach 4+5 = 9 < 12.  t=5,6 are EXCLUDED, not because the identity fails but because the periodized field jumps at the face: measured by diag_349_e5.py
+  [CTRL FIRED] E0 grid machinery: the roll reproduces a shifted resolved Gaussian (rel dev 4.67e-16) and commutes with the multiplier 1/L (rel dev 5.12e-16). Without this control a flattened-array FFT passes every check below vacuously
+  E: ||phi||=7.7279e+00 ||P_0 phi||=4.5721e+01 ||D_v phi||=7.0907e+01 ||P_1 phi||=1.1371e+02 ||P_0^{-1}P_1 phi||=1.8755e+01
+  [PASS] E4 S_0 membership is effective: ||P_0^{-1}P_1 phi|| is finite and nonzero on the grid for phi = (|y|^2-4)e^{-|y|^2/2}, whose Fourier transform vanishes to second order at k = 0, and ||D_v phi|| > 0
+  [PASS] E4b the witness lies in S_0 EXACTLY: phi_hat(k) = -(2pi)^2|k|^2 e^{-|k|^2/2} (residual 0), which vanishes to second order at k=0 (phi_hat(0) = 0), so P_0^{-1} is applied inside the zero-mode hypothesis class recorded at appH L4436-4437
+  [CTRL FIRED] E4-CTRL E4b has teeth: the bare Gaussian e^{-|y|^2/2} WITHOUT the (|y|^2-4) factor has phi_hat(0) = (2pi)^2 != 0 and is NOT in S_0, so the test discriminates the hypothesis class
+  [PASS] E4c the grid zero mode is removed, not assumed: the computed DFT zero mode of the witness is 4.32e-06 relative to ||phi|| (the trapezoid aliasing tail of the exact cancellation int phi = 0) and Linv sets it to zero by construction
+  E: per-t Lemma B residual: ['(1, 5.12e-15)', '(2, 1.19e-13)', '(3, 2.12e-13)', '(4, 2.51e-11)']
+  [PASS] E5 LEMMA B holds on the grid: T_1 phi_t = (T_1 phi + t P_0^{-1} D_v phi)_t at t = 1..4 along v = (1,1,-1,1) (max relative deviation 2.51e-11). Hence ||T_1 phi_t|| >= t||P_0^{-1} D_v phi|| - ||T_1 phi||: P_0^{-1}P_1 is UNBOUNDED on L^2 restricted to S_0, for every non-affine quadratic dressing with D_v phi != 0.  Tolerance 1e-8: the measured residual is a box-truncation effect documented by diag_349_e5.py
+  [CTRL FIRED] E-CTRL E5 has teeth: the WRONG (unshifted) form T_1 phi_t = T_1 phi + t P_0^{-1} D_v phi -- i.e. forgetting to translate the right-hand side -- gives deviation 1.417e+00, five orders above the 1e-8 tolerance
+  E: (t, ||P_1 phi_t||/||P_0 phi||): ['(1, 2.931)', '(2, 3.976)', '(3, 5.276)', '(4, 6.684)']
+  E: (t, exact bound t||D_v phi||-||P_1 phi||): ['(1, -42.81)', '(2, 28.10)', '(3, 99.01)', '(4, 169.91)']
+  [PASS] E6 LEMMA C, exact part: the Lemma A bound ||P_1 phi_t|| >= t||D_v phi|| - ||P_1 phi|| holds on the grid at every t = 1..4, and the bound is positive and growing from t = 2, so ||P_1 phi_t||/||phi|| -> infinity: P_1 is NOT P_0-bounded with ANY finite relative bound ||P_1 phi|| <= a||P_0 phi|| + b||phi||, because ||P_0 phi_t|| = ||P_0 phi|| is frozen (E1) while the numerator grows without bound. The Kato-Rellich / analytic-perturbation route is blocked at the hypothesis level
+  [PASS] E6b NUM witness: the measured ratio ||P_1 phi_t||/||P_0 phi|| grows from 2.931 (t=1) to 6.684 (t=4), a factor 2.28
+  [CTRL FIRED] E-CTRL E6 discriminates: for the AFFINE dressing the same ratio is t-independent to 4.05e-14, because a constant-coefficient P_1 commutes with translations. The affine P_1 is nevertheless UNBOUNDED on L^2 (group G), so the ratio growth of 348 C4 is a y-DEPENDENCE diagnostic, not an L^2-unboundedness diagnostic
+
+== F  Lemma D: eps P_0^{-1}P_1 + eps^2 P_0^{-1}P_2 is unbounded ==   [99.9s]
+  [PASS] F1 the second-order coefficients of P_2 are quadratic, so the second difference Q_vv = sum_bn (d_v^2 q^{(2)}_{bn}) d_b d_n is a NONTRIVIAL constant-coefficient operator: 16/16 entries nonzero
+  [PASS] F2 P_2 phi_t = (P_2 phi + t D_v^{(2)} phi + (t^2/2) Q_vv phi)_t EXACTLY on 4 test fields at t = 2 (max residual 0.0): the P_2 contribution enters the translation family at order t^2, one order above P_1's
+  [PASS] F3 (eps P_1 + eps^2 P_2) phi_t = ((eps P_1 + eps^2 P_2) phi + t D_v(eps P_1 + eps^2 P_2) phi + (eps^2 t^2/2) Q_vv phi)_t EXACTLY at t = 2 on 4 test fields (max residual 0.0). Applying P_0^{-1} (translation-equivariant, E3) gives S phi_t with a leading t^2 coefficient (eps^2/2) P_0^{-1} Q_vv phi, so ||S phi_t|| grows at least quadratically whenever Q_vv phi != 0 and the operator-norm Neumann criterion ||eps T_1 + eps^2 T_2|| < 1 is unavailable for every eps != 0
+  F: (t, ||P_0^{-1}(eps P_1 + eps^2 P_2) phi_t||): ['(1, 17.172)', '(2, 43.337)', '(3, 86.331)', '(4, 145.902)']
+  [PASS] F4 NUM witness: ||P_0^{-1}(eps P_1 + eps^2 P_2) phi_t|| at eps = 1/3 grows from 17.172 (t=1) to 145.902 (t=4), a factor 8.50 (pure linear in t would give 4, pure quadratic 16; the t range is capped at 4 by the box truncation measured by diag_349_e5.py)
+
+== G  the affine subclass: P_1 UNBOUNDED while T_1 is BOUNDED (EXACT) ==   [158.5s]
+  [PASS] G1 affine subclass, recorded plane-wave datum re-derived: P_1 e^{ik.y} = k^T M_1 k e^{ik.y} with M_1 = theta_0^T(Da^T w + w Da)theta_0, i.e. 2(theta_0 k)^T w Da theta_0 k (appH L4398-4399, L4394)
+  [PASS] G2 the affine P_1 multiplier k^T M_1 k is homogeneous of degree 2 and NONZERO (14/16 entries of M_1 nonzero), so sup_k |m(k)| = infinity: P_1 is UNBOUNDED on L^2 inside the affine subclass, where sigma_{P_1} is y-independent and 348 C4's ratio is the constant 2.83
+  [PASS] G3 the affine T_1 = P_0^{-1}P_1 is the Fourier multiplier pi_1(k)/L(k), scale invariant in k (residual 0), hence bounded on the unit sphere by S_1/lambda_min(K_w) and bounded on S_0: the operator-norm Neumann criterion IS available there (appH L4428-4440)
+  [CTRL FIRED] G-CTRL G3 has teeth: S_1/lambda_min(K_w) = 4.3870 is finite and positive, so eps S_1 + eps^2 S_2 < lambda_min(K_w) is a genuine constraint rather than a vacuous one
+
+== H  corpus lineage (EXACT string searches on the live appH bytes) ==   [159.3s]
+  [PASS] H0 appH pin: sha1 dcab5d35..., 1874194 B, 11808 CRLF, no BOM
+  [PASS] H1 cited string present (L2290 ad-truncation)
+  [PASS] H1 cited string present (L4196 P_X expansion)
+  [PASS] H1 cited string present (L4197 P_0)
+  [PASS] H1 cited string present (L4199 P_1)
+  [PASS] H1 cited string present (L4204 P_2)
+  [PASS] H1 cited string present (L4212 plane-wave datum)
+  [PASS] H1 cited string present (L4213-4214 L(k))
+  [PASS] H1 cited string present (L4394 M_1)
+  [PASS] H1 cited string present (L4398 affine P_1 datum)
+  [PASS] H1 cited string present (L4432 criterion)
+  [PASS] H1 cited string present (L4437 zero-mode hypothesis)
+  [PASS] H1 cited string present (L4472-4473 target clause)
+  [PASS] H1 cited string present (L4471 the 348 ratios)
+  [PASS] H1 cited string present (L4472 affine control)
+  [PASS] H1 cited string present (L4472-4473 criterion)
+  [PASS] H1 cited string present (L4473-4475 named relaxation)
+  [CTRL FIRED] H-CTRL the search has teeth: a perturbed citation is NOT found
+  [CTRL FIRED] H-CTRL a second perturbation is NOT found
+
+checks / controls run : 60
+failures              : 0
+elapsed               : 159.3s
+RESULT                : ALL CHECKS AND CONTROLS PASS
+run_capped: rc=0 wall=161.2s

@@ -86,7 +86,9 @@ no status.
   paragraphs with `src` - the frozen mission-graph map is background only), after every integration (diff update),
   and at the end of a run that integrated at least one item. Use its chain partition at step (a) to choose
   disjoint parallel targets - the `CLAUDE.md` disjoint-work rule is then enforced from the frontier, not from
-  memory. Paste its `FRONTIER: ...` first line into the run digest. If it fails, choose targets from the current
+  memory. Paste the frontier's live counts into the run digest - read them from the
+  `counts_note_postNNN` key near the top of the file: line 1 there is a comment,
+  not a counts header. If it fails, choose targets from the current
   problem-ledger appendix's missing-step paragraphs directly and note it.
 - **`adversary`** attacks the plan and the joint body of results, not proposal texts (mode P pre-mortem, mode C
   assumption-collision scan, mode B counterexample probes; it never proposes fixes). Task it in mode P after the
@@ -246,8 +248,16 @@ It counts toward neither `--items` nor `--rounds`.
 - `REJECT` because the target step is false or circular with no salvage: record the no-go/negative result
   in the ledger. If the gatekeeper marks it M2/M3, treat as a milestone. Otherwise next item.
 - `NEEDS EVIDENCE` requiring the author (external data/reference you cannot obtain): stop the run.
-- `ACCEPT` with `FLAGS` containing `LABEL-CHANGE-PROPOSED` or `AUTHOR-DECISION` or `PRIOR-CLAIM-ERROR`: **do not
-  integrate**. Record, and stop the run (milestone).
+- `ACCEPT` with `FLAGS` containing `LABEL-CHANGE-PROPOSED`: **do not integrate**.
+  Record, and stop the run (milestone). This is the only flag on that line that stops
+  the run (CLAUDE.md hard rule 2).
+- `ACCEPT` with `FLAGS` containing `AUTHOR-DECISION` or `PRIOR-CLAIM-ERROR`: these do
+  NOT stop the run under the autonomy directive at the top of this file, which overrides
+  the stop rules below. A `PRIOR-CLAIM-ERROR` correction is written as a proposal and
+  integrated after an `ACCEPT`. An `AUTHOR-DECISION` that changes no status, priority or
+  completion label and keeps spacetime emergent is resolved by the researcher in a
+  "Decisions Taken" section. Queue either for the author only if it would change a
+  label or would make spacetime non-emergent.
 - `ACCEPT` with FLAGS `none`: go to (e).
 
 **e. Independence sanity check (you, cheaply).** Confirm the accepted proposal text does not add, remove, or
@@ -310,7 +320,8 @@ integrations; it is reported to the author with the smallest fix it names. Conta
 review is allowed under the autonomy directive.
 
 **Digest.** When the loop ends for any reason, write `reports/run-<YYYYMMDD-HHMM>.md` with exactly the contents listed at the
-end of `MILESTONE.md`, plus the `FRONTIER: ...` line from the pathfinder, if it ran during the run. Run `git log --oneline $BASE..HEAD`, `git diff --stat $BASE..HEAD`, and
+end of `MILESTONE.md`, plus the frontier's live counts key (the `counts_note_postNNN` record) from the
+pathfinder, if it ran during the run. Run `git log --oneline $BASE..HEAD`, `git diff --stat $BASE..HEAD`, and
 `git diff --stat -- chapters bib` for the uncommitted manuscript changes awaiting the author. Leave the digest,
 ledger, proposals, reviews and reports all uncommitted in the working tree; the author commits everything.
 

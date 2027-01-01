@@ -1,0 +1,2 @@
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+run_capped: rc=0 wall=0.2s

@@ -1,0 +1,17 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+eee17ebeb63a384d99d4de6416d9e228787046a9 chapters/appH-microscopic-proofs.tex (1879196 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt
+Output written: 732 pages, 5063037 bytes
+probe 'concentration step': 3
+probe 'derived rather than measured': 1
+probe 'dependence diagnostic': 1
+probe 'affine subclass separates': 1
+probe 'PROGRAMME CONDITIONAL': 123
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+run_capped: rc=0 wall=42.8s

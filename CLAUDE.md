@@ -83,7 +83,7 @@ party who can approve a merge.
 
 ## Build and verification
 
-- Use `python scripts/build_check.py`. It runs two `pdflatex -interaction=nonstopmode -halt-on-error namcg-book7.tex`
+- Use `python scripts/build_check.py`. It runs three `pdflatex -interaction=nonstopmode -halt-on-error namcg-book7.tex`
   passes, scans the log for undefined or multiply-defined references and for Overfull \hbox right-margin breaches (any box wider
   than the script's fail threshold fails the build; 2pt since item 130 - do not loosen without author approval),
   restores the tracked PDF with

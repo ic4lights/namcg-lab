@@ -287,8 +287,13 @@ def do_check(tree_hash, fhashes):
                     if current_ch == stored_ch:
                         print("DIGEST CURRENT")
                         sys.exit(0)
-                    # Content hash differs but dirty-chapters is yes -- acceptable
-                    print("DIGEST CURRENT")
+                    # Content hash differs but dirty-chapters is yes: expected on this
+                    # permanently-dirty tree (uncommitted integrations await the author),
+                    # so not a failure - but NOT the same fact as a hash match. These two
+                    # branches used to print identical output, which made the staleness
+                    # test unfailable whenever dirty-chapters was yes.
+                    print("DIGEST CURRENT (chapters-content DRIFT since the digest was written; "
+                          "re-hash pins before relying on it, or re-run make_digest.py)")
                     sys.exit(0)
         # Content actually changed
         print("DIGEST STALE")
