@@ -1,0 +1,7 @@
+== 0. backups (both hashes recorded) ==
+Traceback (most recent call last):
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\349-operator-side-link-state-clause\fix_major2.py", line 110, in <module>
+    assert back == old, \
+           ^^^^^^^^^^^
+AssertionError: a DIFFERENT backup already exists: C:\Users\redgi\Projects\namcg-lab@gpu\proposals\349-operator-side-link-state-clause\payload_src_349_r2.tex.v1.bak (96f9c49fd9ff186415888394fea9f9413625b3cb) vs C:\Users\redgi\Projects\namcg-lab@gpu\proposals\349-operator-side-link-state-clause\payload_src_349_r2.tex (1578b8a6d30bd450ba3282d01826ad19cd082b03)
+run_capped: rc=1 wall=0.2s

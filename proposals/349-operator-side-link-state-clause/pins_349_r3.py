@@ -1,7 +1,9 @@
 # pins_349_r3.py -- compute the round-3 SRC / INS / POST pins from the delivered
-# round-3 payload source and the UNCHANGED live PRE, independently of the
+# round-3 payload source and the UNCHANGED live PRE, INDEPENDENTLY of the
 # generator, so the pin table in proposal-r3.md is not a transcription of
-# generator output.
+# generator output.  READ-ONLY: this script writes nothing.  If the generator's
+# spliced artefact is present it is compared byte for byte, giving a second
+# independent splice that must agree.
 #
 # Run from the repository root:
 #   python -I proposals/349-operator-side-link-state-clause/pins_349_r3.py
@@ -18,6 +20,7 @@ import payload_kit as pk
 SRC_R3 = os.path.join(HERE, "payload_src_349_r3.tex")
 SRC_R2 = os.path.join(HERE, "payload_src_349_r2.tex")
 PRE_REL = "chapters/appH-microscopic-proofs.tex"
+SPLICED = os.path.join(HERE, "appH-spliced-349-r3.tex")
 
 PRE_SHA1 = "dcab5d3544d8f5c7686ae089a3576b635382bc44"
 PRE_LEN = 1874194
@@ -66,7 +69,7 @@ note(pk.escape_survival(src3, ins3) == {}, "escape survival clean")
 note(len(ins3) - len(ins2) == len(src3) - len(src2),
      "the INS delta equals the SRC delta: %+d B" % (len(ins3) - len(ins2)))
 
-print("\n== POST (splice, PRE recomputed independently by slicing) ==")
+print("\n== POST (splice, recomputed independently by slicing) ==")
 post = pk.splice_before(pre, ANCHOR, ins3)
 ia = pre.index(ANCHOR)
 alt = pre[:ia] + ins3 + ANCHOR + pre[ia + len(ANCHOR):]
@@ -79,7 +82,6 @@ note(post[:ia] == pre[:ia], "the PRE prefix is unmoved")
 note(post.count(b"\r\n") == PRE_CRLF + ins3.count(b"\r\n"),
      "POST CRLF %d = %d + %d" % (post.count(b"\r\n"), PRE_CRLF,
                                  ins3.count(b"\r\n")))
-# the pure-insert proof: deleting the payload slice reproduces PRE byte for byte
 lo = post.index(ins3)
 note(post[:lo] + post[lo + len(ins3):] == pre,
      "deleting the payload slice from POST reproduces PRE BYTE FOR BYTE "
@@ -90,6 +92,16 @@ print("  payload at POST lines %d-%d, anchor at POST line %d"
          pk.line_of(post, lo) + ins3.count(b"\n") - 1,
          pk.line_of(post, post.index(ANCHOR))))
 
+print("\n== cross-check against the generator's spliced artefact ==")
+if os.path.exists(SPLICED):
+    gen = open(SPLICED, "rb").read()
+    note(gen == post, "the generator's %s is BYTE-IDENTICAL to this independent "
+                      "splice (%d B, sha1 %s)" % (os.path.basename(SPLICED),
+                                                  len(gen), pk.sha1(gen)))
+else:
+    note(False, "%s not present yet -- run the generator first"
+         % os.path.basename(SPLICED))
+
 print("\n== round-2 POST, for the diff record ==")
 p2 = open(os.path.join(HERE, "appH-spliced-349-r2.tex"), "rb").read()
 note(pk.sha1(p2) == "a554e2d283fdae93faeba04b584f90852510503b" and len(p2) == 1880233,
@@ -97,9 +109,5 @@ note(pk.sha1(p2) == "a554e2d283fdae93faeba04b584f90852510503b" and len(p2) == 18
 note(len(post) - len(p2) == len(src3) - len(src2),
      "the POST delta equals the SRC delta: %+d B" % (len(post) - len(p2)))
 
-out = os.path.join(HERE, "appH-spliced-349-r3.tex")
-open(out, "wb").write(post)
-print("\nwrote %s (%d B)" % (os.path.basename(out), len(post)))
-
-print("\n%s  (%d failure(s))" % ("PINS PASS" if not FAIL else "PINS FAIL", len(fail)))
+print("\n%s  (%d failure(s))" % ("PINS PASS" if not fail else "PINS FAIL", len(fail)))
 sys.exit(1 if fail else 0)

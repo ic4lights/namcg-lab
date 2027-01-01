@@ -1,0 +1,42 @@
+
+== N0  the two dressings: the pack's generic affine member and the degenerate one ==   [0.0s]
+  [OK]   N0 both dressings lie in the declared affine subclass: every a^l is affine (total degree <= 1), the label index is frozen, and the degenerate member has all four components NONCONSTANT and nonzero (so it is an interior point of the class, not a component switched off)
+     degenerate Jacobian Da = W^-1 B (B full antisymmetric):
+       a^0 = 2*y1 + 4*y2 + 6*y3
+       a^1 = -y0 + 4*y2 + 5*y3
+       a^2 = -4*y0/3 - 8*y1/3 + 4*y3
+       a^3 = -3*y0/2 - 5*y1/2 - 3*y2
+  [CTRL FIRED] N0-CTRL the pack's own member is NOT degenerate (its S is nonzero), so the subvariety is a proper subset and round 2 really was wrong about it
+
+== N1  S is IDENTICALLY SYMMETRIC (the ground for declining the optional clause) ==   [0.3s]
+  [OK]   N1 for a SYMBOLICALLY GENERIC Jacobian Da, S(Da) - S(Da)^T = 0 identically: S is symmetric for every Da, because W is diagonal and hence (Da^T W)^T = W Da. Therefore S can never be a NONZERO antisymmetric matrix
+  [OK]   N1b the same holds on both dressings used here, and S(DaDeg) = 0 exactly
+  [CTRL FIRED] N1-CTRL the skew object that the review's own finding text names, W Da, is NOT identically symmetric: (W Da) - (W Da)^T is nonzero for generic Da, so 'W Da antisymmetric' is a real constraint and 'Da^T W + W Da antisymmetric' is not
+
+== N2  {Da : S = 0} is a 6-dimensional linear subspace containing Da = 0 ==   [0.4s]
+  [OK]   N2 the six pattern solutions Da = W^-1 B_(mn) each satisfy S = 0 exactly, are linearly independent in the 16-dimensional space of Jacobians (rank 6), and hence the solution set has dimension 6 = 16 - 10 as the review states
+  [OK]   N2b the constant dressing Da = 0 is a solution, so the subvariety contains the trivial dressing; and S = 0 is equivalent to W Da being ANTISYMMETRIC (the correct descriptor), since S = (W Da) + (W Da)^T
+  [CTRL FIRED] N2-CTRL a 7th direction OFF the subvariety fails: perturbing the diagonal entry Da[0,0] by 1/7 makes S nonzero on at least one entry, so the six pattern solutions span a PROPER 6-dimensional subspace and the solution set is exactly that subspace
+
+== N3  on EVERY member of the subvariety the RAW-MOYAL P_1 is the ZERO operator (the qualifier is necessary) ==   [0.4s]
+       full-B  M1 nonzero 0/16, P1 coeffs nonzero 0, P1(phi_t)=0: True
+       B_01    M1 nonzero 0/16, P1 coeffs nonzero 0, P1(phi_t)=0: True
+       B_02    M1 nonzero 0/16, P1 coeffs nonzero 0, P1(phi_t)=0: True
+       B_03    M1 nonzero 0/16, P1 coeffs nonzero 0, P1(phi_t)=0: True
+       B_12    M1 nonzero 0/16, P1 coeffs nonzero 0, P1(phi_t)=0: True
+       B_13    M1 nonzero 0/16, P1 coeffs nonzero 0, P1(phi_t)=0: True
+       B_23    M1 nonzero 0/16, P1 coeffs nonzero 0, P1(phi_t)=0: True
+  [OK]   N3 for all 7 members of the 6-dimensional solution set the affine sandwich M_1 = theta_0^T S theta_0 vanishes on 16/16 entries AND the raw-Moyal P_1 is the zero differential operator: q_1 = 0 on 16/16, r_1 = 0 on 4/4, s_1 = 0, and P_1 annihilates a degree-3 test field. P_1 is therefore TRIVIALLY bounded on L^2 on these members, so an unqualified claim of unboundedness over the declared class is FALSE and the qualifier 'M_1 != 0' is necessary, not cosmetic
+  [OK]   N3b CONTRAST: the round-2 pack's own affine member is off the subvariety (M_1 nonzero on 14/16) and its P_1 is a nonzero constant-coefficient operator (14 nonzero coefficients), reproducing the round-2 finding G2 that the plane-wave multiplier k^T M_1 k is homogeneous of degree 2 and hence UNBOUNDED on L^2 there
+  [CTRL FIRED] N3b-CTRL the contrast is sharp, not marginal: the degenerate member has EXACTLY zero nonzero P_1 coefficients while the pack's member has at least one
+
+== N4  teeth off the subvariety: the qualifier cuts the class in two ==   [9.4s]
+       Da[0,0] += 1/7   S nonzero 1/16, M_1 nonzero 1/16, P_1 coeffs nonzero 1
+  [OK]   N4 perturbation 'Da[0,0] += 1/7' leaves the subvariety: S nonzero on 1/16, M_1 nonzero on 1/16 and P_1 a nonzero operator (1 coefficients), so the hypothesis 'M_1 != 0' is satisfiable and the subvariety is a proper subvariety of the declared class
+       Da[1,2] -= 1/3   S nonzero 2/16, M_1 nonzero 2/16, P_1 coeffs nonzero 2
+  [OK]   N4 perturbation 'Da[1,2] -= 1/3' leaves the subvariety: S nonzero on 2/16, M_1 nonzero on 2/16 and P_1 a nonzero operator (2 coefficients), so the hypothesis 'M_1 != 0' is satisfiable and the subvariety is a proper subvariety of the declared class
+
+== N5  summary ==   [12.0s]
+  checks run: 13   failures: 0   wall 12.0s
+VERIFY_MAJOR1 PASS
+run_capped: rc=0 wall=13.8s

@@ -1,0 +1,124 @@
+== round-3 pins (computed, not transcribed) ==
+  SRC   d2157a941972b0d2395c44691fbd2f92b1ff2ea5  5987 B  102 LF
+  INS   35d724dfd8d13ebd42eecefef35e5cabd86dcbec  6093 B  104 CRLF
+  POST  09101be1b23e84a354baa252f0316096b93979b5  1880287 B  11912 CRLF
+  payload at POST lines 4492-4595, anchor at POST line 4596
+  [OK] POST arithmetic closes
+  [OK] the round-2 splice recomputes to the round-2 POST pin (the port is faithful)
+
+== teeth test on the two new NEG regexes (before writing anything) ==
+  [OK] neg:s4-separates-unqualified MATCHES the round-2 payload (teeth on the regression)
+  [OK] neg:s4-separates-unqualified MISSES the round-3 payload (round-3 wording is clean)
+  [OK] neg:s4-separates-unqualified FIRES when its injection literal is put back
+  [OK] neg:s4-separates-unqualified contains no backslash, so no escape can silently kill it
+      round-2 match: b'conclusions recorded above. There'
+  [OK] neg:s4-ratio-unbounded-unqualified MATCHES the round-2 payload (teeth on the regression)
+  [OK] neg:s4-ratio-unbounded-unqualified MISSES the round-3 payload (round-3 wording is clean)
+  [OK] neg:s4-ratio-unbounded-unqualified FIRES when its injection literal is put back
+  [OK] neg:s4-ratio-unbounded-unqualified contains no backslash, so no escape can silently kill it
+      round-2 match: b'is unbounded. The unboundedness'
+  [OK] s4:separates-on-M1-nonzero-members is present in the round-3 payload
+  [OK] s4:separates-on-M1-nonzero-members is absent from the round-2 payload (new this round)
+  [OK] s4:ratio-unbounded-when-M1-nonzero is present in the round-3 payload
+  [OK] s4:ratio-unbounded-when-M1-nonzero is absent from the round-2 payload (new this round)
+
+== round-2 artefact hashes for the regression list ==
+  R2-PIN payload_src_349_r2.tex             1578b8a6d30b     5933 B
+  R2-PIN payload_src_349_r2.tex.v1.bak      96f9c49fd9ff     5959 B
+  R2-PIN make_payload_349_r2.py             8271a0bccaca    35284 B
+  R2-PIN verify_349_r2.py                   75d0918d4dff    63031 B
+  R2-PIN make_verify_349_r2.py              71a212fb0bc2     9410 B
+  R2-PIN groupN_349_r2.py                   28a6268f8973    21231 B
+  R2-PIN fix_major2.py                      46f002331631    16166 B
+  R2-PIN patch_349_r2_neg.py                253239a0729e    12313 B
+  R2-PIN diag_349_e5.py                     25689a0ebc87     8865 B
+  R2-PIN proposal-r2.md                     7a70b6d38652    76274 B
+  R2-PIN review-r2.md                       6e0030918fed    46724 B
+  R2-PIN appH-spliced-349-r2.tex            a554e2d283fd  1880233 B
+
+== transform make_payload_349_r2.py ==
+  [OK] header title: 1 occurrence(s), expected 1
+  [OK] header run command: 1 occurrence(s), expected 1
+  [OK] header section-8 description: 1 occurrence(s), expected 1
+  [OK] SRC_SHA1: 1 occurrence(s), expected 1
+  [OK] SRC_LEN: 1 occurrence(s), expected 1
+  [OK] SRC_PATH: 1 occurrence(s), expected 1
+  [OK] INS_SHA1: 1 occurrence(s), expected 1
+  [OK] INS_LEN: 1 occurrence(s), expected 1
+  [OK] INS_CRLF: 1 occurrence(s), expected 1
+  [OK] POST_SHA1: 1 occurrence(s), expected 1
+  [OK] POST_LEN: 1 occurrence(s), expected 1
+  [OK] POST_CRLF: 1 occurrence(s), expected 1
+  [OK] POST_ANCHOR_LINE: 1 occurrence(s), expected 1
+  [OK] POST payload lines: 1 occurrence(s), expected 1
+  [OK] output file: 1 occurrence(s), expected 1
+  [OK] header body: 1 occurrence(s), expected 1
+  [OK] round-2 additions heading: 1 occurrence(s), expected 1
+  [OK] REQ: the two round-3 hypothesis guards: 1 occurrence(s), expected 1
+  [OK] NEG: the two round-3 unqualified-wording guards: 1 occurrence(s), expected 1
+  [OK] section 8 comment lines: 1 occurrence(s), expected 1
+  [OK] located the round-1 regression list (911 B)
+  [OK] regression loop: 1 occurrence(s), expected 1
+  [OK] regression message: 1 occurrence(s), expected 1
+  [OK] regression print: 1 occurrence(s), expected 1
+  [OK] section 8 banner: 1 occurrence(s), expected 1
+  [OK] section 8 print label: 1 occurrence(s), expected 1
+
+wrote make_payload_349_r3.py (37404 B, was 35283 B)
+
+== self-check on the written generator ==
+  [OK] carried forward: must_pass
+  [OK] carried forward: must_fire
+  [OK] carried forward: pk.selftest
+  [OK] carried forward: check_src
+  [OK] carried forward: INJ_SRC
+  [OK] carried forward: pin_ok
+  [OK] carried forward: anchor_ok
+  [OK] carried forward: single_line_ambiguous
+  [OK] carried forward: escape_survival
+  [OK] carried forward: kit_rejects
+  [OK] carried forward: extra_guards
+  [OK] carried forward: adjacent_dup
+  [OK] carried forward: adjacent_dup_fixed
+  [OK] carried forward: splice_before
+  [OK] carried forward: splice_report
+  [OK] carried forward: pk.check_payload
+  [OK] carried forward: LIVE appH untouched
+  [OK] carried forward: GENERATOR PASS
+  [OK] carried forward: _LIT_BAN
+  [OK] must_fire call sites preserved exactly (22, round 2 had 22)
+  [OK] must_pass call sites preserved exactly (10)
+  [OK] control reporting preserved (2)
+  [OK] new REQ guard 1 present
+  [OK] new REQ guard 2 present
+  [OK] new NEG guard 1 present
+  [OK] new NEG guard 2 present
+  [OK] SRC_PATH points at the round-3 source
+  [OK] writes the round-3 spliced artefact
+  [OK] the run command names the round-3 generator
+  [OK] no stale round-1 regression list
+  [OK] no stale round-1 file pin
+  [OK] no stale label: '8. round-1 regression'
+  [OK] no stale label: '8. round-1 artefacts'
+  [OK] no stale label: 'round-1 artefact %s MOVED'
+  [OK] no stale label: 'R1-PIN ok'
+  [OK] no stale label: 'pins every round-1 artefact'
+  [OK] no stale label: 'round 2 creates new r2 files'
+  [OK] the generator grew by the added guards (+2121 B)
+  [OK] no NEW non-ASCII byte introduced: round 2 carries [169, 195], round 3 carries [169, 195] (the U+00E9 of the injected 'non-ascii' control)
+  [OK] the generator is LF-only, as in round 2
+  [OK] located the REQ table
+  [OK] REQ now has 69 entries (expected 69)
+  [OK] located the NEG table
+  [OK] NEG now has 9 entries (expected 9)
+  [OK] located the BAN table
+  [OK] BAN now has 22 entries (expected 22)
+  [OK] every NEG entry is a 3-tuple
+  [OK] every REQ entry is a 2-tuple
+  [OK] INSTALLED neg:s4-separates-unqualified misses the round-3 payload
+  [OK] INSTALLED neg:s4-ratio-unbounded-unqualified misses the round-3 payload
+  [OK] INSTALLED s4:separates-on-M1-nonzero-members matches the round-3 payload
+  [OK] INSTALLED s4:ratio-unbounded-when-M1-nonzero matches the round-3 payload
+
+MKGEN PASS  (0 failure(s))
+run_capped: rc=0 wall=0.3s

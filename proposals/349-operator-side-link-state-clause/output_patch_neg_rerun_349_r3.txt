@@ -1,0 +1,24 @@
+PRE  35284 B  sha1 8271a0bccacafe204f6f88cc81811ed7d8b6b7b8
+ALREADY APPLIED : NEG table -> triples
+ALREADY APPLIED : repair installed T1 regex \\ -> \ before the period
+ALREADY APPLIED : extra_guards NEG loop -> 3-tuples
+ALREADY APPLIED : delete the _LIT_NEG dict  (nothing to delete)
+ALREADY APPLIED : 6b loop -> tuple unpack
+ALREADY APPLIED : INJ coverage assert -> 3-tuples
+
+== C1 controls on the INSTALLED NEG table, read back from the generator ==
+C1 CTRL OK    : neg:four-statements-are-new          matches round-1 bytes, matches its own literal, absent from round 2
+C1 CTRL OK    : neg:scalar-reduction-used-above      matches round-1 bytes, matches its own literal, absent from round 2
+C1 CTRL OK    : neg:scalar-reduction-short           matches round-1 bytes, matches its own literal, absent from round 2
+C1 CTRL OK    : neg:T1-unbounded-unqualified         matches round-1 bytes, matches its own literal, absent from round 2
+C1 CTRL OK    : neg:no-relative-bound-unqualified    matches round-1 bytes, matches its own literal, absent from round 2
+C1 CTRL OK    : neg:ratio-growth-mislabel            matches round-1 bytes, matches its own literal, absent from round 2
+C1 CTRL OK    : neg:exactly-second-order             matches round-1 bytes, matches its own literal, absent from round 2
+C2 CTRL OK    : old vacuous regex 0 does NOT match the round-1 bytes, which is exactly why its control was dead
+C2 CTRL OK    : old vacuous regex 1 does NOT match the round-1 bytes, which is exactly why its control was dead
+C2 CTRL OK    : old vacuous regex 2 does NOT match the round-1 bytes, which is exactly why its control was dead
+C2b CTRL OK   : the old regex matches only a backslash-free copy, confirming it searched for the wrong token
+C3 CTRL OK    : generator compiles, one NEG table, no _LIT_NEG, loop and coverage assert installed
+
+PATCH PASS (no byte moved; already applied)
+run_capped: rc=0 wall=0.2s

@@ -1,0 +1,37 @@
+== PRE (the live chapters file, must be UNCHANGED) ==
+  [OK] PRE dcab5d3544d8f5c7686ae089a3576b635382bc44  1874194 B  11808 CRLF
+  [OK] the two-line anchor occurs exactly once in PRE
+  [OK] anchor offset 594713 (round 2 pinned 594713)
+  [OK] anchor line 4492
+
+== SRC ==
+  [OK] SRC_r2 1578b8a6d30bd450ba3282d01826ad19cd082b03  5933 B  102 LF
+  SRC_r3  d2157a941972b0d2395c44691fbd2f92b1ff2ea5  5987 B  102 LF
+
+== INS (to_crlf_payload of the round-3 source) ==
+  INS_r2  40aa39a654a591100ba2af96d098264bdf4ad442  6039 B  104 CRLF
+  INS_r3  35d724dfd8d13ebd42eecefef35e5cabd86dcbec  6093 B  104 CRLF
+  [OK] INS arithmetic: 5987 + 102 LF + 4 (the CRLF CRLF tail) = 6093
+  [OK] INS ends CRLF CRLF
+  [OK] escape survival clean
+  [OK] the INS delta equals the SRC delta: +54 B
+
+== POST (splice, recomputed independently by slicing) ==
+  [OK] slice-recomputed POST is identical to splice_before output
+  [OK] POST arithmetic: 1874194 + 6093 = 1880287
+  [OK] POST contains the payload once and the anchor once
+  [OK] the PRE prefix is unmoved
+  [OK] POST CRLF 11912 = 11808 + 104
+  [OK] deleting the payload slice from POST reproduces PRE BYTE FOR BYTE (a pure insert, zero deletions)
+  POST   09101be1b23e84a354baa252f0316096b93979b5  1880287 B  11912 CRLF
+  payload at POST lines 4492-4595, anchor at POST line 4596
+
+== cross-check against the generator's spliced artefact ==
+  [OK] the generator's appH-spliced-349-r3.tex is BYTE-IDENTICAL to this independent splice (1880287 B, sha1 09101be1b23e84a354baa252f0316096b93979b5)
+
+== round-2 POST, for the diff record ==
+  [OK] round-2 POST artefact a554e2d283fdae93faeba04b584f90852510503b 1880233 B
+  [OK] the POST delta equals the SRC delta: +54 B
+
+PINS PASS  (0 failure(s))
+run_capped: rc=0 wall=0.2s
