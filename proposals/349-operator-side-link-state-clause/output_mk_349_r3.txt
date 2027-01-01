@@ -1,0 +1,59 @@
+== 0. slice the OLD and NEW blocks out of review-r2.md ==
+  [OK] review-r2.md is the reviewed file: sha1 6e0030918fed8a802bfd14f8f31ae5b8fa7a6681 (dispatch records 6e003091...), 46724 B
+  [OK] review-r2.md is 245 lines (dispatch records 245)
+  [OK] found 6 fence markers in the MAJOR-1 snippet section (need 4)
+  [OK] the two fenced blocks are separated by exactly 'with': 'with'
+  [OK] OLD block is 13 lines (expected 13)
+  [OK] NEW block is 13 lines (expected 13)
+  [OK] no trailing whitespace in the NEW block
+  [OK] the NEW block is ASCII
+  [OK] longest NEW line is 79 B (<= 80)
+  longest NEW line: 79 B
+    line  1 (76 B): Fourth, the affine subclass separates the two conclusions recorded above, on
+    line  2 (78 B): its members with \(M_1\ne0\). There \(P_1\) acts as the degree-two homogeneous
+    line  3 (77 B): multiplier \(k^{T}M_1k\), hence is unbounded on \(L^2\), while \(T_1\) is the
+    line  5 (74 B): constant-coefficient so \(Q_{vv}\) vanishes identically, and the criterion
+    line  6 (78 B): \(\epsilon S_1+\epsilon^2S_2<\lambda_{\min}(K_w)\) is available. Unboundedness
+    line  7 (79 B): of \(P_1\) on \(L^2\) therefore neither follows from nor implies unavailability
+    line  8 (76 B): of the operator-norm Neumann criterion. The five measured ratios recorded in
+    line 12 (79 B): \(P_1\) is unbounded whenever \(M_1\ne0\). The unboundedness itself is supplied
+  [OK] change 1: the opening clause ends 'recorded above, on'
+  [OK] change 1: 'its members with \(M_1\ne0\)'
+  [OK] change 2: 'is unbounded whenever \(M_1\ne0\)'
+  [OK] the NEW block carries exactly two \ne0
+  [OK] the NEW block does NOT use \neq0 (the dispatch's warning)
+  [OK] the OLD block carries no qualifier at all
+  [OK] deleting the two inserted phrases from the NEW block reproduces the OLD block exactly (whitespace-normalized): no other word moved
+
+== 1. replace the OLD block inside payload_src_349_r2.tex ==
+  [OK] round-2 source is the pinned bytes: 1578b8a6d30b 5933 B
+  [OK] the OLD block occurs 1 time(s) in payload_src_349_r2.tex (expected 1)
+  [OK] byte arithmetic: 5933 - 883 + 937 = 5987
+  [OK] line count unchanged: 102 LF
+  [OK] everything outside the S4 block is BYTE-IDENTICAL to round 2 (4197 B head + 853 B tail = 5050 of 5933 B)
+
+== 2. source hygiene on the round-3 source ==
+  [OK] no BOM
+  [OK] LF-only before to_crlf_payload
+  [OK] no control byte
+  [OK] no trailing whitespace
+  [OK] no double blank line
+  [OK] ASCII
+  [OK] starts with \paragraph{
+  [OK] ends with the scoped status sentence (Problem A labels untouched)
+  [OK] no inline math split across lines
+  [OK] no \label
+  [OK] no \cite
+  [OK] the only \ref targets are ['ass:dictionary', 'def:rhoD']
+  [OK] rule 7: the only digit runs are ['0', '1', '2', '3'] (all structural)
+  [OK] round 2 carries 83 digit runs (review-r2.md records 83)
+  [OK] round 3 carries 87 digit runs: exactly the +4 structural digits of the two inserted M_1\ne0 (delta {'0': 2, '1': 2}); no measured number added
+  [OK] display count unchanged (6)
+
+wrote payload_src_349_r3.tex
+  SRC_r3  d2157a941972b0d2395c44691fbd2f92b1ff2ea5  5987 B  102 LF
+  SRC_r2  1578b8a6d30bd450ba3282d01826ad19cd082b03  5933 B  102 LF
+  delta   +54 B
+
+MK PASS  (0 failure(s))
+run_capped: rc=0 wall=0.3s

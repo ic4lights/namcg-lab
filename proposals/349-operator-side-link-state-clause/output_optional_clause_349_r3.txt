@@ -1,0 +1,29 @@
+== 1. symmetry of S = Da^T W + W Da ==
+  [OK] S - S^T = 0 IDENTICALLY: S is symmetric for every Da, because (Da^T W)^T = W^T Da = W Da as W is diagonal
+  [OK] S + S^T = 2S, not 0: S is NOT antisymmetric unless it vanishes
+     S[0,1] = S[1,0] = Da01*w0 + Da10*w1
+     S[0,0] = 2*Da00*w0  (so the diagonal of S is 2 w_i Da_ii, never skew)
+
+== 2. what 'S is antisymmetric' can mean, given S is symmetric ==
+  [OK] if S were antisymmetric then S^T = -S, and with S^T = S this forces 2S = 0, i.e. S = 0 (char 0).  So 'S antisymmetric' <=> 'S = 0': the descriptor is EQUIVALENT to vanishing, but it can never describe a nonzero skew matrix
+  [OK] teeth: none of the 6 off-diagonal skew combinations S_ij + S_ji vanishes identically, so S is not antisymmetric as a matrix identity
+
+== 3. the review's own L89 descriptor: is 'W Da antisymmetric' correct? ==
+  [OK] S = W Da + (W Da)^T exactly: S is twice the symmetric part of W Da
+  [OK] (W Da)[0,1] + (W Da)[1,0] = w0 Da01 + w1 Da10, a NONTRIVIAL constraint on Da
+  [OK] so 'W Da antisymmetric' is a genuine 6-condition constraint, which is the correct equivalent of S = 0 -- the descriptor at review L89, not at L222
+
+== 4. dimension of {Da : S = 0} ==
+  [OK] a symmetric 4x4 matrix has 10 independent entries, so S = 0 is 10 scalar equations on the 16 entries of Da
+  [OK] hence the solution set is 16 - 10 = 6-dimensional, matching the '6-parameter subvariety' at review-r2.md L89
+  [OK] Da = W^{-1} B with B antisymmetric SOLVES S = 0 identically in the 6 free entries of B: the parametrisation is exact and 6-dimensional
+  [OK] the free antisymmetric entries number 6
+  [OK] and on that solution set W Da = B IS antisymmetric, confirming descriptor 3
+
+== 5. verdict on the two descriptors ==
+     review L89  (its FINDING text)  : '{Da : Da^T w + w Da = 0} (equivalently WDa antisymmetric)'   -> CORRECT
+     review L222 (its OPTIONAL CLAUSE): 'M_1 vanishes exactly when Da^{T}w+w\,Da is antisymmetric'    -> names S, which is identically SYMMETRIC
+  [OK] the L222 descriptor is equivalent to 'S = 0' only in the degenerate sense above; read naturally it mis-describes S as a skew matrix.  The correct skew object is W Da (review L89), not S (review L222).
+
+CHECK PASS  (0 failure(s))
+run_capped: rc=0 wall=2.2s

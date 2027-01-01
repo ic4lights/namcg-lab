@@ -152,10 +152,44 @@ elif tool == "Bash":
             r"\bnew-item\b", r"\bopen\s*\(", r"write_text",
             r"\bgit\s+apply\b", r"\bshutil\.", r"\brm\b", r"\bdel\b",
             r"\bmv\b")
+    # --- read-only open() exemption (author directive 2027-01-01) -----
+    # open() reads by default and with 'r'/'rb'/'rt'. The inspection cannot
+    # see the mode argument, so a pure read was denied. Grant the exemption
+    # ONLY when every open() call is recognisably read-only; fail closed on
+    # anything unparsable. No other operator is affected.
+    _OPEN_OP = r"\bopen\s*\("
+    # s is the LOWERCASED command, so every literal here must be lowercase.
+    # The first version of this patch matched O_RDONLY against a lowercased
+    # string and silently denied every read-only os.open; the selftest caught it.
+    _READMODE = re.compile(r"^rb?t?$")
+    _OSWRITE = re.compile(r"o_wronly|o_rdwr|o_creat|o_trunc|o_append")
+    def _opens_read_only(s):
+        if not re.search(_OPEN_OP, s):
+            return True
+        found = False
+        for _m in re.finditer(r"\bopen\s*\(([^()]*)\)", s):
+            found = True
+            _ps = [x.strip() for x in _m.group(1).split(",")]
+            if len(_ps) < 2:
+                continue
+            _rest = ",".join(_ps[1:])
+            _mk = re.search(r"\bmode\s*=\s*['\"]([^'\"]*)['\"]", _rest)
+            if _mk:
+                if not _READMODE.match(_mk.group(1)):
+                    return False
+            elif "o_" in _ps[1]:
+                if _OSWRITE.search(_ps[1]):
+                    return False
+            elif not _READMODE.match(_ps[1].strip("'\"")):
+                return False
+        return found
+
     for _t in _PROT:
         if _t not in low:
             continue
         for _o in _OPS:
+            if _o == _OPEN_OP and _opens_read_only(low):
+                continue
             if re.search(_o + r"[^|;&]{0,100}" + re.escape(_t), low):
                 deny("shell write toward a protected path (token %r via %r)" % (_t, _o))
 
