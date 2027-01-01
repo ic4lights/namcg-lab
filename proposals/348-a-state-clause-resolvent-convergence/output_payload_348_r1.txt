@@ -1,0 +1,165 @@
+== kit selftest ==
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+
+== source pins and hygiene (payload_src_348_r1.tex) ==
+src sha1 d8c357db89762bd914bad1627cf89f2ca8dfe608  7404 B  LF 123  CR 0
+source pin OK
+  [BASELINE OK] check_src accepts the live source
+  [CTRL FIRED] BOM control   (AssertionError: payload source has a BOM)
+  [CTRL FIRED] LF-only control   (AssertionError: payload source must be LF-only before to_crlf_payload)
+  [CTRL FIRED] trailing-whitespace control   (AssertionError: payload source has trailing whitespace)
+  [CTRL FIRED] double-blank control   (AssertionError: payload source has a double blank line)
+  [CTRL FIRED] ASCII control   (AssertionError: payload source is not ASCII)
+  [CTRL FIRED] start control   (AssertionError: payload source does not start with \paragraph{)
+  [CTRL FIRED] closer control   (AssertionError: payload source does not end with the status sentence)
+  [BASELINE OK] source pin accepts the live source
+  [CTRL FIRED] source pin rejects a one-byte perturbation   (AssertionError: sha1 0fe340b7ba24f651ced7edf33acbc10fcf9553bc)
+  [CTRL FIRED] source pin rejects a truncation   (AssertionError: sha1 9cb0081b4be8dcd806f1830f054850b9c6040a8e)
+  [CTRL FIRED] stray-CR control: one CR in the source is caught   (AssertionError: payload source must be LF-only before to_crlf_payload)
+  [BASELINE OK] source carries no banned vocabulary
+  [CTRL FIRED] vocabulary control: an injected 'packet' is caught   (AssertionError: banned vocabulary: packet)
+  [CTRL FIRED] vocabulary control: an injected 'pursued' is caught   (AssertionError: banned vocabulary: pursu*)
+
+== PRE pin ==
+PRE sha1 79bc5d0cf2ea6bca1fd31d72d9a06948a73df4f3  1866556 B  11682 CRLF  -- pin OK
+  [BASELINE OK] pin accepts the live tree
+  [CTRL FIRED] pin rejects a one-byte perturbation   (AssertionError: sha1 7fb87dfde7556df4deddb4786df8ebee3d80cc4e)
+  [CTRL FIRED] pin rejects a truncation   (AssertionError: sha1 16079d023714a764b80ba5824f65778eaf96d9e5)
+  [CTRL FIRED] pin rejects a one-byte extension   (AssertionError: sha1 9a558d9d200b38276f6c87e8f146d834cfcd45cf)
+
+== anchor ==
+  [BASELINE OK] anchor unique, blank-preceded, at the pinned offset and line
+  [CTRL FIRED] anchor-uniqueness control   (AssertionError: anchor occurs 2 times)
+  [CTRL FIRED] blank-before control   (AssertionError: anchor not preceded by a CRLF blank line)
+  [CTRL FIRED] anchor-absent control   (AssertionError: anchor occurs 0 times)
+  [CTRL FIRED] anchor-offset control   (AssertionError: anchor offset 587077 (expected 587075))
+  [BASELINE OK] the single-line form is ambiguous (the two-line anchor is required)
+
+== payload ==
+INS sha1 957e4fdd9fd00b8ec6deee9a1d6f7462da7fac51  7529 B  CRLF=124
+INS pin OK (sha1, length and CRLF count as measured above)
+escape-survival: OK (backslash multiset identical)
+  [BASELINE OK] escape-survival on the real pair
+  [CTRL FIRED] escape-survival control: an eaten backslash in \epsilon   (AssertionError: escape survival {'\\epsilon': (42, 41)})
+  [CTRL FIRED] escape-survival control: \theta_0 -> theta_0   (AssertionError: escape survival {'\\theta': (23, 22)})
+
+== payload guards + kit positive controls ==
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\Pi_X
+  [CTRL FIRED] token-count pin is live for the pivotal token Pi_X   (AssertionError: the pivotal token-count pin is LIVE: it caught the extra occurrence)
+  [BASELINE OK] every token-count pin matches an independent count of the source
+
+== package-specific guards + injected controls ==
+extra guards: CLEAN
+ECTRL-FIRED ban-calderon
+ECTRL-FIRED ban-closure
+ECTRL-FIRED ban-correction-term
+ECTRL-FIRED ban-dictionary-derived
+ECTRL-FIRED ban-fundamental-metric
+ECTRL-FIRED ban-label
+ECTRL-FIRED ban-milestone
+ECTRL-FIRED ban-packet
+ECTRL-FIRED ban-process
+ECTRL-FIRED ban-pursued
+ECTRL-FIRED ban-rayleigh
+ECTRL-FIRED ban-reduced-state-claim
+ECTRL-FIRED ban-sobolev
+ECTRL-FIRED ban-spectral-radius
+ECTRL-FIRED req-M-expansion
+ECTRL-FIRED req-M1
+ECTRL-FIRED req-M2
+ECTRL-FIRED req-aa-id
+ECTRL-FIRED req-affine-num
+ECTRL-FIRED req-beyond
+ECTRL-FIRED req-class-equivalence
+ECTRL-FIRED req-composition
+ECTRL-FIRED req-congruence
+ECTRL-FIRED req-converse-fails
+ECTRL-FIRED req-criterion
+ECTRL-FIRED req-cterm
+ECTRL-FIRED req-degree-one
+ECTRL-FIRED req-denial-algebra
+ECTRL-FIRED req-denial-centre
+ECTRL-FIRED req-denial-dict
+ECTRL-FIRED req-denial-dressing
+ECTRL-FIRED req-denial-id
+ECTRL-FIRED req-denial-inclusion
+ECTRL-FIRED req-denial-lor
+ECTRL-FIRED req-denial-state
+ECTRL-FIRED req-det
+ECTRL-FIRED req-detvanish
+ECTRL-FIRED req-extends-quadratic
+ECTRL-FIRED req-four-new
+ECTRL-FIRED req-left-open
+ECTRL-FIRED req-n3
+ECTRL-FIRED req-neumann
+ECTRL-FIRED req-no-smallness
+ECTRL-FIRED req-not-asymptotic
+ECTRL-FIRED req-num1
+ECTRL-FIRED req-num2
+ECTRL-FIRED req-nums
+ECTRL-FIRED req-outside-stands
+ECTRL-FIRED req-p1-match
+ECTRL-FIRED req-p2-match
+ECTRL-FIRED req-qn
+ECTRL-FIRED req-ratios
+ECTRL-FIRED req-reduction
+ECTRL-FIRED req-relaxation
+ECTRL-FIRED req-rstar
+ECTRL-FIRED req-rstar-gt
+ECTRL-FIRED req-scale
+ECTRL-FIRED req-selfadj
+ECTRL-FIRED req-sharp
+ECTRL-FIRED req-shift
+ECTRL-FIRED req-singular
+ECTRL-FIRED req-status
+ECTRL-FIRED req-suff-not-nec
+ECTRL-FIRED req-symbol-degree
+ECTRL-FIRED req-taylor
+ECTRL-FIRED req-title-class
+ECTRL-FIRED req-unbounded
+ECTRL-FIRED req-zeromode
+package guards: 68, injected controls fired: 68
+
+== splice ==
+PRE   sha1 79bc5d0cf2ea6bca1fd31d72d9a06948a73df4f3  1866556 B
+INS   sha1 957e4fdd9fd00b8ec6deee9a1d6f7462da7fac51  7529 B  CRLF=124
+POST  sha1 632aa5075acacb038b68befe5a62d179c8cd2775  1874085 B
+anchor PRE line 4366, POST line 4490
+payload POST lines 4366-4489
+POST arithmetic: 1866556 + 7529 = 1874085  OK
+POST pin OK (sha1 632aa5075acacb038b68befe5a62d179c8cd2775, 1874085 B, 11806 CRLF); payload at POST lines 4366-4489, anchor at POST line 4490
+  [BASELINE OK] POST pin accepts the spliced file
+  [CTRL FIRED] POST pin rejects a one-byte perturbation   (AssertionError: sha1 4099dc82a4b55e0e6ff63607b2558d2934f2bcdb)
+  [CTRL FIRED] POST pin rejects a truncation   (AssertionError: sha1 5c01192a7b1d64cab48dc8a4ebc853a924918fde)
+  [CTRL FIRED] splice control: payload not ending in CRLF CRLF   (AssertionError: payload must end with closer CRLF CRLF to keep the blank-line join)
+  [CTRL FIRED] splice control: payload already present in PRE   (AssertionError: payload already present in PRE)
+  [CTRL FIRED] splice control: anchor absent   (AssertionError: anchor occurs 0 times (must be exactly once))
+
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\348-a-state-clause-resolvent-convergence\appH-spliced-348-r1.tex (1874085 B, sha1 632aa5075acacb038b68befe5a62d179c8cd2775)
+
+generator controls fired : 95
+generator controls dead  : 0 
+GENERATE OK

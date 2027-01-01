@@ -1,0 +1,110 @@
+\paragraph{Slice generators and relations on nonconstant backgrounds (formal
+continuation; bounded).}
+This paragraph assembles generators and relations on the slice one-particle
+space from the slice, transport and state data of the preceding paragraphs,
+rather than supplying a further ingredient. It does not construct the
+Presentation-A algebra of Definition~\ref{def:rhoD} as an operator algebra:
+the operators below are new objects on the slice one-particle space, and their
+identification with the first-order lifted momenta and cut recorded above is
+not established here.
+Keep the notation of those paragraphs: the dressed coordinate
+\(\sigma_\epsilon^\mu=y^\mu+\sum_{n\ge1}\epsilon^n s_n^\mu\), the slice graph
+\(\Gamma_\epsilon(z)=\sum_{n\ge1}\epsilon^nH_n(z)\), the induced density
+\(\rho_\epsilon=(1+|\nabla\Gamma_\epsilon|^2)^{1/2}\) of the slice, the dressed
+flux \(X_\epsilon^{\mu\beta}=\theta_0^{\alpha\beta}\partial_\alpha\sigma^\mu\),
+and the state kernel \(Q_X\) of the paragraph above. Four symbols are new here:
+the slice tangent frame \(\mathsf{T}_a\), the lifted momenta
+\(\mathsf{\Pi}_a=-i\mathsf{T}_a\), the cutoff multiplier \(M_\chi\) and the
+symmetrisation shift \(-\tfrac{i}{2}\partial_\beta\log\rho_\epsilon\). The
+material the missing step below names, namely slice, canonical momenta, state
+and centre, is presented in four statements, the slice and the momenta together
+and the cut as an extra clause. The slice and the cut are exact at every order
+in \(\epsilon\); the centre clause is an exact bulk-term identity against the
+graph density but does not extend the centre beyond first order; the state
+clause is the one that remains formal.
+
+The slice clause is exact. The slice is the graph of \(\Gamma_\epsilon\) over
+the slice-transverse coordinates \(z\), so its tangent frame is
+\(\mathsf{T}_a=\partial_a+(\partial_a\Gamma_\epsilon)\partial_s\), which
+annihilates the graph-defining function \(x^s-\Gamma_\epsilon\), commutes
+pairwise, and with the lifted momenta \(\mathsf{\Pi}_a=-i\mathsf{T}_a\) gives
+\[
+  [z^a,\mathsf{\Pi}_b]=i\,\delta_{ab},
+  \qquad
+  [\mathsf{\Pi}_a,\mathsf{\Pi}_b]=0,
+\]
+at every order in \(\epsilon\) and with no remainder. The first-order
+restriction recorded earlier as holding ``up to that tilt and the induced
+density'' is thereby accounted for: the tilt is exactly the graph tangency,
+and the induced density is exactly the weight on the slice one-particle space.
+
+The centre clause is a bulk-term identity against the graph density and is
+carried by a single function. Against the graph density \(\rho_\epsilon\) of
+the slice one-particle space the bulk term of the density-weighted adjoint is
+\(B^\mu=-iX_\epsilon^{\mu\beta}\partial_\beta\log\rho_\epsilon\), with
+\(\mathrm{div}\,X_\epsilon^\mu=0\), and the momentum-side object controlled by
+the same function is the \(\rho_\epsilon^{1/2}\)-conjugated lift
+\(\rho_\epsilon^{-1/2}(-i\partial_\beta)\rho_\epsilon^{1/2}\), which is the
+plain lift \(-i\partial_\beta\) plus the symmetrisation shift
+\(-\tfrac{i}{2}\partial_\beta\log\rho_\epsilon\). Its formal adjoint for the
+bilinear pairing \(\int u\,v\,\rho_\epsilon\) used above is minus itself, with
+no residual bulk term, while the plain lift \(-i\partial_\beta\) alone leaves
+the residual \(i\,\partial_\beta\log\rho_\epsilon\). Since
+\[
+  \log\rho_\epsilon=\tfrac{\epsilon^2}{2}|\nabla H_1|^2
+  +\epsilon^3\,\nabla H_1\!\cdot\!\nabla H_2+O(\epsilon^4),
+\]
+the bulk term vanishes at first order and its second-order term is
+\(-\tfrac{i}{2}\theta_0^{\mu\beta}\partial_\beta|\nabla H_1|^2\), the recorded
+values, and the momentum shift likewise begins at second order. This is the
+Gauss-law side of the identification and it is density-sensitive: against the
+cut Jacobian density the recorded bulk term is of order \(\epsilon\) and
+generally nonzero, so the second-order Gauss-law centre depends on which
+density the smearing uses. The centre identification and the lifted momentum
+are thus governed by one computable function of the slice data.
+
+The cut clause is exact and is a projection-valued measure. The dressed cut is
+\(P_\epsilon(R)=1_{\sigma_\epsilon^{-1}(R)}(J^Y)\), the constant-block cut with
+the region relabelled by the symbol, and \(\sigma_\epsilon\) enters only
+through the set map \(y\mapsto\sigma_\epsilon(y)\), so that no further star
+product enters the relations among the cut projections, the whole
+noncommutativity being carried by \(\sigma_\epsilon\) itself. Hence
+\(P_\epsilon(R)P_\epsilon(R')=P_\epsilon(R\cap R')\),
+\(P_\epsilon(R)^2=P_\epsilon(R)\) and \(P_\epsilon(R)^*=P_\epsilon(R)\) hold
+exactly at every order, and the map \(R\mapsto P_\epsilon(R)\) is the pullback
+of the constant-block projection-valued measure along \(\sigma_\epsilon\), hence
+a homomorphism of Boolean algebras. It is injective, and therefore an
+isomorphism onto its image, only if \(\sigma_\epsilon\) does not identify two
+regions that differ on a set of positive spectral measure of \(J^Y\); that
+condition is not established here, and it fails outright when the spectral
+measure of \(J^Y\) is carried by a finite set.
+
+The cut and the momenta do not commute with each other, and the defect is a
+boundary flux whose normal datum differs from that of the recorded transport.
+For a cutoff \(\chi\), a function of the slice-transverse coordinates only,
+equal to one on the relabelled region,
+\[
+  [M_\chi,\mathsf{\Pi}_k]=i\,\partial_k\chi,
+\]
+the density term cancelling because it is a multiplication, and as \(\chi\)
+approaches the indicator of the region this is a unit surface density on the
+boundary, with normal datum \(-n_k\) for \(n\) the outward normal. The
+recorded first-order boundary transport is a different object with a different
+datum: with \(s_1=v_1=\theta_0b\), the \(\epsilon\)-coefficient of the
+pulled-back cut integral is \(-\int_{\partial R}\mu\,v_1\cdot n\), a scalar
+density, the divergence-theorem form of the first-order boundary term, the
+induced Jacobian being load-bearing as soon as \(v_1\) is nonconstant. The two
+normal data do not coincide, so the defect is not the transport.
+
+These are formal statements about generators and relations on the slice
+one-particle space. They do not establish existence, convergence, positivity
+or self-adjointness of any operator; they do not resolve the unresolved
+resolvent-series convergence of the state kernel \(Q_X\); they do not
+construct the algebra as an operator algebra on the matrix Hilbert-Schmidt
+space, nor the algebraic inclusion of the missing step below generated by
+\(K_0\) or by \([\hat X,\Phi]\), and they supply neither the reduced state nor
+the modular Hamiltonian of Definition~\ref{def:rhoD}; they do not extend the
+centre beyond first order; they do not address the identification sub-problem;
+and Assumption~\ref{ass:dictionary} is not derived. The slice-generators
+paragraph leaves Problem~A OPEN, CRITICAL PATH for the matrix-derived label,
+and its completion PROGRAMME CONDITIONAL.

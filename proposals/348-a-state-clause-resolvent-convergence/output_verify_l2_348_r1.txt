@@ -1,0 +1,32 @@
+
+== L0  witness W1 setup (independent reconstruction) ==   [0.0s]
+  [PASS] L0a K_w = theta_0^T W theta_0 = identity (std theta_0 orthogonal, W = 1)
+  [PASS] L0b M_2 = t^2 * 1 with t = 0.2 (shift family: pi_2 constant on the sphere)
+  [PASS] L0c pi_2(nu) = t^2 = 0.04 constant on the sampled sphere (spread 3.47e-17)
+
+== L1  scale invariance of r(k) (uniformity on the sphere after rescaling) ==   [0.1s]
+  [PASS] L1a r(lam k) = r(k) for lam in {0.5, 2, 7.3, 1e2, 1e3}: max rel dev 5.55e-17
+  [CTRL FIRED] L1b control: the invariance test has teeth (a broken r gives dev 1.16e-01, far above the 1e-12 threshold)
+
+== L2  uniform bound q = sup |r| < 1 (DCT hypothesis) ==   [0.1s]
+  [PASS] L2a criterion number reproduced: eps S_1 + eps^2 S_2 = 0.1236 < lambda_min(K_w) = 1.0000
+  [PASS] L2b q_bound = (eps S_1 + eps^2 S_2)/lambda_min = 0.1236 < 1
+  [PASS] L2c sampled sup |r| = 0.1235 <= q_bound and < 1
+  [CTRL FIRED] L2-CTRL the q<1 check fails for the singular witness W3 (criterion 3.000 >= 1, |r(e_1)| = 1.000): the bound is not vacuous
+
+== L3  L2 integrability of |phi_hat|^2 / L^2 (the DCT dominating function) ==   [0.1s]
+  [PASS] L3a radial factor int_0^inf rho e^{-rho^2} drho = 0.4999999999 (exact 1/2)
+  [PASS] L3b angular factor <nu_1^2> = 0.250633 on S^3 (exact 1/4, sampled 400000 directions)
+  [PASS] L3c product I = pi^2/4 = 2.467401 (measured 2.473651)
+  [PASS] L3d near-origin tail T(delta)/delta^2 rises monotonically to pi^2/4 as delta->0: d=0.4:2.2859, d=0.2:2.4248, d=0.1:2.4613 (limit 2.4674)
+  [CTRL FIRED] L3-CTRL phi_hat(0) != 0 diverges logarithmically: slope dA/d(-log eps) = 0.9990 (exact 1) over eps = 0.1..1e-3, so the phi_hat(0) = 0 restriction is necessary
+
+== L4  Neumann partial-sum L2 error E_N (radial part exact, angular Monte Carlo) ==   [0.2s]
+  [PASS] L4a E_N strictly decreasing for N = 0..6: 5.946e-03, 3.843e-05, 3.294e-07, 3.236e-09, 3.451e-11, 3.889e-13, 4.562e-15
+  [PASS] L4b E_N <= DCT bound (pi^2/4) q^{2(N+1)}/(1-q)^2 for N = 0..6 (bound_0 = 4.908e-02)
+  [PASS] L4c measured rate E_N^(1/(N+1)) for N = 1..3 stays within x3 of q^2 = 0.0153: 0.0062, 0.0069, 0.0075
+
+checks / controls run : 17
+failures              : 0
+elapsed               : 0.3s
+RESULT                : ALL CHECKS AND CONTROLS PASS

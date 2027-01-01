@@ -1,0 +1,149 @@
+== kit selftest ==
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+
+== source pins and hygiene (payload_src_347_r4.tex) ==
+r3 sha1 9da332c8a05bc43baab6e3f60902fdf49fcf62e9  6899 B
+r4 sha1 1a96cd84eb9f8d678723ed63e91c089e0d611698  6953 B  LF 110  CR 0
+source pins OK
+  [BASELINE OK] check_src accepts the live source
+  [CTRL FIRED] BOM control   (AssertionError: payload source has a BOM)
+  [CTRL FIRED] LF-only control   (AssertionError: payload source must be LF-only before to_crlf_payload)
+  [CTRL FIRED] trailing-whitespace control   (AssertionError: payload source has trailing whitespace)
+  [CTRL FIRED] double-blank control   (AssertionError: payload source has a double blank line)
+  [CTRL FIRED] ASCII control   (AssertionError: payload source is not ASCII)
+  [CTRL FIRED] start control   (AssertionError: payload source does not start with \paragraph{)
+  [CTRL FIRED] closer control   (AssertionError: payload source does not end with the status sentence)
+  [BASELINE OK] source pin accepts the live r4 source
+  [CTRL FIRED] source pin rejects a one-byte perturbation   (AssertionError: sha1 de2595a2bac0e3343e4e0dbb6e104960f8c09fc2)
+  [CTRL FIRED] source pin rejects a truncation   (AssertionError: sha1 5dc1579b17e2d0e951585ea53b37b6b31941678a)
+  [CTRL FIRED] stray-CR control: one CR in the source is caught   (AssertionError: payload source must be LF-only before to_crlf_payload)
+R1 hunk: r3 L84 (61 B) -> r4 L84-85 (115 B), delta +54 B, +1 line
+  [BASELINE OK] the r4 source differs from the r3 source by exactly one hunk (+54 B, +1 line)
+  [CTRL FIRED] single-hunk control: an extra byte anywhere is caught   (AssertionError: the candidate is not the r3 source plus exactly the one R1 hunk)
+  [CTRL FIRED] single-hunk control: rewrapping the clause onto one line is caught   (AssertionError: the candidate is not the r3 source plus exactly the one R1 hunk)
+  [CTRL FIRED] single-hunk control: dropping the clause is caught   (AssertionError: the candidate is not the r3 source plus exactly the one R1 hunk)
+
+== PRE pin ==
+PRE sha1 c83805d5152d5c2c58ecc1c6548cef8b57923af5  1859491 B  11571 CRLF  -- pin OK
+  [BASELINE OK] pin accepts the live tree
+  [CTRL FIRED] pin rejects a one-byte perturbation   (AssertionError: sha1 0c7b0107f049076e0040b17b352e873e88889162)
+  [CTRL FIRED] pin rejects a truncation   (AssertionError: sha1 26fc36838f2c0c39ea1015b6032ad4d1ed6b6e67)
+  [CTRL FIRED] pin rejects a one-byte extension   (AssertionError: sha1 bff9513e9695536dfbc0bd216374b672b43fd51c)
+
+== anchor ==
+  [BASELINE OK] anchor unique, blank-preceded, at the pinned offset and line
+  [CTRL FIRED] anchor-uniqueness control   (AssertionError: anchor occurs 2 times)
+  [CTRL FIRED] blank-before control   (AssertionError: anchor not preceded by a CRLF blank line)
+  [CTRL FIRED] anchor-absent control   (AssertionError: anchor occurs 0 times)
+  [CTRL FIRED] anchor-offset control   (AssertionError: anchor offset 580012 (expected 580010))
+
+== payload ==
+INS sha1 14f93d1bb17fc27790f3c3d3697327b3ba61ef4a  7065 B  CRLF=111
+INS pin OK (sha1, length and CRLF count as measured above)
+escape-survival: OK (backslash multiset identical)
+  [BASELINE OK] escape-survival on the real pair
+  [CTRL FIRED] escape-survival control: an eaten backslash in \rho   (AssertionError: escape survival {'\\rho': (11, 10)})
+  [CTRL FIRED] escape-survival control: \epsilon -> e   (AssertionError: escape survival {'\\epsilon': (44, 43)})
+  [BASELINE OK] the R1 hunk adds no backslash command (r3 and r4 multisets equal)
+  [CTRL FIRED] backslash-multiset control: deleting a \chi is caught   (AssertionError: the multiset control is LIVE: it caught the deleted \chi)
+
+== payload guards + kit positive controls ==
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\mathsf{T}
+  [CTRL FIRED] token-count pin is live for the pivotal token mathsf-Pi   (AssertionError: the pivotal token-count pin is LIVE: it caught the extra occurrence)
+  [BASELINE OK] every token-count pin matches an independent count of the source
+  [BASELINE OK] every token-count pin is unchanged from round 3
+
+== package-specific guards + injected controls ==
+extra guards: CLEAN
+ECTRL-FIRED ban-EJ
+ECTRL-FIRED ban-Pi-beta
+ECTRL-FIRED ban-algebra-title
+ECTRL-FIRED ban-bare-Pi_a
+ECTRL-FIRED ban-bare-T_a
+ECTRL-FIRED ban-bare-inclusion
+ECTRL-FIRED ban-centre-exact
+ECTRL-FIRED ban-exactly-transport
+ECTRL-FIRED ban-fibre
+ECTRL-FIRED ban-isomorphism
+ECTRL-FIRED ban-label
+ECTRL-FIRED ban-selfadj-claim
+ECTRL-FIRED ban-shift-identified
+ECTRL-FIRED ban-symmetric
+ECTRL-FIRED ban-unqualified-cutoff
+ECTRL-FIRED req-K0
+ECTRL-FIRED req-Mchi
+ECTRL-FIRED req-against-graph-density
+ECTRL-FIRED req-alone-leaves
+ECTRL-FIRED req-bilinear
+ECTRL-FIRED req-carried-by-sigma
+ECTRL-FIRED req-commutator-display
+ECTRL-FIRED req-conjugated-lift
+ECTRL-FIRED req-density-sensitive
+ECTRL-FIRED req-does-not-construct
+ECTRL-FIRED req-finite-support
+ECTRL-FIRED req-formal-adjoint
+ECTRL-FIRED req-four-statements
+ECTRL-FIRED req-gauss-law
+ECTRL-FIRED req-hatX-Phi
+ECTRL-FIRED req-homomorphism
+ECTRL-FIRED req-injective-cond
+ECTRL-FIRED req-mathsf-Pi
+ECTRL-FIRED req-mathsf-T
+ECTRL-FIRED req-minus-itself
+ECTRL-FIRED req-no-star-product
+ECTRL-FIRED req-not-established
+ECTRL-FIRED req-not-transport
+ECTRL-FIRED req-op-algebra-qual
+ECTRL-FIRED req-opening-qual
+ECTRL-FIRED req-plain-plus-shift
+ECTRL-FIRED req-r1-two-line-clause
+ECTRL-FIRED req-reduced-state
+ECTRL-FIRED req-slice-momenta-together
+ECTRL-FIRED req-status
+ECTRL-FIRED req-symshift
+ECTRL-FIRED req-two-data
+package guards: 47, injected controls fired: 47
+
+== splice ==
+PRE   sha1 c83805d5152d5c2c58ecc1c6548cef8b57923af5  1859491 B
+INS   sha1 14f93d1bb17fc27790f3c3d3697327b3ba61ef4a  7065 B  CRLF=111
+POST  sha1 79bc5d0cf2ea6bca1fd31d72d9a06948a73df4f3  1866556 B
+anchor PRE line 4255, POST line 4366
+payload POST lines 4255-4365
+POST arithmetic: 1859491 + 7065 = 1866556  OK
+POST pin OK (sha1 79bc5d0cf2ea6bca1fd31d72d9a06948a73df4f3, 1866556 B, 11682 CRLF); payload at POST lines 4255-4365, anchor at POST line 4366
+  [BASELINE OK] POST pin accepts the spliced file
+  [CTRL FIRED] POST pin rejects a one-byte perturbation   (AssertionError: sha1 7fb87dfde7556df4deddb4786df8ebee3d80cc4e)
+  [CTRL FIRED] POST pin rejects a truncation   (AssertionError: sha1 16079d023714a764b80ba5824f65778eaf96d9e5)
+  [CTRL FIRED] splice control: payload not ending in CRLF CRLF   (AssertionError: payload must end with closer CRLF CRLF to keep the blank-line join)
+  [CTRL FIRED] splice control: payload already present in PRE   (AssertionError: payload already present in PRE)
+  [CTRL FIRED] splice control: anchor absent   (AssertionError: anchor occurs 0 times (must be exactly once))
+
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\347-presentation-a-algebra-assembly\appH-spliced-347-r4.tex (1866556 B, sha1 79bc5d0cf2ea6bca1fd31d72d9a06948a73df4f3)
+
+generator controls fired : 76
+generator controls dead  : 0 
+GENERATE OK

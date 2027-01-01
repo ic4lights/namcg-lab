@@ -4252,6 +4252,243 @@ not derived. The Lorentzian section is not treated and the positivity of
 Problem~A OPEN, CRITICAL PATH for the matrix-derived label, and its completion
 PROGRAMME CONDITIONAL.
 
+\paragraph{Slice generators and relations on nonconstant backgrounds (formal
+continuation; bounded).}
+This paragraph assembles generators and relations on the slice one-particle
+space from the slice, transport and state data of the preceding paragraphs,
+rather than supplying a further ingredient. It does not construct the
+Presentation-A algebra of Definition~\ref{def:rhoD} as an operator algebra:
+the operators below are new objects on the slice one-particle space, and their
+identification with the first-order lifted momenta and cut recorded above is
+not established here.
+Keep the notation of those paragraphs: the dressed coordinate
+\(\sigma_\epsilon^\mu=y^\mu+\sum_{n\ge1}\epsilon^n s_n^\mu\), the slice graph
+\(\Gamma_\epsilon(z)=\sum_{n\ge1}\epsilon^nH_n(z)\), the induced density
+\(\rho_\epsilon=(1+|\nabla\Gamma_\epsilon|^2)^{1/2}\) of the slice, the dressed
+flux \(X_\epsilon^{\mu\beta}=\theta_0^{\alpha\beta}\partial_\alpha\sigma^\mu\),
+and the state kernel \(Q_X\) of the paragraph above. Four symbols are new here:
+the slice tangent frame \(\mathsf{T}_a\), the lifted momenta
+\(\mathsf{\Pi}_a=-i\mathsf{T}_a\), the cutoff multiplier \(M_\chi\) and the
+symmetrisation shift \(-\tfrac{i}{2}\partial_\beta\log\rho_\epsilon\). The
+material the missing step below names, namely slice, canonical momenta, state
+and centre, is presented in four statements, the slice and the momenta together
+and the cut as an extra clause. The slice and the cut are exact at every order
+in \(\epsilon\); the centre clause is an exact bulk-term identity against the
+graph density but does not extend the centre beyond first order; the state
+clause is the one that remains formal.
+
+The slice clause is exact. The slice is the graph of \(\Gamma_\epsilon\) over
+the slice-transverse coordinates \(z\), so its tangent frame is
+\(\mathsf{T}_a=\partial_a+(\partial_a\Gamma_\epsilon)\partial_s\), which
+annihilates the graph-defining function \(x^s-\Gamma_\epsilon\), commutes
+pairwise, and with the lifted momenta \(\mathsf{\Pi}_a=-i\mathsf{T}_a\) gives
+\[
+  [z^a,\mathsf{\Pi}_b]=i\,\delta_{ab},
+  \qquad
+  [\mathsf{\Pi}_a,\mathsf{\Pi}_b]=0,
+\]
+at every order in \(\epsilon\) and with no remainder. The first-order
+restriction recorded earlier as holding ``up to that tilt and the induced
+density'' is thereby accounted for: the tilt is exactly the graph tangency,
+and the induced density is exactly the weight on the slice one-particle space.
+
+The centre clause is a bulk-term identity against the graph density and is
+carried by a single function. Against the graph density \(\rho_\epsilon\) of
+the slice one-particle space the bulk term of the density-weighted adjoint is
+\(B^\mu=-iX_\epsilon^{\mu\beta}\partial_\beta\log\rho_\epsilon\), with
+\(\mathrm{div}\,X_\epsilon^\mu=0\), and the momentum-side object controlled by
+the same function is the \(\rho_\epsilon^{1/2}\)-conjugated lift
+\(\rho_\epsilon^{-1/2}(-i\partial_\beta)\rho_\epsilon^{1/2}\), which is the
+plain lift \(-i\partial_\beta\) plus the symmetrisation shift
+\(-\tfrac{i}{2}\partial_\beta\log\rho_\epsilon\). Its formal adjoint for the
+bilinear pairing \(\int u\,v\,\rho_\epsilon\) used above is minus itself, with
+no residual bulk term, while the plain lift \(-i\partial_\beta\) alone leaves
+the residual \(i\,\partial_\beta\log\rho_\epsilon\). Since
+\[
+  \log\rho_\epsilon=\tfrac{\epsilon^2}{2}|\nabla H_1|^2
+  +\epsilon^3\,\nabla H_1\!\cdot\!\nabla H_2+O(\epsilon^4),
+\]
+the bulk term vanishes at first order and its second-order term is
+\(-\tfrac{i}{2}\theta_0^{\mu\beta}\partial_\beta|\nabla H_1|^2\), the recorded
+values, and the momentum shift likewise begins at second order. This is the
+Gauss-law side of the identification and it is density-sensitive: against the
+cut Jacobian density the recorded bulk term is of order \(\epsilon\) and
+generally nonzero, so the second-order Gauss-law centre depends on which
+density the smearing uses. The centre identification and the lifted momentum
+are thus governed by one computable function of the slice data.
+
+The cut clause is exact and is a projection-valued measure. The dressed cut is
+\(P_\epsilon(R)=1_{\sigma_\epsilon^{-1}(R)}(J^Y)\), the constant-block cut with
+the region relabelled by the symbol, and \(\sigma_\epsilon\) enters only
+through the set map \(y\mapsto\sigma_\epsilon(y)\), so that no further star
+product enters the relations among the cut projections, the whole
+noncommutativity being carried by \(\sigma_\epsilon\) itself. Hence
+\(P_\epsilon(R)P_\epsilon(R')=P_\epsilon(R\cap R')\),
+\(P_\epsilon(R)^2=P_\epsilon(R)\) and \(P_\epsilon(R)^*=P_\epsilon(R)\) hold
+exactly at every order, and the map \(R\mapsto P_\epsilon(R)\) is the pullback
+of the constant-block projection-valued measure along \(\sigma_\epsilon\), hence
+a homomorphism of Boolean algebras. It is injective, and therefore an
+isomorphism onto its image, only if \(\sigma_\epsilon\) does not identify two
+regions that differ on a set of positive spectral measure of \(J^Y\); that
+condition is not established here, and it fails outright when the spectral
+measure of \(J^Y\) is carried by a finite set.
+
+The cut and the momenta do not commute with each other, and the defect is a
+boundary flux whose normal datum differs from that of the recorded transport.
+For a cutoff \(\chi\), a function of the slice-transverse coordinates only,
+equal to one on the relabelled region,
+\[
+  [M_\chi,\mathsf{\Pi}_k]=i\,\partial_k\chi,
+\]
+the density term cancelling because it is a multiplication, and as \(\chi\)
+approaches the indicator of the region this is a unit surface density on the
+boundary, with normal datum \(-n_k\) for \(n\) the outward normal. The
+recorded first-order boundary transport is a different object with a different
+datum: with \(s_1=v_1=\theta_0b\), the \(\epsilon\)-coefficient of the
+pulled-back cut integral is \(-\int_{\partial R}\mu\,v_1\cdot n\), a scalar
+density, the divergence-theorem form of the first-order boundary term, the
+induced Jacobian being load-bearing as soon as \(v_1\) is nonconstant. The two
+normal data do not coincide, so the defect is not the transport.
+
+These are formal statements about generators and relations on the slice
+one-particle space. They do not establish existence, convergence, positivity
+or self-adjointness of any operator; they do not resolve the unresolved
+resolvent-series convergence of the state kernel \(Q_X\); they do not
+construct the algebra as an operator algebra on the matrix Hilbert-Schmidt
+space, nor the algebraic inclusion of the missing step below generated by
+\(K_0\) or by \([\hat X,\Phi]\), and they supply neither the reduced state nor
+the modular Hamiltonian of Definition~\ref{def:rhoD}; they do not extend the
+centre beyond first order; they do not address the identification sub-problem;
+and Assumption~\ref{ass:dictionary} is not derived. The slice-generators
+paragraph leaves Problem~A OPEN, CRITICAL PATH for the matrix-derived label,
+and its completion PROGRAMME CONDITIONAL.
+
+\paragraph{The state clause in the affine dressing subclass: resolvent convergence (derivation within the class; bounded beyond it).}
+This paragraph advances the state clause of the constant-\(\theta_0\) Darboux
+class beyond first order -- the resolvent-series convergence of the state
+kernel \(Q_X\) that the state-of-the-Gaussian-action paragraph above leaves
+formal and that the slice-generators paragraph above records as unresolved --
+within the affine dressing subclass, and records the structural obstruction
+beyond the subclass. Keep the notation of the state paragraph above:
+\(X^\mu=x^\mu+\epsilon\theta_0^{\mu\alpha}A_\alpha\) with \(F=dA\), the
+weights \(w\) with \(\xi=1\), \(a^\mu=\theta_0^{\mu\alpha}A_\alpha\), and
+\(Q_X=\sum_{n\ge0}\epsilon^nQ_n\) with the recorded recursion. The subclass
+is: \(a\) affine in the chart coordinate \(y\), equivalently \(X\) affine in
+\(y\), equivalently the gradient matrix \(Da\),
+\((Da)^\mu{}_\nu=\partial_\nu a^\mu\), constant. Constant \(F=dA\) follows,
+but the converse fails: the pure-gauge dressing
+\(a^\mu=\theta_0^{\mu\alpha}\partial_\alpha\varphi\) with quartic \(\varphi\)
+has \(F=0\) and cubic, non-affine \(a\), so the class is stated in \(a\), not
+in \(F\). Four objects are new here: the matrix
+\(B_\epsilon=(\mathbf 1+\epsilon\,Da)\theta_0\); the multiplier matrix
+\(M_\epsilon=B_\epsilon^{T}wB_\epsilon\); the symbol
+\(\Pi_X(k)=k^{T}M_\epsilon k\); and the spectral data
+\(\pi_i(\nu)=\nu^{T}M_i\nu\), \(S_i=\max_{|\nu|=1}|\pi_i(\nu)|\) of the
+expansion of \(M_\epsilon\) in \(\epsilon\).
+
+The reduction is exact. On a plane wave \(e^{\mathrm i k\cdot y}\), \(P_X\)
+acts as multiplication by \(\Pi_X(k)=k^{T}M_\epsilon k\), a polynomial of
+degree two in \(\epsilon\):
+\[
+  M_\epsilon=K_w+\epsilon\,M_1+\epsilon^2M_2,\qquad
+  M_1=\theta_0^{T}\bigl(Da^{T}w+w\,Da\bigr)\theta_0,\qquad
+  M_2=(Da\,\theta_0)^{T}w\,(Da\,\theta_0).
+\]
+The \(\epsilon\)-coefficients are the recorded plane-wave actions: \(P_0\) by
+\(L(k)=k^{T}K_wk\), \(P_1\) by \(2(\theta_0k)^{T}w\,Da\,\theta_0k\) and
+\(P_2\) by \((Da\,\theta_0k)^{T}w\,(Da\,\theta_0k)\). The \(c\)-term of
+\(P_1\) vanishes identically: the sandwich \((\theta_0^{T}F\theta_0)^{lk}\) is
+constant, constants being central in the Moyal algebra, while
+\([a^l,a^k]_\star=\mathrm i\theta_0^{mn}\partial_ma^l\partial_na^k\) is
+constant; with the recorded \(Q_0=P_0^{-1}=L^{-1}\), the recursion
+\[
+  Q_n=-Q_0\bigl(P_1Q_{n-1}+P_2Q_{n-2}\bigr)
+\]
+reproduces the exact Taylor coefficients of \(1/\Pi_X(k)\) in \(\epsilon\) at
+every order -- extraction is exact, not asymptotic, because \(P_X\) is a
+polynomial of degree two in \(\epsilon\).
+
+Positivity is a congruence. \(M_\epsilon\) is symmetric and
+\[
+  x^{T}M_\epsilon x=(B_\epsilon x)^{T}w(B_\epsilon x),
+\]
+so \(M_\epsilon\) is positive definite exactly when
+\(\det(\mathbf 1+\epsilon\,Da)\ne0\), \(\theta_0\) being non-degenerate in
+the Darboux class and \(w\) positive definite on the Euclidean section as
+recorded. Hence \(\Pi_X(k)>0\) for every \(k\ne0\), the symbol is real, and
+\(P_X\) is a self-adjoint Fourier multiplier diagonal in the plane-wave
+basis, with \(Q_X=P_X^{-1}\) the reciprocal multiplier \(1/\Pi_X\) on plane
+waves with \(k\ne0\), for every \(\epsilon\) with
+\(\det(\mathbf 1+\epsilon\,Da)\ne0\): no smallness of \(\epsilon\) enters
+this clause. The zero mode is excluded, \(1/\Pi_X\) being singular at
+\(k=0\). Within the subclass the resolvent exists as a positive self-adjoint
+reciprocal multiplier for every \(\epsilon\) with the determinant condition;
+outside it the recorded non-claims of the state paragraph above stand.
+
+Convergence is controlled by the spectral data. The ratio
+\(\epsilon(\pi_1(\nu)+\epsilon\pi_2(\nu))/L(\nu)\) is scale invariant in
+\(k\), and the sufficient criterion
+\[
+  \epsilon S_1+\epsilon^2S_2<\lambda_{\min}(K_w)
+\]
+bounds its modulus uniformly on \(|\nu|=1\) below one, hence the resolvent
+series converges absolutely for every \(k\ne0\), uniformly on the sphere
+after rescaling, and in \(L^2\) on Schwartz symbols whose Fourier transform
+vanishes at the origin. The sharp criterion is the nearest root of
+\(\pi_2(\nu)\epsilon^2+\pi_1(\nu)\epsilon+L(\nu)=0\) in \(\epsilon\): the
+series at \(\nu\) converges below the root modulus, and uniformly when the
+infimum \(r^*\) of the root moduli over \(|\nu|=1\) exceeds \(|\epsilon|\).
+The criterion is sufficient, not necessary: with \(w=\mathbf 1\) and the
+standard \(\theta_0\), the shift family \(Da=tS_4\), \(S_4\) the cyclic
+shift, has \(\pi_2=t^2\) and root moduli \(1/t\), so \(r^*=1/t\); at
+\(t=0.2\), \(\epsilon=0.3\) the criterion gives \(0.1236<1\), while at
+\(t=0.7\), \(\epsilon=1\) it gives \(1.89\ge1\) and fails, yet
+\(r^*=1/0.7>1\) and the series converges. The singular witness
+\(Da=-\operatorname{diag}(1,0,0,0)\), \(w=\mathbf 1\), the standard
+\(\theta_0\), has \(\Pi_X(e_1;\epsilon)=(1-\epsilon)^2\), recursion
+coefficients \(q_n=n+1\) at \(k=e_1\), and
+\(\det(\mathbf 1+\epsilon\,Da)=1-\epsilon\): the resolvent is singular
+exactly where the determinant condition fails.
+
+Beyond the affine subclass the reduction fails structurally.
+For a quadratic dressing the defect
+\(c^{lk}=\mathrm i\epsilon\,(z^{lk}-z^{kl})+\epsilon^2[a^l,a^k]_\star\) is
+a polynomial of degree two in \(y\), and non-constant on the checked
+family: the sandwich \((\theta_0^{T}F\theta_0)^{lk}=z^{lk}-z^{kl}\) is
+linear in \(y\) while
+\([a^l,a^k]_\star=\mathrm i\theta_0^{mn}\partial_ma^l\partial_na^k\) is
+quadratic in \(y\) -- the identity extends to quadratic \(a\), its \(n=2\)
+Moyal term cancelling by relabelling, and failing at cubic degree, the
+\(n=3\) term surviving -- so the \(c\)-term of \(P_1\), built from the
+sandwich, is a genuine potential. On a
+quadratic witness its standard symbol
+\(\sigma_{P_1}(y,k)=e^{-\mathrm ik\cdot y}P_1e^{\mathrm ik\cdot y}\) is
+exactly of degree one in \(y\), and the composition \(P_0^{-1}P_1\) has the
+pointwise symbol \(\sigma_{P_1}/L\), because \(1/L\) is \(y\)-independent and
+every Moyal correction vanishes: the symbol is an unbounded polynomial
+in \(y\) at fixed \(k\ne0\). For a sequence \(\phi_n\) of
+Schwartz symbols the ratios \(\|P_1\phi_n\|/\|\phi_n\|\) grow with
+\(n\) (measured on the witness: \(16.8\) to \(65.9\) for \(n=1,\dots,5\),
+against \(2.83\) constant for affine dressing), so \(P_1\) is unbounded on \(L^2\) and the
+operator-norm Neumann criterion is unavailable. The named relaxation is a
+bounded-geometry hypothesis, symbols with bounded derivatives in weighted
+norms, recorded here and left open.
+
+These are statements within the affine dressing subclass of the
+constant-\(\theta_0\) Darboux class, on the Euclidean section, about the
+kernel \(Q_X\) of the recorded Gaussian action about \(X\). They do not
+supply the reduced state or the modular Hamiltonian of
+Definition~\ref{def:rhoD}; they do not construct the Presentation-A algebra
+as an operator algebra on the matrix Hilbert-Schmidt space, nor the
+algebraic inclusion generated by \(K_0\) or by \([\hat X,\Phi]\); they do not
+address the identification sub-problem; they do not extend the centre beyond
+first order; no statement is made about dressing: the selection-based
+first-order commuting dressing of the Jordan operators recorded in
+Section~\ref{sec:status-A} is not reproduced or excluded here; no Lorentzian
+section is treated; and Assumption~\ref{ass:dictionary} is not derived. This
+state-clause paragraph leaves Problem~A OPEN, CRITICAL PATH for the
+matrix-derived label, and its completion PROGRAMME CONDITIONAL.
+
 \paragraph{Missing step.}
 Either route of the Problem~A item of Section~\ref{sec:ch17-done}:
 (a)~a derivation of Assumption~\ref{ass:dictionary} from the matrix

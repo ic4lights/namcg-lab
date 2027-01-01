@@ -1,0 +1,110 @@
+
+== A  Moyal identities (generic symbolic theta_0, k; raw terminating series) ==   [0.0s]
+  [PASS] A1  g star e^{ik.y} = e^{ik.y} g(y - th0 k/2), generic affine g
+  [PASS] A2  e^{ik.y} star g = e^{ik.y} g(y + th0 k/2), generic affine g
+  [PASS] A3  [g, e^{ik.y}]_star = -e^{ik.y} (th0 k).grad g, generic affine g
+  [PASS] A3t Moyal terms n=2,3 of g star e^{ik.y} vanish for affine g
+  [PASS] A4  [constant, cubic]_star = 0 (constants central in the Moyal algebra)
+  [PASS] A4c recorded c-term of P_1 vanishes for constant sandwich (affine class)
+  [PASS] A5  [a^l,a^k]_star = i th0^{mn} da^l_m da^k_n, generic affine a
+  [PASS] A5c [a^l,a^k]_star constant for affine a (d/dy^0 = 0)
+  [PASS] A6  sandwich z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk}, generic affine A
+  [PASS] A6c sandwich (and hence the eps-part of c^{lk}) CONSTANT for affine A
+  [PASS] A7  [X_l, psi]_star = i th0^{mn} d_m X_l d_n psi, affine X_l, cubic psi
+  [PASS] A7p recorded datum ad_{y^l} e^{ik.y} = p_l e^{ik.y}, p = -th0 k (appH L4212)
+  [CTRL FIRED] A1 wrong-shift-sign control fires
+  [CTRL FIRED] A2 wrong-shift-sign control fires
+  [CTRL FIRED] A3 wrong-p-sign control fires
+  [CTRL FIRED] A4 constant-centrality control fires (quadratic g not central)
+  [CTRL FIRED] A5 affine-scope control fires (cubic-cubic [.,.]_star breaks i th0 da db)
+  [CTRL FIRED] A6 second-slot control fires
+  [CTRL FIRED] A6 F-sign control fires
+
+== B1  reduction: Pi_X(k) = k^T M(eps) k vs the recorded P_0/P_1/P_2 data (EXACT) ==   [14.7s]
+  [PASS] B1a eps^0: recorded P_0 multiplier matrix = theta_0^T W theta_0
+  [PASS] B1b eps^1: recorded P_1 multiplier matrix = theta_0^T(Da^T W + W Da)theta_0
+  [PASS] B1c eps^2: recorded P_2 multiplier matrix = theta_0^T Da^T W Da theta_0
+  [PASS] B1d M(eps) = K_w + eps M_1 + eps^2 M_2, M_i the closed forms
+  [PASS] B1e det(theta_0) is a nonzero polynomial for generic antisym theta_0
+
+== B2  positivity structure (EXACT identities + rational witnesses) ==   [17.7s]
+  [PASS] B2a congruence x^T M x = (Bx)^T W (Bx), generic B, W > 0
+  [PASS] B2b M symmetric for symmetric W
+  [PASS] B2c K_w = theta_0^T W theta_0 positive definite on the whole witness grid
+  [PASS] B2d M(eps) positive definite iff det(1+eps Da) != 0 on 162 witnesses
+  [PASS] B2e singular witness: det(1+eps Da) = 1-eps vanishes at eps=1 and Pi_X(e_1;1) = 0 exactly
+
+== B3  multiplier positivity bound (NUM on witness grid) ==   [17.7s]
+  [PASS] B3  Pi_X(nu) >= lambda_min(M(eps)) > 0 on the sphere grid (min ratio 0.0161)
+
+== B4  recorded recursion = exact Taylor coefficients of 1/Pi_X (EXACT) ==   [17.8s]
+  [PASS] B4a recursion q_n = [eps^n] 1/(L+eps pi1+eps^2 pi2), n=0..6, formal symbols
+  [PASS] B4b P_X * sum_{n<=6} eps^n q_n = 1 + O(eps^7) as formal series
+  [PASS] B4c Q_1 = -Q_0 P_1 Q_0 and Q_2 = Q_0 P_1 Q_0 P_1 Q_0 - Q_0 P_2 Q_0 (recorded L4222-4225)
+
+== B5  recorded plane-wave data (EXACT) ==   [18.2s]
+  [PASS] B5  sum_l w_l p_l^2 = k^T K_w k with p = -theta_0 k, K_w = theta_0^T w theta_0
+
+== B6/B7  convergence criterion: mechanism + witnesses W1 W2 W3 ==   [18.2s]
+  [PASS] B6a S_i = max_{|nu|=1}|pi_i(nu)| = spectral radius of M_i (grid check, 3 scales)
+  [CTRL FIRED] B6b M_2 grid sup vs M_1 spectral radius differ (Rayleigh pairing has teeth)
+  [PASS] W1a criterion eps*S_1 + eps^2*S_2 < lambda_min(K_w): 0.1236 < 1.0000 (S_1=0.400 S_2=0.040)
+  [PASS] W1b analytic sharp radius of the shift family r* = 1/t = 5.0; grid estimate 5.000
+  [PASS] W1c series converges: root-test rate eps*|q_15|^(1/15) sup 0.0668 < 1 (Neumann bound 0.1236, asymptotic rate t*eps = 0.06, max term 2.37e-18)
+  [PASS] W2a Neumann criterion FAILS at t=0.7, eps=1: 1.8900 >= 1.0000
+  [PASS] W2b sharp radius grid estimate 1.4286 = 1/t = 1.4286 > eps = 1
+  [PASS] W2c series still converges: root-test rate eps*|q_15|^(1/15) sup 0.7796 < 1 (asymptotic rate t*eps = 0.70, max term 2.39e-02)
+  [PASS] W3a exact data at k = e_1: L = 1, pi_1 = -2, pi_2 = 1
+  [PASS] W3b Pi_X(e_1; eps) = (1-eps)^2 exactly: double root AT eps = 1
+  [PASS] W3c recursion terms q_n(e_1) = n+1 (Taylor of 1/(1-eps)^2): the series DIVERGES at eps=1
+  [PASS] W3d Neumann criterion fails at the singular witness: S_1+S_2 = 3.000 >= 1
+  [PASS] W3e det(1+eps Da) = 1-eps vanishes at eps=1 (singular resolvent; cf. B2e)
+  [CTRL FIRED] B-CTRL wrong-transpose layout gives a different eps^2 coefficient
+  [PASS] B-CTRLp the good p sign reproduces M_1 (control precondition)
+  [CTRL FIRED] B-CTRL wrong p sign breaks the P_1 = M_1 identity
+  [CTRL FIRED] B-CTRL recursion vacuity: q_3 + 1/7 breaks the Taylor agreement
+  [CTRL FIRED] B-CTRL negative weight makes K_w indefinite (positivity check has teeth)
+  [CTRL FIRED] B-CTRL criterion checker returns False on the W3 witness
+
+== C1  c^{lk} is NONCONSTANT for quadratic dressing (exact rational, two points) ==   [18.3s]
+  [PASS] C1a [a^l,a^k]_star = i th0^{mn} da^l_m da^k_n holds for the quadratic witness (n=2 commutator term cancels)
+  [PASS] C1b sandwich (theta_0^T F theta_0)^{lk} nonconstant: 12/16 entries differ at two rational points
+  [PASS] C1c [a^l,a^k]_star nonconstant: 12/16 entries differ at two rational points
+  [CTRL FIRED] C1d affine control: the two-point constancy test returns ZERO difference (nonconstancy above is not an artifact)
+  [PASS] C1e class boundary: a pure-gauge cubic dressing has F = 0 (constant) but is NOT affine -- the class is stated in a, not in F
+
+== C2  standard symbol of P_1 for quadratic dressing: degree 1 in y (EXACT) ==   [20.6s]
+  [PASS] C2a sigma_{P_1}(y,k) = e^{-ik.y}P_1e^{ik.y} is exactly affine-linear in y for the quadratic witness
+  [PASS] C2b the y-dependence is nondegenerate (4/4 directional derivatives nonzero)
+  [CTRL FIRED] C2c affine control: sigma_{P_1} is y-independent for affine dressing (the degree-1 claim is not vacuous)
+
+== C3  composition symbol: P_0^{-1}P_1 has symbol sigma_{P_1}/L, unbounded in y ==   [22.2s]
+  [PASS] C3a 1/L is y-independent: all Moyal correction terms of (1/L) star sigma vanish, so the composition symbol is the pointwise product sigma/L
+  [PASS] C3b sigma_{P_1}/L has a nonzero y-gradient (unbounded polynomial in y at fixed k != 0): 4/4 directional slopes nonzero
+
+== C4  wave-packet witness: ||P_1 phi_n||/||phi_n|| grows for quadratic dressing (NUM) ==   [22.6s]
+  (C4: building the symbolic packet actions ...)
+  (C4: integrating ...)
+  quadratic ratios  : ['16.8148', '28.1022', '40.4319', '53.0824', '65.8691']
+  affine   ratios   : ['2.8254', '2.8254', '2.8254', '2.8254', '2.8254']
+  [PASS] C4a quadratic dressing: ||P_1 phi_n||/||phi_n|| grows (ratio[5]/ratio[1] = 3.92; pure linear through the origin gives 5, offset-linear gives less)
+  [CTRL FIRED] C4b affine control: the ratio is n-independent (translation invariance of the constant-coefficient P_1), max deviation 4.56e-15
+  [PASS] C4c quadrature converged: |ratio(0.35)-ratio(0.5)|/ratio = 1.51e-15 < 0.02
+
+== D  corpus lineage (EXACT string searches on the live appH bytes) ==   [93.3s]
+  [PASS] D0 appH sha1 pin 79bc5d0c...
+  [PASS] D1 cited string present once+ (L4175 P_X formula)
+  [PASS] D1 cited string present once+ (L4185 c^{lk})
+  [PASS] D1 cited string present once+ (L4191 sandwich)
+  [PASS] D1 cited string present once+ (L4219 state recursion)
+  [PASS] D1 cited string present once+ (L4213 p = -theta_0 k)
+  [PASS] D1 cited string present once+ (L4212 plane-wave datum)
+  [PASS] D1 cited string present once+ (L2307 shift formula)
+  [PASS] D1 cited string present once+ (L2290 ad-truncation)
+  [PASS] D1 cited string present once+ (L2318 witness convention)
+  [CTRL FIRED] D-CTRL a perturbed citation is NOT found (search has teeth)
+
+checks / controls run : 77
+failures              : 0
+elapsed               : 93.3s
+RESULT                : ALL CHECKS AND CONTROLS PASS

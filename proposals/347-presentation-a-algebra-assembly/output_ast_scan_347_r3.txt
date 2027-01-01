@@ -1,0 +1,39 @@
+
+== r1 ==
+  src 22803 B  sha1 4e4a8ca4081769420e62871998fbcda70a267770
+  AST      ok=37  ctrl=13
+  executed PASS=229  CTRL=13
+  tautology candidates: 0  []
+  [PASS] r1: static ctrl() sites (13) equal executed [CTRL FIRED] (13)
+  [PASS] r1: executed tallies match the expected 229/13
+  [PASS] r1: tautology candidates match the expected 0
+
+== r2 ==
+  src 39241 B  sha1 5cceaa47a153f6d13ddc16d10ac6ddcbc7a2d4ff
+  AST      ok=76  ctrl=25
+  executed PASS=274  CTRL=25
+  tautology candidates: 2  [('ctrl', 107, 'bare True literal'), ('ctrl', 107, 'Or with a truthy constant')]
+  [PASS] r2 source hash matches the pinned input
+  [PASS] r2: static ctrl() sites (25) equal executed [CTRL FIRED] (25)
+  [PASS] r2: executed tallies match the expected 274/25
+  [PASS] r2: tautology candidates match the expected 2
+
+== r3 ==
+  src 46201 B  sha1 8279e28461f8b5ac6671616bf6949c4e084dd042
+  AST      ok=80  ctrl=27
+  executed PASS=278  CTRL=27
+  tautology candidates: 0  []
+  [PASS] r3 source hash matches the pinned input
+  [PASS] r3 output hash matches the persisted run
+  [PASS] r3: static ctrl() sites (27) equal executed [CTRL FIRED] (27)
+  [PASS] r3: executed tallies match the expected 278/27
+  [PASS] r3: tautology candidates match the expected 0
+
+== positive control (the scan is not vacuous) ==
+  [PASS] the r2 candidate is at L107, the dead control review-r2 NEW-2 names
+  [PASS] the r2 scan finds at least one candidate (it found 2)
+  [PASS] the r3 scan finds no candidate (NEW-2 is fixed)
+  [PASS] every surviving 'or True' mention in r3 lies on a comment line (2): ['#   NEW-2  the dead PIN control (its expression ended in "or', '# edit destroys it)" ended in "or True" and so could not fai']
+
+failures: 0
+AST SCAN PASS

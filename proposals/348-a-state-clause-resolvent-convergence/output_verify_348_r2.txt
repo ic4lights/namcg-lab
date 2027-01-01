@@ -1,0 +1,74 @@
+
+== E0  corpus pin (the live appH bytes this audit reads) ==   [0.0s]
+  [PASS] E0a appH sha1 79bc5d0c... (1866556 B, 11682 CRLF) -- unchanged by this package
+  [PASS] E0b cited string present (L4185 c^{lk})
+  [PASS] E0b cited string present (L4191 sandwich)
+  [PASS] E0b cited string present (L4187 z^{lk})
+  [PASS] E0b cited string present (L2307 shift)
+  [PASS] E0b cited string present (L2318 witness convention)
+  [CTRL FIRED] E0c a perturbed citation is NOT found (the string search has teeth)
+
+== E1  Moyal machinery validated against the recorded shift formulas (EXACT) ==   [0.0s]
+  [PASS] E1a f star e^{ik.y} = e^{ik.y} f(y - theta_0 k/2), affine f (appH L2307)
+  [PASS] E1b e^{ik.y} star f = e^{ik.y} f(y + theta_0 k/2), affine f (appH L2307)
+  [CTRL FIRED] E1c the opposite shift sign fails E1a (the validation is not vacuous)
+  [PASS] E1d [linear, cubic]_star = i theta_0^{mn} d_m(linear) d_n(cubic), exact (the order-n>=2 terms of the commutator cancel or die)
+  [CTRL FIRED] E1e [quadratic, quadratic]_star is NOT the Poisson bracket in general (the relabelling cancellation is a property of the commutator, not of every product)
+
+== E2  the recorded sandwich identity on a NEW quadratic dressing (EXACT) ==   [1.8s]
+  quadratic witness: a^l = (1/2) y^T C^l y, C^l symmetric rational
+  degrees of the a^l: [2, 2, 2, 2]
+  [PASS] E2a recorded sandwich identity z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (std theta_0^{01}=theta_0^{23}=1)
+  [CTRL FIRED] E2b a wrong object (F built from a instead of A = -theta_0 a) fails E2a (std theta_0^{01}=theta_0^{23}=1)
+  [CTRL FIRED] E2b2 the wrong derivative slot in z (Da^T theta_0) fails E2a (std theta_0^{01}=theta_0^{23}=1)
+  [CTRL FIRED] E2c an F-sign flip fails E2a (std theta_0^{01}=theta_0^{23}=1)
+  [PASS] E2a recorded sandwich identity z^{lk}-z^{kl} = (theta_0^T F theta_0)^{lk} (alt theta_0^{02}=theta_0^{13}=1)
+  [CTRL FIRED] E2b a wrong object (F built from a instead of A = -theta_0 a) fails E2a (alt theta_0^{02}=theta_0^{13}=1)
+  [CTRL FIRED] E2b2 the wrong derivative slot in z (Da^T theta_0) fails E2a (alt theta_0^{02}=theta_0^{13}=1)
+  [CTRL FIRED] E2c an F-sign flip fails E2a (alt theta_0^{02}=theta_0^{13}=1)
+  [PASS] E2d [a^l,a^k]_star = i theta_0^{mn} da^l_m da^k_n EXACT for the quadratic witness: the raw series at nmax=2 and at nmax=4 agree with the closed form
+
+== E3  the degree audit (EXACT): sandwich 1, [a,a]_star 2, c^{lk} 2 ==   [29.6s]
+  [PASS] E3a z^{lk} = (theta_0 partial a^k)^l has total degree [1] in y (max 1)
+  [PASS] E3b sandwich (theta_0^T F theta_0)^{lk} = z^{lk}-z^{kl} has max degree 1 -- LINEAR, the round-1 half that was right
+  [PASS] E3c [a^l,a^k]_star = i theta_0^{mn} da^l_m da^k_n has max degree 2 -- QUADRATIC, the round-1 word 'linear' was wrong
+  [CTRL FIRED] E3d the degree test has teeth: 2 for a quadratic input, 1 for a linear one, 0 for a nonzero constant, -1 for zero
+  [PASS] E3e c^{lk} = i eps (z^{lk}-z^{kl}) + eps^2 [a^l,a^k]_star has max total degree 2 in y -- DEGREE TWO, the round-1 words 'degree one' were wrong
+  [PASS] E3f the degree-2 part of c^{lk} is exactly eps^2 i (Da theta_0 Da^T)^{lk} and is NONZERO on the checked family
+  [CTRL FIRED] E3g the round-1 descriptor is falsified, not merely imprecise: no degree-one polynomial has this nonzero degree-2 part
+  [PASS] E3h c^{lk} (eps = 1) nonconstant on the checked family: 12/16 entries differ at two rational points
+  [PASS] E3i affine control: sandwich constant (degrees [-1, 0]) and [a,a]_star constant (degrees [-1, 0]), so c^{lk} is constant and the c-term of P_1 vanishes
+  [CTRL FIRED] E3j the two-point constancy test is not vacuous: the affine dressing returns ZERO difference on all 32 entries
+  [PASS] E3k [constant, cubic]_star = 0 (constants central: the mechanism by which the c-term of P_1 vanishes inside the class)
+
+== E4  class boundary: even Moyal orders cancel in a commutator, odd double (EXACT) ==   [30.9s]
+  [PASS] E4a the n=2 commutator term vanishes by relabelling for CUBIC a (std)
+  [PASS] E4b the n=3 commutator term is NONZERO for cubic a (std): the identity [a,a]_star = i theta_0 da da FAILS at cubic degree
+  [CTRL FIRED] E4c the n=3 term is not an artifact: it vanishes identically for QUADRATIC a (std)
+  [PASS] E4d raw cubic bracket (nmax=3) = n=1 term + n=3 term and differs from the Poisson form (std)
+  [CTRL FIRED] E4e teeth: an nmax=2 truncation of the CUBIC bracket misses the n=3 term (std)
+  [PASS] E4a the n=2 commutator term vanishes by relabelling for CUBIC a (alt)
+  [PASS] E4b the n=3 commutator term is NONZERO for cubic a (alt): the identity [a,a]_star = i theta_0 da da FAILS at cubic degree
+  [CTRL FIRED] E4c the n=3 term is not an artifact: it vanishes identically for QUADRATIC a (alt)
+  [PASS] E4d raw cubic bracket (nmax=3) = n=1 term + n=3 term and differs from the Poisson form (alt)
+  [CTRL FIRED] E4e teeth: an nmax=2 truncation of the CUBIC bracket misses the n=3 term (alt)
+
+== F1  divergent-but-nonsingular, exact witness (Da = -diag(1,0,0,0), eps = 6) ==   [31.3s]
+  [PASS] F1a exact data at k = e_1: L = 1, pi_1 = -2, pi_2 = 1
+  [PASS] F1b det(1+eps Da) = 1 - eps; at eps = 6 it is -5 != 0, so the congruence is NONSINGULAR
+  [PASS] F1c Pi_X(e_1; eps) = (1-eps)^2, so at eps = 6 it is 25 and the resolvent 1/Pi_X = 1/25 is FINITE
+  [PASS] F1d the recursion coefficients are q_n = n+1 (Taylor of 1/(1-eps)^2): [1, 2, 3, 4], so the series terms eps^n q_n at eps=6 are [1, 12, 108, 864] -- increasing without bound, the SERIES DIVERGES while the resolvent is finite
+  [CTRL FIRED] F1e teeth: at eps = 1 the SAME witness is SINGULAR (det = 0, Pi_X = 0), so divergence and singularity are distinct failure modes
+
+== F2  divergent-but-nonsingular, shift family at the review's off-default values ==   [31.4s]
+  [PASS] F2a det(1+eps Da) at t=0.2, eps=6 is -671/625 = -1.0736 != 0: congruence NONSINGULAR (closed form 1-(eps t)^4 = 1-(6/5)^4 = -671/625)
+  [PASS] F2b sharp radius r* = 5.0000 (= 1/t = 5.0000) < eps = 6.0: the SERIES diverges although the congruence is nonsingular
+  [PASS] F2c pi_2(nu) = t^2 = 0.0400 constant on the sphere (M_2 = t^2 theta_0^T theta_0 = t^2 for the orthogonal cyclic shift)
+  [PASS] F2d root-test rate at eps=6: eps*|q_24|^(1/24) sup = 1.2867 > 1, max term 4.239e+02 -- DIVERGENT
+  [PASS] F2e control on the SAME family at eps=0.3 (round-1 W1): rate 0.0643 < 1, max term 2.53e-29 -- convergent, so the divergence at eps=6 is not a grid artifact
+  [CTRL FIRED] F2f teeth: the Neumann-style bound at eps=6 is >= 1 (the criterion checker is not vacuously True)
+
+checks / controls run : 53
+failures              : 0
+elapsed               : 31.4s
+RESULT                : ALL CHECKS AND CONTROLS PASS

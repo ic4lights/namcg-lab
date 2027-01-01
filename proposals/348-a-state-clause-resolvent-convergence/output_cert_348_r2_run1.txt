@@ -1,0 +1,16 @@
+compile certificate (cert): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+665d152bc5bbf3b868ff93534d331982f4e77053 chapters/appH-microscopic-proofs.tex (1874193 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt
+Output written: 730 pages, 5054947 bytes
+probe 'is linear in': 16
+probe 'quadratic in': 26
+probe 'grow with': 2
+probe 'measured on the witness': 1
+probe 'operator-norm Neumann criterion is unavailable': 0
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT FAIL

@@ -1,0 +1,79 @@
+The degree finding is confirmed on an independent witness: `[a^0,a^1]_⋆` is degree 2, the sandwich is degree 1, hence `c^{lk}` is degree 2 — the payload's "degree one"/"linear" descriptors are inaccurate, while the load-bearing sandwich-nonlinearity and `σ_{P_1}`-degree-1 claims stand. I have all evidence needed. Composing the review.
+
+---
+
+VERDICT: ACCEPT WITH REQUIRED REVISIONS | MILESTONE: none | FLAGS: none | PROGRESS: first | OPEN: 0/1
+
+## Verdict
+The central derivation is sound and independently re-derived (exact Fourier reduction, congruence positivity, recursion-as-Taylor-coefficients, scale-invariant criterion with witnesses, all re-run at off-default values and passing), and every reproduction pack, the compile certificate, the pins and the status/label discipline are clean — but the beyond-class prose misstates the polynomial degree of two objects (`c^{lk}` and `[a^l,a^k]_⋆` are degree two for quadratic dressing, not "degree one"/"linear"), a factual inaccuracy that must be corrected before the text is the smallest accurate record.
+
+## Source reading
+digest + targeted reads. Read in full: `proposal-r1.md` and `payload_src_348_r1.tex`; the Problem A ledger entry (`chapters/appH-microscopic-proofs.tex` L12–23), the 346 state paragraph including the `c^{lk}`/`P_1`/`P_2` definitions (L4170–4244), the 347 slice-generators paragraph and its denials (L4255–4364), the anchor/Missing-step and sub-problem 1/2 passages (L4366–4396), and Problem G gating (L10790–10808); `chapters/ch17-agenda.tex` L685–774; `chapters/ch06-entanglement-equilibrium.tex` L150–189; `reports/graph/frontier.yaml` L40–69; `reports/ledger.md` tail; `MILESTONE.md`. Digest currency was not independently re-checked (`make_digest.py`/`build_check.py` are orchestrator-exclusive and were not run); the working tree is dirty (`chapters/appH-microscopic-proofs.tex`, `frontier.yaml`, `ledger.md` modified), which is expected under the 2026-10-15 author directive. No unreadable files. No full scan was performed or claimed (this package changes no definition, assumption, scope statement or status passage, and is not a milestone).
+
+## Claim under review
+**Claim.** Within the affine dressing subclass (a affine in the chart coordinate y, equivalently Da constant) of the constant-θ₀ Darboux class, on the Euclidean section, the resolvent kernel `Q_X` of the recorded Gaussian action about X obeys: (i) the exact Fourier reduction `P_X ↦ Π_X(k)=k^T M_ε k` with `M_ε=B_ε^T w B_ε`, `B_ε=(1+εDa)θ₀`, `M_ε` positive-definite iff `det(1+εDa)≠0` (congruence positivity); (ii) the state recursion `Q_n=−Q_0(P_1Q_{n−1}+P_2Q_{n−2})` whose coefficients are the exact Taylor coefficients of `1/Π_X` (degree-2 polynomial in ε); (iii) a scale-invariant convergence criterion `ε(π_1+επ_2)/L` with witnesses W1 (converges), W2 (criterion fails yet converges — sufficient not necessary), W3 (singular, `Π_X(e_1)=(1−ε)^2`, `q_n=n+1`, `det=1−ε`); and (iv) structural failure beyond the subclass (`P_1` unbounded on `L²`, operator-norm Neumann unavailable).
+
+**Original target.** Problem A route (b) sub-problem 1 — construction of the Presentation-A algebra on nonconstant backgrounds with slice, canonical momenta, STATE and centre. Quoted verbatim from the problem-ledger appendix (`appH` L16–17): *"Status: OPEN. Priority: CRITICAL PATH for the matrix-derived label. Completion: PROGRAMME CONDITIONAL."* Status: OPEN. Priority: CRITICAL PATH.
+
+## Checks performed
+Directly verified (re-run or re-derived this session):
+- **Reproduction pack, re-run from repo root.** `verify_348_r1.py`: 77 checks / 0 failures (output matches persisted record except elapsed). `verify_l2_348_r1.py`: 17 / 0, byte-identical to persisted. `make_payload_348_r1.py`: GENERATE OK, 95 hygiene controls / 0 dead, spliced file byte-identical to the backup. Compile certificate: CERT PASS (rc=[0,0,0,0], 0 undefined citations/references, 0 multiply-defined, Overfull total 1 / 0 above 2pt / max 0.245pt, 730 pages, `git diff --check` rc=0, trailing-space control FIRED) — byte-identical to the persisted record. `payload_kit.py selftest` passes.
+- **Pins/splice.** PRE pin `79bc5d0c…` (1866556 B, 11682 CRLF); anchor present exactly once at offset 587075 (93 B); POST reconstructed byte-identically from PRE+INS; payload not yet integrated (first payload line absent from appH). Splice boundaries clean (347 closer, blank, payload, blank, anchor).
+- **Independent re-derivations at off-default values.** Fourier reduction with asymmetric rational Da, `w=diag(3/2,1/2,5/3,7/4)`, generic antisymmetric θ₀ (det 169); `P_1`/`P_2` actions; `M_ε` degree exactly 2; congruence positivity ⟺ det≠0 including det<0-but-pos-def corners (ε=1.7, −2.5); recursion = Taylor coefficients (off-default rationals, n=0..8); scale invariance (residual 3.55e-15). Added an untested corner: t=0.2, ε=6.0 gives `r*=5<ε` — the series DIVERGES with `det=−1.074≠0` (divergent-but-nonsingular), confirming the sharp root criterion has teeth in the divergence direction; the pack does not separately witness this regime (coverage observation, not blocking).
+- **Degree audit (the finding).** On two independent quadratic witnesses: sandwich `(θ₀^TFθ₀)^{lk}` total degree 1; `[a^l,a^k]_⋆=iθ₀^{mn}∂_ma^l∂_na^k` total degree 2; hence `c^{lk}=iε(z^{lk}−z^{kl})+ε²[a^l,a^k]_⋆` (appH L4185) is degree 2.
+- **Discipline.** 0 label commands, 0 Status/Priority/Completion lines in the payload, `PROGRAMME CONDITIONAL`×1, `CRITICAL PATH`×1, displays 4/4, refs (`def:rhoD`, `sec:status-A`, `ass:dictionary`) all defined, 0 `\cite` commands, no banned vocabulary, no process language. All measured numbers (16.8, 65.9, 2.83, 0.1236, 1.89, 1/0.7, `(1−ε)^2`, `q_n=n+1`, `1−ε`) appear in the payload and trace to pack outputs. Duplicate-substring scan: 0 adjacent doubled substrings ≥8 bytes; 385 non-adjacent length-16 repeats, all legitimate prose.
+- **Adjudication inputs.** `c^{lk}` definition and `P_1`/`P_2` split confirmed at appH L4175–4209; Problem A ledger status quoted verbatim (L16–17); MILESTONE triggers read.
+
+Not independently verified / relied on the pack: the L2 integrability bound `π²/4` was re-run (17/0) and its mechanism reasoned (the `φ̂(0)=0` restriction is necessary because `∫d⁴k/|k|⁴` diverges logarithmically, and the pack's `φ̂(0)≠0` control diverges with slope ≈1), but the full dominating-function bound was not re-derived from scratch. `edit_src`/`repin` were not run (incident evidence; they write the payload source). `build_check.py`/`make_digest.py` were not run (orchestrator-exclusive).
+
+## Findings
+
+**[MAJOR] Degree misstatement in the beyond-class paragraph.** Location: `payload_src_348_r1.tex` L89–96 (echoed in the proposal claim table). The payload states *"the defect \(c^{lk}\) is a polynomial of degree one in \(y\) … the sandwich … is then linear in \(y\) and \([a^l,a^k]_\star=\mathrm i\theta_0^{mn}\partial_ma^l\partial_na^k\) is linear."* Reason: for quadratic dressing `∂a` is linear, so `[a^l,a^k]_⋆=iθ₀∂a∂a` is **quadratic (degree 2)**, and `c^{lk}=iε(sandwich)+ε²[a,a]_⋆` is **degree 2** (the `[a,a]_⋆` part dominates). Confirmed on two independent witnesses this session. The sandwich-is-linear statement is correct, and the class-boundary statement (identity extends to quadratic a, n=2 term cancels by relabelling, fails at cubic) is correct. **The load-bearing conclusions are unaffected**: the c-term of `P_1` (appH L4201) is built from the *sandwich* (degree 1, nonconstant), `σ_{P_1}` is exactly degree 1 (pack C2a, a different object), and `P_1` unboundedness follows from `σ_{P_1}`. Required action: correct the two degree descriptors (see Corrected snippet); no new physics is introduced.
+
+**[MINOR] "grow linearly in n" is approximate.** Location: payload L103–104. The packet-ratio differences (11.3, 12.3, 12.7, 12.8) increase slightly, so "linearly" is an approximation; the load-bearing point (ratios grow, `P_1` unbounded) is unaffected. Optional wording tightening.
+
+**[MINOR] Coverage gap (not a defect).** The divergent-but-nonsingular regime (`r*<ε` with `det≠0`, e.g. ε=6.0) is not separately witnessed by the pack; my off-default check confirms the sharp criterion behaves correctly there. No action required.
+
+No blocking findings. No prior-merged claim is wrong (the degree descriptors are new in 348; the integrated 346 text at appH L4185 defines `c^{lk}` without a degree claim). No label/scope/status change is proposed, and the payload's scope statements match the current ledger.
+
+## Scope of what is established
+- **DERIVED (bounded, within the affine dressing subclass, Euclidean section):** the exact Fourier reduction, congruence positivity (⟺ det≠0), the state recursion as exact Taylor coefficients of `1/Π_X`, and the scale-invariant convergence criterion with its three witnesses. This is a genuine derivation of the resolvent-convergence component of the state clause for the affine subclass, from the matrix/Moyal theory, with no new unsupported inputs.
+- **Conditional:** the criterion is sufficient, not necessary (W2 converges although the criterion fails); the sharp statement is the nearest-root modulus `r*`.
+- **Structural (beyond the subclass, DERIVED as an obstruction):** `P_1` unbounded on `L²`, operator-norm Neumann unavailable. (Subject to the MAJOR degree correction above; the obstruction itself stands.)
+- **Open / still OPEN:** the general (beyond-affine-subclass) state clause; sub-problem 1 (construction with state and centre) remains OPEN; sub-problem 2 (error-controlled identification) untouched; the centre beyond first order; the bounded-geometry relaxation. The payload correctly leaves Problem A OPEN, CRITICAL PATH, PROGRAMME CONDITIONAL — no closure by scope (rule 3 respected).
+- **Relaxations that could still favour the infrared/full-GR derivation (ranked, per the 2026-10-15 directive):** (1) the **bounded-geometry hypothesis** named in the payload (symbols with bounded derivatives in weighted norms) — the most direct, since the obstruction is precisely the degree-1 growth of `σ_{P_1}`; (2) a **weaker summability criterion** replacing the operator-norm Neumann series (e.g. Hilbert–Schmidt or a different resummation), since the failure mode is unboundedness of `P_1` rather than a sign/positivity obstruction; (3) dressings interpolating toward affine where the sandwich stays controlled. I do not develop these; each must be correctly scoped and routed through the pipeline.
+
+## Recommended disposition
+**Revise, then integrate.** The package is a coherent, well-supported, derivation-grade advance on the rank-1 state-clause edge; the only substantive defect is a localized factual degree misstatement. Fix the two degree descriptors, re-run the generator/certificate to confirm the corrected payload still splices and compiles, and the text is ready for the integrator. Do not integrate as-is.
+
+## Corrected snippet
+Minimal factual correction to payload L89–96 (no new physics, no new assumptions; replaces the inaccurate degree descriptors and keeps the load-bearing sandwich-nonlinearity and class-boundary content):
+
+```latex
+Beyond the affine subclass the reduction fails structurally.
+For a quadratic dressing the defect
+\(c^{lk}=\mathrm i\epsilon\,(z^{lk}-z^{kl})+\epsilon^2[a^l,a^k]_\star\) is
+non-constant on the checked family: the sandwich
+\((\theta_0^{T}F\theta_0)^{lk}=z^{lk}-z^{kl}\) is linear in \(y\) while
+\([a^l,a^k]_\star=\mathrm i\theta_0^{mn}\partial_ma^l\partial_na^k\) is
+quadratic in \(y\) -- the identity extends to quadratic \(a\), its \(n=2\)
+Moyal term cancelling by relabelling, and failing at cubic degree, the
+\(n=3\) term surviving -- so the \(c\)-term of \(P_1\), built from the
+sandwich, is a genuine potential.
+```
+
+The remainder of the paragraph (σ_{P_1} degree one, composition symbol, packet ratios, unboundedness, named relaxation) is unchanged and correct. The researcher should confirm the corrected wording matches intent; the degrees stated (sandwich 1, `[a,a]_⋆` 2, `c^{lk}` 2) are the verified values.
+
+## Adjudication Q1 — duplication guard
+**The absence of a duplication guard is not blocking for this integration, but the two guards named in the question are the wrong guards; a bounded adjacent-duplication guard with an injected positive control is the correct one and is recommended.**
+
+- The disclosed corruption was an *additive adjacent* duplication (`F+F`, F = "constant for affine dressing), so", 33 bytes) introduced at the source/payload level by `edit_src`. The existing presence-based guards (required-content checks, token counts, first compile cert) could not fire on it because they assert presence, not absence of extra material.
+- **Token-multiset equality against source would NOT catch this corruption**: the corruption was source-level, so source and payload matched; a multiset comparison of the two would pass. It is ineffective for the actual failure mode.
+- **A general repeated-substring check WOULD false-positive**: my scan found 385 legitimate non-adjacent repeats at length 16 ("paragraph above", "affine dressing subclass", …). Only an *adjacent* guard is viable.
+- **The correct guard** is a bounded adjacent-duplication check (does any substring of length ≥ L appear immediately twice?), which my scan shows would pass the current clean payload (0 adjacent doubled substrings ≥8 bytes) and fire on the `F+F` corruption. Per the item-117 (vacuous join regex) and item-144 (backslash escape eating) record, any such guard **must ship with an injected positive control proving it fires** on the `F+F` string; a guard that cannot fire is worse than none.
+- Because the corruption was caught (manual proofreading) and fixed (`repin`), and the current payload is clean, this does not block integration. Recommendation: add the bounded adjacent-duplication guard with a positive control to the generator for future robustness. This is a tooling recommendation, not a NAMCG-mathematics decision, so I have not raised a `RESEARCHER-DECISION` flag; the researcher may adopt it or document why not.
+
+## Adjudication Q2 — derivation-grade input vs scoped deepening
+**This is derivation-grade input advancing a current named missing step, not a scoped deepening of a statistic the integrated text records as carrying no data for the target.** The state clause is a named missing step in the integrated text (appH L4277–4278 "the state clause is the one that remains formal"; the 346 paragraph records "no existence, convergence, positivity or self-adjointness is established" at L4166–4168) and is the rank-1 head edge in `frontier.yaml`. The proposal derives the resolvent-convergence component for the affine dressing subclass from the matrix/Moyal theory, consumes the delivered 347 data, states its evidence class explicitly, and — critically — does **not** claim closure: Problem A sub-problem 1 remains OPEN and the payload closes with the scoped status sentence. Under the 2026-11-20 derivation-first priority this is correctly ranked above extension work. It is bounded (affine subclass), so it is not a milestone and not a breakthrough; but as prioritization goes it is on the right target.
+
+**Milestone judgment (independent).** No MILESTONE.md trigger fires: (1) it does not derive a complete/decisive remaining step — the state clause is bounded to a subclass and sub-problem 1 stays OPEN; (2) the beyond-class result is a within-class structural boundary, not a new no-go ruling out a route the manuscript keeps open; (3) no merged/accepted claim is wrong; (4) no status/priority/completion change; (5) no structural core change. It is a bounded, correctly-scoped derivation — valuable, routine by the MILESTONE.md sense. No `BREAKTHROUGH` flag (bounded subclass result; the directive excludes bounded results and reserves the flag for decisive advances or label changes). This aligns with, but was reached independently of, the researcher's "routine" self-assessment.

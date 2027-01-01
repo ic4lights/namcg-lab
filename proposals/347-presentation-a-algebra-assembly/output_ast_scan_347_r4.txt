@@ -1,0 +1,118 @@
+
+== r1 ==
+  src 22803 B  sha1 4e4a8ca4081769420e62871998fbcda70a267770
+  AST      ok=37  ctrl=13
+  executed PASS=229  CTRL=13
+  out raw  12424 B  sha1 aedfd8eef39e29c0518b95ff996b190008615a66   (reported, not asserted: carries timings)
+  out norm 12424 B  sha1 aedfd8eef39e29c0518b95ff996b190008615a66   (asserted)
+  tautology candidates: 0  []
+  [PASS] r1: static ctrl() sites (13) equal executed [CTRL FIRED] (13)
+  [PASS] r1: executed tallies match the expected 229/13
+  [PASS] r1: tautology candidates match the expected 0
+
+== r2 ==
+  src 39241 B  sha1 5cceaa47a153f6d13ddc16d10ac6ddcbc7a2d4ff
+  AST      ok=76  ctrl=25
+  executed PASS=274  CTRL=25
+  out raw  17381 B  sha1 9b991715fbbc0d913718687d5be465212069c08e   (reported, not asserted: carries timings)
+  out norm 17314 B  sha1 b1c9ef7867157120bfa8394fdc5131daea7e30e6   (asserted)
+  tautology candidates: 2  [('ctrl', 107, 'bare True literal'), ('ctrl', 107, 'Or with a truthy constant')]
+  [PASS] r2 source hash matches the pinned input
+  [INFO] r2 raw output sha1 matches the value carried in OUT_RAW: True
+  [PASS] r2 timing-normalized output hash matches the persisted run
+  [PASS] r2: static ctrl() sites (25) equal executed [CTRL FIRED] (25)
+  [PASS] r2: executed tallies match the expected 274/25
+  [PASS] r2: tautology candidates match the expected 2
+
+== r3 ==
+  src 46201 B  sha1 8279e28461f8b5ac6671616bf6949c4e084dd042
+  AST      ok=80  ctrl=27
+  executed PASS=278  CTRL=27
+  out raw  18302 B  sha1 d810d3143cb01da21348a7d276bf743717f9265e   (reported, not asserted: carries timings)
+  out norm 18235 B  sha1 5614404b8f9fe5251ed76fa729fbdddb231cca41   (asserted)
+  tautology candidates: 0  []
+  [PASS] r3 source hash matches the pinned input
+  [INFO] r3 raw output sha1 matches the value carried in OUT_RAW: True
+  [PASS] r3 timing-normalized output hash matches the persisted run
+  [PASS] r3: static ctrl() sites (27) equal executed [CTRL FIRED] (27)
+  [PASS] r3: executed tallies match the expected 278/27
+  [PASS] r3: tautology candidates match the expected 0
+
+== r4 ==
+  src 53765 B  sha1 eb36009fd752eb4d74ec21f490dfe7011b7ea009
+  AST      ok=84  ctrl=32
+  executed PASS=282  CTRL=32
+  out raw  19148 B  sha1 bd2fbd1b846b328e7211a72dacd0f087db35a326   (reported, not asserted: carries timings)
+  out norm 19077 B  sha1 d9072090ed1dfd3b6e1f2eca3f997a2fea57d7b9   (asserted)
+  tautology candidates: 0  []
+  [PASS] r4 source hash matches the pinned input
+  [INFO] r4 raw output sha1 matches the value carried in OUT_RAW: True
+  [PASS] r4 timing-normalized output hash matches the persisted run
+  [PASS] r4: static ctrl() sites (32) equal executed [CTRL FIRED] (32)
+  [PASS] r4: executed tallies match the expected 282/32
+  [PASS] r4: tautology candidates match the expected 0
+
+== positive control 1 (the scan is not vacuous: the r2 defect) ==
+  [PASS] the r2 candidate is at L107, the dead control review-r2 NEW-2 names
+  [PASS] the r2 scan finds at least one candidate (it found 2)
+  [PASS] the r3 scan finds no candidate (NEW-2 is fixed)
+  [PASS] every surviving 'or True' mention in r3 lies on a comment line (2): ['#   NEW-2  the dead PIN control (its expression ended in "or', '# edit destroys it)" ended in "or True" and so could not fai']
+
+== positive control 2 (injected tautologies on the r4 pack) ==
+  [PASS] the unmutated r4 pack finds no candidate (it found 0)
+  [PASS] injection anchor for Or-with-truthy-constant occurs exactly once
+  [PASS] injecting Or-with-truthy-constant into the r4 G3t control at L654 is caught at L654: [('ctrl', 654, 'bare True literal'), ('ctrl', 654, 'Or with a truthy constant')]
+  [PASS] the Or-with-truthy-constant injection adds exactly 2 candidate(s) (got 2): [('ctrl', 654, 'bare True literal'), ('ctrl', 654, 'Or with a truthy constant')]
+  [PASS] the Or-with-truthy-constant injection moves the r4 total 0 -> 2
+  [PASS] injection anchor for bare-True-literal occurs exactly once
+  [PASS] injecting bare-True-literal into the r4 G3t control at L657 is caught at L657: [('ctrl', 657, 'bare True literal')]
+  [PASS] the bare-True-literal injection adds exactly 1 candidate(s) (got 1): [('ctrl', 657, 'bare True literal')]
+  [PASS] the bare-True-literal injection moves the r4 total 0 -> 1
+
+== positive control 3 (all 32 r4 ctrl conditions, read by structure) ==
+  [PASS] the r4 pack has 32 ctrl sites (got 32)
+    L149   Compare      Or=False And=False
+    L160   Compare      Or=False And=False
+    L253   Compare      Or=False And=False
+    L266   Compare      Or=False And=False
+    L341   BoolOp       Or=False And=True
+    L393   BoolOp       Or=False And=True
+    L419   Compare      Or=False And=False
+    L490   Compare      Or=False And=False
+    L496   Compare      Or=False And=False
+    L531   Compare      Or=False And=False
+    L534   Call         Or=False And=False
+    L641   BoolOp       Or=False And=True
+    L645   BoolOp       Or=False And=True
+    L649   BoolOp       Or=False And=True
+    L653   Call         Or=False And=False
+    L656   BoolOp       Or=False And=True
+    L717   BoolOp       Or=False And=True
+    L719   Compare      Or=False And=False
+    L723   Compare      Or=False And=False
+    L730   Compare      Or=False And=False
+    L741   Compare      Or=False And=False
+    L763   Compare      Or=False And=False
+    L768   Compare      Or=False And=False
+    L894   Compare      Or=False And=False
+    L941   Compare      Or=False And=False
+    L949   Compare      Or=False And=False
+    L979   Compare      Or=False And=False
+    L999   Call         Or=False And=False
+    L1005  Compare      Or=False And=False
+    L1060  Compare      Or=False And=False
+    L1062  Compare      Or=False And=False
+    L1070  Compare      Or=False And=False
+  [PASS] no r4 ctrl condition contains an Or node at any depth
+  [PASS] every r4 ctrl condition is Compare (22), Call (3) or And-BoolOp (7); none is an Or or a constant
+  [PASS] the 5 new G3t ctrl conditions (L[641, 645, 649, 653, 656]) contain no Or
+
+== positive control 4 (the deep-walker false positive is a lambda predicate) ==
+  [PASS] the deep walker finds exactly one candidate on r4 (got 1)
+  [PASS] the deep candidate is the bare-True class: bare True literal
+  [PASS] the deep candidate's True lies inside an ast.Lambda (a predicate, not a condition)
+  [PASS] the deep candidate is the G1a Pvec(lambda y: True, e) pair at L221
+  [PASS] the deep walker finds no Or-with-truthy-constant on r4
+
+failures: 0
+AST SCAN PASS

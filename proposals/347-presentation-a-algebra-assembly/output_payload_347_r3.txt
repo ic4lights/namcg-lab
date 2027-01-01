@@ -1,0 +1,126 @@
+== kit selftest ==
+SELFTEST PASS (23 positive controls fired; splice/replace/bib invariants hold)
+
+== generator source-hygiene selftest (payload_src_347_r3.tex) ==
+src sha1 9da332c8a05bc43baab6e3f60902fdf49fcf62e9  6899 B
+  [BASELINE OK] check_src accepts the live source
+  [CTRL FIRED] BOM control   (AssertionError: payload source has a BOM)
+  [CTRL FIRED] LF-only control   (AssertionError: payload source must be LF-only before to_crlf_payload)
+  [CTRL FIRED] trailing-whitespace control   (AssertionError: payload source has trailing whitespace)
+  [CTRL FIRED] double-blank control   (AssertionError: payload source has a double blank line)
+  [CTRL FIRED] ASCII control   (AssertionError: payload source is not ASCII)
+  [CTRL FIRED] start control   (AssertionError: payload source does not start with \paragraph{)
+  [CTRL FIRED] closer control   (AssertionError: payload source does not end with the status sentence)
+
+== PRE pin ==
+PRE sha1 c83805d5152d5c2c58ecc1c6548cef8b57923af5  1859491 B  11571 CRLF  -- pin OK
+  [BASELINE OK] pin accepts the live tree
+  [CTRL FIRED] pin rejects a one-byte perturbation   (AssertionError: sha1 0c7b0107f049076e0040b17b352e873e88889162)
+  [CTRL FIRED] pin rejects a truncation   (AssertionError: sha1 26fc36838f2c0c39ea1015b6032ad4d1ed6b6e67)
+  [CTRL FIRED] pin rejects a one-byte extension   (AssertionError: sha1 bff9513e9695536dfbc0bd216374b672b43fd51c)
+
+== anchor ==
+  [BASELINE OK] anchor unique, blank-preceded, at the pinned offset and line
+  [CTRL FIRED] anchor-uniqueness control   (AssertionError: anchor occurs 2 times)
+  [CTRL FIRED] blank-before control   (AssertionError: anchor not preceded by a CRLF blank line)
+  [CTRL FIRED] anchor-absent control   (AssertionError: anchor occurs 0 times)
+  [CTRL FIRED] anchor-offset control   (AssertionError: anchor offset 580012 (expected 580010))
+
+== payload ==
+INS sha1 36f64282b901737dee5b74def412678bcd0dfa3e  7010 B  CRLF=110
+escape-survival: OK (backslash multiset identical)
+  [BASELINE OK] escape-survival on the real pair
+  [CTRL FIRED] escape-survival control: an eaten backslash in \rho   (AssertionError: escape survival {'\\rho': (11, 10)})
+  [CTRL FIRED] escape-survival control: \epsilon -> e   (AssertionError: escape survival {'\\epsilon': (44, 43)})
+
+== payload guards + kit positive controls ==
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+CTRL-FIRED token-count:\mathsf{T}
+  [CTRL FIRED] token-count pin is live for the round-3 changed token   (AssertionError: the changed token-count pin is LIVE: it caught the extra occurrence)
+  [BASELINE OK] every token-count pin matches an independent count of the source
+
+== package-specific guards + injected controls ==
+extra guards: CLEAN
+ECTRL-FIRED ban-EJ
+ECTRL-FIRED ban-Pi-beta
+ECTRL-FIRED ban-algebra-title
+ECTRL-FIRED ban-bare-Pi_a
+ECTRL-FIRED ban-bare-T_a
+ECTRL-FIRED ban-bare-inclusion
+ECTRL-FIRED ban-centre-exact
+ECTRL-FIRED ban-exactly-transport
+ECTRL-FIRED ban-isomorphism
+ECTRL-FIRED ban-label
+ECTRL-FIRED ban-selfadj-claim
+ECTRL-FIRED ban-shift-identified
+ECTRL-FIRED ban-symmetric
+ECTRL-FIRED req-K0
+ECTRL-FIRED req-Mchi
+ECTRL-FIRED req-against-graph-density
+ECTRL-FIRED req-alone-leaves
+ECTRL-FIRED req-bilinear
+ECTRL-FIRED req-carried-by-sigma
+ECTRL-FIRED req-conjugated-lift
+ECTRL-FIRED req-density-sensitive
+ECTRL-FIRED req-does-not-construct
+ECTRL-FIRED req-finite-support
+ECTRL-FIRED req-formal-adjoint
+ECTRL-FIRED req-four-statements
+ECTRL-FIRED req-gauss-law
+ECTRL-FIRED req-hatX-Phi
+ECTRL-FIRED req-homomorphism
+ECTRL-FIRED req-injective-cond
+ECTRL-FIRED req-mathsf-Pi
+ECTRL-FIRED req-mathsf-T
+ECTRL-FIRED req-minus-itself
+ECTRL-FIRED req-no-star-product
+ECTRL-FIRED req-not-established
+ECTRL-FIRED req-not-transport
+ECTRL-FIRED req-op-algebra-qual
+ECTRL-FIRED req-opening-qual
+ECTRL-FIRED req-plain-plus-shift
+ECTRL-FIRED req-reduced-state
+ECTRL-FIRED req-slice-momenta-together
+ECTRL-FIRED req-status
+ECTRL-FIRED req-symshift
+ECTRL-FIRED req-two-data
+package guards: 43, injected controls fired: 43
+
+== splice ==
+PRE   sha1 c83805d5152d5c2c58ecc1c6548cef8b57923af5  1859491 B
+INS   sha1 36f64282b901737dee5b74def412678bcd0dfa3e  7010 B  CRLF=110
+POST  sha1 ba6c21aceb7e573075d0961fd2ae91aa75bdd46b  1866501 B
+anchor PRE line 4255, POST line 4365
+payload POST lines 4255-4364
+POST arithmetic: 1859491 + 7010 = 1866501  OK
+  [CTRL FIRED] splice control: payload not ending in CRLF CRLF   (AssertionError: payload must end with closer CRLF CRLF to keep the blank-line join)
+  [CTRL FIRED] splice control: payload already present in PRE   (AssertionError: payload already present in PRE)
+  [CTRL FIRED] splice control: anchor absent   (AssertionError: anchor occurs 0 times (must be exactly once))
+
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\347-presentation-a-algebra-assembly\appH-spliced-347-r3.tex (1866501 B, sha1 ba6c21aceb7e573075d0961fd2ae91aa75bdd46b)
+
+generator controls fired : 63
+generator controls dead  : 0 
+GENERATE OK

@@ -1,0 +1,1310 @@
+# Proposal 347-presentation-a-algebra-assembly, round 4
+
+Round 4 of 4.  **Corrections round, not a new derivation.**  It applies the one
+required textual revision (review-r3 finding R1, orchestrator ruling: option
+(a)), adds the one verification group the dispatch requires (the tilted-frame
+commutator), dispositions the two optional proposal-internal findings (m-C, m-D:
+taken) and the two declined ones (m-A, m-B), re-runs the whole verification
+pipeline and re-pins PRE / INS / POST.
+
+No new mathematics is originated.  No new physics, no new assumption, no new
+label, no new citation, no literature claim.  Spacetime stays emergent.
+
+---
+
+## Result
+
+**Established (exact, machine-checked, no tolerance anywhere).**
+
+1. **The R1 repair is applied as one clause and one hunk.**  `payload_src_347_r4.tex`
+   differs from the hash-pinned `payload_src_347_r3.tex` by **exactly one
+   opcode**: r3 L84 (60 B of content) is replaced by r4 L84-85 (75 B + 38 B),
+   +53 B of content and +1 LF, **+54 B total** (6,899 B -> 6,953 B).  The
+   displayed relation `[M_\chi,\mathsf{\Pi}_k]=i\,\partial_k\chi` is
+   byte-identical to r3; so is the closing status sentence; so is every other
+   line.  This is asserted, not assumed, by a generator control
+   (`single_hunk_of`) with three injected teeth.
+
+2. **The tilted-frame commutator identity is now verified at the evidence
+   level**, closing the *identity* half of review-r3's open avenue 6.  For the
+   declared lifted momentum `\mathsf{\Pi}_a=-i\mathsf{T}_a` with
+   `\mathsf{T}_a=\partial_a+(\partial_a\Gamma_\epsilon)\partial_s`:
+
+   ```
+   [M_chi, Pi_a] = i T_a chi = i ( d_a chi + (d_a Gamma_eps)(d_s chi) )
+   ```
+
+   holds exactly for a chi that **does** depend on the fibre coordinate `s`;
+   the residual against the untilted `i d_a chi` is **exactly** the tilt term
+   `i (d_a Gamma_eps)(d_s chi)`, carrying the index `a`; and when chi is a
+   function of the slice-transverse coordinates only -- the new L84 clause --
+   the residual is exactly zero, so the payload's display is true.  Five
+   controls prove the checks have teeth in both directions, each backed by an
+   explicit exact-rational witness evaluated at two points, one of them off the
+   default.
+
+3. **The verification pack passes at 314 checks, 282 PASS, 32 CTRL FIRED,
+   0 VACUOUS, 0 failures** (round-3 baseline 305 / 278 / 27 / 0 / 0).  Delta
+   +9 / +4 / +5, accounted item by item in §3.
+
+4. **The AST scan reports 0 tautology candidates on the round-4 pack** and
+   still fires on injected tautologies of both flagged classes, and on the
+   round-2 defect it was written to reproduce.  All 32 round-4 `ctrl`
+   conditions were read by structure; none contains an `Or` node at any depth.
+
+5. **The out-of-repo compile certificate PASSES** on the round-4 spliced file
+   (sha1 `79bc5d0c...`, 1,866,556 B -- identical to the POST pin): rc
+   `[0,0,0,0]`, 0 undefined citations, 0 undefined references, 0 multiply
+   defined, 0 bibtex `Warning--`, Overfull hbox total 1 with **0 above 2.0pt**
+   (max 0.245pt), 728 pages, all six probes present, `git diff --check` rc 0
+   with the trailing-space control firing.
+
+**Not established, and not claimed.**  The surface-density limit of the
+tilted-frame defect as `\chi` approaches the indicator of the relabelled region
+(the second half of avenue 6); the state clause; cut injectivity; constructing
+the algebra as an operator algebra; the identification sub-problem; deriving
+`ass:dictionary`.  Problem A remains **OPEN, CRITICAL PATH for the matrix-derived
+label, completion PROGRAMME CONDITIONAL**.  Nothing in this round changes that.
+
+---
+
+## Target and status
+
+**Problem.**  Problem A, the infrared dictionary.  Ledger label at
+`chapters/appH-microscopic-proofs.tex` L12-24 (`\section{Problem A: infrared
+dictionary}`, `\label{sec:status-A}`, `\paragraph{Ledger label.}`):
+
+> Status: OPEN. Priority: CRITICAL PATH for the matrix-derived label.
+> Completion: PROGRAMME CONDITIONAL.
+
+**Original target.**  Chapter 17 item 1 at `chapters/ch17-agenda.tex` L710-752
+(`\section{What ``finished'' would mean}`, `\label{sec:ch17-done}`):
+
+> Problem~A: Assumption~\ref{ass:dictionary} is derived, or the chains of the
+> other items are re-derived without invoking it. Renaming the same map does not
+> meet this item.
+
+and the ledger's `\paragraph{Missing step.}` at appH L4255-4272, which gives
+route (a) (derive `ass:dictionary` from the matrix model, supplying the Hilbert
+space, the Weyl map, the continuum limit, the per-order error and the
+Presentation-A carrier) or route (b) (re-derive the chains of the other
+critical-path problems without it), route (b) carrying **two sub-problems** for
+the chains that use the Presentation-A algebra of `def:rhoD`:
+
+- sub-problem 1 (appH L4266-4267): "constructing that algebra on nonconstant
+  backgrounds, with its slice, canonical momenta, state and centre";
+- sub-problem 2 (appH L4268-4272): "an error-controlled identification of the
+  algebraic inclusion generated by \(K_0\) (or of \([\hat X,\Phi]\)) with the
+  modular Hamiltonian \(H_D\) of a causal diamond, or with the mutual-information
+  functional \(U_{\mathrm{ent}}[I(A:B)]\)".
+
+appH L4272-4273 records that neither sub-problem is part of the statement of
+`ass:dictionary` and that the two do not meet the item by themselves.
+
+**DISCREPANCY FLAGGED (source over dispatch label).**  The round-4 dispatch
+described the scope as "Problem A, route (b) sub-problem 1: the identification".
+The integrated source numbers the *construction* as sub-problem 1 and the
+*identification* as sub-problem 2 (appH L4266-4272).  This package is scoped to
+**sub-problem 1, the construction**: the payload paragraph is titled "Slice
+generators and relations on nonconstant backgrounds (formal continuation;
+bounded)" and its closing denial (r4 L107) explicitly says "they do not address
+the identification sub-problem".  I follow the source and record the dispatch
+label as a mislabel, not as a scope change.  Review-r3 L234 lists the
+identification as avenue 1 and L239 lists the tilted-frame commutator as avenue
+6; round 4 acts on avenue 6 only.
+
+**Dependencies.**  None new.  The payload consumes only symbols carried in from
+the integrated text (`\sigma_\epsilon`, `\Gamma_\epsilon`, `\rho_\epsilon`,
+`X_\epsilon`, `Q_X`, `K_0`, `\hat X`, `\Phi`) and introduces four declared new
+symbols; its three `\ref`s are to `def:rhoD` (defined
+`chapters/ch06-entanglement-equilibrium.tex:176`) and `ass:dictionary`
+(defined `chapters/ch03-matrix-action.tex:362`), both confirmed by
+`python scripts/label_index.py` to have exactly one definition each and no
+duplicate.  It introduces no label and no citation.
+
+**Classification: PROGRAMME-CONDITIONAL.**  The paragraph is a formal
+presentation of generators and relations on the slice one-particle space.  It
+denies, individually, existence, convergence, positivity and self-adjointness;
+the resolvent-series convergence of `Q_X`; constructing the algebra as an
+operator algebra on the matrix Hilbert-Schmidt space; the algebraic inclusion
+generated by `K_0` or `[\hat X,\Phi]`; the reduced state and modular
+Hamiltonian of `def:rhoD`; extending the centre beyond first order; the
+identification sub-problem; and deriving `ass:dictionary`.  All nine denials
+are byte-identical to round 3 (r4 L99-108) and are pinned by the round-3
+package guards `req-does-not-construct`, `req-reduced-state`, `req-K0`,
+`req-hatX-Phi`, `ban-selfadj-claim` and `req-status`.
+
+**Status line preserved verbatim.**  r4 L108-110:
+
+> and Assumption~\ref{ass:dictionary} is not derived. The slice-generators
+> paragraph leaves Problem~A OPEN, CRITICAL PATH for the matrix-derived label,
+> and its completion PROGRAMME CONDITIONAL.
+
+---
+
+## Source reading
+
+**Digest + targeted reads.**  `scratch/digest.md` is compact (6,983 B, sha1
+`4bb8a3a32c82eb32e389db65652ea7ca9b742f27`); `python scripts/make_digest.py
+--check` printed `DIGEST CURRENT` before this round's work and again after it.
+Digest head `14819d7`, tree-hash `ecf9b244a9979c28`, chapters-hash
+`8e8e175fecfbea94`, 30 files, `dirty-chapters: no`.  Git HEAD is
+`14819d7dfd07b95a85f2f243c95959199769141f` on branch `local/gpu`, unchanged.
+
+Read in full this round:
+
+- `CLAUDE.md` (standing rules), `MILESTONE.md` (triggers and stop conditions).
+- `proposals/347-.../review-r3.md` (48,788 B, sha1 `ce3d40de...`) -- the review
+  being implemented, in particular R1 (L163-188), m-A (L190-198), m-B (L200-202),
+  m-C (L204-206), m-D (L208-210), the scope-of-established list (L228-230), the
+  ranked open avenues (L232-240), the recommended disposition (L242-252) and
+  the corrected snippet (L254-263).
+- `proposals/347-.../proposal-r3.md` §1 coverage table (L318-367), §6 runtime
+  attribution (L745-786), and the section map used to mirror the structure.
+- `payload_src_347_r3.tex` (6,899 B, sha1 `9da332c8...`, 109 lines) and
+  `payload_src_347_r4.tex` (6,953 B, sha1 `1a96cd84...`, 110 lines), both in
+  full.
+- `verify_347_r3.py` L1-104 (helpers and conventions), L470-559 (the G3 / G3b /
+  G7 region and the insertion point), L905-943 (the tail and the tallies).
+- `make_payload_347_r3.py` in full (the generator template),
+  `patch_verify_347_r3.py` (the patcher template), `ast_scan_347_r3.py` in full.
+- `scripts/payload_kit.py`: `guards` (L118-162), `to_crlf_payload`, `escape_survival`,
+  `_inject`, `positive_controls`, `check_payload`, `splice_before`, `line_of`,
+  `splice_report`, `compile_cert`, `main` (the `cert` CLI).
+- `chapters/appH-microscopic-proofs.tex` L1-30 (the ledger chapter head and the
+  Problem A ledger label), L4244-4295 (the anchor paragraph, the missing step,
+  routes (a) and (b), both sub-problems, and the route-(a) supply verdicts --
+  the full 6,894 B line at L4288, not a truncated slice), and L11228-11252
+  (Problem N, for the ledger-label format).
+- `chapters/ch17-agenda.tex` L63-119 (the closure rule and the label table) and
+  L708-752 (`sec:ch17-done`, the eight-item critical-path list).
+
+**Not read this round, and not claimed.**  The remaining 29 manifest files were
+not re-read.  Protocol 3(c) (mandatory full scan) is **not** engaged: this round
+changes no definition, no assumption, no scope statement and no status passage,
+and introduces zero new labels.  The literal full-scan debt stands at ordinal
+238; ordinal 244 is not a protocol 3(a) boundary and the next boundary is 248.
+I therefore claim "digest + targeted reads" and nothing stronger.
+
+**Repository hygiene.**  `git status --porcelain` lists 23 untracked files, all
+inside `proposals/347-presentation-a-algebra-assembly/`; no tracked file is
+modified.  `git diff --check` is silent (rc 0).  No git write command was run.
+No file outside the assigned proposal folder was created, modified, deleted,
+renamed, staged or committed.  No r1 / r2 / r3 artifact was edited in place:
+all nine hashes pinned by review-r2 and review-r3 were re-measured at the end of
+the round and match (§ Verification scripts, artifact census).
+
+---
+
+## Research and reasoning
+
+### §0  Disposition of every review-r3 finding
+
+| finding | severity | disposition | where |
+|---|---|---|---|
+| **R1** | MINOR, RESEARCHER-DECISION | **TAKEN**, option (a) -- the L84 clause.  Option (b) rejected. | §1; payload r4 L84-85; generator guards `req-r1-two-line-clause`, `ban-unqualified-cutoff`, `req-commutator-display`, `ban-fibre` |
+| **R1 corollary** (the tilted case "is correct but untested by the pack", review-r3 L175; avenue 6, L239) | required by the dispatch | **TAKEN** -- new pack group **G3t**, 4 checks + 5 controls | §2; `verify_347_r4.py` L563-661 |
+| **m-A** ("Four symbols are new here") | MINOR, optional | **DECLINED** | §0.1 |
+| **m-B** (`\mu` notation reuse) | MINOR, observation | **DECLINED** | §0.2 |
+| **m-C** (§1 coverage table row mislabelled) | MINOR, proposal-internal | **TAKEN** | §0.3 |
+| **m-D** (§6 runtime wording internally muddled) | MINOR, proposal-internal | **TAKEN** | §0.4 and §6 |
+| **m10** | OPEN | correctly untouched; nothing in this round addresses it | §Remaining open step |
+
+No blocking or major finding was issued by review-r3 ("No blocking or major
+findings.", review-r3 L212), so none remains to be addressed.
+
+#### §0.1  m-A DECLINED -- the "Four symbols" sentence is unchanged
+
+Review-r3 m-A (L190-198) observes that the payload declares four new symbols at
+L15-18 and then introduces `P_\epsilon(R)` at L67, used nine times, and offers
+as an optional fix deleting the word "Four".  The review's own reason for not
+requiring it is decisive and I adopt it: L67 *defines* `P_\epsilon(R)` by
+equation to the manuscript's existing dressed cut (`1_{\sigma^{-1}(R)}(J^Y)` at
+appH L2289, L3577, L3848, L4017, L4142) and reproduces appH's descriptive phrase
+verbatim, so under the natural reading -- four new *objects*, `P_\epsilon` a new
+*name* for an existing one -- the sentence is accurate.
+
+Two further reasons to decline, beyond the review's:
+
+- Deleting "Four" would remove the disambiguation device that review-r2's m2
+  ruling and round-3's NEW-1 / decision (i) relied on.  Round 3 dropped the
+  undeclared, colliding fifth symbol `\mathsf{\Pi}_\beta` precisely to keep the
+  four-symbol declaration exact, and added the ban guard `ban-Pi-beta` to hold
+  it.  Weakening the declaration sentence would undercut a closed finding.
+- The sentence is byte-identical in r2, r3 and r4.  Changing it in round 4 would
+  make the round-4 hunk no longer "exactly one", breaking the single-hunk
+  assertion that is the audit trail for R1.
+
+Rejected alternative: apply the optional fix anyway.  It buys nothing (the review
+does not require it) and costs the audit trail above.
+
+#### §0.2  m-B DECLINED -- the `\mu` reuse is inherited and out of scope
+
+Review-r3 m-B (L200-202) records that payload L93 uses `\mu` as a test density
+while L11-14, L44-58 use it as a spacetime index, that the collision is
+**inherited from the manuscript** (appH L4110 versus L4128, eighteen lines
+apart), that the two uses are positionally unambiguous, and that "no action
+[is] recommended within this package's scope; changing it would be an editorial
+change across appH, outside this package."  I concur on all three points.  The
+payload line is unchanged in r4.
+
+#### §0.3  m-C TAKEN -- the §1 coverage table's fourth row is re-labelled
+
+Round 3 §1 (proposal-r3.md L332-337) headed a table "payload clause (r3 L46-52)"
+and listed four rows, the fourth being
+
+```
+| the reverse direction is a different operator | **G10d** + control |
+```
+
+Review-r3 m-C (L204-206) is correct: payload L46-52 says nothing about the
+reverse conjugation, so that row is **pack** coverage mislabelled as payload
+text.  `G10d` and its control (verify r3 L926 and L929; r4 L1067 and L1070) do verify it and
+review-r3 re-derived it independently (I10, I11), so the row is accurate as pack
+coverage.  **Corrected table** (round-4 §1, replacing the round-3 table; the
+left column header is changed and the fourth row's left cell is re-labelled):
+
+| payload clause (r4 L46-52, unchanged from r3) | pack check |
+|---|---|
+| "the `\rho_\epsilon^{1/2}`-conjugated lift … which is the plain lift `-i\partial_\beta` plus the symmetrisation shift `-\tfrac{i}{2}\partial_\beta\log\rho_\epsilon`" | **G10a** (exact), non-vacuity **G10a'** |
+| "Its formal adjoint for the bilinear pairing `\int u\,v\,\rho_\epsilon` … is minus itself, with no residual bulk term" | **G10b** (exact) |
+| "while the plain lift `-i\partial_\beta` alone leaves the residual `i\,\partial_\beta\log\rho_\epsilon`" | **G10c** + two controls (the plain lift is not skew; the residual is nonzero) |
+| *(not a payload clause -- pack coverage, review-r3 m-C)* the reverse conjugation direction `\rho^{1/2}(-i\partial)\rho^{-1/2}` is a different operator | **G10d** + control |
+
+The R1 hunk is at L84, *after* this clause, so the payload line range L46-52 is
+unchanged from r3 and only the fourth row's label changes.  Rows 1-3 are
+byte-identical to r3: row 1 is r4 L46-49, row 2 is r4 L49-51, row 3 is r4
+L51-52.
+
+#### §0.4  m-D TAKEN -- the self-contradiction is dropped and the form restated
+
+Round 3 §6 (proposal-r3.md L768-778) ends:
+
+> … so "every other group under 2.5 s" is the accurate form; round 2's "under
+> 2s" was marginally wrong for G1b in both rounds (r2: G1b = 1.6 s by the same
+> attribution, which *is* under 2 s -- the r3 value 2.3 s is not, because G1c's
+> sympy setup moved into that interval on this run).
+
+Review-r3 m-D (L208-210) is right that this is internally muddled: it asserts the
+round-2 attribution was "marginally wrong for G1b **in both rounds**" and then,
+in the same parenthesis, that round 2's G1b = 1.6 s "**is** under 2 s".  Both
+cannot hold.  The honest statement, which holds on the round-2 run, on my round-3
+run, on review-r3's own round-3 re-run and on the round-4 run, is:
+
+> Round 2's "under 2 s" was accurate for the round-2 measurement (G1b = 1.6 s)
+> but not for the round-3 measurement (G1b = 2.3 s by two independent runs), so
+> the threshold is stated as **2.5 s**.  On the round-4 run the largest group
+> other than G8 and G6 is G1b at 2.4 s, and "every other group is under 2.5 s"
+> holds.
+
+The "marginally wrong for G1b in both rounds" clause is **deleted**.  Re-measured
+round-4 timings are in §6.
+
+### §1  The R1 repair: exact text, pins and arithmetic
+
+**The defect (review-r3 L167-175, re-derived independently here).**  The payload
+declares one lifted momentum, `\mathsf{\Pi}_a=-i\mathsf{T}_a` (r3 L17, L30), with
+the tilted slice frame `\mathsf{T}_a=\partial_a+(\partial_a\Gamma_\epsilon)\partial_s`
+(r3 L28).  For a multiplier `M_\chi` and a test function `\psi`,
+
+```
+[M_chi, Pi_a] psi = -i T_a(chi psi) + chi (-i T_a psi) + i (T_a chi) psi - i (T_a chi) psi
+```
+
+more directly, since `T_a` is a derivation and `M_\chi` a multiplication,
+
+```
+[M_chi, Pi_a] = -i [T_a, M_chi] = i (T_a chi) = i ( d_a chi + (d_a Gamma_eps)(d_s chi) ).
+```
+
+The residual against the untilted `i d_a chi` is therefore exactly the tilt term
+`i (d_a Gamma_eps)(d_s chi)`, which vanishes **iff** `\partial_s chi = 0` (or
+`d_a Gamma_eps = 0`, i.e. a constant background, which the paragraph explicitly
+excludes by its "nonconstant backgrounds" scope).  Review-r3 L173 records that
+the relabelled region `\sigma_\epsilon^{-1}(R)` is a subset of the
+slice-transverse coordinates, so a cutoff "equal to one on the relabelled
+region" is naturally fibre-independent and the display **is true as written** --
+but the hypothesis was implicit.
+
+**The repair taken (option (a), the orchestrator ruling).**  One line becomes
+two.  `payload_src_347_r3.tex` L84:
+
+```latex
+For a cutoff \(\chi\) equal to one on the relabelled region,
+```
+
+becomes `payload_src_347_r4.tex` L84-85:
+
+```latex
+For a cutoff \(\chi\), a function of the slice-transverse coordinates only,
+equal to one on the relabelled region,
+```
+
+The second line is the unchanged r3 tail.  Nothing else in the payload changes.
+
+**Why option (a) and not option (b).**  Review-r3 L188 offers the alternative of
+leaving L84 unchanged and instead disambiguating the operator at L86, writing
+`\mathsf{\Pi}_k` there as the plain lift plus the symmetrisation shift.  The
+ruling rejects it, and the rejection is correct on the source: L46-49 define the
+`\rho_\epsilon^{1/2}`-conjugated lift as the plain lift *plus* the shift, so
+naming `\mathsf{\Pi}_k` as that object would make the displayed operator a
+*fifth* symbol under a glyph the four-symbol declaration at L15-18 does not
+cover -- exactly the m2-class collision that round 3's NEW-1 / decision (i)
+closed by dropping `\mathsf{\Pi}_\beta` and adding `ban-Pi-beta`.  Option (a)
+keeps `\mathsf{\Pi}_a=-i\mathsf{T}_a` as the single declared lifted momentum and
+states the hypothesis on `\chi` where `\chi` is introduced, using the payload's
+**own** defined term: r3 L27 already introduces "the slice-transverse
+coordinates \(z\)".  The clause therefore adds no symbol and no vocabulary.  The
+word "fibre", which occurs **0 times** in r3 and **0 times** in r4, is now
+banned by a guard so that the option-(a) rationale is pinned, not just asserted.
+
+**Measured hunk arithmetic** (not the review's figures -- see the discrepancy
+note below):
+
+| quantity | r3 | r4 | delta |
+|---|---|---|---|
+| source bytes | 6,899 | 6,953 | **+54** |
+| source LF | 109 | 110 | **+1** |
+| source CR | 0 | 0 | 0 |
+| content bytes of the hunk | 60 (1 line) | 113 (2 lines) | +53 |
+| newlines of the hunk | 1 | 2 | +1 |
+| inline math groups | 51 | 51 | 0 |
+| longest inline body | 69 B | 69 B | 0 |
+| displays `\[` / `\]` | 3 / 3 | 3 / 3 | 0 |
+| longest source line | 80 B | 80 B | 0 |
+| `\mathsf{T}` / `\mathsf{\Pi}` / `M_\chi` | 4 / 6 / 2 | 4 / 6 / 2 | 0 |
+| `def:rhoD` / `ass:dictionary` / `PROGRAMME CONDITIONAL` | 2 / 1 / 1 | 2 / 1 / 1 | 0 |
+| `\label{` / `\cite` | 0 / 0 | 0 / 0 | 0 |
+| non-ASCII bytes | 0 | 0 | 0 |
+
+`difflib.SequenceMatcher` on the two sources gives **exactly one** non-equal
+opcode, `replace r3 L84-84 -> r4 L84-85`.
+
+**DISCREPANCY FLAGGED -- the review's R1 pins are 1 B high.**  Review-r3 L186
+publishes source 6,954 B sha1 `6bf6701a...`, INS 7,066 B sha1 `4d51a12c...`,
+POST 1,866,557 B sha1 `19708bf5...`, and a hunk delta of "+55 B".  Those values
+were computed on the gatekeeper's working copy
+`scratch/gk347r3/payload_src_347_r3_fixA.tex`, which I re-measured this round:
+**6,954 B, sha1 `6bf6701a95f8703b0e9aa2c8ee42706a717e9b12`, 110 LF, and exactly
+one CR byte, at offset 5325** -- the end of its line 84.  A stray CR makes the
+file 1 B high, and since `to_crlf_payload` normalises CRLF to LF before counting,
+the error propagates unchanged to INS and POST (each 1 B high) without changing
+the CRLF counts.  The clean-LF build is:
+
+| pin | clean-LF r4 (measured) | review-r3 fixA (1 B high) |
+|---|---|---|
+| source | **6,953 B**, sha1 `1a96cd84eb9f8d678723ed63e91c089e0d611698`, 110 LF, 0 CR | 6,954 B, `6bf6701a...` |
+| INS | **7,065 B**, sha1 `14f93d1bb17fc27790f3c3d3697327b3ba61ef4a`, 111 CRLF | 7,066 B, `4d51a12c...` |
+| POST | **1,866,556 B**, sha1 `79bc5d0cf2ea6bca1fd31d72d9a06948a73df4f3`, 11,682 CRLF | 1,866,557 B, `19708bf5...` |
+
+The "+55 B" in the review compares a *content* count (60 B, the r3 line without
+its newline) against a *total* count (115 B, the replacement including both
+newlines).  The measured delta is +53 B of content and +1 LF, i.e. **+54 B**,
+and `6,899 + 54 = 6,953` closes.  The review's CRLF counts (111 and 11,682) and
+its line positions (payload at POST L4255-4365, anchor at POST L4366) are
+correct and are reproduced exactly.
+
+### §2  The new pack group G3t
+
+**What it checks.**  Inserted between the `G3a''` check (r4 L540-541) and the
+`G3b` header (r4 L661).  The inserted block is `verify_347_r4.py` **L543-660**,
+118 lines: comment header L543-562, `hdr("G3t ...")` L563, symbols from L565,
+the four `ok` at **L594, L603, L610, L637**, the five `ctrl` at **L641, L645,
+L649, L653, L656**.  The patcher stamps the region `hdr(G3t)` to `hdr(G3b)` as
+"lines 563-661".  All nine sites are at module level and execute exactly once.
+
+Every symbol is prefixed `t` or `w`, so nothing in the existing pack is rebound:
+the pre-existing `y1, y2` (L504), `f` (L471, L505), `chi` (L506, the G3 Gaussian
+cutoff), `dG` (L665) and `w` (L666) are untouched.  A regex census of the names
+bound in L543-660 gives 28 -- `tz1 tz2 tsf tAX tGam tdG tchi tchiz tpsi tPi
+tPi_wrong tcomm tID tRES ttTIL tDIFF tFZ wG wchi wchi0 wdG wpsi wval PTS tWRES
+tWTIL tWFROZ tWWRS` (26 seen directly by the census regex, `tz2` and `tsf` by
+inspection since they come from a tuple unpacking) -- and a comparison against
+every name bound in `verify_347_r3.py` gives **zero collisions**.
+
+Generic symbolic layer -- `tGam(z)` fibre-independent, `tchi(z,s)` fibre-
+dependent, `tchiz(z)` fibre-independent, `tpsi(z,s)`, and
+`tPi(w,a,aG) = -I*(diff(w,a) + aG*diff(w,tsf))`, i.e. `\mathsf{\Pi}_a=-i\mathsf{T}_a`:
+
+| check | statement | result |
+|---|---|---|
+| **G3t.1** | `[M_\chi,\mathsf{\Pi}_a]=i\,\mathsf{T}_a\chi` exactly, for `a=1,2`, with `\chi(z,s)` fibre-dependent | PASS (residual 0 for both `a`) |
+| **G3t.2** | the residual against `i\,d_a\chi` is exactly `i\,(d_a\Gamma_\epsilon)(d_s\chi)`, for `a=1,2` | PASS (difference 0 for both `a`) |
+| **G3t.3** | for `\chi(z)` only -- the new L84 clause -- `[M_\chi,\mathsf{\Pi}_a]=i\,d_a\chi` exactly, for `a=1,2` | PASS (residual 0 for both `a`) |
+| **G3t.4** | an explicit exact-rational witness reproduces the residual and the tilt term at two points, and the residual is nonzero at both | PASS |
+
+Exact-rational witness (`\Gamma=z_1^2/3+z_1z_2`, `\chi=(1+z_1^2+z_2)(1+s/7)`,
+`\psi=z_1+s`, `\chi_0=1+z_1^2+z_2`), evaluated at `PT_1=(1,1,1)` and
+`PT_2=(1/2,-3/2,2)`:
+
+| point | `a` | residual | tilt term | fibre-frozen residual | wrong-sign defect |
+|---|---|---|---|---|---|
+| `PT_1` | `z_1` | `10*I/7` | `10*I/7` | `0` | `-20*I/7` |
+| `PT_1` | `z_2` | `6*I/7` | `6*I/7` | `0` | `-12*I/7` |
+| `PT_2` | `z_1` | `5*I/48` | `5*I/48` | `0` | `-5*I/24` |
+| `PT_2` | `z_2` | `-5*I/112` | `-5*I/112` | `0` | `+5*I/56` |
+
+Every value is an exact rational multiple of `i`; no tolerance is used anywhere.
+`PT_2` is off the default and the `z_2` residual changes sign there, so the
+non-vanishing is not a single-point artefact.
+
+**Teeth in both directions -- the five controls.**
+
+| control | what it proves it can fail |
+|---|---|
+| **G3t.C1** | the fibre-dependent case genuinely **fails** the untilted identity: the generic residual is nonzero for both `a` *and* all four witness values are nonzero.  If the R1 clause were unnecessary this control would report VACUOUS. |
+| **G3t.C2** | the tilt term `i(d_a\Gamma)(d_s\chi)` is **nonzero**, generically and at all four witness values.  If it vanished, G3t.2 would be vacuous. |
+| **G3t.C3** | freezing the fibre dependence makes **every** residual exactly zero *and* `d_s\chi \ne 0` for the unfrozen witness -- so it is the fibre dependence, not an identically zero derivative, that G3t.3 kills. |
+| **G3t.C4** | the **wrong tilt sign** `d_a - (d_a\Gamma)d_s` gives a different, nonzero defect at all four witness values, so the sign in `\mathsf{T}_a` is pinned and not conventional. |
+| **G3t.C5** | the tilt term is **index-diagonal**: the `a=1` residual differs from the `a=2` tilt term and vice versa, so the index `a` in the payload's display is pinned and not a coincidence of two equal components. |
+
+All five fired.  None is a disjunction: the AST scan's structural census reports
+every one of the 32 round-4 `ctrl` conditions as a `Compare` (22), a `Call`
+(3, an `all()` over an exact test) or an `And`-`BoolOp` (7), and **none contains
+an `Or` node at any depth**.  Per the standing rule, an unconditionally true
+control would be a blocking defect; the census plus the injected-tautology
+positive controls in §5 are the evidence that these are not.
+
+**Relationship to the existing groups** (r4 line numbers, with the r3
+equivalents in brackets; the +23 shift is the round-4 header comment block H3 and
+the further +118 is the G3t insertion itself).  G3 (hdr L502 [r3 L479]) with G3a
+(ok L517 [r3 L494], inside a loop over `k`, against the Gaussian cutoff `chi` at
+L506) checks the **untilted** lift `-i\partial_k`; G3a' (ok L530 [r3 L507],
+controls L531 and L534 [r3 L508 and L511]) checks the untilted lift **plus** the
+symmetrisation shift; G3a'' (ok L540 [r3 L517]) checks a mollified step's unit
+flux.  Neither G3 nor G3a' tests the operator the payload actually declares.
+G3t closes that gap.  G3t does **not** replace them: they are unchanged and
+still pass.
+
+### §3  Verification-count delta, item by item
+
+Round-3 baseline (re-measured this round from the untouched
+`output_verify_347_r3.txt`, 18,302 B, sha1 `d810d314...`):
+**305 checks, 278 PASS, 27 CTRL FIRED, 0 VACUOUS, 0 failures, 206.8 s.**
+Round 4 (`output_verify_347_r4.txt`, 19,148 B, sha1 `bd2fbd1b...`):
+**314 checks, 282 PASS, 32 CTRL FIRED, 0 VACUOUS, 0 failures, 208.5 s.**
+
+| item | r3 | r4 | delta | source of the delta |
+|---|---|---|---|---|
+| `ok` sites (static, AST) | 80 | 84 | **+4** | G3t.1, G3t.2, G3t.3, G3t.4 |
+| `ctrl` sites (static, AST) | 27 | 32 | **+5** | G3t.C1 … G3t.C5 |
+| total `ok`+`ctrl` sites | 107 | 116 | +9 | the patcher asserts `107 + 9` |
+| executed checks | 305 | 314 | **+9** | every new site is at module level and executes exactly once; no new site is inside a loop |
+| executed PASS | 278 | 282 | **+4** | the four new `ok` sites |
+| executed CTRL FIRED | 27 | 32 | **+5** | the five new `ctrl` sites |
+| CTRL VACUOUS | 0 | 0 | 0 | -- |
+| failures | 0 | 0 | 0 | -- |
+| groups (header stamps) | 16 | 17 | +1 | `G3t` inserted between `G3` and `G3b` |
+| elapsed | 206.8 s | 208.5 s | +1.7 s | G3t costs 0.1 s; G8 moved 167.5 -> 172.3 s and G6 moved 35.5 -> 32.1 s, i.e. the delta is machine load, not new work (§6) |
+
+**Nothing was removed.**  The patcher applies four replacements, three of which
+touch only comment lines and one of which *inserts* a block between two existing
+statements; the flanking anchors (`G3a''` check above, `G3b` header below) are
+asserted to survive.  The patcher's post-conditions assert `total sites == 107 +
+9`, `ok == 80 + 4`, `ctrl == 27 + 5`, that the count of nested (loop/def) sites
+is **unchanged** from round 3, and that no new site is nested.  All passed.
+
+The `ctrl` static-site == executed-count identity, which review-r2 NEW-2 broke
+and which `ast_scan` asserts per round, holds for r4: 32 == 32.
+
+### §4  Generator: guards and controls
+
+`make_payload_347_r4.py` (29,463 B, sha1 `ef45278e...`), rc 0,
+`output_payload_347_r4.txt` 7,608 B sha1 `7f8d6235...`.
+
+| stage | result |
+|---|---|
+| `pk.selftest()` | PASS (kit self-test, 23 kit positive controls exercised) |
+| source pins | r3 `9da332c8...` 6,899 B; r4 `1a96cd84...` 6,953 B, 110 LF, 0 CR -- both asserted |
+| `check_src` hygiene | 7 controls: BOM, LF-only, trailing whitespace, double blank, ASCII, start, closer -- all FIRED |
+| source-pin controls | 2 FIRED (one-byte perturbation, truncation) |
+| stray-CR control | 1 FIRED -- injecting a CR into the source is caught by the LF-only assertion (the review-r3 hazard) |
+| single-hunk controls | 1 PASS + 3 FIRED (extra byte; rewrap onto one line; clause dropped) |
+| PRE pin | 1 PASS + 3 FIRED (perturbation, truncation, extension); PRE 1,859,491 B sha1 `c83805d5...` 11,571 CRLF, no BOM |
+| anchor | 1 PASS + 4 FIRED (uniqueness, blank-before, absent, offset); two-line anchor, offset 580010, PRE line 4255 |
+| INS | 7,065 B sha1 `14f93d1b...` 111 CRLF -- pin asserted; `escape_survival` `{}` |
+| escape-survival controls | 1 PASS + 2 FIRED (`\rho` eaten gives `{'\\rho': (11, 10)}`; `\epsilon -> e` gives `{'\\epsilon': (44, 43)}`) |
+| r3/r4 backslash multiset | 1 PASS + 1 FIRED -- the R1 hunk introduces **no** backslash command, so the r3 and r4 multisets are equal; deleting one `\chi` is caught |
+| kit `check_payload` | `payload guards: CLEAN`, 23 `CTRL-FIRED`, 0 `CTRL-DEAD` |
+| token pins | all six unchanged from r3; 1 FIRED (liveness on the pivotal token `\mathsf{\Pi}`), 2 PASS (recomputed on the source; recomputed on the r3 source) |
+| package guards | **47** (32 `req` + 15 `ban`), `extra guards: CLEAN` |
+| package controls | **47 FIRED, 0 DEAD** |
+| POST pin | 1 PASS + 2 FIRED; POST 1,866,556 B sha1 `79bc5d0c...` 11,682 CRLF |
+| splice controls | 3 FIRED (payload not ending CRLF CRLF; payload already in PRE; anchor absent) |
+| **totals** | **10 `[BASELINE OK]`, 29 `[CTRL FIRED]`, 0 `[CTRL DEAD]`; 47 `ECTRL-FIRED`, 0 `ECTRL-DEAD`; 23 kit `CTRL-FIRED`, 0 `CTRL-DEAD`.  99 controls fired, 0 dead.  `GENERATE OK`** |
+
+**The four new package guards** (round 3's 43 are unchanged):
+
+- `req-r1-two-line-clause` -- the clause is pinned **structurally**: the literal
+  `For a cutoff \(\chi\), a function of the slice-transverse coordinates only,`
+  followed by CRLF followed by `equal to one on the relabelled region,`.  A
+  rewrap that separates the two lines cannot leave the guard satisfied.
+  Pattern built with `re.escape` on a plain literal, so no parenthesis or
+  backslash in the payload text can be read as a metacharacter (the item-144
+  escape-eating failure mode, applied to the guards themselves).
+- `ban-unqualified-cutoff` -- the r3 single-line form may not reappear.
+  Injection literal: the r3 line.
+- `req-commutator-display` -- `[M_\chi,\mathsf{\Pi}_k]=i\,\partial_k\chi` is
+  unchanged.  This pins both halves of the repair at once: the clause is added
+  *and* the display it licenses is not edited.
+- `ban-fibre` -- regex `(?i)\bfibre\b`.  Option (a) adds no new vocabulary; the
+  payload's own term is "slice-transverse" (r3 L27).  Injection literal:
+  ` the fibre coordinate `.
+
+`INJ` covers exactly the 15 ban guards (asserted), and every `req` control
+removes **every** occurrence of its pattern, so a pattern occurring twice cannot
+read as a dead control.
+
+### §5  AST scan
+
+`ast_scan_347_r4.py` (18,066 B, sha1 `2251020a...`), rc 0,
+`output_ast_scan_347_r4.txt` 6,545 B sha1 `7a6d1660...`, `AST SCAN PASS`,
+0 failures.
+
+Per-round results (the r1/r2/r3 rows reproduce review-r3's pinned values
+exactly):
+
+| round | source sha1 | AST ok / ctrl | executed PASS / CTRL | candidates |
+|---|---|---|---|---|
+| r1 | 22,803 B, `4e4a8ca4...` (reported, not pinned) | 37 / 13 | 229 / 13 | 0 |
+| r2 | `5cceaa47...` | 76 / 25 | 274 / 25 | **2** (both at L107, the NEW-2 dead control) |
+| r3 | `8279e284...` | 80 / 27 | 278 / 27 | 0 |
+| **r4** | `eb36009f...` | **84 / 32** | **282 / 32** | **0** |
+
+**Positive control 1** (the scan is not vacuous): the r2 defect is still found at
+L107; the r3 scan still finds none; every surviving `or True` mention in r3 lies
+on a comment line (2 such lines).
+
+**Positive control 2 (new, required by the dispatch): injected tautologies on the
+round-4 pack.**  Two real G3t control conditions are mutated *in memory* (no
+file is written) and the scan must catch them at the mutated line:
+
+- `... or True` appended to **G3t.C4**'s condition (the `ctrl(` call is at
+  L653, the condition text at L654): caught, adding
+  exactly **2** candidates -- `Or with a truthy constant` and `bare True
+  literal`.  Two, not one: `X or True` is flagged by both rules, because the
+  walker also sees the bare `True` among the `Or`'s values.  Asserting "one for
+  both injections" would have been a wrong pin, not a stronger one, and the
+  first run of the scan caught me on it.
+- **G3t.C5**'s condition (call L656, condition text L657) replaced by a bare
+  `True`: caught, adding
+  exactly **1** candidate.
+
+**Positive control 3 (new): all 32 round-4 `ctrl` conditions read by structure.**
+The table is printed in the output and in the persisted file.  Census: `Compare`
+22, `Call` 3 (L534, L653, L999 -- an `all()` over an exact test), `And`-`BoolOp`
+7 (L341, L393, L641, L645, L649, L656, L717).  **No `Or` at any depth in any of
+the 32**, and the five new G3t controls (L641, L645, L649, L653, L656) are in
+that set.  Reading the table is part of the reproduction pack: the AST cannot
+see inside a `Call`, so the three `Call` conditions and the seven `And`
+conditions were read individually; each is a conjunction of exact zero/nonzero
+tests or an `all()` over such tests.
+
+**Positive control 4 (new): the walker's scope limit is pinned, not assumed.**
+The walker recurses through `BoolOp` values only.  An over-broad descent produces
+exactly one false positive on every round containing the G1a predicate pair
+`Pvec(lambda y: False, e) == [Q(0)] * len(LAM) and Pvec(lambda y: True, e) ==
+[Q(1)] * len(LAM)`; the r4 pack carries five `Pvec(lambda ...)` sites, at L210,
+L216, L220, L221 and L224, and the one carrying `True` is at **L221**): the
+`True` there is
+a *predicate* passed to `Pvec`, not a condition, and both sides are genuine
+computations.  The scan asserts that the deep walker finds exactly one candidate
+on r4, that it is the bare-True class, that its `True` lies inside an
+`ast.Lambda`, and that it is at L221.  So the shallow walker's 0 is not a scan
+that stopped looking one level down.
+
+**Round-4 change to the output pin, flagged.**  Round 3 asserted the **raw**
+sha1 of `output_verify_347_r3.txt` (`d810d314...`).  That file carries
+wall-clock timings, which are machine-load dependent -- review-r3's own re-run of
+the r3 pack gave G8 167.2 s against 167.5 s and a 203.6 s total against 206.8 s
+-- so the raw hash is not an invariant and a legitimate re-run breaks it.  Round
+4 asserts the sha1 of the **timing-normalized** text (every `[N.Ns]` header stamp
+and the `elapsed` line replaced by a fixed token) and merely *reports* the raw
+hash, so review-r3's pinned value stays auditable.  Normalized hashes: r2
+`b1c9ef78...` (17,314 B, against a raw 17,381 B), r3 `5614404b...` (18,235 B,
+against a raw 18,302 B), r4 `d9072090...` (19,077 B, against a raw 19,148 B) --
+67 B of timings removed in each case.  This is a strict strengthening relative to
+a counts-only check: it fixes every character of the persisted run except the
+timings.
+
+### §6  Runtime attribution, re-measured on the round-4 run
+
+Each header prints `time.time() - T0`, so a group's cost is the interval from
+its header to the next.  Round 4 (total 208.5 s):
+
+| group | r4 start | r4 cost | r3 cost |
+|---|---|---|---|
+| PIN, G1 | 0.0, 0.0 | 0.0, 0.2 | 0.0, 0.2 |
+| G1b | 0.2 | **2.4** | 2.3 |
+| G1c, G1d, G6 | 2.6, 2.7, 2.7 | 0.1, 0.0, **32.1** | 0.1, 0.0, **35.5** |
+| G2, G2-controls, G3 | 34.8, 34.9, 35.1 | 0.1, 0.2, 0.5 | 0.1, 0.2, 0.5 |
+| **G3t (new)** | 35.6 | **0.1** | -- |
+| G3b, G7, G8 | 35.7, 35.7, 35.8 | 0.0, 0.1, **172.3** | 0.0, 0.1, **167.5** |
+| G4, G9, G5, G10 | 208.1, 208.3, 208.3, 208.4 | 0.2, 0.0, 0.0, 0.1 | 0.2, 0.0, 0.0, 0.1 |
+| **total** | | **208.5** | 206.8 |
+
+So: **G8 = 172.3 s, G6 = 32.1 s, total 208.5 s**, and G8 + G6 = 204.4 s =
+98.0 % of the run.  **G3t costs 0.1 s.**  The largest group other than G8 and G6
+is G1b at 2.4 s, so the honest form -- *"dominated by G8's symbolic expansions
+and G6's `2^18`-region enumeration; every other group is under 2.5 s"* -- holds
+on the round-2 run (G1b 1.6 s), on my round-3 run (G1b 2.3 s), on review-r3's
+round-3 re-run (G1b 2.3 s) and on the round-4 run (G1b 2.4 s).  Timings are
+machine-load dependent and are reported as observed, **not** as invariants; the
+invariants are the counts in §3.
+
+All of G6, G7, G8 and the new G3t remain exact rational or exact polynomial
+arithmetic; **there is no numerical tolerance anywhere in the pack**.  G3t's
+non-vanishing tests are exact sympy `!= 0` tests backed by the explicit
+rational witness table in §2, so a reader can see the nonzero numbers
+(`10*I/7`, `6*I/7`, `5*I/48`, `-5*I/112`) rather than trust a failed
+simplification.
+
+### §7  Literature
+
+**None.**  Round 4 introduces no citation, no bibliography entry and no
+literature claim.  `citecheck.py` was not run because there is no `.bib` change
+and the payload contains 0 `\cite`.  Nothing in this round depends on any
+external result: the tilted-frame commutator is a two-line derivation about a
+derivation commuting with a multiplication operator, and every step of it is
+checked symbolically and by exact-rational witness in this package.
+
+---
+
+## Claim classification
+
+| # | claim | class |
+|---|---|---|
+| 1 | `[M_\chi,\mathsf{\Pi}_a]=i\,\mathsf{T}_a\chi` for `\mathsf{\Pi}_a=-i\mathsf{T}_a`, `\mathsf{T}_a=\partial_a+(\partial_a\Gamma_\epsilon)\partial_s`, exactly, for both index values | **established identity / derivation** (G3t.1; exact sympy, residual 0) |
+| 2 | the residual against `i\,d_a\chi` is exactly `i\,(d_a\Gamma_\epsilon)(d_s\chi)`, carrying the index `a` | **established identity / derivation** (G3t.2, G3t.4, G3t.C5) |
+| 3 | for `\chi` a function of the slice-transverse coordinates only, `[M_\chi,\mathsf{\Pi}_a]=i\,d_a\chi` exactly | **established identity / derivation** (G3t.3) -- this is what makes the payload's display true |
+| 4 | the tilt term is nonzero for a fibre-dependent `\chi` on a nonconstant background, and the wrong tilt sign gives a different defect | **established** (G3t.C1, C2, C4; exact rational witness at two points) |
+| 5 | the payload's L84 clause is the exact hypothesis under which the display holds, and it is sufficient | **established** (G3t.3 + G3t.C1 + G3t.C3; the clause is `d_s\chi=0`) |
+| 6 | the round-4 payload differs from the round-3 payload by exactly one hunk of +54 B / +1 LF | **established** (generator `single_hunk_of`, 3 injected teeth; `difflib` gives 1 opcode) |
+| 7 | the round-4 spliced file compiles with 0 undefined citations/references, 0 multiply-defined, 0 Overfull hbox above 2.0pt, 728 pages | **established** (out-of-repo certificate, `CERT PASS`) |
+| 8 | the verification pack passes at 314 / 282 / 32 / 0 | **established** (persisted run output; timing-normalized hash pinned) |
+| 9 | the surface-density limit of the tilted-frame defect as `\chi\to` the indicator of the relabelled region is a unit surface density with normal datum `-n_k`, **in the tilted frame** | **unresolved step** -- NOT checked in round 4; see Remaining open step and Limits |
+| 10 | the slice, momenta, centre and cut clauses of the payload (round-3 content, byte-identical here) | **conditional / formal**, as scoped by review-r3 L228-230; unchanged by this round |
+| 11 | Problem A's status: OPEN, CRITICAL PATH for the matrix-derived label, completion PROGRAMME CONDITIONAL | **status of record** (appH L16-17), unchanged |
+| 12 | "the density term cancelling because it is a multiplication" (r4 L89) covers the symmetrisation-shift term | **established** (G3a', G10); it does **not** cover the tilt term, which drops for the different reason now stated at L84 -- recorded as a limitation, not changed (see Special instructions) |
+
+---
+
+## Proposed changes
+
+### File 1 (the only manuscript-affecting change): the payload paragraph
+
+**Where it goes.**  Immediately before the unique two-line anchor in
+`chapters/appH-microscopic-proofs.tex`:
+
+```latex
+\paragraph{Missing step.}
+Either route of the Problem~A item of Section~\ref{sec:ch17-done}:
+```
+
+Anchor facts, all asserted by the generator: the two-line form occurs **exactly
+once** in PRE (the single-line form `\paragraph{Missing step.}` alone has **9**
+hits, so the anchor must be the two-line form); offset **580010**; PRE line
+**4255**; preceded by a CRLF blank line.
+
+**What is superseded: nothing.**  PRE contains **0** occurrences of the payload
+(asserted by `pk.splice_before`), and review-r3 records that proposal 347 is not
+integrated.  The whole paragraph is new text inserted at one anchor; no existing
+sentence, equation or status line is removed, replaced or reworded.  The payload
+occupies **POST lines 4255-4365** and the anchor moves to **POST line 4366**.
+
+**The payload source is `proposals/347-presentation-a-algebra-assembly/payload_src_347_r4.tex`**
+(6,953 B, sha1 `1a96cd84eb9f8d678723ed63e91c089e0d611698`, LF, UTF-8 without
+BOM, ASCII).  The integrator splices it with `pk.to_crlf_payload` +
+`pk.splice_before`, or takes the already-spliced
+`appH-spliced-347-r4.tex` (1,866,556 B, sha1 `79bc5d0cf2ea6bca1fd31d72d9a06948a73df4f3`,
+11,682 CRLF), which is the exact file the certificate compiled.  The spliced file
+carries 3 non-ASCII bytes, all of them inherited from PRE; the payload itself is
+ASCII-clean (0 non-ASCII bytes, no BOM, 0 CR).
+
+**The one hunk, with line numbers.**  Relative to the round-3 payload (which was
+never integrated, so this hunk is shown for audit, not for the integrator to
+apply): r3 L84 -> r4 L84-85.
+
+```latex
+% r3 L84 (60 B of content + LF) -- REMOVED
+For a cutoff \(\chi\) equal to one on the relabelled region,
+
+% r4 L84 (75 B) + L85 (38 B) -- ADDED
+For a cutoff \(\chi\), a function of the slice-transverse coordinates only,
+equal to one on the relabelled region,
+```
+
+**The surrounding context, byte-identical to r3** (r4 L82-91), quoted so the
+gatekeeper can see the hunk in place and confirm nothing else moved:
+
+```latex
+The cut and the momenta do not commute with each other, and the defect is a
+boundary flux whose normal datum differs from that of the recorded transport.
+For a cutoff \(\chi\), a function of the slice-transverse coordinates only,
+equal to one on the relabelled region,
+\[
+  [M_\chi,\mathsf{\Pi}_k]=i\,\partial_k\chi,
+\]
+the density term cancelling because it is a multiplication, and as \(\chi\)
+approaches the indicator of the region this is a unit surface density on the
+boundary, with normal datum \(-n_k\) for \(n\) the outward normal.
+```
+
+(L82-83 and L86-91 are unchanged from r3 L82-83 and L85-90; only the one line
+split.)
+
+**The closing status sentence, byte-identical to r3** (r4 L108-110, r3
+L107-109) -- kept exactly, per the dispatch:
+
+```latex
+and Assumption~\ref{ass:dictionary} is not derived. The slice-generators
+paragraph leaves Problem~A OPEN, CRITICAL PATH for the matrix-derived label,
+and its completion PROGRAMME CONDITIONAL.
+```
+
+**Right-margin discipline.**  51 inline math groups, longest body **69 B**
+against `max_inline=90`; 3 displays, all balanced; longest source line 80 B; no
+inline formula over 90 B anywhere in the payload.  The certificate reports
+Overfull hbox total 1, **0 above 2.0pt**, max 0.245pt -- identical to round 3,
+so the hunk adds no right-margin breach.
+
+**Stale passages elsewhere: none.**  The round-3 payload was never integrated,
+so no integrated passage states the unqualified cutoff hypothesis.  The only
+internal staleness this round corrects is the round-3 *proposal's* own §1 table
+(m-C, §0.3) and §6 runtime wording (m-D, §0.4); neither touches the manuscript.
+
+### Files 2-11: proposal-folder artifacts (no manuscript effect)
+
+New files only, all under `proposals/347-presentation-a-algebra-assembly/`:
+`payload_src_347_r4.tex`, `patch_verify_347_r4.py`, `verify_347_r4.py`,
+`output_verify_347_r4.txt`, `make_payload_347_r4.py`,
+`output_payload_347_r4.txt`, `ast_scan_347_r4.py`,
+`output_ast_scan_347_r4.txt`, `appH-spliced-347-r4.tex`,
+`output_cert_347_r4.txt`, and this `proposal-r4.md`.  No r1 / r2 / r3 artifact
+was edited; all nine pinned hashes were re-measured and match (§ Verification
+scripts).
+
+---
+
+## Verification scripts
+
+All paths are relative to `C:/Users/redgi/Projects/namcg-lab@gpu`.  Every script
+is run with `python -I`.  Every one of the five was executed this round; the rc
+of each is reported.
+
+### Reproduction pack
+
+Run in this order from the repository root.  Each step's expected invariant
+output is given so the gatekeeper can reproduce mechanically before re-deriving.
+
+**R0 -- repository state (expect: `DIGEST CURRENT`, HEAD `14819d7...`, branch
+`local/gpu`, no modified tracked file).**
+
+```
+python scripts/make_digest.py --check
+git status --porcelain
+git diff --check ; echo rc=$?
+git rev-parse --abbrev-ref HEAD ; git rev-parse HEAD
+python scripts/label_index.py def:rhoD
+python scripts/label_index.py ass:dictionary
+```
+
+Expected: `DIGEST CURRENT`; 24 `??` lines, all under
+`proposals/347-presentation-a-algebra-assembly/`; `rc=0` with no output;
+`local/gpu`; `14819d7dfd07b95a85f2f243c95959199769141f`; `def:rhoD` defined
+once at `ch06-entanglement-equilibrium.tex:176`; `ass:dictionary` defined once
+at `ch03-matrix-action.tex:362`.
+
+**R1 -- build the round-4 verification pack from the pinned round-3 pack
+(expect `PATCH OK`, rc 0).**
+
+```
+python -I proposals/347-presentation-a-algebra-assembly/patch_verify_347_r4.py
+```
+
+Expected output, verbatim (12 lines):
+
+```
+  applied H1 header line 1 r3->r4                    anchor 1x  +0 bytes
+  applied H2 stale run line r2->r4                   anchor 1x  +0 bytes
+  applied H3 round-4 comment block                   anchor 1x  +1575 bytes
+  applied G3t tilted-frame commutator group          anchor 1x  +5989 bytes
+
+PRE  ok : 10
+POST ok : 19
+wrote   : verify_347_r4.py
+bytes   : 53765   sha1 eb36009fd752eb4d74ec21f490dfe7011b7ea009   LF 1083   CR 0   maxcol 100
+sites   : ok 84   ctrl 32   total 116   (G3t block lines 563-661)
+PATCH OK
+```
+
+`+0 / +0 / +1575 / +5989` bytes accounts for the whole r3 -> r4 growth
+(46,201 -> 53,765 = +7,564).  H1 and H2 are comment-only, so the check count is
+untouched by them; the +5,989 B of G3t is the +9 sites.
+
+**Determinism.**  The patcher was re-run after the round-4 pipeline had already
+produced `verify_347_r4.py`, and rewrote it byte-identically: sha1
+`eb36009fd752eb4d74ec21f490dfe7011b7ea009`, 53,765 B.  The patcher reads
+`verify_347_r3.py` only at its asserted sha1 `8279e284...`, so a modified r3 pack
+fails the run rather than being patched.
+
+**R2 -- run the pack (expect rc 0, `RESULT : ALL CHECKS AND CONTROLS PASS`).**
+
+```
+python -I proposals/347-presentation-a-algebra-assembly/verify_347_r4.py
+```
+
+Expected invariants: `checks / controls run : 314`; `failures : 0`;
+`RESULT : ALL CHECKS AND CONTROLS PASS`; 282 `[PASS]`, 32 `[CTRL FIRED]`,
+0 `[CTRL VACUOUS]`, 0 `[FAIL]`; the nine G3t lines
+(`G3t.1`-`G3t.4` PASS, `G3t.C1`-`G3t.C5` CTRL FIRED); elapsed ~208 s (timings
+are NOT invariant).  To persist: append
+`> proposals/347-presentation-a-algebra-assembly/output_verify_347_r4.txt 2>&1`.
+The persisted file is 19,148 B, raw sha1 `bd2fbd1b846b328e7211a72dacd0f087db35a326`,
+timing-normalized sha1 `d9072090ed1dfd3b6e1f2eca3f997a2fea57d7b9` (19,077 B).
+
+**R3 -- build and guard the payload (expect `GENERATE OK`, rc 0).**
+
+```
+python -I proposals/347-presentation-a-algebra-assembly/make_payload_347_r4.py
+```
+
+Expected invariants: `r3 sha1 9da332c8a05bc43baab6e3f60902fdf49fcf62e9  6899 B`;
+`r4 sha1 1a96cd84eb9f8d678723ed63e91c089e0d611698  6953 B  LF 110  CR 0`;
+`R1 hunk: r3 L84 (61 B) -> r4 L84-85 (115 B), delta +54 B, +1 line`;
+`PRE sha1 c83805d5152d5c2c58ecc1c6548cef8b57923af5  1859491 B  11571 CRLF`;
+`INS sha1 14f93d1bb17fc27790f3c3d3697327b3ba61ef4a  7065 B  CRLF=111`;
+`payload guards: CLEAN`; `extra guards: CLEAN`;
+`package guards: 47, injected controls fired: 47`;
+`POST arithmetic: 1859491 + 7065 = 1866556  OK`;
+`POST pin OK (... 1866556 B, 11682 CRLF); payload at POST lines 4255-4365,
+anchor at POST line 4366`; `generator controls fired : 76`;
+`generator controls dead  : 0`; `GENERATE OK`.
+
+Note: the printed `76` counts `must_fire` (29) + package controls (47).  Adding
+the 23 kit `CTRL-FIRED` lines printed by `check_payload` gives **99 controls
+fired, 0 dead**.
+
+**R4 -- AST scan (expect `AST SCAN PASS`, rc 0).**
+
+```
+python -I proposals/347-presentation-a-algebra-assembly/ast_scan_347_r4.py
+```
+
+Expected invariants: `failures: 0`; `AST SCAN PASS`; r4 row `AST ok=84
+ctrl=32`, `executed PASS=282 CTRL=32`, `tautology candidates: 0 []`;
+`r4: static ctrl() sites (32) equal executed [CTRL FIRED] (32)`; the r2 row
+still shows 2 candidates at L107; positive control 2 reports the `or True`
+injection adding exactly 2 candidates at L654 and the bare-`True` injection
+adding exactly 1 at L657; positive control 3 prints 32 rows with
+`Or=False` throughout; positive control 4 reports 1 deep candidate, inside an
+`ast.Lambda`, at L221.
+
+**R5 -- out-of-repo compile certificate (expect `CERT PASS`, rc 0).**  The
+scratch directory must be **outside** the repository; the kit asserts this.
+
+```
+python -I scripts/payload_kit.py cert \
+  "C:/Users/redgi/AppData/Local/Temp/namcg347r4cert" \
+  "chapters/appH-microscopic-proofs.tex=proposals/347-presentation-a-algebra-assembly/appH-spliced-347-r4.tex" \
+  --probe "Slice generators and relations" \
+  --probe "conjugated lift" \
+  --probe "homomorphism of Boolean algebras" \
+  --probe "the defect is not the transport" \
+  --probe "as an operator algebra" \
+  --probe "paragraph leaves Problem"
+```
+
+Expected invariants (this round's measured values):
+`79bc5d0cf2ea6bca1fd31d72d9a06948a73df4f3 chapters/appH-microscopic-proofs.tex
+(1866556 B)`; `rc=[0, 0, 0, 0]`;
+`undefined citations: 0, undefined references: 0, multiply defined: 0, "There
+were undefined": 0`; `bibtex Warning--: 0`; `Overfull hbox: total 1, > 2.0pt 0,
+max 0.245pt`; `Output written: 728 pages, 5041269 bytes`; probes
+`1, 1, 1, 1, 2, 3`; `git diff --check rc=0, 0 lines`;
+`control (trailing space injected): git diff --check rc=2 -> FIRED`;
+`scratch trees removed: True`; `CERT PASS`.  Runtime is a few minutes; run it in
+the background or with a long timeout.
+
+**Probe-count accuracy note.**  The kit flattens the PDF text with
+`re.sub(r'\s+',' ', re.sub(r'-\s*\n\s*','',txt))` before counting and gates each
+probe on `n > 0`, **not** on an exact count.  A probe count can therefore exceed
+the raw source count when a phrase is wrapped across a PDF line (the flattening
+joins it), and `paragraph leaves Problem` reads 3 against the payload's single
+occurrence because the phrase also occurs elsewhere in the book.  This is
+expected, not a defect, and it is why no seventh probe was added (Decisions
+Taken, item 6).
+
+### Splice arithmetic, both directions
+
+Forward:
+
+```
+PRE  1,859,491 B  sha1 c83805d5152d5c2c58ecc1c6548cef8b57923af5  11,571 CRLF
+INS      7,065 B  sha1 14f93d1bb17fc27790f3c3d3697327b3ba61ef4a     111 CRLF
+       ---------------------------------------------------------------
+POST 1,866,556 B  sha1 79bc5d0cf2ea6bca1fd31d72d9a06948a73df4f3  11,682 CRLF
+       1,859,491 + 7,065 = 1,866,556   OK
+```
+
+and from the source: `INS = source bytes + number of LF + 2 = 6,953 + 110 + 2 =
+7,065` (the `+2` is the final CRLF blank line `to_crlf_payload` appends).
+CRLF: `11,571 + 111 = 11,682`.  Anchor: PRE line 4255 -> POST line 4366;
+payload occupies POST lines 4255-4365 (`4255 + 111 - 1 = 4365`).
+
+Reverse (the check the gatekeeper can run independently):
+
+```python
+import sys; sys.path.insert(0, "scripts"); import payload_kit as pk
+pre  = pk.read("chapters/appH-microscopic-proofs.tex",
+               sha1="c83805d5152d5c2c58ecc1c6548cef8b57923af5", length=1859491)
+post = open("proposals/347-presentation-a-algebra-assembly/appH-spliced-347-r4.tex","rb").read()
+src  = open("proposals/347-presentation-a-algebra-assembly/payload_src_347_r4.tex","rb").read()
+ins  = pk.to_crlf_payload(src)
+assert len(post) == len(pre) + len(ins) == 1866556
+assert post.count(ins) == 1
+anchor = (b"\\paragraph{Missing step.}\r\n"
+          b"Either route of the Problem~A item of Section~\\ref{sec:ch17-done}:")
+i = pre.index(anchor)
+assert post == pre[:i] + ins + pre[i:]          # replace/slice agreement
+assert pk.sha1(post) == "79bc5d0cf2ea6bca1fd31d72d9a06948a73df4f3"
+assert pk.line_of(post, post.index(anchor)) == 4366
+print("REVERSE SPLICE OK")
+```
+
+Expected output: `REVERSE SPLICE OK`.  All six assertions hold on the files as
+they stand.
+
+### Artifact census (measured at the end of the round)
+
+Round-4 artifacts (all new):
+
+| file | bytes | sha1 |
+|---|---|---|
+| `payload_src_347_r4.tex` | 6,953 | `1a96cd84eb9f8d678723ed63e91c089e0d611698` |
+| `patch_verify_347_r4.py` | 18,046 | `655647fdea0b13dbf7d88b778fd8f22118929f6d` |
+| `verify_347_r4.py` | 53,765 | `eb36009fd752eb4d74ec21f490dfe7011b7ea009` |
+| `output_verify_347_r4.txt` | 19,148 | `bd2fbd1b846b328e7211a72dacd0f087db35a326` |
+| `make_payload_347_r4.py` | 29,463 | `ef45278e7f65914f23e3832a172bee8ffd9f8204` |
+| `output_payload_347_r4.txt` | 7,608 | `7f8d623562510292f7b17f638c3e8a658b8f667a` |
+| `ast_scan_347_r4.py` | 18,066 | `2251020a3d75b96defbc415f68b75afe882cd184` |
+| `output_ast_scan_347_r4.txt` | 6,545 | `7a6d16606dce3ffd54c80b91d192108adc61e9e7` |
+| `appH-spliced-347-r4.tex` | 1,866,556 | `79bc5d0cf2ea6bca1fd31d72d9a06948a73df4f3` |
+| `output_cert_347_r4.txt` | 886 | `fa4e8cd5b01c827ef380b653173171e68c30add9` |
+
+Prior-round artifacts, re-measured to prove none was edited in place:
+
+| file | bytes | sha1 | pinned by | match |
+|---|---|---|---|---|
+| `payload_src_347_r3.tex` | 6,899 | `9da332c8a05bc43baab6e3f60902fdf49fcf62e9` | review-r3 | YES |
+| `verify_347_r3.py` | 46,201 | `8279e28461f8b5ac6671616bf6949c4e084dd042` | review-r3 | YES |
+| `output_verify_347_r3.txt` | 18,302 | `d810d3143cb01da21348a7d276bf743717f9265e` | review-r3 | YES |
+| `make_payload_347_r3.py` | 19,734 | `0f047c835e763f67a85aec5956ee3133bb7a1d91` | review-r3 | YES |
+| `patch_verify_347_r3.py` | 15,679 | `fc2c7e84243465bd1c26cc7304158e166de4cf93` | review-r3 | YES |
+| `ast_scan_347_r3.py` | 7,715 | `af07b59de2c81de0232f80743ccfe70bb2d505ec` | review-r3 | YES |
+| `proposal-r3.md` | 101,697 | `eb36b411866291b908a440858ecdff18427c5ad0` | review-r3 | YES |
+| `review-r3.md` | 48,788 | `ce3d40dea50b2f15fb4232de6a17f1621666fb51` | (this round's input) | YES |
+| `appH-spliced-347-r3.tex` | 1,866,501 | `ba6c21aceb7e573075d0961fd2ae91aa75bdd46b` | review-r3 cert | YES |
+
+`PRE` itself, `chapters/appH-microscopic-proofs.tex`: **1,859,491 B, sha1
+`c83805d5152d5c2c58ecc1c6548cef8b57923af5`, 11,571 CRLF, no BOM -- unchanged.**
+All 18 tracked r1/r2 files in the proposal folder are unmodified (`git status`
+reports no ` M ` entry for any of them).
+
+### Limits of the pack
+
+Recorded rather than forced.
+
+1. **The surface-density limit is not checked.**  G3t verifies the commutator
+   *identity*.  The payload's following claim (r4 L89-91) -- that as `\chi`
+   approaches the indicator of the region the defect is "a unit surface density
+   on the boundary, with normal datum `-n_k`" -- is a **distributional**
+   statement and is not verified in the tilted frame.  Round-3's G7 checks the
+   untilted normal datum (`-n_k` covector versus the scalar transport datum);
+   the tilted-frame limit remains open.  This is the second half of
+   review-r3's avenue 6 (L239) and is recorded, not claimed.
+2. **No tilted-plus-symmetrised-shift variant is checked.**  The payload
+   declares only `\mathsf{\Pi}_a=-i\mathsf{T}_a`, with no symmetrisation shift
+   (the shift appears separately at r4 L18 and L46-49, in the centre clause).
+   Verifying a combined operator would test an object the payload does not
+   declare.  The untilted-plus-shift case is G3a' (unchanged); review-r3 L175
+   records that it holds for `\chi(y)`.
+3. **The generic symbolic nonzero tests are "cannot be proved zero" tests.**
+   `sp.simplify(x) != 0` on an expression built from three distinct undefined
+   functions is structurally nonzero, but the strength of that claim is a
+   mathematical question the AST cannot settle.  Every such test in G3t is
+   therefore paired with an explicit exact-rational witness value (§2), and the
+   witness is evaluated at two points, one off the default.
+4. **The pack is a 2-dimensional slice-transverse model with arbitrary smooth
+   `\Gamma`, `\chi`, `\psi`.**  It checks formal operator identities at every
+   order in `\epsilon`.  It checks **no** convergence, existence, positivity or
+   self-adjointness, and claims none.
+5. **Timings are not invariants.**  §6 reports them as observed on one run under
+   one machine load.  The AST scan pins the timing-normalized output hash for
+   that reason.
+6. **No full scan.**  "Digest + targeted reads"; protocol 3(c) not engaged
+   (zero new labels, no definition / assumption / scope / status change).
+
+---
+
+## Decisions Taken
+
+Recorded per the dispatch's instruction to decide routine choices myself,
+favouring the NAMCG infrared / full-GR derivation.  None of these changes a
+status, priority or completion label, the Chapter 17 scope, the critical-path
+set or a core assumption.
+
+1. **Option (a) taken for R1; option (b) rejected.**  Reason: option (b) would
+   make the displayed operator at L86 differ from the one declared at L17/L30,
+   recreating the m2-class symbol ambiguity that round 3's NEW-1 / decision (i)
+   closed by dropping `\mathsf{\Pi}_\beta` and adding `ban-Pi-beta`.  Option (a)
+   keeps `\mathsf{\Pi}_a=-i\mathsf{T}_a` as the single declared lifted momentum
+   and uses the payload's own term "slice-transverse" (r3 L27), adding no
+   vocabulary.  Rejected alternative: option (b), and the further alternative of
+   adding a fifth symbol declaration (rejected: it would widen the declaration
+   sentence and break the single-hunk audit trail).
+2. **m-C taken**: the §1 coverage table's fourth row is re-labelled as pack
+   coverage and the header's payload line range is confirmed as r4 L46-52
+   (unchanged from r3: the hunk is at L84, after the clause) (§0.3).  Rejected:
+   leaving it mislabelled.
+3. **m-D taken**: the self-contradictory "marginally wrong for G1b in both
+   rounds" clause is deleted and the threshold stated as 2.5 s with the
+   round-4 re-measurement (§0.4, §6).  Rejected: keeping the round-3 wording,
+   which the review showed to be internally inconsistent.
+4. **m-A declined** (§0.1).  Rejected: deleting the word "Four".  It would
+   remove a disambiguation device that a closed review-r2 finding relied on, to
+   fix a sentence review-r3 itself ruled accurate.
+5. **m-B declined** (§0.2).  Rejected: renaming the test density.  The
+   collision is inherited from appH (L4110 vs L4128) and renaming it here would
+   create a payload/manuscript mismatch, which is worse than the inherited one.
+6. **No seventh certificate probe.**  Rejected alternative: adding a probe for
+   the new clause, e.g. `slice-transverse coordinates only`.  Reason: the kit
+   flattens PDF text with `re.sub(r'-\s*\n\s*','',txt)` to undo line-break
+   hyphenation, so a probe containing the hyphenated compound
+   `slice-transverse` silently loses its hyphen if the PDF breaks the line
+   exactly there -- a probe whose failure mode is a false negative.  The
+   dispatch names the six round-3 probes, and the clause's bytes are already
+   fixed twice over: by the POST sha1 the certificate compiles
+   (`79bc5d0c...`) and by the generator's structural guard
+   `req-r1-two-line-clause`.  Recorded as a limitation rather than forced.
+7. **The round-4 pack is built by a patcher, never by editing the pinned r3
+   pack.**  `patch_verify_347_r4.py` reads `verify_347_r3.py` at its pinned
+   sha1, applies four asserted exactly-once replacements, checks 10 pre- and
+   19 post-conditions including an `ast.parse` and a module-level census of
+   every `ok`/`ctrl` site, and writes a new file.  Reason: r1/r2/r3 artifacts
+   are hash-pinned in the reviews and must stay auditable.
+8. **The stale run-line comment is corrected** (r3 header L4 named
+   `verify_347_r2.py`).  Review-r3 did not flag it.  Reason: the header is the
+   reproduction instruction, and a comment naming the wrong file is a defect in
+   it.  This is a comment-only change; no check is affected.
+9. **The AST scan's output pin is demoted from raw to timing-normalized**, with
+   the raw hash reported (§5).  Reason: the raw hash carries wall-clock timings,
+   which review-r3's own re-run showed to be load dependent, so it is not an
+   invariant; the normalized hash pins every other character and is strictly
+   stronger than a counts-only check.
+10. **`X or True` is flagged by two rules, not one.**  The injected-tautology
+    control asserts 2 added candidates for that injection and 1 for the
+    bare-`True` injection.  My first draft asserted 1 for both; the scan caught
+    it.  Recorded because it shows the positive control has teeth against a
+    wrong pin as well as against a dead guard.
+11. **The scope label follows the source, not the dispatch.**  The dispatch said
+    "route (b) sub-problem 1: the identification"; appH L4266-4272 numbers the
+    construction as sub-problem 1 and the identification as sub-problem 2, and
+    the payload denies addressing the identification.  Flagged in Target and
+    status; no scope change made.
+12. **Two witness points, one off the default.**  Reason: the
+    parameter-coverage lesson (item 117 r1, a green pack that missed a
+    `Vol<1` failure).  A single default point can hide a sign or a vanishing.
+13. **`ban-fibre` added even though the dispatch did not require it.**  Reason:
+    it pins the option-(a) rationale ("adds no new vocabulary") at the guard
+    level rather than in prose, and it costs one injection literal.  It bans a
+    *word*, not a concept: nothing prevents a future round from stating the
+    hypothesis with the payload's own "slice-transverse" term.
+
+---
+
+## Milestone assessment
+
+**Routine.**  No `MILESTONE.md` trigger fires.
+
+- Trigger 1 (an important remaining step for a Chapter 17 critical-path problem
+  is derived): **no**.  Round 4 derives nothing new.  The tilted-frame
+  commutator identity is verified at the evidence level, but the payload itself
+  denies constructing the algebra and denies that `ass:dictionary` is derived,
+  and Problem A stays OPEN.  Review-r3 L250 already ruled the package "Not a
+  milestone" on exactly these grounds and round 4 adds one clause and one test
+  group.
+- Trigger 2 (a new no-go ruling out a class of routes the manuscript keeps
+  open): **no**.  Nothing here is a no-go.
+- Trigger 3 (an already merged or accepted claim is wrong): **no**.  The defect
+  R1 names lived only in the un-integrated round-3 draft of this same proposal;
+  PRE contains 0 occurrences of the payload (asserted), so no merged text is
+  affected.
+- Trigger 4 (a status, priority or completion-classification change): **no**.
+- Trigger 5 (a structural change to the NAMCG core, or a scope change making a
+  critical-path dependency optional): **no**.
+
+`MILESTONE.md` places consistency checks, restatements with sharper scope and
+bookkeeping outside the milestone set; a one-clause hypothesis restoration plus
+one verification group is exactly that.  **Stop conditions:** `MAX_ROUNDS` is 4
+and this is round 4, so the round budget is exhausted; `PROGRESS` was `improving`
+at review-r3 and nothing in this round regresses it.  `ACCEPTED_BATCH_LIMIT` is
+unaffected -- nothing is integrated yet.
+
+---
+
+## Status-label recommendation
+
+**None.**  No label change is proposed, and no label was changed in any file.
+
+Re-derived from the current sources:
+
+- **Chapter 17 criterion.**  `chapters/ch17-agenda.tex` L710-752,
+  `\section{What ``finished'' would mean}` / `\label{sec:ch17-done}`, lists
+  **eight** critical-path items: A, B, C, D1, E, F, G-derived, N.  H, I and J
+  are optional within their stated scopes (L77-79, L116-117).  This matches
+  `CLAUDE.md` hard rule 1 and the digest.  No discrepancy.
+- **Problem A ledger label.**  appH L15-17: `Status: OPEN. Priority: CRITICAL
+  PATH for the matrix-derived label. Completion: PROGRAMME CONDITIONAL.`
+  Unchanged, and the payload's closing sentence (r4 L108-110) states exactly
+  that.
+- **Closure rule.**  ch17-agenda.tex L64-75: "Keeping an assumption, treating a
+  quantity as an input, narrowing the scope … documents a limitation and keeps
+  the programme conditional.  It does not close the problem … Closure of a
+  critical-path problem means DERIVED."  Round 4 documents a limitation (six of
+  them, in Limits) and keeps the programme conditional.  It does not claim
+  closure and must not be read as one.
+
+I read the ledger label for Problem A (appH L15-17), Problem B (L4293-4296) and
+Problem N (L11231-11233) and confirmed the format; I did **not** re-read the
+ledger entry of every other problem this round (targeted reads only), so I claim
+nothing about their labels beyond what the digest and `CLAUDE.md` rule 1 state.
+
+---
+
+## Author decision needed
+
+**None.**  Every routing question review-r3 raised was decided by the
+orchestrator's ruling before this round (R1 option (a); m-C and m-D taken; m-A
+and m-B declined) and every decision this round had to make on its own is
+routine and is recorded in Decisions Taken.  No structural change to the NAMCG
+core is proposed, and no scope change making a critical-path dependency optional
+is proposed.
+
+---
+
+## Remaining open step
+
+**For the original target** -- Problem A, route (b) sub-problem 1, appH
+L4266-4267, "constructing that algebra on nonconstant backgrounds, with its
+slice, canonical momenta, state and centre" -- the payload presents the slice,
+the momenta, the centre bulk-term identity and the cut as formal statements and
+now states explicitly the hypothesis under which the cut/momenta commutator is
+exact.  To close the original target, all of the following are still required;
+**round 4 touches none of them**:
+
+1. **The state clause** -- the one the payload itself flags as "the one that
+   remains formal" (r4 L24): the resolvent-series convergence of the state
+   kernel `Q_X`, and the reduced state and modular Hamiltonian of
+   `def:rhoD`.  Review-r3 avenue 2.  Directly on the critical path for the
+   matrix-derived label.
+2. **The identification sub-problem** (route (b) sub-problem 2, appH
+   L4268-4272): an error-controlled identification of the algebraic inclusion
+   generated by `K_0` (or `[\hat X,\Phi]`) with `H_D` of a causal diamond, or
+   with `U_ent[I(A:B)]`, for the general non-quadratic matrix model before the
+   composite metric is defined.  Review-r3 avenue 1, and the **upstream gating
+   item** for route (b) sub-problem 2 and for the Problem G chain, which appH
+   L10689-10690 records as gated by Problem A.
+3. **Constructing the algebra as an operator algebra** on the matrix
+   Hilbert-Schmidt space, and the algebraic inclusion generated by `K_0` or
+   `[\hat X,\Phi]` -- both explicitly denied by the payload.
+4. **Cut injectivity**: that `\sigma_\epsilon` does not identify two regions
+   differing on a set of positive spectral measure of `J^Y`, which would promote
+   the Boolean-algebra homomorphism to an isomorphism onto its image.  The
+   payload shows it fails outright for finite spectral support, so the
+   hypothesis must be about the support of `J^Y`'s spectral measure.  Review-r3
+   avenue 3; bounded and decidable.
+5. **The NEW-8 dressing question**: whether the slice-graph dressing reproduces
+   the Darboux-class selection dressing.  Gates the title's "on nonconstant
+   backgrounds".  Review-r3 avenue 4.
+6. **Extending the centre beyond first order** in a density-fixed formulation.
+   Review-r3 avenue 5; currently blocked by the density dependence (r4 L60-63)
+   rather than by a computation.
+7. **The surface-density limit in the tilted frame** -- the half of avenue 6
+   this round did **not** close (Limit 1).  Ranked below items 1-6 because it
+   sharpens a statement the payload already makes in the untilted case, rather
+   than supplying a missing step.
+8. **Deriving `ass:dictionary`** (route (a)), or re-deriving the chains of the
+   other critical-path problems without it.  Route (a) remains separately and
+   substantially obstructed in the integrated corpus (appH L4287-4288: the five
+   named supplies, the kinetic-sign datum, and the bounded unattainability
+   derivation under (H1)-(H4)); it is **not** the target of this package and was
+   not re-scoped as one.
+
+**Ranked, derivation-first**, per the author directive of 2026-11-20: items 1,
+2, 3 and 4 are the avenues whose exploration could yield positive
+derivation-grade data for a named missing step, and item 2 is upstream-gating
+for item 2's own dependent (the Problem G chain) and for route (b) sub-problem
+2.  Item 7 would extend a statement the integrated text does not depend on; it
+is recorded at the bottom of the list and is **not** proposed as the next
+package while anything positive-aimed is open.  Items 5, 6 and 8 are open.
+
+---
+
+## Special instructions for the gatekeeper
+
+**Scope limits -- what must not be asserted.**
+
+1. Round 4 asserts **one** thing about the manuscript: that the payload's
+   cut/momenta commutator carries an explicit hypothesis on `\chi`, and that
+   the hypothesis is exactly `\partial_s\chi=0`.  It does **not** assert that
+   the payload's other four clauses changed.  They are byte-identical to r3,
+   and the generator proves it three ways (single-hunk control, backslash
+   multiset equality, and 43 unchanged package guards).
+2. Do **not** read G3t as verifying the surface-density limit.  Limit 1.
+3. Do **not** read the round-4 result as closing anything.  Problem A stays
+   OPEN / CRITICAL PATH / PROGRAMME CONDITIONAL, and m10 stays OPEN.
+4. Do **not** chase the review-r3 R1 pins (`6bf6701a...`, `4d51a12c...`,
+   `19708bf5...`, "+55 B").  They are 1 B high because the working copy carries
+   one stray CR at offset 5325; §1 reconciles them byte by byte.
+
+**What I re-checked rather than carried over.**  Every pin in this proposal was
+re-measured this round, not copied from review-r3 or proposal-r3: PRE, the
+anchor offset and line, the r3 source, the r4 source, INS, POST, the r3 pack,
+the r3 output, the r4 pack, the r4 output (raw and normalized), the generator
+output, the AST-scan output, the certificate output and the spliced file.  The
+review's R1 pins were re-derived from its working copy and the 1 B discrepancy
+was diagnosed rather than accepted.
+
+**One residual wording question, flagged and NOT changed.**  Review-r3 L173
+observes that r3 L89 -- "the density term cancelling because it is a
+multiplication" -- "covers only the *symmetrisation-shift* term, not the tilt
+term, which is a derivation and drops for a different reason."  The orchestrator
+ruled that **nothing else in the payload changes**, so r4 L89 is byte-identical
+to r3 L89.  My reading, which the gatekeeper should test: L89 is not false, it
+is *incomplete*, and the tilt term's vanishing is now carried by the L84 clause
+two lines above it, with G3t.3 checking that the clause is exactly sufficient
+and G3t.C1 checking that it is necessary.  If the gatekeeper judges that L89
+should also name the tilt term, that is a further round and a further hunk, not
+this one; I did not make that judgement call unilaterally because the ruling was
+explicit.
+
+**What to re-derive.**  (i) The commutator `[M_\chi,\mathsf{\Pi}_a]=i\,\mathsf{T}_a\chi`
+from `\mathsf{T}_a=\partial_a+(\partial_a\Gamma_\epsilon)\partial_s` and
+`[M_\chi,-i\mathsf{T}_a]=-i[M_\chi,\mathsf{T}_a]`, remembering that `M_\chi` is
+a multiplication and `\mathsf{T}_a` a derivation; (ii) that the residual against
+`i\,d_a\chi` is exactly `i\,(d_a\Gamma_\epsilon)(d_s\chi)` and carries the index
+`a`; (iii) that the witness values in §2 are the exact rationals printed;
+(iv) the splice arithmetic in both directions.
+
+**What to re-run.**  R0-R5 of the reproduction pack, in order.  R2 takes about
+3.5 minutes and R5 a few minutes; both should be run in the background or with a
+long timeout.  R1 must be run before R2 (it writes the file R2 reads), and R3
+before R5 (it writes the file R5 compiles).
+
+**Guard against a known trap.**  The kit's `compile_cert` asserts the scratch
+directory is outside the repository; passing a path under the repo root raises
+`AssertionError: scratch dir must be outside the repository`.  The kit removes
+both scratch trees on success (`scratch trees removed: True`); if a run is
+interrupted, remove the scratch tree manually before re-running, because
+`_rm` runs only at the start.
