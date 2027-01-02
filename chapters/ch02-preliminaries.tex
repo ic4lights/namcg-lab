@@ -114,14 +114,18 @@ spinors.
 
 \paragraph{Composite metric.}
 In NAMCG the logical order is reversed. A microscopic matrix field
-\(\Phi^I{}_A\) is fundamental. After condensation one defines
+\(\Phi^I{}_A\) is fundamental. After condensation, with the internal
+and tangent bases identified, one defines
 \begin{equation}
   \label{eq:composite-vierbein}
-  e^A_\mu(x)\equiv\langle\partial_\mu\Phi^{IA}(x)\rangle
+  e^A_\mu(x)\equiv\langle\Phi^{A}{}_\mu(x)\rangle
 \end{equation}
-and only then reconstructs \(g_{\mu\nu}\) by~\eqref{eq:vierbein-def}.
+and only then reconstructs \(g_{\mu\nu}\) by~\eqref{eq:vierbein-def},
+in units in which the condensate scale is one.
 Equation~\eqref{eq:composite-vierbein} is not justified in this
-chapter. It is the definition that Chapter~4 must earn.
+chapter. Chapter~\ref{ch:vierbein-emergence} supplies the
+normalization and the non-degeneracy hypothesis
+(Assumption~\ref{ass:nondeg}).
 
 The distinction matters for counting degrees of freedom. A primitive
 symmetric tensor in four dimensions has ten components, of which
@@ -130,7 +134,7 @@ absent because there is no independent frame. A primitive vierbein has
 sixteen components; local Lorentz invariance removes six, diffeomorphisms
 remove four, and six remain, matching the metric. When the vierbein is
 composite, those sixteen numbers are not independent fields. They are
-expectation values of derivatives of \(\Phi\). Gauge redundancies of
+expectation values of \(\Phi\). Gauge redundancies of
 \(\Phi\) and of the emergent geometry must be matched, not double
 counted. That matching is Chapter~10.
 
@@ -542,7 +546,7 @@ repaired rather than papered over with a citation.
     the usual sense of geometric gravity, before any equations of
     motion.
   \item \textbf{Composite-frame warning.}
-    Suppose \(e^A_\mu=\langle\partial_\mu\Phi^{IA}\rangle\) and
+    Suppose \(e^A_\mu=\langle\Phi^{A}{}_\mu\rangle\) and
     \(\Phi\) is subject to a global internal rotation
     \(\Phi\mapsto U\Phi\). What happens to \(e^A_\mu\)? What additional
     structure is required before this rotation can be identified with

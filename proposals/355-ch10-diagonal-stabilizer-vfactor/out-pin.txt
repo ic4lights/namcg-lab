@@ -1,0 +1,73 @@
+====================================================================================================
+PRE pin of chapters/ch10-lorentz-locking.tex (measured live, not taken from any earlier record)
+====================================================================================================
+  bytes      18582   (expected 18582)
+  CRLF       415   (expected 415)
+  lone LF    0
+  lone CR    0
+  BOM        False
+  sha1       a13d4797891deb9a140f28fc5ef387ae6cd822e8
+  lines      416
+PIN-bytes  PASS   
+PIN-crlf   PASS   
+PIN-loneLF PASS   no lone LF
+PIN-bom    PASS   no BOM
+PIN-sha1   PASS   matches the pin measured at dispatch time
+
+====================================================================================================
+G1/G2  anchor uniqueness
+====================================================================================================
+  PRE_LINE occurrences      1 (expected 1)
+  PRE_CTX occurrences       1 (expected 1)
+  POST_LINE occurrences     0 (expected 0: edit not yet applied)
+G1-line    PASS   
+G1-ctx     PASS   the equation body, not a stray scalar factor
+G2-post    PASS   
+G1-CTRL    PASS   positive control: a wrong-exponent anchor counts 0, so the guard is not vacuous
+
+====================================================================================================
+G3/G4  splice dry-run and byte accounting
+====================================================================================================
+G3-edited  PASS   POST differs from PRE before any battery is run
+  POST bytes 18576   delta -6   (expected -6)
+  POST CRLF  415   (expected 415)
+  POST lone LF 0
+  POST sha1    b2ef337f7098599616d2c1db1acfab1c1a81cb34
+G4-delta   PASS   deleting `v^{-1}` is exactly 6 bytes
+G4-crlf    PASS   CRLF count unchanged
+G4-loneLF  PASS   no lone LF introduced
+G4-bom     PASS   
+G4-ctxcount PASS   
+
+====================================================================================================
+G5  backslash survival (the item-144 escape-eating class)
+====================================================================================================
+  backslashes in PRE line 6, in POST line 6 (expected 6)
+G5-count   PASS   `v^{-1}` contains no backslash, so none may be lost
+G5-tok     PASS   token '\\delta^I{}_B' present
+G5-tok     PASS   token '\\beta^B{}_C' present
+G5-tok     PASS   token '\\delta^C{}_J' present
+G5-tok     PASS   token '=-\\,' present
+G5-CTRL    PASS   positive control: the escape-eaten variant loses backslashes and is rejected
+
+====================================================================================================
+G6  right margin
+====================================================================================================
+G6-linecount PASS   no line added or removed
+  lines that grew: none
+  lines that shrank: [(90, 51, 45)]
+  longest line PRE  116 bytes (line 22)
+  longest line POST 116 bytes (line 22)
+G6-nogrow  PASS   no line of POST is longer than the corresponding PRE line
+G6-shrink  PASS   exactly line 90 shortens, by 6 bytes
+
+====================================================================================================
+write POST for the compile certificate
+====================================================================================================
+W-roundtrip PASS   chapters__ch10-lorentz-locking.tex.spliced.tex  18576 B  sha1 b2ef337f7098599616d2c1db1acfab1c1a81cb34
+
+====================================================================================================
+positive controls fired: 2/2
+guards failed: none
+====================================================================================================
+run_capped: rc=0 wall=0.2s

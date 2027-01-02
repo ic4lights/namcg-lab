@@ -1,0 +1,35 @@
+### PRE (tracked working tree, unedited ch10) lines 5208-5220
+is invariant only under the diagonal combination
+
+αI J
+
+=
+
+− v−1δI B
+
+βBC
+
+δC
+
+J
+
+### POST (spliced ch10) lines 5208-5220
+is invariant only under the diagonal combination
+
+αI J
+
+=
+
+− δIB
+
+βBC
+
+δC
+
+J
+
+### full diff
+5214c5214
+< − v−1δI B
+---
+> − δIB

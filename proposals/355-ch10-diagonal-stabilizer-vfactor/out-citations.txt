@@ -1,0 +1,426 @@
+====================================================================================================
+PART 1  EMIT: exact cited lines (copy the text below into the proposal)
+====================================================================================================
+--- chapters/ch10-lorentz-locking.tex L41-L48 ---
+  41|\begin{equation}|
+  42|  \label{eq:Phi-inf}|
+  43|  \delta\Phi^I{}_A|
+  44|  =\alpha^I{}_J\Phi^J{}_A|
+  45|   +\Phi^I{}_B\,\beta^B{}_A,|
+  46|\end{equation}|
+  47|with \(\alpha\) in the Lie algebra of \(G_{\mathrm{int}}\) and|
+  48|\(\beta_{AB}=-\beta_{BA}\) in \(\mathfrak{so}(3,1)\).|
+
+--- chapters/ch10-lorentz-locking.tex L82-L85 ---
+  82|\begin{equation}|
+  83|  \label{eq:vac-lock}|
+  84|  \langle\Phi^I{}_A\rangle=v\,\delta^I{}_A,|
+  85|\end{equation}|
+
+--- chapters/ch10-lorentz-locking.tex L86-L86 ---
+  86|is invariant only under the diagonal combination|
+
+--- chapters/ch10-lorentz-locking.tex L87-L92 ---
+  87|\begin{equation}|
+  88|  \label{eq:diagonal}|
+  89|  \alpha^I{}_J|
+  90|  =-\,v^{-1}\delta^I{}_B\,\beta^B{}_C\,\delta^C{}_J|
+  91|   \Big|_{\text{locked \(4\times 4\) block}},|
+  92|\end{equation}|
+
+--- chapters/ch10-lorentz-locking.tex L93-L97 ---
+  93|that is, under simultaneous internal and Lorentz rotations that|
+  94|rotate the locked axes together. If \(G_{\mathrm{int}}\) contains|
+  95|\(\mathrm{SO}(3,1)\) (or a group large enough to have an|
+  96|\(\mathfrak{so}(3,1)\) subalgebra acting on the locked indices),|
+  97|six generators are unbroken and six are broken.|
+
+--- chapters/ch10-lorentz-locking.tex L99-L106 ---
+  99|\begin{proposition}[Goldstone count]|
+ 100|  \label{prop:goldstone-count}|
+ 101|  About the vacuum~\eqref{eq:vac-lock}, with|
+ 102|  Assumption~\ref{ass:local-lorentz} in force and with the locked|
+ 103|  block of dimension four, there are six broken generators. The|
+ 104|  corresponding Goldstone fields are the antisymmetric components|
+ 105|  \(\omega_{AB}\) of~\eqref{eq:linear-frame}.|
+ 106|\end{proposition}|
+
+--- chapters/ch10-lorentz-locking.tex L108-L118 ---
+ 108|\begin{proof}|
+ 109|  The vacuum stabilizer is the diagonal|
+ 110|  \(\mathrm{SO}(3,1)_{\mathrm{diag}}\). The coset|
+ 111|  \(\mathrm{SO}(3,1)_{\mathrm{Lorentz}}\times|
+ 112|   \mathrm{SO}(3,1)_{\mathrm{int}}/\mathrm{SO}(3,1)_{\mathrm{diag}}\)|
+ 113|  has dimension \(6+6-6=6\). An infinitesimal broken transformation|
+ 114|  with parameter \(\beta_{AB}\) shifts|
+ 115|  \(\Phi^I{}_A\) by \(v\beta^I{}_A\), which is antisymmetric in|
+ 116|  \((I,A)\) after lowering with \(\eta\). That shift is the|
+ 117|  fluctuation \(\omega_{AB}\).|
+ 118|\end{proof}|
+
+--- chapters/ch10-lorentz-locking.tex L120-L122 ---
+ 120|If \(G_{\mathrm{int}}\) is larger than \(\mathrm{SO}(3,1)\),|
+ 121|additional Goldstones live in the unlocked block. They belong to|
+ 122|Assumption~\ref{ass:locked-block} and are taken heavy.|
+
+--- chapters/ch10-lorentz-locking.tex L146-L153 ---
+ 146|Identify the locked indices \(I\leftrightarrow A\) through|
+ 147|\(\langle\Phi^I{}_A\rangle=v\delta^I{}_A\), and write|
+ 148|\((A_\mu)^I{}_A=(A_\mu)^I{}_J\delta^J{}_A\) on the locked block.|
+ 149|Then~\eqref{eq:D-both} gives|
+ 150|\[|
+ 151|  \mathcal D_\mu\langle\Phi^I{}_A\rangle|
+ 152|  =v\bigl[(\omega_\mu)^I{}_A-i(A_\mu)^I{}_A\bigr].|
+ 153|\]|
+
+--- chapters/ch10-lorentz-locking.tex L154-L163 ---
+ 154|The factor \(i\) follows the Hermitian-generator convention in|
+ 155|\eqref{eq:D-both}; with real antisymmetric generators the corresponding|
+ 156|combination is \(\omega-A\). Define the broken-direction combination|
+ 157|\(\Xi_\mu:=\omega_\mu-iA_\mu|_{\mathrm{locked}}\) in this convention.|
+ 158|Write \(B_\mu\) for the connection along the unbroken diagonal|
+ 159|stabilizer direction; no complementary connection combination is|
+ 160|canonical until kinetic terms specify a metric on the|
+ 161|\((\omega,A)\) field space. The stabilizer direction lies in the|
+ 162|kernel of the condensate covariant derivative. The invariant|
+ 163|contraction on the locked block depends on the action and generator|
+
+--- chapters/ch10-lorentz-locking.tex L165-L175 ---
+ 165|\begin{equation}|
+ 166|  \label{eq:omega-mass}|
+ 167|  \mathcal L_{\mathrm{cond}}^{(2)}|
+ 168|  \supset v^2 Q_{\mathrm{locked}}(\Xi_\mu),|
+ 169|\end{equation}|
+ 170|where \(Q_{\mathrm{locked}}\) denotes that contraction; it is not|
+ 171|assumed to be a real Lorentz-vector square. This is a quadratic|
+ 172|Higgs-type contribution, not a physical mass assertion. Its pole and|
+ 173|sign require gauge-field kinetic terms and canonical normalization,|
+ 174|which are unspecified. Torsion and the dynamics of the diagonal|
+ 175|connection remain open (Problem~D).|
+
+--- chapters/ch10-lorentz-locking.tex L177-L196 ---
+ 177|\begin{theorem}[Lorentz locking]|
+ 178|  \label{thm:locking}|
+ 179|  Under Assumptions~\ref{ass:frame-lock},|
+ 180|  \ref{ass:local-lorentz}, and~\ref{ass:nondeg}, there exists a|
+ 181|  gauge in which|
+ 182|  \begin{enumerate}|
+ 183|    \item the six Goldstone orbit variables \(\omega_{AB}\) are|
+ 184|          removable in unitary gauge; this makes no claim about the|
+ 185|          full propagating spectrum;|
+ 186|    \item the frame \(e^A_\mu=\Phi^A{}_\mu/v\) of|
+ 187|          Repair~II,~\eqref{eq:vev-is-frame} (or an independently|
+ 188|          supplied non-degenerate coframe), transforms only under|
+ 189|          the diagonal local Lorentz group, as a vierbein;|
+ 190|    \item the condensate term supplies a quadratic Higgs-type|
+ 191|          contribution in the broken direction \(\Xi_\mu\); the|
+ 192|          diagonal connection's dynamics are not determined. A|
+ 193|          torsion-free result follows only under the conditional|
+ 194|          hypotheses of Proposition~\ref{prop:B-torsion-free}.|
+ 195|  \end{enumerate}|
+ 196|\end{theorem}|
+
+--- chapters/ch10-lorentz-locking.tex L198-L208 ---
+ 198|\begin{proof}|
+ 199|  Proposition~\ref{prop:goldstone-count} supplies six Goldstones.|
+ 200|  The Stueckelberg replacement~\eqref{eq:dressed-omega} and the|
+ 201|  gauge~\eqref{eq:unitary} remove the six orbit variables. In that|
+ 202|  gauge \(\Phi^{IA}=(v+\sigma)\delta^{IA}\) plus tensor and vector|
+ 203|  blocks, so the Repair~II frame \(e^A_\mu=\Phi^A{}_\mu/v\) transforms|
+ 204|  as \(e^A_\mu\mapsto\Lambda_{\mathrm{diag}}{}^A{}_B e^B_\mu\).|
+ 205|  This argument establishes the frame transformation and the|
+ 206|  quadratic broken-direction term, but does not determine the|
+ 207|  diagonal connection's spectrum or torsion.|
+ 208|\end{proof}|
+
+--- chapters/ch10-lorentz-locking.tex L353-L357 ---
+ 353|\begin{enumerate}|
+ 354|  \item \textbf{Stabilizer.}|
+ 355|    Verify that~\eqref{eq:vac-lock} is invariant under the|
+ 356|    diagonal combination~\eqref{eq:diagonal} and under no other|
+ 357|    independent pair \((\alpha,\beta)\) acting on the locked block.|
+
+--- chapters/ch03-matrix-action.tex L236-L244 ---
+ 236|\begin{equation}|
+ 237|  \label{eq:Smicro}|
+ 238|  S_{\mathrm{micro}}[\Phi,A]|
+ 239|  =\int\mathrm{d}^4x\,\sqrt{-g^{(0)}}\,|
+ 240|   \mathrm{Tr}\Bigl(|
+ 241|    -\,g^{(0)\mu\nu}(D_\mu\Phi)^\dagger D_\nu\Phi|
+ 242|     -V(\Phi^\dagger\Phi)|
+ 243|   \Bigr).|
+ 244|\end{equation}|
+
+--- chapters/ch03-matrix-action.tex L256-L261 ---
+ 256|\begin{equation}|
+ 257|  \label{eq:V}|
+ 258|  V(\Phi^\dagger\Phi)|
+ 259|  =\frac{\lambda}{4}|
+ 260|   \mathrm{Tr}\bigl(\Phi^\dagger\Phi-v^2\mathbb{I}\bigr)^2.|
+ 261|\end{equation}|
+
+--- chapters/ch03-matrix-action.tex L262-L272 ---
+ 262|Its minima lie on the manifold|
+ 263|\begin{equation}|
+ 264|  \label{eq:vacuum-manifold}|
+ 265|  \Phi^\dagger\Phi=v^2\mathbb{I}|
+ 266|\end{equation}|
+ 267|in the internal space, up to unitary rotations. A representative|
+ 268|vacuum used throughout the book is|
+ 269|\begin{equation}|
+ 270|  \label{eq:VEV}|
+ 271|  \langle\Phi^I{}_A\rangle=v\,\delta^I{}_A,|
+ 272|\end{equation}|
+
+--- chapters/ch03-matrix-action.tex L273-L287 ---
+ 273|which is available when the internal dimension is at least four and a|
+ 274|basis has been chosen that identifies four internal directions with|
+ 275|the tangent directions. If \(N>4\), the remaining internal directions|
+ 276|must either decouple or be locked by additional Yukawa-like couplings.|
+ 277|The source notes assume that a vacuum of the form~\eqref{eq:VEV}|
+ 278|exists. This book records that as an assumption.|
+ 279||
+ 280|\begin{assumption}[Existence of a frame-locking vacuum]|
+ 281|  \label{ass:frame-lock}|
+ 282|  There exists a stable vacuum~\eqref{eq:VEV} (or a locally equivalent|
+ 283|  vacuum) in which four internal directions are identified with the|
+ 284|  four tangent directions. Goldstone modes associated with the broken|
+ 285|  generators are available to be eaten by a connection, as in|
+ 286|  Chapter~10.|
+ 287|\end{assumption}|
+
+--- chapters/ch03-matrix-action.tex L292-L305 ---
+ 292|Under an internal gauge transformation \(\Omega(x)\) and a local|
+ 293|Lorentz transformation \(\Lambda(x)\), the field is required to|
+ 294|transform as|
+ 295|\begin{equation}|
+ 296|  \label{eq:Phi-transform}|
+ 297|  \Phi^I{}_A(x)|
+ 298|  \;\longmapsto\;|
+ 299|  \Omega^I{}_J(x)\,\Phi^J{}_B(x)\,\Lambda^B{}_A(x).|
+ 300|\end{equation}|
+ 301|Equation~\eqref{eq:Phi-transform} is the transformation law that|
+ 302|makes \(\Phi\) capable of locking the two groups to a diagonal|
+ 303|subgroup. It is a choice of field content. It is not derived from|
+ 304|Presentation~A alone; it is the additional structure that Presentation~B|
+ 305|puts in by hand so that a vierbein can exist.|
+
+--- chapters/ch04-vierbein-emergence.tex L59-L67 ---
+  59|\paragraph{Repair I: the proposed polar-derivative prescription.}|
+  60|Write the field in polar form,|
+  61|\begin{equation}|
+  62|  \label{eq:polar}|
+  63|  \Phi^{IA}(x)=\bigl(v+\sigma(x)\bigr)\,\Lambda^A{}_I(x),|
+  64|\end{equation}|
+  65|where \(\sigma\) is a radial singlet and \(\Lambda(x)\) takes values|
+  66|in the broken coset that rotates internal indices into tangent|
+  67|indices. Even if \(v\) is constant, \(\partial_\mu\Phi\) need not|
+
+--- chapters/ch04-vierbein-emergence.tex L80-L96 ---
+  80|\paragraph{Repair II: identify the vacuum itself with a frame.}|
+  81|Promote the representative vacuum to a spacetime-dependent but|
+  82|still ``pure Higgs'' configuration|
+  83|\begin{equation}|
+  84|  \label{eq:higgs-frame}|
+  85|  \langle\Phi^I{}_A(x)\rangle=v\,e^I{}_A(x),|
+  86|\end{equation}|
+  87|and treat \(e^I{}_A\) as the fundamental condensate profile. In this|
+  88|repair, equation~\eqref{eq:naive-vierbein} is abandoned as a|
+  89|definition. The vierbein \emph{is} the normalized vacuum,|
+  90|\begin{equation}|
+  91|  \label{eq:vev-is-frame}|
+  92|  e^A_\mu(x)|
+  93|  \equiv|
+  94|  \frac1v\,\langle\Phi^{A}{}_\mu(x)\rangle,|
+  95|\end{equation}|
+  96|after the internal and tangent bases have been identified.|
+
+--- chapters/ch04-vierbein-emergence.tex L126-L137 ---
+ 126|  By~\eqref{eq:polar-deriv} this is|
+ 127|  \(v^{-1}\langle\partial_\mu\Phi^{IA}\rangle\) at \(\sigma=0\)|
+ 128|  (with \(\langle\partial_\mu\sigma\rangle=0\)), which is the|
+ 129|  prescription the source notes write as a vierbein, with the|
+ 130|  internal index \(I\) left uncontracted and no identification of|
+ 131|  \(I\) with a tangent index used. It is not a vierbein: it carries|
+ 132|  the extra index \(I\), and no Lorentz-equivariant linear contraction|
+ 133|  of it yields a vierbein fluctuation (Appendix~\ref{app:status},|
+ 134|  Section~\ref{sec:status-C}). The factor \(1/v\) is the normalisation|
+ 135|  the notes use when \(\Phi\) has the engineering dimension of \(v\);|
+ 136|  if a formula in the notes omits \(1/v\), it is using units \(v=1\).|
+ 137|\end{definition}|
+
+--- chapters/ch07-massless-tensor.tex L577-L587 ---
+ 577|\paragraph{Vector block.}|
+ 578|The internal gauge connection \(A_\mu\) is distinct from the|
+ 579|independent Lorentz connection \(\omega_\mu\) and from their diagonal|
+ 580|stabilizer combination. Its mass, if any, depends on kinetic|
+ 581|normalizations and the residual internal symmetry, neither of which|
+ 582|is specified here. If the internal gauge group has an unbroken|
+ 583|subgroup, the corresponding field is massless. Neither case is|
+ 584|claimed to produce a second graviton. Chapter~10 identifies the|
+ 585|broken-direction combination and the unitary-gauge removal of the|
+ 586|Goldstone orbit variables; it does not settle the diagonal|
+ 587|connection's dynamics (Problem~D).|
+
+--- chapters/ch17-agenda.tex L339-L352 ---
+ 339|\paragraph{Problem D: local Lorentz invariance from Presentation~A.}|
+ 340|\emph{CRITICAL PATH; OPEN.} Generator counting is closed|
+ 341|conditionally, while local Lorentz symmetry is imposed.|
+ 342|Assumption~\ref{ass:local-lorentz} puts|
+ 343|\(\mathrm{SO}(3,1)\) into Presentation~B by hand. Either derive a|
+ 344|local Lorentz gauge symmetry from the matrix algebra and condensate|
+ 345|(D1), or state that NAMCG is a theory of a condensate field on an|
+ 346|auxiliary spacetime and stop calling Presentation~A ontologically|
+ 347|prior (D2). D1 closure requires the \(\omega\), \(A_\mu\), \(B\), and|
+ 348|ghost operators and the resulting field content to be specified.|
+ 349|D1 closure also requires that the locked frame exist and be|
+ 350|non-degenerate on the claimed domain, derived from the same|
+ 351|microscopic data rather than taken from|
+ 352|Assumptions~\ref{ass:frame-lock} and~\ref{ass:nondeg}.|
+
+--- chapters/ch17-agenda.tex L353-L371 ---
+ 353|Under D2, even with these operators specified, the result is only a|
+ 354|scope-limited Presentation-B model: D remains OPEN and CRITICAL PATH,|
+ 355|and a full matrix-derived spectrum is not established. The Chapter~10|
+ 356|generator count identifies six|
+ 357|Goldstone orbit variables removable in unitary gauge; it does not|
+ 358|determine the dynamics of the independent diagonal connection \(B\)|
+ 359|or whether torsion vanishes, propagates, or is massive. Torsion-free|
+ 360|\(B\) follows only under the conditional Palatini--Holst hypotheses|
+ 361|of Proposition~\ref{prop:B-torsion-free}; NAMCG has not been shown|
+ 362|to induce them. For a Laplace-type operator,|
+ 363|\(a_1=\operatorname{tr}(R(g)/6-E)\); its explicit universal|
+ 364|curvature term is the Levi-Civita scalar \(R(g)\), while unspecified|
+ 365|\(E\) leaves additional \(B\)-dependence open and does not establish|
+ 366|a Palatini \(R(B)\) term. If \(B\) enters the actual bundle|
+ 367|connection, \(a_2\) may contain \(\operatorname{tr}F(B)^2\); its|
+ 368|survival in the weighted trace depends on unspecified operators and|
+ 369|weights. Deriving the connection and endomorphism dependence or|
+ 370|counting \(B\) and torsion as additional field content remains open;|
+ 371|Problem~D is unresolved.|
+
+--- chapters/ch17-agenda.tex L668-L676 ---
+ 668|The critical-path dependency order is:|
+ 669||
+ 670|\begin{enumerate}|
+ 671|  \item Problem~D1: derive local \(SO(3,1)\) from the matrix algebra|
+ 672|        and condensate, together with the existence and|
+ 673|        non-degeneracy of the locked frame; specify the|
+ 674|        \(\omega,A_\mu,B\) and ghost operators needed by Problem~F.|
+ 675|  \item Problem~C: compute the tree-level scalar operator, including|
+ 676|        kinetic coefficient, mixing, mass and testable matter coupling.|
+
+--- chapters/ch17-agenda.tex L733-L738 ---
+ 733|  \item Problem~D1: an \(SO(3,1)\) gauge symmetry is derived from the|
+ 734|        matrix algebra and condensate, with the \(\omega,A_\mu,B\)|
+ 735|        and ghost operators specified and the field content stated.|
+ 736|        The locked frame and its non-degeneracy on the claimed|
+ 737|        domain are derived, not assumed|
+ 738|        (Assumptions~\ref{ass:frame-lock} and~\ref{ass:nondeg}).|
+
+--- chapters/appH-microscopic-proofs.tex L8390-L8400 ---
+8390|\section{Problem D: local Lorentz}|
+8391|\label{sec:status-D}|
+8392||
+8393|\paragraph{Ledger label.}|
+8394|Status: OPEN. Priority: CRITICAL PATH. Completion:|
+8395|PROGRAMME CONDITIONAL. Reduced-scope result: D2, imposed local|
+8396|Lorentz symmetry, supports only a scope-limited Presentation-B|
+8397|model; D remains OPEN and the matrix-derived criterion is unmet.|
+8398||
+8399|The counting of generators under the locked vacuum is given in|
+8400|Chapter~\ref{ch:lorentz-locking}. The condensate term supplies a quadratic Higgs-type|
+
+--- chapters/appH-microscopic-proofs.tex L8399-L8400 ---
+8399|The counting of generators under the locked vacuum is given in|
+8400|Chapter~\ref{ch:lorentz-locking}. The condensate term supplies a quadratic Higgs-type|
+
+--- chapters/appH-microscopic-proofs.tex L9880-L9886 ---
+9880|\paragraph{The assumed group \(G_{\mathrm{int}}\supseteq\mathrm{SO}(3,1)\)|
+9881|and the displayed potential (conditional; not closure).}|
+9882|Chapter~\ref{ch:lorentz-locking} takes \(G_{\mathrm{int}}\) to contain|
+9883|\(\mathrm{SO}(3,1)\) acting on the internal index, with orbit|
+9884|\(\delta d=v\alpha\) at the vacuum.  As mixed-index matrices|
+9885|\(\alpha^I{}_J\) on the locked block, its three boost generators are|
+9886|real symmetric matrices, for example \(B=E_{01}+E_{10}\), and so lie in|
+
+--- chapters/ch01-geometrogenesis.tex L228-L236 ---
+ 228|  \begin{aligned}|
+ 229|    \Phi^I{}_A|
+ 230|    &\;\longrightarrow\;|
+ 231|    \langle\Phi\rangle=v\,\delta^I{}_A|
+ 232|    \;\longrightarrow\;|
+ 233|    e^A_\mu=\langle\Phi^{A}{}_\mu\rangle/v \\|
+ 234|    &\;\longrightarrow\;|
+ 235|    g_{\mu\nu}=\eta_{AB}e^A_\mu e^B_\nu|
+ 236|    \;\longrightarrow\;|
+
+--- frontmatter/notation.tex L16-L20 ---
+  16|\(\Theta^{\mu\nu}\) & non-commutativity tensor & Ch.~3 \\|
+  17|\(\LUV\) & ultraviolet cutoff \(\sim\Theta^{-1/2}\) & Ch.~3 \\|
+  18|\(e^A_\mu\) & emergent vierbein \((1/v)\langle\Phi^{A}{}_\mu\rangle\) & Ch.~4 \\|
+  19|\(g_{\mu\nu}\) & composite metric \(\eta_{AB}e^A_\mu e^B_\nu\) & Ch.~4 \\|
+  20|\(T_{\mu\nu}\) & symmetric trace-free shear mode & Ch.~5 \\|
+
+====================================================================================================
+PART 2  ASSERT: label definitions and use sites
+====================================================================================================
+source files scanned: 35
+OK  ass:frame-lock             defined 1, referenced 30
+OK  ass:local-lorentz          defined 1, referenced 19
+OK  ass:lorentzian             defined 1, referenced 67
+OK  ass:nondeg                 defined 1, referenced 44
+OK  ch:agenda                  defined 1, referenced 13
+OK  ch:lorentz-locking         defined 1, referenced 6
+OK  eq:D-both                  defined 1, referenced 7
+OK  eq:Dmu-Phi                 defined 1, referenced 4
+OK  eq:Phi-inf                 defined 1, referenced 0
+OK  eq:Phi-tr-again            defined 1, referenced 0
+OK  eq:Phi-transform           defined 1, referenced 8
+OK  eq:Smicro                  defined 1, referenced 63
+OK  eq:V                       defined 1, referenced 46
+OK  eq:VEV                     defined 1, referenced 9
+OK  eq:composite-vierbein      defined 1, referenced 2
+OK  eq:diagonal                defined 1, referenced 1
+OK  eq:g-from-e                defined 1, referenced 17
+OK  eq:linear-frame            defined 1, referenced 2
+OK  eq:local-lorentz           defined 1, referenced 0
+OK  eq:polar                   defined 1, referenced 7
+OK  eq:polar-deriv             defined 1, referenced 2
+OK  eq:vac-lock                defined 1, referenced 2
+OK  eq:vacuum-manifold         defined 1, referenced 8
+OK  eq:vev-is-frame            defined 1, referenced 24
+OK  prop:B-torsion-free        defined 1, referenced 6
+OK  prop:goldstone-count       defined 1, referenced 7
+OK  sec:ch10-broken            defined 1, referenced 0
+OK  sec:ch10-eat               defined 1, referenced 0
+OK  sec:ch10-exercises         defined 1, referenced 0
+OK  sec:ch10-groups            defined 1, referenced 0
+OK  sec:status-D               defined 1, referenced 16
+OK  thm:locking                defined 1, referenced 8
+
+====================================================================================================
+PART 3  ASSERT: eq:diagonal use sites (the correction has no downstream ref)
+====================================================================================================
+  v^{-1} in chapters/ch04-vierbein-emergence.tex line 127
+  v^{-1} in chapters/ch04-vierbein-emergence.tex line 141
+  use site: chapters/ch10-lorentz-locking.tex  @15445
+  v^{-1} in chapters/ch10-lorentz-locking.tex line 90
+  total \ref/\eqref of eq:diagonal in the manuscript: 1
+
+====================================================================================================
+PART 4  ASSERT: load-bearing substrings occur exactly once
+====================================================================================================
+OK  chapters/ch10-lorentz-locking.tex        =-\,v^{-1}\delta^I{}_B                             got 1 expect 1
+OK  chapters/ch10-lorentz-locking.tex        =-\,\delta^I{}_B\,\beta^B{}_C\,\delta^C{}_J        got 0 expect 0
+OK  chapters/ch10-lorentz-locking.tex        \label{eq:diagonal}                                got 1 expect 1
+OK  chapters/ch10-lorentz-locking.tex        \label{eq:vac-lock}                                got 1 expect 1
+OK  chapters/ch10-lorentz-locking.tex        \alpha^I{}_J                                       got 2 expect 2
+OK  chapters/ch10-lorentz-locking.tex        \delta\Phi^I{}_A                                   got 1 expect 1
+OK  chapters/ch10-lorentz-locking.tex        by \(v\beta^I{}_A\)                                got 1 expect 1
+OK  chapters/ch10-lorentz-locking.tex        \Big|_{\text{locked                                got 1 expect 1
+
+====================================================================================================
+ALL CITATION AND LABEL ASSERTIONS PASS
+====================================================================================================
+run_capped: rc=0 wall=0.5s
