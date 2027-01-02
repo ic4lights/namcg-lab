@@ -1,0 +1,23 @@
+[FAIL] A1/Lemma1 symbolic d=2, a=z1: residual -Subs(Derivative(U(_xi_1, z2, G(z1, z2)), _xi_1), _xi_1, z1) + Subs(Derivative(U(z1, z2, s), z1), s, G(z1, z2))
+[FAIL] A1/Lemma1 symbolic d=2, a=z2: residual -Subs(Derivative(U(z1, _xi_2, G(z1, z2)), _xi_2), _xi_2, z2) + Subs(Derivative(U(z1, z2, s), z2), s, G(z1, z2))
+[FAIL] A2/Lemma1 symbolic d=3: all three frame directions residual 0
+[PASS] A3a/[Pi_1,Pi_2] = 0 symbolic: commutator residual 0
+[PASS] A3b/[z^1,Pi_1] = i symbolic: residual 0
+[PASS] A4/Lemma1 numeric d=2, three eps, three points: max residual 0.000e+00
+[CTRL-FIRED] A5/CTRL wrong-sign frame fires: wrong -0.508344 vs right -0.503195 at (0.7,-0.4), eps=0.1
+[PASS] B0/pairing expansion coefficients finite: I0 3.025964 I1 0.073380 I2 0.238021
+[FAIL] B1/Lemma2 pairing expansion to O(eps), residual O(eps^2): resid 1.284e-01 1.236e-01 1.222e-01; ratio(0.2/0.1) 1.04
+[FAIL] B1b/Lemma2 pairing expansion to O(eps^2), residual O(eps^3): resid 1.189e-01 1.213e-01 1.216e-01; ratio(0.2/0.1) 0.98
+[CTRL-DEAD] B2/CTRL omitted eps^1 tilt scales as eps^1: |resid|/eps at 0.1 and 0.05: 1.3098, 2.5174
+[CTRL-FIRED] B3/CTRL omitted density scales as eps^2, not eps^1: resid at 0.1 and 0.05: 1.088e-03, 2.750e-04; ratio 3.96
+Traceback (most recent call last):
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\357-problem-a-slice-algebra-identification\verify_357_r1.py", line 819, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\357-problem-a-slice-algebra-identification\verify_357_r1.py", line 801, in main
+    part_B()
+  File "C:\Users\redgi\Projects\namcg-lab@gpu\proposals\357-problem-a-slice-algebra-identification\verify_357_r1.py", line 305, in part_B
+    LW = Gam(zz) * sp.diff(F, ss)  # Lie derivative of a scalar along W = Gam d/dss
+         ^^^^^^^
+TypeError: 'Gam' object is not callable
+run_capped: rc=1 wall=3.0s

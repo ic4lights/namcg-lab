@@ -1,0 +1,68 @@
+[PASS] A1/Lemma1 symbolic d=2, polynomial generating family: 40 monomial-direction checks, max residual 0
+[PASS] A2/Lemma1 symbolic d=3, polynomial generating family: 105 monomial-direction checks, residual zero
+[PASS] A3a/[Pi_1,Pi_2] = 0 symbolic: commutator residual 0
+[PASS] A3b/[z^1,Pi_1] = i symbolic: residual 0
+[PASS] A4/Lemma1 numeric d=2, three eps, three points: max residual 0.000e+00
+[CTRL-FIRED] A5/CTRL wrong-sign frame fires: wrong -0.508344 vs right -0.503195 at (0.7,-0.4), eps=0.1
+[PASS] B0/pairing expansion coefficients finite: I0 3.025964 I1 0.073380 I2 0.238021
+[PASS] B1/Lemma2 pairing expansion to O(eps), residual O(eps^2): resid 9.428e-03 2.369e-03 5.937e-04; ratio(0.2/0.1) 3.98
+[PASS] B1b/Lemma2 pairing expansion to O(eps^2), residual O(eps^3): resid 9.261e-05 1.091e-05 1.325e-06; ratio(0.2/0.1) 8.49
+[CTRL-FIRED] B2/CTRL omitted eps^1 tilt: absolute residual scales as eps^1 (ratios -> 2): abs resid 0.0097 0.0043 0.0020; ratios 2.28 2.15; |resid|/eps at 0.025: 0.0793 (I1 = 0.0734)
+[CTRL-FIRED] B3/CTRL omitted density scales as eps^2, not eps^1: resid at 0.1 and 0.05: 1.088e-03, 2.750e-04; ratio 3.96
+[PASS] B4a/Lie derivative along W = Gam partial_s is a derivation on products: Leibniz residual 0
+[CTRL-FIRED] B4c/CTRL frame tilt != pairing tilt coefficient at a witness point: partial_z1 Gamma_1 = +0.0400 vs Gamma_1 = -0.0210 at (0.7,-0.4)
+[PASS] B5/Lemma2 eps^1 term = Lie derivative along the displacement field: diff 0.000e+00
+[PASS] C1/conjugated lift = plain lift + symmetrisation shift (symbolic): residual 0
+[PASS] C2a/plain lift bracket = -int u v partial_1 rho_eps (bilinear pairing): bracket -1.576813e-03 vs -P -1.576813e-03, rel 1.47e-09
+[PASS] C2b/conjugated lift exactly skew (bracket 0 to grid precision): bracket -2.312e-12 vs bare defect 1.577e-03
+[CTRL-FIRED] C3/CTRL wrong-sign shift fires: bracket x2 of the bare bracket: wrong -3.153625e-03 vs -2P -3.153625e-03, diff 2.31e-12
+[PASS] C4/rho_eps expansion to O(eps^3), residual O(eps^4) (appH L4104-4106): resid 1.620e-05 1.013e-06 6.332e-08; ratio 16.0
+[CTRL-FIRED] C4b/CTRL dropping the eps^3 term fires (residual O(eps^3): ratio ~8, not ~16): ratio 12.33
+[PASS] D1/same slice (graph) restriction, Hadamard form exact: max restriction difference 0.000e+00
+[PASS] D2/different normal-derivative datum at Pi: max |d_s U_2 - d_s U_1| at s=0: 0.2994 (eps=0.2)
+[PASS] D3/recorded first-order tilt differs at O(eps) (scales as eps^1, nonzero): tilt diff 1.743e-02 9.073e-03 4.625e-03; ratios 1.92 1.96
+[PASS] D3b/leading term matches 0.6 eps int Gamma_1 u^2 Psi(z,0) at eps=0.05: tilt diff 4.625e-03 vs leading prediction 4.712e-03, rel 0.019
+[CTRL-FIRED] D4/CTRL Psi(z,0)=0: tilt difference only O(eps^2), ratio ~4: tilt diff 4.432e-04 1.099e-04; ratio 4.03
+[PASS] D5/frame action identical for both extensions (slice-intrinsic blindness): max |T_1 U_2 - T_1 U_1| on the slice: 1.110e-16
+[PASS] E1a/recursion: (y*-Gamma_1)/eps^2 -> H_2 = (g d_s g - h)|_Pi, deviation O(eps): dev 6.364e-03 3.333e-03 1.707e-03 8.642e-04; ratios 1.91 1.95
+[PASS] E1b/recursion: (y*-Gamma_2)/eps^3 -> -0.05 z, deviation O(eps): dev 3.182e-03 1.667e-03 8.537e-04 4.321e-04; ratios 1.91 1.95
+[PASS] E1c/two-scale identity exact on the linear witness (appH L4062-4065): max residual 4.337e-18
+[PASS] E1d/first undetermined coefficient rho_2 = -0.1 z != 0 (appH L4059): rho_2 = -0.0700 at z=0.7
+[PASS] E2a/dressed-cut region sigma_eps^{-1}(R) = recorded R_eps + O(eps^2): sym-diff areas 1.7800e-02 4.2250e-03 1.0250e-03; ratio 4.21
+[PASS] E2b/relabelled region differs from constant-block region at O(eps) (relabeling load-bearing): sym-diff areas 0.6087 0.3046 0.1523; ratio 2.00
+[PASS] E3/defect datum -n_k not proportional to transport datum -(v_1.n) (witness): ratio -n_1/-(v_1.n) spread 12.9353 over 13 angles; v_1=(0.3,0.7)
+[PASS] F1/347 caveat fragment unique: count 1 in appH
+[PASS] F2/insertion anchor (348 paragraph opening) unique: count 1 in appH
+[PASS] F3/347 reconciliation phrase unique: count 1 in appH
+[PASS] F4/325 recorded paragraph heading unique: count 1 in appH
+[PASS] F5/recorded item (iii) phrase unique: count 1 in appH
+[PASS] F6/325 first-order height phrase unique: count 1 in appH
+[PASS] F7/345 recursion phrase unique: count 1 in appH
+[PASS] F8/Missing-step sub-problem 1 phrase unique: count 1 in appH
+[PASS] F9/348 closer opening unique: count 1 in appH
+[PASS] F10/348 closer self-identification unique: count 1 in appH
+[PASS] F11/350 own closer unique: count 1 in appH
+[PASS] F12/349 class phrase unique: count 1 in appH
+[PASS] F13/345 rho expansion phrase unique: count 1 in appH
+[PASS] F14/347 log rho expansion phrase unique: count 1 in appH
+[PASS] F15/347 defect-not-transport phrase unique: count 1 in appH
+[CTRL-FIRED] F16/CTRL absent string 'is established' variant absent: count 0
+[CTRL-FIRED] F17/CTRL absent phrase absent: count 0
+[PASS] F18/ch06 gap sentence unique: count 1 in ch06
+[PASS] F19a/325 scope note: not absorbable: count 1 in 325 proposal
+[PASS] F19b/325 scope note: kinematic CCR momenta: count 1 in 325 proposal
+[PASS] F19c/325 E2a recorded ratio: count 1 in 325 proposal
+[PASS] F19d/325 E2c recorded: count 1 in 325 proposal
+[PASS] F19e/325 scope note opening: count 1 in 325 proposal
+[PASS] F20/347 payload Q_X exactly twice, both non-mathematical: count 2; lines: and the state kernel \(Q_X\) of the paragraph above. Four sy || resolvent-series convergence of the state kernel \(Q_X\); th
+[PASS] F21/artefact order 348-body < 350 < 350-closer < 348-orphan-closer < 349: lines: 348=4366 350=4485 350c=4571 orphan=4586 349=4601
+[PASS] F22/350 generator anchor pinned (mechanism of the artefact): anchor count 1, comment count 1
+[PASS] F23/label def:rhoD defined exactly once: count 1
+[PASS] F23/label sec:status-A defined exactly once: count 1
+[PASS] F23/label ass:dictionary defined exactly once: count 1
+[PASS] F23/label sec:ch17-done defined exactly once: count 1
+[CTRL-FIRED] F24/CTRL absent label absent: count 0
+[FAIL] G0/proposal-r1.md exists: file not found
+--- summary: 65 checks, 1 failures, 10 control sites ---
+RESULT: FAILURES PRESENT
+run_capped: rc=1 wall=3.3s

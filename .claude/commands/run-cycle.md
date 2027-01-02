@@ -159,6 +159,17 @@ commit and every merge. Wherever this file says "the branch", read "the branch c
    switch to a different critical-path target instead of stopping. After three in a row, write the digest and stop
    quietly. Also stop on a build failure that cannot be reverted cleanly, or on an external limit such as a rate
    limit or session end. In those cases leave the branch clean and the digest current.
+
+   **Deep mode for critical-path targets (author directive, 2027-01-02).** `stalled_in_a_row` counts runs, not
+   problems, so a problem that has absorbed many attempts without closure reads as unstalled and the loop keeps
+   paying it. Keep a second counter, `attempts_on_problem`, read from the pathfinder frontier and the ledger
+   before target choice. When the target is a critical-path problem with `attempts_on_problem >= 5`, run it in
+   deep mode: no item cap; rounds extend while the latest review reads `PROGRESS: improving`; and the target does
+   not change until either the target theorem is proved or a no-go is established **at the level of the target
+   theorem**, not at the level of a sub-lemma. A result that improves a sub-lemma the target theorem does not use
+   is not progress on the target and does not reset the counter. Deep mode exists because a decomposition that
+   keeps subdividing produces improving sub-results and zero closures, and the per-run stall counter cannot see
+   that.
 6. **Bookkeeping.** Write proposals, reviews and ledger entries into the working tree after each item, so that
    progress survives interruptions. Do not commit them — the author commits everything.
 
@@ -206,6 +217,17 @@ a derivation aid - to inform the choice. Prefer a consequential unresolved step 
 advances the stated scope. Do not create multiple small items merely to use the budget, combine unrelated targets
 only to reduce PR count, or repeat a route recorded as REJECTED/stalled in the ledger. `--items` defaults to one
 accepted proposal package per run; increase it only when the author requests multiple packages.
+
+   **Target theorem and obstruction classification (author directive, 2027-01-02).** Before dispatching on any
+   critical-path target, extract from the problem-ledger appendix the single statement whose proof would close
+   that target's missing step, with a `src` for every clause, and put it in the dispatch brief. The proposal must
+   then either prove that statement or name the single line that fails; an improvement to an adjacent sub-lemma
+   does not answer the dispatch. The brief must also carry the obstruction classification for that target: for
+   each recorded obstruction, whether it is a missing ingredient, a circularity, a scope restriction, a genuine
+   no-go, or undetermined from the sources, with its hypothesis class in the source words. The non-no-go classes
+   have different fixes and must not be dispatched as though they were the same. An "absence over the integrated
+   corpus" is not a no-go and must be reported as such.
+
 When the package targets the NAMCG core itself - a definition, assumption, scope statement, or a redaction/negation
 of a core aspect - task `fundamentality` instead of `researcher`. Its packages carry the `STRUCTURAL - author only`
 flag and trigger the rule 3(c) full scan: review them, but do not integrate one until the author has approved that

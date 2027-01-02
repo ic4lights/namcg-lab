@@ -1,0 +1,32 @@
+PRE   2facdcda4aeea6198a92bbae25f39228d3232d27 1886101 B (pin verified)
+PAYLOAD tail: b'CRITICAL PATH for the\r\nmatrix-derived label, and its completion PROGRAMME CONDITIONAL.\r\n\r\n'
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+PRE   sha1 2facdcda4aeea6198a92bbae25f39228d3232d27  1886101 B
+INS   sha1 dc041e7cdfcb20f08a63d934d1291fe1305d65eb  7273 B  CRLF=114
+POST  sha1 eb92890702be1deb4e7a3170e629b70ab2bb2e88  1893374 B
+anchor PRE line 4366, POST line 4480
+payload POST lines 4366-4479
+wrote proposals\357-problem-a-slice-algebra-identification\splice_report_357_r1.txt and proposals\357-problem-a-slice-algebra-identification\appH-spliced-357-r1.tex
+run_capped: rc=0 wall=0.2s
