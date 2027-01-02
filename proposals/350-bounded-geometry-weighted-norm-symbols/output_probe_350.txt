@@ -1,0 +1,11 @@
+== affine (control)
+   deg_y sig = 0  deg_k sig = 2
+   D has I?  False    Q has I? False
+   deg_y Q = -1  deg_k Q = -1
+   D == 0 ? True
+== quadratic
+   deg_y sig = 2  deg_k sig = 2
+   D has I?  True    Q has I? False
+   deg_y Q = 1  deg_k Q = 1
+   D == 0 ? False
+run_capped: rc=0 wall=12.8s

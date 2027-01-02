@@ -1,0 +1,85 @@
+
+==============================================================================
+A  Conventions and controls: re-deriving the ACCEPTED 350 results 1-3
+==============================================================================
+  PASS  A0 theta_0^2 = -1 for the corpus witness, so theta_0^{-1} = -theta_0
+  PASS  A0b K_w = theta_0^T w theta_0 symmetric, L(k) = k^T K_w k of total degree 2 in k, positive definite -- weight set pack 1/2,1,3/2,2
+  PASS  A0b K_w = theta_0^T w theta_0 symmetric, L(k) = k^T K_w k of total degree 2 in k, positive definite -- weight set off-default 5/3,2,11/4,2/3
+  PASS  A0b K_w = theta_0^T w theta_0 symmetric, L(k) = k^T K_w k of total degree 2 in k, positive definite -- weight set off-default 1,2,3,4
+  CTRL-OK CTRL-A1 fired: the multiplier residual is the ZERO matrix AND det(1+eps Da(y)) is NONCONSTANT in y, so A1/A2 are identities about a genuinely y-dependent Jacobian and not identities between constants
+  PASS  A1 residual M_eps - (K_w + eps M_1 + eps^2 M_2) is EXACTLY zero, symbolic eps, off-default w, generic mixed dressing  [350 result 2, re-derived]
+  PASS  A2 residual det M_eps - det(theta_0)^2 det(w) det(1+eps Da)^2 is EXACTLY zero, symbolic eps, off-default w  [350 result 3, re-derived]
+  CTRL-OK CTRL-A3 fired: the remainder Q is NONZERO with deg_k Q = deg_y Q = 1 on the generic mixed dressing, reproducing 350's record on a general quadratic dressing, so A3 is a real statement and not a vacuous 0 = 0  | deg_k Q = 1, deg_y Q = 1
+  PASS  A3 sigma_{P_X}(y,k) = k^T M_eps(y) k + i Q(y,k) with Q real-coefficient, deg_k Q <= 1, deg_y Q <= 1, and the real part of the residual identically zero  [350 results 1-2, re-derived at off-default w]  | deg_k Q = 1, deg_y Q = 1
+  CTRL-OK CTRL-A4 fired: the affine control dressing W3 has CONSTANT but NONZERO Jacobian while the generic dressing WD has a NONCONSTANT one, so `Q = 0` below is a statement about the subclass and not about a trivial operator
+  PASS  A4 on the affine subclass the remainder Q vanishes IDENTICALLY, reproducing the exactness of the plane-wave reduction at appH L4407-4409
+  CTRL-OK CTRL-A5 fired: the corpus witness W1 is a GENUINE quadratic dressing with a NONCONSTANT Jacobian, so `Q = 0` on it is a real fact about that witness and not a collapse to the affine subclass
+  PASS  A5 on the corpus's own recorded quadratic witness a^0 = -2 y_0^2, a^l = y_l (appH L4523-4527) the subprincipal remainder Q vanishes IDENTICALLY, while on the generic mixed dressing WD it does not: the recorded hyperplane witness is a PURE-PRINCIPAL-SYMBOL witness.  A scope fact about the witness, not a new theorem  | Q(W1) identically zero; Q(WD) nonzero of bidegree (1,1)
+
+==============================================================================
+B  The exact re-graded decomposition family  (NEW)
+==============================================================================
+  PASS  B1 the symbol of (P_X - F_t) is EXACTLY (1-t) eps^2 k^T M_2(y) k + i Q for every t, with no composition remainder, by linearity of the symbol map; residual identically zero at off-default w, generic dressing, symbolic eps and t
+  CTRL-OK CTRL-B1 fired: at t = 0, i.e. the corpus decomposition with P_0 as free part, the pointwise ratio GROWS without bound along y_0 for both sampled eps, reproducing the recorded obstruction at appH L4466-4472 rather than contradicting it  | eps=1/4: ['1.091', '1.272', '2.948', '28.98', '294.7'] ; eps=-3/5: ['6.385', '3.35', '9.017', '71.9', '709.7']
+  CTRL-OK CTRL-B2 fired: the eps-dependence really does cancel, so the limit is (1-t)/t and NEITHER (1-t)/t^2 nor (1-t)/(t eps^2); the first wrong limit reports the golden-ratio threshold 0.618..., the second an eps-dependent one, and both are excluded here
+  PASS  B2 for every t != 0 the pointwise ratio tends to the FINITE limit (1-t)/t as y_0 -> infinity, INDEPENDENT of eps: on the re-graded family Lemma C's unbounded-symbol mechanism does NOT fire at infinity, so avenue 3's first branch is not blocked at the level of the asymptotic symbol ratio  | |rho|(y_0=1000) vs |(1-t)/t|: [(1.0, '0.005896', '0'), (0.5, '0.9933', '1'), (-0.6666666666666666, '2.513', '2.5'), (1.4, '0.2851', '0.2857')]
+  PASS  B3 the asymptotic Neumann condition |(1-t)/t| < 1 holds EXACTLY for t > 1/2 and for no t <= 1/2, and is INDEPENDENT of eps: on the re-graded family the symbol-level Neumann condition at infinity is met once the free part has absorbed more than half of the eps^2 M_2 term.  At the other end of the admissible range, t = 1, the free part IS the full principal symbol k^T M_eps k of P_X, whose reciprocal is the object the state clause needs, so the endpoint of the range is the circular one  | threshold = 1/2; (t, |limit|<1, t>1/2): [(-2.0, False, False), (-0.5, False, False), (0.25, False, False), (0.5, False, False), (0.75, True, True), (1.0, True, True), (2.0, True, True), (1.4, True, True)]
+  PASS  B3b MEASUREMENT (one ray, one sample point, one witness: NOT a theorem about the full symbol and not a no-go).  The asymptotic limit is NOT the supremum over the sampled ray: in every sampled (eps, t) row the sup strictly exceeds the limit, and at t = 1, where the limit is 0 and the asymptotic Neumann condition holds with the largest margin, the sup already EXCEEDS 1.  So B3's asymptotic condition does not by itself yield a pointwise Neumann condition, and a Neumann series cannot be read off the limit alone  | (eps, t, max|rho|, y_0 at max, |rho|(y_0=1000), |limit|): [(0.25, 1.0, '1.103', 1, '0.005896', '0'), (0.25, 0.5, '1.18', 1, '0.9933', '1'), (0.25, -0.6666666666666666, '6.813', 10, '2.513', '2.5'), (0.25, 1.4, '1.063', 0, '0.2851', '0.2857'), (-0.6, 1.0, '5.279', 0, '0.005908', '0'), (-0.6, 0.5, '5.779', 0, '1.003', '1'), (-0.6, -0.6666666666666666, '7.425', 0, '2.495', '2.5'), (-0.6, 1.4, '4.938', 0, '0.286', '0.2857')]
+  PASS  B4 det(1 + t eps Da(y)) on the corpus witness factors as (1 - 4 t eps y_0)(1 + t eps)^3 and therefore VANISHES on the hyperplane y_0 = 1/(4 t eps) for EVERY t != 0; M_t is symmetric for every t and det M_t = det(theta_0)^2 det(w) det(1 + t eps Da)^2 for every t, so on that hyperplane the principal symbol k^T M_t(y) k of the re-graded free part F_t DEGENERATES for some k != 0.  Re-grading RELOCATES the determinant zero to y_0 = 1/(4 t eps) and never removes it, and t = 1 is the corpus condition alone  | det = (eps*t + 1)**3*(-4*eps*t*y0 + 1) ; M_t symmetric: True ; det identity: True
+
+==============================================================================
+C  The free-part dichotomy  (NEW)
+==============================================================================
+  CTRL-OK CTRL-C1 fired: 1/L(k) is genuinely y-INDEPENDENT while the test symbol k^T M_1(y) k is genuinely y-DEPENDENT, so the correction argument is about a real mixed pair and not about two constants
+  CTRL-OK CTRL-C0 fired: on the mixed phase-space pair (k^T M_1(y) k, 1/L(k)) the Y-only product and the phase-space product DIFFER, and only the phase-space product has a nonzero first correction when the y-DEPENDENT factor sits on the left
+  PASS  C1 for a y-independent symbol f every Moyal correction to f star g carries a y-derivative of f and therefore vanishes EXACTLY: the composition symbol of F^{-1}V is the pointwise quotient sigma/f with no remainder, for every y-independent f and not only for f = L.  The REVERSED order, y-dependent factor on the left, does NOT vanish, so the vanishing is caused by y-independence and not by an insensitive test  | forward correction has 0 ops, reversed has 452
+  PASS  C2 weight set off-default 5/3,2,11/4,2/3, free symbol f = L(k) = k^T K_w k: the y-dependent part of sigma_{P_X} divided by f is a polynomial of degree 2 in y that GROWS in |y| at fixed k != 0, so no y-independent f removes it and Lemma C's conclusion re-derives for this f  | values at y_0 = 0,1,10,100,1000: ['0.1924', '0.8241', '17.72', '1296', '1.25e+05']
+  PASS  C2 weight set off-default 5/3,2,11/4,2/3, free symbol f = k^T diag(w) k: the y-dependent part of sigma_{P_X} divided by f is a polynomial of degree 2 in y that GROWS in |y| at fixed k != 0, so no y-independent f removes it and Lemma C's conclusion re-derives for this f  | values at y_0 = 0,1,10,100,1000: ['0.08234', '0.3527', '7.583', '554.8', '5.351e+04']
+  PASS  C2 weight set off-default 5/3,2,11/4,2/3, free symbol f = k^T (diag(w)+1) k: the y-dependent part of sigma_{P_X} divided by f is a polynomial of degree 2 in y that GROWS in |y| at fixed k != 0, so no y-independent f removes it and Lemma C's conclusion re-derives for this f  | values at y_0 = 0,1,10,100,1000: ['0.05839', '0.2501', '5.377', '393.4', '3.795e+04']
+  PASS  C2 weight set off-default 1,2,3,4, free symbol f = L(k) = k^T K_w k: the y-dependent part of sigma_{P_X} divided by f is a polynomial of degree 2 in y that GROWS in |y| at fixed k != 0, so no y-independent f removes it and Lemma C's conclusion re-derives for this f  | values at y_0 = 0,1,10,100,1000: ['0.05945', '0.234', '4.934', '361.7', '3.491e+04']
+  PASS  C2 weight set off-default 1,2,3,4, free symbol f = k^T diag(w) k: the y-dependent part of sigma_{P_X} divided by f is a polynomial of degree 2 in y that GROWS in |y| at fixed k != 0, so no y-independent f removes it and Lemma C's conclusion re-derives for this f  | values at y_0 = 0,1,10,100,1000: ['0.07743', '0.3047', '6.426', '471.2', '4.547e+04']
+  PASS  C2 weight set off-default 1,2,3,4, free symbol f = k^T (diag(w)+1) k: the y-dependent part of sigma_{P_X} divided by f is a polynomial of degree 2 in y that GROWS in |y| at fixed k != 0, so no y-independent f removes it and Lemma C's conclusion re-derives for this f  | values at y_0 = 0,1,10,100,1000: ['0.05588', '0.2199', '4.637', '340', '3.281e+04']
+  PASS  C3 the degenerate member F = P_X, V = 0 makes the Neumann series equal P_X^{-1} exactly: the resolvent is then an INPUT to the construction, not an output, so `treat the full P_X as the free part` is a supplied input under hard rule 3 and carries no derivation
+
+==============================================================================
+D  The surviving branch: exact truncation of the Moyal inversion  (NEW)
+==============================================================================
+  PASS  D1 WD generic mixed: deg_y sigma_{P_X} = 2 <= 2 and every third y-derivative vanishes EXACTLY, so sigma_{P_X} star g truncates at n = 2 for any g
+  PASS  D1 W1 corpus witness: deg_y sigma_{P_X} = 2 <= 2 and every third y-derivative vanishes EXACTLY, so sigma_{P_X} star g truncates at n = 2 for any g
+  PASS  D1 W3 affine control: deg_y sigma_{P_X} = 0 <= 2 and every third y-derivative vanishes EXACTLY, so sigma_{P_X} star g truncates at n = 2 for any g
+  PASS  D2 W1 corpus witness: the parametrix remainder R = sigma_{P_X} star (1/sigma_{P_X}) - 1 is NONZERO, with |R| = 0.0435968 at the sample point (y = k = 1/3 or 1/2 in all four slots, eps = 1/4).  By D1 the Moyal product TRUNCATES at n = 2 exactly, so this R is an exact remainder and not a truncated asymptotic one: Op^w(1/sigma_{P_X}) multiplies sigma_{P_X} to 1 + R with no error of higher order, hence an exact left parametrix and NOT an inverse  | R1 nonzero: True ; |R1| at the point: 0.0388601
+  PASS  D2 W3 affine control: the parametrix remainder R = sigma_{P_X} star (1/sigma_{P_X}) - 1 is identically zero, with |R| = 0 at the sample point (y = k = 1/3 or 1/2 in all four slots, eps = 1/4).  By D1 the Moyal product TRUNCATES at n = 2 exactly, so this R is an exact remainder and not a truncated asymptotic one: Op^w(1/sigma_{P_X}) multiplies sigma_{P_X} to 1 + R with no error of higher order  | R1 nonzero: False ; |R1| at the point: 0
+  CTRL-OK CTRL-D0 fired: the affine control gives an EXACT inverse (R = 0) while the quadratic corpus witness gives a NONZERO remainder, so D2 separates the two subclasses rather than measuring a property of the machinery
+  PASS  D3 on the corpus witness the remainder has denominator of y-degree 10 and k-degree 10 with numerator of y-degree 9, so R is NOT a polynomial in y and some third y-derivative of R is nonzero: the iterated parametrix q_0 star sum_n (-R)^n does not truncate at any finite n.  This is the positive-aimed data for the missing step `convergence of the epsilon recursion beyond the affine subclass`: the parametrix route converts the relative-bound hypothesis into an explicit rational remainder whose iterative inversion is the same convergence question, relocated  | deg(num, den) in y = (9, 10), in k = (9, 10)
+
+==============================================================================
+SCOPE STATEMENTS (not checks; they assert nothing and verify nothing)
+==============================================================================
+  S1  The scalar reduction with the label index frozen is a hypothesis of
+      this pack, as in 348/349/350, and appears in no integrated text.
+  S2  The composition mechanism of C1 is the corpus's own recorded
+      reason at appH L4466-4468 generalized along its single hypothesis;
+      the composition-symbol gap at appH L4464-4468, recorded by the 349
+      review as `mitigated, not closed`, is NOT consumed and NOT closed.
+  S3  The ratio of group B is a POINTWISE symbol ratio, not an operator
+      norm.  No operator-norm claim is made in either direction from it.
+  S4  Nothing here asserts convergence of any series, invertibility of
+      P_X as an operator, or the state clause beyond the affine subclass.
+  S5  DROPPED RUN, DISCLOSED.  sp.cancel(R) on the GENERIC MIXED dressing
+      WD did not terminate: capped at 280 s, rc=124, tree killed, on
+        python -I scripts/run_capped.py --timeout 280 -- python -I -u <probe>
+      The corpus-witness remainder was therefore used for D2/D3 and the
+      denominator obtained with together+fraction (0.33 s), not cancel.
+      Group D is computed on the corpus witness W1 and the affine
+      control W3; on WD only D1 (the degree statement) is run.
+  S6  D3 shows the iterated parametrix does not TRUNCATE.  It does not
+      show that the iterated series diverges, nor that it converges:
+      no convergence claim of any kind is made in either direction.
+
+==============================================================================
+SUMMARY
+==============================================================================
+checks: 37   failures: 0
+elapsed : 54.4s
+VERIFY_351_R1 PASS
+run_capped: rc=0 wall=55.1s

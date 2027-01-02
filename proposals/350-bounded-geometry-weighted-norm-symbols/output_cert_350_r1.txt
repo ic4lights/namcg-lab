@@ -1,0 +1,42 @@
+MODE post (spliced)
+scratch C:\Users\redgi\AppData\Local\Temp\namcg350cert\src
+replaced chapters\appH-microscopic-proofs.tex: 1880287 B -> 1885536 B
+sequence pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations 0, undefined references 0, multiply defined 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt, list []
+  LOG[1209] Underfull \hbox (badness 4108) in paragraph at lines 351--355
+        ctx: []|$\OML/lmm/m/it/10.95 A[]$\T1/lmr/m/n/10.95 (+20) : four com-po-nents, omit-t
+        ctx: ed from the low-energy
+        ctx: []
+  LOG[1297] Underfull \hbox (badness 10000) in paragraph at lines 342--342
+        ctx: []|\T1/lmr/m/n/10.95 (+20) truncated $\OML/lmm/m/it/10.95 R$\T1/lmr/m/n/10.95 (
+        ctx: +20) -
+        ctx: []
+  LOG[1303] Underfull \hbox (badness 10000) in paragraph at lines 346--346
+        ctx: []|\T1/lmr/m/n/10.95 (+20) pure curvature-
+        ctx: []
+  LOG[1455] Underfull \hbox (badness 1043) in paragraph at lines 109--111
+        ctx: []|\T1/lmr/m/n/10 (+20) working lab-o-ra-tory law $\OT1/lmr/bx/n/10 (+20) F[] \
+        ctx: OMS/lmsy/m/n/10 /
+        ctx: []
+  LOG[1875] Overfull \hbox (0.24516pt too wide) detected at line 3205
+        ctx: \OT1/lmr/m/n/10.95 	[] = [] []\OML/lmm/m/it/10.95 ;  \OT1/lmr/m/n/10.95 	[] = [
+        ctx: ] [] + [] + []\OML/lmm/m/it/10.95 ;
+        ctx: []
+  LOG[2309] Underfull \hbox (badness 2005) in paragraph at lines 11304--11315
+        ctx: []\T1/lmr/bx/n/10.95 (+20) Bounded ob-struc-tion: an-a-lytic source de-pen-den
+        ctx: ce re-pro-duces the
+        ctx: []
+  LOG[2318] Underfull \hbox (badness 4132) in paragraph at lines 11892--11893
+        ctx: []\T1/lmr/bx/n/10.95 (+20) Realization of the spectral-positivity hy-pothe-ses
+        ctx: in ho-mo-ge-neous
+        ctx: []
+Output written: Output written on namcg-book7.pdf (734 pages, 5073834 bytes)
+probe 'The degree-two dressing class: principal symbol, poi': 1
+probe 'completion PROGRAMME CONDITIONAL.': 11
+probe 'rules out for every weight whose translation action ': 1
+probe 'These are statements within the affine dressing subc': 1
+scratch removed: True
+CERT350 POST PASS
+The payload's own verdict is the DIFFERENCE against the baseline: it adds no Overfull hbox above 2.0pt iff the >2.0pt list printed above equals the baseline's.
+run_capped: rc=0 wall=20.3s

@@ -1,0 +1,10 @@
+MODE baseline (PRE bytes, no replacement)
+scratch C:\Users\redgi\AppData\Local\Temp\namcg350cert\src
+PRE bytes kept: 1880287 B
+sequence pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations 0, undefined references 0, multiply defined 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt, list []
+Output written: Output written on namcg-book7.pdf (732 pages, 5065020 bytes)
+scratch removed: True
+CERT350 BASELINE PASS
+run_capped: rc=0 wall=20.3s

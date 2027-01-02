@@ -1,0 +1,36 @@
+PRE 09101be1b23e84a3 1880287 B 11912 CRLF
+payload source 5245 B -> CRLF payload 5249 B, 101 lines
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED start
+CTRL-FIRED closer
+CTRL-FIRED closer-count
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+kept-sentence uniqueness: 4/4 exactly once in PRE
+POST 5e68dd9d80bbf9fb 1885536 B 12013 CRLF  delta +5249 B, +101 CRLF lines
+wrote C:\Users\redgi\Projects\namcg-lab@gpu\proposals\350-bounded-geometry-weighted-norm-symbols\appH-spliced-r1.tex (1885536 B)
+escape survival: identical backslash-command multiset (31 distinct commands)
+PRE   sha1 09101be1b23e84a354baa252f0316096b93979b5  1880287 B
+INS   sha1 2870cda4dc220565201c7300d5fd6680f39369f0  5249 B  CRLF=101
+POST  sha1 5e68dd9d80bbf9fbd7120147bc2b0f86c6f0af56  1885536 B
+anchor PRE line 4477, POST line 4578
+payload POST lines 4477-4577
+GEN_350_R1 OK
+run_capped: rc=0 wall=0.2s

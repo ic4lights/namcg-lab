@@ -1,0 +1,152 @@
+
+==============================================================================
+A  Machinery validation: the affine subclass against the corpus records
+==============================================================================
+  PASS  A0 theta_0^2 = -1 for the corpus witness, so theta_0^{-1} = -theta_0 and A = theta_0^{-1}a is well posed (348 review-r2 E2/E4 warning)
+  PASS  A0b K_w = theta_0^T w theta_0 is symmetric and L(k) = k^T K_w k has total degree 2 in k, the corpus record at appH L4211-4214
+  PASS  A1.0 affine witness 0: sigma_{P_0} = L(k) = k^T K_w k, y-independent (appH L4397, L4211-4214), residual exactly 0
+        deg_y sigma_P0 = 0
+  PASS  A2.0 affine witness 0: sigma_{P_1} = 2(theta_0 k)^T w Da theta_0 k (appH L4398), residual exactly 0
+        deg_y sigma_P1 = 0
+  PASS  A3.0 affine witness 0: sigma_{P_2} = (Da theta_0 k)^T w (Da theta_0 k) (appH L4399), residual exactly 0
+        deg_y sigma_P2 = 0
+  PASS  A4.0 affine witness 0: sigma_{P_X} = k^T M_eps k with M_eps = K_w + eps M_1 + eps^2 M_2 and M_1, M_2 the corpus forms at appH L4392-4395 with Da CONSTANT; the symbol residual is identically zero, which is why the plane-wave reduction works there
+  PASS  A1.1 affine witness 1: sigma_{P_0} = L(k) = k^T K_w k, y-independent (appH L4397, L4211-4214), residual exactly 0
+        deg_y sigma_P0 = 0
+  PASS  A2.1 affine witness 1: sigma_{P_1} = 2(theta_0 k)^T w Da theta_0 k (appH L4398), residual exactly 0
+        deg_y sigma_P1 = 0
+  PASS  A3.1 affine witness 1: sigma_{P_2} = (Da theta_0 k)^T w (Da theta_0 k) (appH L4399), residual exactly 0
+        deg_y sigma_P2 = 0
+  PASS  A4.1 affine witness 1: sigma_{P_X} = k^T M_eps k with M_eps = K_w + eps M_1 + eps^2 M_2 and M_1, M_2 the corpus forms at appH L4392-4395 with Da CONSTANT; the symbol residual is identically zero, which is why the plane-wave reduction works there
+  PASS  A1.2 affine witness 2: sigma_{P_0} = L(k) = k^T K_w k, y-independent (appH L4397, L4211-4214), residual exactly 0
+        deg_y sigma_P0 = 0
+  PASS  A2.2 affine witness 2: sigma_{P_1} = 2(theta_0 k)^T w Da theta_0 k (appH L4398), residual exactly 0
+        deg_y sigma_P1 = 0
+  PASS  A3.2 affine witness 2: sigma_{P_2} = (Da theta_0 k)^T w (Da theta_0 k) (appH L4399), residual exactly 0
+        deg_y sigma_P2 = 0
+  PASS  A4.2 affine witness 2: sigma_{P_X} = k^T M_eps k with M_eps = K_w + eps M_1 + eps^2 M_2 and M_1, M_2 the corpus forms at appH L4392-4395 with Da CONSTANT; the symbol residual is identically zero, which is why the plane-wave reduction works there
+  PASS  CTRL  A-CTRL the affine controls have teeth: adding y_0^2 to the first component of affine witness 0 makes the symbol residual NONZERO, so A4 is a statement about constant Da and not a tautology
+
+==============================================================================
+B  The principal-symbol identity on the whole degree<=2 class (EXACT)
+==============================================================================
+  PASS  B1.0 quadratic witness 0: sigma_{P_X}(y,k) - k^T M_eps(y) k is EXACTLY i times a real-coefficient polynomial Q(y,k): the real part of the residual vanishes identically, so the real part of the symbol is exactly the congruence form with Da made y-dependent
+        residual carries I: True
+  PASS  B2.0 witness 0: the remainder Q has degree at most 1 in k and at most 1 in y, hence is STRICTLY SUBPRINCIPAL relative to k^T M_eps k, which is degree 2 in k: the principal symbol of P_X is exactly k^T M_eps(y) k
+        deg_k Q = 1, deg_y Q = 1
+  PASS  B2b.0 witness 0: Q is nonzero, so the identity is not a tautology and the plane-wave reduction really does fail beyond the affine subclass (appH L4453)
+  PASS  B3.0 witness 0: the split holds order by order -- sigma_{P_0} = k^TK_w k exactly with zero remainder, and sigma_{P_1}, sigma_{P_2} each equal k^TM_j(y)k with the corpus M_j forms and Da(y), plus i times a real polynomial of degree <= 1 in k
+  PASS  B1.1 quadratic witness 1: sigma_{P_X}(y,k) - k^T M_eps(y) k is EXACTLY i times a real-coefficient polynomial Q(y,k): the real part of the residual vanishes identically, so the real part of the symbol is exactly the congruence form with Da made y-dependent
+        residual carries I: True
+  PASS  B2.1 witness 1: the remainder Q has degree at most 1 in k and at most 1 in y, hence is STRICTLY SUBPRINCIPAL relative to k^T M_eps k, which is degree 2 in k: the principal symbol of P_X is exactly k^T M_eps(y) k
+        deg_k Q = 1, deg_y Q = 1
+  PASS  B2b.1 witness 1: Q is nonzero, so the identity is not a tautology and the plane-wave reduction really does fail beyond the affine subclass (appH L4453)
+  PASS  B3.1 witness 1: the split holds order by order -- sigma_{P_0} = k^TK_w k exactly with zero remainder, and sigma_{P_1}, sigma_{P_2} each equal k^TM_j(y)k with the corpus M_j forms and Da(y), plus i times a real polynomial of degree <= 1 in k
+  PASS  B1.2 quadratic witness 2: sigma_{P_X}(y,k) - k^T M_eps(y) k is EXACTLY i times a real-coefficient polynomial Q(y,k): the real part of the residual vanishes identically, so the real part of the symbol is exactly the congruence form with Da made y-dependent
+        residual carries I: True
+  PASS  B2.2 witness 2: the remainder Q has degree at most 1 in k and at most 1 in y, hence is STRICTLY SUBPRINCIPAL relative to k^T M_eps k, which is degree 2 in k: the principal symbol of P_X is exactly k^T M_eps(y) k
+        deg_k Q = 1, deg_y Q = 1
+  PASS  B2b.2 witness 2: Q is nonzero, so the identity is not a tautology and the plane-wave reduction really does fail beyond the affine subclass (appH L4453)
+  PASS  B3.2 witness 2: the split holds order by order -- sigma_{P_0} = k^TK_w k exactly with zero remainder, and sigma_{P_1}, sigma_{P_2} each equal k^TM_j(y)k with the corpus M_j forms and Da(y), plus i times a real polynomial of degree <= 1 in k
+  PASS  B4 the remainder of P_1 has the EXPLICIT form Q_1 = -sum_l w_l (theta_0 H^l theta_0 k)_l + 2 sum_l w_l <grad (theta_0^T F theta_0)^{l3}, theta_0 k>, built only from the Hessian of the dressing and the corpus sandwich of appH L4187 / L4191 -- residual exactly 0
+        deg_k Q_1 = 1, deg_y Q_1 = 0
+  PASS  CTRL  B-CTRL the class boundary is real: a CUBIC term puts the dressing outside degree 2 and the n=3 Moyal term of the star product survives, so the truncation at nmax=2 that every identity above rests on fails there (appH L4509)
+
+==============================================================================
+C  Pointwise congruence positivity and the determinant condition (EXACT)
+==============================================================================
+  PASS  C1.0 witness 0: the congruence k^T M_eps(y) k = sum_l w_l [(1+eps Da(y)) theta_0 k]_l^2 holds IDENTICALLY with Da(y) the y-dependent Jacobian -- the congruence of appH L4411-4418 with the constant-Da hypothesis removed
+  PASS  C1.1 witness 1: the congruence k^T M_eps(y) k = sum_l w_l [(1+eps Da(y)) theta_0 k]_l^2 holds IDENTICALLY with Da(y) the y-dependent Jacobian -- the congruence of appH L4411-4418 with the constant-Da hypothesis removed
+  PASS  C1.2 witness 2: the congruence k^T M_eps(y) k = sum_l w_l [(1+eps Da(y)) theta_0 k]_l^2 holds IDENTICALLY with Da(y) the y-dependent Jacobian -- the congruence of appH L4411-4418 with the constant-Da hypothesis removed
+  PASS  C1.3 witness 3: the congruence k^T M_eps(y) k = sum_l w_l [(1+eps Da(y)) theta_0 k]_l^2 holds IDENTICALLY with Da(y) the y-dependent Jacobian -- the congruence of appH L4411-4418 with the constant-Da hypothesis removed
+  PASS  C1.4 witness 4: the congruence k^T M_eps(y) k = sum_l w_l [(1+eps Da(y)) theta_0 k]_l^2 holds IDENTICALLY with Da(y) the y-dependent Jacobian -- the congruence of appH L4411-4418 with the constant-Da hypothesis removed
+  PASS  C1.5 witness 5: the congruence k^T M_eps(y) k = sum_l w_l [(1+eps Da(y)) theta_0 k]_l^2 holds IDENTICALLY with Da(y) the y-dependent Jacobian -- the congruence of appH L4411-4418 with the constant-Da hypothesis removed
+  PASS  C2 det M_eps(y) = det(theta_0)^2 det(w) det(1 + eps Da(y))^2 IDENTICALLY, with det(theta_0)^2 det(w) = 3/2 > 0, hence the symbol k^T M_eps(y) k is positive for every k != 0 at every y EXACTLY when det(1 + eps Da(y)) != 0 at every y: the determinant condition of appH L4415-4422 becomes a POINTWISE condition on the degree<=2 class, with no smallness of eps
+        det M_eps - det(theta_0)^2 det(w) det(1+eps Da)^2 = 0
+  PASS  C2b NUM witness: on 300 random (y,k) pairs with eps = 0.3 the symbol k^T M_eps(y) k is positive EXACTLY where det(1 + eps Da(y)) != 0: 300 positive, 0 non-positive, 0 disagreements
+  PASS  C3 witness: the dressing a^0 = -(1/2)(4) y_0^2, a^l = y_l (l=1,2,3) has 1 + eps Da(y) = diag(1 - 4 eps y_0, 1+eps, 1+eps, 1+eps), hence det(1 + eps Da(y)) = (1 - 4 eps y_0)(1+eps)^3, which vanishes on the hyperplane y_0 = 1/(4 eps) for every eps > -1.  So on the degree<=2 class the determinant condition is a genuine POINTWISE obstruction, not inherited from one constant Da
+        det = -4*eps**4*y0 - 12*eps**3*y0 + eps**3 - 12*eps**2*y0 + 3*eps**2 - 4*eps*y0 + 3*eps + 1 ; factored = -(eps + 1)**3*(4*eps*y0 - 1)
+  PASS  CTRL  C-CTRL the pointwise reading is new: on the AFFINE subclass the same determinant is y-INDEPENDENT, so the corpus condition is a single scalar there and the strengthening to every y is not inherited
+
+==============================================================================
+D  The Shubin / weighted-Sobolev scale: what the weighted class does give
+==============================================================================
+  PASS  D1 sg-membership input (re-states the recorded fact at appH L4515 and 349 group B1, NOT re-derived as new): the coefficients of P_1 are affine in y, so every second y-derivative of sigma_{P_1} vanishes identically, sigma_{P_1} has degree 2 in k and degree exactly 1 in y
+  PASS  D2 the composition symbol sigma_{P_1}/L of appH L4466-4468 has numerator of degree <= 2 in k and denominator of degree exactly 2 in k, and numerator of degree <= 1 in y: T_1 = P_0^{-1}P_1 is therefore in the sg^{0,1} class and maps H^{s,r} to H^{s,r-1}, losing exactly one power of weight for every s
+  PASS  D3 the same scale shift holds at second order: sigma_{P_2} is degree 2 in k and degree <= 2 in y, so eps P_0^{-1}P_2 is in sg^{0,2} and maps H^{s,r} to H^{s,r-2}; the perturbation eps T_1 + eps^2 T_2 therefore loses weight by at least one power in every norm of the scale
+  PASS  CTRL  D-CTRL the weight loss is exactly one power and not zero: the y-degree of sigma_{P_1} is 1, and its y-gradient is nonzero, so T_1 is not weight-preserving and the scale shift is sharp
+
+==============================================================================
+E  The weighted-norm relaxation: exact scope (analytic proposition + NUM)
+==============================================================================
+  E: ratio ||P_1 phi_t||_u / ||P_0 phi_t||_u for t = [0, 1, 2, 3, 4, 5, 6], V unit, quadratic witness 0
+     u=1 (the barred class)   ['5.172', '5.219', '5.359', '5.585', '5.887', '6.253', '6.674']
+     u=<y>^-1                 ['4.613', '4.670', '4.834', '5.115', '5.510', '5.969', '6.455']
+     u=<y>^-2                 ['4.056', '4.129', '4.301', '4.626', '5.165', '5.787', '6.361']
+     u=exp(-0.3 y_0)          ['5.172', '5.201', '5.332', '5.557', '5.865', '6.244', '6.682']
+     u=exp(-0.3 |y|)          ['4.522', '4.572', '4.720', '4.970', '5.323', '5.754', '6.236']
+  PASS  E1[u=1 (the barred class)] the ratio ||P_1 phi_t||_u / ||P_0 phi_t||_u is strictly increasing in t and grows by 29.0% over t = 0..6 under the weight u=1 (the barred class), from 5.172 to 6.674: the Lemma C relative-bound obstruction survives this weight. The growth is LINEAR IN t as Lemma C's bound predicts, not the factorial or exponential growth a divergence statement would need, and over the seven sampled t it is modest by construction
+  PASS  E1[u=<y>^-1] the ratio ||P_1 phi_t||_u / ||P_0 phi_t||_u is strictly increasing in t and grows by 39.9% over t = 0..6 under the weight u=<y>^-1, from 4.613 to 6.455: the Lemma C relative-bound obstruction survives this weight. The growth is LINEAR IN t as Lemma C's bound predicts, not the factorial or exponential growth a divergence statement would need, and over the seven sampled t it is modest by construction
+  PASS  E1[u=<y>^-2] the ratio ||P_1 phi_t||_u / ||P_0 phi_t||_u is strictly increasing in t and grows by 56.8% over t = 0..6 under the weight u=<y>^-2, from 4.056 to 6.361: the Lemma C relative-bound obstruction survives this weight. The growth is LINEAR IN t as Lemma C's bound predicts, not the factorial or exponential growth a divergence statement would need, and over the seven sampled t it is modest by construction
+  PASS  E1[u=exp(-0.3 y_0)] the ratio ||P_1 phi_t||_u / ||P_0 phi_t||_u is strictly increasing in t and grows by 29.2% over t = 0..6 under the weight u=exp(-0.3 y_0), from 5.172 to 6.682: the Lemma C relative-bound obstruction survives this weight. The growth is LINEAR IN t as Lemma C's bound predicts, not the factorial or exponential growth a divergence statement would need, and over the seven sampled t it is modest by construction
+  PASS  E1[u=exp(-0.3 |y|)] the ratio ||P_1 phi_t||_u / ||P_0 phi_t||_u is strictly increasing in t and grows by 37.9% over t = 0..6 under the weight u=exp(-0.3 |y|), from 4.522 to 6.236: the Lemma C relative-bound obstruction survives this weight. The growth is LINEAR IN t as Lemma C's bound predicts, not the factorial or exponential growth a divergence statement would need, and over the seven sampled t it is modest by construction
+  E2 factorisation check: ||u(.-+tv) chi|| must be a t-scalar times a shape functional, so the ratio of two shapes is t-independent
+  PASS  E2a EXACT factorisation: the weight u = exp(-0.3 y_0) satisfies u(y+tv) = u(y)u(tv), so ||u(.-+tv) chi|| = u(tv)||u chi|| EXACTLY and the shape ratio is t-independent to 2.22e-16 over t = 0..6 on two different Schwartz shapes.  This is the hypothesis the proposition in the proposal consumes, verified exactly on this member
+  E2b polynomial weight u=<y>^-2: shape-ratio spread 5.063e-01 over t=0..2, 8.055e-02 over t=4..6
+  PASS  E2b ASYMPTOTIC factorisation, disclosed: the polynomial weight u = <y>^-2 does NOT factorise exactly -- the shape-ratio spread is 5.063e-01 over t = 0..2 and falls to 8.055e-02 over t = 4..6, a decay by a factor 6.3.  The proposition's hypothesis holds for this weight only asymptotically, for t large enough that the support of chi lies inside {|z| <= |tv|/2}, and the proposal states it in that form rather than as an exact identity
+  E-CTRL affine subclass under u=1: ['2.115420', '2.115420', '2.115420', '2.115420', '2.115420', '2.115419', '2.115416']
+  PASS  CTRL  E-CTRL the witness has teeth: on the SAME grid, the SAME unweighted norm and the SAME operators, the AFFINE subclass dressing (Da constant, hence D_v = 0 and P_1 constant-coefficient, so P_1 phi_t = (P_1 phi)_t) makes the ratio drift by only 1.67e-06 relative over t = 0..6, against the 29.0% growth of the quadratic witness: the growth in E1 is caused by the non-affine coefficients and not by the weight or the grid
+  PASS  CTRL  E-CTRL2 the quadratic witness's relative growth over t = 0..6 is 173958 times the affine control's relative drift under the same unweighted norm and the same grid, so E-CTRL and E-CTRL2 together isolate the non-affine coefficient growth as the sole cause
+
+==============================================================================
+I  The corpus convergence criterion on the wider class: the spectral data become y-dependent and unbounded
+==============================================================================
+  lambda_min(K_w) = 0.500000  (K_w symmetric: True)
+  PASS  I1.0 quadratic witness 0: M_1(y) = theta_0^T(Da(y)^T w + w Da(y))theta_0 has degree at most 1 in y and M_2(y) = (Da(y)theta_0)^T w (Da(y)theta_0) has degree at most 2 in y, and BOTH are non-constant, so the corpus spectral data pi_i(nu) = nu^T M_i nu of appH L4386 must be rebuilt as pi_i(y,nu) and S_i as S_i(y): measured deg_y M_1 = 1, deg_y M_2 = 2
+        M_1 y-independent: False, M_2 y-independent: False
+  PASS  I3a.0 witness 0: Euler extraction is exact -- M_1(y) minus its linear part L_1(y) = sum_m y_m dM_1/dy_m is y-INDEPENDENT and L_1 is nonzero of degree 1 in y, and M_2(y) minus (1/2)L_2(y) has degree at most 1 with L_2 nonzero of degree 2 in y.  So M_1 really is affine with a nonzero linear part and M_2 really is quadratic with a nonzero quadratic part, measured deg_y L_1 = 1, deg_y L_2 = 2, deg_y(M_1-L_1) = -1, deg_y(M_2-L_2/2) = -1
+  I3c.0 witness 0: S_1 along its largest-growth ray ['0', '12', '24', '36', '48', '72', '96'] ; S_2 along its largest-growth ray ['0', '24', '96', '216', '384', '864', '1536'] (possibly different directions)
+     offset-corrected S_1/R at R=12,16: 6, 6 (rel. diff 0.00e+00); S_2/R^2: 6, 6 (rel. diff 0.00e+00)
+  PASS  I3c.0 witness 0: the offset-corrected spectral data are homogeneous of the predicted degree -- S_1(Ru)/R agrees between R = 12 and R = 16 to 0.00e+00 relative and S_2(Ru)/R^2 to 0.00e+00 relative, both inside the 20 per cent band, and S_1, S_2 increase strictly on R >= 2.  With I3a this makes S_1(y) and S_2(y) UNBOUNDED in |y|, not merely y-dependent, so the corpus spectral data of appH L4386 cannot be replaced by two scalars on the wider class
+  I4.0 witness 0: eps*S_1 + eps^2*S_2 on the single ray of largest corpus quantity: ['0', '5.76', '15.84', '30.24', '48.96', '99.36', '167'] ; lambda_min(K_w) = 0.5000
+  PASS  I4.0 witness 0: with eps = 3/10 the corpus sufficient quantity eps*S_1(y) + eps^2*S_2(y), both terms evaluated at the SAME y along the ray on which it is largest, exceeds lambda_min(K_w) = 0.5000 at |y| = 2 (values ['0', '5.76', '15.84', '30.24', '48.96', '99.36', '167']), so on the degree<=2 class the criterion of appH L4428-4436 CANNOT hold uniformly on R^4 for any eps != 0 whenever M_1 or M_2 is non-constant.  This is a statement about the UNIFORM clause only: the criterion is sufficient, was derived under constant Da where the plane-wave reduction is exact, and its failure here asserts no divergence of the resolvent
+  PASS  I1.1 quadratic witness 1: M_1(y) = theta_0^T(Da(y)^T w + w Da(y))theta_0 has degree at most 1 in y and M_2(y) = (Da(y)theta_0)^T w (Da(y)theta_0) has degree at most 2 in y, and BOTH are non-constant, so the corpus spectral data pi_i(nu) = nu^T M_i nu of appH L4386 must be rebuilt as pi_i(y,nu) and S_i as S_i(y): measured deg_y M_1 = 1, deg_y M_2 = 2
+        M_1 y-independent: False, M_2 y-independent: False
+  PASS  I3a.1 witness 1: Euler extraction is exact -- M_1(y) minus its linear part L_1(y) = sum_m y_m dM_1/dy_m is y-INDEPENDENT and L_1 is nonzero of degree 1 in y, and M_2(y) minus (1/2)L_2(y) has degree at most 1 with L_2 nonzero of degree 2 in y.  So M_1 really is affine with a nonzero linear part and M_2 really is quadratic with a nonzero quadratic part, measured deg_y L_1 = 1, deg_y L_2 = 2, deg_y(M_1-L_1) = -1, deg_y(M_2-L_2/2) = -1
+  I3c.1 witness 1: S_1 along its largest-growth ray ['0', '16', '32', '48', '64', '96', '128'] ; S_2 along its largest-growth ray ['0', '32', '128', '288', '512', '1152', '2048'] (possibly different directions)
+     offset-corrected S_1/R at R=12,16: 8, 8 (rel. diff 0.00e+00); S_2/R^2: 8, 8 (rel. diff 0.00e+00)
+  PASS  I3c.1 witness 1: the offset-corrected spectral data are homogeneous of the predicted degree -- S_1(Ru)/R agrees between R = 12 and R = 16 to 0.00e+00 relative and S_2(Ru)/R^2 to 0.00e+00 relative, both inside the 20 per cent band, and S_1, S_2 increase strictly on R >= 2.  With I3a this makes S_1(y) and S_2(y) UNBOUNDED in |y|, not merely y-dependent, so the corpus spectral data of appH L4386 cannot be replaced by two scalars on the wider class
+  I4.1 witness 1: eps*S_1 + eps^2*S_2 on the single ray of largest corpus quantity: ['0', '7.68', '21.12', '40.32', '65.28', '132.5', '222.7'] ; lambda_min(K_w) = 0.5000
+  PASS  I4.1 witness 1: with eps = 3/10 the corpus sufficient quantity eps*S_1(y) + eps^2*S_2(y), both terms evaluated at the SAME y along the ray on which it is largest, exceeds lambda_min(K_w) = 0.5000 at |y| = 2 (values ['0', '7.68', '21.12', '40.32', '65.28', '132.5', '222.7']), so on the degree<=2 class the criterion of appH L4428-4436 CANNOT hold uniformly on R^4 for any eps != 0 whenever M_1 or M_2 is non-constant.  This is a statement about the UNIFORM clause only: the criterion is sufficient, was derived under constant Da where the plane-wave reduction is exact, and its failure here asserts no divergence of the resolvent
+  PASS  I1.2 quadratic witness 2: M_1(y) = theta_0^T(Da(y)^T w + w Da(y))theta_0 has degree at most 1 in y and M_2(y) = (Da(y)theta_0)^T w (Da(y)theta_0) has degree at most 2 in y, and BOTH are non-constant, so the corpus spectral data pi_i(nu) = nu^T M_i nu of appH L4386 must be rebuilt as pi_i(y,nu) and S_i as S_i(y): measured deg_y M_1 = 1, deg_y M_2 = 2
+        M_1 y-independent: False, M_2 y-independent: False
+  PASS  I3a.2 witness 2: Euler extraction is exact -- M_1(y) minus its linear part L_1(y) = sum_m y_m dM_1/dy_m is y-INDEPENDENT and L_1 is nonzero of degree 1 in y, and M_2(y) minus (1/2)L_2(y) has degree at most 1 with L_2 nonzero of degree 2 in y.  So M_1 really is affine with a nonzero linear part and M_2 really is quadratic with a nonzero quadratic part, measured deg_y L_1 = 1, deg_y L_2 = 2, deg_y(M_1-L_1) = 0, deg_y(M_2-L_2/2) = 1
+  I3c.2 witness 2: S_1 along its largest-growth ray ['16.06', '16.97', '19.34', '22.59', '26.3', '34.39', '42.88'] ; S_2 along its largest-growth ray ['33', '41.2', '65.43', '105.5', '161.5', '321.5', '545.5'] (possibly different directions)
+     offset-corrected S_1/R at R=12,16: 1.5277, 1.6759 (rel. diff 8.85e-02); S_2/R^2: 2.0037, 2.002 (rel. diff 8.28e-04)
+  PASS  I3c.2 witness 2: the offset-corrected spectral data are homogeneous of the predicted degree -- S_1(Ru)/R agrees between R = 12 and R = 16 to 8.85e-02 relative and S_2(Ru)/R^2 to 8.28e-04 relative, both inside the 20 per cent band, and S_1, S_2 increase strictly on R >= 2.  With I3a this makes S_1(y) and S_2(y) UNBOUNDED in |y|, not merely y-dependent, so the corpus spectral data of appH L4386 cannot be replaced by two scalars on the wider class
+  I4.2 witness 2: eps*S_1 + eps^2*S_2 on the single ray of largest corpus quantity: ['7.789', '8.818', '11.71', '16.25', '22.33', '38.95', '61.41'] ; lambda_min(K_w) = 0.5000
+  PASS  I4.2 witness 2: with eps = 3/10 the corpus sufficient quantity eps*S_1(y) + eps^2*S_2(y), both terms evaluated at the SAME y along the ray on which it is largest, exceeds lambda_min(K_w) = 0.5000 at |y| = 0 (values ['7.789', '8.818', '11.71', '16.25', '22.33', '38.95', '61.41']), so on the degree<=2 class the criterion of appH L4428-4436 CANNOT hold uniformly on R^4 for any eps != 0 whenever M_1 or M_2 is non-constant.  This is a statement about the UNIFORM clause only: the criterion is sufficient, was derived under constant Da where the plane-wave reduction is exact, and its failure here asserts no divergence of the resolvent
+  PASS  I-CTRL.0 affine witness 0: M_1 and M_2 are y-INDEPENDENT, so S_1 and S_2 are single scalars exactly as appH L4386 records and the uniform criterion eps*S_1 + eps^2*S_2 < lambda_min(K_w) is available for small eps: the wider class changes this clause and the affine record does not
+        deg_y M_1 = 0, deg_y M_2 = 0
+  PASS  I-CTRL.1 affine witness 1: M_1 and M_2 are y-INDEPENDENT, so S_1 and S_2 are single scalars exactly as appH L4386 records and the uniform criterion eps*S_1 + eps^2*S_2 < lambda_min(K_w) is available for small eps: the wider class changes this clause and the affine record does not
+        deg_y M_1 = 0, deg_y M_2 = 0
+  PASS  I-CTRL.2 affine witness 2: M_1 and M_2 are y-INDEPENDENT, so S_1 and S_2 are single scalars exactly as appH L4386 records and the uniform criterion eps*S_1 + eps^2*S_2 < lambda_min(K_w) is available for small eps: the wider class changes this clause and the affine record does not
+        deg_y M_1 = 0, deg_y M_2 = 0
+
+==============================================================================
+G  Disclosure of the scalar reduction (the corpus record is label-indexed)
+==============================================================================
+  PASS  G0 appH L4199-4201 really is label-indexed: the recorded P_1 c-term is -2i sum_l w_l [(theta_0^T F theta_0)^{lk}, phi_l]_star with the sandwich carrying the label k of the OUTPUT and the field carrying the label l, so the index does not drop out and the scalar reduction used throughout this pack (label frozen at 3, one scalar field in both slots) is a RESTRICTION of the recorded operator, disclosed here and not hidden
+        the corpus text is quoted in the proposal; no integrated text is changed
+
+==============================================================================
+H  Corpus pin
+==============================================================================
+  PASS  H1 appH re-hashes to the pin the ledger records for the post-349 tree: sha1 09101be1b23e84a3, 1880287 B, 11912 CRLF
+        expected sha1 09101be1b23e84a354baa252f0316096b93979b5, 1880287 B, 11912 CRLF
+  PASS  H2 the named relaxation is still open in the live text: the bytes carry 'bounded-geometry hypothesis' and 'left open' in the obstruction paragraph
+
+==============================================================================
+checks: 70   failures: 0   elapsed: 214.7s
+VERIFY_350_R1 PASS
+run_capped: rc=0 wall=215.6s
