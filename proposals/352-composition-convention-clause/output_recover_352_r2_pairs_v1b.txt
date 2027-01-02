@@ -1,0 +1,8 @@
+SRC  14895 B  sha1 f5398a078d397a642c53c8987e3567f516873ee7
+stray-period literals: 2 (expected 2)
+OK    RECON  14893 B  sha1 4514f8fea14776e9eddd7da2325529686f2b8c0e  (expected 14893 B 4514f8fea14776e9eddd7da2325529686f2b8c0e)
+preserved patch_352_r2_pairs_v1_4514f8fe.py
+  OK    11 replacement names from v1 present in the current script (0 missing)
+
+VERDICT: ALL OK
+run_capped: rc=0 wall=0.2s

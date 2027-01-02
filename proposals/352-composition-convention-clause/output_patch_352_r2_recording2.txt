@@ -1,0 +1,13 @@
+PRE  52892 B  sha1 844156aa125e9020505b013110561f8b305f5d14
+  OK    table: rows for the chain check, the recovery scripts and the count fix
+  OK    captured outputs: the new files
+  OK    verification of the fix: the chain check added as a fourth way
+  OK    record of the table-count correction
+  -- 4 applied, 0 already in place, 4 defined
+  OK    self-check: apply-then-reverse of all 4 replacements restores PRE
+  OK    no new citation-shaped mismatch; 34 fragment(s), all parsed
+  CTRL-FIRED  the predicate fires on a synthetic two-citation line
+
+POST 57596 B  sha1 a4c24060637def09a042d5d579d1dea78b106fdb  (delta +4704 B)
+VERDICT: ALL OK
+run_capped: rc=0 wall=0.2s

@@ -1,0 +1,13 @@
+  APPLIED-SKIPPED  patch_352_r2_recording.py
+  APPLIED-SKIPPED  patch_352_r2_recording2.py
+  APPLIED-SKIPPED  patch_352_r2_recording2.py
+  OK    patch_352_r2_pairs.py: cell '2 OK + 1 CTRL' matches output_patch_352_r2_pairs_rerun.txt (2 OK, 1 CTRL, 0 HIT, 0 MISS)
+  OK    patch_352_r2_pairs_roundtrip.py: cell '3 OK' matches output_patch_352_r2_pairs_roundtrip.txt (3 OK, 0 CTRL, 0 HIT, 0 MISS)
+  OK    verify_352_r2_docchain.py: cell '7 OK + 1 CTRL' matches output_verify_352_r2_docchain.txt (7 OK, 1 CTRL, 0 HIT, 0 MISS)
+  OK    recover_352_r2_pairs_v1.py: cell '1 HIT, 1 MISS' matches output_recover_352_r2_pairs_v1.txt (0 OK, 0 CTRL, 1 HIT, 1 MISS)
+  OK    recover_352_r2_pairs_v1b.py: cell '2 OK' matches output_recover_352_r2_pairs_v1b.txt (2 OK, 0 CTRL, 0 HIT, 0 MISS)
+  --   fix_352_r2_table_counts.py: no saved output mapped; cell read '5 OK, 3 skipped'
+  --   reverse_352_r2_last.py: no saved output mapped; cell read 'n/a, tooling'
+
+VERDICT: ALL OK (5 cell(s) cross-checked against saved outputs)
+run_capped: rc=0 wall=0.2s

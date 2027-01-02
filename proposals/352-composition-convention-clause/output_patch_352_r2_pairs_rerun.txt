@@ -1,0 +1,20 @@
+PRE  47834 B  sha1 0336c7c5902e57b9d767469157443058bf790ef2
+  APPLIED-SKIPPED  source-reading 3(a) paragraph: 3 citations crowded on one line  (already in place)
+  APPLIED-SKIPPED  MAJOR-1 (iii): 2 citations crowded on one line  (already in place)
+  APPLIED-SKIPPED  rule-free route: bare location ref, passage already quoted above  (already in place)
+  APPLIED-SKIPPED  MAJOR-2 close: 2 bare location refs, both passages already quoted above  (already in place)
+  APPLIED-SKIPPED  MINOR-2: 2 citations crowded on one line  (already in place)
+  APPLIED-SKIPPED  MINOR-3: 2 bare location refs with no paired quotes  (already in place)
+  APPLIED-SKIPPED  Site 1: heading citation shape removed, anchor made machine-checkable  (already in place)
+  APPLIED-SKIPPED  Site 2: heading citation shape removed, anchor made machine-checkable  (already in place)
+  APPLIED-SKIPPED  stale passages: 2 bare location refs, both passages already quoted above  (already in place)
+  APPLIED-SKIPPED  threshold: second citation (L102) was inside the greedy capture, never checked  (already in place)
+  APPLIED-SKIPPED  sequencing conditions: bare location ref with no paired quote  (already in place)
+  -- 0 applied, 11 already in place, 11 replacement(s) defined
+  OK    text state consistent with 0 applied / 11 skipped
+  OK    every line has shaped == parsed (34 citation-shaped fragments)
+  CTRL-FIRED  PRE already clean; the predicate fires on a synthetic two-citation line, so it has teeth
+
+no change written (all 11 replacements already in place)
+VERDICT: ALL OK (idempotent re-run)
+run_capped: rc=0 wall=0.2s

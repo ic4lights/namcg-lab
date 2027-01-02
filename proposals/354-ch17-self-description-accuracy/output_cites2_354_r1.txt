@@ -1,0 +1,20 @@
+OK  chapters/ch17-agenda.tex L538
+OK  chapters/ch17-agenda.tex L339
+OK  chapters/ch17-agenda.tex L121
+OK  chapters/ch17-agenda.tex L123
+OK  chapters/ch17-agenda.tex L757
+OK  .claude/commands/run-cycle.md L139
+OK  reports/ledger.md L11467
+OK  reports/ledger.md L11445
+OK  reports/ledger.md L11465
+OK  reports/ledger.md L11455
+OK  reports/ledger.md L11461
+OK  scratch/scan-3a/verify-pass5-major.md L24
+OK  scratch/scan-3a/verify-pass5-major.md L23
+OK  scratch/scan-3a/verify-pass5-major.md L299
+OK  scratch/scan-3a/verify-pass5-major.md L316
+OK  scratch/scan-3a/verify-pass5-major.md L508
+OK  scratch/scan-3a/pass-5.md L632
+OK  scratch/scan-3a/pass-5.md L590
+part-2 citations checked: 18   OK: 18   BAD: 0
+ALL PART-2 CITATIONS OK

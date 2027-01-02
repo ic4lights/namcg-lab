@@ -1,0 +1,9 @@
+PRE  57596 B  sha1 a4c24060637def09a042d5d579d1dea78b106fdb
+  OK    document-chain note
+  OK    anchor checked against 19 earlier inserted span(s)
+  OK    no new citation-shaped mismatch; 34 fragment(s), all parsed
+  CTRL-FIRED  the predicate fires on a synthetic two-citation line
+
+POST 58830 B  sha1 cc20993efd63ff2354a792de3960006d6fbb0364  (delta +1234 B)
+VERDICT: ALL OK
+run_capped: rc=0 wall=0.2s

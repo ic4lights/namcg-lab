@@ -1,0 +1,18 @@
+========================================================================
+(A) full citations in proposal-r1.md
+parsed 79 citations
+  79 OK, 0 BAD
+========================================================================
+(B) shorthand coverage
+verify_353_r1.py CITES covers 175 (path, line) pairs
+  86 shorthand `chNN L<n>` tokens; 0 uncovered
+========================================================================
+(C) positive controls (each MUST fail)
+  meta-control: injected wrong citation rejected: True
+  158 controls run on 79 citations; 0 spurious passes (0 is correct)
+========================================================================
+(D) negative control
+  POST text of E3b at ch02 L120 of the LIVE file: CTRL-OK (absent)
+========================================================================
+AUDIT-353 PASS - 79/79 full citations verified against the live bytes; 86 shorthand tokens covered; 158 controls run with 0 spurious passes; negative control OK
+run_capped: rc=0 wall=0.2s

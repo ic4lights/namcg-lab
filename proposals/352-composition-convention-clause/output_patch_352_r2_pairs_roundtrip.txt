@@ -1,0 +1,10 @@
+loaded 11 replacements from the patch source (not copied)
+on disk  47834 B  sha1 0336c7c5902e57b9d767469157443058bf790ef2
+  OK    backwards round trip -> 47094 B  sha1 f236988f3cddb3ab38906f19ea15abce1863be5a  (recorded PRE 47094 B f236988f3cddb3ab38906f19ea15abce1863be5a)
+  OK    forwards round trip  -> 47834 B  sha1 0336c7c5902e57b9d767469157443058bf790ef2  (recorded POST 47834 B 0336c7c5902e57b9d767469157443058bf790ef2)
+  OK    forward direction reproduces the file on disk byte for byte
+  --    delta +740 B over 11 replacements
+
+nothing written
+VERDICT: ALL OK
+run_capped: rc=0 wall=0.2s

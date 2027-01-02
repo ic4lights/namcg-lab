@@ -1,0 +1,25 @@
+compiled-book file set: 33 files (book root + every \input/\include target)
+
+c_\star=1  (naive substring)                   -> 2 hit(s) in the compiled book
+      chapters/ch17-agenda.tex L580: and not from galaxy data. The values \(c_\star=1\) and
+      chapters/ch17-agenda.tex L581: \(c_\star=1/(2\pi)\) both appear in this manuscript; neither is
+
+c_\star=1  (not followed by digit, / or ()     -> 1 hit(s) in the compiled book
+      chapters/ch17-agenda.tex L580: and not from galaxy data. The values \(c_\star=1\) and
+
+c_\star = 1 (>=1 space each side)              -> 0 hit(s) in the compiled book
+
+g_s=\kappa with no factor                      -> 0 hit(s) in the compiled book
+
+any numeric assignment to c_\star              -> 2 hit(s) in the compiled book
+      chapters/ch17-agenda.tex L580: and not from galaxy data. The values \(c_\star=1\) and
+      chapters/ch17-agenda.tex L581: \(c_\star=1/(2\pi)\) both appear in this manuscript; neither is
+
+phrase 'both appear in this manuscript'        -> 1 hit(s) in the compiled book
+      chapters/ch17-agenda.tex L581: \(c_\star=1/(2\pi)\) both appear in this manuscript; neither is
+
+phrase 'None of the appendices'                -> 1 hit(s) in the compiled book
+      chapters/ch17-agenda.tex L808: the RAR, simple MOND, and baryons-only. None of the appendices
+
+INVARIANT: every count above is over the compiled book only and does not
+grow when a proposal file quotes the searched strings.

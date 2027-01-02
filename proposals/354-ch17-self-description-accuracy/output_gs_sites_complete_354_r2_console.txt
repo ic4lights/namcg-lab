@@ -1,0 +1,215 @@
+manuscript .tex files: 35
+  chapters/appA-seeley-dewitt.tex                   10303 B sha1 7d1dcd669169
+  chapters/appB-modular.tex                          8887 B sha1 0ad481d1d81b
+  chapters/appC-integrator.tex                       7888 B sha1 30d779bf2bb6
+  chapters/appD-empirical.tex                        4650 B sha1 7344808b4854
+  chapters/appE-rar-bridge.tex                      14068 B sha1 ceee49ea54a5
+  chapters/appF-field-equation.tex                   3424 B sha1 383f4b7466d0
+  chapters/appG-sector-entropy.tex                   3417 B sha1 356470f268a3
+  chapters/appH-microscopic-proofs.tex            1886101 B sha1 2facdcda4aee
+  chapters/appI-gaia-wide.tex                        4154 B sha1 2034f9113aef
+  chapters/appJ-summary.tex                          6094 B sha1 aca0b8ea434c
+  chapters/appK-endomorphism.tex                     4133 B sha1 cdb76d718706
+  chapters/appL-coupling.tex                         2549 B sha1 c50faba9167e
+  chapters/ch01-geometrogenesis.tex                 17268 B sha1 cc1093c3ea7f
+  chapters/ch02-preliminaries.tex                   23859 B sha1 283a0183507a
+  chapters/ch03-matrix-action.tex                   38966 B sha1 b6998ecd6eb7
+  chapters/ch04-vierbein-emergence.tex              19928 B sha1 8900666d5e0f
+  chapters/ch05-lorentz-decomposition.tex           16242 B sha1 fe6b354dd19e
+  chapters/ch06-entanglement-equilibrium.tex        26809 B sha1 ab03e6b0e16d
+  chapters/ch07-massless-tensor.tex                 31241 B sha1 2cb278563390
+  chapters/ch08-heat-kernel.tex                     17305 B sha1 0bfbb4c6cd8b
+  chapters/ch09-ultraviolet.tex                     16609 B sha1 f0cfc2f14539
+  chapters/ch10-lorentz-locking.tex                 18582 B sha1 a13d4797891d
+  chapters/ch11-conservation.tex                    18414 B sha1 77c8853919be
+  chapters/ch12-hbev.tex                            16872 B sha1 f5d73b59afa4
+  chapters/ch13-cores-galaxies.tex                  17374 B sha1 3995a0adb2ad
+  chapters/ch14-dissipation.tex                     17432 B sha1 f074631d092f
+  chapters/ch15-numerics.tex                        11881 B sha1 724e3b4293db
+  chapters/ch16-falsifiers.tex                      16880 B sha1 782a93c84599
+  chapters/ch17-agenda.tex                          40850 B sha1 6da033e1db39
+  chapters/ch18-epilogue.tex                         4617 B sha1 c50795eceeb5
+  figs/fig01-scalar-vs-gr.tex                        1995 B sha1 1e1a84523168
+  figs/fig02-derivation-spine.tex                    1226 B sha1 3499418da8b3
+  frontmatter/notation.tex                           1681 B sha1 44c88273d891
+  frontmatter/preface.tex                            1590 B sha1 c999d0b7c732
+  namcg-book7.tex                                    4293 B sha1 2d42d238122e
+==============================================================================
+CLASS A - every site where the manuscript fixes g_s to g_dagger or to a number
+  [OK ] chapters/appD-empirical.tex L20 contains '\\(g_s=g_\\dagger=1.20\\times10^{-10}\\,\\mathrm{m\\,s^{-2}}\\)'
+        chapters/appD-empirical.tex L20    | \(g_s=g_\dagger=1.20\times10^{-10}\,\mathrm{m\,s^{-2}}\),
+  [OK ] chapters/appD-empirical.tex L42 contains '\\item \\(\\nu_{\\sqrt{}}\\) with \\(g_s\\) fixed at \\(g_\\dagger\\)'
+        chapters/appD-empirical.tex L42    | \item \(\nu_{\sqrt{}}\) with \(g_s\) fixed at \(g_\dagger\)
+  [OK ] chapters/appD-empirical.tex L55 contains '(fixed \\(g_s=g_\\dagger\\))'
+        chapters/appD-empirical.tex L55    | \(\nu_{\sqrt{}}\) (fixed \(g_s=g_\dagger\)) & 0 & \(1.695\times10^5\) & \(1.695\times10^5\) & \(1.20\times10^{-10}\) \\
+  [OK ] chapters/appD-empirical.tex L65 contains '\\(g_s=1.20\\times10^{-10}\\,\\mathrm{m\\,s^{-2}}\\)'
+        chapters/appD-empirical.tex L65    | \(g_s=1.20\times10^{-10}\,\mathrm{m\,s^{-2}}\). Relative to the
+  [OK ] chapters/appD-empirical.tex L94 contains 'def v_namcg(r, vb, gs=G_DAGGER):'
+        chapters/appD-empirical.tex L94    | def v_namcg(r, vb, gs=G_DAGGER):
+  [OK ] chapters/appE-rar-bridge.tex L184 contains 'empirical comparison, setting \\(g_s=g_\\dagger\\) reproduces'
+        chapters/appE-rar-bridge.tex L184   | empirical comparison, setting \(g_s=g_\dagger\) reproduces
+  [OK ] chapters/ch13-cores-galaxies.tex L281 contains '\\(g_s=g_\\dagger=1.20\\times 10^{-10}\\,\\mathrm{m\\,s^{-2}}\\)'
+        chapters/ch13-cores-galaxies.tex L281   | \(g_s=g_\dagger=1.20\times 10^{-10}\,\mathrm{m\,s^{-2}}\)
+  [OK ] chapters/appH-microscopic-proofs.tex L11259 contains 'against SPARC with \\(g_s\\) fixed to the empirical value'
+        chapters/appH-microscopic-proofs.tex L11259 | against SPARC with \(g_s\) fixed to the empirical value
+  supporting: the value g_dagger is itself defined empirically at
+  [OK ] chapters/appE-rar-bridge.tex L72 contains 'with \\(g_\\dagger=(1.20\\pm 0.02)\\times 10^{-10}\\,\\mathrm{m\\,s^{-2'
+        chapters/appE-rar-bridge.tex L72    | with \(g_\dagger=(1.20\pm 0.02)\times 10^{-10}\,\mathrm{m\,s^{-2}}\)
+  [OK ] chapters/appD-empirical.tex L77 contains 'G_DAGGER = 1.20e-10'
+        chapters/appD-empirical.tex L77    | G_DAGGER = 1.20e-10
+  [OK ] chapters/appD-empirical.tex L19 contains 'single scale fixed at the published value'
+        chapters/appD-empirical.tex L19    | single scale fixed at the published value
+  [OK ] chapters/appD-empirical.tex L64 contains 'statistically indistinguishable; the free fit returns'
+        chapters/appD-empirical.tex L64    | statistically indistinguishable; the free fit returns
+  [OK ] chapters/appH-microscopic-proofs.tex L11260 contains '\\(g_\\dagger\\). This is a coefficient-level consistency check, no'
+        chapters/appH-microscopic-proofs.tex L11260 | \(g_\dagger\). This is a coefficient-level consistency check, not
+  CLASS A total: 8 sites in 4 files
+  [OK ] CLASS A has 8 sites (the review names 6; appD L42 and appD L94 are additional and were found by this scan)
+==============================================================================
+CLASS B - g_s = c_star kappa_IR, relational, c_star undetermined
+  [OK ] chapters/ch17-agenda.tex L577 contains 'g_s=c_\\star\\,\\kappa_{\\mathrm{IR}},'
+        chapters/ch17-agenda.tex L577   | g_s=c_\star\,\kappa_{\mathrm{IR}},
+  [OK ] chapters/appE-rar-bridge.tex L250 contains '\\(g_s=c_\\star\\kappa_{\\mathrm{IR}}\\) and \\(c_\\star\\) fixed by the'
+        chapters/appE-rar-bridge.tex L250   | \(g_s=c_\star\kappa_{\mathrm{IR}}\) and \(c_\star\) fixed by the
+  [OK ] chapters/appH-microscopic-proofs.tex L11362 contains '\\(g_s=c_\\star\\kappa_{\\mathrm{IR}}\\) in Chapter~\\ref{ch:agenda} b'
+        chapters/appH-microscopic-proofs.tex L11362 | \(g_s=c_\star\kappa_{\mathrm{IR}}\) in Chapter~\ref{ch:agenda} before claiming
+  [OK ] chapters/appE-rar-bridge.tex L251 contains 'calculation. Then \\(g_s\\) is not a SPARC fit, and'
+        chapters/appE-rar-bridge.tex L251   | calculation. Then \(g_s\) is not a SPARC fit, and
+  NOTE: ch17 L577 is INSIDE the criterion equation eq:gap-H (ch17 L571-L578,
+        155 B), which the accepted edit does not touch.
+  [OK ] eq:gap-H is 155 B / sha1 9f13fe9f... and contains g_s=c_\star\,\kappa_{\mathrm{IR}}
+  [OK ] eq:gap-H itself carries the relational c_star definition
+==============================================================================
+CLASS C - a definite numerical order-one factor written for g_s against kappa_IR
+  [OK ] chapters/appE-rar-bridge.tex L174 contains '\\frac{\\kappa_{\\mathrm{IR}}}{2\\pi},'
+        chapters/appE-rar-bridge.tex L174   | \frac{\kappa_{\mathrm{IR}}}{2\pi},
+  [OK ] chapters/appE-rar-bridge.tex L179 contains 'and the order-one factor in \\(g_s\\sim\\kappa_{\\mathrm{IR}}/(2\\pi)'
+        chapters/appE-rar-bridge.tex L179   | and the order-one factor in \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\)
+  [OK ] chapters/appH-microscopic-proofs.tex L11360 contains '\\(g_s\\sim\\kappa_{\\mathrm{IR}}/(2\\pi)\\) in'
+        chapters/appH-microscopic-proofs.tex L11360 | \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\) in
+  [OK ] chapters/appE-rar-bridge.tex L180 contains 'is a working convention of this assumption, not fixed here; both'
+        chapters/appE-rar-bridge.tex L180   | is a working convention of this assumption, not fixed here; both are
+  exhaustive 2pi scan restricted to the g_s / kappa_IR domain: 3 hits
+        chapters/appE-rar-bridge.tex L174   | \frac{\kappa_{\mathrm{IR}}}{2\pi},
+        chapters/appE-rar-bridge.tex L179   | and the order-one factor in \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\)
+        chapters/appH-microscopic-proofs.tex L11360 | \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\) in
+  [OK ] exactly 3 in-domain 2pi lines, all the same relation
+  [OK ] the 3 in-domain 2pi lines are exactly CLASS C
+==============================================================================
+CLASS D - kappa_IR itself is unfixed
+  [OK ] chapters/appE-rar-bridge.tex L176 contains 'where \\(\\kappa_{\\mathrm{IR}}\\) is a putative surface gravity of '
+        chapters/appE-rar-bridge.tex L176   | where \(\kappa_{\mathrm{IR}}\) is a putative surface gravity of an
+  [OK ] chapters/appE-rar-bridge.tex L177 contains 'infrared boundary, not a new galactic parameter. The manuscript '
+        chapters/appE-rar-bridge.tex L177   | infrared boundary, not a new galactic parameter. The manuscript does
+  [OK ] chapters/appE-rar-bridge.tex L178 contains 'not supply a specific boundary geometry from which it is defined'
+        chapters/appE-rar-bridge.tex L178   | not supply a specific boundary geometry from which it is defined,
+  [OK ] chapters/appE-rar-bridge.tex L242 contains 'nor this appendix specifies a stationary boundary geometry from '
+        chapters/appE-rar-bridge.tex L242   | nor this appendix specifies a stationary boundary geometry from which
+  [OK ] chapters/appE-rar-bridge.tex L243 contains '\\(\\kappa_{\\mathrm{IR}}\\) is defined or normalized; constructing '
+        chapters/appE-rar-bridge.tex L243   | \(\kappa_{\mathrm{IR}}\) is defined or normalized; constructing it is
+  [OK ] chapters/appE-rar-bridge.tex L244 contains 'part of Problem~H.'
+        chapters/appE-rar-bridge.tex L244   | part of Problem~H.
+  => the accurate span for 'kappa_IR is unfixed' is appE L176-L179 and L241-L244.
+     review-r1.md cited appE L177-L178; the clause 'does not supply ... is defined'
+     completes on L178-L179, so L177-L178 is one line short. Site correct, span short.
+==============================================================================
+CLASS E - 2pi-bearing numerical relations OUTSIDE the g_s/kappa_IR domain
+  These are what falsified proposal-r1.md's broad claim beyond the six sites.
+  [OK ] chapters/appE-rar-bridge.tex L149 contains '\\begin{equation}'
+        chapters/appE-rar-bridge.tex L149   | \begin{equation}
+  [OK ] chapters/appE-rar-bridge.tex L150 contains '\\label{eq:appE-coinc}'
+        chapters/appE-rar-bridge.tex L150   | \label{eq:appE-coinc}
+  [OK ] chapters/appE-rar-bridge.tex L151 contains '2\\pi g_\\dagger'
+        chapters/appE-rar-bridge.tex L151   | 2\pi g_\dagger
+  [OK ] chapters/appE-rar-bridge.tex L155 contains 'c^2\\sqrt{\\Lambda/3},'
+        chapters/appE-rar-bridge.tex L155   | c^2\sqrt{\Lambda/3},
+  [OK ] chapters/appE-rar-bridge.tex L157 contains 'says that the SPARC scale sits, to a factor of order \\(2\\pi\\),'
+        chapters/appE-rar-bridge.tex L157   | says that the SPARC scale sits, to a factor of order \(2\pi\),
+  [OK ] chapters/appE-rar-bridge.tex L272 contains 'The numerical coincidence'
+        chapters/appE-rar-bridge.tex L272   | The numerical coincidence
+  [OK ] chapters/appE-rar-bridge.tex L273 contains '\\(cH_0/2\\pi\\sim g_\\dagger\\) may be recorded after'
+        chapters/appE-rar-bridge.tex L273   | \(cH_0/2\pi\sim g_\dagger\) may be recorded after
+  [OK ] chapters/appE-rar-bridge.tex L274 contains '\\(\\Delta k\\) is computed, not used to fix \\(g_s\\).'
+        chapters/appE-rar-bridge.tex L274   | \(\Delta k\) is computed, not used to fix \(g_s\).
+  [OK ] chapters/appE-rar-bridge.tex L306 contains 'Compare with \\(g_\\dagger\\). This is a coincidence'
+        chapters/appE-rar-bridge.tex L306   | Compare with \(g_\dagger\). This is a coincidence
+  The diamond Unruh surface gravity \kappa (NOT \kappa_IR) also carries 2pi:
+  [OK ] chapters/appB-modular.tex L127 contains '=\\frac{2\\pi}{\\kappa}'
+        chapters/appB-modular.tex L127   | =\frac{2\pi}{\kappa}
+  [OK ] chapters/appB-modular.tex L207 contains '\\(\\kappa/2\\pi\\). Match the factor in~\\eqref{eq:appB-BW}.'
+        chapters/appB-modular.tex L207   | \(\kappa/2\pi\). Match the factor in~\eqref{eq:appB-BW}.
+  [OK ] chapters/appE-rar-bridge.tex L145 contains '\\(T_{\\mathrm{Unruh}}=\\kappa/2\\pi\\) and a modular Hamiltonian'
+        chapters/appE-rar-bridge.tex L145   | \(T_{\mathrm{Unruh}}=\kappa/2\pi\) and a modular Hamiltonian
+  => \kappa (diamond/boundary surface gravity) and \kappa_IR (putative infrared
+     boundary datum, appE L176-L177) are different objects; appE L157-L159 links
+     them as a coincidence of order 2pi, not as an identity.
+==============================================================================
+CLASS F - the manuscript's own rule that CLASS A is not a solution
+  [OK ] chapters/ch17-agenda.tex L593 contains '\\(g_s\\) to rotmod files is not a solution. Identifying'
+        chapters/ch17-agenda.tex L593   | \(g_s\) to rotmod files is not a solution. Identifying
+  [OK ] chapters/ch17-agenda.tex L592 contains 'Refitting \\(\\alpha\\), \\(r_s\\), or'
+        chapters/ch17-agenda.tex L592   | nonlocal kernel instead. Refitting \(\alpha\), \(r_s\), or
+  [OK ] chapters/ch17-agenda.tex L594 contains '\\(g_s\\) with \\(g_\\dagger\\) inside the replica calculation is'
+        chapters/ch17-agenda.tex L594   | \(g_s\) with \(g_\dagger\) inside the replica calculation is
+  [OK ] chapters/ch17-agenda.tex L595 contains 'not allowed; compare \\(\\kappa_{\\mathrm{IR}}\\) to \\(g_\\dagger\\)'
+        chapters/ch17-agenda.tex L595   | not allowed; compare \(\kappa_{\mathrm{IR}}\) to \(g_\dagger\)
+  [OK ] chapters/ch17-agenda.tex L596 contains 'only after the source-dependent gap and response are calculated.'
+        chapters/ch17-agenda.tex L596   | only after the source-dependent gap and response are calculated.
+  [OK ] chapters/appE-rar-bridge.tex L274 contains '\\(\\Delta k\\) is computed, not used to fix \\(g_s\\).'
+        chapters/appE-rar-bridge.tex L274   | \(\Delta k\) is computed, not used to fix \(g_s\).
+  [OK ] chapters/appH-microscopic-proofs.tex L11357 contains 'weight from the microscopic theory. Fix the normalization relati'
+        chapters/appH-microscopic-proofs.tex L11357 | weight from the microscopic theory. Fix the normalization relating
+  [OK ] chapters/appH-microscopic-proofs.tex L11358 contains '\\(g_s\\) to \\(\\kappa_{\\mathrm{IR}}\\) independently of galaxy data'
+        chapters/appH-microscopic-proofs.tex L11358 | \(g_s\) to \(\kappa_{\mathrm{IR}}\) independently of galaxy data.
+  => ch17 L592-L596, INSIDE the very Problem H criterion paragraph that F-24 sits
+     in, already states that identifying g_s with g_dagger is not allowed as a
+     solution. Neither review records this. It is the strongest internal support
+     for the narrowed claim and it is in the same chapter as the edit.
+==============================================================================
+F-24 IS UNCHANGED: numeric c_star assignments in the manuscript
+  [OK ] exactly 2 numeric c_star assignments (found 2)
+        chapters/ch17-agenda.tex L580   | and not from galaxy data. The values \(c_\star=1\) and
+        chapters/ch17-agenda.tex L581   | \(c_\star=1/(2\pi)\) both appear in this manuscript; neither is
+  [OK ] both are ch17 L580-L581, i.e. the false claim itself
+  => CLASS A/B/C/D/E/F change nothing about F-24 or about the accepted edit.
+==============================================================================
+FILES READ: 35
+  chapters/appA-seeley-dewitt.tex                7d1dcd669169e172ed469b2fe88487d348f4f157
+  chapters/appB-modular.tex                      0ad481d1d81b5f1c42b09a370c33728f50986423
+  chapters/appC-integrator.tex                   30d779bf2bb694bce81961c855925148b2e26da3
+  chapters/appD-empirical.tex                    7344808b485414f351c10c62a498e84ffe5d6153
+  chapters/appE-rar-bridge.tex                   ceee49ea54a5cc038d3536a2a2865b48d99062c3
+  chapters/appF-field-equation.tex               383f4b7466d0b045743eefee9c26716a92f0c0ac
+  chapters/appG-sector-entropy.tex               356470f268a381e42fee14cd20ac8d5b191c4bc8
+  chapters/appH-microscopic-proofs.tex           2facdcda4aeea6198a92bbae25f39228d3232d27
+  chapters/appI-gaia-wide.tex                    2034f9113aef1718421423912944efda576ae771
+  chapters/appJ-summary.tex                      aca0b8ea434ca642a96973eba42d13e0d9c8baf2
+  chapters/appK-endomorphism.tex                 cdb76d7187063a0348c3aecc020997c28649c4d7
+  chapters/appL-coupling.tex                     c50faba9167ea7901ad6dd3828a38614ff1aa584
+  chapters/ch01-geometrogenesis.tex              cc1093c3ea7ff48ce04c8192648f042d2d759d22
+  chapters/ch02-preliminaries.tex                283a0183507a4499e87e50d733e7532ba0c537f6
+  chapters/ch03-matrix-action.tex                b6998ecd6eb7b822335dc03a2cbe758dcf1c4eeb
+  chapters/ch04-vierbein-emergence.tex           8900666d5e0f35f59fab493ae64da8e7884b6f11
+  chapters/ch05-lorentz-decomposition.tex        fe6b354dd19eb270fe4b9bc2bb35c2b9fed3a9c9
+  chapters/ch06-entanglement-equilibrium.tex     ab03e6b0e16d07b88fc5648bd5d64d63ccaa0611
+  chapters/ch07-massless-tensor.tex              2cb278563390ee1b80d4188b259c6f7db731bd8c
+  chapters/ch08-heat-kernel.tex                  0bfbb4c6cd8b14865e1a71ff91ec45b8787274cc
+  chapters/ch09-ultraviolet.tex                  f0cfc2f145399c4f3875a4d8f5a0e4469c66816e
+  chapters/ch10-lorentz-locking.tex              a13d4797891deb9a140f28fc5ef387ae6cd822e8
+  chapters/ch11-conservation.tex                 77c8853919be614a3fae33b3d5ea8e4678f5e6dc
+  chapters/ch12-hbev.tex                         f5d73b59afa4156096447c0f1872cda1b1ea57eb
+  chapters/ch13-cores-galaxies.tex               3995a0adb2ad1fd4e9e244a2caab2da9d738ed60
+  chapters/ch14-dissipation.tex                  f074631d092fb6b63cef70215fc0f320e1a5e7a1
+  chapters/ch15-numerics.tex                     724e3b4293db42d816125c8a3f8f10652b4c6a57
+  chapters/ch16-falsifiers.tex                   782a93c845993b9be6d64120e2b8e4d86f482dce
+  chapters/ch17-agenda.tex                       6da033e1db39ac3b0a5363af4c6d7b52ae972359
+  chapters/ch18-epilogue.tex                     c50795eceeb5de216237a9ab6422ca5a935f4556
+  figs/fig01-scalar-vs-gr.tex                    1e1a84523168255c501fd2bdc0095386ed37e129
+  figs/fig02-derivation-spine.tex                3499418da8b3a07bb3c62f9fa7bc2cfe0dac6701
+  frontmatter/notation.tex                       44c88273d891fc129d010665daae297189695022
+  frontmatter/preface.tex                        c999d0b7c73254bc8fa5fcd2655a07be6412a582
+  namcg-book7.tex                                2d42d238122e12dc490b5de49c0b4a4d596c14c0
+==============================================================================
+GS SITES COMPLETE FAILURES: 0
+GS SITES COMPLETE PASS
+run_capped: rc=0 wall=0.8s

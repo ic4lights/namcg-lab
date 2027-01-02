@@ -1,0 +1,14 @@
+compile certificate (cert354base): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+6da033e1db39ac3b0a5363af4c6d7b52ae972359 chapters/ch17-agenda.tex (40850 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt
+Output written: 734 pages, 5075022 bytes
+probe 'None of the appendices': 1
+probe 'both appear in this manuscript': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+BASELINE CERT OK = True

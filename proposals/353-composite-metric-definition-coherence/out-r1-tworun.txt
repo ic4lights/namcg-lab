@@ -1,0 +1,26 @@
+========================================================================
+TWORUN-353 TEST 1: the audit's own output, run directly, twice
+  run A: 989 bytes  sha1 3970e626be0da655dc92be6062f5150cd6a17c0b
+  run B: 989 bytes  sha1 3970e626be0da655dc92be6062f5150cd6a17c0b
+  byte-identical: True
+  => the audit is deterministic; its own output IS a legitimate pin target
+========================================================================
+TWORUN-353 TEST 2: the same command through run_capped, N=8
+  run 0: 1017 bytes  sha1 d55f95e9adf7e5803e2d3a26b93d4e72f3c66e09  footer 'run_capped: rc=0 wall=0.2s'
+  run 1: 1017 bytes  sha1 9e79498d2d0dd887ba7ee4e8170fd91e015b0c51  footer 'run_capped: rc=0 wall=0.3s'
+  run 2: 1017 bytes  sha1 d55f95e9adf7e5803e2d3a26b93d4e72f3c66e09  footer 'run_capped: rc=0 wall=0.2s'
+  run 3: 1017 bytes  sha1 d55f95e9adf7e5803e2d3a26b93d4e72f3c66e09  footer 'run_capped: rc=0 wall=0.2s'
+  run 4: 1017 bytes  sha1 d55f95e9adf7e5803e2d3a26b93d4e72f3c66e09  footer 'run_capped: rc=0 wall=0.2s'
+  run 5: 1017 bytes  sha1 d55f95e9adf7e5803e2d3a26b93d4e72f3c66e09  footer 'run_capped: rc=0 wall=0.2s'
+  run 6: 1017 bytes  sha1 d55f95e9adf7e5803e2d3a26b93d4e72f3c66e09  footer 'run_capped: rc=0 wall=0.2s'
+  run 7: 1017 bytes  sha1 9e79498d2d0dd887ba7ee4e8170fd91e015b0c51  footer 'run_capped: rc=0 wall=0.3s'
+  (a) footer-stripped == direct output, on every run: True
+  (b) all differing lines are run_capped footers: True
+  (c) one identical AUDIT-353 PASS line across all 8 wrapped runs and the direct run: True
+  MEASURE: 2 distinct footer strings, 2 distinct sha1 values over 8 runs
+           'run_capped: rc=0 wall=0.2s'
+           'run_capped: rc=0 wall=0.3s'
+  => direct evidence: the same checked content yields 2 different sha1 values purely from the footer. Pinning a wrapped capture is unstable.
+========================================================================
+TWORUN-353 PASS - TEST 1: the audit's own output is byte-identical across runs (989 bytes, sha1 3970e626be0da655dc92be6062f5150cd6a17c0b). TEST 2: over 8 wrapped runs the footer-stripped bytes equal that output exactly, every differing line is a run_capped footer, and one AUDIT-353 PASS line is common to all; 2 distinct sha1 values were observed, which is the direct evidence that a sha1 pin on a wrapped capture is not a re-runnable invariant.
+run_capped: rc=0 wall=3.0s

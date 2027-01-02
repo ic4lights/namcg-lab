@@ -1,0 +1,121 @@
+==========================================================================
+(1) PRE FILE PINS
+  PASS  chapters/ch01-geometrogenesis.tex          bytes 17268 CRLF 398 sha1 cc1093c3ea7f bareLF 0
+  PASS  chapters/ch02-preliminaries.tex            bytes 23859 CRLF 585 sha1 283a0183507a bareLF 0
+  PASS  chapters/ch03-matrix-action.tex            bytes 38966 CRLF 934 sha1 b6998ecd6eb7 bareLF 0
+  PASS  chapters/ch04-vierbein-emergence.tex       bytes 19928 CRLF 454 sha1 8900666d5e0f bareLF 0
+  PASS  figs/fig02-derivation-spine.tex            bytes 1226 CRLF 41 sha1 3499418da8b3 bareLF 0
+  PASS  frontmatter/notation.tex                   bytes 1681 CRLF 35 sha1 44c88273d891 bareLF 0
+  PASS  chapters/ch17-agenda.tex                   bareLF 0
+  PASS  chapters/appH-microscopic-proofs.tex       bytes 1886101 CRLF 12023 sha1 2facdcda4aee bareLF 0
+  PASS  README.md                                  bareLF 0
+==========================================================================
+(2) CITATIONS - exact substring at the claimed line
+  parsed 175 citations: 175 OK, 0 BAD
+==========================================================================
+(4a) POSITIVE CONTROL on the citation test - these MUST fail
+  CTRL-OK  chapters/ch01-geometrogenesis.tex L54 correctly rejected
+  CTRL-OK  chapters/ch02-preliminaries.tex L120 correctly rejected
+  CTRL-OK  chapters/ch04-vierbein-emergence.tex L88 correctly rejected
+  CTRL-OK  frontmatter/notation.tex L18 correctly rejected
+==========================================================================
+(3) LABEL CENSUS over chapters/figs/frontmatter/*.tex
+  eq:composite-metric
+      defined 1: chapters/ch01-geometrogenesis.tex L53
+      used    0: NONE
+  eq:composite-vierbein
+      defined 1: chapters/ch02-preliminaries.tex L119
+      used    2: chapters/ch02-preliminaries.tex L123:eqref, chapters/ch02-preliminaries.tex L585:eqref
+  eq:vierbein-next
+      defined 1: chapters/ch03-matrix-action.tex L928
+      used    0: NONE
+  eq:spine
+      defined 1: chapters/ch01-geometrogenesis.tex L225
+      used    1: figs/fig02-derivation-spine.tex L41:eqref
+  fig:spine
+      defined 1: chapters/ch01-geometrogenesis.tex L250
+      used    0: NONE
+  eq:vev-is-frame
+      defined 1: chapters/ch04-vierbein-emergence.tex L91
+      used    24: chapters/appH-microscopic-proofs.tex L8352:eqref, chapters/appH-microscopic-proofs.tex L8357:eqref, chapters/appH-microscopic-proofs.tex L8883:eqref, chapters/appH-microscopic-proofs.tex L8975:eqref, chapters/appH-microscopic-proofs.tex L9020:eqref, chapters/appH-microscopic-proofs.tex L9098:eqref ... (24 total)
+  def:composite-metric
+      defined 1: chapters/ch04-vierbein-emergence.tex L156
+      used    3: chapters/appH-microscopic-proofs.tex L10346:ref, chapters/ch16-falsifiers.tex L35:ref, chapters/ch17-agenda.tex L29:ref
+  eq:g-from-e
+      defined 1: chapters/ch04-vierbein-emergence.tex L161
+      used    17: chapters/appH-microscopic-proofs.tex L8352:eqref, chapters/appH-microscopic-proofs.tex L8357:eqref, chapters/appH-microscopic-proofs.tex L8364:eqref, chapters/appH-microscopic-proofs.tex L8716:eqref, chapters/appH-microscopic-proofs.tex L9109:eqref, chapters/appH-microscopic-proofs.tex L9196:eqref ... (17 total)
+  eq:naive-vierbein
+      defined 1: chapters/ch04-vierbein-emergence.tex L46
+      used    2: chapters/ch04-vierbein-emergence.tex L88:eqref, chapters/ch04-vierbein-emergence.tex L100:eqref
+  def:vierbein
+      defined 1: chapters/ch04-vierbein-emergence.tex L117
+      used    8: chapters/appH-microscopic-proofs.tex L8387:ref, chapters/ch04-vierbein-emergence.tex L104:ref, chapters/ch04-vierbein-emergence.tex L107:ref, chapters/ch04-vierbein-emergence.tex L375:ref, chapters/ch04-vierbein-emergence.tex L398:ref, chapters/ch09-ultraviolet.tex L399:ref ... (8 total)
+  ass:nondeg
+      defined 1: chapters/ch04-vierbein-emergence.tex L171
+      used    42: chapters/appH-microscopic-proofs.tex L8376:ref, chapters/appH-microscopic-proofs.tex L8387:ref, chapters/appH-microscopic-proofs.tex L8427:ref, chapters/appH-microscopic-proofs.tex L8875:ref, chapters/appH-microscopic-proofs.tex L9261:ref, chapters/appH-microscopic-proofs.tex L9300:ref ... (42 total)
+  eq:vierbein-def
+      defined 1: chapters/ch02-preliminaries.tex L82
+      used    1: chapters/ch02-preliminaries.tex L122:eqref
+  ch:vierbein-emergence
+      defined 1: chapters/ch04-vierbein-emergence.tex L2
+      used    33: chapters/appH-microscopic-proofs.tex L8384:ref, chapters/appH-microscopic-proofs.tex L8572:ref, chapters/appH-microscopic-proofs.tex L9261:ref, chapters/appH-microscopic-proofs.tex L9300:ref, chapters/appH-microscopic-proofs.tex L9327:ref, chapters/appH-microscopic-proofs.tex L9340:ref ... (33 total)
+  eq:higgs-frame
+      defined 1: chapters/ch04-vierbein-emergence.tex L84
+      used    0: NONE
+  eq:official-vierbein
+      defined 1: chapters/ch04-vierbein-emergence.tex L121
+      used    1: chapters/ch04-vierbein-emergence.tex L113:eqref
+  eq:const-vev
+      defined 1: chapters/ch04-vierbein-emergence.tex L36
+      used    1: chapters/ch04-vierbein-emergence.tex L54:eqref
+  eq:VEV
+      defined 1: chapters/ch03-matrix-action.tex L270
+      used    9: chapters/appH-microscopic-proofs.tex L8333:eqref, chapters/appH-microscopic-proofs.tex L8836:eqref, chapters/appH-microscopic-proofs.tex L9337:eqref, chapters/appH-microscopic-proofs.tex L9340:eqref, chapters/ch03-matrix-action.tex L277:eqref, chapters/ch03-matrix-action.tex L282:eqref ... (9 total)
+  sec:ch4-obstruction
+      defined 1: chapters/ch04-vierbein-emergence.tex L32
+      used    1: chapters/ch04-vierbein-emergence.tex L409:ref
+==========================================================================
+(6a) SITE CENSUS - every occurrence of the abandoned leg, PRE state
+  '\\partial_\\mu\\Phi^{IA}' occurs on 11 lines: 7 outside ch04, 4 inside ch04
+      chapters/ch01-geometrogenesis.tex L54
+      chapters/ch01-geometrogenesis.tex L231
+      chapters/ch02-preliminaries.tex L120
+      chapters/ch02-preliminaries.tex L545
+      chapters/ch03-matrix-action.tex L929
+      chapters/ch04-vierbein-emergence.tex L42
+      chapters/ch04-vierbein-emergence.tex L49
+      chapters/ch04-vierbein-emergence.tex L71
+      chapters/ch04-vierbein-emergence.tex L127
+      figs/fig02-derivation-spine.tex L17
+      frontmatter/notation.tex L18
+==========================================================================
+(5) SPLICED FILES shipped with this proposal
+  imported 11 edits from the generator
+  PASS  chapters/ch01-geometrogenesis.tex          17326 B  CRLF 400  sha1 57aa90e9bd39
+      E1   new x1  old x0  OK
+      E2   new x1  old x0  OK
+  PASS  chapters/ch02-preliminaries.tex            24011 B  CRLF 589  sha1 f7e4385476e5
+      E3a  new x1  old x0  OK
+      E3b  new x1  old x0  OK
+      E4   new x1  old x0  OK
+      E5   new x1  old x0  OK
+      E6   new x1  old x0  OK
+  PASS  chapters/ch03-matrix-action.tex            38976 B  CRLF 934  sha1 814c74e6e990
+      E7   new x1  old x0  OK
+      E8   new x1  old x0  OK
+  PASS  figs/fig02-derivation-spine.tex            1221 B  CRLF 41  sha1 dfb8c2f2b314
+      E9   new x1  old x0  OK
+  PASS  frontmatter/notation.tex                   1679 B  CRLF 35  sha1 731c5cf8e0bf
+      E10  new x1  old x0  OK
+==========================================================================
+(4b) POSITIVE CONTROL on the edit-landing test (both directions)
+  CTRL-OK  E1 new x1, old x0, corrupted probe rejected, old+LF rejected
+==========================================================================
+(6b) ch04 untouched
+  PASS  ch04 sha1 8900666d5e0f
+==========================================================================
+(6c) residual abandoned leg in the spliced set
+  residual sites: 0 []
+==========================================================================
+RESULT: ALL PASS - 175/175 citations OK, 4 citation controls fired, 9 PRE pins verified, 5 POST pins verified, 11 edits landed, 18 labels resolved, site census 11 (7 out + 4 in ch04)
+run_capped: rc=0 wall=0.8s

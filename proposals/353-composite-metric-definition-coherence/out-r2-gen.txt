@@ -1,0 +1,59 @@
+PRE   chapters/ch01-geometrogenesis.tex          sha1 cc1093c3ea7f  17268 B
+PRE   chapters/ch02-preliminaries.tex            sha1 283a0183507a  23859 B
+PRE   chapters/ch03-matrix-action.tex            sha1 b6998ecd6eb7  38966 B
+PRE   figs/fig02-derivation-spine.tex            sha1 3499418da8b3  1226 B
+PRE   frontmatter/notation.tex                   sha1 44c88273d891  1681 B
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+GEN-353 G1 label-neutrality OK (0 labels in old, 0 in new; control fired)
+GEN-353 G2 escape-guard teeth OK (clean CLEAN; corrupted -> ['orphan-name'])
+GEN-353 G3 symbol-scope OK (v only in ch03, ch01 spine, fig02, notation)
+GEN-353 G4 no-regression OK (abandoned leg absent; E3a carries the clause)
+GEN-353 G5 notation-row shape OK (2 ampersands, 1 row terminator, content kept)
+EDIT  E1   chapters/ch01-geometrogenesis.tex        PRE  17268 B  POST  17331 B  delta +63
+EDIT  E2   chapters/ch01-geometrogenesis.tex        PRE  17331 B  POST  17326 B  delta -5
+EDIT  E3a  chapters/ch02-preliminaries.tex          PRE  23859 B  POST  23909 B  delta +50
+EDIT  E3b  chapters/ch02-preliminaries.tex          PRE  23909 B  POST  23950 B  delta +41
+EDIT  E4   chapters/ch02-preliminaries.tex          PRE  23950 B  POST  24033 B  delta +83
+EDIT  E5   chapters/ch02-preliminaries.tex          PRE  24033 B  POST  24018 B  delta -15
+EDIT  E6   chapters/ch02-preliminaries.tex          PRE  24018 B  POST  24011 B  delta -7
+EDIT  E7   chapters/ch03-matrix-action.tex          PRE  38966 B  POST  38974 B  delta +8
+EDIT  E8   chapters/ch03-matrix-action.tex          PRE  38974 B  POST  38976 B  delta +2
+EDIT  E9   figs/fig02-derivation-spine.tex          PRE   1226 B  POST   1221 B  delta -5
+EDIT  E10  frontmatter/notation.tex                 PRE   1681 B  POST   1679 B  delta -2
+POST  chapters/ch01-geometrogenesis.tex          sha1 57aa90e9bd39  17326 B  CRLF 400  naive-leg 0
+POST  chapters/ch02-preliminaries.tex            sha1 f7e4385476e5  24011 B  CRLF 589  naive-leg 0
+POST  chapters/ch03-matrix-action.tex            sha1 814c74e6e990  38976 B  CRLF 934  naive-leg 0
+POST  figs/fig02-derivation-spine.tex            sha1 dfb8c2f2b314  1221 B  CRLF 41  naive-leg 0
+POST  frontmatter/notation.tex                   sha1 731c5cf8e0bf  1679 B  CRLF 35  naive-leg 0
+ch04  untouched and re-pinned, sha1 8900666d5e0f
+residual abandoned-leg sites in the spliced files: 0 []
+  label eq:composite-metric      defined 1 time(s) in the spliced set
+  label eq:composite-vierbein    defined 1 time(s) in the spliced set
+  label eq:vierbein-next         defined 1 time(s) in the spliced set
+  label eq:spine                 defined 1 time(s) in the spliced set
+WROTE C:\Users\redgi\Projects\namcg-lab@gpu\proposals\353-composite-metric-definition-coherence\chapters__ch01-geometrogenesis.tex.spliced.tex
+WROTE C:\Users\redgi\Projects\namcg-lab@gpu\proposals\353-composite-metric-definition-coherence\chapters__ch02-preliminaries.tex.spliced.tex
+WROTE C:\Users\redgi\Projects\namcg-lab@gpu\proposals\353-composite-metric-definition-coherence\chapters__ch03-matrix-action.tex.spliced.tex
+WROTE C:\Users\redgi\Projects\namcg-lab@gpu\proposals\353-composite-metric-definition-coherence\figs__fig02-derivation-spine.tex.spliced.tex
+WROTE C:\Users\redgi\Projects\namcg-lab@gpu\proposals\353-composite-metric-definition-coherence\frontmatter__notation.tex.spliced.tex
+GEN-353 OK
+run_capped: rc=0 wall=0.2s

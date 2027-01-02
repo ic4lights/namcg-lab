@@ -1,0 +1,25 @@
+mode                 : splice
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg352cert2_ajs8zph6
+repo root            : C:\Users\redgi\Projects\namcg-lab@gpu
+spliced file        : 1886101 B
+probes               : ['does not have the pointwise symbol', 'does not make the composition pointwise', 'derivatives fall on', 'is a Fourier multiplier because', 'hence unbounded in', 'standard symbol is']
+compile certificate (c352r2): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+2facdcda4aeea6198a92bbae25f39228d3232d27 chapters/appH-microscopic-proofs.tex (1886101 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt
+Output written: 734 pages, 5075022 bytes
+probe 'does not have the pointwise symbol': 1
+probe 'does not make the composition pointwise': 2
+probe 'derivatives fall on': 2
+probe 'is a Fourier multiplier because': 1
+probe 'hence unbounded in': 1
+probe 'standard symbol is': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+CERT_352_R2_SPLICE: PASS
+run_capped: rc=0 wall=20.8s

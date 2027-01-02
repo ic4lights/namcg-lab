@@ -1,0 +1,30 @@
+CERT-IN chapters/ch01-geometrogenesis.tex          sha1 57aa90e9bd39  17326 B
+CERT-IN chapters/ch02-preliminaries.tex            sha1 f7e4385476e5  24011 B
+CERT-IN chapters/ch03-matrix-action.tex            sha1 814c74e6e990  38976 B
+CERT-IN figs/fig02-derivation-spine.tex            sha1 dfb8c2f2b314  1221 B
+CERT-IN frontmatter/notation.tex                   sha1 731c5cf8e0bf  1679 B
+scratch (outside the repository): C:\Users\redgi\AppData\Local\Temp\namcg353-cert-r1
+compile certificate (cert353): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+57aa90e9bd3992e484af891b3fa8a9a20038c758 chapters/ch01-geometrogenesis.tex (17326 B)
+f7e4385476e5fcd4701df81ef1742b2dc99d5421 chapters/ch02-preliminaries.tex (24011 B)
+814c74e6e990aee0be262c9b3903727653dad1de chapters/ch03-matrix-action.tex (38976 B)
+dfb8c2f2b3148a53353597de71a96fd38a7d4cdc figs/fig02-derivation-spine.tex (1221 B)
+731c5cf8e0bf8b05327d46b22f2cc600af006760 frontmatter/notation.tex (1679 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt
+Output written: 734 pages, 5075885 bytes
+probe 'built from a non-degenerate condensate frame': 1
+probe 'After condensation, with the internal': 1
+probe 'in units in which the condensate scale is one': 1
+probe 'supplies the normalization and the non-degeneracy hypothesis': 1
+probe 'posits the emergent vierbein as the normalized condensate vacuum': 1
+probe 'Nothing yet is a metric': 1
+probe 'condensate vacuum expectation value': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+CERT-353 PASS
+run_capped: rc=0 wall=20.5s

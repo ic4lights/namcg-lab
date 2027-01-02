@@ -1,0 +1,135 @@
+==============================================================================
+PART A - canonical payload recovered from gen_354_r1.py by AST extraction
+  [OK ] all four payload names recovered from the AST (got ['NEW1', 'NEW2', 'OLD1', 'OLD2'])
+  OLD1   117 B  sha1 9ac57adea8170e15e38871116871bdee8ed443c1
+  NEW1   212 B  sha1 e3f4a554b9ca9ebb29e2d9722cfa72bdd429aa03
+  OLD2    61 B  sha1 9bff8a9ec765bffc32c51571291c6f4d8707c58d
+  NEW2    73 B  sha1 b07bbf607f8eee9467bed21da5ee333743f499d8
+  OLD1 bytes: b'The values \\(c_\\star=1\\) and\r\n\\(c_\\star=1/(2\\pi)\\) both appear in this manuscript; neither is\r\nadopted, and a scaling'
+  NEW1 bytes: b'Appendix~\\ref{app:rar-bridge} states\r\n\\(g_s\\sim\\kappa_{\\mathrm{IR}}/(2\\pi)\\) and calls its order-one factor\r\na working convention that it does not fix; no value of\r\n\\(c_\\star\\) is fixed in the book, and a scaling'
+  OLD2 bytes: b'None of the appendices\r\nintroduces a new physical hypothesis.'
+  NEW2 bytes: b'None of the appendices named above\r\nintroduces a new physical hypothesis.'
+------------------------------------------------------------------------------
+  PRE chapters/ch17-agenda.tex  40850 B  sha1 6da033e1db39ac3b0a5363af4c6d7b52ae972359  CRLF=810  bareLF=0
+  [OK ] PRE length is the pinned 40850
+  [OK ] PRE sha1 is the pinned 6da033e1...  (ch17 UNCHANGED since r1)
+  PRE source lines (CRLF-terminated count + unterminated tail): 811
+  PRE trailing bytes: b'not\r\nbelong in the book.'
+  [OK ] OLD1 occurs exactly once in PRE
+  [OK ] OLD2 occurs exactly once in PRE
+  OFFSETS in PRE: OLD1 at byte 28921, OLD2 at byte 40679
+  OLD1 starts on line 580, OLD2 starts on line 808
+  [OK ] edits are ordered and disjoint
+------------------------------------------------------------------------------
+  POST re-derived by slicing: 40957 B  sha1 6437b15a88b238c3d1fd60528e7f54d7524be3c5
+  ch17-spliced-r1.tex       : 40957 B  sha1 6437b15a88b238c3d1fd60528e7f54d7524be3c5
+  [OK ] re-derived POST is byte-identical to the saved candidate
+  [OK ] POST sha1 is the pinned 6437b15a...
+  [OK ] POST length is the pinned 40957
+  [OK ] delta is +107 B
+  [OK ] POST has no bare LF
+  [OK ] POST has no BOM
+  [OK ] eq:gap-H label found in the file
+  [OK ] eq:gap-H label found in the file
+  eq:gap-H block PRE 155 B sha1 9f13fe9fe8109240e7bc98da548175d2c3c7fe42
+  eq:gap-H block POST 155 B sha1 9f13fe9fe8109240e7bc98da548175d2c3c7fe42
+  [OK ] eq:gap-H byte-identical at 155 B / 9f13fe9f...
+==============================================================================
+PART B - fenced latex blocks with byte offsets, and anchor-phrase multiplicity
+------------------------------------------------------------------------------
+proposal-r1.md: 48384 B  sha1 0582f4e04b0c95ed4a384b667791b3b9a3476139
+  fenced ```latex blocks: 6
+  block 0: md-lines 308-312  md-byte-offsets 18463-18699  236 B  sha1 7932dad3324c691414afd034813636c3843d9506
+           first line: b'and not from galaxy data. Appendix~\\ref{app:rar-bridge} stat'
+  block 1: md-lines 328-330  md-byte-offsets 19538-19677  139 B  sha1 9c2552aac8f9ddda545d79800fa7f99ff9faaa6d
+           first line: b'the RAR, simple MOND, and baryons-only. None of the appendic'
+  block 2: md-lines 378-381  md-byte-offsets 23065-23207  142 B  sha1 de4ec4bc6fca1ac58914df77d40ff0aacc965929
+           first line: b'and not from galaxy data. The values \\(c_\\star=1\\) and'
+  block 3: md-lines 386-390  md-byte-offsets 23239-23475  236 B  sha1 7932dad3324c691414afd034813636c3843d9506
+           first line: b'and not from galaxy data. Appendix~\\ref{app:rar-bridge} stat'
+  block 4: md-lines 411-413  md-byte-offsets 24502-24629  127 B  sha1 df0763d0da76c9e17381b6b3da722f1bf246c858
+           first line: b'the RAR, simple MOND, and baryons-only. None of the appendic'
+  block 5: md-lines 418-420  md-byte-offsets 24661-24800  139 B  sha1 9c2552aac8f9ddda545d79800fa7f99ff9faaa6d
+           first line: b'the RAR, simple MOND, and baryons-only. None of the appendic'
+  anchor-phrase offsets (every occurrence; a first-hit search is UNSAFE):
+    'and not from galaxy data'                 x5 at [7769, 18463, 23065, 23239, 23761]
+    'The values \\(c_\\star=1\\) and'          x2 at [7795, 23091]
+    'None of the appendices'                   x13 at [957, 9804, 13239, 19578, 21437, 24323, 24542, 24701, 25243, 33127, 35814, 37227]
+    'introduces a new physical hypothesis'     x10 at [980, 13312, 17557, 18000, 19613, 21472, 24386, 24565, 24736, 25272]
+    'no value of'                              x5 at [18639, 19027, 23415, 40575, 40701]
+    '## Result'                                x1 at [56]
+    '## Proposed changes'                      x1 at [22145]
+    '### Change 1'                             x1 at [22414]
+    '### The correction'                       x1 at [18289]
+    '### Change 2'                             x1 at [24171]
+------------------------------------------------------------------------------
+proposal-r2.md: 77364 B  sha1 974d4c79a3c135eba74169c00acf574d34f5c006
+  fenced ```latex blocks: 6
+  block 0: md-lines 489-493  md-byte-offsets 31483-31719  236 B  sha1 7932dad3324c691414afd034813636c3843d9506
+           first line: b'and not from galaxy data. Appendix~\\ref{app:rar-bridge} stat'
+  block 1: md-lines 512-514  md-byte-offsets 32860-32999  139 B  sha1 9c2552aac8f9ddda545d79800fa7f99ff9faaa6d
+           first line: b'the RAR, simple MOND, and baryons-only. None of the appendic'
+  block 2: md-lines 595-598  md-byte-offsets 40593-40735  142 B  sha1 de4ec4bc6fca1ac58914df77d40ff0aacc965929
+           first line: b'and not from galaxy data. The values \\(c_\\star=1\\) and'
+  block 3: md-lines 603-607  md-byte-offsets 40767-41003  236 B  sha1 7932dad3324c691414afd034813636c3843d9506
+           first line: b'and not from galaxy data. Appendix~\\ref{app:rar-bridge} stat'
+  block 4: md-lines 631-633  md-byte-offsets 42244-42371  127 B  sha1 df0763d0da76c9e17381b6b3da722f1bf246c858
+           first line: b'the RAR, simple MOND, and baryons-only. None of the appendic'
+  block 5: md-lines 638-640  md-byte-offsets 42403-42542  139 B  sha1 9c2552aac8f9ddda545d79800fa7f99ff9faaa6d
+           first line: b'the RAR, simple MOND, and baryons-only. None of the appendic'
+  anchor-phrase offsets (every occurrence; a first-hit search is UNSAFE):
+    'and not from galaxy data'                 x8 at [7203, 30924, 31483, 39664, 40593, 40767, 41289, 74270]
+    'The values \\(c_\\star=1\\) and'          x2 at [7467, 40619]
+    'None of the appendices'                   x8 at [3630, 7532, 32900, 36252, 41906, 42284, 42443, 43026]
+    'introduces a new physical hypothesis'     x8 at [3653, 7610, 32935, 36287, 41969, 42307, 42478, 43055]
+    'no value of'                              x7 at [7670, 31659, 32047, 32522, 40943, 60025, 60086]
+    '## Result'                                x1 at [761]
+    '## Proposed changes'                      x1 at [38694]
+    '### Change 1'                             x1 at [39165]
+    '### The correction'                       x4 at [30466, 48003, 50392, 50465]
+    '### Change 2'                             x1 at [41754]
+==============================================================================
+PART C - payload blocks of r1 vs r2, paired by heading context, byte-for-byte
+  r1 blocks by heading: 6   r2 blocks by heading: 6
+    r1  ### The correction                                         md-lines 308-312  236 B
+    r1  ### The correction                                         md-lines 328-330  139 B
+    r1  ### Change 1 — `chapters/ch17-agenda.tex`, the F-24 clause md-lines 378-381  142 B
+    r1  ### Change 1 — `chapters/ch17-agenda.tex`, the F-24 clause md-lines 386-390  236 B
+    r1  ### Change 2 — `chapters/ch17-agenda.tex`, the F-13 univer md-lines 411-413  127 B
+    r1  ### Change 2 — `chapters/ch17-agenda.tex`, the F-13 univer md-lines 418-420  139 B
+    r2  ### The correction                                         md-lines 489-493  236 B
+    r2  ### The correction                                         md-lines 512-514  139 B
+    r2  ### Change 1 — `chapters/ch17-agenda.tex`, the F-24 clause md-lines 595-598  142 B
+    r2  ### Change 1 — `chapters/ch17-agenda.tex`, the F-24 clause md-lines 603-607  236 B
+    r2  ### Change 2 — `chapters/ch17-agenda.tex`, the F-13 univer md-lines 631-633  127 B
+    r2  ### Change 2 — `chapters/ch17-agenda.tex`, the F-13 univer md-lines 638-640  139 B
+------------------------------------------------------------------------------
+  [OK ] same number of fenced latex blocks (6 vs 6)
+  [OK ] every r1 (heading, block sha1) pair occurs in r2: ALL MATCH
+------------------------------------------------------------------------------
+  [OK ] NEW1-core fragment found in 2 r1 block(s)
+  [OK ] NEW1-core fragment found in 2 r2 block(s)
+  [OK ] NEW1-core: both sides non-empty before comparing (r1 2, r2 2)
+  [OK ] NEW1-core: r1 block sha1 multiset == r2 block sha1 multiset
+    NEW1-core: r1 ['7932dad3324c', '7932dad3324c'] | r2 ['7932dad3324c', '7932dad3324c']
+  [OK ] OLD1-core fragment found in 1 r1 block(s)
+  [OK ] OLD1-core fragment found in 1 r2 block(s)
+  [OK ] OLD1-core: both sides non-empty before comparing (r1 1, r2 1)
+  [OK ] OLD1-core: r1 block sha1 multiset == r2 block sha1 multiset
+    OLD1-core: r1 ['de4ec4bc6fca'] | r2 ['de4ec4bc6fca']
+  [OK ] NEW2-core fragment found in 2 r1 block(s)
+  [OK ] NEW2-core fragment found in 2 r2 block(s)
+  [OK ] NEW2-core: both sides non-empty before comparing (r1 2, r2 2)
+  [OK ] NEW2-core: r1 block sha1 multiset == r2 block sha1 multiset
+    NEW2-core: r1 ['9c2552aac8f9', '9c2552aac8f9'] | r2 ['9c2552aac8f9', '9c2552aac8f9']
+  [OK ] OLD2-core fragment found in 1 r1 block(s)
+  [OK ] OLD2-core fragment found in 1 r2 block(s)
+  [OK ] OLD2-core: both sides non-empty before comparing (r1 1, r2 1)
+  [OK ] OLD2-core: r1 block sha1 multiset == r2 block sha1 multiset
+    OLD2-core: r1 ['df0763d0da76'] | r2 ['df0763d0da76']
+==============================================================================
+PAYLOAD IDENTITY
+PAYLOAD IDENTITY FAILURES: 0
+  (Part C ran: yes)
+PAYLOAD IDENTITY PASS
+run_capped: rc=0 wall=0.3s

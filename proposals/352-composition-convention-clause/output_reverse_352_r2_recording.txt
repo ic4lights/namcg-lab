@@ -1,0 +1,8 @@
+PRE  55573 B  sha1 1c5fcf12c9d7c59b6601c93a60a320891841ada8
+  OK    --check matched
+  OK    reversed patch_352_r2_recording2.py (3 of 3 replacement(s))
+  OK    reversed patch_352_r2_recording.py (4 of 4 replacement(s))
+
+POST 48932 B  sha1 a3b34228f80e3cdcefd8083e01f3c4159f868d30  (delta -6641 B)
+VERDICT: ALL OK
+run_capped: rc=0 wall=0.2s

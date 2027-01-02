@@ -1,0 +1,19 @@
+scratch (outside repo): C:\Users\redgi\AppData\Local\Temp\namcg352cert_t_74n54c
+repo root            : C:\Users\redgi\Projects\namcg-lab@gpu
+compile certificate (c352): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+ba11696d9bfba6365e59b62d2ab62809db2e2421 chapters/appH-microscopic-proofs.tex (1885994 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt
+Output written: 734 pages, 5074891 bytes
+probe 'does not make the composition pointwise': 2
+probe 'is a Fourier multiplier because': 1
+probe 'standard symbol is': 1
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+scratch trees removed: True
+CERT PASS
+
+CERT_352_R1: PASS
+run_capped: rc=0 wall=20.8s

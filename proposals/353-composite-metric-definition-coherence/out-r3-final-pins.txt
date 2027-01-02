@@ -1,0 +1,280 @@
+OUT-R3-FINAL-PINS  proposal 353 round 3
+generated: 2027-01-02T09:47:08Z
+cwd: /c/Users/redgi/Projects/namcg-lab@gpu/proposals/353-composite-metric-definition-coherence
+python: 3.11.9
+cap: every run under 'timeout 200' (Bash tool timeout 300000 ms); no background work left running
+
+### scope: two prose corrections N1/N2 supplied verbatim by review-r2.md.
+### The full audit and the compile certificate were NOT re-run: no pin moved and the
+### payload span is byte-identical, so re-running them would be disproportionate
+### computation for a two-clause change. No literature is cited, so citecheck has no input.
+
+================================================================================
+### EXPECT: PASS on the span pins; CTRL-0/CTRL-2 and the N1/N2 checks are N/A (r1 predates them).
+$ python -I pins_353_r3.py proposal-r1.md
+PINS-353-R3  file: proposal-r1.md
+  file bytes      : 82714
+  file chars      : 82511
+  file newlines   : 1206
+  file sha1       : 8af502ba596c8b0fa9bf9908da77b8e85c49d8b1
+  CR present      : False
+  heading census  : '## Proposed changes' substring x1 / heading-line x1 ; '## Verification scripts' substring x1 / heading-line x1
+  [OK ] orchestrator span located
+  SPAN chars      : 9019 (expected 9019)
+  SPAN sha1       : e46310460db3694cad03888d8a2ce327b934b21a
+  SPAN sha1 match : True
+  [OK ] span chars 9019 == 9019
+  [OK ] span sha1 == e46310460db3694cad03888d8a2ce327b934b21a
+  [OK ] researcher span located
+  SPAN lines      : 221 (expected 221)
+  SPAN join sha1  : 286a9cdfac4058b6d6c46d685c2129924aa4b7db
+  next '## ' head : '## Verification scripts'
+  [OK ] span lines 221 == 221
+  [OK ] span join sha1 == 286a9cdfac4058b6d6c46d685c2129924aa4b7db
+  --- controls ---
+  [N/A] CTRL-0 false-hit trap: 1 substring occurrence
+  [OK ] CTRL-1 1-char corruption inside the span changes its sha1: True
+  [N/A] CTRL-2 naive-span divergence: single substring occurrence
+  --- corrections ---
+  N1 old x0  new x0
+  N2 old x0  new x0
+  [N/A] this file predates both corrections
+  [OK ] CTRL-3 review-r1 L60-L63 are the census prose lines
+  [OK ] CTRL-3 review-r1 L122-L125 are the corrected-snippet rows
+  [OK ] CTRL-3 review-r1 L58/L67/L69/L71 are the F1-F4 finding headers
+
+PINS-353-R3 PASS  span 9019 chars / sha1 e46310460db3694cad03888d8a2ce327b934b21a ; 221 lines / sha1 286a9cdfac4058b6d6c46d685c2129924aa4b7db
+  N/A: CTRL-0 (single substring occurrence, no trap in this file); CTRL-2 (single substring occurrence, no trap in this file); N1/N2 correction checks (this file predates both corrections)
+rc=0
+
+================================================================================
+### EXPECT: PASS on every span pin and every control; the FOUR N1/N2 FAILs below are the
+###         PRE-CORRECTION state of r2 and are the positive control showing those checks have teeth.
+###         r2 is a reviewed artefact and must NOT be edited, so this FAIL is correct here.
+$ python -I pins_353_r3.py proposal-r2.md
+PINS-353-R3  file: proposal-r2.md
+  file bytes      : 113071
+  file chars      : 112865
+  file newlines   : 1513
+  file sha1       : 56edd2194a44018efb31bb52e87e6805fc3d389b
+  CR present      : False
+  heading census  : '## Proposed changes' substring x4 / heading-line x1 ; '## Verification scripts' substring x4 / heading-line x1
+  [OK ] orchestrator span located
+  SPAN chars      : 9019 (expected 9019)
+  SPAN sha1       : e46310460db3694cad03888d8a2ce327b934b21a
+  SPAN sha1 match : True
+  [OK ] span chars 9019 == 9019
+  [OK ] span sha1 == e46310460db3694cad03888d8a2ce327b934b21a
+  [OK ] researcher span located
+  SPAN lines      : 221 (expected 221)
+  SPAN join sha1  : 286a9cdfac4058b6d6c46d685c2129924aa4b7db
+  next '## ' head : '## Verification scripts'
+  [OK ] span lines 221 == 221
+  [OK ] span join sha1 == 286a9cdfac4058b6d6c46d685c2129924aa4b7db
+  --- controls ---
+  [OK ] CTRL-0 false-hit trap present: 4 substring hits vs 1 heading line
+  [OK ] CTRL-1 1-char corruption inside the span changes its sha1: True
+  [OK ] CTRL-2 first-occurrence naive span 25 chars != correct 9019: True
+  --- corrections ---
+  N1 old x1  new x0
+  N2 old x1  new x0
+  [FAIL] N1 old text absent
+  [FAIL] N1 new text present exactly once
+  [FAIL] N2 old text absent
+  [FAIL] N2 new text present exactly once
+  [OK ] CTRL-3 review-r1 L60-L63 are the census prose lines
+  [OK ] CTRL-3 review-r1 L122-L125 are the corrected-snippet rows
+  [OK ] CTRL-3 review-r1 L58/L67/L69/L71 are the F1-F4 finding headers
+
+PINS-353-R3 FAIL (4)
+  - N1 old text absent
+  - N1 new text present exactly once
+  - N2 old text absent
+  - N2 new text present exactly once
+rc=1
+
+================================================================================
+### EXPECT: PASS on everything - this is the artefact under review.
+$ python -I pins_353_r3.py proposal-r3.md
+PINS-353-R3  file: proposal-r3.md
+  file bytes      : 113110
+  file chars      : 112904
+  file newlines   : 1513
+  file sha1       : 06050a7e4ba05796ab44c9eeff8b5a908609aecc
+  CR present      : False
+  heading census  : '## Proposed changes' substring x4 / heading-line x1 ; '## Verification scripts' substring x4 / heading-line x1
+  [OK ] orchestrator span located
+  SPAN chars      : 9019 (expected 9019)
+  SPAN sha1       : e46310460db3694cad03888d8a2ce327b934b21a
+  SPAN sha1 match : True
+  [OK ] span chars 9019 == 9019
+  [OK ] span sha1 == e46310460db3694cad03888d8a2ce327b934b21a
+  [OK ] researcher span located
+  SPAN lines      : 221 (expected 221)
+  SPAN join sha1  : 286a9cdfac4058b6d6c46d685c2129924aa4b7db
+  next '## ' head : '## Verification scripts'
+  [OK ] span lines 221 == 221
+  [OK ] span join sha1 == 286a9cdfac4058b6d6c46d685c2129924aa4b7db
+  --- controls ---
+  [OK ] CTRL-0 false-hit trap present: 4 substring hits vs 1 heading line
+  [OK ] CTRL-1 1-char corruption inside the span changes its sha1: True
+  [OK ] CTRL-2 first-occurrence naive span 25 chars != correct 9019: True
+  --- corrections ---
+  N1 old x0  new x1
+  N2 old x0  new x1
+  [OK ] N1 old text absent
+  [OK ] N1 new text present exactly once
+  [OK ] N2 old text absent
+  [OK ] N2 new text present exactly once
+  [OK ] CTRL-3 review-r1 L60-L63 are the census prose lines
+  [OK ] CTRL-3 review-r1 L122-L125 are the corrected-snippet rows
+  [OK ] CTRL-3 review-r1 L58/L67/L69/L71 are the F1-F4 finding headers
+
+PINS-353-R3 PASS  span 9019 chars / sha1 e46310460db3694cad03888d8a2ce327b934b21a ; 221 lines / sha1 286a9cdfac4058b6d6c46d685c2129924aa4b7db
+rc=0
+
+================================================================================
+$ sha1sum proposal-r1.md proposal-r2.md proposal-r3.md review-r1.md review-r2.md
+### r1 and r2 must equal their session-start pins: 8af502ba... and 56edd219...
+8af502ba596c8b0fa9bf9908da77b8e85c49d8b1 *proposal-r1.md
+56edd2194a44018efb31bb52e87e6805fc3d389b *proposal-r2.md
+06050a7e4ba05796ab44c9eeff8b5a908609aecc *proposal-r3.md
+21d688b75f63a36df2524e5a0c7b94fcd2fc53d0 *review-r1.md
+9865b73e21ae71f427142bfa07014ec91d4a87af *review-r2.md
+
+$ wc -c proposal-r1.md proposal-r2.md proposal-r3.md
+ 82714 proposal-r1.md
+113071 proposal-r2.md
+113110 proposal-r3.md
+308895 total
+
+$ git status --short   (repo-wide: nothing outside proposals/353-... may appear)
+ M chapters/appH-microscopic-proofs.tex
+ M reports/ledger.md
+ M scripts/verify_pairs.py
+?? proposals/351-different-free-part-or-no-neumann/review-r1.md
+?? proposals/352-composition-convention-clause/
+?? proposals/353-composite-metric-definition-coherence/
+rc=0
+
+$ ls proposals/353-... | grep -Ei '\.(bak|orig|tmp|pyc)$'
+none - no stray artefact
+
+================================================================================
+$ python -I check_353_r3_audit_delta.py
+### audit_353_r2.py L46 hardcodes TARGET=proposal-r2.md. This measures whether the
+### two edits could force a re-run: they change no citation count and touch no table row.
+  [CTRL] injected known citation matched by CITE_RX and SHORT_RX : True
+  changed lines (1-based) : [551, 1498]
+  CITE_RX   r2=142  r3=142  delta=0  matches on changed lines=NONE
+  SHORT_RX  r2=67  r3=67  delta=0  matches on changed lines=NONE
+  line 551 is a table row : False
+  line 1498 is a table row : False
+
+CHECK-353-R3-AUDIT-DELTA PASS - the two edits are citation-neutral; audit_353_r2.py's counts are unchanged, so no audit re-run is forced
+rc=0
+
+================================================================================
+### N2 factual premise, measured on the live manuscript (not copied from the review):
+$ grep -n -E 'rais|lower|convention' chapters/ch04-vierbein-emergence.tex
+252:index of \(\Theta\) is raised with the auxiliary metric. The inverse
+###   -> exactly ONE line mentions the OPERATION of raising/lowering: L252.
+$ for n in 42 63 71 85 94 122; do sed -n "${n}p" chapters/ch04-vierbein-emergence.tex; done
+###   -> raised indices occur at all six lines the review cites, so the OLD clause
+###      ('the only mention of a raised index') was literally false and the NEW clause
+###      ('the only mention of an index being raised') is true.
+L42     \langle\partial_\mu\Phi^{IA}\rangle=0.
+L63     \Phi^{IA}(x)=\bigl(v+\sigma(x)\bigr)\,\Lambda^A{}_I(x),
+L71     \partial_\mu\Phi^{IA}
+L85     \langle\Phi^I{}_A(x)\rangle=v\,e^I{}_A(x),
+L94     \frac1v\,\langle\Phi^{A}{}_\mu(x)\rangle,
+L122      \mathcal{E}^{A}{}_{\mu I}(x)
+
+================================================================================
+### N1 line pointers, measured on review-r1.md (CTRL-3 in pins_353_r3.py asserts the same
+### three facts as booleans; this prints the lines so the reader can see them):
+  -- the four lines the OLD pointer named (all four are finding HEADERS):
+  L58   **F1 ? MAJOR ? label-census "where" column is wrong in 4 of 5 rows.** Location: proposal "Research a ...
+  L67   **F2 ? MINOR ? R8 mischaracterises ?^{IA} and ?^I{}_A as different objects.** Location: residual tab ...
+  L69   **F3 ? MINOR ? "the object cannot be typed at all within the prescription" overstates.** Location: " ...
+  L71   **F4 ? DISCLOSURE ? scratch directory.** My step-4 run left `%TEMP%\namcg353-cert-r1` (0 entries, 0  ...
+  -- the census comparison PROSE the reader is actually sent to:
+  L60   - `eq:vev-is-frame` ? proposal lists "ch16, ch17". Measured: `grep -c` on `chapters/ch17-agenda.tex` ...
+  L61   - `eq:g-from-e` ? proposal lists "appH, ch17". `ch17` has **0** uses. Actual: appH 12, ch03 1, ch04  ...
+  L62   - `def:vierbein` ? proposal lists "ch04 ?5, appH, ch09", omitting `ch17` L31 and L227 (2 uses).
+  L63   - `ass:nondeg` ? proposal lists "appH, ch04, ch16, ch17", omitting ch07 (1) and ch10 (2).
+  -- the corrected SNIPPET rows:
+  L122  | `eq:vev-is-frame` | 1 (ch04 L91) | **24** | appH x16, ch04 x3, ch09 x2, ch10 x2, ch16 x1 |
+  L123  | `eq:g-from-e`     | 1 (ch04 L161) | **17** | appH x12, ch04 x3, ch03 x1, ch06 x1 |
+  L124  | `def:vierbein`    | 1 (ch04 L117) | 8  | ch04 x4, ch17 x2, appH x1, ch09 x1 |
+  L125  | `ass:nondeg`      | 1 (ch04 L171) | **42** | appH x24, ch04 x7, ch17 x6, ch10 x2, ch16 x2, ch07 x1 ...
+
+  VERDICT: L60-L63 do carry the per-file census figures and L122-L125 do carry the
+           corrected snippet rows, so the replacement pointer is correct; L58/L67/L69/L71
+           carry no census figures, so the old pointer was mis-pointed.
+rc=0
+
+================================================================================
+### END of out-r3-final-pins.txt
+### reproduction (cd proposals/353-composite-metric-definition-coherence):
+###   python -I pins_353_r3.py proposal-r3.md    -> PINS-353-R3 PASS, rc=0
+###   python -I patch_353_r3.py                  -> PATCH-353-R3 PASS, rc=0
+###   python -I check_353_r3_audit_delta.py      -> CHECK-353-R3-AUDIT-DELTA PASS, rc=0
+### invariant outputs:
+###   payload span 9019 chars / sha1 e46310460db3694cad03888d8a2ce327b934b21a
+###   payload span  221 lines / sha1 286a9cdfac4058b6d6c46d685c2129924aa4b7db
+###   proposal-r3.md 113110 B / sha1 06050a7e4ba05796ab44c9eeff8b5a908609aecc
+###   exactly 2 changed lines vs proposal-r2.md: L551 (N2) and L1498 (N1)
+###   proposal-r1.md 8af502ba... and proposal-r2.md 56edd219... UNCHANGED
+
+================================================================================
+$ python -I patch_353_r3.py
+### the patch is deterministic from proposal-r2.md, so re-running it to capture its
+### guards and diff is safe; the r3 sha1 before and after must be identical.
+PATCH-353-R3
+  [OK ] r2 sha1 56edd2194a44018efb31bb52e87e6805fc3d389b == 56edd2194a44018efb31bb52e87e6805fc3d389b
+  [OK ] r2 size 113071 == 113071
+  [OK ] r2 contains no CR (LF file)
+  [OK ] N1 old string occurs 1 time(s) (expected 1)
+  [OK ] N2 old string occurs 1 time(s) (expected 1)
+  [OK ] N1 new string occurs 1 time(s)
+  [OK ] N2 new string occurs 1 time(s)
+  [OK ] N1 old string gone (0)
+  [OK ] N2 old string gone (0)
+  [OK ] byte delta 39 == sum of clause deltas 39
+  [OK ] r2 span (orchestrator) (9019, 'e46310460db3694cad03888d8a2ce327b934b21a') == pinned 9019/e46310460db3694cad03888d8a2ce327b934b21a
+  [OK ] r2 span (researcher) [221, '286a9cdfac4058b6d6c46d685c2129924aa4b7db'] == pinned 221/286a9cdfac4058b6d6c46d685c2129924aa4b7db
+  [OK ] r3 span (orchestrator) unchanged: (9019, 'e46310460db3694cad03888d8a2ce327b934b21a')
+  [OK ] r3 span (researcher) unchanged: [221, '286a9cdfac4058b6d6c46d685c2129924aa4b7db']
+  [OK ] line count unchanged 1514 == 1514
+  [OK ] exactly 2 lines changed: [550, 1497] (0-based) -> L[551, 1498]
+  [OK ] changed lines are exactly the N1 (L1498) and N2 (L551) targets
+  [OK ] N1 target line 1498 is OUTSIDE the payload span [586,806)
+  [OK ] N2 target line 551 is OUTSIDE the payload span [586,806)
+  [OK ] CTRL-P1 a third substitution is caught by the 2-line guard: True
+  [OK ] CTRL-P2 a reverted clause is caught by the gone-guard: True
+  [OK ] CTRL-P3 1-char corruption inside the span moves its sha1: True
+  [OK ] proposal-r2.md untouched after write
+  [OK ] proposal-r1.md untouched after write
+  [OK ] no .bak/.tmp artefact left beside proposal-r3.md
+
+  r3 bytes : 113110
+  r3 sha1  : 06050a7e4ba05796ab44c9eeff8b5a908609aecc
+  r3 lines : 1513
+
+--- unified diff (r2 -> r3) ---
+--- proposal-r2.md
++++ proposal-r3.md
+@@ -550,3 +550,3 @@
+ 
+-ch04 states no global raise/lower convention for `\Phi` before L42 - the only mention of a raised index in the chapter, L252, is about `\Theta` and the auxiliary metric - so the claim above is about what ch04's own step does, not about a convention the manuscript states. That limits the correction to the reason and leaves the disposition alone: these sites carry `eq:polar` and its expansions, which is a different equation from the vierbein prescription, and nothing in this package edits them.
++ch04 states no global raise/lower convention for `\Phi` before L42 - the only mention of an index being raised in the chapter, L252, is about `\Theta` and the auxiliary metric - so the claim above is about what ch04's own step does, not about a convention the manuscript states. That limits the correction to the reason and leaves the disposition alone: these sites carry `eq:polar` and its expansions, which is a different equation from the vierbein prescription, and nothing in this package edits them.
+ 
+@@ -1497,3 +1497,3 @@
+    the one thing it cannot check for itself: that section (5)'s right-hand column really is
+-   what `review-r1.md` L58, L67, L69 and L71 say.
++   what `review-r1.md` L60-L63 (prose) and L122-L125 (the corrected snippet) say.
+ 3. **The occurrence/line distinction.** The table counts occurrences; `grep -c` counts
+--- end diff ---
+PATCH-353-R3 PASS  wrote proposal-r3.md; payload span sha1 e46310460db3694cad03888d8a2ce327b934b21a unchanged
+rc=0

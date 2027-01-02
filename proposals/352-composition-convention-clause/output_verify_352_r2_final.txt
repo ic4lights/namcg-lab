@@ -1,0 +1,97 @@
+
+==============================================================================
+R. RULE-FREE: SOLVE P_0[sigma_T e^{ik.y}] = sigma_{P_1} e^{ik.y} FOR sigma_T
+==============================================================================
+  PASS  R0a M[1] = L(k), the symbol of P_0   [appH L4214]  | M[1] = k0**2 + k1**2/2 + 2*k2**2 + 3*k3**2/2
+  PASS  R0b M is linear: M[a s + b t] = a M[s] + b M[t]
+  PASS  R0c M is NOT the identity and NOT multiplication by L alone: M[y_0] has a k-derivative-of-L term, which is the whole content of the correction  | M[y_0] - L y_0 = -2*I*k0
+  PASS  R1 the 5x5 matching matrix has determinant L(k)^5, nonzero for k != 0, so the solution on y-degree <= 1 symbols is UNIQUE  | det = (2*k0**2 + k1**2 + 4*k2**2 + 3*k3**2)**5/32
+  PASS  R2 THE RULE-FREE SOLUTION equals sigma_{P_1}/L - i(grad_k 1/L).(grad_y sigma_{P_1}): the y-derivatives DO fall on sigma_{P_1}  | rulefree - formula = 0
+  PASS  R2b the CONSTANT coefficient of the rule-free solution carries grad_y sigma_{P_1}: it is g_0/L + i sum_j g_j partial_kj(L)/L^2, not g_0/L  | constant coeff = 8*k0**4/(4*k0**4 + 4*k0**2*k1**2 + 16*k0**2*k2**2 + 12*k0**2*k3**2 + k1**4 + 8*k1**2*k2**2...<2047 bytes truncated>
+  CTRL-OK R2c the R2 match is NOT vacuous: the POINTWISE PRODUCT does not solve the rule-free equation, and its residual is -i(grad_k L / L).(grad_y sigma_{P_1}) = -L times the correction  | residual = 16*I*k0*k1**2/(2*k0**2 + k1**2 + 4*k2**2 + 3*k3**2)
+  CTRL-OK R2d the R2c residual is NOT the correction itself (a factor of L apart), so R2c is testing the PDE and not restating the formula
+  PASS  R3 the y-linear coefficients of sigma_T are g_j/L with no correction, so the whole correction sits in the constant coefficient
+  PASS  R4 W_DEF kappa=0: det = L^5 != 0 (unique), rule-free solution = the KN formula
+  PASS  R4 W_DEF kappa=0: correction nonzero and y-independent
+  PASS  R4 W_DEF kappa=3: det = L^5 != 0 (unique), rule-free solution = the KN formula
+  PASS  R4 W_DEF kappa=3: correction nonzero and y-independent
+  PASS  R4 W_OFF kappa=0: det = L^5 != 0 (unique), rule-free solution = the KN formula
+  PASS  R4 W_OFF kappa=0: correction nonzero and y-independent
+  PASS  R4 W_OFF kappa=3: det = L^5 != 0 (unique), rule-free solution = the KN formula
+  PASS  R4 W_OFF kappa=3: correction nonzero and y-independent
+  PASS  R4 W_INT kappa=0: det = L^5 != 0 (unique), rule-free solution = the KN formula
+  PASS  R4 W_INT kappa=0: correction nonzero and y-independent
+  PASS  R4 W_INT kappa=3: det = L^5 != 0 (unique), rule-free solution = the KN formula
+  PASS  R4 W_INT kappa=3: correction nonzero and y-independent
+  PASS  R4 MYW1 kappa=0: det = L^5 != 0 (unique), rule-free solution = the KN formula
+  PASS  R4 MYW1 kappa=0: correction nonzero and y-independent
+  PASS  R4 MYW1 kappa=3: det = L^5 != 0 (unique), rule-free solution = the KN formula
+  PASS  R4 MYW1 kappa=3: correction nonzero and y-independent
+  PASS  R4 MYW2 kappa=0: det = L^5 != 0 (unique), rule-free solution = the KN formula
+  PASS  R4 MYW2 kappa=0: correction nonzero and y-independent
+  PASS  R4 MYW2 kappa=3: det = L^5 != 0 (unique), rule-free solution = the KN formula
+  PASS  R4 MYW2 kappa=3: correction nonzero and y-independent
+
+==============================================================================
+S. POSITIVE CONTROLS FOR MAJOR-1 (the round-1 clause is refuted)
+==============================================================================
+  PASS  S1 the rejected clause's literal reading gives the POINTWISE product, which does NOT solve the rule-free equation: its residual is the correction  | M[pointwise] - sigma_{P_1} = 16*I*k0*k1**2/(2*k0**2 + k1**2 + 4*k2**2 + 3*k3**2)
+  CTRL-OK S1c the S1 refutation is NOT vacuous: the rule-free solution DOES solve it
+  PASS  S2 PERTURBATION: adding c*y_0 to sigma_{P_1} shifts the composition symbol by c*y_0/L - i*c*partial_k0(1/L), so the y-derivatives act on sigma_{P_1}  | shift = 2*I*c*k0/(k0**4 + k0**2*k1**2 + 4*k0**2*k2**2 + 3*k0**2*k3**2 + k1**4/4 + 2*k1**2*k2**2 + ...<101 bytes truncated>
+  CTRL-OK S2c the S2 shift is NOT vacuous: it is not the pointwise shift c*y_0/L
+  CTRL-OK S2d the S2 shift has no y-dependence beyond c*y_0/L, so the correction stays y-independent at every perturbation
+  PASS  S3a half (a): the correction is homogeneous of k-degree -1, i.e. it is built from grad_k(1/L), so the k-derivatives fall on 1/L
+  CTRL-OK S3b half (b): the correction vanishes exactly when grad_y sigma_{P_1} does -- the affine subclass has y-degree 0 and hence a pointwise composition symbol, so the grad_y dependence is real and not an artifact
+
+==============================================================================
+T. MAJOR-2: grad_y sigma_{P_1} VANISHES ON {k_1 = 0}
+==============================================================================
+  PASS  T1 grad_y sigma_{P_1} at the corpus witness = (-4 k_1^2, 0, 0, 0), matching the gatekeeper's independent measurement  | grad_y sigma_{P_1} = [-4*k1**2, 0, 0, 0]
+  CTRL-OK T1c the T1 gradient is NOT identically zero: at KS (k_1 = -1/3) its only nonzero entry is -4/9, so the scoping condition has content
+  PASS  T2 on the hyperplane {k_1 = 0} at a NONZERO k, grad_y sigma_{P_1} = 0  | k = {k1: 0, k0: 2/5, k2: -3/4, k3: 1}, grad_y sigma_{P_1} = [0, 0, 0, 0]
+  PASS  T3 on that hyperplane the composition symbol is y-INDEPENDENT (deg_y = 0), so it is bounded in y  | deg_y = 0
+  CTRL-OK T4 THE ROUND-1 CLAUSE IS FALSE THERE: 'an unbounded polynomial in y at fixed k != 0' fails at this nonzero k on {k_1 = 0}  | k != 0 (L = 557/200) but deg_y = 0
+  PASS  T5 the round-2 SCOPED clause holds on its whole asserted domain: on {k_1 = 0} the symbol is y-constant in all 16 (weight, label) configurations, and off it, in all 48 (weight, label, k) configurations, it has y-degree exactly 1 and a nonzero y-gradient, hence is unbounded in y  | 0 violations: []
+  CTRL-OK T5c the T5 degree predicate has teeth: applied to the affine subclass, whose sigma_{P_1} has y-degree 0, it reports a violation  | affine subclass deg_y = 0
+  PASS  T6 {k_1 = 0} minus the origin is a nonempty set of k with L(k) != 0, so the round-1 quantifier 'k != 0' really does include points where unboundedness fails  | L(k)|_{k_1=0} = 557/200
+  CTRL-OK T6c the T6 point is not a degeneracy of L that hides the failure: at k = 0 L vanishes, which is why the origin is excluded from the claim
+
+==============================================================================
+U. MINOR-2: MY OWN ASSOCIATIVITY TEST OF THE ONE-SIDED RULE
+==============================================================================
+  class P  monomials, total degree <= 2 (EXACT regime)   : 125 triples, 0 violations at nmax=3, 0 survive to nmax=5
+  class Q  random, total degree <= 2   (EXACT regime)   :  60 triples, 0 violations at nmax=3, 0 survive to nmax=5
+  class X  random, total degree <= 4   (INEXACT at nmax=3):  16 triples, 0 violations at nmax=3, 0 survive to nmax=5
+  class R  corpus pair (1/L, sigma_P_1) (INEXACT, no re-test):   6 triples, 0 violations at nmax=3
+  CLASS R DISCLOSURE: 1/L is rational in k, so the one-sided series does not terminate for it and the nmax=3 answer is the TRUNCATED rule's.  No associativity claim is read off class R in either direction.
+  PASS  U1 EXACT regime: in 125 polynomial-monomial triples (class P) and 60 low-degree random triples (class Q), every nmax=3 associativity violation disappears at nmax=5, so NO valid counterexample to associativity of the one-sided rule was found and the round-1 claim that it 'is not associative' remains unsupported and is struck in proposal-r2.md  | survivors P=0 Q=0
+  CTRL-OK U1c the associativity comparison has teeth: the same lhs-rhs test applied to a deliberately NON-associative bilinear operation catches all 4 probe triples, so U1 passing is not a vacuous pass  | 4/4 caught
+  note: class X (16 triples, degree <= 4) is reported, not asserted -- 0 violations at nmax=3, 0 surviving to nmax=5.  Degree grows under composition, so nmax=3 is not exact there and the group exists to show that a single-order test can manufacture a counterexample.
+
+==============================================================================
+V. MINOR-3 AND MINOR-4: CORPUS COUNTS, RECOMPUTED
+==============================================================================
+  bytes 2326232, decoded chars 2326226, CRLF pairs 22190, non-ASCII chars 3 (+6 bytes)
+    appH-microscopic-proofs.tex L11199  U+2014
+    ch05-lorentz-decomposition.tex L360  U+201C
+    ch05-lorentz-decomposition.tex L360  U+201D
+  PASS  V1 MINOR-3: the survey labelled a CHARACTER count as bytes.  Measured cause of the 6-byte gap: 3 non-ASCII characters, each stored in 3-byte UTF-8 but decoded as 1 character, so each opens a 2-byte gap.  NOT the 22190 CRLF pairs as the review's MINOR-3 reason states (a CRLF pair is 2 bytes and 2 decoded characters, so it cannot produce a gap)
+  \nabla substring 215 (145 in appH); boundary 130; nabla_ 85; lookahead 215; \nabla_k 0; \nabla_y 1
+  PASS  V2 MINOR-4: round 1 recorded 102 hits for the nabla macro and that number is wrong.  Measured 215 substring occurrences (145 in appH).  The 130 the review reports and the 215 are BOTH right and measure different predicates: the word-boundary operator treats the underscore as a word character, so it misses the 85 nabla-underscore occurrences, while a letter lookahead counts them.  215 - 130 = 85.  The substantive claim is unaffected: nabla_k has 0 prior hits under either predicate
+  PASS  V3 the substantive parts of round-1 D6 survive the correction: \nabla_k has 0 prior hits, \nabla_y has 1  | \nabla_k = 0, \nabla_y = 1
+  Kohn               0
+  Nirenberg          0
+  Kohn-Nirenberg     0
+  anti-Weyl          0
+  standard symbol    1
+  the standard rule  0
+  PASS  V4 MAJOR-1(iii): 'the standard rule' has 0 prior hits in chapters/, confirming the round-1 payload's definite article named a convention the corpus never fixed
+
+==============================================================================
+SUMMARY
+==============================================================================
+checks run : 51
+failures   : 0
+elapsed    : 32.1 s
+VERDICT    : ALL PASS
+run_capped: rc=0 wall=32.8s

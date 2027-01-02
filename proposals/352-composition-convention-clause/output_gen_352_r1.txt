@@ -1,0 +1,106 @@
+==============================================================================
+CORPUS VOCABULARY (for the escape-eating guard)
+==============================================================================
+  distinct \commands in chapters/: 219
+
+==============================================================================
+PRE PIN
+==============================================================================
+  PRE   sha1 5e68dd9d80bbf9fbd7120147bc2b0f86c6f0af56  1885536 B  CRLF=12013  bare-LF=0
+  OK    PRE has no bare LF
+  OK    site 1 payload has no bare LF
+  OK    site 1 payload has no trailing whitespace
+  OK    site 1 payload ends mid-line (no trailing newline)
+  OK    site 2 payload has no bare LF
+  OK    site 2 payload has no trailing whitespace
+  OK    site 2 payload ends mid-line (no trailing newline)
+
+==============================================================================
+ANCHORS AND JOIN GUARDS
+==============================================================================
+  OK    site 1: OLD block occurs exactly once  | count = 1
+  OK    site 1: text immediately before is as quoted
+  OK    site 1: text immediately after is as quoted
+  OK    site 1: LEFT+OLD is unique
+  OK    site 2: OLD block occurs exactly once  | count = 1
+  OK    site 2: text immediately before is as quoted
+  OK    site 2: text immediately after is as quoted
+  OK    site 2: LEFT+OLD is unique
+
+==============================================================================
+PAYLOAD GUARDS (payload_kit, with this proposal's vocabulary guard)
+==============================================================================
+-- site 1 (646 B, sha1 b2f308658f5d8348c717418d524be87493520e4d)
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+  OK    site 1: every \command occurs in chapters/  | unknown: []
+  OK    site 1: vocabulary control FIRES on \sigma -> \siga  | unknown: ['\\siga']
+  OK    site 1: vocabulary control FIRES on \nabla -> \nabl  | unknown: ['\\nabl']
+-- site 2 (347 B, sha1 cde03f7839350093cb50ec371d64c965003dfbd8)
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+  OK    site 2: every \command occurs in chapters/  | unknown: []
+
+==============================================================================
+SPLICE
+==============================================================================
+  OK    POST differs from PRE (the splice is not a no-op)
+  OK    POST byte accounting  | 1885994 vs 1885994
+  OK    each payload occurs once in POST
+  OK    neither OLD block survives in POST
+  OK    site 1 LEFT join intact in POST
+  OK    site 1 RIGHT join intact in POST
+  OK    site 2 LEFT join intact in POST
+  OK    site 2 RIGHT join intact in POST
+  OK    POST has no bare LF
+  OK    POST has no trailing whitespace
+
+  PRE   sha1 5e68dd9d80bbf9fbd7120147bc2b0f86c6f0af56  1885536 B  12013 CRLF
+  INS1  sha1 b2f308658f5d8348c717418d524be87493520e4d  646 B
+  INS2  sha1 cde03f7839350093cb50ec371d64c965003dfbd8  347 B
+  POST  sha1 ba11696d9bfba6365e59b62d2ab62809db2e2421  1885994 B  12021 CRLF
+  site 1 PRE line 4466 -> POST line 4466
+  site 2 PRE line 4642 -> POST line 4649
+  wrote proposals\352-composition-convention-clause\appH-spliced-r1.tex
+  wrote proposals\352-composition-convention-clause\splice_report_r1.txt
+
+==============================================================================
+FAILURES: 0
+VERDICT   : ALL OK
+run_capped: rc=0 wall=0.2s

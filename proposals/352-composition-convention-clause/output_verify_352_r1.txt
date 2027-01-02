@@ -1,0 +1,137 @@
+
+==============================================================================
+A. BUILDER REPRODUCES FIVE RECORDS ALREADY IN THE MANUSCRIPT
+==============================================================================
+  PASS  A0 theta_0^2 = -1, so theta_0^{-1} = -theta_0 (351 pack L81-83)
+  PASS  A1 P_0 symbol = L(k) = k^T K_w k   [appH L4214]  | sig0 = k0**2 + k1**2/2 + 2*k2**2 + 3*k3**2/2
+  CTRL-OK A1c P_0 is NOT the zero operator (BUG 1 control: sp.diff with no variables returns 0, which silently emptied op_compose)  | P_0 has 4 terms
+  PASS  A2 det(1 + eps Da) = (1 - 4 eps y_0)(1 + eps)^3   [appH L4523-4526]  | got -4*eps**4*y0 - 12*eps**3*y0 + eps**3 - 12*eps**2*y0 + 3*eps**2 - 4*eps*y0 + 3*eps + 1
+  PASS  A3 sandwich (theta_0^T F theta_0) is linear in y   [appH L4457-4458]  | sand[0][1] = 1 - 4*y0 (BUG 2 control: a sign error gives 4*y0 - 1)
+  CTRL-OK A3c sandwich[0][1] has the corpus sign 1 - 4*y_0, not 4*y_0 - 1
+  PASS  A4 sigma_{P_1} exactly of degree one in y   [appH L4466]  | deg_y = 1
+  PASS  A5 sigma_{P_1} degree two in k   [appH L4558]  | deg_k = 2
+  PASS  A6 second y-derivatives of sigma_{P_1} vanish   [appH L4559]
+  PASS  A7 affine subclass: sandwich is CONSTANT   [appH L4400-4401]  | degrees = [-1, 0, -1, -1, 0, -1, -1, -1, -1, -1, -1, 0, -1, -1, 0, -1] (-1 marks a zero entry)
+  PASS  A8 affine subclass: P_1 acts as 2 (theta_0 k)^T w Da theta_0 k   [appH L4398]  | sig1a = 2*k0**2 + 4*k2**2 + 3*k3**2
+  PASS  A9 affine subclass: sigma_{P_1} has y-degree 0 (no y-dependence)
+
+==============================================================================
+B. appH L4465's CONJUGATION FORMULA IS THE KOHN-NIRENBERG SYMBOL
+==============================================================================
+  PASS  B1 e^{-ik.y} partial_1 e^{ik.y} 1 = i k_1  (conjugation shifts partial -> partial + ik)  | got I*k1
+  PASS  B2 conjugation-on-1 of the corpus P_1 equals kn_symbol(P_1)
+  CTRL-OK B2c the conjugation-on-1 route is NOT vacuous: it disagrees with the WEYL-ordered answer for a y-dependent coefficient (c(y) partial_1 has KN symbol i c k_1 but Weyl symbol i c k_1 - c'/2)
+
+==============================================================================
+C. THE STANDARD SYMBOL OF THE COMPOSITION P_0^{-1} P_1  (NO BRIDGE USED)
+==============================================================================
+  PASS  C1 P_0^{-1}[y^beta e^{ik.y}] = (-i)^|beta| partial_k^beta [e^{ik.y}/L] for every |beta| <= 2 (verified by applying P_0 back)  | 0 failures
+  CTRL-OK C1c the C1 identity is NOT vacuous: a wrong power of (-i) breaks it
+  PASS  C2 sigma_{P_1} decomposes as g_0 + sum_j g_j y_j with deg_y exactly 1  | g = [-4*k1**2, 0, 0, 0]
+  PASS  C3a step 1: P_1 e^{ik.y} = sigma_{P_1}(y,k) e^{ik.y} (direct operator action)
+  PASS  C3b step 1 output is affine in y, as A4 requires
+  PASS  C4 THE STANDARD SYMBOL OF P_0^{-1}P_1 equals sigma_{P_1}/L - i (grad_k 1/L).(grad_y sigma_{P_1}), computed directly  | direct - predicted = 0
+  CTRL-OK C4c the direct route is NOT the pointwise product: it differs from sigma_{P_1}/L by exactly the correction
+  PASS  C5 the correction is NONZERO on the corpus witness  | correction = 16*k0**6/(8*k0**6 + 12*k0**4*k1**2 + 48*k0**4*k2**2 + 36*k0**4*k3**2 + 6*k0**2*k1**4 + 48*...<15466 bytes truncated>
+  PASS  C6 the correction is y-INDEPENDENT (deg_y = 0)  | deg_y = 0
+  PASS  C7 the composition symbol still has y-degree 1, so the unbounded-polynomial conclusion at appH L4468-4469 is UNAFFECTED  | deg_y = 1
+  PASS  C8 correction nonzero at KS default k  | value = -360000*I/4532641
+  PASS  C9 composition symbol unbounded in y at KS default k (grows like y_0)
+  PASS  C8 correction nonzero at KS2 off-default k  | value = -2400451200*I/1640817049
+  PASS  C9 composition symbol unbounded in y at KS2 off-default k (grows like y_0)
+
+==============================================================================
+D. THE ONE-SIDED RULE (ALGEBRAIC, NO BRIDGE) -- NOT THE WEYL RULE
+==============================================================================
+  PASS  D1 ONE-SIDED rule: a y-independent left factor gives the POINTWISE product (all n>=1 terms vanish)  | one-sided - product = 0
+  CTRL-OK D1c the D1 identity is NOT vacuous: a y-DEPENDENT left factor breaks it
+  CTRL-OK D1d the D1 identity is NOT vacuous in the other direction either: the one-sided product of the y-independent factor with sigma_{P_1} is pointwise while the directly computed standard symbol is not
+  CTRL-OK D1e CORRECTION (round 1, after group H): the one-sided rule is NOT the Weyl rule, so D1 does not vindicate the corpus's stated reason.  The corpus's reason is the one-sided reason, and under the genuine Weyl rule the product is NOT pointwise
+
+==============================================================================
+E. OFF-DEFAULT COVERAGE: WEIGHTS x LABEL INDEX
+==============================================================================
+  PASS  E1 W_DEF kappa=0: deg_y sigma_{P_1} = 1
+  PASS  E2 W_DEF kappa=0: correction nonzero  | corr = -8*I*k0*k1**2/(k0**4 + k0**2*k1**2 + 4*k0**2*k2**2 + 3*k0**2*k3**2 + k...<79 bytes truncated>
+  PASS  E3 W_DEF kappa=0: correction y-independent
+  PASS  E4 W_DEF kappa=0: composition symbol y-degree 1
+  PASS  E5 W_DEF kappa=0: P_0 symbol = L(k)
+  PASS  E1 W_DEF kappa=1: deg_y sigma_{P_1} = 1
+  PASS  E2 W_DEF kappa=1: correction nonzero  | corr = -8*I*k0*k1**2/(k0**4 + k0**2*k1**2 + 4*k0**2*k2**2 + 3*k0**2*k3**2 + k...<79 bytes truncated>
+  PASS  E3 W_DEF kappa=1: correction y-independent
+  PASS  E4 W_DEF kappa=1: composition symbol y-degree 1
+  PASS  E5 W_DEF kappa=1: P_0 symbol = L(k)
+  PASS  E1 W_DEF kappa=2: deg_y sigma_{P_1} = 1
+  PASS  E2 W_DEF kappa=2: correction nonzero  | corr = -8*I*k0*k1**2/(k0**4 + k0**2*k1**2 + 4*k0**2*k2**2 + 3*k0**2*k3**2 + k...<79 bytes truncated>
+  PASS  E3 W_DEF kappa=2: correction y-independent
+  PASS  E4 W_DEF kappa=2: composition symbol y-degree 1
+  PASS  E5 W_DEF kappa=2: P_0 symbol = L(k)
+  PASS  E1 W_DEF kappa=3: deg_y sigma_{P_1} = 1
+  PASS  E2 W_DEF kappa=3: correction nonzero  | corr = -8*I*k0*k1**2/(k0**4 + k0**2*k1**2 + 4*k0**2*k2**2 + 3*k0**2*k3**2 + k...<79 bytes truncated>
+  PASS  E3 W_DEF kappa=3: correction y-independent
+  PASS  E4 W_DEF kappa=3: composition symbol y-degree 1
+  PASS  E5 W_DEF kappa=3: P_0 symbol = L(k)
+  PASS  E1 W_OFF kappa=0: deg_y sigma_{P_1} = 1
+  PASS  E2 W_OFF kappa=0: correction nonzero  | corr = -160*I*k0*k1**2/(12*k0**4 + 20*k0**2*k1**2 + 8*k0**2*k2**2 + 33*k0**2*...<101 bytes truncated>
+  PASS  E3 W_OFF kappa=0: correction y-independent
+  PASS  E4 W_OFF kappa=0: composition symbol y-degree 1
+  PASS  E5 W_OFF kappa=0: P_0 symbol = L(k)
+  PASS  E1 W_OFF kappa=1: deg_y sigma_{P_1} = 1
+  PASS  E2 W_OFF kappa=1: correction nonzero  | corr = -160*I*k0*k1**2/(12*k0**4 + 20*k0**2*k1**2 + 8*k0**2*k2**2 + 33*k0**2*...<101 bytes truncated>
+  PASS  E3 W_OFF kappa=1: correction y-independent
+  PASS  E4 W_OFF kappa=1: composition symbol y-degree 1
+  PASS  E5 W_OFF kappa=1: P_0 symbol = L(k)
+  PASS  E1 W_OFF kappa=2: deg_y sigma_{P_1} = 1
+  PASS  E2 W_OFF kappa=2: correction nonzero  | corr = -160*I*k0*k1**2/(12*k0**4 + 20*k0**2*k1**2 + 8*k0**2*k2**2 + 33*k0**2*...<101 bytes truncated>
+  PASS  E3 W_OFF kappa=2: correction y-independent
+  PASS  E4 W_OFF kappa=2: composition symbol y-degree 1
+  PASS  E5 W_OFF kappa=2: P_0 symbol = L(k)
+  PASS  E1 W_OFF kappa=3: deg_y sigma_{P_1} = 1
+  PASS  E2 W_OFF kappa=3: correction nonzero  | corr = -160*I*k0*k1**2/(12*k0**4 + 20*k0**2*k1**2 + 8*k0**2*k2**2 + 33*k0**2*...<101 bytes truncated>
+  PASS  E3 W_OFF kappa=3: correction y-independent
+  PASS  E4 W_OFF kappa=3: composition symbol y-degree 1
+  PASS  E5 W_OFF kappa=3: P_0 symbol = L(k)
+  PASS  E1 W_INT kappa=0: deg_y sigma_{P_1} = 1
+  PASS  E2 W_INT kappa=0: correction nonzero  | corr = -32*I*k0*k1**2/(4*k0**4 + 4*k0**2*k1**2 + 16*k0**2*k2**2 + 12*k0**2*k3...<82 bytes truncated>
+  PASS  E3 W_INT kappa=0: correction y-independent
+  PASS  E4 W_INT kappa=0: composition symbol y-degree 1
+  PASS  E5 W_INT kappa=0: P_0 symbol = L(k)
+  PASS  E1 W_INT kappa=1: deg_y sigma_{P_1} = 1
+  PASS  E2 W_INT kappa=1: correction nonzero  | corr = -32*I*k0*k1**2/(4*k0**4 + 4*k0**2*k1**2 + 16*k0**2*k2**2 + 12*k0**2*k3...<82 bytes truncated>
+  PASS  E3 W_INT kappa=1: correction y-independent
+  PASS  E4 W_INT kappa=1: composition symbol y-degree 1
+  PASS  E5 W_INT kappa=1: P_0 symbol = L(k)
+  PASS  E1 W_INT kappa=2: deg_y sigma_{P_1} = 1
+  PASS  E2 W_INT kappa=2: correction nonzero  | corr = -32*I*k0*k1**2/(4*k0**4 + 4*k0**2*k1**2 + 16*k0**2*k2**2 + 12*k0**2*k3...<82 bytes truncated>
+  PASS  E3 W_INT kappa=2: correction y-independent
+  PASS  E4 W_INT kappa=2: composition symbol y-degree 1
+  PASS  E5 W_INT kappa=2: P_0 symbol = L(k)
+  PASS  E1 W_INT kappa=3: deg_y sigma_{P_1} = 1
+  PASS  E2 W_INT kappa=3: correction nonzero  | corr = -32*I*k0*k1**2/(4*k0**4 + 4*k0**2*k1**2 + 16*k0**2*k2**2 + 12*k0**2*k3...<82 bytes truncated>
+  PASS  E3 W_INT kappa=3: correction y-independent
+  PASS  E4 W_INT kappa=3: composition symbol y-degree 1
+  PASS  E5 W_INT kappa=3: P_0 symbol = L(k)
+
+==============================================================================
+G. DOES THE CORRECTION TOUCH THE SHUBIN CLAIM AT appH L4558-4561?
+==============================================================================
+  PASS  G1 the KN correction is homogeneous of k-degree -1 (so it decays in k)  | ratio - 1 = 0
+  PASS  G2 the correction is bounded in y (deg_y = 0), so it lies in sg^{0,1} and the mapping H^{s,r} -> H^{s,r-1} at appH L4560-4561 is UNAFFECTED
+  CTRL-OK G2c the G1 homogeneity test is NOT vacuous: the pointwise product sigma_{P_1}/L is NOT homogeneous of degree -1
+
+==============================================================================
+F. MUTANT CONTROLS: WRONG ANSWERS MUST BE CAUGHT
+==============================================================================
+  CTRL-OK F1 MUTANT (Weyl reason applied to the KN symbol) is CAUGHT: it does not equal the directly computed standard symbol  | mutant - direct nonzero = True
+  CTRL-OK F2 MUTANT (wrong sign on the correction) is CAUGHT
+  CTRL-OK F3 MUTANT (correction with grad_y replaced by the identity, i.e. dropping grad_y sigma_{P_1}) is CAUGHT
+  CTRL-OK F4 MUTANT (correction taken at second order, which cannot occur because deg_y sigma_{P_1} = 1) is CAUGHT as absent: the second-order term is 0
+
+==============================================================================
+SUMMARY
+==============================================================================
+checks run : 100
+failures   : 0
+elapsed    : 12.4 s
+VERDICT    : ALL PASS
+run_capped: rc=0 wall=13.3s

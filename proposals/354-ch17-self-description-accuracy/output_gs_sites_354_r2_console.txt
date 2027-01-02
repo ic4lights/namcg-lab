@@ -1,0 +1,202 @@
+PART 1 - the six sites review-r1.md MAJOR-1 names, plus context
+==============================================================================
+chapters/appD-empirical.tex  (4650 B, sha1 7344808b485414f351c10c62a498e84ffe5d6153, 122 CRLF lines, 0 bare LF)
+  note: MAJOR-1 site(s) L20-L20 in context
+  L17    | b'the mutual-information functional remains open (Problem~H). The'
+  L18    | b'present appendix asks only whether the same function, with the'
+  L19    | b'single scale fixed at the published value'
+  L20    | b'\\(g_s=g_\\dagger=1.20\\times10^{-10}\\,\\mathrm{m\\,s^{-2}}\\),'
+  L21    | b'is compatible with the SPARC rotation-curve sample.'
+  L22    | b''
+  L23    | b'The predicted circular velocity is'
+==============================================================================
+chapters/appD-empirical.tex  (4650 B, sha1 7344808b485414f351c10c62a498e84ffe5d6153, 122 CRLF lines, 0 bare LF)
+  note: MAJOR-1 site(s) L55-L55 in context
+  L52    | b'\\toprule'
+  L53    | b'Model & Free params & \\(\\chi^2\\) & AIC & Scale (\\(\\mathrm{m\\,s^{-2}}\\)) \\\\'
+  L54    | b'\\midrule'
+  L55    | b'\\(\\nu_{\\sqrt{}}\\) (fixed \\(g_s=g_\\dagger\\)) & 0 & \\(1.695\\times10^5\\) & \\(1.695\\times10^5\\) & \\(1.20\\times10^{-10}\\) \\\\'
+  L56    | b'\\(\\nu_{\\sqrt{}}\\) (free \\(g_s\\))            & 1 & \\(1.695\\times10^5\\) & \\(1.695\\times10^5\\) & \\(1.20\\times10^{-10}\\) \\\\'
+  L57    | b'Simple MOND (free \\(a_0\\))                 & 1 & \\(1.691\\times10^5\\) & \\(1.691\\times10^5\\) & \\(1.16\\times10^{-10}\\) \\\\'
+  L58    | b'Baryons only                               & 0 & \\(1.960\\times10^6\\) & \\(1.960\\times10^6\\) & --- \\\\'
+==============================================================================
+chapters/appD-empirical.tex  (4650 B, sha1 7344808b485414f351c10c62a498e84ffe5d6153, 122 CRLF lines, 0 bare LF)
+  note: MAJOR-1 site(s) L65-L65 in context
+  L62    | b''
+  L63    | b'The fixed-\\(g_s\\) and free-\\(g_s\\) versions of \\(\\nu_{\\sqrt{}}\\) are'
+  L64    | b'statistically indistinguishable; the free fit returns'
+  L65    | b'\\(g_s=1.20\\times10^{-10}\\,\\mathrm{m\\,s^{-2}}\\). Relative to the'
+  L66    | b'best one-parameter MOND fit the \\(\\chi^2\\) penalty is'
+  L67    | b'approximately \\(0.2\\%\\). Both modified-gravity models improve on'
+  L68    | b'baryons-only by more than an order of magnitude in \\(\\chi^2\\).'
+==============================================================================
+chapters/appE-rar-bridge.tex  (14068 B, sha1 ceee49ea54a5cc038d3536a2a2865b48d99062c3, 317 CRLF lines, 0 bare LF)
+  note: MAJOR-1 site(s) L184-L184 in context
+  L181   | b'  part of Problem~H (Section~\\ref{sec:status-H}). The occupation that'
+  L182   | b'  weights the extra stress is \\(n_{\\mathrm{BE}}(y)\\). Then'
+  L183   | b'  \\(\\nu=1+n_{\\mathrm{BE}}(y)\\) is~\\eqref{eq:appE-RAR}. For the'
+  L184   | b'  empirical comparison, setting \\(g_s=g_\\dagger\\) reproduces'
+  L185   | b'  \\eqref{eq:appE-RAR}; this identification is phenomenological and'
+  L186   | b'  does not determine \\(g_s/\\kappa_{\\mathrm{IR}}\\).'
+  L187   | b'\\end{assumption}'
+==============================================================================
+chapters/ch13-cores-galaxies.tex  (17374 B, sha1 3995a0adb2ad1fd4e9e244a2caab2da9d738ed60, 410 CRLF lines, 0 bare LF)
+  note: MAJOR-1 site(s) L281-L281 in context
+  L278   | b'\\end{equation}'
+  L279   | b'so that \\(v_c=V_{\\mathrm{b}}\\sqrt{\\nu_{\\sqrt{}}}\\). The default'
+  L280   | b'scale is the published SPARC value'
+  L281   | b'\\(g_s=g_\\dagger=1.20\\times 10^{-10}\\,\\mathrm{m\\,s^{-2}}\\)'
+  L282   | b'\\cite{McGaugh2016}. This \\(\\nu\\) is the RAR interpolator written'
+  L283   | b'as a boost. It is not'
+  L284   | b'\\(1/\\bigl(1-\\alpha\\exp(-g_{\\mathrm{N}}/g_s)\\bigr)\\) and it is not'
+==============================================================================
+chapters/appH-microscopic-proofs.tex  (1886101 B, sha1 2facdcda4aeea6198a92bbae25f39228d3232d27, 12023 CRLF lines, 0 bare LF)
+  note: MAJOR-1 site(s) L11259-L11260 in context
+  L11256 | b'='
+  L11257 | b'\\frac{1}{1-\\exp\\!\\left(-\\sqrt{g_{\\mathrm N}/g_s}\\right)}'
+  L11258 | b'\\]'
+  L11259 | b'against SPARC with \\(g_s\\) fixed to the empirical value'
+  L11260 | b'\\(g_\\dagger\\). This is a coefficient-level consistency check, not'
+  L11261 | b'a microscopic derivation. Appendix~\\ref{app:matrix_entropy} gives'
+  L11262 | b'the standard heat-kernel area contribution but does not compute a'
+  L11263 | b'source-dependent modular spectrum. Appendix~\\ref{app:gaia} applies'
+==============================================================================
+PART 2 - the appE passages the narrowed claim rests on
+==============================================================================
+chapters/appE-rar-bridge.tex  (14068 B, sha1 ceee49ea54a5cc038d3536a2a2865b48d99062c3, 317 CRLF lines, 0 bare LF)
+  note: L174 (the 1/2pi term), L177-178 (kappa_IR unfixed), L179-180 (working convention not fixed), L184 (g_s=g_dagger), L185-186 (does not determine g_s/kappa_IR)
+  L172   | b'    g_s'
+  L173   | b'    \\sim'
+  L174   | b'    \\frac{\\kappa_{\\mathrm{IR}}}{2\\pi},'
+  L175   | b'  \\end{equation}'
+  L176   | b'  where \\(\\kappa_{\\mathrm{IR}}\\) is a putative surface gravity of an'
+  L177   | b'  infrared boundary, not a new galactic parameter. The manuscript does'
+  L178   | b'  not supply a specific boundary geometry from which it is defined,'
+  L179   | b'  and the order-one factor in \\(g_s\\sim\\kappa_{\\mathrm{IR}}/(2\\pi)\\)'
+  L180   | b'  is a working convention of this assumption, not fixed here; both are'
+  L181   | b'  part of Problem~H (Section~\\ref{sec:status-H}). The occupation that'
+  L182   | b'  weights the extra stress is \\(n_{\\mathrm{BE}}(y)\\). Then'
+  L183   | b'  \\(\\nu=1+n_{\\mathrm{BE}}(y)\\) is~\\eqref{eq:appE-RAR}. For the'
+  L184   | b'  empirical comparison, setting \\(g_s=g_\\dagger\\) reproduces'
+  L185   | b'  \\eqref{eq:appE-RAR}; this identification is phenomenological and'
+  L186   | b'  does not determine \\(g_s/\\kappa_{\\mathrm{IR}}\\).'
+  L187   | b'\\end{assumption}'
+  L188   | b''
+  L189   | b'Assumption~\\ref{ass:sqrt-mod} is the missing sentence of'
+  L190   | b'Problem~H. It is not implied by Theorem~\\ref{thm:mT}. It is'
+  L191   | b'not implied by the conformal tail~\\eqref{eq:appE-I}. It is'
+  L192   | b"the simplest contact that turns the book's modular objects"
+==============================================================================
+chapters/appE-rar-bridge.tex  (14068 B, sha1 ceee49ea54a5cc038d3536a2a2865b48d99062c3, 317 CRLF lines, 0 bare LF)
+  note: L250: g_s=c_star kappa_IR and c_star fixed by the calculation
+  L246   | b'stress (Section~\\ref{sec:status-H}), or a justified single-ladder'
+  L247   | b'response, reproduces the target interpolator of'
+  L248   | b'Chapter~\\ref{ch:agenda} with no SPARC input. In the single-ladder case'
+  L249   | b'this requires \\(\\Delta k=\\sqrt{g_{\\mathrm{N}}/g_s}\\) with'
+  L250   | b'\\(g_s=c_\\star\\kappa_{\\mathrm{IR}}\\) and \\(c_\\star\\) fixed by the'
+  L251   | b'calculation. Then \\(g_s\\) is not a SPARC fit, and'
+  L252   | b'Appendix~\\ref{app:empirical} becomes a consistency check. A computed'
+==============================================================================
+PART 3 - exhaustive g_s scan over the manuscript .tex files
+manuscript .tex files: 35
+g_s = <non-backslash, non-space> hits in the manuscript: 8 over 5 files
+  chapters/appD-empirical.tex L20    | \(g_s=g_\dagger=1.20\times10^{-10}\,\mathrm{m\,s^{-2}}\),
+  chapters/appD-empirical.tex L55    | \(\nu_{\sqrt{}}\) (fixed \(g_s=g_\dagger\)) & 0 & \(1.695\times10^5\) & \(1.695\times10^5\) & \(1.20\times10^{-10}\) \\
+  chapters/appD-empirical.tex L65    | \(g_s=1.20\times10^{-10}\,\mathrm{m\,s^{-2}}\). Relative to the
+  chapters/appE-rar-bridge.tex L184   | empirical comparison, setting \(g_s=g_\dagger\) reproduces
+  chapters/appE-rar-bridge.tex L250   | \(g_s=c_\star\kappa_{\mathrm{IR}}\) and \(c_\star\) fixed by the
+  chapters/appH-microscopic-proofs.tex L11362 | \(g_s=c_\star\kappa_{\mathrm{IR}}\) in Chapter~\ref{ch:agenda} before claiming
+  chapters/ch13-cores-galaxies.tex L281   | \(g_s=g_\dagger=1.20\times 10^{-10}\,\mathrm{m\,s^{-2}}\)
+  chapters/ch17-agenda.tex L577   | g_s=c_\star\,\kappa_{\mathrm{IR}},
+------------------------------------------------------------------------------
+g_s = g_dagger hits: 4
+  chapters/appD-empirical.tex L20    | \(g_s=g_\dagger=1.20\times10^{-10}\,\mathrm{m\,s^{-2}}\),
+  chapters/appD-empirical.tex L55    | \(\nu_{\sqrt{}}\) (fixed \(g_s=g_\dagger\)) & 0 & \(1.695\times10^5\) & \(1.695\times10^5\) & \(1.20\times10^{-10}\) \\
+  chapters/appE-rar-bridge.tex L184   | empirical comparison, setting \(g_s=g_\dagger\) reproduces
+  chapters/ch13-cores-galaxies.tex L281   | \(g_s=g_\dagger=1.20\times 10^{-10}\,\mathrm{m\,s^{-2}}\)
+------------------------------------------------------------------------------
+kappa_IR/(2pi) proportionality hits: 0
+==============================================================================
+PART 4 - does any site fix c_star? (numeric c_star assignments)
+numeric c_star assignments in the manuscript: 2
+  chapters/ch17-agenda.tex L580   | and not from galaxy data. The values \(c_\star=1\) and
+  chapters/ch17-agenda.tex L581   | \(c_\star=1/(2\pi)\) both appear in this manuscript; neither is
+==============================================================================
+PART 5 - F-13 severity evidence
+==============================================================================
+chapters/ch17-agenda.tex  (40850 B, sha1 6da033e1db39ac3b0a5363af4c6d7b52ae972359, 810 CRLF lines, 0 bare LF)
+  note: the discipline sentences ch17 prints, incl. the Assumption~\ref invocation
+  L583   | b'\\(\\Delta k\\propto\\sqrt{g_{\\mathrm{N}}/\\kappa_{\\mathrm{IR}}}\\) alone does'
+  L584   | b'not fix \\(c_\\star\\). A computed spectrum that does not reproduce'
+  L585   | b'\\eqref{eq:nu-target} does not solve Problem~H. A linear gap'
+  L586   | b'\\(\\Delta k\\propto g_{\\mathrm{N}}/\\kappa_{\\mathrm{IR}}\\)'
+  L587   | b'reproduces the retired \\(\\nu_{\\mathrm{exp}}\\) and kills'
+  L588   | b'Assumption~\\ref{ass:sqrt-mod}.'
+  L589   | b''
+  L590   | b'Alternatively, prove that no local'
+==============================================================================
+chapters/appE-rar-bridge.tex  (14068 B, sha1 ceee49ea54a5cc038d3536a2a2865b48d99062c3, 317 CRLF lines, 0 bare LF)
+  note: appE self-description, L4-L10; L9 'replaces an unspecified mu_ent with a single modular conjecture'
+  L1     | b'\\chapter{A Provisional Bridge from Mutual Information to the RAR}'
+  L2     | b'\\label{app:rar-bridge}'
+  L3     | b''
+  L4     | b'This appendix states the strongest logical contact between NAMCG'
+  L5     | b'and the SPARC radial acceleration relation that the book can'
+  L6     | b'currently defend. It does not solve Problem~H. It does not'
+  L7     | b'derive \\(g_\\dagger\\) from \\(\\Phi^I{}_A\\). It replaces an'
+  L8     | b'unspecified \\(\\mu_{\\mathrm{ent}}\\) with a single modular'
+  L9     | b'conjecture whose failure would leave Appendix~\\ref{app:empirical}'
+  L10    | b'as a coefficient ranking and nothing more.'
+  L11    | b''
+  L12    | b'\\section{What the two sides already share}'
+==============================================================================
+chapters/appE-rar-bridge.tex  (14068 B, sha1 ceee49ea54a5cc038d3536a2a2865b48d99062c3, 317 CRLF lines, 0 bare LF)
+  note: L161 the only \begin{assumption}
+  L158   | b'on the same infrared accelerations NAMCG already possesses as'
+  L159   | b'diamond and boundary data.'
+  L160   | b''
+  L161   | b'\\begin{assumption}[Square-root modular response]'
+  L162   | b'  \\label{ass:sqrt-mod}'
+  L163   | b'  For a slowly varying disk of condensed parcels, the'
+  L164   | b'  leading reversible variation of \\(U_{\\mathrm{ent}}\\) with'
+  L165   | b'  respect to a local Newtonian acceleration is thermal in'
+==============================================================================
+chapters/appE-rar-bridge.tex  (14068 B, sha1 ceee49ea54a5cc038d3536a2a2865b48d99062c3, 317 CRLF lines, 0 bare LF)
+  note: L189-190 the missing sentence of Problem H
+  L187   | b'\\end{assumption}'
+  L188   | b''
+  L189   | b'Assumption~\\ref{ass:sqrt-mod} is the missing sentence of'
+  L190   | b'Problem~H. It is not implied by Theorem~\\ref{thm:mT}. It is'
+  L191   | b'not implied by the conformal tail~\\eqref{eq:appE-I}. It is'
+  L192   | b"the simplest contact that turns the book's modular objects"
+==============================================================================
+chapters/ch17-agenda.tex  (40850 B, sha1 6da033e1db39ac3b0a5363af4c6d7b52ae972359, 810 CRLF lines, 0 bare LF)
+  note: the Bridge section, enumeration + universal + norm
+  L799   | b'\\section{Bridge to the appendices}'
+  L800   | b'\\label{sec:ch17-bridge}'
+  L801   | b''
+  L802   | b'The main text is complete. Appendix~A records the Seeley--DeWitt'
+  L803   | b'algorithm at the working thickness used in Chapter~8.'
+  L804   | b'Appendix~B records the replica formula and the modular Hamiltonian'
+  L805   | b'at the thickness used in Chapter~6. Appendix~C records the'
+  L806   | b'Verlet laboratory and the energy identity used in Chapter~15.'
+  L807   | b'Appendix~D records the SPARC ranking of \\(\\nu_{\\sqrt{}}\\) against'
+  L808   | b'the RAR, simple MOND, and baryons-only. None of the appendices'
+  L809   | b'introduces a new physical hypothesis. If an appendix appears to'
+  L810   | b'do so, the hypothesis belongs in the main text or it does not'
+==============================================================================
+PART 6 - appH pin, to confirm the MAJOR-1 line numbers are on the live file
+==============================================================================
+chapters/appH-microscopic-proofs.tex  (1886101 B, sha1 2facdcda4aeea6198a92bbae25f39228d3232d27, 12023 CRLF lines, 0 bare LF)
+  L11255 | b'\\nu_{\\sqrt{}}(g_{\\mathrm N};g_s)'
+  L11256 | b'='
+  L11257 | b'\\frac{1}{1-\\exp\\!\\left(-\\sqrt{g_{\\mathrm N}/g_s}\\right)}'
+  L11258 | b'\\]'
+  L11259 | b'against SPARC with \\(g_s\\) fixed to the empirical value'
+  L11260 | b'\\(g_\\dagger\\). This is a coefficient-level consistency check, not'
+  L11261 | b'a microscopic derivation. Appendix~\\ref{app:matrix_entropy} gives'
+  L11262 | b'the standard heat-kernel area contribution but does not compute a'
+  L11263 | b'source-dependent modular spectrum. Appendix~\\ref{app:gaia} applies'
+  L11264 | b'an external-field prescription to wide binaries; it does not derive'
+  L11265 | b'that prescription from the modular data.'
+run_capped: rc=0 wall=0.8s

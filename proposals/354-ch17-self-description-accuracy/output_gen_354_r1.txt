@@ -1,0 +1,104 @@
+PRE  chapters/ch17-agenda.tex  bytes=40850  sha1=6da033e1db39ac3b0a5363af4c6d7b52ae972359  CRLF=810  bareLF=0
+
+label set size from chapters/: 602
+  label present: app:rar-bridge
+  label present: ass:sqrt-mod
+
+--- payload F-24 NEW1 (212 B), replacing 117 B ---
+escape_survival vs the text it replaces: {'\\ref': (0, 1), '\\kappa': (0, 1), '\\mathrm': (0, 1), '\\sim': (0, 1), '\\star': (2, 1)}
+  (a non-empty map is EXPECTED here: the correction changes content.
+   What must not appear is a corrupted command such as \rho becoming CR.)
+
+--- payload F-13 NEW2 (73 B), replacing 61 B ---
+escape_survival vs the text it replaces: no difference
+  (a non-empty map is EXPECTED here: the correction changes content.
+   What must not appear is a corrupted command such as \rho becoming CR.)
+
+--- anchor uniqueness (must be exactly 1 each) ---
+  OLD1 occurs 1 time(s) at byte 28921 (line 580)
+  OLD2 occurs 1 time(s) at byte 40679 (line 808)
+  edits are disjoint and ordered: OLD1 ends at byte 29038, OLD2 starts at 40679
+POST recomputed independently by slicing: MATCH
+
+PRE  bytes=40850 sha1=6da033e1db39ac3b0a5363af4c6d7b52ae972359
+POST bytes=40957 sha1=6437b15a88b238c3d1fd60528e7f54d7524be3c5  delta=+107 bytes
+     OLD1 117 B -> NEW1 212 B (+95) ; OLD2 61 B -> NEW2 73 B (+12)
+POST CRLF=811 bareLF=0  (PRE CRLF=810)
+
+--- line-level diff PRE vs POST ---
+PRE lines=811  POST lines=812
+  --- PRE
+  +++ POST
+  @@ -578,7 +578,8 @@
+   \end{equation}
+   with the order-one constant \(c_\star\) obtained from the calculation
+  -and not from galaxy data. The values \(c_\star=1\) and
+  -\(c_\star=1/(2\pi)\) both appear in this manuscript; neither is
+  -adopted, and a scaling
+  +and not from galaxy data. Appendix~\ref{app:rar-bridge} states
+  +\(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\) and calls its order-one factor
+  +a working convention that it does not fix; no value of
+  +\(c_\star\) is fixed in the book, and a scaling
+   \(\Delta k\propto\sqrt{g_{\mathrm{N}}/\kappa_{\mathrm{IR}}}\) alone does
+   not fix \(c_\star\). A computed spectrum that does not reproduce
+  @@ -806,5 +807,5 @@
+   Verlet laboratory and the energy identity used in Chapter~15.
+   Appendix~D records the SPARC ranking of \(\nu_{\sqrt{}}\) against
+  -the RAR, simple MOND, and baryons-only. None of the appendices
+  +the RAR, simple MOND, and baryons-only. None of the appendices named above
+   introduces a new physical hypothesis. If an appendix appears to
+   do so, the hypothesis belongs in the main text or it does not
+
+--- source line lengths of the replaced lines (right-margin discipline) ---
+  NEW1 [ 36 chars] Appendix~\ref{app:rar-bridge} states
+  NEW1 [ 69 chars] \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\) and calls its order-one factor
+  NEW1 [ 54 chars] a working convention that it does not fix; no value of
+  NEW1 [ 47 chars] \(c_\star\) is fixed in the book, and a scaling
+  NEW2 [ 34 chars] None of the appendices named above
+  NEW2 [ 37 chars] introduces a new physical hypothesis.
+POST ch17 line-length profile: max=117 mean=48.4 lines>72=17
+
+--- status / priority / completion label guard ---
+  OPEN                   PRE=16 POST=16 OK
+  CRITICAL PATH          PRE=11 POST=11 OK
+  PROGRAMME CONDITIONAL  PRE=2 POST=2 OK
+  COMPLETION             PRE=0 POST=0 OK
+  Status:                PRE=0 POST=0 OK
+  Priority:              PRE=0 POST=0 OK
+  Completion:            PRE=0 POST=0 OK
+
+POST L575-L590:
+  L575:   \sqrt{\frac{g_{\mathrm{N}}}{g_s}},
+  L576:   \qquad
+  L577:   g_s=c_\star\,\kappa_{\mathrm{IR}},
+  L578: \end{equation}
+  L579: with the order-one constant \(c_\star\) obtained from the calculation
+  L580: and not from galaxy data. Appendix~\ref{app:rar-bridge} states
+  L581: \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\) and calls its order-one factor
+  L582: a working convention that it does not fix; no value of
+  L583: \(c_\star\) is fixed in the book, and a scaling
+  L584: \(\Delta k\propto\sqrt{g_{\mathrm{N}}/\kappa_{\mathrm{IR}}}\) alone does
+  L585: not fix \(c_\star\). A computed spectrum that does not reproduce
+  L586: \eqref{eq:nu-target} does not solve Problem~H. A linear gap
+  L587: \(\Delta k\propto g_{\mathrm{N}}/\kappa_{\mathrm{IR}}\)
+  L588: reproduces the retired \(\nu_{\mathrm{exp}}\) and kills
+  L589: Assumption~\ref{ass:sqrt-mod}.
+  L590: 
+POST L799-L812:
+  L799: 
+  L800: \section{Bridge to the appendices}
+  L801: \label{sec:ch17-bridge}
+  L802: 
+  L803: The main text is complete. Appendix~A records the Seeley--DeWitt
+  L804: algorithm at the working thickness used in Chapter~8.
+  L805: Appendix~B records the replica formula and the modular Hamiltonian
+  L806: at the thickness used in Chapter~6. Appendix~C records the
+  L807: Verlet laboratory and the energy identity used in Chapter~15.
+  L808: Appendix~D records the SPARC ranking of \(\nu_{\sqrt{}}\) against
+  L809: the RAR, simple MOND, and baryons-only. None of the appendices named above
+  L810: introduces a new physical hypothesis. If an appendix appears to
+  L811: do so, the hypothesis belongs in the main text or it does not
+  L812: belong in the book.
+
+WROTE candidate C:\Users\redgi\Projects\namcg-lab@gpu\proposals\354-ch17-self-description-accuracy\ch17-spliced-r1.tex (40957 B) sha1=6437b15a88b238c3d1fd60528e7f54d7524be3c5
+REPOSITORY UNMODIFIED: no write outside 354-ch17-self-description-accuracy

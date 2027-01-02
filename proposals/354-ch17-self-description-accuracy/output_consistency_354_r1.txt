@@ -1,0 +1,112 @@
+=== 1. PRE pin of chapters/ch17-agenda.tex ===
+  [OK ] PRE bytes == 40850 :: 40850
+  [OK ] PRE sha1 == 6da033e1... :: 6da033e1db39ac3b0a5363af4c6d7b52ae972359
+  [OK ] PRE CRLF == 810 :: 810
+  [OK ] PRE bare LF == 0
+  [OK ] proposal quotes the PRE sha1
+=== 2. POST candidate pin ===
+  [OK ] POST bytes == 40957 :: 40957
+  [OK ] POST sha1 == 6437b15a... :: 6437b15a88b238c3d1fd60528e7f54d7524be3c5
+  [OK ] delta == +107 :: 107
+  [OK ] POST lines == 812 :: 812
+  [OK ] POST bare LF == 0
+  [OK ] proposal quotes the POST sha1
+=== 3. quoted edit anchors occur exactly once in PRE ===
+  [OK ] OLD1 in PRE exactly once :: 1
+  [OK ] OLD2 in PRE exactly once :: 1
+  [OK ] POST == PRE with both edits
+  [OK ] OLD1 gone from POST
+  [OK ] OLD2 gone from POST
+  [OK ] NEW1 in POST once
+  [OK ] NEW2 in POST once
+  [OK ] len(OLD1)==117 :: 117
+  [OK ] len(NEW1)==212 :: 212
+  [OK ] len(OLD2)==61 :: 61
+  [OK ] len(NEW2)==73 :: 73
+  [OK ] the proposal quotes OLD1 verbatim
+  [OK ] the proposal quotes OLD2 verbatim
+  [OK ] the proposal quotes NEW1 verbatim
+  [OK ] the proposal quotes NEW2 verbatim
+=== 4. the criterion equation is untouched ===
+  [OK ] eq:gap-H label present in POST
+  [OK ] eq:gap-H block byte-identical :: 155 B sha1=9f13fe9fe8109240e7bc98da548175d2c3c7fe42
+  [OK ] eq:gap-H sha1 == 9f13fe9f... :: 9f13fe9fe8109240e7bc98da548175d2c3c7fe42
+  [OK ] proposal quotes that sha1
+=== 5. no status / priority / completion token changed ===
+  [OK ] count('CRITICAL PATH') PRE == POST :: PRE 11 POST 11
+  [OK ] count('PROGRAMME CONDITIONAL') PRE == POST :: PRE 2 POST 2
+  [OK ] count('OPEN') PRE == POST :: PRE 16 POST 16
+  [OK ] count('Status:') PRE == POST :: PRE 0 POST 0
+  [OK ] count('Priority:') PRE == POST :: PRE 0 POST 0
+  [OK ] count('Completion:') PRE == POST :: PRE 0 POST 0
+  [OK ] count('COMPLETION') PRE == POST :: PRE 0 POST 0
+=== 6. quoted output-file lines are present in the outputs ===
+  [OK ] output_needle_354_r1.txt exists
+  [OK ]   output_needle_354_r1.txt: 'compiled-book file set: 33 files'
+  [OK ]   output_needle_354_r1.txt: 'c_\\star=1  (naive substring)                   -> 2 '
+  [OK ]   output_needle_354_r1.txt: '(not followed by digit, / or ()     -> 1 hit(s)'
+  [OK ]   output_needle_354_r1.txt: '(>=1 space each side)              -> 0 hit(s)'
+  [OK ]   output_needle_354_r1.txt: 'g_s=\\kappa with no factor                      -> 0 '
+  [OK ]   output_needle_354_r1.txt: "phrase 'None of the appendices'                -> 1 "
+  [OK ] output_cites_354_r1.txt exists
+  [OK ]   output_cites_354_r1.txt: 'citations checked: 43   OK: 43   BAD: 0'
+  [OK ]   output_cites_354_r1.txt: 'ALL CITATIONS OK'
+  [OK ] output_cites2_354_r1.txt exists
+  [OK ]   output_cites2_354_r1.txt: 'part-2 citations checked: 18   OK: 18   BAD: 0'
+  [OK ]   output_cites2_354_r1.txt: 'ALL PART-2 CITATIONS OK'
+  [OK ] output_cert_354_r1.txt exists
+  [OK ]   output_cert_354_r1.txt: 'rc=[0, 0, 0, 0]'
+  [OK ]   output_cert_354_r1.txt: 'Overfull hbox: total 1, > 2.0pt 0, max 0.245pt'
+  [OK ]   output_cert_354_r1.txt: '734 pages, 5075316 bytes'
+  [OK ]   output_cert_354_r1.txt: 'CERT PASS'
+  [OK ]   output_cert_354_r1.txt: "None of the appendices named above': 1"
+  [OK ]   output_cert_354_r1.txt: "is fixed in the book, and a scaling': 1"
+  [OK ] output_cert_354_r1_baseline.txt exists
+  [OK ]   output_cert_354_r1_baseline.txt: '734 pages, 5075022 bytes'
+  [OK ]   output_cert_354_r1_baseline.txt: 'CERT PASS'
+  [OK ] output_postcheck_354_r1.txt exists
+  [OK ]   output_postcheck_354_r1.txt: 'files outside chapters/ that differ: NONE'
+  [OK ]   output_postcheck_354_r1.txt: 'ALL POST CHECKS PASS'
+  [OK ]   output_postcheck_354_r1.txt: '9f13fe9fe8109240e7bc98da548175d2c3c7fe42'
+  [OK ] output_gen_354_r1.txt exists
+  [OK ]   output_gen_354_r1.txt: 'POST recomputed independently by slicing: MATCH'
+  [OK ]   output_gen_354_r1.txt: 'POST bytes=40957'
+  [OK ]   output_gen_354_r1.txt: 'delta=+107 bytes'
+=== 7. the long-line claim patch4 added ===
+  [OK ] gen reports lines>72=17 for POST :: ['POST ch17 line-length profile: max=117 mean=48.4 lines>72=17']
+  [OK ] PRE long lines == 16 :: 16
+  [OK ] exactly one new long line, POST L809 at 74 B :: [(809, 74)]
+  [OK ] PRE L808 is 62 B :: 62
+  [OK ] PRE L695 == POST L696
+  [OK ] PRE L697 == POST L698
+  [OK ] PRE L769 == POST L770
+  [OK ] proposal states 74 B and 62 B
+=== 8. proposal file hygiene ===
+  [OK ] no BOM
+  [OK ] no CR at all (matches earlier rounds) :: 0
+  [OK ] no tabs
+  EOL of the 6 most recent other proposals (name, has-CRLF):
+    352-composition-convention-clause: False
+    352-composition-convention-clause: False
+    353-composite-metric-definition-coherence: False
+    353-composite-metric-definition-coherence: False
+    353-composite-metric-definition-coherence: False
+    354-ch17-self-description-accuracy: False
+=== 9. section completeness ===
+  [OK ] ## Result
+  [OK ] ## Target and status
+  [OK ] ## Source reading
+  [OK ] ## Research and reasoning
+  [OK ] ## Claim classification
+  [OK ] ## Proposed changes
+  [OK ] ## Verification scripts
+  [OK ] ## Decisions Taken
+  [OK ] ## Milestone assessment
+  [OK ] ## Status-label recommendation
+  [OK ] ## Author decision needed
+  [OK ] ## Remaining open step
+  [OK ] ## Special instructions
+
+CONSISTENCY FAILURES: 0
+CONSISTENCY PASS
+run_capped: rc=0 wall=0.2s

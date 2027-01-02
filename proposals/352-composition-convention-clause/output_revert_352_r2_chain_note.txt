@@ -1,0 +1,5 @@
+PRE  53739 B  sha1 86b3b6c4d73299cf7285937f8d6b1bce81377eb9
+  OK    note located: 855 B, heading at char 42777, next heading at char 43631
+  OK    POST 52884 B  sha1 49b095c0cb2a3231243e5bbf79f5c68c2d1a6903  (recorded pre-note 52884 B 49b095c0cb2a3231243e5bbf79f5c68c2d1a6903)
+VERDICT: ALL OK
+run_capped: rc=0 wall=0.2s

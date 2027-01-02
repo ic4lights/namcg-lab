@@ -1,0 +1,213 @@
+==========================================================================
+(0) PINS - round-1 artefacts that must survive, then the scanned tree
+  PASS  proposal-r1.md                                                  82714 B sha1 8af502ba596c
+  pin   chapters/appA-seeley-dewitt.tex                   10303 B  CRLF   265  bareLF 0  sha1 7d1dcd669169
+  pin   chapters/appB-modular.tex                          8887 B  CRLF   215  bareLF 0  sha1 0ad481d1d81b
+  pin   chapters/appC-integrator.tex                       7888 B  CRLF   218  bareLF 0  sha1 30d779bf2bb6
+  pin   chapters/appD-empirical.tex                        4650 B  CRLF   122  bareLF 0  sha1 7344808b4854
+  pin   chapters/appE-rar-bridge.tex                      14068 B  CRLF   317  bareLF 0  sha1 ceee49ea54a5
+  pin   chapters/appF-field-equation.tex                   3424 B  CRLF    97  bareLF 0  sha1 383f4b7466d0
+  pin   chapters/appG-sector-entropy.tex                   3417 B  CRLF    69  bareLF 0  sha1 356470f268a3
+  pin   chapters/appH-microscopic-proofs.tex            1886101 B  CRLF 12023  bareLF 0  sha1 2facdcda4aee
+  pin   chapters/appI-gaia-wide.tex                        4154 B  CRLF    87  bareLF 0  sha1 2034f9113aef
+  pin   chapters/appJ-summary.tex                          6094 B  CRLF   129  bareLF 0  sha1 aca0b8ea434c
+  pin   chapters/appK-endomorphism.tex                     4133 B  CRLF    91  bareLF 0  sha1 cdb76d718706
+  pin   chapters/appL-coupling.tex                         2549 B  CRLF    61  bareLF 0  sha1 c50faba9167e
+  pin   chapters/ch01-geometrogenesis.tex                 17268 B  CRLF   398  bareLF 0  sha1 cc1093c3ea7f
+  pin   chapters/ch02-preliminaries.tex                   23859 B  CRLF   585  bareLF 0  sha1 283a0183507a
+  pin   chapters/ch03-matrix-action.tex                   38966 B  CRLF   934  bareLF 0  sha1 b6998ecd6eb7
+  pin   chapters/ch04-vierbein-emergence.tex              19928 B  CRLF   454  bareLF 0  sha1 8900666d5e0f
+  pin   chapters/ch05-lorentz-decomposition.tex           16242 B  CRLF   418  bareLF 0  sha1 fe6b354dd19e
+  pin   chapters/ch06-entanglement-equilibrium.tex        26809 B  CRLF   576  bareLF 0  sha1 ab03e6b0e16d
+  pin   chapters/ch07-massless-tensor.tex                 31241 B  CRLF   665  bareLF 0  sha1 2cb278563390
+  pin   chapters/ch08-heat-kernel.tex                     17305 B  CRLF   412  bareLF 0  sha1 0bfbb4c6cd8b
+  pin   chapters/ch09-ultraviolet.tex                     16609 B  CRLF   399  bareLF 0  sha1 f0cfc2f14539
+  pin   chapters/ch10-lorentz-locking.tex                 18582 B  CRLF   415  bareLF 0  sha1 a13d4797891d
+  pin   chapters/ch11-conservation.tex                    18414 B  CRLF   431  bareLF 0  sha1 77c8853919be
+  pin   chapters/ch12-hbev.tex                            16872 B  CRLF   401  bareLF 0  sha1 f5d73b59afa4
+  pin   chapters/ch13-cores-galaxies.tex                  17374 B  CRLF   410  bareLF 0  sha1 3995a0adb2ad
+  pin   chapters/ch14-dissipation.tex                     17432 B  CRLF   411  bareLF 0  sha1 f074631d092f
+  pin   chapters/ch15-numerics.tex                        11881 B  CRLF   330  bareLF 0  sha1 724e3b4293db
+  pin   chapters/ch16-falsifiers.tex                      16880 B  CRLF   362  bareLF 0  sha1 782a93c84599
+  pin   chapters/ch17-agenda.tex                          40850 B  CRLF   810  bareLF 0  sha1 6da033e1db39
+  pin   chapters/ch18-epilogue.tex                         4617 B  CRLF    95  bareLF 0  sha1 c50795eceeb5
+  pin   figs/fig01-scalar-vs-gr.tex                        1995 B  CRLF    45  bareLF 0  sha1 1e1a84523168
+  pin   figs/fig02-derivation-spine.tex                    1226 B  CRLF    41  bareLF 0  sha1 3499418da8b3
+  pin   frontmatter/notation.tex                           1681 B  CRLF    35  bareLF 0  sha1 44c88273d891
+  pin   frontmatter/preface.tex                            1590 B  CRLF    34  bareLF 0  sha1 c999d0b7c732
+==========================================================================
+(1) SCOPE
+  34 .tex files under chapters/figs/frontmatter
+==========================================================================
+(2) PER-FILE CENSUS  (use = one occurrence of \eqref/\ref/\autoref/\cref{lab})
+  eq:vev-is-frame
+      defined  1: chapters/ch04-vierbein-emergence.tex L91
+      used     24 occurrences on 22 distinct lines
+         appH       16 occ  (14 lines)
+         ch04        3 occ  ( 3 lines)
+         ch09        2 occ  ( 2 lines)
+         ch10        2 occ  ( 2 lines)
+         ch16        1 occ  ( 1 lines)
+           site chapters/appH-microscopic-proofs.tex L8352:eqref
+           site chapters/appH-microscopic-proofs.tex L8357:eqref
+           site chapters/appH-microscopic-proofs.tex L8883:eqref
+           site chapters/appH-microscopic-proofs.tex L8975:eqref
+           site chapters/appH-microscopic-proofs.tex L9020:eqref
+           site chapters/appH-microscopic-proofs.tex L9098:eqref
+           site chapters/appH-microscopic-proofs.tex L9113:eqref
+           site chapters/appH-microscopic-proofs.tex L9340:eqref
+           site chapters/appH-microscopic-proofs.tex L9340:eqref
+           site chapters/appH-microscopic-proofs.tex L9342:eqref
+           site chapters/appH-microscopic-proofs.tex L9344:eqref
+           site chapters/appH-microscopic-proofs.tex L9344:eqref
+           site chapters/appH-microscopic-proofs.tex L9346:eqref
+           site chapters/appH-microscopic-proofs.tex L10237:eqref
+           site chapters/appH-microscopic-proofs.tex L10352:eqref
+           site chapters/appH-microscopic-proofs.tex L10472:eqref
+           site chapters/ch04-vierbein-emergence.tex L110:eqref
+           site chapters/ch04-vierbein-emergence.tex L158:eqref
+           site chapters/ch04-vierbein-emergence.tex L396:eqref
+           site chapters/ch09-ultraviolet.tex L294:eqref
+           site chapters/ch09-ultraviolet.tex L396:eqref
+           site chapters/ch10-lorentz-locking.tex L187:eqref
+           site chapters/ch10-lorentz-locking.tex L385:eqref
+           site chapters/ch16-falsifiers.tex L34:eqref
+         NOTE  occurrences != distinct lines for this label: the two conventions differ here and the table must say which it uses
+  eq:g-from-e
+      defined  1: chapters/ch04-vierbein-emergence.tex L161
+      used     17 occurrences on 17 distinct lines
+         appH       12 occ  (12 lines)
+         ch04        3 occ  ( 3 lines)
+         ch03        1 occ  ( 1 lines)
+         ch06        1 occ  ( 1 lines)
+           site chapters/appH-microscopic-proofs.tex L8352:eqref
+           site chapters/appH-microscopic-proofs.tex L8357:eqref
+           site chapters/appH-microscopic-proofs.tex L8364:eqref
+           site chapters/appH-microscopic-proofs.tex L8716:eqref
+           site chapters/appH-microscopic-proofs.tex L9109:eqref
+           site chapters/appH-microscopic-proofs.tex L9196:eqref
+           site chapters/appH-microscopic-proofs.tex L9337:eqref
+           site chapters/appH-microscopic-proofs.tex L10236:eqref
+           site chapters/appH-microscopic-proofs.tex L10346:eqref
+           site chapters/appH-microscopic-proofs.tex L10472:eqref
+           site chapters/appH-microscopic-proofs.tex L11171:eqref
+           site chapters/appH-microscopic-proofs.tex L11905:eqref
+           site chapters/ch03-matrix-action.tex L219:eqref
+           site chapters/ch04-vierbein-emergence.tex L219:eqref
+           site chapters/ch04-vierbein-emergence.tex L285:eqref
+           site chapters/ch04-vierbein-emergence.tex L322:eqref
+           site chapters/ch06-entanglement-equilibrium.tex L92:eqref
+  def:vierbein
+      defined  1: chapters/ch04-vierbein-emergence.tex L117
+      used     8 occurrences on 8 distinct lines
+         ch04        4 occ  ( 4 lines)
+         ch17        2 occ  ( 2 lines)
+         appH        1 occ  ( 1 lines)
+         ch09        1 occ  ( 1 lines)
+           site chapters/appH-microscopic-proofs.tex L8387:ref
+           site chapters/ch04-vierbein-emergence.tex L104:ref
+           site chapters/ch04-vierbein-emergence.tex L107:ref
+           site chapters/ch04-vierbein-emergence.tex L375:ref
+           site chapters/ch04-vierbein-emergence.tex L398:ref
+           site chapters/ch09-ultraviolet.tex L399:ref
+           site chapters/ch17-agenda.tex L31:ref
+           site chapters/ch17-agenda.tex L227:ref
+  ass:nondeg
+      defined  1: chapters/ch04-vierbein-emergence.tex L171
+      used     42 occurrences on 35 distinct lines
+         appH       24 occ  (17 lines)
+         ch04        7 occ  ( 7 lines)
+         ch17        6 occ  ( 6 lines)
+         ch10        2 occ  ( 2 lines)
+         ch16        2 occ  ( 2 lines)
+         ch07        1 occ  ( 1 lines)
+           site chapters/appH-microscopic-proofs.tex L8376:ref
+           site chapters/appH-microscopic-proofs.tex L8387:ref
+           site chapters/appH-microscopic-proofs.tex L8427:ref
+           site chapters/appH-microscopic-proofs.tex L8875:ref
+           site chapters/appH-microscopic-proofs.tex L9261:ref
+           site chapters/appH-microscopic-proofs.tex L9300:ref
+           site chapters/appH-microscopic-proofs.tex L9327:ref
+           site chapters/appH-microscopic-proofs.tex L9334:ref
+           site chapters/appH-microscopic-proofs.tex L9337:ref
+           site chapters/appH-microscopic-proofs.tex L9340:ref
+           site chapters/appH-microscopic-proofs.tex L9340:ref
+           site chapters/appH-microscopic-proofs.tex L9340:ref
+           site chapters/appH-microscopic-proofs.tex L9342:ref
+           site chapters/appH-microscopic-proofs.tex L9342:ref
+           site chapters/appH-microscopic-proofs.tex L9342:ref
+           site chapters/appH-microscopic-proofs.tex L9344:ref
+           site chapters/appH-microscopic-proofs.tex L9344:ref
+           site chapters/appH-microscopic-proofs.tex L9346:ref
+           site chapters/appH-microscopic-proofs.tex L9346:ref
+           site chapters/appH-microscopic-proofs.tex L9346:ref
+           site chapters/appH-microscopic-proofs.tex L9371:ref
+           site chapters/appH-microscopic-proofs.tex L9410:ref
+           site chapters/appH-microscopic-proofs.tex L9436:ref
+           site chapters/appH-microscopic-proofs.tex L9633:ref
+           site chapters/ch04-vierbein-emergence.tex L102:ref
+           site chapters/ch04-vierbein-emergence.tex L112:ref
+           site chapters/ch04-vierbein-emergence.tex L159:ref
+           site chapters/ch04-vierbein-emergence.tex L177:ref
+           site chapters/ch04-vierbein-emergence.tex L182:ref
+           site chapters/ch04-vierbein-emergence.tex L317:ref
+           site chapters/ch04-vierbein-emergence.tex L394:ref
+           site chapters/ch07-massless-tensor.tex L357:ref
+           site chapters/ch10-lorentz-locking.tex L144:ref
+           site chapters/ch10-lorentz-locking.tex L180:ref
+           site chapters/ch16-falsifiers.tex L36:ref
+           site chapters/ch16-falsifiers.tex L88:ref
+           site chapters/ch17-agenda.tex L30:ref
+           site chapters/ch17-agenda.tex L207:ref
+           site chapters/ch17-agenda.tex L331:ref
+           site chapters/ch17-agenda.tex L352:ref
+           site chapters/ch17-agenda.tex L717:ref
+           site chapters/ch17-agenda.tex L737:ref
+         NOTE  occurrences != distinct lines for this label: the two conventions differ here and the table must say which it uses
+  eq:naive-vierbein
+      defined  1: chapters/ch04-vierbein-emergence.tex L46
+      used     2 occurrences on 2 distinct lines
+         ch04        2 occ  ( 2 lines)
+           site chapters/ch04-vierbein-emergence.tex L88:eqref
+           site chapters/ch04-vierbein-emergence.tex L100:eqref
+==========================================================================
+(3) MACRO-FORM COMPLETENESS - every raw occurrence of the label string classified
+  eq:vev-is-frame    raw 25 = used 24 + defined 1 + unclassified 0   OK
+  eq:g-from-e        raw 18 = used 17 + defined 1 + unclassified 0   OK
+  def:vierbein       raw  9 = used  8 + defined 1 + unclassified 0   OK
+  ass:nondeg         raw 43 = used 42 + defined 1 + unclassified 0   OK
+  eq:naive-vierbein  raw  3 = used  2 + defined 1 + unclassified 0   OK
+==========================================================================
+(4) COMMENT CHECK - a use site behind an unescaped '%' would not be typeset
+  commented use sites: 0
+==========================================================================
+(5) COMPARISON AGAINST THE FIGURES QUOTED FROM review-r1.md
+    left column = measured in (2); right column = quoted review text, provenance given
+  eq:vev-is-frame    AGREE
+      review  : total 24  [('appH', 16), ('ch04', 3), ('ch09', 2), ('ch10', 2), ('ch16', 1)]
+      measured: total 24  [('appH', 16), ('ch04', 3), ('ch09', 2), ('ch10', 2), ('ch16', 1)]
+      source  : review-r1.md L60 (prose) and L122 (corrected snippet)
+  eq:g-from-e        AGREE
+      review  : total 17  [('appH', 12), ('ch03', 1), ('ch04', 3), ('ch06', 1)]
+      measured: total 17  [('appH', 12), ('ch03', 1), ('ch04', 3), ('ch06', 1)]
+      source  : review-r1.md L61 (prose) and L123 (corrected snippet)
+  def:vierbein       AGREE
+      review  : total  8  [('appH', 1), ('ch04', 4), ('ch09', 1), ('ch17', 2)]
+      measured: total  8  [('appH', 1), ('ch04', 4), ('ch09', 1), ('ch17', 2)]
+      source  : review-r1.md L62 (prose, states the omission only) and L124 (snippet)
+  ass:nondeg         AGREE
+      review  : total 42  [('appH', 24), ('ch04', 7), ('ch07', 1), ('ch10', 2), ('ch16', 2), ('ch17', 6)]
+      measured: total 42  [('appH', 24), ('ch04', 7), ('ch07', 1), ('ch10', 2), ('ch16', 2), ('ch17', 6)]
+      source  : review-r1.md L63 (prose, states the omission only) and L125 (snippet)
+  eq:naive-vierbein  AGREE  review gives the total only (2); measured 2
+  disagreements: 0
+==========================================================================
+(6) POSITIVE CONTROLS - each MUST behave as stated
+  CTRL-A  nonexistent label 'eq:vev-is-frameX': 0 raw occurrences (must be 0): OK
+  CTRL-B  synthetic line yields 2 eq:vev-is-frame uses (must be 2): OK
+  CTRL-C  commented probe at 18, first unescape-% at 4, behind comment: True (must be True): OK
+  CTRL-D  whole-file regex recount equals the line-by-line census on 170 file x label pairs: OK
+  4 controls run
+==========================================================================
+CENSUS-353-R2 PASS - per-file census measured from 34 .tex files over 5 labels; 0 unclassified raw occurrences; 0 commented use sites; 0 disagreements with the review figures; 4 controls fired
+run_capped: rc=0 wall=1.0s

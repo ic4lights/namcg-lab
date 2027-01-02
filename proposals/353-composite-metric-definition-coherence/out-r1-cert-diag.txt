@@ -1,0 +1,29 @@
+compile certificate (cert353diag): out-of-repo copy of namcg-book7.tex, chapters/, bib/, figs/, frontmatter/, graphics
+57aa90e9bd3992e484af891b3fa8a9a20038c758 chapters/ch01-geometrogenesis.tex (17326 B)
+f7e4385476e5fcd4701df81ef1742b2dc99d5421 chapters/ch02-preliminaries.tex (24011 B)
+814c74e6e990aee0be262c9b3903727653dad1de chapters/ch03-matrix-action.tex (38976 B)
+dfb8c2f2b3148a53353597de71a96fd38a7d4cdc figs/fig02-derivation-spine.tex (1221 B)
+731c5cf8e0bf8b05327d46b22f2cc600af006760 frontmatter/notation.tex (1679 B)
+sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]
+undefined citations: 0, undefined references: 0, multiply defined: 0, "There were undefined": 0
+bibtex Warning--: 0
+Overfull hbox: total 1, > 2.0pt 0, max 0.245pt
+Output written: 734 pages, 5075885 bytes
+throwaway repo (core.autocrlf=input): git diff --check rc=0, 0 lines
+control (trailing space injected): git diff --check rc=2 -> FIRED
+CERT PASS
+compile ok=True
+log line: ['sequence: pdflatex; bibtex; pdflatex; pdflatex  rc=[0, 0, 0, 0]']
+pdf exists: True 5075885
+pdftotext rc=0 
+--- window in pdftotext -layout output (whitespace flattened) ---
+'nal rewriting, useful for spinors. Composite metric. In NAMCG the logical order is reversed. A microscopic matrix field I A is fundamental. After condensation, with the internal and tangent bases 2.3. Variation of the Einstein�Hilbert action 11 identified, one defines e�A(x) A�(x) (2.7) and only then reconstructs g� by (2.4), in units in which the condensate scale is one. Equation (2.7) is not justified in this chapter. Chapter 4 suppli'
+--- span from NEEDLE to the next 'identified' ---
+'After condensation, with the internal and tangent bases 2.3. Variation of the Einstein�Hilbert action 11 identified'
+--- probe membership ---
+long probe  in PDF text (raw): False
+long probe  in PDF text (flat): False
+short probe in PDF text (flat): True
+long probe  in spliced SOURCE (flat): True
+scratch removed: False
+run_capped: rc=0 wall=20.5s

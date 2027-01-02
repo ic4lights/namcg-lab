@@ -1,0 +1,81 @@
+==============================================================================
+proposals\352-composition-convention-clause\proposal-r1.md  (57867 B, sha1 13c6926158, 964 lines)
+  L35   ...ferent-free-part-or-no-neumann/review-r1.md L116         OK        
+  L78   chapters/appH-microscopic-proofs.tex           L4152        OK        
+  L86   chapters/appH-microscopic-proofs.tex           L16          OK        
+  L88   chapters/appH-microscopic-proofs.tex           L17          OK        
+  L92   chapters/appH-microscopic-proofs.tex           L18          OK        
+  L93   chapters/appH-microscopic-proofs.tex           L19          OK        
+  L94   chapters/appH-microscopic-proofs.tex           L20          OK        
+  L98   chapters/appH-microscopic-proofs.tex           L4252        OK        
+  L99   chapters/appH-microscopic-proofs.tex           L4253        OK        
+  L116  chapters/appH-microscopic-proofs.tex           L4164        OK        
+  L117  chapters/appH-microscopic-proofs.tex           L4464        OK        
+  L200  chapters/appH-microscopic-proofs.tex           L4604        OK        
+  L201  chapters/appH-microscopic-proofs.tex           L4606        OK        
+  L205  chapters/appH-microscopic-proofs.tex           L4465        OK        
+  L216  chapters/appH-microscopic-proofs.tex           L4602        OK        
+  L230  ...ferent-free-part-or-no-neumann/review-r1.md L118         OK        
+  L307  ...ferent-free-part-or-no-neumann/review-r1.md L233         OK        
+  L353  chapters/appH-microscopic-proofs.tex           L4468        OK        
+  L354  chapters/appH-microscopic-proofs.tex           L4469        OK        
+  L362  chapters/appH-microscopic-proofs.tex           L4558-4561   OK        
+  L370  chapters/appH-microscopic-proofs.tex           L4639        OK        
+  L414  chapters/appH-microscopic-proofs.tex           L4643        OK        
+  L415  chapters/appH-microscopic-proofs.tex           L4644        OK        
+  L427  chapters/appH-microscopic-proofs.tex           L4213        OK        
+  L428  chapters/appH-microscopic-proofs.tex           L4214        OK        
+  L432  chapters/appH-microscopic-proofs.tex           L4650        OK        
+  L490  chapters/appH-microscopic-proofs.tex           L4465        OK        
+  L494  chapters/appH-microscopic-proofs.tex           L4469        OK        
+  L536  chapters/appH-microscopic-proofs.tex           L4641        OK        
+  L540  chapters/appH-microscopic-proofs.tex           L4645        OK        
+  L877  chapters/appH-microscopic-proofs.tex           L4698        OK        
+  L878  chapters/appH-microscopic-proofs.tex           L4699        OK        
+  L883  chapters/appH-microscopic-proofs.tex           L4730        OK        
+  -- proposal-r1.md: OK 33
+==============================================================================
+proposals\352-composition-convention-clause\proposal-r2.md  (58830 B, sha1 cc20993efd, 492 lines)
+  L3    ...-composition-convention-clause/review-r1.md L1           OK        
+  L19   chapters/appH-microscopic-proofs.tex           L4214        OK        
+  L33   chapters/appH-microscopic-proofs.tex           L4639        OK        
+  L39   chapters/appH-microscopic-proofs.tex           L16          OK        
+  L41   chapters/appH-microscopic-proofs.tex           L17          OK        
+  L47   chapters/appH-microscopic-proofs.tex           L4465        OK        
+  L62   reports/ledger.md                              L11379       OK        
+  L64   ...-composition-convention-clause/review-r1.md L19          OK        
+  L68   reports/ledger.md                              L11422       OK        
+  L76   ...-composition-convention-clause/review-r1.md L137         OK        
+  L84   ...omposition-convention-clause/proposal-r1.md L459         OK        
+  L88   chapters/appH-microscopic-proofs.tex           L4164        OK        
+  L98   ...-composition-convention-clause/review-r1.md L221         OK        
+  L100  ...omposition-convention-clause/proposal-r1.md L856         OK        
+  L104  ...-composition-convention-clause/review-r1.md L147         OK        
+  L108  ...-composition-convention-clause/review-r1.md L235         OK        
+  L114  ...-composition-convention-clause/review-r1.md L161         OK        
+  L120  ...-composition-convention-clause/review-r1.md L165         OK        
+  L124  ...omposition-convention-clause/proposal-r1.md L279         OK        
+  L145  ...-composition-convention-clause/review-r1.md L169         OK        
+  L151  chapters/appH-microscopic-proofs.tex           L11199       OK        
+  L153  chapters/ch05-lorentz-decomposition.tex        L360         OK        
+  L159  ...omposition-convention-clause/proposal-r1.md L791         OK        
+  L163  chapters/appH-microscopic-proofs.tex           L3971        OK        
+  L167  ...-composition-convention-clause/review-r1.md L177         OK        
+  L173  ...-composition-convention-clause/review-r1.md L181         OK        
+  L210  chapters/appH-microscopic-proofs.tex           L4466        OK        
+  L223  chapters/appH-microscopic-proofs.tex           L4465        OK        
+  L248  chapters/appH-microscopic-proofs.tex           L4641        OK        
+  L252  chapters/appH-microscopic-proofs.tex           L4642        OK        
+  L412  scripts/build_check.py                         L83          OK        
+  L416  scripts/build_check.py                         L102         OK        
+  L444  chapters/appH-microscopic-proofs.tex           L16          OK        
+  L487  ...-composition-convention-clause/review-r1.md L201         OK        
+  -- proposal-r2.md: OK 34
+==============================================================================
+TOTAL: OK 67
+RESULT: CLEAN
+
+NOTE: this checks that the quoted text IS at the cited location. It cannot
+      check that the text supports the claim built on it. PARTIAL usually
+      means an embedded double quote truncated the capture, not an error.
+run_capped: rc=0 wall=0.5s

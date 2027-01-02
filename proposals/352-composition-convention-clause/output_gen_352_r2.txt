@@ -1,0 +1,130 @@
+==============================================================================
+CORPUS VOCABULARY (for the escape-eating guard)
+==============================================================================
+  distinct \commands in chapters/: 219
+
+==============================================================================
+PRE PIN
+==============================================================================
+  PRE   sha1 5e68dd9d80bbf9fbd7120147bc2b0f86c6f0af56  1885536 B  CRLF=12013  bare-LF=0
+  OK    PRE has no bare LF
+  OK    site 1 payload has no bare LF
+  OK    site 1 payload has no trailing whitespace
+  OK    site 1 payload ends mid-line (no trailing newline)
+  OK    site 2 payload has no bare LF
+  OK    site 2 payload has no trailing whitespace
+  OK    site 2 payload ends mid-line (no trailing newline)
+
+==============================================================================
+ROUND-2 TEXT GUARDS (FORBID / REQUIRE, with controls on the ROUND-1 text)
+==============================================================================
+  OK    site 1: FORBID guard PASSES on the round-2 payload  | hits: []
+  OK    site 1: FORBID guard FIRES on the round-1 payload (control, not vacuous)  | 3 pattern(s): ['MAJOR-1(iii)', 'MAJOR-1(i)', 'MAJOR-2']
+  OK    site 1: REQUIRE guard PASSES on the round-2 payload  | missing: []
+  OK    site 1: REQUIRE guard FIRES on the round-1 payload (control, not vacuous)  | missing: ['\\(k\\)-derivatives fall on \\(1/L\\)', '\\(y\\)-derivatives on', 'wherever \\(\\nabla_y\\sigma_{P_1}\\ne0\\)']
+  OK    site 2: FORBID guard PASSES on the round-2 payload  | hits: []
+  OK    site 2: FORBID guard FIRES on the round-1 payload (control, not vacuous)  | 1 pattern(s): ['MAJOR-1(iii)']
+  OK    site 2: REQUIRE guard PASSES on the round-2 payload  | missing: []
+  OK    site 2: REQUIRE guard FIRES on the round-1 payload (control, not vacuous)  | missing: ['\\(k\\)-derivatives fall on \\(1/L\\)', '\\(y\\)-derivatives on']
+  OK    site 1: REQUIRE teeth -- deleting '\\(k\\)-derivatives fall on \\(1/L\\)' is caught  | missing: ['\\(k\\)-derivatives fall on \\(1/L\\)']
+  OK    site 1: REQUIRE teeth -- deleting '\\(y\\)-derivatives on' is caught  | missing: ['\\(y\\)-derivatives on']
+  OK    site 1: REQUIRE teeth -- deleting 'wherever \\(\\nabla_y\\sigma_{P_1}\\ne' is caught  | missing: ['wherever \\(\\nabla_y\\sigma_{P_1}\\ne0\\)']
+  OK    site 2: REQUIRE teeth -- deleting '\\(k\\)-derivatives fall on \\(1/L\\)' is caught  | missing: ['\\(k\\)-derivatives fall on \\(1/L\\)']
+  OK    site 2: REQUIRE teeth -- deleting '\\(y\\)-derivatives on' is caught  | missing: ['\\(y\\)-derivatives on']
+  OK    site 1: FORBID teeth -- inserting 'under the standard rule' is caught  | hits: 1
+  OK    site 1: FORBID teeth -- inserting 'and not on' is caught  | hits: 1
+  OK    site 1: FORBID teeth -- inserting 'at fixed \\(k\\ne0\\)' is caught  | hits: 1
+  OK    site 2: FORBID teeth -- inserting 'under the standard rule' is caught  | hits: 1
+  OK    site 2: FORBID teeth -- inserting 'and not on' is caught  | hits: 1
+  OK    site 2: FORBID teeth -- inserting 'at fixed \\(k\\ne0\\)' is caught  | hits: 1
+
+==============================================================================
+ANCHORS AND JOIN GUARDS
+==============================================================================
+  OK    site 1: OLD block occurs exactly once  | count = 1
+  OK    site 1: text immediately before is as quoted
+  OK    site 1: text immediately after is as quoted
+  OK    site 1: LEFT+OLD is unique
+  OK    site 2: OLD block occurs exactly once  | count = 1
+  OK    site 2: text immediately before is as quoted
+  OK    site 2: text immediately after is as quoted
+  OK    site 2: LEFT+OLD is unique
+
+==============================================================================
+PAYLOAD GUARDS (payload_kit, with this proposal's vocabulary guard)
+==============================================================================
+-- site 1 (733 B, sha1 5dc113b5e16a2a6b41f6d4faeefa4005897e1ea7)
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+  OK    site 1: every \command occurs in chapters/  | unknown: []
+  OK    site 1: vocabulary control FIRES on \sigma -> \siga  | unknown: ['\\siga']
+  OK    site 1: vocabulary control FIRES on \nabla -> \nabl  | unknown: ['\\nabl']
+-- site 2 (367 B, sha1 6e693099b53bf445859d12754eff3936a8354da0)
+payload guards: CLEAN
+CTRL-FIRED bom
+CTRL-FIRED bare-lf
+CTRL-FIRED bare-cr
+CTRL-FIRED control-byte
+CTRL-FIRED double-blank
+CTRL-FIRED trailing-ws
+CTRL-FIRED label:no-such-label-kit
+CTRL-FIRED display-balance
+CTRL-FIRED inline-balance
+CTRL-FIRED brace-balance
+CTRL-FIRED long-inline
+CTRL-FIRED non-ascii
+CTRL-FIRED closure-claim
+CTRL-FIRED process-language
+CTRL-FIRED new-label
+CTRL-FIRED escape-tail
+CTRL-FIRED inline-split
+CTRL-FIRED double-backslash-cmd
+CTRL-FIRED orphan-name
+  OK    site 2: every \command occurs in chapters/  | unknown: []
+  OK    site 2: vocabulary control FIRES on \sigma -> \siga  | unknown: ['\\siga']
+
+==============================================================================
+SPLICE
+==============================================================================
+  OK    POST differs from PRE (the splice is not a no-op)
+  OK    POST byte accounting  | 1886101 vs 1886101
+  OK    each payload occurs once in POST
+  OK    neither OLD block survives in POST
+  OK    site 1 LEFT join intact in POST
+  OK    site 1 RIGHT join intact in POST
+  OK    site 2 LEFT join intact in POST
+  OK    site 2 RIGHT join intact in POST
+  OK    POST has no bare LF
+  OK    POST has no trailing whitespace
+
+  PRE   sha1 5e68dd9d80bbf9fbd7120147bc2b0f86c6f0af56  1885536 B  12013 CRLF
+  INS1  sha1 5dc113b5e16a2a6b41f6d4faeefa4005897e1ea7  733 B
+  INS2  sha1 6e693099b53bf445859d12754eff3936a8354da0  367 B
+  POST  sha1 2facdcda4aeea6198a92bbae25f39228d3232d27  1886101 B  12023 CRLF
+  site 1 PRE line 4466 -> POST line 4466
+  site 2 PRE line 4642 -> POST line 4650
+  wrote proposals\352-composition-convention-clause\appH-spliced-r2.tex
+  wrote proposals\352-composition-convention-clause\splice_report_r2.txt
+
+==============================================================================
+FAILURES: 0
+VERDICT   : ALL OK
+run_capped: rc=0 wall=0.3s

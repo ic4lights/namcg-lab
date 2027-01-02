@@ -1,0 +1,31 @@
+PRE  47834 B  sha1 0336c7c5902e57b9d767469157443058bf790ef2
+  FAIL  source-reading 3(a) paragraph: 3 citations crowded on one line  (count 0)
+  FAIL  MAJOR-1 (iii): 2 citations crowded on one line  (count 0)
+  FAIL  rule-free route: bare location ref, passage already quoted above  (count 0)
+  FAIL  MAJOR-2 close: 2 bare location refs, both passages already quoted above  (count 0)
+  FAIL  MINOR-2: 2 citations crowded on one line  (count 0)
+  FAIL  MINOR-3: 2 bare location refs with no paired quotes  (count 0)
+  FAIL  Site 1: heading citation shape removed, anchor made machine-checkable  (count 0)
+  FAIL  Site 2: heading citation shape removed, anchor made machine-checkable  (count 0)
+  FAIL  stale passages: 2 bare location refs, both passages already quoted above  (count 0)
+  FAIL  threshold: second citation (L102) was inside the greedy capture, never checked  (count 0)
+  FAIL  sequencing conditions: bare location ref with no paired quote  (count 0)
+  FAIL  text unchanged
+  OK    every line has shaped == parsed (34 citation-shaped fragments)
+  FAIL  control did not fire on PRE
+
+FAILURES: 13
+  - source-reading 3(a) paragraph: 3 citations crowded on one line: old occurs 0 times, expected 1
+  - MAJOR-1 (iii): 2 citations crowded on one line: old occurs 0 times, expected 1
+  - rule-free route: bare location ref, passage already quoted above: old occurs 0 times, expected 1
+  - MAJOR-2 close: 2 bare location refs, both passages already quoted above: old occurs 0 times, expected 1
+  - MINOR-2: 2 citations crowded on one line: old occurs 0 times, expected 1
+  - MINOR-3: 2 bare location refs with no paired quotes: old occurs 0 times, expected 1
+  - Site 1: heading citation shape removed, anchor made machine-checkable: old occurs 0 times, expected 1
+  - Site 2: heading citation shape removed, anchor made machine-checkable: old occurs 0 times, expected 1
+  - stale passages: 2 bare location refs, both passages already quoted above: old occurs 0 times, expected 1
+  - threshold: second citation (L102) was inside the greedy capture, never checked: old occurs 0 times, expected 1
+  - sequencing conditions: bare location ref with no paired quote: old occurs 0 times, expected 1
+  - text unchanged: the splice is a no-op
+  - control: the predicate did not fire on the PRE text
+run_capped: rc=1 wall=0.2s

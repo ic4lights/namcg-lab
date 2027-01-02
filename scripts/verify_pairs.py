@@ -52,8 +52,21 @@ sys.stdout.reconfigure(errors="backslashreplace")
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # `path` L<nnn>[-L<mmm>] - "quote...   (quote runs greedily to end of line)
+#
+# The separator before the quote is a hyphen in the documented form, but a
+# reviewer writing prose naturally reaches for an en or em dash. On 2027-01-01
+# the 351 gatekeeper used em dashes throughout and this regex parsed ZERO pairs
+# from a 31 KB review, then printed "RESULT: CLEAN". A checker that silently
+# checks nothing is worse than no checker, so the separator is widened AND a
+# zero-parse result is now reported as NOT CHECKED rather than CLEAN.
+SEP = r"[-\u2013\u2014]"
 PAIR_RE = re.compile(
-    r"`([^`\n]+?)`\s*L(\d{1,5})(?:\s*[-\u2013]\s*L?(\d{1,5}))?\s*-\s*\"(.*)$")
+    r"`([^`\n]+?)`\s*L(\d{1,5})(?:\s*" + SEP + r"\s*L?(\d{1,5}))?\s*" + SEP + r"\s*\"(.*)$")
+
+# A citation-SHAPED fragment: a backticked path followed by L<digits>, with no
+# requirement that a paired quote follow. Used to detect citations this parser
+# FAILED to read, so that a miss is loud instead of reporting a false CLEAN.
+SHAPED_RE = re.compile(r"`[^`\n]+?`\s*L\d{1,5}")
 
 WS = re.compile(r"\s+")
 
@@ -163,7 +176,19 @@ def selftest():
          0, "OK"),
         ("no pairs at all (vacuous-guard control)",
          "this review cites nothing in the paired form at all",
-         0, "TOTAL: "),
+         3, "NOT CHECKED"),
+        # Controls for the 2027-01-01 miss. The first is the regression itself:
+        # an em-dash separator must parse. The second proves the new loud-failure
+        # path fires when a citation looks real but does not parse.
+        ("em-dash separator (the 351 miss)",
+         '`chapters/target.tex` L2 \u2014 "the quoted sentence lives on this line"',
+         0, "OK"),
+        ("en-dash separator",
+         '`chapters/target.tex` L2 \u2013 "the quoted sentence lives on this line"',
+         0, "OK"),
+        ("citation-shaped but no paired quote",
+         '`chapters/target.tex` L2 to "the quoted sentence lives on this line"',
+         3, "did NOT parse"),
     ]
     fails = 0
     for name, line, want_rc, want_in in cases:
@@ -182,10 +207,10 @@ def selftest():
     # one. Assert on the shape instead: the TOTAL line must carry no digits.
     rc, out = run("nothing to check here\n")
     tot = [l for l in out.splitlines() if l.startswith("TOTAL:")]
-    if tot and not any(c.isdigit() for c in tot[0][len("TOTAL:"):]):
-        print("  %-42s %s" % ("zero pairs => zero checks (not vacuous)", "OK"))
+    if rc == 3 and tot and not any(c.isdigit() for c in tot[0][len("TOTAL:"):]):
+        print("  %-42s %s" % ("zero pairs => rc=3, no CLEAN (not vacuous)", "OK"))
     else:
-        print("  %-42s FAIL  %r" % ("zero pairs => zero checks", tot[:1]))
+        print("  %-42s FAIL  rc=%d %r" % ("zero pairs => rc=3, no CLEAN", rc, tot[:1]))
         fails += 1
     print("SELFTEST: %d failure(s)" % fails)
     return 1 if fails else 0
@@ -207,8 +232,12 @@ def main(argv):
               % (os.path.relpath(rp, REPO), len(raw),
                  hashlib.sha1(raw).hexdigest()[:10], len(lines)))
         counts = {"OK": 0, "PARTIAL": 0, "NOTFOUND": 0, "NOFILE": 0, "RANGE": 0}
+        unparsed = []
         for n, line in enumerate(lines, 1):
+            shaped = len(SHAPED_RE.findall(line))
+            parsed_here = 0
             for m in PAIR_RE.finditer(line):
+                parsed_here += 1
                 cpath, a, b, quote = m.group(1), int(m.group(2)), m.group(3), m.group(4)
                 end = int(b) if b else a
                 target = resolve(cpath)
@@ -259,11 +288,29 @@ def main(argv):
                 print("  L%-4d %-46s L%-11s %-9s %s"
                       % (n, shown, ("%d-%d" % (a, end)) if b else str(a),
                          status, detail))
+            if parsed_here < shaped:
+                unparsed.append(n)
         print("  -- %s: %s" % (os.path.basename(rp),
                                 "  ".join("%s %d" % (k, v) for k, v in counts.items() if v)))
+        if unparsed:
+            print("  WARNING: %d citation-shaped line(s) did NOT parse, so they were"
+                  % len(unparsed))
+            print("           never checked. First at line(s) %s." % unparsed[:12])
+        if sum(counts.values()) == 0:
+            print("  WARNING: 0 paired citations parsed from this file.")
     print("=" * 78)
     print("TOTAL: %s" % "  ".join("%s %d" % (k, v) for k, v in total.items() if v))
     bad = total["NOTFOUND"] + total["NOFILE"] + total["RANGE"]
+    if sum(total.values()) == 0:
+        # The old behaviour printed "RESULT: CLEAN" here. That is a false green:
+        # it reports nothing wrong because it checked nothing. On 2027-01-01 it
+        # did exactly that to a 31 KB review whose citations all used em dashes.
+        print("RESULT: NOT CHECKED - 0 paired citations parsed.")
+        print("        A CLEAN result below would mean 'nothing checked', not")
+        print("        'nothing wrong'. Either the document genuinely carries no")
+        print("        paired citations, or its citation form is not the one this")
+        print("        checker accepts. Do not record CLEAN from this run.")
+        return 3
     print("RESULT: %s" % ("CLEAN" if bad == 0 else "%d PROBLEM(S)" % bad))
     print()
     print("NOTE: this checks that the quoted text IS at the cited location. It cannot")

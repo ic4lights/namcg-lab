@@ -1,0 +1,19 @@
+transcript 9235178 B
+scanned 1683 transcript line(s); 10 hit(s) on patch_352_r2_pairs.py
+  [0] Write       11621 B  sha1 de93ab1c807855db973780cfe262ccbc72918099
+  [1] Write       11828 B  sha1 1201ca8fbc6af2082fa1935dea96688c5c37593c
+  [2] Write       13252 B  sha1 18aa84436b8999f3e99df18ee7224d3b244bca68
+  [3] Write       13277 B  sha1 4e9d19f0e314e72533862afc7f43bd1cabe61c72
+  [4] Write       14895 B  sha1 f5398a078d397a642c53c8987e3567f516873ee7
+  [5] Write       15817 B  sha1 7de7420249b15d5588b120fde137b6cc1b58a977
+  [6] Write       15817 B  sha1 7de7420249b15d5588b120fde137b6cc1b58a977
+  [7] Read       C:\Users\redgi\Projects\namcg-lab@gpu\proposals\352-composition-convention-clause\patch_352_r2_pairs.py
+  [8] Read       C:\Users\redgi\Projects\namcg-lab@gpu\proposals\352-composition-convention-clause\patch_352_r2_pairs.py
+  [9] Read       C:\Users\redgi\Projects\namcg-lab@gpu\proposals\352-composition-convention-clause\patch_352_r2_pairs.py
+
+recorded-hash recovery:
+  HIT   f5398a078d397a642c53c8987e3567f516873ee7 ->  14895 B, preserved as patch_352_r2_pairs_v1_f5398a07.py
+  MISS  4514f8fea14776e9eddd7da2325529686f2b8c0e not present in any Write record
+
+PARTIAL: 1 hash(es) not recoverable from Write records; they are reconstructed deterministically by recover_352_r2_pairs_v1b.py
+run_capped: rc=2 wall=0.2s

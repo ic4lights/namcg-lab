@@ -1,0 +1,17 @@
+loaded  1 replacement(s) from patch_352_r2_chain_note.py
+loaded  4 replacement(s) from patch_352_r2_recording2.py
+loaded  4 replacement(s) from patch_352_r2_recording.py
+loaded 11 replacement(s) from patch_352_r2_pairs.py
+on disk  58830 B  sha1 cc20993efd63ff2354a792de3960006d6fbb0364  492 line(s)
+  OK    reversed patch_352_r2_chain_note.py (1 replacement(s))
+  OK    reversed patch_352_r2_recording2.py (4 replacement(s))
+  OK    reversed patch_352_r2_recording.py (4 replacement(s))
+  OK    reversed patch_352_r2_pairs.py (11 replacement(s))
+  OK    first draft  47094 B  sha1 f236988f3cddb3ab38906f19ea15abce1863be5a
+  OK    unparsed citation-shaped lines  [60, 74, 78, 94, 102, 125, 176, 210, 252, 404]
+  OK    forward re-application reproduces the file on disk byte for byte (58830 B, sha1 cc20993efd63ff2354a792de3960006d6fbb0364)
+  CTRL-FIRED  the predicate is clean on disk (0) and fires on the reversed first draft (10), so neither result is vacuous
+
+nothing written
+VERDICT: ALL OK
+run_capped: rc=0 wall=0.2s

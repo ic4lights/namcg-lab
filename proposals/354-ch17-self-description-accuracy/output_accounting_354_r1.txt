@@ -1,0 +1,60 @@
+=== Q1: every .py named in proposal-r1.md ===
+  [OK ] accounting_354_r1.py
+  [OK ] cert_354_r1.py
+  [OK ] cert_354_r1_baseline.py
+  [OK ] cites2_354_r1.py
+  [OK ] cites_354_r1.py
+  [OK ] consistency_354_r1.py
+  [OK ] gen_354_r1.py
+  [OK ] needle_354_r1.py
+  [OK ] patch10_354_proposal.py
+  [OK ] patch11_354_proposal.py
+  [OK ] patch12_354_proposal.py
+  [OK ] patch2_354_proposal.py
+  [OK ] patch3_354_proposal.py
+  [OK ] patch4_354_proposal.py
+  [OK ] patch5_354_cite_scripts.py
+  [OK ] patch6_354_proposal.py
+  [OK ] patch7_354_proposal.py
+  [OK ] patch8_354_proposal.py
+  [OK ] patch9_354_proposal.py
+  [OK ] patch_354_proposal.py
+  [OK ] postcheck_354_r1.py
+  [OK ] probe2_354.py
+  [OK ] probe3_354.py
+  [OK ] probe4_354.py
+  [OK ] probe5_354.py
+  [OK ] probe_354.py
+  [OK ] verify_354.py
+  total: 27
+=== Q2: every record named in proposal-r1.md ===
+  [OK ] output_accounting_354_r1.txt
+  [OK ] output_cert_354_r1.txt
+  [OK ] output_cert_354_r1_baseline.txt
+  [OK ] output_cites2_354_r1.txt
+  [OK ] output_cites2_354_r1_console.txt
+  [OK ] output_cites_354_r1.txt
+  [OK ] output_cites_354_r1_console.txt
+  [OK ] output_consistency_354_r1.txt
+  [OK ] output_gen_354_r1.txt
+  [OK ] output_gen_354_r1_console.txt
+  [OK ] output_needle_354_r1.txt
+  [OK ] output_postcheck_354_r1.txt
+  [OK ] output_postcheck_354_r1_console.txt
+  [OK ] probe2_354.out
+  [OK ] probe3_354.out
+  [OK ] probe4_354.out
+  [OK ] probe5_354.out
+  [OK ] probe_354.out
+  [OK ] verify_354.out
+  [OK ] verify_354_console.out
+  total: 20
+=== Q3: the candidate named in proposal-r1.md ===
+  [OK ] ch17-spliced-r1.tex
+  total: 1
+=== Q4: no stray files in the folder ===
+  stray files: NONE
+
+ACCOUNTING FAILURES: 0
+ACCOUNTING PASS
+run_capped: rc=0 wall=0.2s

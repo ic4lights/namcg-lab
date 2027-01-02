@@ -1,0 +1,88 @@
+=== Q1: every .py named in proposal-r1.md or proposal-r2.md ===
+  [OK ] accounting_354_r1.py                           proposal-r1.md+proposal-r2.md
+  [OK ] accounting_354_r2.py                           proposal-r2.md
+  [OK ] cert_354_r1.py                                 proposal-r1.md+proposal-r2.md
+  [OK ] cert_354_r1_baseline.py                        proposal-r1.md+proposal-r2.md
+  [OK ] cert_354_r2.py                                 proposal-r2.md
+  [OK ] cites2_354_r1.py                               proposal-r1.md+proposal-r2.md
+  [OK ] cites_354_r1.py                                proposal-r1.md+proposal-r2.md
+  [OK ] consistency_354_r1.py                          proposal-r1.md+proposal-r2.md
+  [OK ] gen_354_r1.py                                  proposal-r1.md+proposal-r2.md
+  [OK ] gs_scan2_354_r2.py                             proposal-r2.md
+  [OK ] gs_scan3_354_r2.py                             proposal-r2.md
+  [OK ] gs_sites_354_r2.py                             proposal-r2.md
+  [OK ] gs_sites_complete_354_r2.py                    proposal-r2.md
+  [OK ] needle_354_r1.py                               proposal-r1.md+proposal-r2.md
+  [OK ] patch10_354_proposal.py                        proposal-r1.md
+  [OK ] patch11_354_proposal.py                        proposal-r1.md
+  [OK ] patch12_354_proposal.py                        proposal-r1.md
+  [OK ] patch2_354_proposal.py                         proposal-r1.md
+  [OK ] patch3_354_proposal.py                         proposal-r1.md
+  [OK ] patch4_354_proposal.py                         proposal-r1.md
+  [OK ] patch5_354_cite_scripts.py                     proposal-r1.md
+  [OK ] patch6_354_proposal.py                         proposal-r1.md
+  [OK ] patch7_354_proposal.py                         proposal-r1.md
+  [OK ] patch8_354_proposal.py                         proposal-r1.md
+  [OK ] patch9_354_proposal.py                         proposal-r1.md
+  [OK ] patch_354_proposal.py                          proposal-r1.md
+  [OK ] patch_gs_complete_354_r2.py                    proposal-r2.md
+  [OK ] patch_gs_scan2_354_r2.py                       proposal-r2.md
+  [OK ] patch_ident_354_r2.py                          proposal-r2.md
+  [OK ] patch_partc_354_r2.py                          proposal-r2.md
+  [OK ] patch_r2doc2_354_r2.py                         proposal-r2.md
+  [OK ] patch_r2doc_354_r2.py                          proposal-r2.md
+  [OK ] payload_identity_354_r2.py                     proposal-r2.md
+  [OK ] postcheck_354_r1.py                            proposal-r1.md+proposal-r2.md
+  [OK ] probe2_354.py                                  proposal-r1.md
+  [OK ] probe3_354.py                                  proposal-r1.md
+  [OK ] probe4_354.py                                  proposal-r1.md
+  [OK ] probe5_354.py                                  proposal-r1.md
+  [OK ] probe_354.py                                   proposal-r1.md
+  [OK ] verify_354.py                                  proposal-r1.md+proposal-r2.md
+  total: 40
+=== Q2: every record named ===
+  [OK ] gs_scan2_354_r2.out                            proposal-r2.md
+  [OK ] gs_scan3_354_r2.out                            proposal-r2.md
+  [OK ] gs_sites_354_r2.out                            proposal-r2.md
+  [OK ] gs_sites_complete_354_r2.out                   proposal-r2.md
+  [OK ] output_accounting_354_r1.txt                   proposal-r1.md
+  [OK ] output_accounting_354_r2.txt                   proposal-r2.md
+  [OK ] output_cert_354_r1.txt                         proposal-r1.md+proposal-r2.md
+  [OK ] output_cert_354_r1_baseline.txt                proposal-r1.md
+  [OK ] output_cert_354_r2.txt                         proposal-r2.md
+  [OK ] output_cites2_354_r1.txt                       proposal-r1.md
+  [OK ] output_cites2_354_r1_console.txt               proposal-r1.md
+  [OK ] output_cites_354_r1.txt                        proposal-r1.md
+  [OK ] output_cites_354_r1_console.txt                proposal-r1.md
+  [OK ] output_consistency_354_r1.txt                  proposal-r1.md
+  [OK ] output_gen_354_r1.txt                          proposal-r1.md
+  [OK ] output_gen_354_r1_console.txt                  proposal-r1.md
+  [OK ] output_gs_scan2_354_r2_console.txt             proposal-r2.md
+  [OK ] output_gs_scan3_354_r2_console.txt             proposal-r2.md
+  [OK ] output_gs_sites_354_r2_console.txt             proposal-r2.md
+  [OK ] output_gs_sites_complete_354_r2_console.txt    proposal-r2.md
+  [OK ] output_needle_354_r1.txt                       proposal-r1.md
+  [OK ] output_payload_identity_354_r2.txt             proposal-r2.md
+  [OK ] output_payload_identity_354_r2_console.txt     proposal-r2.md
+  [OK ] output_postcheck_354_r1.txt                    proposal-r1.md
+  [OK ] output_postcheck_354_r1_console.txt            proposal-r1.md
+  [OK ] probe2_354.out                                 proposal-r1.md
+  [OK ] probe3_354.out                                 proposal-r1.md
+  [OK ] probe4_354.out                                 proposal-r1.md
+  [OK ] probe5_354.out                                 proposal-r1.md
+  [OK ] probe_354.out                                  proposal-r1.md
+  [OK ] verify_354.out                                 proposal-r1.md
+  [OK ] verify_354_console.out                         proposal-r1.md
+  total: 32
+=== Q3: the candidate named ===
+  [OK ] ch17-spliced-r1.tex                            proposal-r1.md+proposal-r2.md
+  total: 1
+=== Q4: no stray files in the folder ===
+  stray files: NONE
+=== Q5: round-1 documents still byte-identical ===
+  [OK ] proposal-r1.md     48384 B sha1 0582f4e04b0c95ed4a384b667791b3b9a3476139
+  [OK ] review-r1.md       32222 B sha1 6d9c3cc97f50955ad833a3635e9452008c01c2aa
+
+ACCOUNTING FAILURES: 0
+ACCOUNTING PASS
+run_capped: rc=0 wall=0.2s

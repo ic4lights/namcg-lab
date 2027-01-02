@@ -1,0 +1,13 @@
+PRE  47834 B  sha1 0336c7c5902e57b9d767469157443058bf790ef2
+  OK    table: rows for the citation-repair scripts
+  OK    shared tooling: both proposal files, expected counts, captured outputs
+  OK    new subsection: the citation check on this proposal, and its two defects
+  OK    gatekeeper re-verification line: citation check on this file
+  -- 4 applied, 0 already in place, 4 defined
+  OK    text state consistent with 4 applied / 0 skipped
+  OK    no new mismatched line; 34 citation-shaped fragments, all parsed
+  CTRL-FIRED  the predicate fires on a synthetic two-citation line
+
+POST 52892 B  sha1 844156aa125e9020505b013110561f8b305f5d14  (delta +5058 B)
+VERDICT: ALL OK
+run_capped: rc=0 wall=0.3s

@@ -1,0 +1,32 @@
+==============================================================================
+THE SECOND-ORDER BRIDGE COEFFICIENT, DECIDED BY MATCHING
+==============================================================================
+  PASS  B0 the KN symbol of y_0^2 partial_0^2 is -y_0^2 k_0^2  | kn_symbol = -k0**2*y0**2
+  PASS  B1 the 9x9 matching matrix is invertible, so the Weyl symbol of y_0^2 partial_0^2 is DETERMINED uniquely by matching  | det = I
+  matched sigma^w = -k0**2*y0**2 - 2*I*k0*y0 + 1/2
+  PASS  B1b the matched symbol really does reproduce the operator under weyl_op
+  CTRL-OK B20 the bridge truncated at order 0 DOES NOT reach the matched Weyl symbol (so the truncation premise really is what makes order 2 necessary here)  | difference = 2*I*k0*y0 - 1/2
+  CTRL-OK B21 the bridge truncated at order 1 DOES NOT reach the matched Weyl symbol (so the truncation premise really is what makes order 2 necessary here)  | difference = -1/2
+  PASS  B22 the bridge truncated at order 2 EQUALS the matched Weyl symbol exactly  | difference = 0
+  PASS  B23 the bridge truncated at order 3 EQUALS the matched Weyl symbol exactly  | difference = 0
+
+  the three hand routes claimed second-order coefficients; measured here:
+    bridge order-2 term        = 1/2
+    c'' with c = y_0^2 is c'' = 2, so c''/4 = 1/2, c''/6 = 1/3, -c''/4 = -1/2
+  CTRL-OK B3 the matching is NOT vacuous: the first-order bridge alone is NOT the Weyl symbol (the order-1 truncation fails)
+  CTRL-OK B4 the matching is NOT vacuous: a symbol of the wrong y-degree does not reproduce the operator under weyl_op, so the solve is not over a degenerate family
+  CTRL-OK B5 the order-3 bridge term is genuinely zero (y_0^2 has no cubic y-part), so the series terminates at order 2 for this symbol
+
+==============================================================================
+WHY THIS DOES NOT BEAR ON PROPOSAL 352
+==============================================================================
+  PASS  B6 grad_y^2 sigma_{P_1} = 0, so (grad_k.grad_y)^n sigma_{P_1} = 0 for n>=2 and the bridge truncates at first order for it
+  PASS  B7 grad_y^2 sigma_{T_1} = 0, so the bridge truncates at first order for the composition symbol too
+  CTRL-OK B8 the truncation premise is NOT vacuous: for the y-degree-2 symbol used above it fails, which is exactly why the order-2 term was needed there
+
+==============================================================================
+checks run : 13
+failures   : 0
+elapsed    : 0.2 s
+VERDICT    : ALL PASS
+run_capped: rc=0 wall=0.8s

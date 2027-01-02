@@ -1,0 +1,106 @@
+
+==============================================================================
+H1. THE WEYL-ORDERING MAP IS CORRECT
+==============================================================================
+  PASS  H1a WO[y_0 D_0] = y_0 D_0 - i/2   (consequence of [D_0,y_0] = -i alone)  | mismatching multi-indices: []
+  PASS  H1b WO[y_0 D_0^2] = y_0 D_0^2 - i D_0   (consequence of [D_0,y_0] = -i alone)  | mismatching multi-indices: []
+  CTRL-OK H1c the Weyl-ordering map is NOT vacuous: the ORDINARY product y_0 D_0 has no constant term, while WO[y_0 D_0] has -i/2
+  CTRL-OK H1d the Weyl-ordering map is NOT vacuous in degree 2 either: the ORDINARY product y_0 D_0^2 has no D_0 term, while WO[y_0 D_0^2] has -i D_0, i.e. the coefficient -1 on partial_0
+
+==============================================================================
+H2. THE KN->WEYL BRIDGE IS CORRECT AT FIRST ORDER (BY MATCHING, NOT BY THE BRIDGE)
+==============================================================================
+  PASS  H2a weyl_op(y_0 k_0 + i/2) = the operator y_0 D_0, hence sigma^w(y_0 D_0) = y_0 k_0 + i/2  | mismatching multi-indices: []
+  CTRL-OK H2b the matching is NOT vacuous: y_0 k_0 ALONE is not the Weyl symbol
+  PASS  H2c weyl_op(y_0 k_0^2 + i k_0) = the operator y_0 D_0^2, hence sigma^w(y_0 D_0^2) = y_0 k_0^2 + i k_0  | mismatching multi-indices: []
+  CTRL-OK H2c2 the degree-2 matching is NOT vacuous: y_0 k_0^2 ALONE is not the Weyl symbol (it misses the i k_0)
+  PASS  H2d the bridge formula sigma^w = sigma^{KN} + (i/2) partial_k partial_y sigma^{KN} reproduces both matched Weyl symbols
+  CTRL-OK H2e the bridge is NOT vacuous at second order in general: for a symbol of y-degree 2 the first-order bridge is wrong, so the truncation used later must be justified (it is, by grad_y^2 sigma = 0, checked in H4c)
+
+==============================================================================
+H3. THE ANTISYMMETRIZED MOYAL PRODUCT REPRODUCES THE EXACT OPERATOR PRODUCT
+==============================================================================
+  PASS  H3 a=k_0, b=y_0: weyl_op(a star_anti b) = weyl_op(a) . weyl_op(b), exact  | mismatching multi-indices: []
+  PASS  H3c a=k_0, b=y_0: the series truncates at first order and star - pointwise = (i/2)[(grad_y a).(grad_k b) - (grad_k a).(grad_y b)]  | residual = 0
+  PASS  H3d a=k_0, b=y_0: for k-only a, star - pointwise = -(i/2)(grad_k a).(grad_y b)  | star - pointwise = -I/2
+  PASS  H3 a=k_0, b=y_0 k_0: weyl_op(a star_anti b) = weyl_op(a) . weyl_op(b), exact  | mismatching multi-indices: []
+  PASS  H3c a=k_0, b=y_0 k_0: the series truncates at first order and star - pointwise = (i/2)[(grad_y a).(grad_k b) - (grad_k a).(grad_y b)]  | residual = 0
+  PASS  H3d a=k_0, b=y_0 k_0: for k-only a, star - pointwise = -(i/2)(grad_k a).(grad_y b)  | star - pointwise = -I*k0/2
+  PASS  H3 a=k_0^2, b=y_0: weyl_op(a star_anti b) = weyl_op(a) . weyl_op(b), exact  | mismatching multi-indices: []
+  PASS  H3c a=k_0^2, b=y_0: the series truncates at first order and star - pointwise = (i/2)[(grad_y a).(grad_k b) - (grad_k a).(grad_y b)]  | residual = 0
+  PASS  H3d a=k_0^2, b=y_0: for k-only a, star - pointwise = -(i/2)(grad_k a).(grad_y b)  | star - pointwise = -I*k0
+  PASS  H3 a=k_0 k_1, b=y_0: weyl_op(a star_anti b) = weyl_op(a) . weyl_op(b), exact  | mismatching multi-indices: []
+  PASS  H3c a=k_0 k_1, b=y_0: the series truncates at first order and star - pointwise = (i/2)[(grad_y a).(grad_k b) - (grad_k a).(grad_y b)]  | residual = 0
+  PASS  H3d a=k_0 k_1, b=y_0: for k-only a, star - pointwise = -(i/2)(grad_k a).(grad_y b)  | star - pointwise = -I*k1/2
+  PASS  H3 a=k_0, b=y_0^2: weyl_op(a star_anti b) = weyl_op(a) . weyl_op(b), exact  | mismatching multi-indices: []
+  PASS  H3c a=k_0, b=y_0^2: the series truncates at first order and star - pointwise = (i/2)[(grad_y a).(grad_k b) - (grad_k a).(grad_y b)]  | residual = 0
+  PASS  H3d a=k_0, b=y_0^2: for k-only a, star - pointwise = -(i/2)(grad_k a).(grad_y b)  | star - pointwise = -I*y0
+  PASS  H3 a=k_0^2, b=y_0 k_0: weyl_op(a star_anti b) = weyl_op(a) . weyl_op(b), exact  | mismatching multi-indices: []
+  PASS  H3c a=k_0^2, b=y_0 k_0: the series truncates at first order and star - pointwise = (i/2)[(grad_y a).(grad_k b) - (grad_k a).(grad_y b)]  | residual = 0
+  PASS  H3d a=k_0^2, b=y_0 k_0: for k-only a, star - pointwise = -(i/2)(grad_k a).(grad_y b)  | star - pointwise = -I*k0**2
+  PASS  H3 a=k_0+y_0, b=y_0 k_0: weyl_op(a star_anti b) = weyl_op(a) . weyl_op(b), exact  | mismatching multi-indices: []
+  PASS  H3c a=k_0+y_0, b=y_0 k_0: the series truncates at first order and star - pointwise = (i/2)[(grad_y a).(grad_k b) - (grad_k a).(grad_y b)]  | residual = 0
+  PASS  H3 a=k_0 k_1, b=y_0 k_2: weyl_op(a star_anti b) = weyl_op(a) . weyl_op(b), exact  | mismatching multi-indices: []
+  PASS  H3c a=k_0 k_1, b=y_0 k_2: the series truncates at first order and star - pointwise = (i/2)[(grad_y a).(grad_k b) - (grad_k a).(grad_y b)]  | residual = 0
+  PASS  H3d a=k_0 k_1, b=y_0 k_2: for k-only a, star - pointwise = -(i/2)(grad_k a).(grad_y b)  | star - pointwise = -I*k1*k2/2
+  PASS  H3i a=k_0, b=sigma_{P_1} (corpus): weyl_op(a star b) = weyl_op(a) . weyl_op(b)  | mismatching multi-indices: []
+  PASS  H3j the n>=2 Moyal terms vanish for k-only a and grad_y^2 sigma_{P_1} = 0: moyal_anti(k_0, sigma_{P_1}, 3) = moyal_anti(k_0, sigma_{P_1}, 1)
+  CTRL-OK H3f the n>=2 vanishing is NOT automatic: with a y-DEPENDENT left factor it fails
+  CTRL-OK H3g the n>=2 vanishing needs grad_k^2 a = 0 OR grad_y^2 b = 0: with a = k_0^2 and b = y_0^2 both are nonzero, so the n=2 term survives and the first-order formula fails
+  CTRL-OK H3h a = k_0 alone is linear in k, so grad_k^2 a = 0 truncates the series even when grad_y^2 b != 0: the truncation premise is a disjunction, not grad_y^2 b = 0 alone
+
+==============================================================================
+H4. THE WEYL COMPOSITION SYMBOL IS NOT THE POINTWISE PRODUCT
+==============================================================================
+  PASS  H4a the Weyl composition symbol is NOT the pointwise product of the Weyl symbols  | difference = -16*I*k0*k1**2/(4*k0**4 + 4*k0**2*k1**2 + 16*k0**2*k2**2 + 12*k0**2*k3**2 + k1**4 + 8*k1**...<62 bytes truncated>
+  PASS  H4b sigma^w_{P_0^{-1}P_1} = sigma^w_{P_1}/L - (i/2)(grad_k 1/L).(grad_y sigma^w_{P_1}), exact  | residual = 0
+  PASS  H4c grad_y^2 sigma_{P_1} = 0 and grad_y^2 sigma_{T_1} = 0, so the bridge used above is EXACT (not merely first order) for both
+  PASS  H4d the Weyl correction is nonzero at KS default k  | value = -180000*I/4532641
+  PASS  H4e the Weyl correction is y-independent at KS default k  | deg_y = 0
+  PASS  H4d the Weyl correction is nonzero at KS2 off-default k  | value = -1200225600*I/1640817049
+  PASS  H4e the Weyl correction is y-independent at KS2 off-default k  | deg_y = 0
+  PASS  H4f the KN and Weyl corrections are DIFFERENT objects: -i(grad_k 1/L).(grad_y sigma_{P_1}) vs -(i/2)(grad_k 1/L).(grad_y sigma^w_{P_1})
+  PASS  H4g W_DEF kappa=0: Weyl composition symbol != pointwise product
+  PASS  H4h W_DEF kappa=0: Weyl composition symbol = the Weyl correction formula
+  PASS  H4g W_DEF kappa=1: Weyl composition symbol != pointwise product
+  PASS  H4h W_DEF kappa=1: Weyl composition symbol = the Weyl correction formula
+  PASS  H4g W_DEF kappa=2: Weyl composition symbol != pointwise product
+  PASS  H4h W_DEF kappa=2: Weyl composition symbol = the Weyl correction formula
+  PASS  H4g W_DEF kappa=3: Weyl composition symbol != pointwise product
+  PASS  H4h W_DEF kappa=3: Weyl composition symbol = the Weyl correction formula
+  PASS  H4g W_OFF kappa=0: Weyl composition symbol != pointwise product
+  PASS  H4h W_OFF kappa=0: Weyl composition symbol = the Weyl correction formula
+  PASS  H4g W_OFF kappa=1: Weyl composition symbol != pointwise product
+  PASS  H4h W_OFF kappa=1: Weyl composition symbol = the Weyl correction formula
+  PASS  H4g W_OFF kappa=2: Weyl composition symbol != pointwise product
+  PASS  H4h W_OFF kappa=2: Weyl composition symbol = the Weyl correction formula
+  PASS  H4g W_OFF kappa=3: Weyl composition symbol != pointwise product
+  PASS  H4h W_OFF kappa=3: Weyl composition symbol = the Weyl correction formula
+  PASS  H4g W_INT kappa=0: Weyl composition symbol != pointwise product
+  PASS  H4h W_INT kappa=0: Weyl composition symbol = the Weyl correction formula
+  PASS  H4g W_INT kappa=1: Weyl composition symbol != pointwise product
+  PASS  H4h W_INT kappa=1: Weyl composition symbol = the Weyl correction formula
+  PASS  H4g W_INT kappa=2: Weyl composition symbol != pointwise product
+  PASS  H4h W_INT kappa=2: Weyl composition symbol = the Weyl correction formula
+  PASS  H4g W_INT kappa=3: Weyl composition symbol != pointwise product
+  PASS  H4h W_INT kappa=3: Weyl composition symbol = the Weyl correction formula
+
+==============================================================================
+H5. POSITIVE CONTROLS: THREE DIFFERENT PRODUCTS, THREE DIFFERENT ANSWERS
+==============================================================================
+  PASS  H5a the ONE-SIDED rule gives the POINTWISE product for a y-independent left factor (this is what group D D1 tested, and it is true for that rule)  | one-sided - pointwise = 0
+  PASS  H5b the ANTISYMMETRIZED rule gives a DIFFERENT answer for the same pair, so group D was not testing the Weyl rule  | anti - one-sided = -I*k0/2
+  CTRL-OK H5c the two rules agree when the left factor is a constant, so the disagreement is specifically about grad_k of the left factor
+  PASS  H5d [y_0, phi]_star = i theta_0^{0n} partial_n phi  [appH L4606], reproduced by the y-space star product  | commutator = I*y2
+  CTRL-OK H5e the y-space commutator check is NOT vacuous: the opposite sign gives the negative
+  PASS  H5f the y-space star product is a DIFFERENT product from the pseudodifferential composition: for the y-independent left factor 1/L it is pointwise, while the pseudodifferential composition is not (H4a)
+  CTRL-OK H5f2 the y-space pointwise result is NOT vacuous: a y-DEPENDENT left factor breaks it
+
+==============================================================================
+SUMMARY
+==============================================================================
+checks run : 77
+failures   : 0
+elapsed    : 1.1 s
+VERDICT    : ALL PASS
+run_capped: rc=0 wall=1.8s

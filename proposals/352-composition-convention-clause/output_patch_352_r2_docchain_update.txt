@@ -1,0 +1,18 @@
+PRE  6225 B  sha1 315ad591d777eb9d78530c526fa3cd747cfa4cd1
+  OK    CHAIN extended to four patches
+  --   4 document patch member(s): ['patch_352_r2_chain_note.py', 'patch_352_r2_pairs.py', 'patch_352_r2_recording.py', 'patch_352_r2_recording2.py']
+  --   excluded patch_352_r2_docchain_update.py: does not bind TARGET to proposal-r2.md
+  --   excluded patch_352_r2_minor13.py: does not bind TARGET to proposal-r2.md
+  --   excluded patch_352_r2_minor6.py: does not bind TARGET to proposal-r2.md
+  --   excluded patch_352_r2_pairs_fix.py: does not bind TARGET to proposal-r2.md
+  --   excluded patch_352_r2_pairs_idem_guard.py: does not bind TARGET to proposal-r2.md
+  --   excluded patch_352_r2_pairs_roundtrip.py: binds TARGET to the document but never writes it
+  --   excluded patch_352_r2_pairs_v1_4514f8fe.py: preserved historical byte copy, not a chain member
+  --   excluded patch_352_r2_pairs_v1_f5398a07.py: preserved historical byte copy, not a chain member
+  --   excluded patch_352_r2_v2check.py: does not bind TARGET to proposal-r2.md
+  OK    CHAIN == the 4 document patches on disk
+  CTRL-FIRED  the structural test accepts a writer, rejects a reader and rejects a non-binding script
+
+POST 6337 B  sha1 0609ea4f22aedd11caaf550834868133aa186ce8  (delta +112 B)
+VERDICT: ALL OK
+run_capped: rc=0 wall=0.3s

@@ -1,0 +1,68 @@
+read proposal-r1.md: 82714 B, 1207 lines, sha1 8af502ba596c
+payload span captured: lines 415..635 (221 lines)
+1. title -> round 2
+2a. F3 opener reworded (was: cannot be typed at all within the prescription)
+2b. F3 block gained 7 citations (ch04 L44, L47, L49, L51, L119, L122, L132)
+2c. F3 conclusion reworded; the round-1 line carrying the em-dashes is untouched
+3. inserted the round-2 change log at the head of Result (27 lines, 5 review citations)
+4. F1: replaced the 1(f) census block with the measured table and 40 site citations
+5a. R8 reason corrected (F2); disposition unchanged
+5b. inserted 13 R8 evidence citations after the residuals table
+6. D10 reason corrected to match R8 (F2)
+7. claim classification: census row resourced and 3 rows added
+8. source reading: round-2 reads recorded (18 lines)
+9. verification-scripts table gained 6 round-2 rows (census 16591 B, audit 14367 B)
+9b. 'six run captures' -> 'run captures' (round 2 adds five more)
+10a. citation-convention bullet updated (counts substituted after the build)
+10b. shorthand bullet updated
+10c. sourcing claim qualified: the round-1 breach is recorded, not silently fixed
+11a. reproduction pack gained step 2b (the census)
+11b. step 3 retargeted at audit_353_r2.py
+11c. step 3 expected output updated
+11d. step 3 intermediate invariants updated
+12. Author decision needed: the AUTHOR-DECISION scope question recorded as pending
+13. remaining open step item 4 updated for F2
+14. special instructions gained the round-2 re-check list (30 lines)
+15. capped-or-dropped table gained 3 round-2 rows
+16. gatekeeper notes gained 16 round-2 bullets
+payload invariant: 221 lines byte-identical between round 1 and round 2
+counts: 144 full citations, 99 shorthand tokens, 288 controls
+wrote proposal-r2.md: 109213 B, 1493 lines, sha1 cb740524921b6072ce81ede08913b25728697a9b
+round-1 artefact untouched: proposal-r1.md still 82714 B sha1 8af502ba596c
+PATCH-353-R2 OK
+run_capped: rc=0 wall=0.3s
+audit_353_r2.py final: 15521 B sha1 03c096037d3841e62ec03406368c639e2364ca82
+proposal-r2.md before: 109213 B sha1 cb740524921b6072ce81ede08913b25728697a9b
+row: '| `audit_353_r2.py` | 14367 | `83f02ee29d4f95630ca936468774f9047086877d` |'
+  -> '| `audit_353_r2.py` | 15521 | `03c096037d3841e62ec03406368c639e2364ca82` |'
+step-3 expected output line synced
+step-3 intermediate invariants synced
+proposal-r2.md after: 109252 B sha1 f3b4196a2524e02d11cfd3ada1e63caf37ef1dac
+PATCH-353-R2B OK
+run_capped: rc=0 wall=0.2s
+proposal-r2.md before: 109252 B, 1493 lines, sha1 f3b4196a2524e02d11cfd3ada1e63caf37ef1dac
+1. capture list row updated
+2. spent-script row updated
+3. capped-or-dropped table gained 4 round-2 rows
+4. F4 change-log row made concrete
+5. reproduction pack gained step 3a (15 lines)
+proposal-r2.md after: 112109 B, 1512 lines, sha1 6bd2f4c5e40d7ce990a7de4471b799dbd0dac86b
+PATCH-353-R2C OK
+run_capped: rc=0 wall=0.2s
+measured before: 144 citations, 101 shorthand tokens, 288 controls
+  already correct citation-convention: citations carried            'This proposal carries 144 of them'
+  already correct citation-convention: citations added in round 2   'round 2 adds 65,'
+  updated citation-convention: shorthand tokens                '\n  99 tokens, 0 uncovered.' -> '\n  101 tokens, 0 uncovered.'
+  updated reproduction pack step 3: expected audit output      'AUDIT-353-R2 PASS - 144/144 full citations verified against ' -> 'AUDIT-353-R2 PASS - 144/144 full citations verified against '
+  updated reproduction pack step 3: intermediate invariants    '`99 shorthand tokens; 0' -> '`101 shorthand tokens; 0'
+  already correct reproduction pack step 3a: both audits            'both pass: 144/144 on'
+proposal-r2.md after: 112112 B, sha1 22639f348a40f7216ebb157546285e97492fecdf
+fixed point: 144 citations, 101 shorthand tokens, 288 controls
+RESYNC-353-R2 OK
+run_capped: rc=0 wall=0.2s
+proposal-r2.md before: 112112 B, sha1 22639f348a40f7216ebb157546285e97492fecdf
+1. spent-script row now names all five round-2 patch scripts
+2. capped-or-dropped table gained 2 rows
+proposal-r2.md after: 113071 B, 1514 lines, sha1 56edd2194a44018efb31bb52e87e6805fc3d389b
+PATCH-353-R2E OK
+run_capped: rc=0 wall=0.3s

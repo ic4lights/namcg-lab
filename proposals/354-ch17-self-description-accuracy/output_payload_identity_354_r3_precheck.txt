@@ -1,0 +1,166 @@
+========================================================================
+PROPOSAL 354 ROUND 3 - PAYLOAD IDENTITY AND RECORD CORRECTIONS
+========================================================================
+
+--- Part A: input pins and payload recovery ---
+  chapters/ch17-agenda.tex   40850 B  sha1 6da033e1db39ac3b0a5363af4c6d7b52ae972359
+  [ok]   chapters/ch17-agenda.tex length is the pinned 40850 (found 40850)
+  [ok]   chapters/ch17-agenda.tex sha1 is the pinned 6da033e1db39ac3b
+  proposal-r1.md             48384 B  sha1 0582f4e04b0c95ed4a384b667791b3b9a3476139
+  [ok]   proposal-r1.md length is the pinned 48384 (found 48384)
+  [ok]   proposal-r1.md sha1 is the pinned 0582f4e04b0c95ed
+  proposal-r2.md             77364 B  sha1 974d4c79a3c135eba74169c00acf574d34f5c006
+  [ok]   proposal-r2.md length is the pinned 77364 (found 77364)
+  [ok]   proposal-r2.md sha1 is the pinned 974d4c79a3c135eb
+  review-r1.md               32222 B  sha1 6d9c3cc97f50955ad833a3635e9452008c01c2aa
+  [ok]   review-r1.md length is the pinned 32222 (found 32222)
+  [ok]   review-r1.md sha1 is the pinned 6d9c3cc97f50955a
+  review-r2.md               40252 B  sha1 964d3d4e6de9e297d47f6a6d0d4bc94e202f64dc
+  [ok]   review-r2.md length is the pinned 40252 (found 40252)
+  [ok]   review-r2.md sha1 is the pinned 964d3d4e6de9e297
+  ch17-spliced-r1.tex        40957 B  sha1 6437b15a88b238c3d1fd60528e7f54d7524be3c5
+  [ok]   ch17-spliced-r1.tex length is the pinned 40957 (found 40957)
+  [ok]   ch17-spliced-r1.tex sha1 is the pinned 6437b15a88b238c3
+  [ok]   live PRE chapters/ch17-agenda.tex at its pin
+  [ok]   PRE has 810 CRLF separators (found 810)
+  [ok]   PRE has 0 bare LF
+  [ok]   AST found all four payload Assign nodes: ['NEW1', 'NEW2', 'OLD1', 'OLD2']
+  recovered payload from gen_354_r1.py by AST:
+    OLD1   117 B  sha1 9ac57adea8170e15e38871116871bdee8ed443c1
+  [ok]   OLD1 is 117 B (the r1/r2 figure)
+  [ok]   OLD1 sha1 matches the r1/r2 recorded value
+    NEW1   212 B  sha1 e3f4a554b9ca9ebb29e2d9722cfa72bdd429aa03
+  [ok]   NEW1 is 212 B (the r1/r2 figure)
+  [ok]   NEW1 sha1 matches the r1/r2 recorded value
+    OLD2    61 B  sha1 9bff8a9ec765bffc32c51571291c6f4d8707c58d
+  [ok]   OLD2 is 61 B (the r1/r2 figure)
+  [ok]   OLD2 sha1 matches the r1/r2 recorded value
+    NEW2    73 B  sha1 b07bbf607f8eee9467bed21da5ee333743f499d8
+  [ok]   NEW2 is 73 B (the r1/r2 figure)
+  [ok]   NEW2 sha1 matches the r1/r2 recorded value
+  anchor uniqueness and offsets in the live PRE:
+    OLD1 occurs 1 time(s), first at byte 28921
+  [ok]   OLD1 occurs exactly once in PRE
+    OLD2 occurs 1 time(s), first at byte 40679
+  [ok]   OLD2 occurs exactly once in PRE
+  [ok]   OLD1 begins at byte 28921 (found 28921)
+  [ok]   OLD2 begins at byte 40679 (found 40679)
+  [ok]   OLD1 starts on source line 580 (found 580)
+  [ok]   OLD2 starts on source line 808 (found 808)
+    line 580 begins at byte 28895, OLD1 is 26 bytes into it
+    line 808 begins at byte 40639, OLD2 is 40 bytes into it
+  [ok]   OLD1 is 26 bytes into line 580
+  [ok]   OLD2 is 40 bytes into line 808
+  [ok]   OLD1 ends at byte 29038 (found 29038)
+  [ok]   OLD2 ends at byte 40740 (found 40740)
+  [ok]   the two edits are disjoint
+  POST re-derived from the live PRE by slicing: 40957 B sha1 6437b15a88b238c3d1fd60528e7f54d7524be3c5
+  [ok]   re-derived POST is byte-identical to the saved candidate
+  [ok]   POST is 40957 B
+  [ok]   POST sha1 6437b15a...
+  [ok]   delta is +107 B (found +107)
+  [ok]   POST has 0 bare LF
+  [ok]   POST has no BOM
+  [ok]   OLD1 is absent from POST
+  [ok]   NEW1 occurs once in POST
+  [ok]   OLD2 is absent from POST
+  [ok]   NEW2 occurs once in POST
+  [ok]   NEW2 - OLD2 = 12 B (the F-13 restrictor)
+  [ok]   eq:gap-H located in PRE
+  [ok]   eq:gap-H byte-identical PRE vs POST (155 B, sha1 9f13fe9f)
+  [ok]   eq:gap-H is 155 B / sha1 9f13fe9f...
+  whole-chapter token census PRE vs POST (no label may move):
+    OPEN                   PRE=16 POST=16 OK
+  [ok]   token OPEN count unchanged
+    CRITICAL PATH          PRE=11 POST=11 OK
+  [ok]   token CRITICAL PATH count unchanged
+    PROGRAMME CONDITIONAL  PRE=2 POST=2 OK
+  [ok]   token PROGRAMME CONDITIONAL count unchanged
+    Status:                PRE=0 POST=0 OK
+  [ok]   token Status: count unchanged
+    Priority:              PRE=0 POST=0 OK
+  [ok]   token Priority: count unchanged
+    Completion:            PRE=0 POST=0 OK
+  [ok]   token Completion: count unchanged
+    assumption             PRE=15 POST=15 OK
+  [ok]   token assumption count unchanged
+    hypothesis             PRE=3 POST=3 OK
+  [ok]   token hypothesis count unchanged
+    criterion              PRE=6 POST=6 OK
+  [ok]   token criterion count unchanged
+    scope                  PRE=24 POST=24 OK
+  [ok]   token scope count unchanged
+    \label                 PRE=18 POST=18 OK
+  [ok]   token \label count unchanged
+    \ref{                  PRE=95 POST=96 MOVED
+  [ok]   only \ref{ moves, 95 -> 96 (found 95 -> 96)
+
+--- Part B: MINOR-R2-1, the appE L177-L178 citation ---
+  [ok]   appE at its pin 14068 B / ceee49ea...
+    exact-substring tests on the live appE bytes:
+  [ok]   the clause IS on L178 (exact substring)
+  [ok]   the clause is NOT on L179
+  [ok]   the clause is NOT on L177
+  [ok]   'The manuscript does' is on L177
+  [ok]   'The manuscript does' is NOT on L178
+    L177 verbatim: '  infrared boundary, not a new galactic parameter. The manuscript does'
+    L178 verbatim: '  not supply a specific boundary geometry from which it is defined,'
+    L179 verbatim: '  and the order-one factor in \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\)'
+    L180 verbatim: '  is a working convention of this assumption, not fixed here; both are'
+  [ok]   L177 is 'infrared boundary, not a new galactic parameter. The manuscript does'
+  [ok]   L179 is 'and the order-one factor in \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\)'
+  [ok]   the gatekeeper's r1 span L177-L178 carries the whole clause
+  CONCLUSION: round 2's correction of the gatekeeper was itself FALSE.
+  The clause is on L178; L179 carries the order-one factor. Withdrawn in r3.
+
+--- Part C: MINOR-R2-2, the in-domain 2pi count, PRE vs POST ---
+    compiled .tex files: 35
+  [ok]   35 compiled .tex files (found 35)
+    PRE-state scan over the live tree:
+      lines matching 2\pi : 244
+      of those, in the g_s / \kappa_IR domain : 3
+        chapters/appE-rar-bridge.tex L174 : '\frac{\kappa_{\mathrm{IR}}}{2\pi},'
+        chapters/appE-rar-bridge.tex L179 : 'and the order-one factor in \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\)'
+        chapters/appH-microscopic-proofs.tex L11360 : '\(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\) in'
+  [ok]   PRE total 2pi lines is 244 (found 244)
+  [ok]   PRE in-domain count is exactly 3 (found 3)
+    POST-state scan (payload spliced into ch17):
+      lines matching 2\pi : 244
+      of those, in the g_s / \kappa_IR domain : 4
+        chapters/appE-rar-bridge.tex L174 : '\frac{\kappa_{\mathrm{IR}}}{2\pi},'
+        chapters/appE-rar-bridge.tex L179 : 'and the order-one factor in \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\)'
+        chapters/appH-microscopic-proofs.tex L11360 : '\(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\) in'
+        chapters/ch17-agenda.tex L581 : '\(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\) and calls its order-one factor'
+  [ok]   POST total 2pi lines is still 244 (found 244)
+  [ok]   POST in-domain count is 4 (found 4)
+      lines entering the domain in POST: [('chapters/ch17-agenda.tex', 581)]
+      lines leaving the domain in POST: []
+  [ok]   the only line entering the domain is ch17 POST L581 (found [('chapters/ch17-agenda.tex', 581)])
+  [ok]   no PRE in-domain line leaves the domain
+      ch17 POST L581 verbatim: '\(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\) and calls its order-one factor'
+  [ok]   ch17 POST L581 contains g_s, \kappa_{IR} and 2\pi
+  [ok]   ch17 POST L581 calls the factor an order-one factor
+  [ok]   the corrected sentence calls it a working convention that is not fixed
+  [ok]   the corrected sentence attributes the relation to appE
+  RELATION COUNT: the PRE 3 lines and the POST 4 lines all state the SAME
+  relation g_s ~ kappa_IR/(2pi). The fourth is a fourth STATEMENT of it,
+  attributed to appE and explicitly not fixed. Relation count = 1 in both.
+    occurrences of the literal relation string: PRE 0, POST 1
+  [ok]   OLD1 contains no occurrence of the relation string
+  [ok]   NEW1 contains exactly one occurrence of it
+  [ok]   POST relation-string count is exactly PRE + 1 (derived from NEW1); found 1 vs 1
+  The relation-string multiplicity moves only because the corrected ch17
+  sentence states the relation once more. It is not a second relation.
+
+--- Part D: fenced payload blocks, r1 vs r2 vs r3 ---
+    proposal-r1.md fenced latex blocks: 6
+    proposal-r2.md fenced latex blocks: 6
+  [ok]   r1 and r2 each carry 6 fenced latex blocks
+  [ok]   r1 and r2 block multisets (heading, sha1) are equal
+    [FAIL] proposal-r3.md does not exist; Part D cannot run
+
+========================================================================
+PAYLOAD IDENTITY FAILURES: 1
+  - Part D did not run: proposal-r3.md missing
+PAYLOAD IDENTITY FAIL
+========================================================================

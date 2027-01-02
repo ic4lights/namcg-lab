@@ -1,0 +1,111 @@
+manuscript .tex files: 35
+  chapters/appA-seeley-dewitt.tex                   10303 B sha1 7d1dcd669169
+  chapters/appB-modular.tex                          8887 B sha1 0ad481d1d81b
+  chapters/appC-integrator.tex                       7888 B sha1 30d779bf2bb6
+  chapters/appD-empirical.tex                        4650 B sha1 7344808b4854
+  chapters/appE-rar-bridge.tex                      14068 B sha1 ceee49ea54a5
+  chapters/appF-field-equation.tex                   3424 B sha1 383f4b7466d0
+  chapters/appG-sector-entropy.tex                   3417 B sha1 356470f268a3
+  chapters/appH-microscopic-proofs.tex            1886101 B sha1 2facdcda4aee
+  chapters/appI-gaia-wide.tex                        4154 B sha1 2034f9113aef
+  chapters/appJ-summary.tex                          6094 B sha1 aca0b8ea434c
+  chapters/appK-endomorphism.tex                     4133 B sha1 cdb76d718706
+  chapters/appL-coupling.tex                         2549 B sha1 c50faba9167e
+  chapters/ch01-geometrogenesis.tex                 17268 B sha1 cc1093c3ea7f
+  chapters/ch02-preliminaries.tex                   23859 B sha1 283a0183507a
+  chapters/ch03-matrix-action.tex                   38966 B sha1 b6998ecd6eb7
+  chapters/ch04-vierbein-emergence.tex              19928 B sha1 8900666d5e0f
+  chapters/ch05-lorentz-decomposition.tex           16242 B sha1 fe6b354dd19e
+  chapters/ch06-entanglement-equilibrium.tex        26809 B sha1 ab03e6b0e16d
+  chapters/ch07-massless-tensor.tex                 31241 B sha1 2cb278563390
+  chapters/ch08-heat-kernel.tex                     17305 B sha1 0bfbb4c6cd8b
+  chapters/ch09-ultraviolet.tex                     16609 B sha1 f0cfc2f14539
+  chapters/ch10-lorentz-locking.tex                 18582 B sha1 a13d4797891d
+  chapters/ch11-conservation.tex                    18414 B sha1 77c8853919be
+  chapters/ch12-hbev.tex                            16872 B sha1 f5d73b59afa4
+  chapters/ch13-cores-galaxies.tex                  17374 B sha1 3995a0adb2ad
+  chapters/ch14-dissipation.tex                     17432 B sha1 f074631d092f
+  chapters/ch15-numerics.tex                        11881 B sha1 724e3b4293db
+  chapters/ch16-falsifiers.tex                      16880 B sha1 782a93c84599
+  chapters/ch17-agenda.tex                          40850 B sha1 6da033e1db39
+  chapters/ch18-epilogue.tex                         4617 B sha1 c50795eceeb5
+  figs/fig01-scalar-vs-gr.tex                        1995 B sha1 1e1a84523168
+  figs/fig02-derivation-spine.tex                    1226 B sha1 3499418da8b3
+  frontmatter/notation.tex                           1681 B sha1 44c88273d891
+  frontmatter/preface.tex                            1590 B sha1 c999d0b7c732
+  namcg-book7.tex                                    4293 B sha1 2d42d238122e
+==============================================================================
+SCAN 1 - every manuscript line mentioning g_s AND fixing vocabulary
+hits: 20 over 5 files
+  chapters/appD-empirical.tex L11    | =\frac{1}{1-\exp\bigl(-\sqrt{g_{\mathrm{N}}/g_s}\bigr)}
+  chapters/appD-empirical.tex L20    | \(g_s=g_\dagger=1.20\times10^{-10}\,\mathrm{m\,s^{-2}}\),
+  chapters/appD-empirical.tex L26    | V=V_{\mathrm{b}}\sqrt{\nu_{\sqrt{}}(g_{\mathrm{N}},g_s)},
+  chapters/appD-empirical.tex L42    | \item \(\nu_{\sqrt{}}\) with \(g_s\) fixed at \(g_\dagger\)
+  chapters/appD-empirical.tex L55    | \(\nu_{\sqrt{}}\) (fixed \(g_s=g_\dagger\)) & 0 & \(1.695\times10^5\) & \(1.695\times10^5\) & \(1.20\times10^{-10}\) \\
+  chapters/appD-empirical.tex L63    | The fixed-\(g_s\) and free-\(g_s\) versions of \(\nu_{\sqrt{}}\) are
+  chapters/appD-empirical.tex L65    | \(g_s=1.20\times10^{-10}\,\mathrm{m\,s^{-2}}\). Relative to the
+  chapters/appE-rar-bridge.tex L105   | =\frac{1}{1-\alpha\exp(-g_{\mathrm{N}}/g_s)}.
+  chapters/appE-rar-bridge.tex L170   | =\sqrt{\frac{g_{\mathrm{N}}}{g_s}},
+  chapters/appE-rar-bridge.tex L184   | empirical comparison, setting \(g_s=g_\dagger\) reproduces
+  chapters/appE-rar-bridge.tex L249   | this requires \(\Delta k=\sqrt{g_{\mathrm{N}}/g_s}\) with
+  chapters/appE-rar-bridge.tex L250   | \(g_s=c_\star\kappa_{\mathrm{IR}}\) and \(c_\star\) fixed by the
+  chapters/appE-rar-bridge.tex L274   | \(\Delta k\) is computed, not used to fix \(g_s\).
+  chapters/appH-microscopic-proofs.tex L11259 | against SPARC with \(g_s\) fixed to the empirical value
+  chapters/appH-microscopic-proofs.tex L11333 | \(x=g_{\mathrm N}/g_s\), the target obeys
+  chapters/appH-microscopic-proofs.tex L11362 | \(g_s=c_\star\kappa_{\mathrm{IR}}\) in Chapter~\ref{ch:agenda} before claiming
+  chapters/ch13-cores-galaxies.tex L277   | =\frac{1}{1-\exp\bigl(-\sqrt{g_{\mathrm{N}}/g_s}\bigr)},
+  chapters/ch13-cores-galaxies.tex L281   | \(g_s=g_\dagger=1.20\times 10^{-10}\,\mathrm{m\,s^{-2}}\)
+  chapters/ch17-agenda.tex L547   | =\frac{1}{1-\exp\bigl(-\sqrt{g_{\mathrm{N}}/g_s}\bigr)},
+  chapters/ch17-agenda.tex L577   | g_s=c_\star\,\kappa_{\mathrm{IR}},
+==============================================================================
+SCAN 2 - every manuscript line mentioning kappa_IR AND proportionality vocabulary
+hits: 10 over 3 files
+  chapters/appE-rar-bridge.tex L174   | \frac{\kappa_{\mathrm{IR}}}{2\pi},
+  chapters/appE-rar-bridge.tex L179   | and the order-one factor in \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\)
+  chapters/appE-rar-bridge.tex L243   | \(\kappa_{\mathrm{IR}}\) is defined or normalized; constructing it is
+  chapters/appE-rar-bridge.tex L250   | \(g_s=c_\star\kappa_{\mathrm{IR}}\) and \(c_\star\) fixed by the
+  chapters/appE-rar-bridge.tex L254   | A linear gap \(\Delta k\propto g_{\mathrm{N}}/\kappa_{\mathrm{IR}}\)
+  chapters/appH-microscopic-proofs.tex L11360 | \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\) in
+  chapters/appH-microscopic-proofs.tex L11362 | \(g_s=c_\star\kappa_{\mathrm{IR}}\) in Chapter~\ref{ch:agenda} before claiming
+  chapters/ch17-agenda.tex L577   | g_s=c_\star\,\kappa_{\mathrm{IR}},
+  chapters/ch17-agenda.tex L583   | \(\Delta k\propto\sqrt{g_{\mathrm{N}}/\kappa_{\mathrm{IR}}}\) alone does
+  chapters/ch17-agenda.tex L586   | \(\Delta k\propto g_{\mathrm{N}}/\kappa_{\mathrm{IR}}\)
+==============================================================================
+SCAN 3 - every manuscript line mentioning g_dagger with a number or '='
+hits: 4
+  chapters/appD-empirical.tex L20    | \(g_s=g_\dagger=1.20\times10^{-10}\,\mathrm{m\,s^{-2}}\),
+  chapters/appD-empirical.tex L55    | \(\nu_{\sqrt{}}\) (fixed \(g_s=g_\dagger\)) & 0 & \(1.695\times10^5\) & \(1.695\times10^5\) & \(1.20\times10^{-10}\) \\
+  chapters/appE-rar-bridge.tex L72    | with \(g_\dagger=(1.20\pm 0.02)\times 10^{-10}\,\mathrm{m\,s^{-2}}\)
+  chapters/ch13-cores-galaxies.tex L281   | \(g_s=g_\dagger=1.20\times 10^{-10}\,\mathrm{m\,s^{-2}}\)
+==============================================================================
+SCAN 4 - every manuscript line writing a definite order-one factor for g_s against kappa_IR (2pi or 1/(2pi) or a bare number next to kappa_IR)
+hits: 3
+  chapters/appE-rar-bridge.tex L174   | \frac{\kappa_{\mathrm{IR}}}{2\pi},
+  chapters/appE-rar-bridge.tex L179   | and the order-one factor in \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\)
+  chapters/appH-microscopic-proofs.tex L11360 | \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\) in
+==============================================================================
+CLASSIFICATION
+  Scan 1 minus the relational c_star sites minus the ch17 discipline sentences
+  should reproduce exactly the six MAJOR-1 sites. Checking:
+  [OK ] all six MAJOR-1 sites appear in SCAN 1 (missing: [])
+  note: the appH site is the two-line sentence L11259-L11260; L11260 carries the
+        value (g_dagger) and no g_s, so SCAN 1 keys on L11259 alone.
+  SCAN 1 sites beyond the six: 14
+    chapters/appD-empirical.tex L11    | =\frac{1}{1-\exp\bigl(-\sqrt{g_{\mathrm{N}}/g_s}\bigr)}
+    chapters/appD-empirical.tex L26    | V=V_{\mathrm{b}}\sqrt{\nu_{\sqrt{}}(g_{\mathrm{N}},g_s)},
+    chapters/appD-empirical.tex L42    | \item \(\nu_{\sqrt{}}\) with \(g_s\) fixed at \(g_\dagger\)
+    chapters/appD-empirical.tex L63    | The fixed-\(g_s\) and free-\(g_s\) versions of \(\nu_{\sqrt{}}\) are
+    chapters/appE-rar-bridge.tex L105   | =\frac{1}{1-\alpha\exp(-g_{\mathrm{N}}/g_s)}.
+    chapters/appE-rar-bridge.tex L170   | =\sqrt{\frac{g_{\mathrm{N}}}{g_s}},
+    chapters/appE-rar-bridge.tex L249   | this requires \(\Delta k=\sqrt{g_{\mathrm{N}}/g_s}\) with
+    chapters/appE-rar-bridge.tex L250   | \(g_s=c_\star\kappa_{\mathrm{IR}}\) and \(c_\star\) fixed by the
+    chapters/appE-rar-bridge.tex L274   | \(\Delta k\) is computed, not used to fix \(g_s\).
+    chapters/appH-microscopic-proofs.tex L11333 | \(x=g_{\mathrm N}/g_s\), the target obeys
+    chapters/appH-microscopic-proofs.tex L11362 | \(g_s=c_\star\kappa_{\mathrm{IR}}\) in Chapter~\ref{ch:agenda} before claiming
+    chapters/ch13-cores-galaxies.tex L277   | =\frac{1}{1-\exp\bigl(-\sqrt{g_{\mathrm{N}}/g_s}\bigr)},
+    chapters/ch17-agenda.tex L547   | =\frac{1}{1-\exp\bigl(-\sqrt{g_{\mathrm{N}}/g_s}\bigr)},
+    chapters/ch17-agenda.tex L577   | g_s=c_\star\,\kappa_{\mathrm{IR}},
+==============================================================================
+SCAN 1 FAILURES: 0
+GS SCAN2 PASS
+run_capped: rc=0 wall=0.8s

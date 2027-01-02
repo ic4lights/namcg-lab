@@ -4463,10 +4463,18 @@ Moyal term cancelling by relabelling, and failing at cubic degree, the
 sandwich, is a genuine potential. On a
 quadratic witness its standard symbol
 \(\sigma_{P_1}(y,k)=e^{-\mathrm ik\cdot y}P_1e^{\mathrm ik\cdot y}\) is
-exactly of degree one in \(y\), and the composition \(P_0^{-1}P_1\) has the
-pointwise symbol \(\sigma_{P_1}/L\), because \(1/L\) is \(y\)-independent and
-every Moyal correction vanishes: the symbol is an unbounded polynomial
-in \(y\) at fixed \(k\ne0\). For a sequence \(\phi_n\) of
+exactly of degree one in \(y\). The symbol of \(P_0^{-1}\) is \(1/L(k)\),
+which is \(y\)-independent but \(k\)-dependent, so the composition does not
+have the pointwise symbol: in the rule for the symbol defined above, the
+\(k\)-derivatives fall on \(1/L\) and the \(y\)-derivatives on
+\(\sigma_{P_1}\). Its standard symbol is
+\[
+  \sigma_{P_1}/L-\mathrm i\,\nabla_k(1/L)\cdot\nabla_y\sigma_{P_1},
+\]
+truncating at first order because \(\sigma_{P_1}\) has degree one in \(y\). The
+correction is nonzero and \(y\)-independent, so \(1/L\) being \(y\)-independent
+does not make the composition pointwise. The symbol is still a polynomial of
+degree one in \(y\), hence unbounded in \(y\) wherever \(\nabla_y\sigma_{P_1}\ne0\). For a sequence \(\phi_n\) of
 Schwartz symbols the ratios \(\|P_1\phi_n\|/\|\phi_n\|\) grow with
 \(n\) (measured on the witness: \(16.8\) to \(65.9\) for \(n=1,\dots,5\),
 against \(2.83\) constant for affine dressing), so \(P_1\) is unbounded on \(L^2\) and the
@@ -4639,10 +4647,12 @@ so \(P_1\) is unbounded on \(L^2\) whenever \(D_v\phi\ne0\), at a rate linear
 in \(t\). This is the concentration step, derived rather than measured.
 
 Third, the obstruction sits on the composition, not on \(P_1\) alone. The
-symbol of \(P_0^{-1}\) is \(1/L(k)\), which is \(y\)-independent, so every term
-of the composition beyond the pointwise product \(\sigma_{P_1}/L\) carries a
-\(y\)-derivative of \(1/L\) and vanishes; \(P_0^{-1}\) is therefore a Fourier
-multiplier and commutes with translation. Hence \(T_1=P_0^{-1}P_1\) obeys
+symbol of \(P_0^{-1}\) is \(1/L(k)\), which is \(y\)-independent. That does not
+make the composition pointwise: the \(k\)-derivatives fall on \(1/L\) and the
+\(y\)-derivatives on \(\sigma_{P_1}\), so the correction is nonzero but
+\(y\)-independent.
+\(P_0^{-1}\) is a Fourier multiplier because \(P_0\) has constant coefficients,
+and it commutes with translation. Hence \(T_1=P_0^{-1}P_1\) obeys
 \[
   T_1\phi_t=\bigl(T_1\phi+t\,P_0^{-1}D_v\phi\bigr)_t ,
 \]

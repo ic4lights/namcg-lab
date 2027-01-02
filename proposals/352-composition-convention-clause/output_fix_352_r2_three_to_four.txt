@@ -1,0 +1,7 @@
+PRE  11455 B  sha1 cd4045396107e5fd26ad371b633bcd421ab591d0
+  APPLIED-SKIPPED  already corrected
+  OK    corrected script still loads: 4 replacement(s)
+  OK    1 of 4 replacement(s) differ from the preserved pre-edit version
+
+VERDICT: ALL OK
+run_capped: rc=0 wall=0.3s

@@ -1,0 +1,49 @@
+compiled-book file set: 32 files
+candidate chapters/ch17-agenda.tex: 40957 B sha1=6437b15a88b238c3d1fd60528e7f54d7524be3c5
+
+P1 - the false two-valued claim, searched across the whole book
+   'both appear in this manuscript' -> 0 occurrence(s) book-wide
+   'The values \\(c_\\star=1\\)' -> 0 occurrence(s) book-wide
+
+P2 - numeric assignment to c_star, candidate + every other book file
+   numeric c_star assignments book-wide in the POST state: 0
+
+P2b - the same search on the PRE state, for the contrast
+   PRE ch17 L580: and not from galaxy data. The values \(c_\star=1\) and
+   PRE ch17 L581: \(c_\star=1/(2\pi)\) both appear in this manuscript; neither is
+   numeric c_star assignments in PRE ch17: 2 (both are the claim itself)
+
+P3 - the scoped universal and the untouched norm sentence
+   POST L809: the RAR, simple MOND, and baryons-only. None of the appendices named above
+   POST L810: introduces a new physical hypothesis. If an appendix appears to
+   POST L811: do so, the hypothesis belongs in the main text or it does not
+   'None of the appendices named above' occurs 1 time(s)
+   norm sentence 'If an appendix appears to' still present exactly once: OK
+   norm sentence tail 'belong in the book.' still present exactly once: OK
+
+P4 - added strings present exactly once
+   1 x Appendix~\ref{app:rar-bridge} states
+   1 x \(g_s\sim\kappa_{\mathrm{IR}}/(2\pi)\) and calls its order-one factor
+   1 x a working convention that it does not fix; no value of
+   1 x \(c_\star\) is fixed in the book, and a scaling
+
+P4b - kept strings still present (the criterion sentence is intact)
+   1 x with the order-one constant \(c_\star\) obtained from the calculation
+   1 x and not from galaxy data.
+   1 x \(\Delta k\propto\sqrt{g_{\mathrm{N}}/\kappa_{\mathrm{IR}}}\) alone does
+   1 x not fix \(c_\star\). A computed spectrum that does not reproduce
+   1 x \eqref{eq:nu-target} does not solve Problem~H.
+   1 x Assumption~\ref{ass:sqrt-mod}.
+   1 x   g_s=c_\star\,\kappa_{\mathrm{IR}},
+   1 x \label{eq:gap-H}
+
+P4c - the equation eq:gap-H is byte-identical PRE vs POST
+   PRE  eq:gap-H block 155 B sha1=9f13fe9fe8109240e7bc98da548175d2c3c7fe42
+   POST eq:gap-H block 155 B sha1=9f13fe9fe8109240e7bc98da548175d2c3c7fe42
+
+P5 - does the correction reach any file outside chapters/?
+   files in the compiled book that differ: ['chapters/ch17-agenda.tex']
+   files outside chapters/ that differ: NONE
+
+ALL POST CHECKS PASS
+run_capped: rc=0 wall=0.2s
