@@ -11622,3 +11622,50 @@ LEFTOVERS DISCLOSED, NOT WORKED AROUND. Three out-of-repo kit certificate scratc
 EVERYTHING UNCOMMITTED for the author: chapters/ch10-lorentz-locking.tex (355); chapters/ch01-geometrogenesis.tex, chapters/ch02-preliminaries.tex, chapters/ch03-matrix-action.tex, figs/fig02-derivation-spine.tex and frontmatter/notation.tex (353); chapters/appH-microscopic-proofs.tex (352); chapters/ch17-agenda.tex (354); reports/ledger.md; scripts/verify_pairs.py; and the untracked proposals/351, 352, 353, 354 and 355 folders. No git write command was run by the orchestrator or by any subagent on this item; the only internal exception is build_check.py restoring the tracked PDF, which left it unchanged. HEAD is still 69e62c3 and the branch is still local/gpu.
 
 Counters: accepted=21. Ordinal 251 consumed by package 355-ch10-diagonal-stabilizer-vfactor. Next free integration ordinal 252. Protocol 3(a) scan debt next falls due at boundary 253.
+
+## 356-problem-a-route-a-dictionary
+
+Date 2027-01-02. Problem A: infrared dictionary (`sec:status-A`, appH L12-24), route (a). Round 1.
+
+Claim. A reproducible symbolic verification of the recorded critical-path obstruction on route (a), together with a correction of the orchestrator's framing of that obstruction. No new mathematics and no manuscript change.
+
+Verdict. Not gatekeeper-reviewed and not integrated. The package proposes no manuscript text: its "Proposed changes" section reads "None. No manuscript file is modified, and no manuscript text change is proposed." There is therefore nothing for the integrator to apply and no text for the gatekeeper to accept. The orchestrator performed the step (e) independence check directly instead: it re-ran `proposals/356-problem-a-route-a-dictionary/verify_356_r1b.py` under `python -I scripts/run_capped.py --timeout 540` and measured rc=0, 77 checks, ALL CHECKS PASS, wall 17.1 s. The controls are non-vacuous: check 11b asserts that identity 11a must FAIL for a non-antisymmetric Theta, and 11b' reports a nonzero residual, so the pass is not a vacuous guard.
+
+What is established. The script reproduces symbolically the obstruction recorded at appH L11905 and L10468, for which no repository script previously existed as a check. Check 11a establishes the exact identity g*(Theta^T g Theta - lam g^-1) = -((g Theta)^2 + lam I) for generic invertible symmetric g. That closes a hidden-hypothesis defect in the researcher's own earlier script: CHECKS 4, 9 and 10 had solved K = lam g where the corpus states K = lam g^-1, the two agreeing only when g^2 = I.
+
+What is NOT established. Problem A is not advanced. No supply is supplied. No label changes. The package self-classifies as infrastructure rather than a derivation, and says so in its Result section.
+
+Correction on the record. The orchestrator had told the author twice that all five route (a) supplies carry recorded obstructions, that route (a) has no source-named entry point, and that the S_matter matter-sector route at appH L9352 and L9359 was an unexcluded entry point to the carrier origin. All three statements are wrong. The researcher verified the citations and answered the transfer question negatively. appH L9349, L9359 and L9360 disclaim closing Problem A. appH L9352 itself records that commutator-only lifts of eq:Smatrix to the bifundamental are invariant under Phi -> Phi + kappa*I and so forbid any potential, whereas the lift with D_mu Phi = partial_mu Phi - i A_mu Phi, and the bridge of ass:dictionary, are not shift-covariant. That shift-covariance obstruction is independent of whether S_matter is specified, so specifying the matter sector does not supply the carrier origin. The orchestrator's error was reading L9352 for the placeholder clause and missing the shift-covariance clause in the same sentence. This is the second error this session on this paragraph; the first, the claim that all five supplies are obstructed, is corrected in reports/graph/a-target-and-obstruction-class-20270102.md section 4.
+
+Target decision recorded by the researcher, with src. The entry point for further route (a) work is the left-action half at the rank-4 background, via the (H3)-third case: appH L4740 "unspecified rather than excluded" and "a corpus-absence claim and not a theorem". Its gating sub-question is claim C15, that (H1)'s grading forbids a remainder carrying a multiplication part, which the researcher records as a conjecture and explicitly not as citable. One linked-escapes observation is likewise recorded as conjecture.
+
+Defects. Eleven logged in the proposal's defect inventory, three in the recurring vacuous-control family. Both defects named in the dispatch were confirmed by measurement before being fixed. A false-positive trap is recorded: sp.solve returns a spurious branch on Theta^T Theta = lam I, so no claim in the package rests on solve output.
+
+Milestone code. None. The proposal's own milestone assessment reads "Routine. No MILESTONE.md trigger applies."
+
+Not integrated. No manuscript file was modified and no build was run on this item. No git write command was run by the orchestrator or by any subagent on this item. HEAD is 2e84b73 and the branch is local/gpu.
+
+Counters: accepted=21, unchanged. Package 356 proposes no manuscript text and is not integrated, so it consumes no integration ordinal. Ordinal 252 remains free. Protocol 3(a) scan debt next falls due at boundary 253.
+
+## assembly-audit-339-351 (advisory, pathfinder, not a proposal item)
+
+Date 2027-01-02. Problem A, route (b) sub-problem 1. Advisory diagnostic; no proposal, no verdict, no integration, no label change. Full report at reports/graph/attempt-assembly-audit-20270102.md.
+
+Question asked. Whether the thirteen attempts 339 through 351 assemble into the route (b) item, or whether each improves a piece the target does not consume. This question had not been asked in any prior round.
+
+Answer. There IS a real dependency chain, so they are not thirteen independent leaves: ten of the thirteen are consumed by a successor inside the set and 340 is the hub. The three leaves are 341, 350 and 351. But the chain does not reach the route (b) item. It terminates four source-named steps short, and the packages themselves name those steps.
+
+Why the chain stops short, with src.
+(1) Sub-problem 1 was narrowed, not constructed. appH L4257-4263: the assembling paragraph works "rather than supplying a further ingredient", and "the operators below are new objects on the slice one-particle space, and their identification with the first-order lifted momenta and cut recorded above is not established here." ch06 L162-164: "The slice, the momenta and the state on such backgrounds, and with them the algebra, are not constructed; constructing them is part of Problem A."
+(2) Class mismatch inside sub-problem 1. The 347 algebra is over the constant-theta0 Darboux class, while the state clause is resolved only in subclasses: 348 in the affine dressing subclass (appH L4586-4588), 349 for dressings of degree at most two on a scalar reduction (appH L4694-4696), 350 for factorizing weights. No package revises the 347 algebra onto the resolved state.
+(3) Sub-problem 2 is addressed by none of the thirteen. All thirteen map to the single frontier edge A.beyond-first-order-algebra-all-orders.
+(4) The other critical-path chains are untouched: zero occurrences of sec:status-G, sec:status-F or ch:heat-kernel in any of the thirteen payloads.
+(5) Nothing outside the set consumes any of them. No payload of 339-351 introduces a \label, so no manuscript \ref can point at any of them.
+
+Routing consequence. Route (b) sub-problem 1 is not worth a further dispatch as it has been run. Any future edge on it must first clear the class mismatch in (2) or the identification gap in (1), because those are the steps the chain is missing, not more algebra on the Darboux class.
+
+Manuscript defect found, recorded not fixed. Paragraph-order artefact: the 348 paragraph body runs appH L4366-4484, then 350 occupies L4485-4584, then 348 own scope-closer sits orphaned at L4586-4599, then 349 begins at L4601. The closer at L4597-4599 calls itself "this state-clause paragraph", so it belongs to 348 but now reads as belonging to 350, which misattributes 348 scope limits to the 350 result. Confirmed present at commit 6bc590c. This is a correction candidate for a later package; it is not fixed here and no manuscript file was touched.
+
+Verification note. The orchestrator independently re-read appH L4253-4270 and ch06 L156-173 and confirmed claims (1) and (2) verbatim before dispatching on them. Claims (3) to (5) are taken from the advisory report and are not independently re-derived.
+
+Counters: accepted=21, unchanged. No integration ordinal consumed. Ordinal 252 remains free. Protocol 3(a) scan debt next falls due at boundary 253.

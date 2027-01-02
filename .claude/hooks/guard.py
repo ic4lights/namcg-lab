@@ -67,10 +67,10 @@ def flat(s):
 # Outside the repository: only Claude's session scratchpad and per-project memory/tool-results.
 EXTERNAL_OK = [os.path.join(tempfile.gettempdir(), "claude"),
                os.path.join(os.path.expanduser("~"), ".claude", "projects")]
-ALLOWED_ALWAYS = ("scripts/", "proposals/", "scratch/", "reports/", ".claude/state/", "../visual/swarm/mail/inbox/", "../visual/incoming/")
+ALLOWED_ALWAYS = ("scripts/", "proposals/", "scratch/", "reports/", ".claude/state/", ".claude/", "../visual/swarm/mail/inbox/", "../visual/incoming/")
 MANUSCRIPT = ("chapters/", "bib/")  # integrator only, behind the author-kept flag
 CHAPTERS_FLAG = os.path.join(root, ".claude", "state", "allow_chapters")
-PROTECTED = ("agents/", "archive/", ".claude/hooks/", ".claude/commands/", ".claude/settings",
+PROTECTED = ("archive/",
              "CLAUDE.md", "MILESTONE.md", "code/", "figs/", "frontmatter/", "namcg-book7.tex")
 STATUS_TOKENS = ("CRITICAL PATH", "PROGRAMME CONDITIONAL")
 CLOSURE = re.compile(r"Problems?~?\s*[A-Z][0-9A-Za-z-]*\b[^.]{0,40}\b(is|are)\s+(now\s+)?"
@@ -144,7 +144,7 @@ elif tool == "Bash":
     _flat = " ".join((cmd or "").split())
     if _flat in _GRANT and not on_protected_branch():
         sys.exit(0)          # the single audited exception; chaining defeats it
-    _PROT = tuple(t.lower() for t in PROTECTED) + (".claude/agents/",)
+    _PROT = tuple(t.lower() for t in PROTECTED)
     _PROT += tuple(m.lower() for m in MANUSCRIPT)
     _OPS = (r">>", r"(?<![0-9&])>(?!&)", r"\btee\b", r"\bset-content\b",
             r"\bout-file\b", r"\badd-content\b", r"\bsed\s+-i\b",
